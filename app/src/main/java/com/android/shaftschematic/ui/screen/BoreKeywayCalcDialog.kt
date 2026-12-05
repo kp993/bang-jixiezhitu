@@ -1,1 +1,406 @@
-Ly8gZmlsZTogYXBwL3NyYy9tYWluL2phdmEvY29tL2FuZHJvaWQvc2hhZnRzY2hlbWF0aWMvdWkvc2NyZWVuL0JvcmVLZXl3YXlDYWxjRGlhbG9nLmt0CnBhY2thZ2UgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudWkuc2NyZWVuCgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS50ZXh0LnN0eWxlLlRleHRBbGlnbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLkJvcmRlclN0cm9rZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5BcnJhbmdlbWVudAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Db2x1bW4KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuUm93CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmZpbGxNYXhXaWR0aAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5wYWRkaW5nCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ucmVtZW1iZXJTY3JvbGxTdGF0ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnRleHQuS2V5Ym9hcmRPcHRpb25zCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24udmVydGljYWxTY3JvbGwKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkZpbHRlckNoaXAKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkZpbHRlckNoaXBEZWZhdWx0cwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuSG9yaXpvbnRhbERpdmlkZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLk1hdGVyaWFsVGhlbWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLk91dGxpbmVkVGV4dEZpZWxkCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0QnV0dG9uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9zYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLmdldFZhbHVlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUubXV0YWJsZVN0YXRlT2YKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5zYXZlYWJsZS5yZW1lbWJlclNhdmVhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuc2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuQWxpZ25tZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnBsYXRmb3JtLnRlc3RUYWcKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5pbnB1dC5LZXlib2FyZFR5cGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5zdHlsZS5UZXh0T3ZlcmZsb3cKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2VvbS5Cb3JlS2V5d2F5SXNzdWUKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLmdlb20uQm9yZUtleXdheVJlc3VsdAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2VvbS5uZWFyZXN0RnJhY3Rpb25MYWJlbAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2VvbS5yb3VnaEN1dHRlclRhcmdldERlcHRoCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZW9tLnZhbGlkYXRlQm9yZUtleXdheQppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudXRpbC5Vbml0U3lzdGVtCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsLnBhcnNlTGVuZ3RoSW5Vbml0CmltcG9ydCBqYXZhLnV0aWwuTG9jYWxlCgovKioKICogQm9yZUtleXdheUNhbGNEaWFsb2cg4oCUIHNob3AtZmxvb3IgY2FsY3VsYXRvciBmb3Igcm91Z2gtY3V0dGluZyBhIGtleXdheSBpbiBhIGJvcmUuCiAqCiAqIEdpdmVuIHRoZSBib3JlIMOYLCB0aGUgZmluaXNoZWQga2V5d2F5ICh3aWR0aCDDlyBkZXB0aC1hdC1lZGdlcyksIGFuZCB1cCB0byB0d28gbmFycm93ZXIKICogcm91Z2ggY3V0dGVycywgc2hvd3MgdGhlIGRlcHRoIHRvIG1lYXN1cmUgYXQgZWFjaCBjdXR0ZXIncyBPVVRFUiBFREdFUyBzbyBpdHMgZmxhdCBib3R0b20KICogbGFuZHMgb24gdGhlIGZpbmlzaGVkIGtleXdheSdzIHBsYW5lLiBQdXJlIG1hdGggaW4gYGdlb20vQm9yZUtleXdheU1hdGgua3RgLgogKgogKiBEZWxpYmVyYXRlbHkgYSB0b29sLCBub3QgYSBkb2N1bWVudCBzdXJmYWNlOiBpdCByZWFkcyBub3RoaW5nIGZyb20gdGhlIHNoYWZ0LCBzdG9yZXMKICogbm90aGluZyAoZmllbGRzIHN0YXJ0IGJsYW5rIGV2ZXJ5IG9wZW4g4oCUIG9uLWRldmljZTogIml0J3MganVzdCBhIHRvb2wgSSBwbGFuIHRvIHVzZSB3aGlsZQogKiB3b3JraW5nIiksIG1hcmtzIG5vdGhpbmcgZGlydHksIGFuZCBwcmludHMgb24gbm8gc2hlZXQuIFRoYXQgc3RhbmRhbG9uZSBwb3N0dXJlIGlzIGFsc28gd2h5CiAqIGl0IHJlY29tcHV0ZXMgbGl2ZSBwZXIga2V5c3Ryb2tlIGluc3RlYWQgb2YgY29tbWl0dGluZyBvbiBibHVyIOKAlCB0aGVyZSBpcyBubyBtb2RlbCB3cml0ZQogKiBmb3IgdGhlIGNvbW1pdC1vbi1ibHVyIGNvbnRyYWN0IHRvIGd1YXJkLgogKgogKiBUaGUgaW4gfCBtbSBjaGlwcyBsYWJlbCB0aGUgRU5UUlkgdW5pdCBhbmQgYXJlIHVuaXQtcmVpbnRlcnByZXRpbmcsIG5vdCBjb252ZXJ0aW5nOiB0aGUKICogZ2VvbWV0cnkgaXMgdW5pdC1pbmRlcGVuZGVudCwgc28gdHlwZWQgbnVtYmVycyBhcmUgc2ltcGx5IHJlYWQgaW4gdGhlIHNlbGVjdGVkIHVuaXQKICogKGRlZmF1bHRlZCBmcm9tIHRoZSBkb2N1bWVudCwgb24tZGV2aWNlIHByZWZlcmVuY2UpLiBUaGUgc2NhbGUtY2hlY2sgZnJhY3Rpb24gbGluZSDigJQgYQogKiBjb21wYW5pb24sIG5ldmVyIGEgc3Vic3RpdHV0ZSBmb3IgdGhlIGRlY2ltYWwg4oCUIG9ubHkgcHJpbnRzIGluIGluY2hlczsgYSBmcmFjdGlvbiBvZiBhCiAqIG1pbGxpbWV0ZXIgaXMgbm90IGEgdGhpbmcgYW55IHNjYWxlIHJlYWRzLiBUaGUgU2NhbGUgY2hpcCAoNjQgfCAzMiB8IDE2LCBkZWZhdWx0IDY0KSBwaWNrcwogKiB0aGUgc25hcCBkZW5vbWluYXRvciBmb3IgdGhhdCBsaW5lIG9ubHk7IGl0IG5ldmVyIHRvdWNoZXMgdGhlIGRlY2ltYWwuCiAqLwpAQ29tcG9zYWJsZQpmdW4gQm9yZUtleXdheUNhbGNEaWFsb2coCiAgICBkZWZhdWx0VW5pdDogVW5pdFN5c3RlbSwKICAgIG9uRGlzbWlzczogKCkgLT4gVW5pdCwKKSB7CiAgICB2YXIgdW5pdCBieSByZW1lbWJlclNhdmVhYmxlIHsgbXV0YWJsZVN0YXRlT2YoZGVmYXVsdFVuaXQpIH0KICAgIHZhciBzY2FsZURlbm9taW5hdG9yIGJ5IHJlbWVtYmVyU2F2ZWFibGUgeyBtdXRhYmxlU3RhdGVPZig2NCkgfQogICAgdmFyIGJvcmVEaWEgYnkgcmVtZW1iZXJTYXZlYWJsZSB7IG11dGFibGVTdGF0ZU9mKCIiKSB9CiAgICB2YXIgZmluYWxXaWR0aCBieSByZW1lbWJlclNhdmVhYmxlIHsgbXV0YWJsZVN0YXRlT2YoIiIpIH0KICAgIHZhciBmaW5hbERlcHRoIGJ5IHJlbWVtYmVyU2F2ZWFibGUgeyBtdXRhYmxlU3RhdGVPZigiIikgfQogICAgdmFyIGN1dHRlcjEgYnkgcmVtZW1iZXJTYXZlYWJsZSB7IG11dGFibGVTdGF0ZU9mKCIiKSB9CiAgICB2YXIgY3V0dGVyMiBieSByZW1lbWJlclNhdmVhYmxlIHsgbXV0YWJsZVN0YXRlT2YoIiIpIH0KCiAgICBJbWVSZXNpemluZ0FsZXJ0RGlhbG9nKAogICAgICAgIG9uRGlzbWlzc1JlcXVlc3QgPSBvbkRpc21pc3MsCiAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci50ZXN0VGFnKCJib3JlX2t3X2NhbGNfZGlhbG9nIiksCiAgICAgICAgdGl0bGUgPSB7IFRleHQoIktleXdheSByb3VnaC1jdXR0ZXIgZGVwdGgiKSB9LAogICAgICAgIHRleHQgPSB7CiAgICAgICAgICAgIENvbHVtbigKICAgICAgICAgICAgICAgIE1vZGlmaWVyLnZlcnRpY2FsU2Nyb2xsKHJlbWVtYmVyU2Nyb2xsU3RhdGUoKSksCiAgICAgICAgICAgICAgICB2ZXJ0aWNhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnkoOC5kcCksCiAgICAgICAgICAgICkgewogICAgICAgICAgICAgICAgVGV4dCgKICAgICAgICAgICAgICAgICAgICAiRGVwdGggdG8gbWVhc3VyZSBhdCBhIG5hcnJvd2VyIGN1dHRlcidzIGVkZ2VzIHNvIGl0cyBmbGF0IGJvdHRvbSAiICsKICAgICAgICAgICAgICAgICAgICAgICAgInJlYWNoZXMgdGhlIGZpbmlzaGVkIGtleXdheSdzIHBsYW5lIGluIGEgYm9yZS4iLAogICAgICAgICAgICAgICAgICAgIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmJvZHlTbWFsbCwKICAgICAgICAgICAgICAgICAgICBjb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUub25TdXJmYWNlVmFyaWFudCwKICAgICAgICAgICAgICAgICkKCiAgICAgICAgICAgICAgICBVbml0Q2hpcFJvdyh1bml0ID0gdW5pdCwgb25TZWxlY3QgPSB7IHVuaXQgPSBpdCB9KQogICAgICAgICAgICAgICAgLy8gVGhlIHNjYWxlLWNoZWNrIGZyYWN0aW9uIG9ubHkgZXZlciBwcmludHMgaW4gaW5jaGVzIChzZWUgY2xhc3MgZG9jKSwgc28gdGhlCiAgICAgICAgICAgICAgICAvLyBjaGlwIHRoYXQgcGlja3MgaXRzIHNuYXAgZ3JpZCBpcyBub2lzZSBpbiBtbSBtb2RlLgogICAgICAgICAgICAgICAgaWYgKHVuaXQgPT0gVW5pdFN5c3RlbS5JTkNIRVMpIHsKICAgICAgICAgICAgICAgICAgICBTY2FsZUNoaXBSb3coZGVub21pbmF0b3IgPSBzY2FsZURlbm9taW5hdG9yLCBvblNlbGVjdCA9IHsgc2NhbGVEZW5vbWluYXRvciA9IGl0IH0pCiAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgLy8gRXZlcnl0aGluZyBpcyBwYXJzZWQgYW5kIHNvbHZlZCBCRUZPUkUgdGhlIGZpZWxkcyBhcmUgbGFpZCBvdXQgc28gZWFjaAogICAgICAgICAgICAgICAgLy8gZmllbGQgY2FuIGNhcnJ5IGl0cyBvd24gZXJyb3Igc3RhdGUg4oCUIGFuIGVudHJ5IHRoYXQgY2Fubm90IHByb2R1Y2UgYQogICAgICAgICAgICAgICAgLy8gZGVwdGggaGFzIHRvIHJlYWQgd3JvbmcgQVQgVEhFIEZJRUxELCBub3Qgb25seSBpbiB0aGUgcmVzdWx0cyBibG9jay4KICAgICAgICAgICAgICAgIC8vIEEgdW5pdCBzdWZmaXggaXMgcmVhZCBhbmQgY29udmVydGVkIGludG8gdGhlIGNhbGN1bGF0b3IncyB1bml0IChgMjBtbWAgaW4gYW4KICAgICAgICAgICAgICAgIC8vIGluY2ggY2FsY3VsYXRpb24gaXMgMC43ODc0KS4KICAgICAgICAgICAgICAgIHZhbCBkID0gcGFyc2VMZW5ndGhJblVuaXQoYm9yZURpYSwgdW5pdCkKICAgICAgICAgICAgICAgIHZhbCB3ID0gcGFyc2VMZW5ndGhJblVuaXQoZmluYWxXaWR0aCwgdW5pdCkKICAgICAgICAgICAgICAgIHZhbCBkZXAgPSBwYXJzZUxlbmd0aEluVW5pdChmaW5hbERlcHRoLCB1bml0KQogICAgICAgICAgICAgICAgdmFsIGJhc2VJc3N1ZSA9IGlmIChkICE9IG51bGwgJiYgdyAhPSBudWxsICYmIGRlcCAhPSBudWxsKSB7CiAgICAgICAgICAgICAgICAgICAgdmFsaWRhdGVCb3JlS2V5d2F5KGQsIHcsIGRlcCkKICAgICAgICAgICAgICAgIH0gZWxzZSBudWxsCiAgICAgICAgICAgICAgICB2YWwgcm93cyA9IGxpc3RPZihjdXR0ZXIxLCBjdXR0ZXIyKS5tYXBJbmRleGVkIHsgaSwgcmF3IC0+CiAgICAgICAgICAgICAgICAgICAgdmFsIGN3ID0gaWYgKHJhdy5pc0JsYW5rKCkpIG51bGwgZWxzZSBwYXJzZUxlbmd0aEluVW5pdChyYXcsIHVuaXQpCiAgICAgICAgICAgICAgICAgICAgQ3V0dGVyUm93KAogICAgICAgICAgICAgICAgICAgICAgICBpbmRleCA9IGkgKyAxLAogICAgICAgICAgICAgICAgICAgICAgICByYXcgPSByYXcsCiAgICAgICAgICAgICAgICAgICAgICAgIHdpZHRoID0gY3csCiAgICAgICAgICAgICAgICAgICAgICAgIHJlc3VsdCA9IGlmIChjdyAhPSBudWxsICYmIGQgIT0gbnVsbCAmJiB3ICE9IG51bGwgJiYgZGVwICE9IG51bGwpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHJvdWdoQ3V0dGVyVGFyZ2V0RGVwdGgoZCwgdywgZGVwLCBjdykKICAgICAgICAgICAgICAgICAgICAgICAgfSBlbHNlIG51bGwsCiAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgIENhbGNGaWVsZCgKICAgICAgICAgICAgICAgICAgICBib3JlRGlhLCB7IGJvcmVEaWEgPSBpdCB9LCAiQm9yZSDDmCIsIHVuaXQsICJib3JlX2t3X2NhbGNfZGlhIiwKICAgICAgICAgICAgICAgICAgICBpc0Vycm9yID0gYm9yZURpYS5pc05vdEJsYW5rKCkgJiYgKGQgPT0gbnVsbCB8fCBkIDw9IDAuMCksCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICBSb3coaG9yaXpvbnRhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnkoOC5kcCkpIHsKICAgICAgICAgICAgICAgICAgICBDb2x1bW4oTW9kaWZpZXIud2VpZ2h0KDFmKSkgewogICAgICAgICAgICAgICAgICAgICAgICBDYWxjRmllbGQoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBmaW5hbFdpZHRoLCB7IGZpbmFsV2lkdGggPSBpdCB9LCAiS2V5d2F5IHdpZHRoIiwgdW5pdCwgImJvcmVfa3dfY2FsY193IiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlzRXJyb3IgPSBmaW5hbFdpZHRoLmlzTm90QmxhbmsoKSAmJiAodyA9PSBudWxsIHx8IHcgPD0gMC4wIHx8CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgYmFzZUlzc3VlID09IEJvcmVLZXl3YXlJc3N1ZS5GSU5BTF9XSURUSF9FWENFRURTX0JPUkUpLAogICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIENvbHVtbihNb2RpZmllci53ZWlnaHQoMWYpKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIC8vIEtleXdheSBkZXB0aCBpcyBtZWFzdXJlZCBhdCB0aGUgZWRnZXMgYnkgZGVmaW5pdGlvbiBvbiB0aGlzCiAgICAgICAgICAgICAgICAgICAgICAgIC8vIGRyYXdpbmc7IHNheWluZyBzbyBpbiB0aGUgbGFiZWwgd2FzIG5vaXNlIChvbi1kZXZpY2UgcmVwb3J0KS4KICAgICAgICAgICAgICAgICAgICAgICAgQ2FsY0ZpZWxkKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgZmluYWxEZXB0aCwgeyBmaW5hbERlcHRoID0gaXQgfSwgIktleXdheSBkZXB0aCIsIHVuaXQsICJib3JlX2t3X2NhbGNfZCIsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpc0Vycm9yID0gZmluYWxEZXB0aC5pc05vdEJsYW5rKCkgJiYgKGRlcCA9PSBudWxsIHx8IGRlcCA8PSAwLjApLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgcGxhY2Vob2xkZXIgPSAiZS5nLiAyOS8zMiIsCiAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBSb3coaG9yaXpvbnRhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnkoOC5kcCkpIHsKICAgICAgICAgICAgICAgICAgICBDb2x1bW4oTW9kaWZpZXIud2VpZ2h0KDFmKSkgewogICAgICAgICAgICAgICAgICAgICAgICBDYWxjRmllbGQoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBjdXR0ZXIxLCB7IGN1dHRlcjEgPSBpdCB9LCAiQ3V0dGVyIDEgd2lkdGgiLCB1bml0LCAiYm9yZV9rd19jYWxjX2MxIiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlzRXJyb3IgPSByb3dzWzBdLmlzRXJyb3IsCiAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgQ29sdW1uKE1vZGlmaWVyLndlaWdodCgxZikpIHsKICAgICAgICAgICAgICAgICAgICAgICAgQ2FsY0ZpZWxkKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgY3V0dGVyMiwgeyBjdXR0ZXIyID0gaXQgfSwgIkN1dHRlciAyIHdpZHRoIiwgdW5pdCwgImJvcmVfa3dfY2FsY19jMiIsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpc0Vycm9yID0gcm93c1sxXS5pc0Vycm9yLAogICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgIEhvcml6b250YWxEaXZpZGVyKE1vZGlmaWVyLnBhZGRpbmcodmVydGljYWwgPSAyLmRwKSkKCiAgICAgICAgICAgICAgICB2YWwgZW50ZXJlZCA9IHJvd3MuZmlsdGVyIHsgaXQucmF3LmlzTm90QmxhbmsoKSB9CiAgICAgICAgICAgICAgICB3aGVuIHsKICAgICAgICAgICAgICAgICAgICBiYXNlSXNzdWUgIT0gbnVsbCAtPiBUZXh0KAogICAgICAgICAgICAgICAgICAgICAgICBiYXNlSXNzdWVNZXNzYWdlKGJhc2VJc3N1ZSksCiAgICAgICAgICAgICAgICAgICAgICAgIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmJvZHlTbWFsbCwKICAgICAgICAgICAgICAgICAgICAgICAgY29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLmVycm9yLAogICAgICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLnRlc3RUYWcoImJvcmVfa3dfY2FsY19iYXNlX2lzc3VlIiksCiAgICAgICAgICAgICAgICAgICAgKQoKICAgICAgICAgICAgICAgICAgICBkID09IG51bGwgfHwgdyA9PSBudWxsIHx8IGRlcCA9PSBudWxsIHx8IGVudGVyZWQuaXNFbXB0eSgpIC0+IFRleHQoCiAgICAgICAgICAgICAgICAgICAgICAgICJFbnRlciBib3JlLCBmaW5pc2hlZCBrZXl3YXksIGFuZCBhdCBsZWFzdCBvbmUgY3V0dGVyIHdpZHRoLiIsCiAgICAgICAgICAgICAgICAgICAgICAgIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmJvZHlTbWFsbCwKICAgICAgICAgICAgICAgICAgICAgICAgY29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm9uU3VyZmFjZVZhcmlhbnQsCiAgICAgICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIudGVzdFRhZygiYm9yZV9rd19jYWxjX3dhaXRpbmciKSwKICAgICAgICAgICAgICAgICAgICApCgogICAgICAgICAgICAgICAgICAgIGVsc2UgLT4gZW50ZXJlZC5mb3JFYWNoIHsgcm93IC0+IEN1dHRlclJlc3VsdChyb3csIGRlcCwgdW5pdCwgc2NhbGVEZW5vbWluYXRvcikgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfSwKICAgICAgICBjb25maXJtQnV0dG9uID0gewogICAgICAgICAgICBUZXh0QnV0dG9uKG9uQ2xpY2sgPSBvbkRpc21pc3MsIG1vZGlmaWVyID0gTW9kaWZpZXIudGVzdFRhZygiYm9yZV9rd19jYWxjX2Nsb3NlIikpIHsKICAgICAgICAgICAgICAgIFRleHQoIkNsb3NlIikKICAgICAgICAgICAgfQogICAgICAgIH0sCiAgICApCn0KCi8qKiBPbmUgY3V0dGVyIGZpZWxkJ3MgcGFyc2VkIGlucHV0IGFuZCBzb2x2ZSwgc2hhcmVkIGJ5IGl0cyBmaWVsZCdzIGVycm9yIHN0YXRlIGFuZCBpdHMgcm93LiAqLwpwcml2YXRlIGRhdGEgY2xhc3MgQ3V0dGVyUm93KAogICAgdmFsIGluZGV4OiBJbnQsCiAgICB2YWwgcmF3OiBTdHJpbmcsCiAgICB2YWwgd2lkdGg6IERvdWJsZT8sCiAgICB2YWwgcmVzdWx0OiBCb3JlS2V5d2F5UmVzdWx0PywKKSB7CiAgICAvKiogQSBub24tYmxhbmsgZW50cnkgdGhhdCBjYW5ub3QgcHJvZHVjZSBhIGRlcHRoIOKAlCB1bnJlYWRhYmxlLCBvciBhIHJlamVjdGVkIHNvbHZlLiAqLwogICAgdmFsIGlzRXJyb3I6IEJvb2xlYW4gZ2V0KCkgPSByYXcuaXNOb3RCbGFuaygpICYmICh3aWR0aCA9PSBudWxsIHx8IHJlc3VsdD8uaXNzdWUgIT0gbnVsbCkKfQoKcHJpdmF0ZSBmdW4gYmFzZUlzc3VlTWVzc2FnZShpc3N1ZTogQm9yZUtleXdheUlzc3VlKTogU3RyaW5nID0gd2hlbiAoaXNzdWUpIHsKICAgIEJvcmVLZXl3YXlJc3N1ZS5OT05fUE9TSVRJVkVfSU5QVVQgLT4gIkJvcmUsIGtleXdheSB3aWR0aCwgYW5kIGtleXdheSBkZXB0aCBtdXN0IGFsbCBiZSBncmVhdGVyIHRoYW4gMC4iCiAgICBCb3JlS2V5d2F5SXNzdWUuRklOQUxfV0lEVEhfRVhDRUVEU19CT1JFIC0+ICJUaGUga2V5d2F5IGlzIGFzIHdpZGUgYXMgdGhlIGJvcmUuIgogICAgLy8gQ3V0dGVyLXNjb3BlZCBpc3N1ZXMgbmV2ZXIgcmVhY2ggdGhlIGJhc2UgdmFsaWRhdG9yLgogICAgZWxzZSAtPiAiQ2hlY2sgdGhlIGJvcmUgYW5kIGtleXdheSB2YWx1ZXMuIgp9CgpAQ29tcG9zYWJsZQpwcml2YXRlIGZ1biBDdXR0ZXJSZXN1bHQoCiAgICByb3c6IEN1dHRlclJvdywKICAgIGZpbmFsRGVwdGg6IERvdWJsZSwKICAgIHVuaXQ6IFVuaXRTeXN0ZW0sCiAgICBzY2FsZURlbm9taW5hdG9yOiBJbnQsCikgewogICAgdmFsIHN1ZmZpeCA9IGlmICh1bml0ID09IFVuaXRTeXN0ZW0uSU5DSEVTKSAiaW4iIGVsc2UgIm1tIgogICAgdmFsIGluZGV4ID0gcm93LmluZGV4CiAgICB2YWwgY3V0dGVyV2lkdGggPSByb3cud2lkdGgKICAgIGlmIChjdXR0ZXJXaWR0aCA9PSBudWxsKSB7CiAgICAgICAgVGV4dCgKICAgICAgICAgICAgIkN1dHRlciAkaW5kZXg6IHVucmVhZGFibGUgd2lkdGgiLAogICAgICAgICAgICBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5ib2R5U21hbGwsCiAgICAgICAgICAgIGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5lcnJvciwKICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci50ZXN0VGFnKCJib3JlX2t3X2NhbGNfaXNzdWVfJGluZGV4IiksCiAgICAgICAgKQogICAgICAgIHJldHVybgogICAgfQogICAgdmFsIGRlcHRoID0gcm93LnJlc3VsdD8uZGVwdGgKICAgIGlmIChkZXB0aCA9PSBudWxsKSB7CiAgICAgICAgdmFsIG1zZyA9IHdoZW4gKHJvdy5yZXN1bHQ/Lmlzc3VlKSB7CiAgICAgICAgICAgIEJvcmVLZXl3YXlJc3N1ZS5OT05fUE9TSVRJVkVfSU5QVVQgLT4gIm11c3QgYmUgZ3JlYXRlciB0aGFuIDAiCiAgICAgICAgICAgIEJvcmVLZXl3YXlJc3N1ZS5DVVRURVJfV0lERVJfVEhBTl9LRVlXQVkgLT4KICAgICAgICAgICAgICAgICJ3aWRlciB0aGFuIHRoZSBmaW5pc2hlZCBrZXl3YXkg4oCUIGEgcm91Z2hpbmcgY3V0dGVyIGN1dHMgaW5zaWRlIGl0IgogICAgICAgICAgICBCb3JlS2V5d2F5SXNzdWUuQ1VUVEVSX05FVkVSX0JSRUFLU19TVVJGQUNFIC0+CiAgICAgICAgICAgICAgICAidGhpcyBuYXJyb3csIGl0IG5ldmVyIGJyZWFrcyB0aGUgYm9yZSBzdXJmYWNlIGF0IGl0cyBlZGdlcyIKICAgICAgICAgICAgLy8gQm9yZS9rZXl3YXkgZmFpbHVyZXMgcHJpbnQgb25jZSBhYm92ZSwgbm90IHBlciBjdXR0ZXIuCiAgICAgICAgICAgIGVsc2UgLT4gImNoZWNrIHRoZSBib3JlIGFuZCBrZXl3YXkgdmFsdWVzIgogICAgICAgIH0KICAgICAgICBUZXh0KAogICAgICAgICAgICAiQ3V0dGVyICRpbmRleCAoJHtmbXQoY3V0dGVyV2lkdGgpfSAkc3VmZml4KTogJG1zZyIsCiAgICAgICAgICAgIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmJvZHlTbWFsbCwKICAgICAgICAgICAgY29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLmVycm9yLAogICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLnRlc3RUYWcoImJvcmVfa3dfY2FsY19pc3N1ZV8kaW5kZXgiKSwKICAgICAgICApCiAgICAgICAgcmV0dXJuCiAgICB9CgogICAgQ29sdW1uKE1vZGlmaWVyLnRlc3RUYWcoImJvcmVfa3dfY2FsY19yZXN1bHRfJGluZGV4IikpIHsKICAgICAgICB2YWwgc2NhbGUgPSBpZiAodW5pdCA9PSBVbml0U3lzdGVtLklOQ0hFUykgewogICAgICAgICAgICBuZWFyZXN0RnJhY3Rpb25MYWJlbChkZXB0aCwgc2NhbGVEZW5vbWluYXRvcik/LmxldCB7ICIgICjiiYggJGl0KSIgfSA/OiAiIgogICAgICAgIH0gZWxzZSAiIgogICAgICAgIFRleHQoCiAgICAgICAgICAgICJDdXR0ZXIgJGluZGV4ICgke2ZtdChjdXR0ZXJXaWR0aCl9ICRzdWZmaXgpOiAgJHtmbXQoZGVwdGgpfSAkc3VmZml4JHNjYWxlIiwKICAgICAgICAgICAgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkuYm9keU1lZGl1bSwKICAgICAgICApCiAgICAgICAgLy8gQSBjdXR0ZXIgY2FuIG9ubHkgYmUgbmFycm93ZXIgb3IgZXF1YWwsIHNvIHRoZSBjb3JyZWN0aW9uIGlzIG5ldmVyIG5lZ2F0aXZlLgogICAgICAgIHZhbCBkaWZmID0gZmluYWxEZXB0aCAtIGRlcHRoCiAgICAgICAgaWYgKGRpZmYgPiAwLjApIHsKICAgICAgICAgICAgVGV4dCgKICAgICAgICAgICAgICAgICIke2ZtdChkaWZmKX0gJHN1ZmZpeCBzaGFsbG93ZXIgdGhhbiB0aGUgZmluaXNoZWQgZGVwdGgiLAogICAgICAgICAgICAgICAgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkuYm9keVNtYWxsLAogICAgICAgICAgICAgICAgY29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm9uU3VyZmFjZVZhcmlhbnQsCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICB9Cn0KCi8qKgogKiBUaHJlZSBkZWNpbWFscywgdGhlIGFwcCdzIHNob3AtcHJpbnQgY29udmVudGlvbiBldmVyeXdoZXJlIGVsc2UgKGBmb3JtYXREaWFXaXRoVW5pdGAsCiAqIGBmb3JtYXRMZW5EaW1gKS4gVHJhaWxpbmcgemVyb3MgYXJlIEtFUFQg4oCUIGEgbWFjaGluaW5nIHRhcmdldCByZWFkcyAwLjUwMCwgbm90IDAuNSDigJQgYW5kCiAqIHRoZSBkZWNpbWFsIHN0YXlzIHRoZSBhdXRob3JpdGF0aXZlIHZhbHVlIHdoYXRldmVyIGZyYWN0aW9uIHByaW50cyBiZXNpZGUgaXQuCiAqLwpwcml2YXRlIGZ1biBmbXQodjogRG91YmxlKTogU3RyaW5nID0gU3RyaW5nLmZvcm1hdChMb2NhbGUuVVMsICIlLjNmIiwgdikKCi8qKgogKiBPbmUgZW50cnktdW5pdCBudW1lcmljIGZpZWxkLCBzaGFyZWQgYnkgdGhlIHN0YW5kYWxvbmUgY2FsY3VsYXRvcnMgKFtUYXBlckNhbGNEaWFsb2ddIHVzZXMKICogdGhlIGlkZW50aWNhbCBjb250cm9sKSByYXRoZXIgdGhhbiBkdXBsaWNhdGVkIOKAlCB0aGUgc2FtZSBwcm9tb3Rpb24gW1VuaXRDaGlwUm93XSBnb3QuCiAqLwpAQ29tcG9zYWJsZQppbnRlcm5hbCBmdW4gQ2FsY0ZpZWxkKAogICAgdmFsdWU6IFN0cmluZywKICAgIG9uQ2hhbmdlOiAoU3RyaW5nKSAtPiBVbml0LAogICAgbGFiZWw6IFN0cmluZywKICAgIHVuaXQ6IFVuaXRTeXN0ZW0sCiAgICB0YWc6IFN0cmluZywKICAgIGlzRXJyb3I6IEJvb2xlYW4gPSBmYWxzZSwKICAgIHBsYWNlaG9sZGVyOiBTdHJpbmcgPSAiIiwKKSB7CiAgICBPdXRsaW5lZFRleHRGaWVsZCgKICAgICAgICB2YWx1ZSA9IHZhbHVlLAogICAgICAgIG9uVmFsdWVDaGFuZ2UgPSBvbkNoYW5nZSwKICAgICAgICBsYWJlbCA9IHsgVGV4dChsYWJlbCkgfSwKICAgICAgICBpc0Vycm9yID0gaXNFcnJvciwKICAgICAgICBzdWZmaXggPSB7IFRleHQoaWYgKHVuaXQgPT0gVW5pdFN5c3RlbS5JTkNIRVMpICJpbiIgZWxzZSAibW0iKSB9LAogICAgICAgIHBsYWNlaG9sZGVyID0geyBUZXh0KHBsYWNlaG9sZGVyKSB9LAogICAgICAgIHNpbmdsZUxpbmUgPSB0cnVlLAogICAgICAgIC8vIFRleHQga2V5Ym9hcmQsIG5vdCBkZWNpbWFsOiBmcmFjdGlvbiBlbnRyeSAoIjE5LzMyIiwgIjEgMS8yIikgbmVlZHMgJy8nIGFuZCBzcGFjZS4KICAgICAgICBrZXlib2FyZE9wdGlvbnMgPSBLZXlib2FyZE9wdGlvbnMoa2V5Ym9hcmRUeXBlID0gS2V5Ym9hcmRUeXBlLlRleHQpLAogICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIuZmlsbE1heFdpZHRoKCkudGVzdFRhZyh0YWcpLAogICAgKQp9CgovKioKICogU25hcC1ncmlkIGRlbm9taW5hdG9yIGZvciB0aGUgc2NhbGUtY2hlY2sgZnJhY3Rpb24gbGluZSDigJQgNjQgfCAzMiB8IDE2LCBhIGNvYXJzZXIgc2NhbGUKICogcmVhZHMgZmV3ZXIsIGNvYXJzZXIgdGlja3MuIEFmZmVjdHMgb25seSB0aGF0IGxhYmVsOyB0aGUgZGVjaW1hbCByZXN1bHQgaXMgdW5jaGFuZ2VkLgogKiBTYW1lIGNoaXAgY29udmVudGlvbnMgYXMgW1VuaXRDaGlwUm93XTogbGFiZWwgYWJvdmUsIG91dGxpbmUgb24gRVZFUlkgY2hpcC4KICoKICogU2hhcmVkIHdpdGggW0ZyYWN0aW9uQ2hhcnREaWFsb2ddLCB3aG9zZSBpbnRlcnZhbCBjaGlwcyBhcmUgdGhlIHNhbWUgY29udHJvbCBvdmVyIGEKICogZGlmZmVyZW50IHNldCBvZiBkZW5vbWluYXRvcnMgKFtvcHRpb25zXSwgW2NoaXBMYWJlbF0sIFt0aXRsZV0sIFt0YWdQcmVmaXhdKS4KICovCkBDb21wb3NhYmxlCmludGVybmFsIGZ1biBTY2FsZUNoaXBSb3coCiAgICBkZW5vbWluYXRvcjogSW50LAogICAgb25TZWxlY3Q6IChJbnQpIC0+IFVuaXQsCiAgICBvcHRpb25zOiBMaXN0PEludD4gPSBsaXN0T2YoNjQsIDMyLCAxNiksCiAgICB0aXRsZTogU3RyaW5nID0gIlNjYWxlIiwKICAgIGNoaXBMYWJlbDogKEludCkgLT4gU3RyaW5nID0geyBpdC50b1N0cmluZygpIH0sCiAgICB0YWdQcmVmaXg6IFN0cmluZyA9ICJib3JlX2t3X2NhbGNfc2NhbGVfIiwKKSB7CiAgICB2YWwgY29sb3JzID0gRmlsdGVyQ2hpcERlZmF1bHRzLmZpbHRlckNoaXBDb2xvcnMoCiAgICAgICAgY29udGFpbmVyQ29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLnN1cmZhY2UsCiAgICAgICAgc2VsZWN0ZWRDb250YWluZXJDb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUuc2Vjb25kYXJ5Q29udGFpbmVyLAogICAgKQogICAgdmFsIHJlc3RpbmdCb3JkZXIgPSBCb3JkZXJTdHJva2UoMS5kcCwgTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vdXRsaW5lKQogICAgdmFsIGNob3NlbkJvcmRlciA9IEJvcmRlclN0cm9rZSgyLmRwLCBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLnByaW1hcnkpCgogICAgQ29sdW1uKE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpKSB7CiAgICAgICAgVGV4dCgKICAgICAgICAgICAgdGl0bGUsCiAgICAgICAgICAgIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmxhYmVsTWVkaXVtLAogICAgICAgICAgICBjb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUub25TdXJmYWNlVmFyaWFudCwKICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5wYWRkaW5nKGJvdHRvbSA9IDIuZHApLAogICAgICAgICkKICAgICAgICBSb3coCiAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIuZmlsbE1heFdpZHRoKCksCiAgICAgICAgICAgIGhvcml6b250YWxBcnJhbmdlbWVudCA9IEFycmFuZ2VtZW50LnNwYWNlZEJ5KDYuZHApLAogICAgICAgICAgICB2ZXJ0aWNhbEFsaWdubWVudCA9IEFsaWdubWVudC5DZW50ZXJWZXJ0aWNhbGx5LAogICAgICAgICkgewogICAgICAgICAgICBvcHRpb25zLmZvckVhY2ggeyBkIC0+CiAgICAgICAgICAgICAgICB2YWwgb24gPSBkID09IGRlbm9taW5hdG9yCiAgICAgICAgICAgICAgICBGaWx0ZXJDaGlwKAogICAgICAgICAgICAgICAgICAgIHNlbGVjdGVkID0gb24sCiAgICAgICAgICAgICAgICAgICAgb25DbGljayA9IHsgb25TZWxlY3QoZCkgfSwKICAgICAgICAgICAgICAgICAgICBsYWJlbCA9IHsKICAgICAgICAgICAgICAgICAgICAgICAgVGV4dCgKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNoaXBMYWJlbChkKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmxhYmVsTWVkaXVtLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgbWF4TGluZXMgPSAxLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgb3ZlcmZsb3cgPSBUZXh0T3ZlcmZsb3cuRWxsaXBzaXMsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpLAogICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgfSwKICAgICAgICAgICAgICAgICAgICBjb2xvcnMgPSBjb2xvcnMsCiAgICAgICAgICAgICAgICAgICAgYm9yZGVyID0gaWYgKG9uKSBjaG9zZW5Cb3JkZXIgZWxzZSByZXN0aW5nQm9yZGVyLAogICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIud2VpZ2h0KDFmKS50ZXN0VGFnKCIkdGFnUHJlZml4JGQiKSwKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KfQoKLyoqCiAqIFNhbWUgY2hpcCBjb252ZW50aW9ucyBhcyBgQmxlbmRTZWN0aW9uLkNoaXBSb3dgOiBsYWJlbCBhYm92ZSwgb3V0bGluZSBvbiBFVkVSWSBjaGlwLgogKiBTaGFyZWQgd2l0aCBbVW5pdENvbnZlcnRlckRpYWxvZ10g4oCUIHRoZSBjYWxjdWxhdG9yJ3MgYGluIHwgbW1gIGVudHJ5LXVuaXQgY2hpcCBpcyB0aGUKICogaWRlbnRpY2FsIGNvbnRyb2wsIHNvIGl0IGlzIHByb21vdGVkIHRvIGBpbnRlcm5hbGAgcmF0aGVyIHRoYW4gZHVwbGljYXRlZC4KICovCkBDb21wb3NhYmxlCmludGVybmFsIGZ1biBVbml0Q2hpcFJvdyh1bml0OiBVbml0U3lzdGVtLCBvblNlbGVjdDogKFVuaXRTeXN0ZW0pIC0+IFVuaXQpIHsKICAgIHZhbCBjb2xvcnMgPSBGaWx0ZXJDaGlwRGVmYXVsdHMuZmlsdGVyQ2hpcENvbG9ycygKICAgICAgICBjb250YWluZXJDb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUuc3VyZmFjZSwKICAgICAgICBzZWxlY3RlZENvbnRhaW5lckNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5zZWNvbmRhcnlDb250YWluZXIsCiAgICApCiAgICB2YWwgcmVzdGluZ0JvcmRlciA9IEJvcmRlclN0cm9rZSgxLmRwLCBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm91dGxpbmUpCiAgICB2YWwgY2hvc2VuQm9yZGVyID0gQm9yZGVyU3Ryb2tlKDIuZHAsIE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUucHJpbWFyeSkKCiAgICBDb2x1bW4oTW9kaWZpZXIuZmlsbE1heFdpZHRoKCkpIHsKICAgICAgICBUZXh0KAogICAgICAgICAgICAiVW5pdHMiLAogICAgICAgICAgICBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5sYWJlbE1lZGl1bSwKICAgICAgICAgICAgY29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm9uU3VyZmFjZVZhcmlhbnQsCiAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIucGFkZGluZyhib3R0b20gPSAyLmRwKSwKICAgICAgICApCiAgICAgICAgUm93KAogICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpLAogICAgICAgICAgICBob3Jpem9udGFsQXJyYW5nZW1lbnQgPSBBcnJhbmdlbWVudC5zcGFjZWRCeSg2LmRwKSwKICAgICAgICAgICAgdmVydGljYWxBbGlnbm1lbnQgPSBBbGlnbm1lbnQuQ2VudGVyVmVydGljYWxseSwKICAgICAgICApIHsKICAgICAgICAgICAgbGlzdE9mKFVuaXRTeXN0ZW0uSU5DSEVTIHRvICJpbiIsIFVuaXRTeXN0ZW0uTUlMTElNRVRFUlMgdG8gIm1tIikuZm9yRWFjaCB7ICh1LCBsYmwpIC0+CiAgICAgICAgICAgICAgICB2YWwgb24gPSB1ID09IHVuaXQKICAgICAgICAgICAgICAgIEZpbHRlckNoaXAoCiAgICAgICAgICAgICAgICAgICAgc2VsZWN0ZWQgPSBvbiwKICAgICAgICAgICAgICAgICAgICBvbkNsaWNrID0geyBvblNlbGVjdCh1KSB9LAogICAgICAgICAgICAgICAgICAgIGxhYmVsID0gewogICAgICAgICAgICAgICAgICAgICAgICBUZXh0KAogICAgICAgICAgICAgICAgICAgICAgICAgICAgbGJsLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkubGFiZWxNZWRpdW0sCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBtYXhMaW5lcyA9IDEsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBvdmVyZmxvdyA9IFRleHRPdmVyZmxvdy5FbGxpcHNpcywKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRleHRBbGlnbiA9IFRleHRBbGlnbi5DZW50ZXIsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpLAogICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgfSwKICAgICAgICAgICAgICAgICAgICBjb2xvcnMgPSBjb2xvcnMsCiAgICAgICAgICAgICAgICAgICAgYm9yZGVyID0gaWYgKG9uKSBjaG9zZW5Cb3JkZXIgZWxzZSByZXN0aW5nQm9yZGVyLAogICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIud2VpZ2h0KDFmKS50ZXN0VGFnKCJib3JlX2t3X2NhbGNfdW5pdF8kbGJsIiksCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9Cn0K
+// file: app/src/main/java/com/android/shaftschematic/ui/screen/BoreKeywayCalcDialog.kt
+package com.android.shaftschematic.ui.screen
+
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.FilterChip
+import androidx.compose.material3.FilterChipDefaults
+import androidx.compose.material3.HorizontalDivider
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.text.input.KeyboardType
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.dp
+import com.android.shaftschematic.geom.BoreKeywayIssue
+import com.android.shaftschematic.geom.BoreKeywayResult
+import com.android.shaftschematic.geom.nearestFractionLabel
+import com.android.shaftschematic.geom.roughCutterTargetDepth
+import com.android.shaftschematic.geom.validateBoreKeyway
+import com.android.shaftschematic.util.UnitSystem
+import com.android.shaftschematic.util.parseLengthInUnit
+import java.util.Locale
+
+/**
+ * BoreKeywayCalcDialog — shop-floor calculator for rough-cutting a keyway in a bore.
+ *
+ * Given the bore Ø, the finished keyway (width × depth-at-edges), and up to two narrower
+ * rough cutters, shows the depth to measure at each cutter's OUTER EDGES so its flat bottom
+ * lands on the finished keyway's plane. Pure math in `geom/BoreKeywayMath.kt`.
+ *
+ * Deliberately a tool, not a document surface: it reads nothing from the shaft, stores
+ * nothing (fields start blank every open — on-device: "it's just a tool I plan to use while
+ * working"), marks nothing dirty, and prints on no sheet. That standalone posture is also why
+ * it recomputes live per keystroke instead of committing on blur — there is no model write
+ * for the commit-on-blur contract to guard.
+ *
+ * The in | mm chips label the ENTRY unit and are unit-reinterpreting, not converting: the
+ * geometry is unit-independent, so typed numbers are simply read in the selected unit
+ * (defaulted from the document, on-device preference). The scale-check fraction line — a
+ * companion, never a substitute for the decimal — only prints in inches; a fraction of a
+ * millimeter is not a thing any scale reads. The Scale chip (64 | 32 | 16, default 64) picks
+ * the snap denominator for that line only; it never touches the decimal.
+ */
+@Composable
+fun BoreKeywayCalcDialog(
+    defaultUnit: UnitSystem,
+    onDismiss: () -> Unit,
+) {
+    var unit by rememberSaveable { mutableStateOf(defaultUnit) }
+    var scaleDenominator by rememberSaveable { mutableStateOf(64) }
+    var boreDia by rememberSaveable { mutableStateOf("") }
+    var finalWidth by rememberSaveable { mutableStateOf("") }
+    var finalDepth by rememberSaveable { mutableStateOf("") }
+    var cutter1 by rememberSaveable { mutableStateOf("") }
+    var cutter2 by rememberSaveable { mutableStateOf("") }
+
+    ImeResizingAlertDialog(
+        onDismissRequest = onDismiss,
+        modifier = Modifier.testTag("bore_kw_calc_dialog"),
+        title = { Text("Keyway rough-cutter depth") },
+        text = {
+            Column(
+                Modifier.verticalScroll(rememberScrollState()),
+                verticalArrangement = Arrangement.spacedBy(8.dp),
+            ) {
+                Text(
+                    "Depth to measure at a narrower cutter's edges so its flat bottom " +
+                        "reaches the finished keyway's plane in a bore.",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+
+                UnitChipRow(unit = unit, onSelect = { unit = it })
+                // The scale-check fraction only ever prints in inches (see class doc), so the
+                // chip that picks its snap grid is noise in mm mode.
+                if (unit == UnitSystem.INCHES) {
+                    ScaleChipRow(denominator = scaleDenominator, onSelect = { scaleDenominator = it })
+                }
+
+                // Everything is parsed and solved BEFORE the fields are laid out so each
+                // field can carry its own error state — an entry that cannot produce a
+                // depth has to read wrong AT THE FIELD, not only in the results block.
+                // A unit suffix is read and converted into the calculator's unit (`20mm` in an
+                // inch calculation is 0.7874).
+                val d = parseLengthInUnit(boreDia, unit)
+                val w = parseLengthInUnit(finalWidth, unit)
+                val dep = parseLengthInUnit(finalDepth, unit)
+                val baseIssue = if (d != null && w != null && dep != null) {
+                    validateBoreKeyway(d, w, dep)
+                } else null
+                val rows = listOf(cutter1, cutter2).mapIndexed { i, raw ->
+                    val cw = if (raw.isBlank()) null else parseLengthInUnit(raw, unit)
+                    CutterRow(
+                        index = i + 1,
+                        raw = raw,
+                        width = cw,
+                        result = if (cw != null && d != null && w != null && dep != null) {
+                            roughCutterTargetDepth(d, w, dep, cw)
+                        } else null,
+                    )
+                }
+
+                CalcField(
+                    boreDia, { boreDia = it }, "Bore Ø", unit, "bore_kw_calc_dia",
+                    isError = boreDia.isNotBlank() && (d == null || d <= 0.0),
+                )
+                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    Column(Modifier.weight(1f)) {
+                        CalcField(
+                            finalWidth, { finalWidth = it }, "Keyway width", unit, "bore_kw_calc_w",
+                            isError = finalWidth.isNotBlank() && (w == null || w <= 0.0 ||
+                                baseIssue == BoreKeywayIssue.FINAL_WIDTH_EXCEEDS_BORE),
+                        )
+                    }
+                    Column(Modifier.weight(1f)) {
+                        // Keyway depth is measured at the edges by definition on this
+                        // drawing; saying so in the label was noise (on-device report).
+                        CalcField(
+                            finalDepth, { finalDepth = it }, "Keyway depth", unit, "bore_kw_calc_d",
+                            isError = finalDepth.isNotBlank() && (dep == null || dep <= 0.0),
+                            placeholder = "e.g. 29/32",
+                        )
+                    }
+                }
+                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    Column(Modifier.weight(1f)) {
+                        CalcField(
+                            cutter1, { cutter1 = it }, "Cutter 1 width", unit, "bore_kw_calc_c1",
+                            isError = rows[0].isError,
+                        )
+                    }
+                    Column(Modifier.weight(1f)) {
+                        CalcField(
+                            cutter2, { cutter2 = it }, "Cutter 2 width", unit, "bore_kw_calc_c2",
+                            isError = rows[1].isError,
+                        )
+                    }
+                }
+
+                HorizontalDivider(Modifier.padding(vertical = 2.dp))
+
+                val entered = rows.filter { it.raw.isNotBlank() }
+                when {
+                    baseIssue != null -> Text(
+                        baseIssueMessage(baseIssue),
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.error,
+                        modifier = Modifier.testTag("bore_kw_calc_base_issue"),
+                    )
+
+                    d == null || w == null || dep == null || entered.isEmpty() -> Text(
+                        "Enter bore, finished keyway, and at least one cutter width.",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        modifier = Modifier.testTag("bore_kw_calc_waiting"),
+                    )
+
+                    else -> entered.forEach { row -> CutterResult(row, dep, unit, scaleDenominator) }
+                }
+            }
+        },
+        confirmButton = {
+            TextButton(onClick = onDismiss, modifier = Modifier.testTag("bore_kw_calc_close")) {
+                Text("Close")
+            }
+        },
+    )
+}
+
+/** One cutter field's parsed input and solve, shared by its field's error state and its row. */
+private data class CutterRow(
+    val index: Int,
+    val raw: String,
+    val width: Double?,
+    val result: BoreKeywayResult?,
+) {
+    /** A non-blank entry that cannot produce a depth — unreadable, or a rejected solve. */
+    val isError: Boolean get() = raw.isNotBlank() && (width == null || result?.issue != null)
+}
+
+private fun baseIssueMessage(issue: BoreKeywayIssue): String = when (issue) {
+    BoreKeywayIssue.NON_POSITIVE_INPUT -> "Bore, keyway width, and keyway depth must all be greater than 0."
+    BoreKeywayIssue.FINAL_WIDTH_EXCEEDS_BORE -> "The keyway is as wide as the bore."
+    // Cutter-scoped issues never reach the base validator.
+    else -> "Check the bore and keyway values."
+}
+
+@Composable
+private fun CutterResult(
+    row: CutterRow,
+    finalDepth: Double,
+    unit: UnitSystem,
+    scaleDenominator: Int,
+) {
+    val suffix = if (unit == UnitSystem.INCHES) "in" else "mm"
+    val index = row.index
+    val cutterWidth = row.width
+    if (cutterWidth == null) {
+        Text(
+            "Cutter $index: unreadable width",
+            style = MaterialTheme.typography.bodySmall,
+            color = MaterialTheme.colorScheme.error,
+            modifier = Modifier.testTag("bore_kw_calc_issue_$index"),
+        )
+        return
+    }
+    val depth = row.result?.depth
+    if (depth == null) {
+        val msg = when (row.result?.issue) {
+            BoreKeywayIssue.NON_POSITIVE_INPUT -> "must be greater than 0"
+            BoreKeywayIssue.CUTTER_WIDER_THAN_KEYWAY ->
+                "wider than the finished keyway — a roughing cutter cuts inside it"
+            BoreKeywayIssue.CUTTER_NEVER_BREAKS_SURFACE ->
+                "this narrow, it never breaks the bore surface at its edges"
+            // Bore/keyway failures print once above, not per cutter.
+            else -> "check the bore and keyway values"
+        }
+        Text(
+            "Cutter $index (${fmt(cutterWidth)} $suffix): $msg",
+            style = MaterialTheme.typography.bodySmall,
+            color = MaterialTheme.colorScheme.error,
+            modifier = Modifier.testTag("bore_kw_calc_issue_$index"),
+        )
+        return
+    }
+
+    Column(Modifier.testTag("bore_kw_calc_result_$index")) {
+        val scale = if (unit == UnitSystem.INCHES) {
+            nearestFractionLabel(depth, scaleDenominator)?.let { "  (≈ $it)" } ?: ""
+        } else ""
+        Text(
+            "Cutter $index (${fmt(cutterWidth)} $suffix):  ${fmt(depth)} $suffix$scale",
+            style = MaterialTheme.typography.bodyMedium,
+        )
+        // A cutter can only be narrower or equal, so the correction is never negative.
+        val diff = finalDepth - depth
+        if (diff > 0.0) {
+            Text(
+                "${fmt(diff)} $suffix shallower than the finished depth",
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+        }
+    }
+}
+
+/**
+ * Three decimals, the app's shop-print convention everywhere else (`formatDiaWithUnit`,
+ * `formatLenDim`). Trailing zeros are KEPT — a machining target reads 0.500, not 0.5 — and
+ * the decimal stays the authoritative value whatever fraction prints beside it.
+ */
+private fun fmt(v: Double): String = String.format(Locale.US, "%.3f", v)
+
+/**
+ * One entry-unit numeric field, shared by the standalone calculators ([TaperCalcDialog] uses
+ * the identical control) rather than duplicated — the same promotion [UnitChipRow] got.
+ */
+@Composable
+internal fun CalcField(
+    value: String,
+    onChange: (String) -> Unit,
+    label: String,
+    unit: UnitSystem,
+    tag: String,
+    isError: Boolean = false,
+    placeholder: String = "",
+) {
+    OutlinedTextField(
+        value = value,
+        onValueChange = onChange,
+        label = { Text(label) },
+        isError = isError,
+        suffix = { Text(if (unit == UnitSystem.INCHES) "in" else "mm") },
+        placeholder = { Text(placeholder) },
+        singleLine = true,
+        // Text keyboard, not decimal: fraction entry ("19/32", "1 1/2") needs '/' and space.
+        keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Text),
+        modifier = Modifier.fillMaxWidth().testTag(tag),
+    )
+}
+
+/**
+ * Snap-grid denominator for the scale-check fraction line — 64 | 32 | 16, a coarser scale
+ * reads fewer, coarser ticks. Affects only that label; the decimal result is unchanged.
+ * Same chip conventions as [UnitChipRow]: label above, outline on EVERY chip.
+ *
+ * Shared with [FractionChartDialog], whose interval chips are the same control over a
+ * different set of denominators ([options], [chipLabel], [title], [tagPrefix]).
+ */
+@Composable
+internal fun ScaleChipRow(
+    denominator: Int,
+    onSelect: (Int) -> Unit,
+    options: List<Int> = listOf(64, 32, 16),
+    title: String = "Scale",
+    chipLabel: (Int) -> String = { it.toString() },
+    tagPrefix: String = "bore_kw_calc_scale_",
+) {
+    val colors = FilterChipDefaults.filterChipColors(
+        containerColor = MaterialTheme.colorScheme.surface,
+        selectedContainerColor = MaterialTheme.colorScheme.secondaryContainer,
+    )
+    val restingBorder = BorderStroke(1.dp, MaterialTheme.colorScheme.outline)
+    val chosenBorder = BorderStroke(2.dp, MaterialTheme.colorScheme.primary)
+
+    Column(Modifier.fillMaxWidth()) {
+        Text(
+            title,
+            style = MaterialTheme.typography.labelMedium,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+            modifier = Modifier.padding(bottom = 2.dp),
+        )
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.spacedBy(6.dp),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            options.forEach { d ->
+                val on = d == denominator
+                FilterChip(
+                    selected = on,
+                    onClick = { onSelect(d) },
+                    label = {
+                        Text(
+                            chipLabel(d),
+                            style = MaterialTheme.typography.labelMedium,
+                            maxLines = 1,
+                            overflow = TextOverflow.Ellipsis,
+                            modifier = Modifier.fillMaxWidth(),
+                        )
+                    },
+                    colors = colors,
+                    border = if (on) chosenBorder else restingBorder,
+                    modifier = Modifier.weight(1f).testTag("$tagPrefix$d"),
+                )
+            }
+        }
+    }
+}
+
+/**
+ * Same chip conventions as `BlendSection.ChipRow`: label above, outline on EVERY chip.
+ * Shared with [UnitConverterDialog] — the calculator's `in | mm` entry-unit chip is the
+ * identical control, so it is promoted to `internal` rather than duplicated.
+ */
+@Composable
+internal fun UnitChipRow(unit: UnitSystem, onSelect: (UnitSystem) -> Unit) {
+    val colors = FilterChipDefaults.filterChipColors(
+        containerColor = MaterialTheme.colorScheme.surface,
+        selectedContainerColor = MaterialTheme.colorScheme.secondaryContainer,
+    )
+    val restingBorder = BorderStroke(1.dp, MaterialTheme.colorScheme.outline)
+    val chosenBorder = BorderStroke(2.dp, MaterialTheme.colorScheme.primary)
+
+    Column(Modifier.fillMaxWidth()) {
+        Text(
+            "Units",
+            style = MaterialTheme.typography.labelMedium,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+            modifier = Modifier.padding(bottom = 2.dp),
+        )
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.spacedBy(6.dp),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            listOf(UnitSystem.INCHES to "in", UnitSystem.MILLIMETERS to "mm").forEach { (u, lbl) ->
+                val on = u == unit
+                FilterChip(
+                    selected = on,
+                    onClick = { onSelect(u) },
+                    label = {
+                        Text(
+                            lbl,
+                            style = MaterialTheme.typography.labelMedium,
+                            maxLines = 1,
+                            overflow = TextOverflow.Ellipsis,
+                            textAlign = TextAlign.Center,
+                            modifier = Modifier.fillMaxWidth(),
+                        )
+                    },
+                    colors = colors,
+                    border = if (on) chosenBorder else restingBorder,
+                    modifier = Modifier.weight(1f).testTag("bore_kw_calc_unit_$lbl"),
+                )
+            }
+        }
+    }
+}

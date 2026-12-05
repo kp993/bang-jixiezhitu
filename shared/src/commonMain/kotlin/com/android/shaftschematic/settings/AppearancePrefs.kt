@@ -1,1 +1,31 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5zZXR0aW5ncwoKLyoqCiAqIEFwcC13aWRlIHRoZW1lIHNlbGVjdGlvbiAoU2V0dGluZ3Mg4oaSIEFwcGVhcmFuY2UpLgogKgogKiBMSUdIVCBpcyB0aGUgZGVmYXVsdDogaXQgbWF0Y2hlcyB0aGUgYXBwJ3Mgb3JpZ2luYWwgYWx3YXlzLWxpZ2h0IHByZXNlbnRhdGlvbiwgc28gYW4gYXBwCiAqIHVwZGF0ZSBuZXZlciBjaGFuZ2VzIHRoZSBsb29rIHVudGlsIHRoZSB1c2VyIG9wdHMgaW4uIFNZU1RFTSBmb2xsb3dzIHRoZSBkZXZpY2UgZGFyay1tb2RlCiAqIHNldHRpbmcuCiAqCiAqIFRoZSB0aGVtZSBnb3Zlcm5zIENvbXBvc2UgVUkgY2hyb21lIG9ubHkuIFBhcGVyLXNoZWV0IGNhbnZhc2VzICh0aGUgdW5kZXJjdXQgLyB3ZWFyIC8KICogcnVub3V0IGRyYXdpbmcgc3VyZmFjZXMpIGFuZCBQREYgb3V0cHV0IGFyZSB0aGVtZS1pbmRlcGVuZGVudCBieSBjb250cmFjdCDigJQgd2hpdGUgc2hlZXQsCiAqIGZpeGVkIGJsYWNrIGluayDigJQgc28gYSBkYXJrIHRoZW1lIGNhbiBuZXZlciBwdXQgbmVhci13aGl0ZSBpbmsgb24gdGhlIHdoaXRlIHNoZWV0IG9yCiAqIGRhcmtlbiBhIHByaW50ZWQgcGFnZS4gU2VlIGBkb2NzL2NvbnRyYWN0cy9BcHBlYXJhbmNlLm1kYC4KICovCmVudW0gY2xhc3MgQXBwVGhlbWVNb2RlIHsKICAgIFNZU1RFTSwKICAgIExJR0hULAogICAgREFSSzsKCiAgICBmdW4gdWlMYWJlbCgpOiBTdHJpbmcgPSB3aGVuICh0aGlzKSB7CiAgICAgICAgU1lTVEVNIC0+ICJTeXN0ZW0iCiAgICAgICAgTElHSFQgLT4gIkxpZ2h0IgogICAgICAgIERBUksgLT4gIkRhcmsiCiAgICB9CgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgLyoqIFBhcnNlcyBhIHBlcnNpc3RlZCBuYW1lOyB1bmtub3duIG9yIGJsYW5rIGZhbGxzIGJhY2sgdG8gW0xJR0hUXSAodGhlIGhpc3RvcmljYWwgbG9vaykuICovCiAgICAgICAgZnVuIGZyb21OYW1lKHJhdzogU3RyaW5nPyk6IEFwcFRoZW1lTW9kZSA9CiAgICAgICAgICAgIGlmIChyYXcuaXNOdWxsT3JCbGFuaygpKSBMSUdIVCBlbHNlIHJ1bkNhdGNoaW5nIHsgdmFsdWVPZihyYXcpIH0uZ2V0T3JEZWZhdWx0KExJR0hUKQogICAgfQp9Cg==
+package com.android.shaftschematic.settings
+
+/**
+ * App-wide theme selection (Settings → Appearance).
+ *
+ * LIGHT is the default: it matches the app's original always-light presentation, so an app
+ * update never changes the look until the user opts in. SYSTEM follows the device dark-mode
+ * setting.
+ *
+ * The theme governs Compose UI chrome only. Paper-sheet canvases (the undercut / wear /
+ * runout drawing surfaces) and PDF output are theme-independent by contract — white sheet,
+ * fixed black ink — so a dark theme can never put near-white ink on the white sheet or
+ * darken a printed page. See `docs/contracts/Appearance.md`.
+ */
+enum class AppThemeMode {
+    SYSTEM,
+    LIGHT,
+    DARK;
+
+    fun uiLabel(): String = when (this) {
+        SYSTEM -> "System"
+        LIGHT -> "Light"
+        DARK -> "Dark"
+    }
+
+    companion object {
+        /** Parses a persisted name; unknown or blank falls back to [LIGHT] (the historical look). */
+        fun fromName(raw: String?): AppThemeMode =
+            if (raw.isNullOrBlank()) LIGHT else runCatching { valueOf(raw) }.getOrDefault(LIGHT)
+    }
+}

@@ -1,1 +1,113 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS52aWV3bW9kZWwKCi8qKgogKiBGaWxlOiBTZXNzaW9uSGlzdG9yeS5rdAogKiBMYXllcjogVmlld01vZGVsIChwdXJlIOKAlCBubyBBbmRyb2lkIC8gY29yb3V0aW5lIGRlcGVuZGVuY2llcykKICoKICogUHVycG9zZQogKiBBIGdlbmVyaWMsIHVuaXQtdGVzdGFibGUgdW5kby9yZWRvIGhpc3RvcnkgZm9yIGEgc2luZ2xlIGtpbmQgb2Ygc25hcHNob3QgW1RdLgogKiBSZWNvcmRzIGFyZSBmZWQgaW4gYXMgZnVsbCBzbmFwc2hvdHM7IHRoZSBjbGFzcyBkZWNpZGVzIHdoaWNoIG9uZXMgYmVjb21lIHVuZG8KICogc3RlcHMgdXNpbmcgKip0aW1lLWJhc2VkIGNvYWxlc2NpbmcqKiBzbyBhIHR5cGluZyBidXJzdCBjb2xsYXBzZXMgaW50byBvbmUgc3RlcC4KICoKICogT2JzZXJ2YWJsZSBzZW1hbnRpY3MgKHBpbm5lZCBieSBTZXNzaW9uSGlzdG9yeVRlc3Qg4oCUIGRvIG5vdCB3ZWFrZW4pOgogKiAtIFtyZWNvcmRdIHNuYXBzaG90cyBhIG5ldyBzdGF0ZS4gQ2hhbmdlcyBhcnJpdmluZyB3aXRoaW4gW2NvYWxlc2NlV2luZG93TXNdIG9mIHRoZQogKiAgIHByZXZpb3VzIHJlY29yZCBjb2xsYXBzZSBpbnRvIHRoZSBzYW1lIHVuZG8gc3RlcCAodGhlIGludGVybWVkaWF0ZSBzdGF0ZXMgYXJlCiAqICAgZGlzY2FyZGVkOyB1bmRvIHJldHVybnMgdG8gdGhlIHByZS1idXJzdCBzdGF0ZSkuIEEgcmVjb3JkIHdob3NlIGdhcCBzaW5jZSB0aGUgbGFzdAogKiAgIHJlY29yZCBleGNlZWRzIHRoZSB3aW5kb3cgc3RhcnRzIGEgZnJlc2ggdW5kbyBzdGVwICh0aGUgcHJldmlvdXMgaGVhZCBpcyBwdXNoZWQpLgogKiAtIFRoZSBGSVJTVCByZWNvcmQgYWZ0ZXIgY29uc3RydWN0aW9uIC8gW2NsZWFyXSAvIFt1bmRvXSAvIFtyZWRvXSBhbHdheXMgc3RhcnRzIGEgbmV3CiAqICAgc3RlcCAodGhlcmUgaXMgbm8gInByZXZpb3VzIHJlY29yZCB0aW1lIiB0byBjb2FsZXNjZSBhZ2FpbnN0KSwgc28gYSBzaW5nbGUgZGVsaWJlcmF0ZQogKiAgIGVkaXQgaXMgbmV2ZXIgbG9zdCB0byBjb2FsZXNjaW5nLgogKiAtIEEgcmVjb3JkIGVxdWFsIHRvIHRoZSBjdXJyZW50IGhlYWQgaXMgYSBuby1vcCAobm8gc3RlcCwgbm8gcmVkbyBjbGVhcikuCiAqIC0gQW55IGdlbnVpbmUgbmV3IHN0YXRlIGNsZWFycyB0aGUgcmVkbyBzdGFjay4KICogLSBbdW5kb10gLyBbcmVkb10gYXJlIHN0YW5kYXJkIHN0YWNrIG9wZXJhdGlvbnM7IFt1bmRvXSBwdXNoZXMgdGhlIHN1cHBsaWVkIGN1cnJlbnQKICogICBvbnRvIHJlZG8gYW5kIHJldHVybnMgdGhlIHByaW9yIHN0YXRlLCBbcmVkb10gbWlycm9ycyBpdC4KICogLSBUaGUgdW5kbyAoYW5kIHJlZG8pIHN0YWNrIGlzIGNhcHBlZCBhdCBbbWF4SGlzdG9yeV07IHRoZSBvbGRlc3QgZW50cnkgaXMgZHJvcHBlZCBvbgogKiAgIG92ZXJmbG93LgogKi8KY2xhc3MgU2Vzc2lvbkhpc3Rvcnk8VD4oCiAgICBwcml2YXRlIHZhbCBjb2FsZXNjZVdpbmRvd01zOiBMb25nID0gQ09BTEVTQ0VfV0lORE9XX01TLAogICAgcHJpdmF0ZSB2YWwgbWF4SGlzdG9yeTogSW50ID0gTUFYX0hJU1RPUlksCikgewogICAgcHJpdmF0ZSB2YWwgdW5kb1N0YWNrID0gQXJyYXlEZXF1ZTxUPigpCiAgICBwcml2YXRlIHZhbCByZWRvU3RhY2sgPSBBcnJheURlcXVlPFQ+KCkKCiAgICAvLyBUaGUgbGF0ZXN0IHJlY29yZGVkIHN0YXRlICh0aGUgImNvbW1pdHRlZCIgaGVhZCkuIE51bGwgdW50aWwgdGhlIGZpcnN0IHJlY29yZCBzZWVkcyBpdC4KICAgIHByaXZhdGUgdmFyIGN1cnJlbnQ6IFQ/ID0gbnVsbAoKICAgIC8vIFRpbWVzdGFtcCBvZiB0aGUgcmVjb3JkIHRoYXQgcHJvZHVjZWQvdXBkYXRlZCBgY3VycmVudGAuIE51bGwgcmlnaHQgYWZ0ZXIgYSBzZWVkIC8KICAgIC8vIHVuZG8gLyByZWRvLCB3aGljaCBmb3JjZXMgdGhlIG5leHQgZ2VudWluZSBlZGl0IHRvIHN0YXJ0IGEgZnJlc2ggKG5vbi1jb2FsZXNjZWQpIHN0ZXAuCiAgICBwcml2YXRlIHZhciBsYXN0UmVjb3JkTXM6IExvbmc/ID0gbnVsbAoKICAgIHZhbCBjYW5VbmRvOiBCb29sZWFuIGdldCgpID0gdW5kb1N0YWNrLmlzTm90RW1wdHkoKQogICAgdmFsIGNhblJlZG86IEJvb2xlYW4gZ2V0KCkgPSByZWRvU3RhY2suaXNOb3RFbXB0eSgpCgogICAgLyoqIFRoZSBjdXJyZW50IGNvbW1pdHRlZCBoZWFkLCBvciBudWxsIGJlZm9yZSB0aGUgZmlyc3QgcmVjb3JkLiBFeHBvc2VkIGZvciBpbnNwZWN0aW9uLiAqLwogICAgZnVuIGN1cnJlbnRPck51bGwoKTogVD8gPSBjdXJyZW50CgogICAgLyoqCiAgICAgKiBSZWNvcmQgW3N0YXRlXSBvYnNlcnZlZCBhdCBbYXRNc10gKGNhbGxlciBzdXBwbGllcyB0aGUgY2xvY2sg4oCUIGBTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKWAKICAgICAqIGluIHByb2R1Y3Rpb24sIGEgY29udHJvbGxlZCB2YWx1ZSBpbiB0ZXN0cykuIFNlZSB0aGUgY2xhc3MgZG9jIGZvciB0aGUgY29hbGVzY2luZyBydWxlcy4KICAgICAqLwogICAgZnVuIHJlY29yZChzdGF0ZTogVCwgYXRNczogTG9uZykgewogICAgICAgIHZhbCBoZWFkID0gY3VycmVudAogICAgICAgIGlmIChoZWFkID09IG51bGwpIHsKICAgICAgICAgICAgLy8gU2VlZDogZmlyc3Qga25vd24gc3RhdGUgZXN0YWJsaXNoZXMgdGhlIGhlYWQgd2l0aG91dCBjcmVhdGluZyBhbiB1bmRvIHN0ZXAuCiAgICAgICAgICAgIGN1cnJlbnQgPSBzdGF0ZQogICAgICAgICAgICBsYXN0UmVjb3JkTXMgPSBudWxsCiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICBpZiAoc3RhdGUgPT0gaGVhZCkgcmV0dXJuICAvLyBpZGVudGljYWwgY29uc2VjdXRpdmUgc3RhdGUg4oaSIG5vLW9wCgogICAgICAgIHZhbCBsYXN0ID0gbGFzdFJlY29yZE1zCiAgICAgICAgdmFsIHN0YXJ0c05ld1N0ZXAgPSBsYXN0ID09IG51bGwgfHwgKGF0TXMgLSBsYXN0KSA+IGNvYWxlc2NlV2luZG93TXMKICAgICAgICBpZiAoc3RhcnRzTmV3U3RlcCkgewogICAgICAgICAgICB1bmRvU3RhY2suYWRkTGFzdChoZWFkKQogICAgICAgICAgICB3aGlsZSAodW5kb1N0YWNrLnNpemUgPiBtYXhIaXN0b3J5KSB1bmRvU3RhY2sucmVtb3ZlRmlyc3QoKQogICAgICAgIH0KICAgICAgICAvLyBBIGdlbnVpbmUgbmV3IHN0YXRlIGFsd2F5cyBpbnZhbGlkYXRlcyB0aGUgcmVkbyBicmFuY2guCiAgICAgICAgcmVkb1N0YWNrLmNsZWFyKCkKICAgICAgICBjdXJyZW50ID0gc3RhdGUKICAgICAgICBsYXN0UmVjb3JkTXMgPSBhdE1zCiAgICB9CgogICAgLyoqIFBvcCB0aGUgcHJldmlvdXMgc3RhdGUsIHB1c2hpbmcgW2N1cnJlbnRdIG9udG8gcmVkby4gUmV0dXJucyBudWxsIHdoZW4gbm90aGluZyB0byB1bmRvLiAqLwogICAgZnVuIHVuZG8oY3VycmVudDogVCk6IFQ/IHsKICAgICAgICB2YWwgcHJpb3IgPSB1bmRvU3RhY2sucmVtb3ZlTGFzdE9yTnVsbCgpID86IHJldHVybiBudWxsCiAgICAgICAgcmVkb1N0YWNrLmFkZExhc3QoY3VycmVudCkKICAgICAgICB3aGlsZSAocmVkb1N0YWNrLnNpemUgPiBtYXhIaXN0b3J5KSByZWRvU3RhY2sucmVtb3ZlRmlyc3QoKQogICAgICAgIHRoaXMuY3VycmVudCA9IHByaW9yCiAgICAgICAgbGFzdFJlY29yZE1zID0gbnVsbAogICAgICAgIHJldHVybiBwcmlvcgogICAgfQoKICAgIC8qKiBSZS1hcHBseSB0aGUgbW9zdCByZWNlbnRseSB1bmRvbmUgc3RhdGUsIHB1c2hpbmcgW2N1cnJlbnRdIG9udG8gdW5kby4gTnVsbCB3aGVuIG5vbmUuICovCiAgICBmdW4gcmVkbyhjdXJyZW50OiBUKTogVD8gewogICAgICAgIHZhbCBuZXh0ID0gcmVkb1N0YWNrLnJlbW92ZUxhc3RPck51bGwoKSA/OiByZXR1cm4gbnVsbAogICAgICAgIHVuZG9TdGFjay5hZGRMYXN0KGN1cnJlbnQpCiAgICAgICAgd2hpbGUgKHVuZG9TdGFjay5zaXplID4gbWF4SGlzdG9yeSkgdW5kb1N0YWNrLnJlbW92ZUZpcnN0KCkKICAgICAgICB0aGlzLmN1cnJlbnQgPSBuZXh0CiAgICAgICAgbGFzdFJlY29yZE1zID0gbnVsbAogICAgICAgIHJldHVybiBuZXh0CiAgICB9CgogICAgLyoqCiAgICAgKiBEcm9wIGFsbCBoaXN0b3J5IChib3RoIHN0YWNrcykuIFVzZWQgYXQgZG9jdW1lbnQvc2Vzc2lvbiBib3VuZGFyaWVzLiBXaXRoIGEgW3NlZWRdIHRoZQogICAgICogaGVhZCBpcyB0aGF0IHN0YXRlLCBzbyB0aGUgbmV4dCBbcmVjb3JkXSBvZiBhIGRpZmZlcmVudCBzdGF0ZSBpcyBhbiB1bmRvIHN0ZXA7IHdpdGggbm9uZQogICAgICogdGhlIG5leHQgW3JlY29yZF0gYmVjb21lcyB0aGUgaGVhZCBhbmQgY3JlYXRlcyBubyBzdGVwIOKAlCB3aGljaCwgd2hlbiB0aGUgYm91bmRhcnkncyBvd24KICAgICAqIHN0YXRlIHdhcyBhbHJlYWR5IHJlY29yZGVkIGJlZm9yZSB0aGUgY2xlYXIsIHN3YWxsb3dzIHRoZSB1c2VyJ3MgZmlyc3QgZWRpdC4KICAgICAqLwogICAgZnVuIGNsZWFyKHNlZWQ6IFQ/ID0gbnVsbCkgewogICAgICAgIHVuZG9TdGFjay5jbGVhcigpCiAgICAgICAgcmVkb1N0YWNrLmNsZWFyKCkKICAgICAgICBjdXJyZW50ID0gc2VlZAogICAgICAgIGxhc3RSZWNvcmRNcyA9IG51bGwKICAgIH0KCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICAvKiogUmVjb3JkcyB3aXRoaW4gdGhpcyBtYW55IG1zIG9mIHRoZSBwcmV2aW91cyByZWNvcmQgY29sbGFwc2UgaW50byBvbmUgdW5kbyBzdGVwLiAqLwogICAgICAgIGNvbnN0IHZhbCBDT0FMRVNDRV9XSU5ET1dfTVMgPSA2MDBMCgogICAgICAgIC8qKiBNYXhpbXVtIHVuZG8gKGFuZCByZWRvKSBkZXB0aDsgdGhlIG9sZGVzdCBzdGVwIGlzIGV2aWN0ZWQgb24gb3ZlcmZsb3cuICovCiAgICAgICAgY29uc3QgdmFsIE1BWF9ISVNUT1JZID0gNTAKICAgIH0KfQo=
+package com.android.shaftschematic.ui.viewmodel
+
+/**
+ * File: SessionHistory.kt
+ * Layer: ViewModel (pure — no Android / coroutine dependencies)
+ *
+ * Purpose
+ * A generic, unit-testable undo/redo history for a single kind of snapshot [T].
+ * Records are fed in as full snapshots; the class decides which ones become undo
+ * steps using **time-based coalescing** so a typing burst collapses into one step.
+ *
+ * Observable semantics (pinned by SessionHistoryTest — do not weaken):
+ * - [record] snapshots a new state. Changes arriving within [coalesceWindowMs] of the
+ *   previous record collapse into the same undo step (the intermediate states are
+ *   discarded; undo returns to the pre-burst state). A record whose gap since the last
+ *   record exceeds the window starts a fresh undo step (the previous head is pushed).
+ * - The FIRST record after construction / [clear] / [undo] / [redo] always starts a new
+ *   step (there is no "previous record time" to coalesce against), so a single deliberate
+ *   edit is never lost to coalescing.
+ * - A record equal to the current head is a no-op (no step, no redo clear).
+ * - Any genuine new state clears the redo stack.
+ * - [undo] / [redo] are standard stack operations; [undo] pushes the supplied current
+ *   onto redo and returns the prior state, [redo] mirrors it.
+ * - The undo (and redo) stack is capped at [maxHistory]; the oldest entry is dropped on
+ *   overflow.
+ */
+class SessionHistory<T>(
+    private val coalesceWindowMs: Long = COALESCE_WINDOW_MS,
+    private val maxHistory: Int = MAX_HISTORY,
+) {
+    private val undoStack = ArrayDeque<T>()
+    private val redoStack = ArrayDeque<T>()
+
+    // The latest recorded state (the "committed" head). Null until the first record seeds it.
+    private var current: T? = null
+
+    // Timestamp of the record that produced/updated `current`. Null right after a seed /
+    // undo / redo, which forces the next genuine edit to start a fresh (non-coalesced) step.
+    private var lastRecordMs: Long? = null
+
+    val canUndo: Boolean get() = undoStack.isNotEmpty()
+    val canRedo: Boolean get() = redoStack.isNotEmpty()
+
+    /** The current committed head, or null before the first record. Exposed for inspection. */
+    fun currentOrNull(): T? = current
+
+    /**
+     * Record [state] observed at [atMs] (caller supplies the clock — `System.currentTimeMillis()`
+     * in production, a controlled value in tests). See the class doc for the coalescing rules.
+     */
+    fun record(state: T, atMs: Long) {
+        val head = current
+        if (head == null) {
+            // Seed: first known state establishes the head without creating an undo step.
+            current = state
+            lastRecordMs = null
+            return
+        }
+        if (state == head) return  // identical consecutive state → no-op
+
+        val last = lastRecordMs
+        val startsNewStep = last == null || (atMs - last) > coalesceWindowMs
+        if (startsNewStep) {
+            undoStack.addLast(head)
+            while (undoStack.size > maxHistory) undoStack.removeFirst()
+        }
+        // A genuine new state always invalidates the redo branch.
+        redoStack.clear()
+        current = state
+        lastRecordMs = atMs
+    }
+
+    /** Pop the previous state, pushing [current] onto redo. Returns null when nothing to undo. */
+    fun undo(current: T): T? {
+        val prior = undoStack.removeLastOrNull() ?: return null
+        redoStack.addLast(current)
+        while (redoStack.size > maxHistory) redoStack.removeFirst()
+        this.current = prior
+        lastRecordMs = null
+        return prior
+    }
+
+    /** Re-apply the most recently undone state, pushing [current] onto undo. Null when none. */
+    fun redo(current: T): T? {
+        val next = redoStack.removeLastOrNull() ?: return null
+        undoStack.addLast(current)
+        while (undoStack.size > maxHistory) undoStack.removeFirst()
+        this.current = next
+        lastRecordMs = null
+        return next
+    }
+
+    /**
+     * Drop all history (both stacks). Used at document/session boundaries. With a [seed] the
+     * head is that state, so the next [record] of a different state is an undo step; with none
+     * the next [record] becomes the head and creates no step — which, when the boundary's own
+     * state was already recorded before the clear, swallows the user's first edit.
+     */
+    fun clear(seed: T? = null) {
+        undoStack.clear()
+        redoStack.clear()
+        current = seed
+        lastRecordMs = null
+    }
+
+    companion object {
+        /** Records within this many ms of the previous record collapse into one undo step. */
+        const val COALESCE_WINDOW_MS = 600L
+
+        /** Maximum undo (and redo) depth; the oldest step is evicted on overflow. */
+        const val MAX_HISTORY = 50
+    }
+}

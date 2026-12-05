@@ -1,1 +1,64 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5zY3JlZW4KCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuU3RhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuZ2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5tdXRhYmxlU3RhdGVPZgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnNhdmVhYmxlLlNhdmVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuc2F2ZWFibGUubGlzdFNhdmVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuc2V0VmFsdWUKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnV0aWwuVW5pdFN5c3RlbQppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudXRpbC50b01tT3JOdWxsCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsLnZhbHVlRm9yU2F2ZQoKLyoqCiAqIE9uZSBBZGQtZGlhbG9nIG51bWJlciBmaWVsZCB0aGF0IG9wZW5zIG9uIGEgdmFsdWUgdGhlIGRpYWxvZyBjb21wdXRlZCBpbiBtaWxsaW1ldHJlcyDigJQgYSBTdGFydAogKiBzZWVkZWQgZmx1c2ggYWdhaW5zdCBpdHMgbmVpZ2hib3VyLCB0aGUgZGVmYXVsdCBsZW5ndGgsIGEgY29waWVkIMOYLCBhIGJsZW5kIG9yIHJlbGllZiBwcmVzZXQuCiAqCiAqIFt0ZXh0XSBzaG93cyB0aGF0IHZhbHVlIHJvdW5kZWQgZm9yIGRpc3BsYXksIGFuZCBwYXJzaW5nIHRoZSBkaXNwbGF5IGJhY2sgbW92ZXMgdGhlIHZhbHVlIGJ5CiAqIHRoZSByb3VuZGluZzogYSBTdGFydCBzZWVkZWQgYWdhaW5zdCBhIGxpbmVyIGVuZGluZyBhdCAzNS40MjQyMiIgZGlzcGxheXMgMzUuNDI0IGFuZCBvcGVuZWQgb24gYQogKiBmYWxzZSAiT3ZlcmxhcHMgQUZUIExpbmVyIiwgYW5kIHJvdW5kaW5nIHRoZSBvdGhlciB3YXkgbGVmdCBhIGhhaXJsaW5lIGF1dG8gYm9keSAoZW11bGF0b3IgUUEpLgogKiBVbnRpbCB0aGUgdXNlciBlZGl0cyB0aGUgdGV4dCwgW21tXSBpcyB0aGVyZWZvcmUgdGhlIGV4YWN0IHNlZWQg4oCUIGZvciB0aGUgaW5saW5lIG92ZXJsYXAgY2hlY2ssCiAqIHRoZSBBZGQgZ2F0ZSBhbmQgdGhlIHN1Ym1pdHRlZCB2YWx1ZSBhbGlrZTsgb25jZSBlZGl0ZWQsIHRoZSB0ZXh0IGlzIHBhcnNlZCBhcyB0eXBlZCAodGhlCiAqIFt2YWx1ZUZvclNhdmVdIHBvc3R1cmUgb2YgdGhlIGVkaXQgZGlhbG9ncykuIEEgYmx1ciBvciBEb25lIHRoYXQgaGFuZHMgYmFjayB0aGUgdGV4dCB1bmNoYW5nZWQKICogaXMgbm90IGFuIGVkaXQuIEEgZmllbGQgdGhhdCBvcGVuZWQgZW1wdHkgKFtzZWVkTW1dIG51bGwpIGFsd2F5cyBwYXJzZXMuCiAqLwpAU3RhYmxlCmludGVybmFsIGNsYXNzIFNlZWRlZE1tRmllbGQoc2VlZE1tOiBGbG9hdD8sIHRleHQ6IFN0cmluZywgZWRpdGVkOiBCb29sZWFuID0gZmFsc2UpIHsKICAgIHZhciBzZWVkTW06IEZsb2F0PyBieSBtdXRhYmxlU3RhdGVPZihzZWVkTW0pCiAgICAgICAgcHJpdmF0ZSBzZXQKICAgIHZhciB0ZXh0OiBTdHJpbmcgYnkgbXV0YWJsZVN0YXRlT2YodGV4dCkKICAgICAgICBwcml2YXRlIHNldAogICAgdmFyIGVkaXRlZDogQm9vbGVhbiBieSBtdXRhYmxlU3RhdGVPZihlZGl0ZWQpCiAgICAgICAgcHJpdmF0ZSBzZXQKCiAgICAvKiogVGhlIGZpZWxkJ3MgdGV4dCBjYWxsYmFjazogYSBkaWZmZXJlbnQgdGV4dCBpcyBhbiBlZGl0OyB0aGUgc2FtZSB0ZXh0IGNoYW5nZXMgbm90aGluZy4gKi8KICAgIGZ1biBvblRleHQobmV3VGV4dDogU3RyaW5nKSB7CiAgICAgICAgaWYgKG5ld1RleHQgPT0gdGV4dCkgcmV0dXJuCiAgICAgICAgdGV4dCA9IG5ld1RleHQKICAgICAgICBlZGl0ZWQgPSB0cnVlCiAgICB9CgogICAgLyoqIFNlZWQgdGhlIGZpZWxkIHdpdGggW21tXSBzaG93biBhcyBbZGlzcGxheV0g4oCUIGEgcHJlc2V0IGZpbGxlZCBpbiB3aGVuIGEgc2VjdGlvbiBvcGVucy4gKi8KICAgIGZ1biByZXNlZWQobW06IEZsb2F0LCBkaXNwbGF5OiBTdHJpbmcpIHsKICAgICAgICBzZWVkTW0gPSBtbQogICAgICAgIHRleHQgPSBkaXNwbGF5CiAgICAgICAgZWRpdGVkID0gZmFsc2UKICAgIH0KCiAgICAvKiogVGhlIGZpZWxkJ3MgdmFsdWUgaW4gbW06IHRoZSBleGFjdCBzZWVkIHdoaWxlIHVuZWRpdGVkLCBlbHNlIFt0ZXh0XSBwYXJzZWQgaW4gW3VuaXRdLiAqLwogICAgZnVuIG1tKHVuaXQ6IFVuaXRTeXN0ZW0pOiBGbG9hdD8gPSB2YWx1ZUZvclNhdmUodGV4dCwgZWRpdGVkLCBzZWVkTW0pIHsgdG9NbU9yTnVsbChpdCwgdW5pdCkgfQoKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIC8qKiBBbiBlbXB0eSBmaWVsZCDigJQgbm90aGluZyBzZWVkZWQsIHNvIHRoZSB0ZXh0IGFsd2F5cyBwYXJzZXMuICovCiAgICAgICAgZnVuIGVtcHR5KCk6IFNlZWRlZE1tRmllbGQgPSBTZWVkZWRNbUZpZWxkKG51bGwsICIiKQoKICAgICAgICAvKiogU3Vydml2ZXMgYSBjb25maWd1cmF0aW9uIGNoYW5nZSAodGhlIEFkZCBUaHJlYWQgZGlhbG9nIGtlZXBzIGl0cyBmaWVsZHMgc2F2ZWFibGUpLiAqLwogICAgICAgIHZhbCBTYXZlcjogU2F2ZXI8U2VlZGVkTW1GaWVsZCwgQW55PiA9IGxpc3RTYXZlcigKICAgICAgICAgICAgc2F2ZSA9IHsgbGlzdE9mKGl0LnNlZWRNbSA/OiBGbG9hdC5OYU4sIGl0LnRleHQsIGl0LmVkaXRlZCkgfSwKICAgICAgICAgICAgcmVzdG9yZSA9IHsKICAgICAgICAgICAgICAgIHZhbCBzZWVkID0gaXRbMF0gYXMgRmxvYXQKICAgICAgICAgICAgICAgIFNlZWRlZE1tRmllbGQoc2VlZC50YWtlVW5sZXNzIHsgcyAtPiBzLmlzTmFOKCkgfSwgaXRbMV0gYXMgU3RyaW5nLCBpdFsyXSBhcyBCb29sZWFuKQogICAgICAgICAgICB9LAogICAgICAgICkKICAgIH0KfQo=
+package com.android.shaftschematic.ui.screen
+
+import androidx.compose.runtime.Stable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.saveable.Saver
+import androidx.compose.runtime.saveable.listSaver
+import androidx.compose.runtime.setValue
+import com.android.shaftschematic.util.UnitSystem
+import com.android.shaftschematic.util.toMmOrNull
+import com.android.shaftschematic.util.valueForSave
+
+/**
+ * One Add-dialog number field that opens on a value the dialog computed in millimetres — a Start
+ * seeded flush against its neighbour, the default length, a copied Ø, a blend or relief preset.
+ *
+ * [text] shows that value rounded for display, and parsing the display back moves the value by
+ * the rounding: a Start seeded against a liner ending at 35.42422" displays 35.424 and opened on a
+ * false "Overlaps AFT Liner", and rounding the other way left a hairline auto body (emulator QA).
+ * Until the user edits the text, [mm] is therefore the exact seed — for the inline overlap check,
+ * the Add gate and the submitted value alike; once edited, the text is parsed as typed (the
+ * [valueForSave] posture of the edit dialogs). A blur or Done that hands back the text unchanged
+ * is not an edit. A field that opened empty ([seedMm] null) always parses.
+ */
+@Stable
+internal class SeededMmField(seedMm: Float?, text: String, edited: Boolean = false) {
+    var seedMm: Float? by mutableStateOf(seedMm)
+        private set
+    var text: String by mutableStateOf(text)
+        private set
+    var edited: Boolean by mutableStateOf(edited)
+        private set
+
+    /** The field's text callback: a different text is an edit; the same text changes nothing. */
+    fun onText(newText: String) {
+        if (newText == text) return
+        text = newText
+        edited = true
+    }
+
+    /** Seed the field with [mm] shown as [display] — a preset filled in when a section opens. */
+    fun reseed(mm: Float, display: String) {
+        seedMm = mm
+        text = display
+        edited = false
+    }
+
+    /** The field's value in mm: the exact seed while unedited, else [text] parsed in [unit]. */
+    fun mm(unit: UnitSystem): Float? = valueForSave(text, edited, seedMm) { toMmOrNull(it, unit) }
+
+    companion object {
+        /** An empty field — nothing seeded, so the text always parses. */
+        fun empty(): SeededMmField = SeededMmField(null, "")
+
+        /** Survives a configuration change (the Add Thread dialog keeps its fields saveable). */
+        val Saver: Saver<SeededMmField, Any> = listSaver(
+            save = { listOf(it.seedMm ?: Float.NaN, it.text, it.edited) },
+            restore = {
+                val seed = it[0] as Float
+                SeededMmField(seed.takeUnless { s -> s.isNaN() }, it[1] as String, it[2] as Boolean)
+            },
+        )
+    }
+}

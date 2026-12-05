@@ -1,1 +1,126 @@
-Ly8gZmlsZTogc2hhcmVkL3NyYy9jb21tb25NYWluL2tvdGxpbi9jb20vYW5kcm9pZC9zaGFmdHNjaGVtYXRpYy9nZW9tL1J1bm91dFJlYWRpbmdNYXRoLmt0CnBhY2thZ2UgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2VvbQoKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnV0aWwubWF0aFRvRGVncmVlcwppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudXRpbC5tYXRoVG9SYWRpYW5zCmltcG9ydCBrb3RsaW4ubWF0aC5hdGFuMgppbXBvcnQga290bGluLm1hdGguY29zCmltcG9ydCBrb3RsaW4ubWF0aC5oeXBvdAppbXBvcnQga290bGluLm1hdGgucm91bmRUb0ludAppbXBvcnQga290bGluLm1hdGguc2luCgovKioKICogUnVub3V0IEJ1YmJsZSBFZGl0b3Ig4oCUIHB1cmUgbWF0aCBoZWxwZXJzIGZvciB0aGUgaW50ZXJhY3RpdmUgaGlnaC1zcG90IG1hcmtlciArIGJ1YmJsZQogKiBoaXQtdGVzdGluZy4KICoKICogS2VwdCBhcyBzbWFsbCwgZGVwZW5kZW5jeS1mcmVlIHRvcC1sZXZlbCBmdW5jdGlvbnMgKG5vIENvbXBvc2UvQW5kcm9pZCBpbXBvcnRzKSBpbiB0aGUgYGdlb21gCiAqIHBhY2thZ2UgYWxvbmdzaWRlIHRoZSBwbGFjZW1lbnQgZW5naW5lLCBzbyBib3RoIHRoZSBvbi1zY3JlZW4gZWRpdG9yL3ByZXZpZXcgKGB1aS5zY3JlZW5gKSBhbmQKICogdGhlIFBERiBjb21wb3NlciAoYHBkZmApIGNhbiBzaGFyZSBvbmUgc291cmNlIG9mIHRydXRoIGZvciB0aGUgY2xvY2svbWFya2VyIGdlb21ldHJ5IOKAlCBhbmQgc28KICogdGhlIHNuYXBwaW5nLCBhbmdsZSBtYXBwaW5nLCBhbmQgaGl0LXRlc3RpbmcgcnVsZXMgYXJlIGRpcmVjdGx5IHVuaXQtdGVzdGFibGUgaW4gYSBwbGFpbiBKVk0KICogdGVzdC4KICoKICogIyMgQ2xvY2sgY29udmVudGlvbgogKiBUaGUgaGlnaC1zcG90IG1hcmtlciBzaXRzIG9uIHRoZSBidWJibGUgcmltIGF0IGEgImNsb2NrIHBvc2l0aW9uIiBleHByZXNzZWQgaW4gKipoYWxmLWhvdXIKICogdGlja3MqKiAoMzAtbWludXRlIGluY3JlbWVudHMgb24gYSAxMi1ob3VyIGZhY2Ug4oCUIHRoZSBzaG9wIGhhbmQgY29udmVudGlvbikuIFRoZXJlIGFyZSAyNCB0aWNrcwogKiBgWzAsIDIzXWA6IHRpY2sgMCA9IDEyIG8nY2xvY2sgKHN0cmFpZ2h0IHVwKSwgaW5jcmVhc2luZyAqKmNsb2Nrd2lzZSoqLCBzbyBlYWNoIHRpY2sgaXMgMTXCsAogKiAoYG4gw5cgMTXCsGApLiBTY3JlZW4vUERGIHNwYWNlIGlzIHktZG93biwgc28gYSB0aWNrJ3MgcmltIHBvaW50IGlzCiAqIGAoY3ggKyBywrdzaW7OuCwgY3kg4oiSIHLCt2Nvc864KWAgd2l0aCBgzrggPSBuIMOXIDE1wrBgLgogKgogKiBTZWUgYGRvY3MvYXJjaGl2ZS9SdW5vdXRCdWJibGVFZGl0b3JfUExBTi5tZGAgYW5kIGBtb2RlbC9SdW5vdXRSZWFkaW5nLmt0YC4KICovCgovKiogTnVtYmVyIG9mIGNsb2NrIHRpY2tzIGFyb3VuZCB0aGUgZmFjZSAoMzAtbWludXRlIGluY3JlbWVudHMgb24gYSAxMi1ob3VyIGNsb2NrKS4gKi8KY29uc3QgdmFsIFJVTk9VVF9DTE9DS19USUNLUyA9IDI0CgovKiogRGVncmVlcyBwZXIgY2xvY2sgdGljayAoMzYwIC8gMjQpLiAqLwpjb25zdCB2YWwgUlVOT1VUX0RFR1JFRVNfUEVSX1RJQ0sgPSAzNjBmIC8gUlVOT1VUX0NMT0NLX1RJQ0tTCgovKioKICogQW5nbGUgaW4gZGVncmVlcyBgWzAsIDM2MClgIG9mIHRoZSB2ZWN0b3IgZnJvbSBhIGJ1YmJsZSBjZW50cmUgKGN4LCBjeSkgdG8gYSBwb2ludCAocHgsIHB5KSwKICogbWVhc3VyZWQgd2l0aCAwwrAgPSBzdHJhaWdodCB1cCAoMTIgbydjbG9jaykgYW5kIGluY3JlYXNpbmcgKipjbG9ja3dpc2UqKi4gU2NyZWVuIHNwYWNlIGlzCiAqIHktZG93bi4gUmV0dXJucyAwZiB3aGVuIHRoZSBwb2ludCBjb2luY2lkZXMgd2l0aCB0aGUgY2VudHJlLgogKi8KZnVuIGJ1YmJsZUFuZ2xlRGVnKGN4OiBGbG9hdCwgY3k6IEZsb2F0LCBweDogRmxvYXQsIHB5OiBGbG9hdCk6IEZsb2F0IHsKICAgIHZhbCBkeCA9IHB4IC0gY3gKICAgIHZhbCBkeSA9IHB5IC0gY3kKICAgIGlmIChkeCA9PSAwZiAmJiBkeSA9PSAwZikgcmV0dXJuIDBmCiAgICAvLyBhdGFuMihkeCwgLWR5KTogMCBhdCB1cCAoMCwtciksICs5MCBhdCByaWdodCAociwwKSDihpIgY2xvY2t3aXNlIGZyb20gdG9wLgogICAgdmFsIGRlZyA9IG1hdGhUb0RlZ3JlZXMoYXRhbjIoZHgudG9Eb3VibGUoKSwgKC1keSkudG9Eb3VibGUoKSkpLnRvRmxvYXQoKQogICAgcmV0dXJuICgoZGVnICUgMzYwZikgKyAzNjBmKSAlIDM2MGYKfQoKLyoqCiAqIFNuYXAgYSBmcmVlIGFuZ2xlIGluIGRlZ3JlZXMgKDDCsCA9IHVwLCBjbG9ja3dpc2UpIHRvIHRoZSBuZWFyZXN0IGNsb2NrIHRpY2sgYFswLCAyM11gLgogKiBXcmFwcyBjb3JyZWN0bHkgbmVhciAzNjDCsC8wwrAgKGUuZy4gMzU4wrAg4oaSIHRpY2sgMCkuCiAqLwpmdW4gc25hcFRvQ2xvY2tUaWNrKGFuZ2xlRGVnOiBGbG9hdCk6IEludCB7CiAgICB2YWwgbm9ybSA9ICgoYW5nbGVEZWcgJSAzNjBmKSArIDM2MGYpICUgMzYwZgogICAgcmV0dXJuIChub3JtIC8gUlVOT1VUX0RFR1JFRVNfUEVSX1RJQ0spLnJvdW5kVG9JbnQoKSAlIFJVTk9VVF9DTE9DS19USUNLUwp9CgovKiogVGhlIGFuZ2xlIGluIGRlZ3JlZXMgKDDCsCA9IHVwLCBjbG9ja3dpc2UpIGF0IHRoZSBjZW50cmUgb2YgY2xvY2sgdGljayBbdGlja10uICovCmZ1biBjbG9ja1RpY2tBbmdsZURlZyh0aWNrOiBJbnQpOiBGbG9hdCA9CiAgICAoKCh0aWNrICUgUlVOT1VUX0NMT0NLX1RJQ0tTKSArIFJVTk9VVF9DTE9DS19USUNLUykgJSBSVU5PVVRfQ0xPQ0tfVElDS1MpICogUlVOT1VUX0RFR1JFRVNfUEVSX1RJQ0sKCi8qKgogKiBPZmZzZXQgYChkeCwgZHkpYCBmcm9tIGEgYnViYmxlIGNlbnRyZSB0byB0aGUgcmltIHBvaW50IGF0IGNsb2NrIHRpY2sgW3RpY2tdLCBmb3IgYSBidWJibGUgb2YKICogcmFkaXVzIFtyYWRpdXNdLiBTY3JlZW4gc3BhY2UgaXMgeS1kb3duOiB0aWNrIDAg4oaSIGAoMCwgLXJhZGl1cylgICh1cCkuIEFkZCB0byB0aGUgY2VudHJlIHRvIGdldAogKiB0aGUgcmltIHBvaW50LgogKi8KZnVuIGNsb2NrVGlja1JpbU9mZnNldCh0aWNrOiBJbnQsIHJhZGl1czogRmxvYXQpOiBQYWlyPEZsb2F0LCBGbG9hdD4gewogICAgdmFsIHRoZXRhID0gbWF0aFRvUmFkaWFucyhjbG9ja1RpY2tBbmdsZURlZyh0aWNrKS50b0RvdWJsZSgpKQogICAgdmFsIGR4ID0gKHJhZGl1cyAqIHNpbih0aGV0YSkpLnRvRmxvYXQoKQogICAgdmFsIGR5ID0gKC1yYWRpdXMgKiBjb3ModGhldGEpKS50b0Zsb2F0KCkKICAgIHJldHVybiBkeCB0byBkeQp9CgovKioKICogSHVtYW4tcmVhZGFibGUgY2xvY2sgbGFiZWwgZm9yIGEgdGljaywgZS5nLiB0aWNrIDAg4oaSICIxMjowMCIsIDEg4oaSICIxMjozMCIsIDIg4oaSICIxOjAwIiwKICogMTUg4oaSICI3OjMwIi4gVXNlZCBvbiB0aGUgZGlhbG9nIGFuZCAob3B0aW9uYWxseSkgYXMgYSBwcmludCBsYWJlbC4KICovCmZ1biBjbG9ja1RpY2tMYWJlbCh0aWNrOiBJbnQpOiBTdHJpbmcgewogICAgdmFsIHQgPSAoKCh0aWNrICUgUlVOT1VUX0NMT0NLX1RJQ0tTKSArIFJVTk9VVF9DTE9DS19USUNLUykgJSBSVU5PVVRfQ0xPQ0tfVElDS1MpCiAgICB2YWwgaG91cjI0ID0gdCAvIDIKICAgIHZhbCBob3VyID0gaWYgKGhvdXIyNCAlIDEyID09IDApIDEyIGVsc2UgaG91cjI0ICUgMTIKICAgIHZhbCBtaW51dGVzID0gaWYgKHQgJSAyID09IDApICIwMCIgZWxzZSAiMzAiCiAgICByZXR1cm4gIiRob3VyOiRtaW51dGVzIgp9CgovKioKICogVHJ1ZSB3aGVuIGEgcG9pbnQgKHB4LCBweSkgbGllcyB3aXRoaW4gdGhlIGFubnVsYXIgKipyaW5nIGJhbmQqKiBvZiBhIGJ1YmJsZSDigJQgaS5lLiB3aXRoaW4KICogW2JhbmRIYWxmV2lkdGhdIG9mIHRoZSBjaXJjbGUgb2YgcmFkaXVzIFtyYWRpdXNdIGNlbnRyZWQgYXQgKGN4LCBjeSkuIFRvdWNoZXMgaW5zaWRlIHRoZSBiYW5kCiAqIGNvdW50OyBhIHRvdWNoIGluIHRoZSBob2xsb3cgY2VudHJlICh3aGVyZSB0aGUgdmFsdWUgaW5wdXQgbGl2ZXMpIG9yIHdlbGwgb3V0c2lkZSB0aGUgcmltIGRvZXMKICogbm90LiBUaGlzIGlzIHRoZSAib25seSBhY3RzIGlmIHlvdSBjbGljayBvbiB0aGUgcmluZyIgcnVsZS4KICovCmZ1biBpc09uUmluZ0JhbmQoCiAgICBjeDogRmxvYXQsCiAgICBjeTogRmxvYXQsCiAgICByYWRpdXM6IEZsb2F0LAogICAgYmFuZEhhbGZXaWR0aDogRmxvYXQsCiAgICBweDogRmxvYXQsCiAgICBweTogRmxvYXQsCik6IEJvb2xlYW4gewogICAgdmFsIGRpc3QgPSBoeXBvdChweCAtIGN4LCBweSAtIGN5KQogICAgcmV0dXJuIGRpc3QgaW4gKHJhZGl1cyAtIGJhbmRIYWxmV2lkdGgpLi4ocmFkaXVzICsgYmFuZEhhbGZXaWR0aCkKfQoKLyoqCiAqIFBpY2sgdGhlIGJ1YmJsZSB3aG9zZSBjaXJjbGUgYSB0YXAgYXQgKHB4LCBweSkgZmFsbHMgaW5zaWRlICh3aXRoaW4gW3JhZGl1c10gKyBbdG9sZXJhbmNlXSBvZgogKiB0aGUgY2VudHJlKS4gV2hlbiBhIHRhcCBpcyBpbnNpZGUgbW9yZSB0aGFuIG9uZSAob3ZlcmxhcHBpbmcgYWZmb3JkYW5jZSB6b25lcyksIHRoZSBuZWFyZXN0CiAqIGNlbnRyZSB3aW5zLiBSZXR1cm5zIG51bGwgd2hlbiB0aGUgdGFwIGhpdHMgbm8gYnViYmxlLiBDb29yZGluYXRlcyBhcmUgaW4gdGhlIHNhbWUgb3V0cHV0IHNwYWNlCiAqIGFzIFtQbGFjZWRSdW5vdXRCdWJibGUuYnViYmxlWF0vW1BsYWNlZFJ1bm91dEJ1YmJsZS5idWJibGVDZW50ZXJZXS4KICovCmZ1biBwaWNrQnViYmxlQXQoCiAgICBidWJibGVzOiBMaXN0PFBsYWNlZFJ1bm91dEJ1YmJsZT4sCiAgICByYWRpdXM6IEZsb2F0LAogICAgcHg6IEZsb2F0LAogICAgcHk6IEZsb2F0LAogICAgdG9sZXJhbmNlOiBGbG9hdCA9IDBmLAopOiBQbGFjZWRSdW5vdXRCdWJibGU/IHsKICAgIHZhbCByZWFjaCA9IHJhZGl1cyArIHRvbGVyYW5jZQogICAgcmV0dXJuIGJ1YmJsZXMKICAgICAgICAubWFwIHsgaXQgdG8gaHlwb3QocHggLSBpdC5idWJibGVYLCBweSAtIGl0LmJ1YmJsZUNlbnRlclkpIH0KICAgICAgICAuZmlsdGVyIHsgaXQuc2Vjb25kIDw9IHJlYWNoIH0KICAgICAgICAubWluQnlPck51bGwgeyBpdC5zZWNvbmQgfQogICAgICAgID8uZmlyc3QKfQo=
+// file: shared/src/commonMain/kotlin/com/android/shaftschematic/geom/RunoutReadingMath.kt
+package com.android.shaftschematic.geom
+
+import com.android.shaftschematic.util.mathToDegrees
+import com.android.shaftschematic.util.mathToRadians
+import kotlin.math.atan2
+import kotlin.math.cos
+import kotlin.math.hypot
+import kotlin.math.roundToInt
+import kotlin.math.sin
+
+/**
+ * Runout Bubble Editor — pure math helpers for the interactive high-spot marker + bubble
+ * hit-testing.
+ *
+ * Kept as small, dependency-free top-level functions (no Compose/Android imports) in the `geom`
+ * package alongside the placement engine, so both the on-screen editor/preview (`ui.screen`) and
+ * the PDF composer (`pdf`) can share one source of truth for the clock/marker geometry — and so
+ * the snapping, angle mapping, and hit-testing rules are directly unit-testable in a plain JVM
+ * test.
+ *
+ * ## Clock convention
+ * The high-spot marker sits on the bubble rim at a "clock position" expressed in **half-hour
+ * ticks** (30-minute increments on a 12-hour face — the shop hand convention). There are 24 ticks
+ * `[0, 23]`: tick 0 = 12 o'clock (straight up), increasing **clockwise**, so each tick is 15°
+ * (`n × 15°`). Screen/PDF space is y-down, so a tick's rim point is
+ * `(cx + r·sinθ, cy − r·cosθ)` with `θ = n × 15°`.
+ *
+ * See `docs/archive/RunoutBubbleEditor_PLAN.md` and `model/RunoutReading.kt`.
+ */
+
+/** Number of clock ticks around the face (30-minute increments on a 12-hour clock). */
+const val RUNOUT_CLOCK_TICKS = 24
+
+/** Degrees per clock tick (360 / 24). */
+const val RUNOUT_DEGREES_PER_TICK = 360f / RUNOUT_CLOCK_TICKS
+
+/**
+ * Angle in degrees `[0, 360)` of the vector from a bubble centre (cx, cy) to a point (px, py),
+ * measured with 0° = straight up (12 o'clock) and increasing **clockwise**. Screen space is
+ * y-down. Returns 0f when the point coincides with the centre.
+ */
+fun bubbleAngleDeg(cx: Float, cy: Float, px: Float, py: Float): Float {
+    val dx = px - cx
+    val dy = py - cy
+    if (dx == 0f && dy == 0f) return 0f
+    // atan2(dx, -dy): 0 at up (0,-r), +90 at right (r,0) → clockwise from top.
+    val deg = mathToDegrees(atan2(dx.toDouble(), (-dy).toDouble())).toFloat()
+    return ((deg % 360f) + 360f) % 360f
+}
+
+/**
+ * Snap a free angle in degrees (0° = up, clockwise) to the nearest clock tick `[0, 23]`.
+ * Wraps correctly near 360°/0° (e.g. 358° → tick 0).
+ */
+fun snapToClockTick(angleDeg: Float): Int {
+    val norm = ((angleDeg % 360f) + 360f) % 360f
+    return (norm / RUNOUT_DEGREES_PER_TICK).roundToInt() % RUNOUT_CLOCK_TICKS
+}
+
+/** The angle in degrees (0° = up, clockwise) at the centre of clock tick [tick]. */
+fun clockTickAngleDeg(tick: Int): Float =
+    (((tick % RUNOUT_CLOCK_TICKS) + RUNOUT_CLOCK_TICKS) % RUNOUT_CLOCK_TICKS) * RUNOUT_DEGREES_PER_TICK
+
+/**
+ * Offset `(dx, dy)` from a bubble centre to the rim point at clock tick [tick], for a bubble of
+ * radius [radius]. Screen space is y-down: tick 0 → `(0, -radius)` (up). Add to the centre to get
+ * the rim point.
+ */
+fun clockTickRimOffset(tick: Int, radius: Float): Pair<Float, Float> {
+    val theta = mathToRadians(clockTickAngleDeg(tick).toDouble())
+    val dx = (radius * sin(theta)).toFloat()
+    val dy = (-radius * cos(theta)).toFloat()
+    return dx to dy
+}
+
+/**
+ * Human-readable clock label for a tick, e.g. tick 0 → "12:00", 1 → "12:30", 2 → "1:00",
+ * 15 → "7:30". Used on the dialog and (optionally) as a print label.
+ */
+fun clockTickLabel(tick: Int): String {
+    val t = (((tick % RUNOUT_CLOCK_TICKS) + RUNOUT_CLOCK_TICKS) % RUNOUT_CLOCK_TICKS)
+    val hour24 = t / 2
+    val hour = if (hour24 % 12 == 0) 12 else hour24 % 12
+    val minutes = if (t % 2 == 0) "00" else "30"
+    return "$hour:$minutes"
+}
+
+/**
+ * True when a point (px, py) lies within the annular **ring band** of a bubble — i.e. within
+ * [bandHalfWidth] of the circle of radius [radius] centred at (cx, cy). Touches inside the band
+ * count; a touch in the hollow centre (where the value input lives) or well outside the rim does
+ * not. This is the "only acts if you click on the ring" rule.
+ */
+fun isOnRingBand(
+    cx: Float,
+    cy: Float,
+    radius: Float,
+    bandHalfWidth: Float,
+    px: Float,
+    py: Float,
+): Boolean {
+    val dist = hypot(px - cx, py - cy)
+    return dist in (radius - bandHalfWidth)..(radius + bandHalfWidth)
+}
+
+/**
+ * Pick the bubble whose circle a tap at (px, py) falls inside (within [radius] + [tolerance] of
+ * the centre). When a tap is inside more than one (overlapping affordance zones), the nearest
+ * centre wins. Returns null when the tap hits no bubble. Coordinates are in the same output space
+ * as [PlacedRunoutBubble.bubbleX]/[PlacedRunoutBubble.bubbleCenterY].
+ */
+fun pickBubbleAt(
+    bubbles: List<PlacedRunoutBubble>,
+    radius: Float,
+    px: Float,
+    py: Float,
+    tolerance: Float = 0f,
+): PlacedRunoutBubble? {
+    val reach = radius + tolerance
+    return bubbles
+        .map { it to hypot(px - it.bubbleX, py - it.bubbleCenterY) }
+        .filter { it.second <= reach }
+        .minByOrNull { it.second }
+        ?.first
+}

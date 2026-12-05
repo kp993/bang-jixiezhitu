@@ -1,1 +1,92 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbAoKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5LU2VyaWFsaXplcgppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLlNlcmlhbGl6YWJsZQppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmRlc2NyaXB0b3JzLlByaW1pdGl2ZUtpbmQKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5kZXNjcmlwdG9ycy5QcmltaXRpdmVTZXJpYWxEZXNjcmlwdG9yCmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uZGVzY3JpcHRvcnMuU2VyaWFsRGVzY3JpcHRvcgppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmVuY29kaW5nLkRlY29kZXIKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5lbmNvZGluZy5FbmNvZGVyCgovKioKICogVGhlIHRhcHBlZCBob2xlcyBpbiBPTkUgZW5kIGZhY2Ugb2YgdGhlIHNoYWZ0IOKAlCB0aGUgZHJhdy1wbGF0ZSBib2x0IHBhdHRlcm4gKG9uLWRldmljZSByZXF1ZXN0OiB0aGUgZm9yZW1hbiBoYW5kLXdyb3RlICI0IGhvbGVzIDEgMS80IE5DIG9uIDQgMS8yIEIuQy4iIGJlc2lkZQogKiB0aGUgRldEIGVuZCBvZiBhIHByaW50ZWQgc2NoZW1hdGljLCBhbmQgdGhlIGFwcCBoYWQgbm93aGVyZSB0byBwdXQgaXQpLgogKgogKiBBICoqcmVmZXJlbmNlIGZlYXR1cmUqKiwgdGhlIGNvdXBsZXItYm9sdC1zbG90IHBvc3R1cmU6IGl0IG5ldmVyIGFmZmVjdHMgT0FMLCBjb3ZlcmFnZSwgYm9keQogKiByZXNvbHV0aW9uIG9yIGNvbGxpc2lvbiwgYW5kIG5vdGhpbmcgZHJhd3MgaXQgb24gdGhlIHNoYWZ0IOKAlCBpdCBwcmludHMgb25seSBhcyB0ZXh0IGxpbmVzIGluIHRoYXQKICogZW5kJ3MgZm9vdGVyIGNvbHVtbiAoW2NvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnBkZi5lbmRIb2xlRm9vdGVyTGluZXNdKS4gSXQgYmVsb25ncyB0byB0aGUKICogc2hhZnQgRU5ELCBub3QgdG8gd2hhdGV2ZXIgY29tcG9uZW50IHNpdHMgdGhlcmUsIHNvIGl0IGlzIGVudGVyZWQgb24gdGhlIHN0YXJ0IGNhcmQgYW5kIHN1cnZpdmVzCiAqIGFueSBlZGl0IG9mIHRoZSBlbmQgdGFwZXIgb3IgYm9keS4KICoKICogUHVsbGVyIGhvbGVzIGFyZSBOT1QgaGVyZTogdGhleSBhcmUgaW4gdGhlIHByb3BlbGxlciwgbm90IHRoZSBzaGFmdCAob24tZGV2aWNlIHJ1bGluZykuCiAqCiAqIEV2ZXJ5IGZpZWxkIGlzIHR5cGVkIGFuZCBzdG9yZWQgdmVyYmF0aW0gKGdvbGRlbiBydWxlKS4gVGhlIHRocmVhZCBzaXplIGlzIGZyZWUgdGV4dCBwcmludGVkCiAqIGV4YWN0bHkgYXMgdHlwZWQgKGAxIDEvNCIgTkNgLCBgMSAxLzQtNyBVTkNgLCBgTTMwYCkg4oCUIGEgdGhyZWFkIGNhbGxvdXQgY29udmVydGVkIHRvIGFub3RoZXIKICogdW5pdCBzdG9wcyBtZWFuaW5nIGFueXRoaW5nLCB0aGUgbWV0cmljLWRlc2lnbmF0aW9uIHJ1bGUuIFRoZSBib2x0IGNpcmNsZSBpcyBjYW5vbmljYWwgbW0gYW5kCiAqIHByaW50cyBpbiB0aGUgZG9jdW1lbnQgdW5pdCAoZHVhbCB3aGVuIHRoZSBkb2N1bWVudCBpcyBkdWFsKS4gVGhlcmUgaXMgbm8gZGVwdGg6IHRoZSBzaG9wCiAqIHJlY29yZHMgYSBob2xlJ3Mgc2l6ZSwgY291bnQgYW5kIGJvbHQgY2lyY2xlLCBuZXZlciBob3cgZGVlcCBpdCBpcyB0YXBwZWQgKG9uLWRldmljZSBydWxpbmcpLgogKiBaZXJvIC8gYmxhbmsgbWVhbnMgIm5vdCBnaXZlbiIgYW5kIHByaW50cyBub3RoaW5nOyBhIHJlY29yZCB3aXRoIG5vdGhpbmcgc2V0IHByaW50cyBubyBsaW5lLgogKi8KQFNlcmlhbGl6YWJsZQpkYXRhIGNsYXNzIFNoYWZ0RW5kSG9sZXMoCiAgICAvKiogTnVtYmVyIG9mIGRyYXctcGxhdGUgaG9sZXM7IDAgPSBub3QgZ2l2ZW4uICovCiAgICB2YWwgZHJhd1BsYXRlQ291bnQ6IEludCA9IDAsCiAgICAvKiogRHJhdy1wbGF0ZSBob2xlIHRocmVhZCBzaXplLCB2ZXJiYXRpbS4gKi8KICAgIHZhbCBkcmF3UGxhdGVTaXplOiBTdHJpbmcgPSAiIiwKICAgIC8qKiBEcmF3LXBsYXRlIGJvbHQgY2lyY2xlIMOYIChtbSk7IDAgPSBub3QgZ2l2ZW4uICovCiAgICB2YWwgZHJhd1BsYXRlQm9sdENpcmNsZU1tOiBGbG9hdCA9IDBmLAogICAgLyoqCiAgICAgKiBUaGUgZHJhdy1wbGF0ZSBob2xlcycgdGhyZWFkIHNlcmllcywgY2hvc2VuIG9uIHRoZSB0b2dnbGUgYXQgdGhlIGVuZCBvZiB0aGUgdGhyZWFkLXNpemUgZmllbGQKICAgICAqIChvbi1kZXZpY2UgcmVxdWVzdDogdGhlIHNpemUgaXMgdHlwZWQgYmFyZSwgYDEgMS80YCwgYW5kIHRoZSBzaGVldCByZWFkcyBgMSAxLzQiIE5DYCkuCiAgICAgKiBEZWZhdWx0IFtUaHJlYWRTZXJpZXMuTkNdLiBTZWUgW2NvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnBkZi5kcmF3UGxhdGVUaHJlYWRUZXh0XS4KICAgICAqLwogICAgdmFsIGRyYXdQbGF0ZVNlcmllczogVGhyZWFkU2VyaWVzID0gVGhyZWFkU2VyaWVzLk5DLAopIHsKICAgIC8qKiBUcnVlIHdoZW4gYW55IGRyYXctcGxhdGUgdmFsdWUgaXMgZ2l2ZW4g4oCUIHRoZSBsaW5lIHByaW50cywgYW5kIHRoZSBzdGFydCBjYXJkIHNlY3Rpb24gb3BlbnMuICovCiAgICB2YWwgaGFzRHJhd1BsYXRlOiBCb29sZWFuCiAgICAgICAgZ2V0KCkgPSBkcmF3UGxhdGVDb3VudCA+IDAgfHwgZHJhd1BsYXRlU2l6ZS5pc05vdEJsYW5rKCkgfHwgZHJhd1BsYXRlQm9sdENpcmNsZU1tID4gMGYKCiAgICAvKiogVGhlIGRyYXctcGxhdGUgdmFsdWVzIGNsZWFyZWQuICovCiAgICBmdW4gd2l0aG91dERyYXdQbGF0ZSgpOiBTaGFmdEVuZEhvbGVzID0KICAgICAgICBjb3B5KGRyYXdQbGF0ZUNvdW50ID0gMCwgZHJhd1BsYXRlU2l6ZSA9ICIiLCBkcmF3UGxhdGVCb2x0Q2lyY2xlTW0gPSAwZikKfQoKLyoqCiAqIFVuaWZpZWQgaW5jaCB0aHJlYWQgc2VyaWVzIG9mIGEgdGFwcGVkIGhvbGU6IGNvYXJzZSAoTkMpIG9yIGZpbmUgKE5GKS4gU2VyaWFsaXplZCBieSBOQU1FIHRocm91Z2gKICogW1RocmVhZFNlcmllc1NlcmlhbGl6ZXJdLCB3aGljaCBkZWNvZGVzIGFuIHVua25vd24gbmFtZSB0byBbTkNdLgogKi8KQFNlcmlhbGl6YWJsZSh3aXRoID0gVGhyZWFkU2VyaWVzU2VyaWFsaXplcjo6Y2xhc3MpCmVudW0gY2xhc3MgVGhyZWFkU2VyaWVzIHsKICAgIE5DLCBORjsKCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICAvKiogVG9sZXJhbnQgZGVjb2RlIGZvciBhIHBlcnNpc3RlZCBuYW1lOyBhbiB1bmtub3duIG9yIGJsYW5rIHZhbHVlIGlzIFtOQ10uICovCiAgICAgICAgZnVuIGZyb21OYW1lKHJhdzogU3RyaW5nPyk6IFRocmVhZFNlcmllcyA9CiAgICAgICAgICAgIGlmIChyYXcuaXNOdWxsT3JCbGFuaygpKSBOQyBlbHNlIHJ1bkNhdGNoaW5nIHsgdmFsdWVPZihyYXcpIH0uZ2V0T3JEZWZhdWx0KE5DKQogICAgfQp9CgovKiogTmFtZS1zdHJpbmcgc2VyaWFsaXplciBmb3IgW1RocmVhZFNlcmllc10gd2l0aCBbVGhyZWFkU2VyaWVzLmZyb21OYW1lXSdzIGZhbGxiYWNrLiAqLwpvYmplY3QgVGhyZWFkU2VyaWVzU2VyaWFsaXplciA6IEtTZXJpYWxpemVyPFRocmVhZFNlcmllcz4gewogICAgb3ZlcnJpZGUgdmFsIGRlc2NyaXB0b3I6IFNlcmlhbERlc2NyaXB0b3IgPQogICAgICAgIFByaW1pdGl2ZVNlcmlhbERlc2NyaXB0b3IoImNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLlRocmVhZFNlcmllcyIsIFByaW1pdGl2ZUtpbmQuU1RSSU5HKQoKICAgIG92ZXJyaWRlIGZ1biBzZXJpYWxpemUoZW5jb2RlcjogRW5jb2RlciwgdmFsdWU6IFRocmVhZFNlcmllcykgPSBlbmNvZGVyLmVuY29kZVN0cmluZyh2YWx1ZS5uYW1lKQoKICAgIG92ZXJyaWRlIGZ1biBkZXNlcmlhbGl6ZShkZWNvZGVyOiBEZWNvZGVyKTogVGhyZWFkU2VyaWVzID0gVGhyZWFkU2VyaWVzLmZyb21OYW1lKGRlY29kZXIuZGVjb2RlU3RyaW5nKCkpCn0KCi8qKiBXaGljaCBlbmQgZmFjZSBvZiB0aGUgc2hhZnQgYW4gW1NoYWZ0RW5kSG9sZXNdIHJlY29yZCBiZWxvbmdzIHRvLiAqLwplbnVtIGNsYXNzIFNoYWZ0RW5kIHsgQUZULCBGV0QgfQoKLyoqIFRoZSBlbmQtaG9sZSByZWNvcmQgb2YgW2VuZF0uICovCmZ1biBTaGFmdFNwZWMuZW5kSG9sZXMoZW5kOiBTaGFmdEVuZCk6IFNoYWZ0RW5kSG9sZXMgPSB3aGVuIChlbmQpIHsKICAgIFNoYWZ0RW5kLkFGVCAtPiBhZnRFbmRIb2xlcwogICAgU2hhZnRFbmQuRldEIC0+IGZ3ZEVuZEhvbGVzCn0KCi8qKiBBIGNvcHkgd2l0aCBbZW5kXSdzIGVuZC1ob2xlIHJlY29yZCByZXBsYWNlZDsgbm90aGluZyBlbHNlIGNoYW5nZXMuICovCmZ1biBTaGFmdFNwZWMud2l0aEVuZEhvbGVzKGVuZDogU2hhZnRFbmQsIGhvbGVzOiBTaGFmdEVuZEhvbGVzKTogU2hhZnRTcGVjID0gd2hlbiAoZW5kKSB7CiAgICBTaGFmdEVuZC5BRlQgLT4gY29weShhZnRFbmRIb2xlcyA9IGhvbGVzKQogICAgU2hhZnRFbmQuRldEIC0+IGNvcHkoZndkRW5kSG9sZXMgPSBob2xlcykKfQo=
+package com.android.shaftschematic.model
+
+import kotlinx.serialization.KSerializer
+import kotlinx.serialization.Serializable
+import kotlinx.serialization.descriptors.PrimitiveKind
+import kotlinx.serialization.descriptors.PrimitiveSerialDescriptor
+import kotlinx.serialization.descriptors.SerialDescriptor
+import kotlinx.serialization.encoding.Decoder
+import kotlinx.serialization.encoding.Encoder
+
+/**
+ * The tapped holes in ONE end face of the shaft — the draw-plate bolt pattern (on-device request: the foreman hand-wrote "4 holes 1 1/4 NC on 4 1/2 B.C." beside
+ * the FWD end of a printed schematic, and the app had nowhere to put it).
+ *
+ * A **reference feature**, the coupler-bolt-slot posture: it never affects OAL, coverage, body
+ * resolution or collision, and nothing draws it on the shaft — it prints only as text lines in that
+ * end's footer column ([com.android.shaftschematic.pdf.endHoleFooterLines]). It belongs to the
+ * shaft END, not to whatever component sits there, so it is entered on the start card and survives
+ * any edit of the end taper or body.
+ *
+ * Puller holes are NOT here: they are in the propeller, not the shaft (on-device ruling).
+ *
+ * Every field is typed and stored verbatim (golden rule). The thread size is free text printed
+ * exactly as typed (`1 1/4" NC`, `1 1/4-7 UNC`, `M30`) — a thread callout converted to another
+ * unit stops meaning anything, the metric-designation rule. The bolt circle is canonical mm and
+ * prints in the document unit (dual when the document is dual). There is no depth: the shop
+ * records a hole's size, count and bolt circle, never how deep it is tapped (on-device ruling).
+ * Zero / blank means "not given" and prints nothing; a record with nothing set prints no line.
+ */
+@Serializable
+data class ShaftEndHoles(
+    /** Number of draw-plate holes; 0 = not given. */
+    val drawPlateCount: Int = 0,
+    /** Draw-plate hole thread size, verbatim. */
+    val drawPlateSize: String = "",
+    /** Draw-plate bolt circle Ø (mm); 0 = not given. */
+    val drawPlateBoltCircleMm: Float = 0f,
+    /**
+     * The draw-plate holes' thread series, chosen on the toggle at the end of the thread-size field
+     * (on-device request: the size is typed bare, `1 1/4`, and the sheet reads `1 1/4" NC`).
+     * Default [ThreadSeries.NC]. See [com.android.shaftschematic.pdf.drawPlateThreadText].
+     */
+    val drawPlateSeries: ThreadSeries = ThreadSeries.NC,
+) {
+    /** True when any draw-plate value is given — the line prints, and the start card section opens. */
+    val hasDrawPlate: Boolean
+        get() = drawPlateCount > 0 || drawPlateSize.isNotBlank() || drawPlateBoltCircleMm > 0f
+
+    /** The draw-plate values cleared. */
+    fun withoutDrawPlate(): ShaftEndHoles =
+        copy(drawPlateCount = 0, drawPlateSize = "", drawPlateBoltCircleMm = 0f)
+}
+
+/**
+ * Unified inch thread series of a tapped hole: coarse (NC) or fine (NF). Serialized by NAME through
+ * [ThreadSeriesSerializer], which decodes an unknown name to [NC].
+ */
+@Serializable(with = ThreadSeriesSerializer::class)
+enum class ThreadSeries {
+    NC, NF;
+
+    companion object {
+        /** Tolerant decode for a persisted name; an unknown or blank value is [NC]. */
+        fun fromName(raw: String?): ThreadSeries =
+            if (raw.isNullOrBlank()) NC else runCatching { valueOf(raw) }.getOrDefault(NC)
+    }
+}
+
+/** Name-string serializer for [ThreadSeries] with [ThreadSeries.fromName]'s fallback. */
+object ThreadSeriesSerializer : KSerializer<ThreadSeries> {
+    override val descriptor: SerialDescriptor =
+        PrimitiveSerialDescriptor("com.android.shaftschematic.model.ThreadSeries", PrimitiveKind.STRING)
+
+    override fun serialize(encoder: Encoder, value: ThreadSeries) = encoder.encodeString(value.name)
+
+    override fun deserialize(decoder: Decoder): ThreadSeries = ThreadSeries.fromName(decoder.decodeString())
+}
+
+/** Which end face of the shaft an [ShaftEndHoles] record belongs to. */
+enum class ShaftEnd { AFT, FWD }
+
+/** The end-hole record of [end]. */
+fun ShaftSpec.endHoles(end: ShaftEnd): ShaftEndHoles = when (end) {
+    ShaftEnd.AFT -> aftEndHoles
+    ShaftEnd.FWD -> fwdEndHoles
+}
+
+/** A copy with [end]'s end-hole record replaced; nothing else changes. */
+fun ShaftSpec.withEndHoles(end: ShaftEnd, holes: ShaftEndHoles): ShaftSpec = when (end) {
+    ShaftEnd.AFT -> copy(aftEndHoles = holes)
+    ShaftEnd.FWD -> copy(fwdEndHoles = holes)
+}

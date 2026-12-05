@@ -1,1 +1,41 @@
-Ly8gZmlsZTogYXBwL3NyYy9tYWluL2phdmEvY29tL2FuZHJvaWQvc2hhZnRzY2hlbWF0aWMvdWkvdmlld21vZGVsL1VpRXZlbnQua3QKcGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS52aWV3bW9kZWwKCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5vcmRlci5Db21wb25lbnRLaW5kCgovKioKICogT25lLXNob3QgVUkgZXZlbnRzIGVtaXR0ZWQgYnkgW1NoYWZ0Vmlld01vZGVsXSBhbmQgb2JzZXJ2ZWQgYnkgcm91dGVzL3NjcmVlbnMuCiAqCiAqIFRoZXNlIGFyZSBmb3IgdHJhbnNpZW50IG5vdGlmaWNhdGlvbnMgKHNuYWNrYmFycywgZGlhbG9ncyksIG5vdCBmb3IgcGVyc2lzdGVudCBzdGF0ZS4KICovCnNlYWxlZCBpbnRlcmZhY2UgVWlFdmVudCB7CgogICAgLyoqIFJlcXVlc3QgdG8gc2hvdyBhIHNpbXBsZSBzbmFja2JhciBtZXNzYWdlIChubyBhY3Rpb24pLiAqLwogICAgZGF0YSBjbGFzcyBTaG93U25hY2tiYXJNZXNzYWdlKHZhbCBtZXNzYWdlOiBTdHJpbmcpIDogVWlFdmVudAoKICAgIC8qKgogICAgICogUmVxdWVzdCB0byBzaG93IGEgZGVsZXRpb24gc25hY2tiYXIgd2l0aCDigJxVbmRv4oCdLgogICAgICoKICAgICAqIEBwcm9wZXJ0eSBraW5kIFRoZSBraW5kIG9mIGNvbXBvbmVudCB0aGF0IHdhcyBkZWxldGVkLgogICAgICogQHByb3BlcnR5IGV4cGVjdGVkIFRoZSBlZGl0b3Igc3RhdGUgdGhlIGRlbGV0ZSBwcm9kdWNlZC4gVGhlIHNuYWNrYmFyJ3MgVW5kbyBnb2VzIHRocm91Z2gKICAgICAqICAgYFNoYWZ0Vmlld01vZGVsLnVuZG9FZGl0SWZTdGlsbEF0KGV4cGVjdGVkKWAsIHNvIGl0IHVuZG9lcyB0aGUgZGVsZXRlIG9yIG5vdGhpbmcg4oCUIG5ldmVyCiAgICAgKiAgIGFuIGVkaXQgbWFkZSB3aGlsZSB0aGUgc25hY2tiYXIgd2FzIHVwLgogICAgICogQHByb3BlcnR5IGNvbXBvbmVudElkIFRoZSBkZWxldGVkIGNvbXBvbmVudCdzIGlkIGFzIGl0cyBjYXJvdXNlbCBjYXJkIHdhcyBrZXllZCDigJQgdGhlCiAgICAgKiAgIHN0b3JlZCBpZCwgd2hpY2ggZm9yIGEgYm9keSBpcyBhbHNvIGl0cyBmaXJzdCBydW4ncyByZXNvbHZlZCAoYmFzZSkgaWQuIEFuIFVuZG8gdGhhdAogICAgICogICByZXN0b3JlcyB0aGUgY29tcG9uZW50IHNlbGVjdHMgaXQsIHNvIHRoZSBjYXJvdXNlbCByZXR1cm5zIHRvIHRoZSByZXN0b3JlZCBjYXJkCiAgICAgKiAgIChgU2hhZnRWaWV3TW9kZWwudW5kb0RlbGV0aW9uYCk7IGEgc3RhbGUgVW5kbyBzZWxlY3RzIG5vdGhpbmcuCiAgICAgKi8KICAgIGRhdGEgY2xhc3MgU2hvd0RlbGV0ZWRTbmFjaygKICAgICAgICB2YWwga2luZDogQ29tcG9uZW50S2luZCwKICAgICAgICB2YWwgZXhwZWN0ZWQ6IEVkaXRTdGF0ZSwKICAgICAgICB2YWwgY29tcG9uZW50SWQ6IFN0cmluZywKICAgICkgOiBVaUV2ZW50CgogICAgLyoqCiAgICAgKiBSZXF1ZXN0IHRvIHNob3cgd2hhdCBhbiBPQUwgY29tbWl0IG1vdmVkIChbbWVzc2FnZV0sIGBvYWxNb3ZlU3VtbWFyeWApLCB3aXRoICJVbmRvIiDigJQgdGhlCiAgICAgKiBjb21taXQgaXMgb25lIGhpc3Rvcnkgc3RlcCwgc28gdGhlIGFjdGlvbiB1bmRvZXMgdGhlIE9BTCBjaGFuZ2UgYW5kIHRoZSBtb3ZlIHRvZ2V0aGVyLgogICAgICogW2V4cGVjdGVkXSBpcyB0aGUgc3RhdGUgdGhlIGNvbW1pdCBwcm9kdWNlZDsgYXMgd2l0aCBbU2hvd0RlbGV0ZWRTbmFja10sIFVuZG8gYWN0cyBvbmx5CiAgICAgKiB3aGlsZSB0aGUgZHJhd2luZyBpcyBzdGlsbCBpbiBpdC4KICAgICAqLwogICAgZGF0YSBjbGFzcyBTaG93T2FsTW92ZWRTbmFjayh2YWwgbWVzc2FnZTogU3RyaW5nLCB2YWwgZXhwZWN0ZWQ6IEVkaXRTdGF0ZSkgOiBVaUV2ZW50Cn0K
+// file: app/src/main/java/com/android/shaftschematic/ui/viewmodel/UiEvent.kt
+package com.android.shaftschematic.ui.viewmodel
+
+import com.android.shaftschematic.ui.order.ComponentKind
+
+/**
+ * One-shot UI events emitted by [ShaftViewModel] and observed by routes/screens.
+ *
+ * These are for transient notifications (snackbars, dialogs), not for persistent state.
+ */
+sealed interface UiEvent {
+
+    /** Request to show a simple snackbar message (no action). */
+    data class ShowSnackbarMessage(val message: String) : UiEvent
+
+    /**
+     * Request to show a deletion snackbar with “Undo”.
+     *
+     * @property kind The kind of component that was deleted.
+     * @property expected The editor state the delete produced. The snackbar's Undo goes through
+     *   `ShaftViewModel.undoEditIfStillAt(expected)`, so it undoes the delete or nothing — never
+     *   an edit made while the snackbar was up.
+     * @property componentId The deleted component's id as its carousel card was keyed — the
+     *   stored id, which for a body is also its first run's resolved (base) id. An Undo that
+     *   restores the component selects it, so the carousel returns to the restored card
+     *   (`ShaftViewModel.undoDeletion`); a stale Undo selects nothing.
+     */
+    data class ShowDeletedSnack(
+        val kind: ComponentKind,
+        val expected: EditState,
+        val componentId: String,
+    ) : UiEvent
+
+    /**
+     * Request to show what an OAL commit moved ([message], `oalMoveSummary`), with "Undo" — the
+     * commit is one history step, so the action undoes the OAL change and the move together.
+     * [expected] is the state the commit produced; as with [ShowDeletedSnack], Undo acts only
+     * while the drawing is still in it.
+     */
+    data class ShowOalMovedSnack(val message: String, val expected: EditState) : UiEvent
+}

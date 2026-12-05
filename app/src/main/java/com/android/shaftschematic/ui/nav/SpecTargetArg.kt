@@ -1,1 +1,30 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5uYXYKCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS52aWV3bW9kZWwuU3BlY1RhcmdldAoKLyoqCiAqIFRoZSByb3V0ZSBhcmd1bWVudCBuYW1pbmcgd2hpY2ggb2YgdGhlIGRvY3VtZW50J3MgdHdvIGRyYXdpbmdzIGEgUERGIHN1cmZhY2UgYWN0cyBvbi4KICoKICogVGhlIHByZXZpZXcgYW5kIGV4cG9ydCByb3V0ZXMgdGFrZSBpdCBhcyBhbiBPUFRJT05BTCBhcmd1bWVudCBkZWZhdWx0aW5nIHRvCiAqIFtUQVJHRVRfQVJHX09SSUdJTkFMXSwgc28gZXZlcnkgZXhpc3RpbmcgYG5hdmlnYXRlKCJwZGZQcmV2aWV3IilgIC8gYG5hdmlnYXRlKCJleHBvcnRQZGYiKWAKICoga2VlcHMgd29ya2luZyB1bmNoYW5nZWQgYW5kIGxhbmRzIG9uIHRoZSBvcmlnaW5hbCBzY2hlbWF0aWMuCiAqCiAqIFRoZSB0YXJnZXQgdHJhdmVscyBpbiB0aGUgcm91dGUgcmF0aGVyIHRoYW4gYXMgVmlld01vZGVsIHN0YXRlOiB0aGUgc2hlZXQgcHJldmlld2VkLCB0aGUKICogc2hlZXQgcHJpbnRlZCwgYW5kIHRoZSBmaWxlIHdyaXR0ZW4gYWxsIGhhdmUgdG8gYmUgdGhlIHNhbWUgZ2VvbWV0cnksIGFuZCBhIGZsYWcgcmVhZCBmcm9tCiAqIHRoZSBWaWV3TW9kZWwgd291bGQgcHV0IHRoZSB3cm9uZyBvbmUgb25lIHRhYi1zd2l0Y2ggYXdheS4KICovCmludGVybmFsIGNvbnN0IHZhbCBUQVJHRVRfQVJHX09SSUdJTkFMID0gIm9yaWdpbmFsIgppbnRlcm5hbCBjb25zdCB2YWwgVEFSR0VUX0FSR19GSU5BTCA9ICJmaW5hbCIKCi8qKiBUaGUgcm91dGUtYXJndW1lbnQgc3BlbGxpbmcgb2YgW3RhcmdldF0uICovCmludGVybmFsIGZ1biB0YXJnZXRBcmcodGFyZ2V0OiBTcGVjVGFyZ2V0KTogU3RyaW5nID0gd2hlbiAodGFyZ2V0KSB7CiAgICBTcGVjVGFyZ2V0Lk9SSUdJTkFMIC0+IFRBUkdFVF9BUkdfT1JJR0lOQUwKICAgIFNwZWNUYXJnZXQuRklOQUwgLT4gVEFSR0VUX0FSR19GSU5BTAp9CgovKioKICogUmVhZHMgYSByb3V0ZSBhcmd1bWVudCBiYWNrLiBBbnl0aGluZyBidXQgW1RBUkdFVF9BUkdfRklOQUxdIOKAlCBhIG1pc3NpbmcgYXJndW1lbnQsIGEgc3RhbGUKICogZGVlcCBsaW5rLCBhIHR5cG8g4oCUIHJlc29sdmVzIHRvIHRoZSBPUklHSU5BTDogdGhlIGRyYXdpbmcgdGhhdCBhbHdheXMgZXhpc3RzLgogKi8KaW50ZXJuYWwgZnVuIHNwZWNUYXJnZXRGcm9tQXJnKGFyZzogU3RyaW5nPyk6IFNwZWNUYXJnZXQgPQogICAgaWYgKGFyZyA9PSBUQVJHRVRfQVJHX0ZJTkFMKSBTcGVjVGFyZ2V0LkZJTkFMIGVsc2UgU3BlY1RhcmdldC5PUklHSU5BTAo=
+package com.android.shaftschematic.ui.nav
+
+import com.android.shaftschematic.ui.viewmodel.SpecTarget
+
+/**
+ * The route argument naming which of the document's two drawings a PDF surface acts on.
+ *
+ * The preview and export routes take it as an OPTIONAL argument defaulting to
+ * [TARGET_ARG_ORIGINAL], so every existing `navigate("pdfPreview")` / `navigate("exportPdf")`
+ * keeps working unchanged and lands on the original schematic.
+ *
+ * The target travels in the route rather than as ViewModel state: the sheet previewed, the
+ * sheet printed, and the file written all have to be the same geometry, and a flag read from
+ * the ViewModel would put the wrong one one tab-switch away.
+ */
+internal const val TARGET_ARG_ORIGINAL = "original"
+internal const val TARGET_ARG_FINAL = "final"
+
+/** The route-argument spelling of [target]. */
+internal fun targetArg(target: SpecTarget): String = when (target) {
+    SpecTarget.ORIGINAL -> TARGET_ARG_ORIGINAL
+    SpecTarget.FINAL -> TARGET_ARG_FINAL
+}
+
+/**
+ * Reads a route argument back. Anything but [TARGET_ARG_FINAL] — a missing argument, a stale
+ * deep link, a typo — resolves to the ORIGINAL: the drawing that always exists.
+ */
+internal fun specTargetFromArg(arg: String?): SpecTarget =
+    if (arg == TARGET_ARG_FINAL) SpecTarget.FINAL else SpecTarget.ORIGINAL

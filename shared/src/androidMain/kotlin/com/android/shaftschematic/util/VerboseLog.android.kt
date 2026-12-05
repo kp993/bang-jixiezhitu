@@ -1,1 +1,23 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsCgppbXBvcnQgYW5kcm9pZC51dGlsLkxvZwoKQFB1Ymxpc2hlZEFwaQppbnRlcm5hbCBhY3R1YWwgZnVuIHZlcmJvc2VMb2dEKHRhZzogU3RyaW5nLCBtc2c6IFN0cmluZykgewogICAgTG9nLmQodGFnLCBtc2cpCn0KCkBQdWJsaXNoZWRBcGkKaW50ZXJuYWwgYWN0dWFsIGZ1biB2ZXJib3NlTG9nSSh0YWc6IFN0cmluZywgbXNnOiBTdHJpbmcpIHsKICAgIExvZy5pKHRhZywgbXNnKQp9CgpAUHVibGlzaGVkQXBpCmludGVybmFsIGFjdHVhbCBmdW4gdmVyYm9zZUxvZ1codGFnOiBTdHJpbmcsIG1zZzogU3RyaW5nKSB7CiAgICBMb2cudyh0YWcsIG1zZykKfQoKQFB1Ymxpc2hlZEFwaQppbnRlcm5hbCBhY3R1YWwgZnVuIHZlcmJvc2VMb2dFKHRhZzogU3RyaW5nLCBtc2c6IFN0cmluZykgewogICAgTG9nLmUodGFnLCBtc2cpCn0K
+package com.android.shaftschematic.util
+
+import android.util.Log
+
+@PublishedApi
+internal actual fun verboseLogD(tag: String, msg: String) {
+    Log.d(tag, msg)
+}
+
+@PublishedApi
+internal actual fun verboseLogI(tag: String, msg: String) {
+    Log.i(tag, msg)
+}
+
+@PublishedApi
+internal actual fun verboseLogW(tag: String, msg: String) {
+    Log.w(tag, msg)
+}
+
+@PublishedApi
+internal actual fun verboseLogE(tag: String, msg: String) {
+    Log.e(tag, msg)
+}

@@ -1,1 +1,46 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbAoKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5TZXJpYWxpemFibGUKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnV0aWwucmFuZG9tVXVpZFN0cmluZwoKLyoqCiAqIEEgZGVzaWduYXRlZCB3b3JuIChtZWFzdXJlZCkgYXJlYSBvbiB0aGUgc2hhZnQg4oCUIHRoZSBjb25zb2xpZGF0ZWQgcnVub3V0L3dlYXIgc2hlZXQncwogKiBtYXJrZWQgc3BhbiB3aG9zZSBtZWFzdXJlZCBkaWFtZXRlcnMgcHJpbnQgKippbnNpZGUqKiB0aGUgc2hhZnQgcHJvZmlsZSAocm90YXRlZCwgc3RhY2tlZAogKiBhY3Jvc3MgdGhlIHNwYW4pLCB3aXRoIGRyYXdpbmcgbGluZXMga25vY2tlZCBvdXQgYmVoaW5kIGVhY2ggdmFsdWUuIFRoZSBkaWdpdGFsIGZvcm0gb2YKICogdGhlIHNob3AncyBoYW5kLW1hcmtlZCBzZWN0aW9uOiB0d28gYm91bmRhcnkgbGluZXMgb24gdGhlIHByb2ZpbGUgYW5kIHRoZSBtaWMgcmVhZGluZ3MKICogd3JpdHRlbiBiZXR3ZWVuIHRoZW0uCiAqCiAqIEEgKipwdXJlIHJlZmVyZW5jZSBmZWF0dXJlKiosIHNhbWUgY29udHJhY3QgYXMgW1VuZGVyY3V0XSAvIFtXZWFyUGl0XSAvIFtXZWFyRGlhUmVhZGluZ106CiAqIG5ldmVyIGFmZmVjdHMgYGNvdmVyYWdlRW5kTW1gLCBib2R5IHJlc29sdXRpb24sIG9yIGNvbGxpc2lvbi9vdmVybGFwCiAqIHZhbGlkYXRpb24sIGFuZCBsaXZlcyBvdXRzaWRlIFtTaGFmdFNwZWNdIChpbiBbV2VhclJlY29yZF0sCiAqIHJpZGVzIHRoZSBleGlzdGluZyBgd2Vhcl9yZWNvcmRgIGVudmVsb3BlIGZpZWxkIOKAlCBhZGRpdGl2ZSwgbm8gY29kZWMgY2hhbmdlKS4KICoKICogIyMgQ29vcmRpbmF0ZSBydWxlCiAqIENhbm9uaWNhbCBzdG9yYWdlIGlzICoqc2hhZnQtc3BhY2UqKiBtbSBmcm9tIHRoZSBBRlQgZmFjZSAoW3N0YXJ0RnJvbUFmdE1tXSkg4oCUIHRoZQogKiBbVW5kZXJjdXRdIGNvbnZlbnRpb24sIGRlbGliZXJhdGVseSBOT1QgY29tcG9uZW50LWtleWVkOiBhIHdvcm4gYXJlYSBtYXkgY3Jvc3MgYSBsaW5lcgogKiBlZGdlIG9yIHNwYW4gY29tcG9uZW50cywgYW5kIHNoYWZ0LXNwYWNlIGtleWluZyBtZWFucyBubyBvcnBoYW5zIGFuZCBubyBkZWNvZGUgcHJ1bmluZy4KICogVGhlIG9ubHkgc3RhbGVuZXNzIGlzIGEgc3BhbiBwYXN0IHRoZSBjdXJyZW50IHNoYWZ0IGV4dGVudCAoT0FMIHNocmFuayk6IHJlbmRlci1sYXllcgogKiBjbGFtcCwgc3RvcmVkIHJlY29yZCBuZXZlciBtdXRhdGVkLgogKgogKiBbYXV0aG9yZWRSZWZlcmVuY2VdIGlzIGRpc3BsYXkgbWV0YWRhdGEgb25seSDigJQgd2hpY2ggUy5FLlQuIHRoZSBEaXN0YW5jZSBmaWVsZCB3YXMKICogZW50ZXJlZCBhZ2FpbnN0IChbVW5kZXJjdXRSZWZlcmVuY2UuQUZUX1NFVF0gLyBbVW5kZXJjdXRSZWZlcmVuY2UuRldEX1NFVF07IHRoZSBlbnVtIGlzCiAqIHNoYXJlZCB3aXRoIHVuZGVyY3V0cywgd29ybiBzZWN0aW9ucyB1c2Ugb25seSB0aGUgU0VUIHZhbHVlcykuIFN3aXRjaGluZyBpdCByZS1wcm9qZWN0cwogKiB0aGUgKmRpc3BsYXllZCogZGlzdGFuY2U7IGNhbm9uaWNhbCBuZXZlciBtb3ZlcyAodGhlIGBXZWFyU3BvdFJlZmVyZW5jZWAgcGF0dGVybikuCiAqCiAqIFtkaWFNbV0gaG9sZHMgdGhlIG1lYXN1cmVkIGRpYW1ldGVycywgY2Fub25pY2FsIG1tLCBlYWNoIHN0b3JlZCAqKnZlcmJhdGltKiogKGdvbGRlbgogKiBydWxlOiB0eXBlZCBtZWFzdXJlbWVudHMgYXJlIHNhY3JlZCDigJQgbmV2ZXIgc25hcHBlZCwgcm91bmRlZCwgb3IgZGVyaXZlZCkuIEFuIGVtcHR5IGxpc3QKICogbWVhbnMgdGhlIHNlY3Rpb24gaXMgZGVzaWduYXRlZCBidXQgbm90IHlldCBtZWFzdXJlZDogYm91bmRhcmllcyBkcmF3LCBpbnRlcmlvciBzdGF5cwogKiBjbGVhciAod3JpdGUtaW4gc3BhY2Ugb24gYSBibGFuayBkcmFmdCkuIFZhbHVlcyBwcmludCBpbiBsaXN0IG9yZGVyLgogKgogKiBVbml0czogbW0uCiAqLwpAU2VyaWFsaXphYmxlCmRhdGEgY2xhc3MgV29yblNlY3Rpb24oCiAgICB2YWwgaWQ6IFN0cmluZyA9IHJhbmRvbVV1aWRTdHJpbmcoKSwKICAgIC8qKiBTaGFmdC1zcGFjZSBtbSBmcm9tIHRoZSBBRlQgZmFjZSAoeCA9IDApIHRvIHRoZSBzZWN0aW9uJ3MgQUZUIGJvdW5kYXJ5LiAqLwogICAgdmFsIHN0YXJ0RnJvbUFmdE1tOiBGbG9hdCA9IDBmLAogICAgdmFsIGxlbmd0aE1tOiBGbG9hdCA9IDBmLAogICAgLyoqIE1lYXN1cmVkIGRpYW1ldGVycywgY2Fub25pY2FsIG1tLCB2ZXJiYXRpbSwgcHJpbnRlZCBpbiBvcmRlci4gRW1wdHkgPSB1bm1lYXN1cmVkLiAqLwogICAgdmFsIGRpYU1tOiBMaXN0PEZsb2F0PiA9IGVtcHR5TGlzdCgpLAogICAgdmFsIGF1dGhvcmVkUmVmZXJlbmNlOiBVbmRlcmN1dFJlZmVyZW5jZSA9IFVuZGVyY3V0UmVmZXJlbmNlLkFGVF9TRVQsCikK
+package com.android.shaftschematic.model
+
+import kotlinx.serialization.Serializable
+import com.android.shaftschematic.util.randomUuidString
+
+/**
+ * A designated worn (measured) area on the shaft — the consolidated runout/wear sheet's
+ * marked span whose measured diameters print **inside** the shaft profile (rotated, stacked
+ * across the span), with drawing lines knocked out behind each value. The digital form of
+ * the shop's hand-marked section: two boundary lines on the profile and the mic readings
+ * written between them.
+ *
+ * A **pure reference feature**, same contract as [Undercut] / [WearPit] / [WearDiaReading]:
+ * never affects `coverageEndMm`, body resolution, or collision/overlap
+ * validation, and lives outside [ShaftSpec] (in [WearRecord],
+ * rides the existing `wear_record` envelope field — additive, no codec change).
+ *
+ * ## Coordinate rule
+ * Canonical storage is **shaft-space** mm from the AFT face ([startFromAftMm]) — the
+ * [Undercut] convention, deliberately NOT component-keyed: a worn area may cross a liner
+ * edge or span components, and shaft-space keying means no orphans and no decode pruning.
+ * The only staleness is a span past the current shaft extent (OAL shrank): render-layer
+ * clamp, stored record never mutated.
+ *
+ * [authoredReference] is display metadata only — which S.E.T. the Distance field was
+ * entered against ([UndercutReference.AFT_SET] / [UndercutReference.FWD_SET]; the enum is
+ * shared with undercuts, worn sections use only the SET values). Switching it re-projects
+ * the *displayed* distance; canonical never moves (the `WearSpotReference` pattern).
+ *
+ * [diaMm] holds the measured diameters, canonical mm, each stored **verbatim** (golden
+ * rule: typed measurements are sacred — never snapped, rounded, or derived). An empty list
+ * means the section is designated but not yet measured: boundaries draw, interior stays
+ * clear (write-in space on a blank draft). Values print in list order.
+ *
+ * Units: mm.
+ */
+@Serializable
+data class WornSection(
+    val id: String = randomUuidString(),
+    /** Shaft-space mm from the AFT face (x = 0) to the section's AFT boundary. */
+    val startFromAftMm: Float = 0f,
+    val lengthMm: Float = 0f,
+    /** Measured diameters, canonical mm, verbatim, printed in order. Empty = unmeasured. */
+    val diaMm: List<Float> = emptyList(),
+    val authoredReference: UndercutReference = UndercutReference.AFT_SET,
+)

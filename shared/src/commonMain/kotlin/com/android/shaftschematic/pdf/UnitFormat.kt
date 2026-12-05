@@ -1,1 +1,227 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5wZGYKCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5wZGYubm90ZXMuRGlhVG9sZXJhbmNlVGV4dAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudXRpbC5EdWFsTGFiZWwKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnV0aWwuTGVuZ3RoRm9ybWF0CmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsLlVuaXRTeXN0ZW0KaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnV0aWwuZm9ybWF0Rml4ZWRVcwppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudXRpbC5tYXRoUm91bmQKCi8qKiBQcmludGVkIGluY2ggbGVuZ3RoczogZnJhY3Rpb25zIGRvd24gdG8gMS8zMiwgdGhlIHNhbWUgZmluZXN0IHN0ZXAgdGhlIGlucHV0IGZpZWxkcyBzaG93LiAqLwpwcml2YXRlIHZhbCBQUklOVF9MRU5HVEhfSU5DSF9GT1JNQVQgPSBMZW5ndGhGb3JtYXQuSW5jaEZvcm1hdE9wdGlvbnMobWF4RGVub21pbmF0b3IgPSAzMikKCi8qKgogKiBGb3JtYXRzIGEgKmxlbmd0aCogZGltZW5zaW9uIGZvciBQREYgbGFiZWxzLgogKgogKiAtIE1vZGVsIGdlb21ldHJ5IHJlbWFpbnMgaW4gbWlsbGltZXRlcnMuCiAqIC0gSW4gaW5jaGVzIG1vZGUsIHByZWZlcnMgbWl4ZWQgZnJhY3Rpb25zIHRvIHRoZSBuZWFyZXN0IDEvMzIgKHJlZHVjZWQpIOKAlCB0aGUgc2hvcCdzIGZpbmVzdAogKiAgIHN0ZXAsIHNvIGEgdHlwZWQgYDEyIDExLzMyYCBwcmludHMgYXMgaXRzZWxmLCBub3QgYXMgYDEyLjM0NCJgIChvbi1kZXZpY2UgcnVsaW5nKSDigJQgd2l0aAogKiAgIGZhbGxiYWNrIHRvIDMtZGVjaW1hbCBpbmNoZXMuCiAqLwpmdW4gZm9ybWF0TGVuRGltKG1tOiBEb3VibGUsIHVuaXQ6IEFueT8pOiBTdHJpbmcgewogICAgdmFsIG5hbWUgPSB1bml0Py50b1N0cmluZygpPy51cHBlcmNhc2UoKSA/OiAiTU0iCiAgICByZXR1cm4gd2hlbiB7CiAgICAgICAgbmFtZS5jb250YWlucygiSU5DSCIpIC0+IExlbmd0aEZvcm1hdC5mb3JtYXRJbmNoZXNTbWFydChtbSAvIDI1LjQsIFBSSU5UX0xFTkdUSF9JTkNIX0ZPUk1BVCkgKyAiXCIiCiAgICAgICAgZWxzZSAtPiBmb3JtYXRGaXhlZFVzKG1tLCAzKSArICIgbW0iCiAgICB9Cn0KCi8qKgogKiBGb3JtYXRzIGEgKmxlbmd0aCogZm9yIGZvb3RlciBmaWVsZHMsIGFsd2F5cyBpbmNsdWRpbmcgYSB1bml0IHN1ZmZpeC4KICoKICogLSBJbmNoZXM6IHRoZSBzbWFydCBpbmNoIGZvcm1hdHRlciwgZnJhY3Rpb25zIHRvIHRoZSBuZWFyZXN0IDEvMzIgYXMgW2Zvcm1hdExlbkRpbV0uCiAqIC0gTWlsbGltZXRlcnM6IHVzZXMgYSBjb21wYWN0IDEtZGVjaW1hbCBmb3JtYXQgdG8ga2VlcCBmb290ZXIgbGluZXMgcmVhZGFibGUuCiAqLwpmdW4gZm9ybWF0TGVuV2l0aFVuaXQobW06IERvdWJsZSwgdW5pdDogQW55Pyk6IFN0cmluZyB7CiAgICB2YWwgbmFtZSA9IHVuaXQ/LnRvU3RyaW5nKCk/LnVwcGVyY2FzZSgpID86ICJNTSIKICAgIHJldHVybiB3aGVuIHsKICAgICAgICBuYW1lLmNvbnRhaW5zKCJJTkNIIikgLT4gTGVuZ3RoRm9ybWF0LmZvcm1hdEluY2hlc1NtYXJ0KG1tIC8gMjUuNCwgUFJJTlRfTEVOR1RIX0lOQ0hfRk9STUFUKSArICJcIiIKICAgICAgICBlbHNlIC0+IHsKICAgICAgICAgICAgdmFsIHMgPSBmb3JtYXRGaXhlZFVzKG1tLCAxKS50cmltRW5kKCcwJykudHJpbUVuZCgnLicpCiAgICAgICAgICAgICIkcyBtbSIKICAgICAgICB9CiAgICB9Cn0KCi8qKgogKiBGb3JtYXRzIGEgKmRpYW1ldGVyKiBmb3IgZm9vdGVyIGZpZWxkcyBhbmQgY2FsbG91dHMsIGFsd2F5cyBpbmNsdWRpbmcgYSB1bml0IHN1ZmZpeC4KICoKICogLSBJbmNoZXM6IGEgd2hvbGUgbnVtYmVyIHByaW50cyBiYXJlIChgMTEiYCk7IGFueXRoaW5nIGVsc2UgcHJpbnRzIGFsbCB0aHJlZSBkZWNpbWFscwogKiAgIChgMTAuOTkwImAsIGAxMC41MDAiYCkuIFRyaW1taW5nIHRyYWlsaW5nIHplcm9zIG1hZGUgb25lIHNoZWV0IHJlYWQgYDEwLjk5ImAgYmVzaWRlIGA4LjI2NiJgCiAqICAgKG9uLWRldmljZSByZXBvcnQpLCBzbyBhIHZhbHVlIHdpdGggYW55IGRlY2ltYWwga2VlcHMgdGhlIHNhbWUgdGhyZWUgcGxhY2VzIOKAlCBhbmQgYW4gZXhhY3QKICogICBvZGQgc2l4dGVlbnRoIHRha2VzIGl0cyBmb3VydGggKGAxMC45Mzc1ImAsIFtMZW5ndGhGb3JtYXQuZm9ybWF0SW5jaGVzRGVjaW1hbF0pLgogKiAtIE1pbGxpbWV0ZXJzOiBjb21wYWN0IDEtZGVjaW1hbCwgdHJhaWxpbmcgemVyb3MgdHJpbW1lZC4KICovCmZ1biBmb3JtYXREaWFXaXRoVW5pdChtbTogRG91YmxlLCB1bml0OiBBbnk/KTogU3RyaW5nIHsKICAgIHZhbCBuYW1lID0gdW5pdD8udG9TdHJpbmcoKT8udXBwZXJjYXNlKCkgPzogIk1NIgogICAgcmV0dXJuIHdoZW4gewogICAgICAgIG5hbWUuY29udGFpbnMoIklOQ0giKSAtPiB7CiAgICAgICAgICAgIHZhbCBpbmNoZXMgPSBtbSAvIDI1LjQKICAgICAgICAgICAgdmFsIHJvdW5kZWQgPSBtYXRoUm91bmQoaW5jaGVzKQogICAgICAgICAgICB2YWwgcyA9IGlmIChrb3RsaW4ubWF0aC5hYnMoaW5jaGVzIC0gcm91bmRlZCkgPCA1ZS00KSB7CiAgICAgICAgICAgICAgICByb3VuZGVkLnRvU3RyaW5nKCkKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIExlbmd0aEZvcm1hdC5mb3JtYXRJbmNoZXNEZWNpbWFsKGluY2hlcykKICAgICAgICAgICAgfQogICAgICAgICAgICAiJHNcIiIKICAgICAgICB9CiAgICAgICAgZWxzZSAtPiB7CiAgICAgICAgICAgIHZhbCBzID0gZm9ybWF0Rml4ZWRVcyhtbSwgMSkudHJpbUVuZCgnMCcpLnRyaW1FbmQoJy4nKQogICAgICAgICAgICAiJHMgbW0iCiAgICAgICAgfQogICAgfQp9CgovKioKICogQSBsaW5lciBvciBib2R5IMOYIHRvbGVyYW5jZSBhcyBpdHMgY2FsbG91dCBwcmludHMgaXQg4oCUIHRoZSB0d28gbGltaXRzIGEgc3RhY2tlZCB0b2xlcmFuY2Ugc2V0cwogKiBhZnRlciB0aGUgdmFsdWUgKGDDmCA5LjAwMCJgIHRoZW4gYCsuMDAyYCBvdmVyIGAtLjAwMGApLCBvciBudWxsIHdoZW4gbmVpdGhlciBzaWRlIGlzID4gMC4KICogW3BsdXNNbV0gYW5kIFttaW51c01tXSBhcmUgdGhlIHN0b3JlZCBNQUdOSVRVREVTIG9mIHRoZSB1cHBlciBhbmQgbG93ZXIgZGV2aWF0aW9uLgogKgogKiAtIEluY2hlcyAoZHJhZnRpbmcgcHJhY3RpY2UpOiBzaWduICsgdGhyZWUgZGVjaW1hbHMgd2l0aCBubyBsZWFkaW5nIHplcm8gKGArLjAwMmAsIGAtLjAwMGApOyBhCiAqICAgbGltaXQgb2YgYW4gaW5jaCBvciBtb3JlIGtlZXBzIGl0cyBpbnRlZ2VyIHBhcnQgKGArMS4yNTBgKS4gQSB6ZXJvIHNpZGUga2VlcHMgaXRzIHNpZ24gYW5kCiAqICAgZGVjaW1hbHMuIEJvdGggbGltaXRzIHRha2UgdGhlIHNhbWUgcGxhY2VzIOKAlCBmb3VyIHdoZW4gZWl0aGVyIG5lZWRzIGEgZm91cnRoIHRvIHByaW50IGV4YWN0bHkKICogICAoYCsuMDAwNWApLCBuZXZlciBtb3JlLgogKiAtIE1pbGxpbWV0cmVzIChJU08gcHJhY3RpY2UpOiBzaWduICsgdGhlIGZld2VzdCBkZWNpbWFscyAoMSB0byAzKSBib3RoIGxpbWl0cyBwcmludCBleGFjdGx5IGF0LAogKiAgIHNoYXJlZCBieSB0aGUgdHdvIChgKzAuMDVgIC8gYC0wLjEwYCk7IGEgemVybyBzaWRlIHByaW50cyBhIGJhcmUgYDBgLgogKgogKiBObyB1bml0IG1hcmsgb24gZWl0aGVyIGxpbWl0OiB0aGV5IHJlYWQgaW4gdGhlIHZhbHVlJ3MgdW5pdC4gUHVyZSDigJQgdGhlIG9uZSBmb3JtYXR0ZXIgYmVoaW5kIHRoZQogKiBjYWxsb3V0IGJ1aWxkZXJzIGFuZCB0aGVpciB0ZXN0cy4KICovCmZ1biBmb3JtYXREaWFUb2xlcmFuY2UocGx1c01tOiBEb3VibGUsIG1pbnVzTW06IERvdWJsZSwgdW5pdDogVW5pdFN5c3RlbSk6IERpYVRvbGVyYW5jZVRleHQ/IHsKICAgIHZhbCBwbHVzID0gcGx1c01tLmNvZXJjZUF0TGVhc3QoMC4wKQogICAgdmFsIG1pbnVzID0gbWludXNNbS5jb2VyY2VBdExlYXN0KDAuMCkKICAgIGlmIChwbHVzIDw9IDAuMCAmJiBtaW51cyA8PSAwLjApIHJldHVybiBudWxsCiAgICByZXR1cm4gaWYgKHVuaXQgPT0gVW5pdFN5c3RlbS5JTkNIRVMpIHsKICAgICAgICB2YWwgcEluID0gcGx1cyAvIDI1LjQKICAgICAgICB2YWwgbUluID0gbWludXMgLyAyNS40CiAgICAgICAgZnVuIGV4YWN0QXQodjogRG91YmxlLCBkOiBJbnQpOiBCb29sZWFuIHsKICAgICAgICAgICAgdmFsIHNjYWxlZCA9IHYgKiBwb3cxMChkKQogICAgICAgICAgICByZXR1cm4ga290bGluLm1hdGguYWJzKHNjYWxlZCAtIG1hdGhSb3VuZChzY2FsZWQpKSA8IDFlLTMKICAgICAgICB9CiAgICAgICAgdmFsIHBsYWNlcyA9IGlmIChleGFjdEF0KHBJbiwgMykgJiYgZXhhY3RBdChtSW4sIDMpKSAzIGVsc2UgNAogICAgICAgIGZ1biBsaW1pdChzaWduOiBTdHJpbmcsIHY6IERvdWJsZSk6IFN0cmluZyB7CiAgICAgICAgICAgIHZhbCBzID0gZm9ybWF0Rml4ZWRVcyh2LCBwbGFjZXMpCiAgICAgICAgICAgIHJldHVybiBzaWduICsgaWYgKHMuc3RhcnRzV2l0aCgiMC4iKSkgcy5zdWJzdHJpbmcoMSkgZWxzZSBzCiAgICAgICAgfQogICAgICAgIERpYVRvbGVyYW5jZVRleHQodXBwZXIgPSBsaW1pdCgiKyIsIHBJbiksIGxvd2VyID0gbGltaXQoIi0iLCBtSW4pKQogICAgfSBlbHNlIHsKICAgICAgICBmdW4gZXhhY3RBdCh2OiBEb3VibGUsIGQ6IEludCk6IEJvb2xlYW4gewogICAgICAgICAgICB2YWwgc2NhbGVkID0gdiAqIHBvdzEwKGQpCiAgICAgICAgICAgIHJldHVybiBrb3RsaW4ubWF0aC5hYnMoc2NhbGVkIC0gbWF0aFJvdW5kKHNjYWxlZCkpIDwgMWUtMgogICAgICAgIH0KICAgICAgICB2YWwgcGxhY2VzID0gKDEuLjMpLmZpcnN0T3JOdWxsIHsgZCAtPiBleGFjdEF0KHBsdXMsIGQpICYmIGV4YWN0QXQobWludXMsIGQpIH0gPzogMwogICAgICAgIGZ1biBsaW1pdChzaWduOiBTdHJpbmcsIHY6IERvdWJsZSk6IFN0cmluZyA9CiAgICAgICAgICAgIGlmICh2IDw9IDAuMCkgIjAiIGVsc2Ugc2lnbiArIGZvcm1hdEZpeGVkVXModiwgcGxhY2VzKQogICAgICAgIERpYVRvbGVyYW5jZVRleHQodXBwZXIgPSBsaW1pdCgiKyIsIHBsdXMpLCBsb3dlciA9IGxpbWl0KCItIiwgbWludXMpKQogICAgfQp9CgovKioKICogQSB0b2xlcmFuY2VkIMOYIHZhbHVlIGFzIGl0cyBjYWxsb3V0IHByaW50cyBpdDogW2Zvcm1hdERpYVdpdGhVbml0XSwgZXhjZXB0IHRoYXQgYSBXSE9MRSBpbmNoCiAqIHZhbHVlLCB3aGljaCB3b3VsZCBwcmludCBiYXJlIChgOSJgKSwgdGFrZXMgdGhlIGxpbWl0cycgZGVjaW1hbCBwbGFjZXMgKGA5LjAwMCJgKSDigJQgZHJhZnRpbmcKICogcHJhY3RpY2Ugc2V0cyBhbiBpbmNoIHZhbHVlIGFuZCBpdHMgdG9sZXJhbmNlIHRvIHRoZSBzYW1lIHBsYWNlcy4gTWlsbGltZXRyZXMgcHJpbnQgdW5jaGFuZ2VkLgogKi8KZnVuIGZvcm1hdFRvbGVyYW5jZWREaWFXaXRoVW5pdChtbTogRG91YmxlLCB1bml0OiBVbml0U3lzdGVtLCB0b2xlcmFuY2U6IERpYVRvbGVyYW5jZVRleHQpOiBTdHJpbmcgewogICAgdmFsIHBsYWluID0gZm9ybWF0RGlhV2l0aFVuaXQobW0sIHVuaXQpCiAgICBpZiAodW5pdCAhPSBVbml0U3lzdGVtLklOQ0hFUyB8fCAnLicgaW4gcGxhaW4pIHJldHVybiBwbGFpbgogICAgdmFsIHBsYWNlcyA9IHRvbGVyYW5jZS51cHBlci5zdWJzdHJpbmdBZnRlcignLicsICIiKS5sZW5ndGguY29lcmNlSW4oMywgNCkKICAgIHJldHVybiBmb3JtYXRGaXhlZFVzKG1tIC8gMjUuNCwgcGxhY2VzKSArICJcIiIKfQoKcHJpdmF0ZSBmdW4gcG93MTAoZDogSW50KTogRG91YmxlIHsKICAgIHZhciByID0gMS4wCiAgICByZXBlYXQoZCkgeyByICo9IDEwLjAgfQogICAgcmV0dXJuIHIKfQoKLyoqCiAqIEZvcm1hdHMgYSBUSFJFQUQncyBtYWpvciBkaWFtZXRlciBmb3IgdGhlIGZvb3RlcidzICJUaHJlYWQ6IiBsaW5lIOKAlCB0aGUgb25lIGV4Y2VwdGlvbiB0byB0aGUKICogdGhyZWUtZGVjaW1hbCBkaWFtZXRlciBydWxlIG9mIFtmb3JtYXREaWFXaXRoVW5pdF0gKG9uLWRldmljZSBydWxpbmcpLgogKgogKiAtIEluY2hlczogYSBzaXplIG9uIHRoZSAxLzMyIGdyaWQgcHJpbnRzIGFzIGl0cyBmcmFjdGlvbiwgZXhhY3RseSBhcyB0aGUgdGhyZWFkJ3MgbGVuZ3RoIG9uCiAqICAgdGhlIHNhbWUgbGluZSBkb2VzIChgNSAxLzIiYCwgYDMgMy80ImAsIGEgd2hvbGUgbnVtYmVyIGJhcmUpIOKAlCBhIGRlY2ltYWwgbWFqb3Igw5ggYmVzaWRlIGEKICogICBmcmFjdGlvbmFsIGxlbmd0aCBtaXhlZCB0d28gbm90YXRpb25zIHdpdGhpbiBvbmUgdGhyZWFkIGNhbGxvdXQgKG9uLWRldmljZSByZXBvcnQpLiBBIHNpemUKICogICBvZmYgdGhhdCBncmlkIHByaW50cyBhdCBtb3N0IHRocmVlIGRlY2ltYWxzIHdpdGggdHJhaWxpbmcgemVyb3MgZHJvcHBlZCAoYDQuMTIzImApLiBBCiAqICAgdGhyZWFkJ3MgbWFqb3Igw5ggaXMgYSBub21pbmFsIHNpemUsIGNhbGxlZCBvdXQgdGhlIHdheSBpdCBpcyB3cml0dGVuLCBub3QgYSBncm91bmQKICogICBkaWFtZXRlciByZWFkIG9mZiBhIG1pY3JvbWV0ZXIuCiAqIC0gTWlsbGltZXRlcnM6IHRoZSBzYW1lIGNvbXBhY3QgMS1kZWNpbWFsIGZvcm0gYXMgW2Zvcm1hdERpYVdpdGhVbml0XS4KICovCmZ1biBmb3JtYXRUaHJlYWREaWFXaXRoVW5pdChtbTogRG91YmxlLCB1bml0OiBBbnk/KTogU3RyaW5nIHsKICAgIHZhbCBuYW1lID0gdW5pdD8udG9TdHJpbmcoKT8udXBwZXJjYXNlKCkgPzogIk1NIgogICAgaWYgKCFuYW1lLmNvbnRhaW5zKCJJTkNIIikpIHJldHVybiBmb3JtYXREaWFXaXRoVW5pdChtbSwgdW5pdCkKICAgIHZhbCBpbmNoZXMgPSBtbSAvIDI1LjQKICAgIHZhbCBvbkdyaWQgPSBMZW5ndGhGb3JtYXQuZm9ybWF0SW5jaGVzU21hcnQoaW5jaGVzLCBQUklOVF9MRU5HVEhfSU5DSF9GT1JNQVQpCiAgICB2YWwgcyA9IGlmICgnLicgIWluIG9uR3JpZCkgb25HcmlkCiAgICBlbHNlIExlbmd0aEZvcm1hdC5mb3JtYXRJbmNoZXNEZWNpbWFsKGluY2hlcykudHJpbUVuZCgnMCcpLnRyaW1FbmQoJy4nKQogICAgcmV0dXJuICIkc1wiIgp9CgovKioKICogVGhlIHVuaXQgYSBkdWFsIHZhbHVlJ3MgU0VDT05EQVJZIHRlcm0gcHJpbnRzIGluIOKAlCBzaW1wbHkgdGhlIG90aGVyIG9uZS4KICovCmZ1biBkdWFsU2Vjb25kYXJ5VW5pdChwcmltYXJ5OiBVbml0U3lzdGVtKTogVW5pdFN5c3RlbSA9CiAgICBpZiAocHJpbWFyeSA9PSBVbml0U3lzdGVtLklOQ0hFUykgVW5pdFN5c3RlbS5NSUxMSU1FVEVSUyBlbHNlIFVuaXRTeXN0ZW0uSU5DSEVTCgovKioKICogRHVhbC11bml0IHJlbmRlcmluZzogYSBbcHJpbWFyeV0gdmFsdWUgcGx1cyB0aGUgY29udmVydGVkIFtzZWNvbmRhcnldIG9uZS4KICoKICogQk9USCB0ZXJtcyBhbHdheXMga2VlcCB0aGVpciB1bml0IHN1ZmZpeCDigJQgdGhlICJldmVyeSBkaW1lbnNpb24gY2FycmllcyBpdHMgb3duIHVuaXQiIHNhZmV0eQogKiBydWxlOiBvbiBhIHNoZWV0IHRoYXQgbWl4ZXMgdW5pdHMgYSBiYXJlIG51bWJlciBpcyBob3cgYSBzaGFmdCBnZXRzIG1hY2hpbmVkIHdyb25nLgogKgogKiAqKlRoZSBzZWNvbmRhcnkgaXMgZm9ybWF0dGVkIENPTVBBQ1RMWSwgbm90IHdpdGggdGhlIHByaW1hcnkncyBmb3JtYXR0ZXIuKiogQSBjb252ZXJ0ZWQgdmFsdWUgaXMKICogYSBjb3VydGVzeSwgbm90IGEgbWVhc3VyZW1lbnQsIHNvIGl0IHByaW50cyBhdCB0aGUgcHJlY2lzaW9uIHRoZSB1bml0IGRlc2VydmVzIChtbSB0byAxIGRlY2ltYWwsCiAqIHRyYWlsaW5nIHplcm9zIHRyaW1tZWQpIHJhdGhlciB0aGFuIGluaGVyaXRpbmcgYSBkaW1lbnNpb24gZm9ybWF0dGVyJ3MgMyBkZWNpbWFscy4gUmV1c2luZyB0aGUKICogcHJpbWFyeSdzIGZvcm1hdHRlciBwdXQgYFszMzc4LjIwMCBtbV1gIGFuZCBgWzY0OS4yODcgbW1dYCBvbiB0aGUgcmFpbHMgd2hpbGUgdGhlIMOYIGNhbGxvdXRzIG9uCiAqIHRoZSBzYW1lIHNoZWV0IHJlYWQgYFsyNzkuNCBtbV1gIOKAlCB0d28gcHJlY2lzaW9uIGNvbnZlbnRpb25zIHBlciBzaGVldCwgYW5kIHJvdWdobHkgMTcgcHQgb2YKICogbGFiZWwgd2lkdGggcGVyIHJhaWwgc3BlbnQgb24gY29udmVyc2lvbiBub2lzZSAob24tZGV2aWNlIHNoZWV0LCBgZG9jcy9EdWFsVW5pdFN0YWNraW5nX1BMQU4ubWRgCiAqIMKnMWMpLgogKgogKiBUd28gcmVuZGVyaW5ncyBleGlzdCBhbmQgYm90aCBjb21lIGZyb20gaGVyZTogdGhlIGlubGluZSBvbmUtbGluZXIgKGAqRHVhbGAsIHJldHVybmluZyBhCiAqIGBTdHJpbmdgKSBhbmQgdGhlIHR3by10ZXJtIFtEdWFsTGFiZWxdIChgKkR1YWxMYWJlbGApIHRoYXQgYSBzdGFja2VkIGxheW91dCBuZWVkcy4gV2hldGhlciBhCiAqIGR1YWwgbGFiZWwgaXMgU0VUIHN0YWNrZWQgaXMgYSBsYXlvdXQgZGVjaXNpb24gbWFkZSBhdCB0aGUgZHJhdyBzaXRlCiAqIChgdXRpbC9EdWFsTGFiZWxSZW5kZXJlci5rdGApLCBuZXZlciBoZXJlLgogKgogKiBXaGVuIFtkdWFsXSBpcyBmYWxzZSBhbGwgb2YgdGhlc2UgY29sbGFwc2UgdG8gdGhlIHBsYWluIHNpbmdsZS11bml0IGZvcm1hdHRlcnMgYWJvdmUuCiAqLwpwcml2YXRlIGZ1biBjb21wb3NlRHVhbCgKICAgIHByaW1hcnk6IFVuaXRTeXN0ZW0sCiAgICBkdWFsOiBCb29sZWFuLAogICAgZm10OiAoVW5pdFN5c3RlbSkgLT4gU3RyaW5nLAogICAgZm10U2Vjb25kYXJ5OiAoVW5pdFN5c3RlbSkgLT4gU3RyaW5nID0gZm10LAopOiBEdWFsTGFiZWwgewogICAgdmFsIHAgPSBmbXQocHJpbWFyeSkKICAgIGlmICghZHVhbCkgcmV0dXJuIER1YWxMYWJlbC5zaW5nbGUocCkKICAgIHJldHVybiBEdWFsTGFiZWwocCwgZm10U2Vjb25kYXJ5KGR1YWxTZWNvbmRhcnlVbml0KHByaW1hcnkpKSkKfQoKLyoqIER1YWwtYXdhcmUgW2Zvcm1hdExlbkRpbV0sIGlubGluZS4gVGhlIHNlY29uZGFyeSB0YWtlcyB0aGUgY29tcGFjdCBsZW5ndGggZm9ybWF0LiAqLwpmdW4gZm9ybWF0TGVuRGltRHVhbChtbTogRG91YmxlLCBwcmltYXJ5OiBVbml0U3lzdGVtLCBkdWFsOiBCb29sZWFuKTogU3RyaW5nID0KICAgIGZvcm1hdExlbkRpbUR1YWxMYWJlbChtbSwgcHJpbWFyeSwgZHVhbCkuaW5saW5lKCkKCi8qKiBEdWFsLWF3YXJlIFtmb3JtYXRMZW5XaXRoVW5pdF0sIGlubGluZS4gKi8KZnVuIGZvcm1hdExlbldpdGhVbml0RHVhbChtbTogRG91YmxlLCBwcmltYXJ5OiBVbml0U3lzdGVtLCBkdWFsOiBCb29sZWFuKTogU3RyaW5nID0KICAgIGZvcm1hdExlbldpdGhVbml0RHVhbExhYmVsKG1tLCBwcmltYXJ5LCBkdWFsKS5pbmxpbmUoKQoKLyoqIER1YWwtYXdhcmUgW2Zvcm1hdERpYVdpdGhVbml0XSwgaW5saW5lLiAqLwpmdW4gZm9ybWF0RGlhV2l0aFVuaXREdWFsKG1tOiBEb3VibGUsIHByaW1hcnk6IFVuaXRTeXN0ZW0sIGR1YWw6IEJvb2xlYW4pOiBTdHJpbmcgPQogICAgZm9ybWF0RGlhV2l0aFVuaXREdWFsTGFiZWwobW0sIHByaW1hcnksIGR1YWwpLmlubGluZSgpCgovKiogRHVhbC1hd2FyZSBbZm9ybWF0VGhyZWFkRGlhV2l0aFVuaXRdLCBpbmxpbmUuIFRoZSBzZWNvbmRhcnkgdGFrZXMgdGhlIHNhbWUgdGhyZWFkIGZvcm0uICovCmZ1biBmb3JtYXRUaHJlYWREaWFXaXRoVW5pdER1YWwobW06IERvdWJsZSwgcHJpbWFyeTogVW5pdFN5c3RlbSwgZHVhbDogQm9vbGVhbik6IFN0cmluZyA9CiAgICBjb21wb3NlRHVhbChwcmltYXJ5LCBkdWFsLCBmbXQgPSB7IGZvcm1hdFRocmVhZERpYVdpdGhVbml0KG1tLCBpdCkgfSkuaW5saW5lKCkKCi8qKgogKiBbZm9ybWF0TGVuRGltXSBhcyBhIHR3by10ZXJtIGxhYmVsLiBUaGUgcHJpbWFyeSBrZWVwcyB0aGUgZGltZW5zaW9uIGZvcm1hdHRlciAoYSBtbSBQUklNQVJZCiAqIHN0aWxsIHByaW50cyAzIGRlY2ltYWxzIOKAlCB1bmNoYW5nZWQgc2luZ2xlLXVuaXQgb3V0cHV0KTsgdGhlIHNlY29uZGFyeSB0YWtlcyB0aGUgY29tcGFjdAogKiBbZm9ybWF0TGVuV2l0aFVuaXRdIGZvcm0uCiAqLwpmdW4gZm9ybWF0TGVuRGltRHVhbExhYmVsKG1tOiBEb3VibGUsIHByaW1hcnk6IFVuaXRTeXN0ZW0sIGR1YWw6IEJvb2xlYW4pOiBEdWFsTGFiZWwgPQogICAgY29tcG9zZUR1YWwocHJpbWFyeSwgZHVhbCwgZm10ID0geyBmb3JtYXRMZW5EaW0obW0sIGl0KSB9LCBmbXRTZWNvbmRhcnkgPSB7IGZvcm1hdExlbldpdGhVbml0KG1tLCBpdCkgfSkKCi8qKiBbZm9ybWF0TGVuV2l0aFVuaXRdIGFzIGEgdHdvLXRlcm0gbGFiZWwg4oCUIGFscmVhZHkgdGhlIGNvbXBhY3QgZm9ybSBvbiBib3RoIHNpZGVzLiAqLwpmdW4gZm9ybWF0TGVuV2l0aFVuaXREdWFsTGFiZWwobW06IERvdWJsZSwgcHJpbWFyeTogVW5pdFN5c3RlbSwgZHVhbDogQm9vbGVhbik6IER1YWxMYWJlbCA9CiAgICBjb21wb3NlRHVhbChwcmltYXJ5LCBkdWFsLCBmbXQgPSB7IGZvcm1hdExlbldpdGhVbml0KG1tLCBpdCkgfSkKCi8qKiBbZm9ybWF0RGlhV2l0aFVuaXRdIGFzIGEgdHdvLXRlcm0gbGFiZWwg4oCUIGNvbXBhY3QgbW0sIGluY2hlcyB3aG9sZSBvciAzLWRlY2ltYWwgKDQgYXQgYW4gZXhhY3Qgb2RkIHNpeHRlZW50aCkuICovCmZ1biBmb3JtYXREaWFXaXRoVW5pdER1YWxMYWJlbChtbTogRG91YmxlLCBwcmltYXJ5OiBVbml0U3lzdGVtLCBkdWFsOiBCb29sZWFuKTogRHVhbExhYmVsID0KICAgIGNvbXBvc2VEdWFsKHByaW1hcnksIGR1YWwsIGZtdCA9IHsgZm9ybWF0RGlhV2l0aFVuaXQobW0sIGl0KSB9KQo=
+package com.android.shaftschematic.pdf
+
+import com.android.shaftschematic.pdf.notes.DiaToleranceText
+import com.android.shaftschematic.util.DualLabel
+import com.android.shaftschematic.util.LengthFormat
+import com.android.shaftschematic.util.UnitSystem
+import com.android.shaftschematic.util.formatFixedUs
+import com.android.shaftschematic.util.mathRound
+
+/** Printed inch lengths: fractions down to 1/32, the same finest step the input fields show. */
+private val PRINT_LENGTH_INCH_FORMAT = LengthFormat.InchFormatOptions(maxDenominator = 32)
+
+/**
+ * Formats a *length* dimension for PDF labels.
+ *
+ * - Model geometry remains in millimeters.
+ * - In inches mode, prefers mixed fractions to the nearest 1/32 (reduced) — the shop's finest
+ *   step, so a typed `12 11/32` prints as itself, not as `12.344"` (on-device ruling) — with
+ *   fallback to 3-decimal inches.
+ */
+fun formatLenDim(mm: Double, unit: Any?): String {
+    val name = unit?.toString()?.uppercase() ?: "MM"
+    return when {
+        name.contains("INCH") -> LengthFormat.formatInchesSmart(mm / 25.4, PRINT_LENGTH_INCH_FORMAT) + "\""
+        else -> formatFixedUs(mm, 3) + " mm"
+    }
+}
+
+/**
+ * Formats a *length* for footer fields, always including a unit suffix.
+ *
+ * - Inches: the smart inch formatter, fractions to the nearest 1/32 as [formatLenDim].
+ * - Millimeters: uses a compact 1-decimal format to keep footer lines readable.
+ */
+fun formatLenWithUnit(mm: Double, unit: Any?): String {
+    val name = unit?.toString()?.uppercase() ?: "MM"
+    return when {
+        name.contains("INCH") -> LengthFormat.formatInchesSmart(mm / 25.4, PRINT_LENGTH_INCH_FORMAT) + "\""
+        else -> {
+            val s = formatFixedUs(mm, 1).trimEnd('0').trimEnd('.')
+            "$s mm"
+        }
+    }
+}
+
+/**
+ * Formats a *diameter* for footer fields and callouts, always including a unit suffix.
+ *
+ * - Inches: a whole number prints bare (`11"`); anything else prints all three decimals
+ *   (`10.990"`, `10.500"`). Trimming trailing zeros made one sheet read `10.99"` beside `8.266"`
+ *   (on-device report), so a value with any decimal keeps the same three places — and an exact
+ *   odd sixteenth takes its fourth (`10.9375"`, [LengthFormat.formatInchesDecimal]).
+ * - Millimeters: compact 1-decimal, trailing zeros trimmed.
+ */
+fun formatDiaWithUnit(mm: Double, unit: Any?): String {
+    val name = unit?.toString()?.uppercase() ?: "MM"
+    return when {
+        name.contains("INCH") -> {
+            val inches = mm / 25.4
+            val rounded = mathRound(inches)
+            val s = if (kotlin.math.abs(inches - rounded) < 5e-4) {
+                rounded.toString()
+            } else {
+                LengthFormat.formatInchesDecimal(inches)
+            }
+            "$s\""
+        }
+        else -> {
+            val s = formatFixedUs(mm, 1).trimEnd('0').trimEnd('.')
+            "$s mm"
+        }
+    }
+}
+
+/**
+ * A liner or body Ø tolerance as its callout prints it — the two limits a stacked tolerance sets
+ * after the value (`Ø 9.000"` then `+.002` over `-.000`), or null when neither side is > 0.
+ * [plusMm] and [minusMm] are the stored MAGNITUDES of the upper and lower deviation.
+ *
+ * - Inches (drafting practice): sign + three decimals with no leading zero (`+.002`, `-.000`); a
+ *   limit of an inch or more keeps its integer part (`+1.250`). A zero side keeps its sign and
+ *   decimals. Both limits take the same places — four when either needs a fourth to print exactly
+ *   (`+.0005`), never more.
+ * - Millimetres (ISO practice): sign + the fewest decimals (1 to 3) both limits print exactly at,
+ *   shared by the two (`+0.05` / `-0.10`); a zero side prints a bare `0`.
+ *
+ * No unit mark on either limit: they read in the value's unit. Pure — the one formatter behind the
+ * callout builders and their tests.
+ */
+fun formatDiaTolerance(plusMm: Double, minusMm: Double, unit: UnitSystem): DiaToleranceText? {
+    val plus = plusMm.coerceAtLeast(0.0)
+    val minus = minusMm.coerceAtLeast(0.0)
+    if (plus <= 0.0 && minus <= 0.0) return null
+    return if (unit == UnitSystem.INCHES) {
+        val pIn = plus / 25.4
+        val mIn = minus / 25.4
+        fun exactAt(v: Double, d: Int): Boolean {
+            val scaled = v * pow10(d)
+            return kotlin.math.abs(scaled - mathRound(scaled)) < 1e-3
+        }
+        val places = if (exactAt(pIn, 3) && exactAt(mIn, 3)) 3 else 4
+        fun limit(sign: String, v: Double): String {
+            val s = formatFixedUs(v, places)
+            return sign + if (s.startsWith("0.")) s.substring(1) else s
+        }
+        DiaToleranceText(upper = limit("+", pIn), lower = limit("-", mIn))
+    } else {
+        fun exactAt(v: Double, d: Int): Boolean {
+            val scaled = v * pow10(d)
+            return kotlin.math.abs(scaled - mathRound(scaled)) < 1e-2
+        }
+        val places = (1..3).firstOrNull { d -> exactAt(plus, d) && exactAt(minus, d) } ?: 3
+        fun limit(sign: String, v: Double): String =
+            if (v <= 0.0) "0" else sign + formatFixedUs(v, places)
+        DiaToleranceText(upper = limit("+", plus), lower = limit("-", minus))
+    }
+}
+
+/**
+ * A toleranced Ø value as its callout prints it: [formatDiaWithUnit], except that a WHOLE inch
+ * value, which would print bare (`9"`), takes the limits' decimal places (`9.000"`) — drafting
+ * practice sets an inch value and its tolerance to the same places. Millimetres print unchanged.
+ */
+fun formatTolerancedDiaWithUnit(mm: Double, unit: UnitSystem, tolerance: DiaToleranceText): String {
+    val plain = formatDiaWithUnit(mm, unit)
+    if (unit != UnitSystem.INCHES || '.' in plain) return plain
+    val places = tolerance.upper.substringAfter('.', "").length.coerceIn(3, 4)
+    return formatFixedUs(mm / 25.4, places) + "\""
+}
+
+private fun pow10(d: Int): Double {
+    var r = 1.0
+    repeat(d) { r *= 10.0 }
+    return r
+}
+
+/**
+ * Formats a THREAD's major diameter for the footer's "Thread:" line — the one exception to the
+ * three-decimal diameter rule of [formatDiaWithUnit] (on-device ruling).
+ *
+ * - Inches: a size on the 1/32 grid prints as its fraction, exactly as the thread's length on
+ *   the same line does (`5 1/2"`, `3 3/4"`, a whole number bare) — a decimal major Ø beside a
+ *   fractional length mixed two notations within one thread callout (on-device report). A size
+ *   off that grid prints at most three decimals with trailing zeros dropped (`4.123"`). A
+ *   thread's major Ø is a nominal size, called out the way it is written, not a ground
+ *   diameter read off a micrometer.
+ * - Millimeters: the same compact 1-decimal form as [formatDiaWithUnit].
+ */
+fun formatThreadDiaWithUnit(mm: Double, unit: Any?): String {
+    val name = unit?.toString()?.uppercase() ?: "MM"
+    if (!name.contains("INCH")) return formatDiaWithUnit(mm, unit)
+    val inches = mm / 25.4
+    val onGrid = LengthFormat.formatInchesSmart(inches, PRINT_LENGTH_INCH_FORMAT)
+    val s = if ('.' !in onGrid) onGrid
+    else LengthFormat.formatInchesDecimal(inches).trimEnd('0').trimEnd('.')
+    return "$s\""
+}
+
+/**
+ * The unit a dual value's SECONDARY term prints in — simply the other one.
+ */
+fun dualSecondaryUnit(primary: UnitSystem): UnitSystem =
+    if (primary == UnitSystem.INCHES) UnitSystem.MILLIMETERS else UnitSystem.INCHES
+
+/**
+ * Dual-unit rendering: a [primary] value plus the converted [secondary] one.
+ *
+ * BOTH terms always keep their unit suffix — the "every dimension carries its own unit" safety
+ * rule: on a sheet that mixes units a bare number is how a shaft gets machined wrong.
+ *
+ * **The secondary is formatted COMPACTLY, not with the primary's formatter.** A converted value is
+ * a courtesy, not a measurement, so it prints at the precision the unit deserves (mm to 1 decimal,
+ * trailing zeros trimmed) rather than inheriting a dimension formatter's 3 decimals. Reusing the
+ * primary's formatter put `[3378.200 mm]` and `[649.287 mm]` on the rails while the Ø callouts on
+ * the same sheet read `[279.4 mm]` — two precision conventions per sheet, and roughly 17 pt of
+ * label width per rail spent on conversion noise (on-device sheet, `docs/DualUnitStacking_PLAN.md`
+ * §1c).
+ *
+ * Two renderings exist and both come from here: the inline one-liner (`*Dual`, returning a
+ * `String`) and the two-term [DualLabel] (`*DualLabel`) that a stacked layout needs. Whether a
+ * dual label is SET stacked is a layout decision made at the draw site
+ * (`util/DualLabelRenderer.kt`), never here.
+ *
+ * When [dual] is false all of these collapse to the plain single-unit formatters above.
+ */
+private fun composeDual(
+    primary: UnitSystem,
+    dual: Boolean,
+    fmt: (UnitSystem) -> String,
+    fmtSecondary: (UnitSystem) -> String = fmt,
+): DualLabel {
+    val p = fmt(primary)
+    if (!dual) return DualLabel.single(p)
+    return DualLabel(p, fmtSecondary(dualSecondaryUnit(primary)))
+}
+
+/** Dual-aware [formatLenDim], inline. The secondary takes the compact length format. */
+fun formatLenDimDual(mm: Double, primary: UnitSystem, dual: Boolean): String =
+    formatLenDimDualLabel(mm, primary, dual).inline()
+
+/** Dual-aware [formatLenWithUnit], inline. */
+fun formatLenWithUnitDual(mm: Double, primary: UnitSystem, dual: Boolean): String =
+    formatLenWithUnitDualLabel(mm, primary, dual).inline()
+
+/** Dual-aware [formatDiaWithUnit], inline. */
+fun formatDiaWithUnitDual(mm: Double, primary: UnitSystem, dual: Boolean): String =
+    formatDiaWithUnitDualLabel(mm, primary, dual).inline()
+
+/** Dual-aware [formatThreadDiaWithUnit], inline. The secondary takes the same thread form. */
+fun formatThreadDiaWithUnitDual(mm: Double, primary: UnitSystem, dual: Boolean): String =
+    composeDual(primary, dual, fmt = { formatThreadDiaWithUnit(mm, it) }).inline()
+
+/**
+ * [formatLenDim] as a two-term label. The primary keeps the dimension formatter (a mm PRIMARY
+ * still prints 3 decimals — unchanged single-unit output); the secondary takes the compact
+ * [formatLenWithUnit] form.
+ */
+fun formatLenDimDualLabel(mm: Double, primary: UnitSystem, dual: Boolean): DualLabel =
+    composeDual(primary, dual, fmt = { formatLenDim(mm, it) }, fmtSecondary = { formatLenWithUnit(mm, it) })
+
+/** [formatLenWithUnit] as a two-term label — already the compact form on both sides. */
+fun formatLenWithUnitDualLabel(mm: Double, primary: UnitSystem, dual: Boolean): DualLabel =
+    composeDual(primary, dual, fmt = { formatLenWithUnit(mm, it) })
+
+/** [formatDiaWithUnit] as a two-term label — compact mm, inches whole or 3-decimal (4 at an exact odd sixteenth). */
+fun formatDiaWithUnitDualLabel(mm: Double, primary: UnitSystem, dual: Boolean): DualLabel =
+    composeDual(primary, dual, fmt = { formatDiaWithUnit(mm, it) })

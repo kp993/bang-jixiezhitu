@@ -1,1 +1,56 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5zY3JlZW4KCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkFycmFuZ2VtZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkV4cGVyaW1lbnRhbExheW91dEFwaQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5GbG93Um93CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkZsb3dSb3dTY29wZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuVGV4dAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuQWxpZ25tZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnRleHQuVGV4dFN0eWxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnRleHQuZm9udC5Gb250RmFtaWx5CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuRHAKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcAoKLyoqCiAqIEEgY2hpcCdzIGxhYmVsOiBvbmUgbGluZSwgbmV2ZXIgYnJva2VuIGluc2lkZSBhIHdvcmQuCiAqCiAqIEEgY2hpcCBzcXVlZXplZCBieSBpdHMgcm93IHdyYXBzIGl0cyBsYWJlbCB3aGVyZXZlciB0aGUgd2lkdGggcnVucyBvdXQg4oCUICJGIC8gVyAvIEQiIG9uZSBsZXR0ZXIKICogcGVyIGxpbmUsICJQb3J0ciAvIGFpdCIg4oCUIGF0IGEgbGFyZ2Ugc3lzdGVtIGZvbnQgKG9uLWRldmljZSByZXBvcnQsIDEzMCUgYW5kIDIwMCUpLiBBIGxhYmVsCiAqIHRoYXQgY2Fubm90IHdyYXAga2VlcHMgdGhlIGNoaXAgaXRzIG5hdHVyYWwgd2lkdGg7IFtDaGlwRmxvd1Jvd10gaXMgd2hhdCB0aGVuIGZpbmRzIGl0IHJvb20uCiAqLwpAQ29tcG9zYWJsZQppbnRlcm5hbCBmdW4gQ2hpcExhYmVsKAogICAgdGV4dDogU3RyaW5nLAogICAgc3R5bGU6IFRleHRTdHlsZT8gPSBudWxsLAogICAgZm9udEZhbWlseTogRm9udEZhbWlseT8gPSBudWxsLAopIHsKICAgIGlmIChzdHlsZSAhPSBudWxsKSB7CiAgICAgICAgVGV4dCh0ZXh0LCBzdHlsZSA9IHN0eWxlLCBmb250RmFtaWx5ID0gZm9udEZhbWlseSwgbWF4TGluZXMgPSAxLCBzb2Z0V3JhcCA9IGZhbHNlKQogICAgfSBlbHNlIHsKICAgICAgICBUZXh0KHRleHQsIGZvbnRGYW1pbHkgPSBmb250RmFtaWx5LCBtYXhMaW5lcyA9IDEsIHNvZnRXcmFwID0gZmFsc2UpCiAgICB9Cn0KCi8qKgogKiBBIHJvdyBvZiBjaGlwcyB0aGF0IG1vdmVzIGEgY2hpcCB0aGF0IGRvZXMgbm90IGZpdCBvbnRvIGEgc2Vjb25kIGxpbmUgcmF0aGVyIHRoYW4gc3F1ZWV6aW5nCiAqIGl0LiBXaGlsZSBldmVyeXRoaW5nIGZpdHMgaXQgbGF5cyBvdXQgYXMgdGhlIHBsYWluIGNlbnRyZWQgW2FuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuUm93XQogKiBpdCByZXBsYWNlcywgc28gdGhlIGRlZmF1bHQgZm9udCBzY2FsZSBpcyB1bmNoYW5nZWQuCiAqCiAqIFtzcGFjaW5nXSBpcyB0aGUgZ2FwIGJldHdlZW4gaXRlbXM7IHJvd3Mgd2hvc2UgY2hpcHMgY2FycnkgdGhlaXIgb3duIGVuZCBwYWRkaW5nIHBhc3MgMC4KICovCkBPcHRJbihFeHBlcmltZW50YWxMYXlvdXRBcGk6OmNsYXNzKQpAQ29tcG9zYWJsZQppbnRlcm5hbCBmdW4gQ2hpcEZsb3dSb3coCiAgICBtb2RpZmllcjogTW9kaWZpZXIgPSBNb2RpZmllciwKICAgIHNwYWNpbmc6IERwID0gOC5kcCwKICAgIGNvbnRlbnQ6IEBDb21wb3NhYmxlIEZsb3dSb3dTY29wZS4oKSAtPiBVbml0LAopIHsKICAgIEZsb3dSb3coCiAgICAgICAgbW9kaWZpZXIgPSBtb2RpZmllciwKICAgICAgICBob3Jpem9udGFsQXJyYW5nZW1lbnQgPSBBcnJhbmdlbWVudC5zcGFjZWRCeShzcGFjaW5nKSwKICAgICAgICBpdGVtVmVydGljYWxBbGlnbm1lbnQgPSBBbGlnbm1lbnQuQ2VudGVyVmVydGljYWxseSwKICAgICAgICBjb250ZW50ID0gY29udGVudCwKICAgICkKfQo=
+package com.android.shaftschematic.ui.screen
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
+import androidx.compose.foundation.layout.FlowRowScope
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.font.FontFamily
+import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.unit.dp
+
+/**
+ * A chip's label: one line, never broken inside a word.
+ *
+ * A chip squeezed by its row wraps its label wherever the width runs out — "F / W / D" one letter
+ * per line, "Portr / ait" — at a large system font (on-device report, 130% and 200%). A label
+ * that cannot wrap keeps the chip its natural width; [ChipFlowRow] is what then finds it room.
+ */
+@Composable
+internal fun ChipLabel(
+    text: String,
+    style: TextStyle? = null,
+    fontFamily: FontFamily? = null,
+) {
+    if (style != null) {
+        Text(text, style = style, fontFamily = fontFamily, maxLines = 1, softWrap = false)
+    } else {
+        Text(text, fontFamily = fontFamily, maxLines = 1, softWrap = false)
+    }
+}
+
+/**
+ * A row of chips that moves a chip that does not fit onto a second line rather than squeezing
+ * it. While everything fits it lays out as the plain centred [androidx.compose.foundation.layout.Row]
+ * it replaces, so the default font scale is unchanged.
+ *
+ * [spacing] is the gap between items; rows whose chips carry their own end padding pass 0.
+ */
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+internal fun ChipFlowRow(
+    modifier: Modifier = Modifier,
+    spacing: Dp = 8.dp,
+    content: @Composable FlowRowScope.() -> Unit,
+) {
+    FlowRow(
+        modifier = modifier,
+        horizontalArrangement = Arrangement.spacedBy(spacing),
+        itemVerticalAlignment = Alignment.CenterVertically,
+        content = content,
+    )
+}

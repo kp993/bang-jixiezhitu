@@ -1,1 +1,88 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsCgppbXBvcnQga290bGluLm1hdGguYWJzCmltcG9ydCBrb3RsaW4ubWF0aC5mbG9vcgppbXBvcnQga290bGluLm1hdGgucm91bmRUb0ludAoKb2JqZWN0IExlbmd0aEZvcm1hdCB7CgogICAgZGF0YSBjbGFzcyBJbmNoRm9ybWF0T3B0aW9ucygKICAgICAgICB2YWwgbWF4RGVub21pbmF0b3I6IEludCA9IDE2LAogICAgICAgIHZhbCBzbmFwVG9sZXJhbmNlSW5jaGVzOiBEb3VibGUgPSAxZS00LCAvLyB+MC4wMDAxIiDiiYggMC4wMDI1IG1tCiAgICAgICAgdmFsIGRlY2ltYWxQbGFjZXM6IEludCA9IDMKICAgICkKCiAgICAvKioKICAgICAqIEZyYWN0aW9ucyBjb21lIG91dCBhcyBwbGFpbiBgbi9kYCwgbmV2ZXIgYXMgYSBVbmljb2RlIHZ1bGdhciBnbHlwaC4KICAgICAqCiAgICAgKiBUaGUgdHlwb2dyYXBoeSBpcyB0aGUgcmVuZGVyZXIncyBqb2IgKFtGcmFjdGlvblRleHRdIC8gW0ZyYWN0aW9uVGV4dFJlbmRlcmVyXSBidWlsZCB0aGUKICAgICAqIHN0YWNrZWQgZnJhY3Rpb24gYXQgdGhlIGRyYXcgc2l0ZSksIGFuZCBhIGZvbnQgb25seSBjYXJyaWVzIHZ1bGdhciBnbHlwaHMgZm9yIGEgaGFuZGZ1bAogICAgICogb2YgZGVub21pbmF0b3JzIOKAlCB3aGljaCBpcyB3aGF0IG1hZGUgYSBzaGVldCBtaXggYSBwcm9wZXIgYOKFnWAgd2l0aCBhIHR5cGVkLW91dCBgMTEvMTZgLgogICAgICogT25lIHNwZWxsaW5nIGluLCBvbmUgbG9vayBvdXQuCiAgICAgKi8KICAgIGZ1biBmb3JtYXRJbmNoZXNTbWFydChpbmNoZXM6IERvdWJsZSwgb3B0czogSW5jaEZvcm1hdE9wdGlvbnMgPSBJbmNoRm9ybWF0T3B0aW9ucygpKTogU3RyaW5nIHsKICAgICAgICBpZiAoYWJzKGluY2hlcykgPCAxZS05KSByZXR1cm4gIjAuIiArICIwIi5yZXBlYXQob3B0cy5kZWNpbWFsUGxhY2VzKQoKICAgICAgICB2YWwgc2lnbiA9IGlmIChpbmNoZXMgPCAwKSAiLSIgZWxzZSAiIgogICAgICAgIHZhbCBhID0gYWJzKGluY2hlcykKCiAgICAgICAgdmFsIGRlbiA9IG9wdHMubWF4RGVub21pbmF0b3IKICAgICAgICB2YWwgblJvdW5kZWQgPSAoYSAqIGRlbikucm91bmRUb0ludCgpCiAgICAgICAgdmFsIHNuYXBwZWQgPSBuUm91bmRlZC50b0RvdWJsZSgpIC8gZGVuCgogICAgICAgIGlmIChhYnMoYSAtIHNuYXBwZWQpIDw9IG9wdHMuc25hcFRvbGVyYW5jZUluY2hlcykgewogICAgICAgICAgICB2YWwgd2hvbGUgPSBmbG9vcihzbmFwcGVkKS50b0ludCgpCiAgICAgICAgICAgIHZhciBuID0gKChzbmFwcGVkIC0gd2hvbGUpICogZGVuKS5yb3VuZFRvSW50KCkKCiAgICAgICAgICAgIHZhciB3ID0gd2hvbGUKICAgICAgICAgICAgaWYgKG4gPj0gZGVuKSB7CiAgICAgICAgICAgICAgICB3ICs9IDEKICAgICAgICAgICAgICAgIG4gLT0gZGVuCiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIGlmIChuID09IDApIHJldHVybiBzaWduICsgdy50b1N0cmluZygpCgogICAgICAgICAgICB2YWwgZyA9IGdjZChuLCBkZW4pCiAgICAgICAgICAgIHZhbCBubiA9IG4gLyBnCiAgICAgICAgICAgIHZhbCBkZCA9IGRlbiAvIGcKCiAgICAgICAgICAgIHZhbCBmcmFjID0gIiRubi8kZGQiCiAgICAgICAgICAgIHJldHVybiBpZiAodyA9PSAwKSAiJHNpZ24kZnJhYyIgZWxzZSAiJHNpZ24kdyAkZnJhYyIKICAgICAgICB9CgogICAgICAgIHJldHVybiBzaWduICsgZm9ybWF0RGVjaW1hbChhLCBvcHRzLmRlY2ltYWxQbGFjZXMpCiAgICB9CgogICAgLyoqCiAgICAgKiBEZWNpbWFsIGluY2hlcyBmb3IgcHJpbnQ6IHRocmVlIHBsYWNlcywgRk9VUiB3aGVuIHRoZSB2YWx1ZSBpcyBleGFjdGx5IGFuIG9kZCBzaXh0ZWVudGgKICAgICAqIChgMTUvMTZgID0gYDAuOTM3NWApLCBzbyBhIGZyYWN0aW9uIHdob3NlIGRlY2ltYWwgZW5kcyBpbiB0aGUgZm91cnRoIHBsYWNlIHByaW50cyBleGFjdGx5CiAgICAgKiBpbnN0ZWFkIG9mIHJvdW5kZWQgYXQgdGhlIHRob3VzYW5kdGggKG9uLWRldmljZSBydWxpbmcpLiBBbiBvZGQgMzJuZCBzdGlsbCBwcmludHMgYXQgdGhyZWUKICAgICAqIOKAlCB0aGUgcnVsaW5nIGtlZXBzIHRoZSB0eXBpY2FsIHRocmVlIGFuZCBzcGVuZHMgYSBmb3VydGggcGxhY2Ugb25seSB3aGVyZSBpdCBpcyBleGFjdC4KICAgICAqLwogICAgZnVuIGZvcm1hdEluY2hlc0RlY2ltYWwoaW5jaGVzOiBEb3VibGUpOiBTdHJpbmcgewogICAgICAgIHZhbCBzaXh0ZWVudGhzID0gaW5jaGVzICogMTYuMAogICAgICAgIHZhbCBuID0gc2l4dGVlbnRocy5yb3VuZFRvSW50KCkKICAgICAgICB2YWwgZXhhY3RPZGRTaXh0ZWVudGggPSBuICUgMiAhPSAwICYmIGFicyhpbmNoZXMgLSBuIC8gMTYuMCkgPD0gU0lYVEVFTlRIX1RPTEVSQU5DRV9JTgogICAgICAgIHJldHVybiBmb3JtYXREZWNpbWFsKGluY2hlcywgaWYgKGV4YWN0T2RkU2l4dGVlbnRoKSA0IGVsc2UgMykKICAgIH0KCiAgICAvKioKICAgICAqIEhvdyBuZWFyIGFuIG9kZCBzaXh0ZWVudGggYSB2YWx1ZSBtdXN0IHNpdCB0byBwcmludCBpdHMgZm91cnRoIHBsYWNlLiBBIGRpYW1ldGVyJ3MgYEZsb2F0YAogICAgICogc3RvcmFnZSBub2lzZSBpcyB1bmRlciAwLjAwMDAwM+KAszsgYSB0eXBlZCBgMTAuOTM3NGAgaXMgbm90IGAxMCAxNS8xNmAgYW5kIGtlZXBzIHRocmVlIHBsYWNlcy4KICAgICAqLwogICAgcHJpdmF0ZSBjb25zdCB2YWwgU0lYVEVFTlRIX1RPTEVSQU5DRV9JTiA9IDFlLTUKCiAgICBwcml2YXRlIGZ1biBmb3JtYXREZWNpbWFsKHZhbHVlOiBEb3VibGUsIHBsYWNlczogSW50KTogU3RyaW5nID0KICAgICAgICBmb3JtYXRGaXhlZFVzKHZhbHVlLCBwbGFjZXMpCgogICAgcHJpdmF0ZSBmdW4gZ2NkKGE6IEludCwgYjogSW50KTogSW50IHsKICAgICAgICB2YXIgeCA9IGFicyhhKQogICAgICAgIHZhciB5ID0gYWJzKGIpCiAgICAgICAgd2hpbGUgKHkgIT0gMCkgewogICAgICAgICAgICB2YWwgdCA9IHggJSB5CiAgICAgICAgICAgIHggPSB5CiAgICAgICAgICAgIHkgPSB0CiAgICAgICAgfQogICAgICAgIHJldHVybiBpZiAoeCA9PSAwKSAxIGVsc2UgeAogICAgfQp9Cg==
+package com.android.shaftschematic.util
+
+import kotlin.math.abs
+import kotlin.math.floor
+import kotlin.math.roundToInt
+
+object LengthFormat {
+
+    data class InchFormatOptions(
+        val maxDenominator: Int = 16,
+        val snapToleranceInches: Double = 1e-4, // ~0.0001" ≈ 0.0025 mm
+        val decimalPlaces: Int = 3
+    )
+
+    /**
+     * Fractions come out as plain `n/d`, never as a Unicode vulgar glyph.
+     *
+     * The typography is the renderer's job ([FractionText] / [FractionTextRenderer] build the
+     * stacked fraction at the draw site), and a font only carries vulgar glyphs for a handful
+     * of denominators — which is what made a sheet mix a proper `⅝` with a typed-out `11/16`.
+     * One spelling in, one look out.
+     */
+    fun formatInchesSmart(inches: Double, opts: InchFormatOptions = InchFormatOptions()): String {
+        if (abs(inches) < 1e-9) return "0." + "0".repeat(opts.decimalPlaces)
+
+        val sign = if (inches < 0) "-" else ""
+        val a = abs(inches)
+
+        val den = opts.maxDenominator
+        val nRounded = (a * den).roundToInt()
+        val snapped = nRounded.toDouble() / den
+
+        if (abs(a - snapped) <= opts.snapToleranceInches) {
+            val whole = floor(snapped).toInt()
+            var n = ((snapped - whole) * den).roundToInt()
+
+            var w = whole
+            if (n >= den) {
+                w += 1
+                n -= den
+            }
+
+            if (n == 0) return sign + w.toString()
+
+            val g = gcd(n, den)
+            val nn = n / g
+            val dd = den / g
+
+            val frac = "$nn/$dd"
+            return if (w == 0) "$sign$frac" else "$sign$w $frac"
+        }
+
+        return sign + formatDecimal(a, opts.decimalPlaces)
+    }
+
+    /**
+     * Decimal inches for print: three places, FOUR when the value is exactly an odd sixteenth
+     * (`15/16` = `0.9375`), so a fraction whose decimal ends in the fourth place prints exactly
+     * instead of rounded at the thousandth (on-device ruling). An odd 32nd still prints at three
+     * — the ruling keeps the typical three and spends a fourth place only where it is exact.
+     */
+    fun formatInchesDecimal(inches: Double): String {
+        val sixteenths = inches * 16.0
+        val n = sixteenths.roundToInt()
+        val exactOddSixteenth = n % 2 != 0 && abs(inches - n / 16.0) <= SIXTEENTH_TOLERANCE_IN
+        return formatDecimal(inches, if (exactOddSixteenth) 4 else 3)
+    }
+
+    /**
+     * How near an odd sixteenth a value must sit to print its fourth place. A diameter's `Float`
+     * storage noise is under 0.000003″; a typed `10.9374` is not `10 15/16` and keeps three places.
+     */
+    private const val SIXTEENTH_TOLERANCE_IN = 1e-5
+
+    private fun formatDecimal(value: Double, places: Int): String =
+        formatFixedUs(value, places)
+
+    private fun gcd(a: Int, b: Int): Int {
+        var x = abs(a)
+        var y = abs(b)
+        while (y != 0) {
+            val t = x % y
+            x = y
+            y = t
+        }
+        return if (x == 0) 1 else x
+    }
+}

@@ -1,1 +1,114 @@
-QGZpbGU6U3VwcHJlc3MoIk5PVEhJTkdfVE9fSU5MSU5FIikKCnBhY2thZ2UgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2Z4CgovKioKICogU3Ryb2tlLCBmaWxsIGFuZCB0ZXh0IHN0YXRlIGZvciBhIGRyYXcgY2FsbC4KICoKICogT24gQW5kcm9pZCB0aGlzIElTIGBhbmRyb2lkLmdyYXBoaWNzLlBhaW50YCAoYW4gYGFjdHVhbCB0eXBlYWxpYXNgKS4gVGhlIGNsYXNzIGRlY2xhcmVzIHRoZQogKiBKYXZhIGFjY2Vzc29yIG1ldGhvZHM7IHRoZSBwcm9wZXJ0eSBzcGVsbGluZ3MgdGhlIGRyYXdpbmcgY29kZSB3cml0ZXMgKGBwYWludC50ZXh0U2l6ZSA9IOKApmAsCiAqIGBwYWludC5zdHlsZWAsIGBwYWludC5mb250TWV0cmljc2ApIGFyZSB0aGUgaW5saW5lIGV4dGVuc2lvbnMgYmVsb3csIGVhY2ggZm9yd2FyZGluZyB0byB0aGUgb25lCiAqIGFjY2Vzc29yIHRoZSBKYXZhIHN5bnRoZXRpYyBwcm9wZXJ0eSBjYWxscywgc28gYW4gQW5kcm9pZCBidWlsZCBtYWtlcyB0aGUgc2FtZSBjYWxscyBpbiB0aGUKICogc2FtZSBvcmRlci4gVGhlIGNvcHkgY29uc3RydWN0b3IgY29waWVzIGV2ZXJ5IHBpZWNlIG9mIHN0YXRlLCB0eXBlZmFjZSBhbmQgcGF0aCBlZmZlY3QgaW5jbHVkZWQuCiAqLwpleHBlY3Qgb3BlbiBjbGFzcyBQYWludCB7CiAgICBjb25zdHJ1Y3RvcigpCiAgICBjb25zdHJ1Y3RvcihmbGFnczogSW50KQogICAgY29uc3RydWN0b3IocGFpbnQ6IFBhaW50KQoKICAgIGZ1biBnZXRUZXh0U2l6ZSgpOiBGbG9hdAogICAgZnVuIHNldFRleHRTaXplKHRleHRTaXplOiBGbG9hdCkKICAgIGZ1biBnZXRTdHJva2VXaWR0aCgpOiBGbG9hdAogICAgZnVuIHNldFN0cm9rZVdpZHRoKHdpZHRoOiBGbG9hdCkKICAgIGZ1biBnZXRTdHlsZSgpOiBQYWludFN0eWxlCiAgICBmdW4gc2V0U3R5bGUoc3R5bGU6IFBhaW50U3R5bGUpCiAgICBmdW4gZ2V0Q29sb3IoKTogSW50CiAgICBmdW4gc2V0Q29sb3IoY29sb3I6IEludCkKICAgIGZ1biBnZXRBbHBoYSgpOiBJbnQKICAgIGZ1biBzZXRBbHBoYShhOiBJbnQpCiAgICBmdW4gZ2V0VGV4dEFsaWduKCk6IFBhaW50QWxpZ24KICAgIGZ1biBzZXRUZXh0QWxpZ24oYWxpZ246IFBhaW50QWxpZ24pCiAgICBmdW4gZ2V0VHlwZWZhY2UoKTogVHlwZWZhY2U/CiAgICBmdW4gc2V0VHlwZWZhY2UodHlwZWZhY2U6IFR5cGVmYWNlPyk6IFR5cGVmYWNlPwogICAgZnVuIGlzQW50aUFsaWFzKCk6IEJvb2xlYW4KICAgIGZ1biBzZXRBbnRpQWxpYXMoYWE6IEJvb2xlYW4pCiAgICBmdW4gaXNGYWtlQm9sZFRleHQoKTogQm9vbGVhbgogICAgZnVuIHNldEZha2VCb2xkVGV4dChmYWtlQm9sZFRleHQ6IEJvb2xlYW4pCiAgICBmdW4gZ2V0U3Ryb2tlQ2FwKCk6IFBhaW50Q2FwCiAgICBmdW4gc2V0U3Ryb2tlQ2FwKGNhcDogUGFpbnRDYXApCiAgICBmdW4gZ2V0UGF0aEVmZmVjdCgpOiBQYXRoRWZmZWN0PwogICAgZnVuIHNldFBhdGhFZmZlY3QoZWZmZWN0OiBQYXRoRWZmZWN0Pyk6IFBhdGhFZmZlY3Q/CiAgICBmdW4gZ2V0Rm9udE1ldHJpY3MoKTogRm9udE1ldHJpY3MKCiAgICBmdW4gbWVhc3VyZVRleHQodGV4dDogU3RyaW5nKTogRmxvYXQKICAgIGZ1biBnZXRUZXh0Qm91bmRzKHRleHQ6IFN0cmluZywgc3RhcnQ6IEludCwgZW5kOiBJbnQsIGJvdW5kczogUmVjdCkKfQoKLyoqIGBQYWludC5BTlRJX0FMSUFTX0ZMQUdgIOKAlCB0aGUgY29uc3RydWN0b3IgZmxhZyB0aGF0IHR1cm5zIGFudGktYWxpYXNpbmcgb24uICovCmNvbnN0IHZhbCBBTlRJX0FMSUFTX0ZMQUc6IEludCA9IDEKCi8qKiBgUGFpbnQuU3R5bGVgIG9uIEFuZHJvaWQuICovCmV4cGVjdCBlbnVtIGNsYXNzIFBhaW50U3R5bGUgeyBGSUxMLCBTVFJPS0UsIEZJTExfQU5EX1NUUk9LRSB9CgovKiogYFBhaW50LkFsaWduYCBvbiBBbmRyb2lkLiAqLwpleHBlY3QgZW51bSBjbGFzcyBQYWludEFsaWduIHsgTEVGVCwgQ0VOVEVSLCBSSUdIVCB9CgovKiogYFBhaW50LkNhcGAgb24gQW5kcm9pZC4gKi8KZXhwZWN0IGVudW0gY2xhc3MgUGFpbnRDYXAgeyBCVVRULCBST1VORCwgU1FVQVJFIH0KCi8qKiBgUGFpbnQuRm9udE1ldHJpY3NgIG9uIEFuZHJvaWQ6IHRoZSBmYWNlJ3MgZXh0ZW50cyBhdCB0aGUgcGFpbnQncyBzaXplLCBpbiBpdHMgb3duIHVuaXRzLiAqLwpleHBlY3Qgb3BlbiBjbGFzcyBGb250TWV0cmljcwoKLyoqIERpc3RhbmNlIGZyb20gdGhlIGJhc2VsaW5lIHRvIHRoZSB0b3Agb2YgdGhlIHRhbGxlc3QgZ2x5cGgg4oCUIG5lZ2F0aXZlLCBhYm92ZSB0aGUgYmFzZWxpbmUuICovCmV4cGVjdCB2YWwgRm9udE1ldHJpY3MuYXNjZW50OiBGbG9hdAoKLyoqIERpc3RhbmNlIGZyb20gdGhlIGJhc2VsaW5lIHRvIHRoZSBib3R0b20gb2YgdGhlIGxvd2VzdCBnbHlwaCDigJQgcG9zaXRpdmUsIGJlbG93IGl0LiAqLwpleHBlY3QgdmFsIEZvbnRNZXRyaWNzLmRlc2NlbnQ6IEZsb2F0CgppbmxpbmUgdmFyIFBhaW50LnRleHRTaXplOiBGbG9hdAogICAgZ2V0KCkgPSBnZXRUZXh0U2l6ZSgpCiAgICBzZXQodmFsdWUpIHsgc2V0VGV4dFNpemUodmFsdWUpIH0KCmlubGluZSB2YXIgUGFpbnQuc3Ryb2tlV2lkdGg6IEZsb2F0CiAgICBnZXQoKSA9IGdldFN0cm9rZVdpZHRoKCkKICAgIHNldCh2YWx1ZSkgeyBzZXRTdHJva2VXaWR0aCh2YWx1ZSkgfQoKaW5saW5lIHZhciBQYWludC5zdHlsZTogUGFpbnRTdHlsZQogICAgZ2V0KCkgPSBnZXRTdHlsZSgpCiAgICBzZXQodmFsdWUpIHsgc2V0U3R5bGUodmFsdWUpIH0KCmlubGluZSB2YXIgUGFpbnQuY29sb3I6IEludAogICAgZ2V0KCkgPSBnZXRDb2xvcigpCiAgICBzZXQodmFsdWUpIHsgc2V0Q29sb3IodmFsdWUpIH0KCi8qKiBSZXBsYWNlcyBvbmx5IHRoZSBhbHBoYSBjaGFubmVsIG9mIFtjb2xvcl0uICovCmlubGluZSB2YXIgUGFpbnQuYWxwaGE6IEludAogICAgZ2V0KCkgPSBnZXRBbHBoYSgpCiAgICBzZXQodmFsdWUpIHsgc2V0QWxwaGEodmFsdWUpIH0KCmlubGluZSB2YXIgUGFpbnQudGV4dEFsaWduOiBQYWludEFsaWduCiAgICBnZXQoKSA9IGdldFRleHRBbGlnbigpCiAgICBzZXQodmFsdWUpIHsgc2V0VGV4dEFsaWduKHZhbHVlKSB9CgppbmxpbmUgdmFyIFBhaW50LnR5cGVmYWNlOiBUeXBlZmFjZT8KICAgIGdldCgpID0gZ2V0VHlwZWZhY2UoKQogICAgc2V0KHZhbHVlKSB7IHNldFR5cGVmYWNlKHZhbHVlKSB9CgppbmxpbmUgdmFyIFBhaW50LmlzQW50aUFsaWFzOiBCb29sZWFuCiAgICBnZXQoKSA9IGlzQW50aUFsaWFzKCkKICAgIHNldCh2YWx1ZSkgeyBzZXRBbnRpQWxpYXModmFsdWUpIH0KCmlubGluZSB2YXIgUGFpbnQuaXNGYWtlQm9sZFRleHQ6IEJvb2xlYW4KICAgIGdldCgpID0gaXNGYWtlQm9sZFRleHQoKQogICAgc2V0KHZhbHVlKSB7IHNldEZha2VCb2xkVGV4dCh2YWx1ZSkgfQoKaW5saW5lIHZhciBQYWludC5zdHJva2VDYXA6IFBhaW50Q2FwCiAgICBnZXQoKSA9IGdldFN0cm9rZUNhcCgpCiAgICBzZXQodmFsdWUpIHsgc2V0U3Ryb2tlQ2FwKHZhbHVlKSB9CgppbmxpbmUgdmFyIFBhaW50LnBhdGhFZmZlY3Q6IFBhdGhFZmZlY3Q/CiAgICBnZXQoKSA9IGdldFBhdGhFZmZlY3QoKQogICAgc2V0KHZhbHVlKSB7IHNldFBhdGhFZmZlY3QodmFsdWUpIH0KCmlubGluZSB2YWwgUGFpbnQuZm9udE1ldHJpY3M6IEZvbnRNZXRyaWNzCiAgICBnZXQoKSA9IGdldEZvbnRNZXRyaWNzKCkK
+@file:Suppress("NOTHING_TO_INLINE")
+
+package com.android.shaftschematic.gfx
+
+/**
+ * Stroke, fill and text state for a draw call.
+ *
+ * On Android this IS `android.graphics.Paint` (an `actual typealias`). The class declares the
+ * Java accessor methods; the property spellings the drawing code writes (`paint.textSize = …`,
+ * `paint.style`, `paint.fontMetrics`) are the inline extensions below, each forwarding to the one
+ * accessor the Java synthetic property calls, so an Android build makes the same calls in the
+ * same order. The copy constructor copies every piece of state, typeface and path effect included.
+ */
+expect open class Paint {
+    constructor()
+    constructor(flags: Int)
+    constructor(paint: Paint)
+
+    fun getTextSize(): Float
+    fun setTextSize(textSize: Float)
+    fun getStrokeWidth(): Float
+    fun setStrokeWidth(width: Float)
+    fun getStyle(): PaintStyle
+    fun setStyle(style: PaintStyle)
+    fun getColor(): Int
+    fun setColor(color: Int)
+    fun getAlpha(): Int
+    fun setAlpha(a: Int)
+    fun getTextAlign(): PaintAlign
+    fun setTextAlign(align: PaintAlign)
+    fun getTypeface(): Typeface?
+    fun setTypeface(typeface: Typeface?): Typeface?
+    fun isAntiAlias(): Boolean
+    fun setAntiAlias(aa: Boolean)
+    fun isFakeBoldText(): Boolean
+    fun setFakeBoldText(fakeBoldText: Boolean)
+    fun getStrokeCap(): PaintCap
+    fun setStrokeCap(cap: PaintCap)
+    fun getPathEffect(): PathEffect?
+    fun setPathEffect(effect: PathEffect?): PathEffect?
+    fun getFontMetrics(): FontMetrics
+
+    fun measureText(text: String): Float
+    fun getTextBounds(text: String, start: Int, end: Int, bounds: Rect)
+}
+
+/** `Paint.ANTI_ALIAS_FLAG` — the constructor flag that turns anti-aliasing on. */
+const val ANTI_ALIAS_FLAG: Int = 1
+
+/** `Paint.Style` on Android. */
+expect enum class PaintStyle { FILL, STROKE, FILL_AND_STROKE }
+
+/** `Paint.Align` on Android. */
+expect enum class PaintAlign { LEFT, CENTER, RIGHT }
+
+/** `Paint.Cap` on Android. */
+expect enum class PaintCap { BUTT, ROUND, SQUARE }
+
+/** `Paint.FontMetrics` on Android: the face's extents at the paint's size, in its own units. */
+expect open class FontMetrics
+
+/** Distance from the baseline to the top of the tallest glyph — negative, above the baseline. */
+expect val FontMetrics.ascent: Float
+
+/** Distance from the baseline to the bottom of the lowest glyph — positive, below it. */
+expect val FontMetrics.descent: Float
+
+inline var Paint.textSize: Float
+    get() = getTextSize()
+    set(value) { setTextSize(value) }
+
+inline var Paint.strokeWidth: Float
+    get() = getStrokeWidth()
+    set(value) { setStrokeWidth(value) }
+
+inline var Paint.style: PaintStyle
+    get() = getStyle()
+    set(value) { setStyle(value) }
+
+inline var Paint.color: Int
+    get() = getColor()
+    set(value) { setColor(value) }
+
+/** Replaces only the alpha channel of [color]. */
+inline var Paint.alpha: Int
+    get() = getAlpha()
+    set(value) { setAlpha(value) }
+
+inline var Paint.textAlign: PaintAlign
+    get() = getTextAlign()
+    set(value) { setTextAlign(value) }
+
+inline var Paint.typeface: Typeface?
+    get() = getTypeface()
+    set(value) { setTypeface(value) }
+
+inline var Paint.isAntiAlias: Boolean
+    get() = isAntiAlias()
+    set(value) { setAntiAlias(value) }
+
+inline var Paint.isFakeBoldText: Boolean
+    get() = isFakeBoldText()
+    set(value) { setFakeBoldText(value) }
+
+inline var Paint.strokeCap: PaintCap
+    get() = getStrokeCap()
+    set(value) { setStrokeCap(value) }
+
+inline var Paint.pathEffect: PathEffect?
+    get() = getPathEffect()
+    set(value) { setPathEffect(value) }
+
+inline val Paint.fontMetrics: FontMetrics
+    get() = getFontMetrics()

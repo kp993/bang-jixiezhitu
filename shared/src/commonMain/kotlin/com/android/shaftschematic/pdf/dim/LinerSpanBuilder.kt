@@ -1,1 +1,96 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5wZGYuZGltCgppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2VvbS5TZXRQb3NpdGlvbnMKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLkxpbmVyQW5jaG9yCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbC5MaW5lckRpbQppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMucGRmLmZvcm1hdExlbkRpbUR1YWxMYWJlbAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuc2V0dGluZ3MuUGRmVGllcmluZ01vZGUKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnV0aWwuRGlzcGxheVVuaXRzCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsLlVuaXRTeXN0ZW0KaW1wb3J0IGtvdGxpbi5tYXRoLmFicwoKLyoqIEJlbG93IHRoaXMsIGEgZGF0dW0gc3BhbiBpcyB0aGUgbGluZXIgc2l0dGluZyBvbiBpdHMgU0VUIOKAlCBub3RoaW5nIHRvIGRpbWVuc2lvbi4gKi8KcHJpdmF0ZSBjb25zdCB2YWwgWkVST19TUEFOX0VQU19NTSA9IDFlLTMKCi8qKgogKiBCdWlsZHMgdHdvIHNwYW5zIHBlciBsaW5lcjogKFNFVOKGkm5lYXIgZWRnZSkgYW5kIChuZWFyIGVkZ2XihpJmYXIgZWRnZSkg4oCUIHRoZSBkYXR1bSBzcGFuCiAqIG9ubHkgd2hlbiB0aGUgbmVhciBlZGdlIGFjdHVhbGx5IHN0YW5kcyBvZmYgaXRzIFNFVC4KICogRldELWFuY2hvcmVkOiBvZmZzZXQgdG8gdGhlIEZXRCBlZGdlICh0b3dhcmQgQUZUKSwgbGVuZ3RoIEFGVC4KICoKICogRWFjaCBsaW5lcidzIGxhYmVscyByZXNvbHZlIHRoZWlyIG93biBkaXNwbGF5IHVuaXQgdmlhIFtkaXNwbGF5VW5pdHNdIChrZXllZCBieSB0aGUKICogbGluZXIncyBbTGluZXJEaW0uaWRdLCBjYXJyaWVkIG92ZXIgZnJvbSB0aGUgc291cmNlIGBMaW5lci5pZGAg4oCUIHNlZQogKiBgU2hhZnRQZGZDb21wb3Nlci5tYXBUb0xpbmVyRGltc0ZvclBkZmApLCBpbmRlcGVuZGVudCBvZiBbdW5pdF0uIFt1bml0XSByZW1haW5zIHRoZQogKiBmYWxsYmFjayByZXNvbHZlZCB1bml0IHdoZW4gW2Rpc3BsYXlVbml0c10gaXMgdGhlIGRlZmF1bHQgc2luZ2xlLXVuaXQgcmVzb2x2ZXIuCiAqLwpmdW4gYnVpbGRMaW5lclNwYW5zKAogICAgbGluZXJzOiBMaXN0PExpbmVyRGltPiwKICAgIHNldHM6IFNldFBvc2l0aW9ucywKICAgIHVuaXQ6IFVuaXRTeXN0ZW0sCiAgICBtZWFzdXJlRnJvbTogUGRmVGllcmluZ01vZGUsCiAgICBkaXNwbGF5VW5pdHM6IERpc3BsYXlVbml0cyA9IERpc3BsYXlVbml0cy5zaW5nbGUodW5pdCksCik6IExpc3Q8RGltU3Bhbj4gPSBidWlsZExpc3QgewogICAgbGluZXJzLmZvckVhY2ggeyBsbiAtPgogICAgICAgIHZhbCBsblVuaXQgPSBkaXNwbGF5VW5pdHMudW5pdEZvcihsbi5pZCkKICAgICAgICB2YWwgZHVhbCA9IGRpc3BsYXlVbml0cy5kdWFsCiAgICAgICAgdmFsIGFuY2hvciA9IHdoZW4gKG1lYXN1cmVGcm9tKSB7CiAgICAgICAgICAgIFBkZlRpZXJpbmdNb2RlLkFGVCAtPiBMaW5lckFuY2hvci5BRlRfU0VUCiAgICAgICAgICAgIFBkZlRpZXJpbmdNb2RlLkZXRCAtPiBMaW5lckFuY2hvci5GV0RfU0VUCiAgICAgICAgICAgIFBkZlRpZXJpbmdNb2RlLkFVVE8gLT4gbG4uYW5jaG9yCiAgICAgICAgfQogICAgICAgIHZhbCBmb3JjZWRSZWZNbSA9IHdoZW4gKG1lYXN1cmVGcm9tKSB7CiAgICAgICAgICAgIFBkZlRpZXJpbmdNb2RlLkFGVCAtPiBzZXRzLmFmdFNFVHhNbQogICAgICAgICAgICBQZGZUaWVyaW5nTW9kZS5GV0QgLT4gc2V0cy5md2RTRVR4TW0KICAgICAgICAgICAgUGRmVGllcmluZ01vZGUuQVVUTyAtPiBudWxsCiAgICAgICAgfQogICAgICAgIHdoZW4gKGFuY2hvcikgewogICAgICAgICAgICBMaW5lckFuY2hvci5BRlRfU0VUIC0+IHsKICAgICAgICAgICAgICAgIHZhbCBzdGFydCA9IHNldHMuYWZ0U0VUeE1tICsgbG4ub2Zmc2V0RnJvbVNldE1tCiAgICAgICAgICAgICAgICB2YWwgZW5kID0gc3RhcnQgKyBsbi5sZW5ndGhNbQogICAgICAgICAgICAgICAgdmFsIGRhdHVtTGFiZWwgPSBmb3JjZWRSZWZNbT8ubGV0IHsgZm9ybWF0TGVuRGltRHVhbExhYmVsKGFicyhzdGFydCAtIGl0KSwgbG5Vbml0LCBkdWFsKSB9CiAgICAgICAgICAgICAgICAgICAgPzogZm9ybWF0TGVuRGltRHVhbExhYmVsKGxuLm9mZnNldEZyb21TZXRNbSwgbG5Vbml0LCBkdWFsKQogICAgICAgICAgICAgICAgdmFsIGxvY2FsTGFiZWwgPSBmb3JjZWRSZWZNbT8ubGV0IHsgZm9ybWF0TGVuRGltRHVhbExhYmVsKGFicyhlbmQgLSBpdCksIGxuVW5pdCwgZHVhbCkgfQogICAgICAgICAgICAgICAgICAgID86IGZvcm1hdExlbkRpbUR1YWxMYWJlbChsbi5sZW5ndGhNbSwgbG5Vbml0LCBkdWFsKQogICAgICAgICAgICAgICAgLy8gQSBsaW5lciBzaXR0aW5nIE9OIGl0cyBkYXR1bSBoYXMgbm8gb2Zmc2V0IHRvIGRpbWVuc2lvbjogYSB6ZXJvLWxlbmd0aAogICAgICAgICAgICAgICAgLy8gZGF0dW0gc3BhbiBwcmludGVkIGEgZmxvYXRpbmcgIjAuMDAwIiBiZXNpZGUgdGhlIFNFVCAob24tZGV2aWNlIHJlcG9ydCkuCiAgICAgICAgICAgICAgICBpZiAoYWJzKHN0YXJ0IC0gc2V0cy5hZnRTRVR4TW0pID4gWkVST19TUEFOX0VQU19NTSkgewogICAgICAgICAgICAgICAgICAgIGFkZChEaW1TcGFuKHNldHMuYWZ0U0VUeE1tLCBzdGFydCwgbGFiZWwgPSBkYXR1bUxhYmVsLCBraW5kID0gU3BhbktpbmQuREFUVU0pKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgYWRkKERpbVNwYW4oc3RhcnQsIGVuZCwgbGFiZWwgPSBsb2NhbExhYmVsLCBraW5kID0gU3BhbktpbmQuTE9DQUwpKQogICAgICAgICAgICB9CiAgICAgICAgICAgIExpbmVyQW5jaG9yLkZXRF9TRVQgLT4gewogICAgICAgICAgICAgICAgdmFsIGZ3ZEVkZ2UgPSBzZXRzLmZ3ZFNFVHhNbSAtIGxuLm9mZnNldEZyb21TZXRNbQogICAgICAgICAgICAgICAgdmFsIGFmdEVkZ2UgPSBmd2RFZGdlIC0gbG4ubGVuZ3RoTW0KICAgICAgICAgICAgICAgIHZhbCBkYXR1bUxhYmVsID0gZm9yY2VkUmVmTW0/LmxldCB7IGZvcm1hdExlbkRpbUR1YWxMYWJlbChhYnMoZndkRWRnZSAtIGl0KSwgbG5Vbml0LCBkdWFsKSB9CiAgICAgICAgICAgICAgICAgICAgPzogZm9ybWF0TGVuRGltRHVhbExhYmVsKGxuLm9mZnNldEZyb21TZXRNbSwgbG5Vbml0LCBkdWFsKQogICAgICAgICAgICAgICAgdmFsIGxvY2FsTGFiZWwgPSBmb3JjZWRSZWZNbT8ubGV0IHsgZm9ybWF0TGVuRGltRHVhbExhYmVsKGFicyhhZnRFZGdlIC0gaXQpLCBsblVuaXQsIGR1YWwpIH0KICAgICAgICAgICAgICAgICAgICA/OiBmb3JtYXRMZW5EaW1EdWFsTGFiZWwobG4ubGVuZ3RoTW0sIGxuVW5pdCwgZHVhbCkKICAgICAgICAgICAgICAgIGlmIChhYnMoZndkRWRnZSAtIHNldHMuZndkU0VUeE1tKSA+IFpFUk9fU1BBTl9FUFNfTU0pIHsKICAgICAgICAgICAgICAgICAgICBhZGQoRGltU3BhbihzZXRzLmZ3ZFNFVHhNbSwgZndkRWRnZSwgbGFiZWwgPSBkYXR1bUxhYmVsLCBraW5kID0gU3BhbktpbmQuREFUVU0pKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgYWRkKERpbVNwYW4oZndkRWRnZSwgYWZ0RWRnZSwgbGFiZWwgPSBsb2NhbExhYmVsLCBraW5kID0gU3BhbktpbmQuTE9DQUwpKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQp9CgovKioKICogT0FMIHNwYW4gZm9yIHRoZSB0b3AgcmFpbC4KICogW3gxTW1dLi5beDJNbV0gc2V0cyB0aGUgYnJhY2tldCBwb3NpdGlvbiAobW92ZXMgd2l0aCBpbmNsdWRlL2V4Y2x1ZGUpLgogKiBbbGFiZWxNbV0gaXMgdGhlIHZhbHVlIHByaW50ZWQgb24gdGhlIGxhYmVsIOKAlCBhbHdheXMgdGhlIHVzZXIncyB0eXBlZCBPQUwgaW5wdXQsCiAqIHJlZ2FyZGxlc3Mgb2YgYnJhY2tldCB3aWR0aC4KICoKICogT0FMIGhhcyBubyBvd25pbmcgY29tcG9uZW50LCBzbyBpdHMgdW5pdCBpcyBhbHdheXMgdGhlIGRvY3VtZW50IHVuaXQg4oCUIGNhbGxlcnMgcGFzcwogKiBbRGlzcGxheVVuaXRzLmRvY3VtZW50VW5pdF0gKGFuZCBbRGlzcGxheVVuaXRzLmR1YWxdKSByYXRoZXIgdGhhbiBhIHBlci1jb21wb25lbnQgbG9va3VwLgogKiBbZHVhbF0gZGVmYXVsdHMgZmFsc2Ugc28gdGhlIGV4aXN0aW5nIHNpbmdsZS11bml0IGNhbGxlcnMgKGUuZy4gdGhlIGNvbnNvbGlkYXRlZCBzaGVldCkKICogYXJlIHVuYWZmZWN0ZWQuCiAqLwpmdW4gb2FsU3Bhbih4MU1tOiBEb3VibGUsIHgyTW06IERvdWJsZSwgdW5pdDogVW5pdFN5c3RlbSwgbGFiZWxNbTogRG91YmxlID0geDJNbSAtIHgxTW0sIGR1YWw6IEJvb2xlYW4gPSBmYWxzZSk6IERpbVNwYW4gewogICAgLy8gVGhlIHZhbHVlIHByaW50cyBiYXJlLCBsaWtlIGV2ZXJ5IG90aGVyIGRpbWVuc2lvbjogdGhlIHRvcCBlbmQtdG8tZW5kIHJhaWwgaXMgdGhlIG92ZXJhbGwKICAgIC8vIGxlbmd0aCBieSBpdHMgcG9zaXRpb24sIHRoZSB3YXkgYSBoYW5kIGRyYXdpbmcgc2hvd3MgaXQgKG9uLWRldmljZSBydWxpbmcpLiBEbyBub3QgYWRkIGFuCiAgICAvLyAiT0FMIiBwcmVmaXguCiAgICByZXR1cm4gRGltU3BhbigKICAgICAgICB4MU1tLCB4Mk1tLAogICAgICAgIGxhYmVsID0gZm9ybWF0TGVuRGltRHVhbExhYmVsKGxhYmVsTW0sIHVuaXQsIGR1YWwpLAogICAgICAgIGtpbmQgPSBTcGFuS2luZC5PQUwsCiAgICApCn0K
+package com.android.shaftschematic.pdf.dim
+
+import com.android.shaftschematic.geom.SetPositions
+import com.android.shaftschematic.model.LinerAnchor
+import com.android.shaftschematic.model.LinerDim
+import com.android.shaftschematic.pdf.formatLenDimDualLabel
+import com.android.shaftschematic.settings.PdfTieringMode
+import com.android.shaftschematic.util.DisplayUnits
+import com.android.shaftschematic.util.UnitSystem
+import kotlin.math.abs
+
+/** Below this, a datum span is the liner sitting on its SET — nothing to dimension. */
+private const val ZERO_SPAN_EPS_MM = 1e-3
+
+/**
+ * Builds two spans per liner: (SET→near edge) and (near edge→far edge) — the datum span
+ * only when the near edge actually stands off its SET.
+ * FWD-anchored: offset to the FWD edge (toward AFT), length AFT.
+ *
+ * Each liner's labels resolve their own display unit via [displayUnits] (keyed by the
+ * liner's [LinerDim.id], carried over from the source `Liner.id` — see
+ * `ShaftPdfComposer.mapToLinerDimsForPdf`), independent of [unit]. [unit] remains the
+ * fallback resolved unit when [displayUnits] is the default single-unit resolver.
+ */
+fun buildLinerSpans(
+    liners: List<LinerDim>,
+    sets: SetPositions,
+    unit: UnitSystem,
+    measureFrom: PdfTieringMode,
+    displayUnits: DisplayUnits = DisplayUnits.single(unit),
+): List<DimSpan> = buildList {
+    liners.forEach { ln ->
+        val lnUnit = displayUnits.unitFor(ln.id)
+        val dual = displayUnits.dual
+        val anchor = when (measureFrom) {
+            PdfTieringMode.AFT -> LinerAnchor.AFT_SET
+            PdfTieringMode.FWD -> LinerAnchor.FWD_SET
+            PdfTieringMode.AUTO -> ln.anchor
+        }
+        val forcedRefMm = when (measureFrom) {
+            PdfTieringMode.AFT -> sets.aftSETxMm
+            PdfTieringMode.FWD -> sets.fwdSETxMm
+            PdfTieringMode.AUTO -> null
+        }
+        when (anchor) {
+            LinerAnchor.AFT_SET -> {
+                val start = sets.aftSETxMm + ln.offsetFromSetMm
+                val end = start + ln.lengthMm
+                val datumLabel = forcedRefMm?.let { formatLenDimDualLabel(abs(start - it), lnUnit, dual) }
+                    ?: formatLenDimDualLabel(ln.offsetFromSetMm, lnUnit, dual)
+                val localLabel = forcedRefMm?.let { formatLenDimDualLabel(abs(end - it), lnUnit, dual) }
+                    ?: formatLenDimDualLabel(ln.lengthMm, lnUnit, dual)
+                // A liner sitting ON its datum has no offset to dimension: a zero-length
+                // datum span printed a floating "0.000" beside the SET (on-device report).
+                if (abs(start - sets.aftSETxMm) > ZERO_SPAN_EPS_MM) {
+                    add(DimSpan(sets.aftSETxMm, start, label = datumLabel, kind = SpanKind.DATUM))
+                }
+                add(DimSpan(start, end, label = localLabel, kind = SpanKind.LOCAL))
+            }
+            LinerAnchor.FWD_SET -> {
+                val fwdEdge = sets.fwdSETxMm - ln.offsetFromSetMm
+                val aftEdge = fwdEdge - ln.lengthMm
+                val datumLabel = forcedRefMm?.let { formatLenDimDualLabel(abs(fwdEdge - it), lnUnit, dual) }
+                    ?: formatLenDimDualLabel(ln.offsetFromSetMm, lnUnit, dual)
+                val localLabel = forcedRefMm?.let { formatLenDimDualLabel(abs(aftEdge - it), lnUnit, dual) }
+                    ?: formatLenDimDualLabel(ln.lengthMm, lnUnit, dual)
+                if (abs(fwdEdge - sets.fwdSETxMm) > ZERO_SPAN_EPS_MM) {
+                    add(DimSpan(sets.fwdSETxMm, fwdEdge, label = datumLabel, kind = SpanKind.DATUM))
+                }
+                add(DimSpan(fwdEdge, aftEdge, label = localLabel, kind = SpanKind.LOCAL))
+            }
+        }
+    }
+}
+
+/**
+ * OAL span for the top rail.
+ * [x1Mm]..[x2Mm] sets the bracket position (moves with include/exclude).
+ * [labelMm] is the value printed on the label — always the user's typed OAL input,
+ * regardless of bracket width.
+ *
+ * OAL has no owning component, so its unit is always the document unit — callers pass
+ * [DisplayUnits.documentUnit] (and [DisplayUnits.dual]) rather than a per-component lookup.
+ * [dual] defaults false so the existing single-unit callers (e.g. the consolidated sheet)
+ * are unaffected.
+ */
+fun oalSpan(x1Mm: Double, x2Mm: Double, unit: UnitSystem, labelMm: Double = x2Mm - x1Mm, dual: Boolean = false): DimSpan {
+    // The value prints bare, like every other dimension: the top end-to-end rail is the overall
+    // length by its position, the way a hand drawing shows it (on-device ruling). Do not add an
+    // "OAL" prefix.
+    return DimSpan(
+        x1Mm, x2Mm,
+        label = formatLenDimDualLabel(labelMm, unit, dual),
+        kind = SpanKind.OAL,
+    )
+}

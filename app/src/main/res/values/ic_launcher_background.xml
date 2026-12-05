@@ -1,1 +1,5 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHJlc291cmNlcz4KICAgIDwhLS0gUGljayBhbnkgYnJhbmQgY29sb3IgeW91IGxpa2UgLS0+CiAgICA8Y29sb3IgbmFtZT0iaWNfbGF1bmNoZXJfYmFja2dyb3VuZCI+I0ZGRkZGRjwvY29sb3I+CjwvcmVzb3VyY2VzPgo=
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Pick any brand color you like -->
+    <color name="ic_launcher_background">#FFFFFF</color>
+</resources>

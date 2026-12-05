@@ -1,1 +1,141 @@
-Ly8gZmlsZTogYXBwL3NyYy9tYWluL2phdmEvY29tL2FuZHJvaWQvc2hhZnRzY2hlbWF0aWMvdWkvc2NyZWVuL1VuaXRDb252ZXJ0ZXJEaWFsb2cua3QKcGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5zY3JlZW4KCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkFycmFuZ2VtZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkNvbHVtbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5maWxsTWF4V2lkdGgKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQucGFkZGluZwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnRleHQuS2V5Ym9hcmRPcHRpb25zCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5BbGVydERpYWxvZwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuTWF0ZXJpYWxUaGVtZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuT3V0bGluZWRUZXh0RmllbGQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlRleHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlRleHRCdXR0b24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuZ2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5tdXRhYmxlU3RhdGVPZgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnNhdmVhYmxlLnJlbWVtYmVyU2F2ZWFibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5zZXRWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5wbGF0Zm9ybS50ZXN0VGFnCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnRleHQuaW5wdXQuS2V5Ym9hcmRUeXBlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuZHAKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLk1NX1BFUl9JTgppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudXRpbC5MZW5ndGhGb3JtYXQKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnV0aWwuVW5pdFN5c3RlbQppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudXRpbC5wYXJzZUxlbmd0aEluVW5pdAppbXBvcnQgamF2YS51dGlsLkxvY2FsZQoKLyoqCiAqIFVuaXRDb252ZXJ0ZXJEaWFsb2cg4oCUIHF1aWNrIGlubGluZSBtbSDihpQgaW4gY2FsY3VsYXRvci4KICoKICogU2FtZSB0b29sIHBvc3R1cmUgYXMgW0JvcmVLZXl3YXlDYWxjRGlhbG9nXTogaXQgcmVhZHMgbm90aGluZyBmcm9tIHRoZSBzaGFmdCwgc3RvcmVzIG5vdGhpbmcKICogKHRoZSBmaWVsZCBzdGFydHMgYmxhbmsgZXZlcnkgb3BlbiDigJQgYSBmcmVzaCBzY3JhdGNocGFkIGVhY2ggdGltZSksIG1hcmtzIG5vdGhpbmcgZGlydHksIGFuZAogKiBwcmludHMgb24gbm8gc2hlZXQuIFRoYXQgc3RhbmRhbG9uZSBwb3N0dXJlIGlzIGFsc28gd2h5IGl0IHJlY29tcHV0ZXMgbGl2ZSBwZXIga2V5c3Ryb2tlCiAqIGluc3RlYWQgb2YgY29tbWl0dGluZyBvbiBibHVyIOKAlCB0aGVyZSBpcyBubyBtb2RlbCB3cml0ZSBmb3IgdGhlIGNvbW1pdC1vbi1ibHVyIGNvbnRyYWN0IHRvCiAqIGd1YXJkLiBCZWNhdXNlIGl0IHdyaXRlcyBubyBjb21wb25lbnQgdmFsdWUsIGl0IHNpdHMgT1VUU0lERSB0aGUgYWRkLWRpYWxvZy1wYXJpdHkgaW52YXJpYW50OgogKiBhIGxhdW5jaGVyIGljb24gaXMgZW5vdWdoIOKAlCBpdCBuZXZlciBoYXMgdG8gYXBwZWFyIG9uIGEgY2Fyb3VzZWwgY2FyZC4KICoKICogVGhlIGBpbiB8IG1tYCBjaGlwIGxhYmVscyB0aGUgRU5UUlkgdW5pdCBhbmQgaXMgdW5pdC1yZWludGVycHJldGluZywgbm90IGNvbnZlcnRpbmc6IHRoZSB0eXBlZAogKiBudW1iZXIgaXMgc2ltcGx5IHJlYWQgaW4gdGhlIHNlbGVjdGVkIHVuaXQgKGRlZmF1bHRlZCBmcm9tIHRoZSBkb2N1bWVudCwgb24tZGV2aWNlCiAqIGNvbnZlbnRpb24pIGFuZCB0aGUgT1RIRVIgdW5pdCdzIGVxdWl2YWxlbnQgaXMgY29tcHV0ZWQgYW5kIHNob3duLiBUaGUgdXNlciByZWFkcyB0aGUgcmVzdWx0CiAqIGFuZCB0eXBlcyBpdCBpbnRvIHdoYXRldmVyIGZpZWxkIHRoZXkgYWN0dWFsbHkgbWVhbnQgaXQgZm9yIOKAlCB0aGlzIGRpYWxvZyBuZXZlciB3cml0ZXMgYmFjawogKiBpbnRvIGFueSBvdGhlciBmaWVsZCBvciBkaWFsb2cuCiAqLwpAQ29tcG9zYWJsZQpmdW4gVW5pdENvbnZlcnRlckRpYWxvZygKICAgIGRlZmF1bHRVbml0OiBVbml0U3lzdGVtLAogICAgb25EaXNtaXNzOiAoKSAtPiBVbml0LAopIHsKICAgIHZhciB1bml0IGJ5IHJlbWVtYmVyU2F2ZWFibGUgeyBtdXRhYmxlU3RhdGVPZihkZWZhdWx0VW5pdCkgfQogICAgdmFyIHZhbHVlIGJ5IHJlbWVtYmVyU2F2ZWFibGUgeyBtdXRhYmxlU3RhdGVPZigiIikgfQoKICAgIHZhbCByZXN1bHQgPSBjb252ZXJ0ZXJSZXN1bHQodmFsdWUsIHVuaXQpCgogICAgQWxlcnREaWFsb2coCiAgICAgICAgb25EaXNtaXNzUmVxdWVzdCA9IG9uRGlzbWlzcywKICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLnRlc3RUYWcoInVuaXRfY29udmVydGVyX2RpYWxvZyIpLAogICAgICAgIHRpdGxlID0geyBUZXh0KCJtbSDihpQgaW4gY29udmVydGVyIikgfSwKICAgICAgICB0ZXh0ID0gewogICAgICAgICAgICBDb2x1bW4oCiAgICAgICAgICAgICAgICBNb2RpZmllci5wYWRkaW5nKHRvcCA9IDQuZHApLAogICAgICAgICAgICAgICAgdmVydGljYWxBcnJhbmdlbWVudCA9IEFycmFuZ2VtZW50LnNwYWNlZEJ5KDguZHApLAogICAgICAgICAgICApIHsKICAgICAgICAgICAgICAgIFVuaXRDaGlwUm93KHVuaXQgPSB1bml0LCBvblNlbGVjdCA9IHsgdW5pdCA9IGl0IH0pCiAgICAgICAgICAgICAgICBPdXRsaW5lZFRleHRGaWVsZCgKICAgICAgICAgICAgICAgICAgICB2YWx1ZSA9IHZhbHVlLAogICAgICAgICAgICAgICAgICAgIG9uVmFsdWVDaGFuZ2UgPSB7IHZhbHVlID0gaXQgfSwKICAgICAgICAgICAgICAgICAgICBsYWJlbCA9IHsgVGV4dCgiVmFsdWUiKSB9LAogICAgICAgICAgICAgICAgICAgIGlzRXJyb3IgPSByZXN1bHQgaXMgQ29udmVydGVyUmVzdWx0LkludmFsaWQsCiAgICAgICAgICAgICAgICAgICAgc3VmZml4ID0geyBUZXh0KGlmICh1bml0ID09IFVuaXRTeXN0ZW0uSU5DSEVTKSAiaW4iIGVsc2UgIm1tIikgfSwKICAgICAgICAgICAgICAgICAgICBwbGFjZWhvbGRlciA9IHsgVGV4dCgiZS5nLiAxIDEvMiIpIH0sCiAgICAgICAgICAgICAgICAgICAgc2luZ2xlTGluZSA9IHRydWUsCiAgICAgICAgICAgICAgICAgICAgLy8gVGV4dCBrZXlib2FyZCwgbm90IGRlY2ltYWw6IGZyYWN0aW9uIGVudHJ5ICgiMSAxLzIiKSBuZWVkcyAnLycgYW5kIHNwYWNlLgogICAgICAgICAgICAgICAgICAgIGtleWJvYXJkT3B0aW9ucyA9IEtleWJvYXJkT3B0aW9ucyhrZXlib2FyZFR5cGUgPSBLZXlib2FyZFR5cGUuVGV4dCksCiAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5maWxsTWF4V2lkdGgoKS50ZXN0VGFnKCJ1bml0X2NvbnZlcnRlcl92YWx1ZSIpLAogICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgd2hlbiAocmVzdWx0KSB7CiAgICAgICAgICAgICAgICAgICAgaXMgQ29udmVydGVyUmVzdWx0LlZhbHVlIC0+IHJlc3VsdC5saW5lcy5mb3JFYWNoIHsgbGluZSAtPgogICAgICAgICAgICAgICAgICAgICAgICBUZXh0KAogICAgICAgICAgICAgICAgICAgICAgICAgICAgbGluZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmJvZHlNZWRpdW0sCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLnRlc3RUYWcoInVuaXRfY29udmVydGVyX3Jlc3VsdCIpLAogICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIENvbnZlcnRlclJlc3VsdC5JbnZhbGlkIC0+IFRleHQoCiAgICAgICAgICAgICAgICAgICAgICAgICJVbnJlYWRhYmxlIHZhbHVlIiwKICAgICAgICAgICAgICAgICAgICAgICAgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkuYm9keVNtYWxsLAogICAgICAgICAgICAgICAgICAgICAgICBjb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUuZXJyb3IsCiAgICAgICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIudGVzdFRhZygidW5pdF9jb252ZXJ0ZXJfZXJyb3IiKSwKICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgQ29udmVydGVyUmVzdWx0LkJsYW5rIC0+IHt9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9LAogICAgICAgIGNvbmZpcm1CdXR0b24gPSB7CiAgICAgICAgICAgIFRleHRCdXR0b24ob25DbGljayA9IG9uRGlzbWlzcywgbW9kaWZpZXIgPSBNb2RpZmllci50ZXN0VGFnKCJ1bml0X2NvbnZlcnRlcl9jbG9zZSIpKSB7CiAgICAgICAgICAgICAgICBUZXh0KCJDbG9zZSIpCiAgICAgICAgICAgIH0KICAgICAgICB9LAogICAgKQp9CgovKiogW1VuaXRDb252ZXJ0ZXJEaWFsb2ddJ3MgbGl2ZSByZXN1bHQg4oCUIGRpc3Rpbmd1aXNoZXMgIm5vdGhpbmcgdHlwZWQgeWV0IiBmcm9tICJ1bnJlYWRhYmxlIi4gKi8KaW50ZXJuYWwgc2VhbGVkIGNsYXNzIENvbnZlcnRlclJlc3VsdCB7CiAgICBvYmplY3QgQmxhbmsgOiBDb252ZXJ0ZXJSZXN1bHQoKQogICAgb2JqZWN0IEludmFsaWQgOiBDb252ZXJ0ZXJSZXN1bHQoKQogICAgZGF0YSBjbGFzcyBWYWx1ZSh2YWwgbGluZXM6IExpc3Q8U3RyaW5nPikgOiBDb252ZXJ0ZXJSZXN1bHQoKQp9CgovKioKICogUHVyZSBjb252ZXJzaW9uIGNvcmUgZm9yIFtVbml0Q29udmVydGVyRGlhbG9nXSDigJQgbm8gQ29tcG9zZSwgdW5pdC10ZXN0ZWQgZGlyZWN0bHkuCiAqCiAqIFtlbnRyeVVuaXRdIElOQ0hFUyByZWFkcyBbcmF3XSBhcyBpbmNoZXMgYW5kIHNob3dzIHRoZSBtbSBlcXVpdmFsZW50IHRvIDMgZGVjaW1hbHMgKHRoZSBhcHAncwogKiBzaG9wLXByaW50IGNvbnZlbnRpb24g4oCUIFtMZW5ndGhGb3JtYXRdLCBgZm9ybWF0RGlhV2l0aFVuaXRgL2Bmb3JtYXRMZW5EaW1gKS4gW2VudHJ5VW5pdF0KICogTUlMTElNRVRFUlMgcmVhZHMgW3Jhd10gYXMgbW0gYW5kIHNob3dzIGJvdGggdGhlIGRlY2ltYWwtaW5jaCBlcXVpdmFsZW50ICg0IGRlY2ltYWxzKSBhbmQgdGhlCiAqIG5lYXJlc3QgNjR0aCB2aWEgW0xlbmd0aEZvcm1hdC5mb3JtYXRJbmNoZXNTbWFydF0sIGNhbGxlZCB3aXRoIGEgdG9sZXJhbmNlIG9mIGV4YWN0bHkgaGFsZiBhCiAqIDY0dGggKHRoZSBsYXJnZXN0IHBvc3NpYmxlIGRpc3RhbmNlIGZyb20gYW55IHZhbHVlIHRvIGl0cyBuZWFyZXN0IDY0dGgpIHNvIGl0IGFsd2F5cyByZXNvbHZlcwogKiB0byBhIHdob2xlL2ZyYWN0aW9uIGxhYmVsIGluc3RlYWQgb2YgZXZlciBmYWxsaW5nIGJhY2sgdG8gaXRzIG93biBiYXJlLWRlY2ltYWwgYnJhbmNoLgogKi8KaW50ZXJuYWwgZnVuIGNvbnZlcnRlclJlc3VsdChyYXc6IFN0cmluZywgZW50cnlVbml0OiBVbml0U3lzdGVtKTogQ29udmVydGVyUmVzdWx0IHsKICAgIGlmIChyYXcuaXNCbGFuaygpKSByZXR1cm4gQ29udmVydGVyUmVzdWx0LkJsYW5rCiAgICAvLyBBIHVuaXQgc3VmZml4IGlzIHJlYWQ6IGAyNjBtbWAgdHlwZWQgd2l0aCB0aGUgaW5jaCBjaGlwIHNlbGVjdGVkIGNvbnZlcnRzIGFzIDI2MCBtbS4KICAgIHZhbCB2YWx1ZSA9IHBhcnNlTGVuZ3RoSW5Vbml0KHJhdywgZW50cnlVbml0KSA/OiByZXR1cm4gQ29udmVydGVyUmVzdWx0LkludmFsaWQKICAgIHJldHVybiBpZiAoZW50cnlVbml0ID09IFVuaXRTeXN0ZW0uSU5DSEVTKSB7CiAgICAgICAgdmFsIG1tID0gdmFsdWUgKiBNTV9QRVJfSU4KICAgICAgICBDb252ZXJ0ZXJSZXN1bHQuVmFsdWUobGlzdE9mKCIke2ZtdChtbSwgMyl9IG1tIikpCiAgICB9IGVsc2UgewogICAgICAgIHZhbCBpbmNoZXMgPSB2YWx1ZSAvIE1NX1BFUl9JTgogICAgICAgIHZhbCBkZWNpbWFsTGluZSA9ICIke2ZtdChpbmNoZXMsIDQpfSBpbiIKICAgICAgICB2YWwgZnJhY0xhYmVsID0gTGVuZ3RoRm9ybWF0LmZvcm1hdEluY2hlc1NtYXJ0KAogICAgICAgICAgICBpbmNoZXMsCiAgICAgICAgICAgIExlbmd0aEZvcm1hdC5JbmNoRm9ybWF0T3B0aW9ucyhtYXhEZW5vbWluYXRvciA9IDY0LCBzbmFwVG9sZXJhbmNlSW5jaGVzID0gSEFMRl82NFRIX1RPTEVSQU5DRSksCiAgICAgICAgKQogICAgICAgIENvbnZlcnRlclJlc3VsdC5WYWx1ZShsaXN0T2YoZGVjaW1hbExpbmUsICLiiYggJGZyYWNMYWJlbCBpbiIpKQogICAgfQp9CgovKiogSGFsZiB0aGUgMS82NCIgZ3JpZCBzcGFjaW5nIChwbHVzIGZsb2F0IHNsb3ApIOKAlCBzZWUgW2NvbnZlcnRlclJlc3VsdF0ncyBLRG9jLiAqLwpwcml2YXRlIGNvbnN0IHZhbCBIQUxGXzY0VEhfVE9MRVJBTkNFID0gMS4wIC8gMTI4LjAgKyAxZS05Cgpwcml2YXRlIGZ1biBmbXQodjogRG91YmxlLCBwbGFjZXM6IEludCk6IFN0cmluZyA9IFN0cmluZy5mb3JtYXQoTG9jYWxlLlVTLCAiJS4ke3BsYWNlc31mIiwgdikK
+// file: app/src/main/java/com/android/shaftschematic/ui/screen/UnitConverterDialog.kt
+package com.android.shaftschematic.ui.screen
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.text.input.KeyboardType
+import androidx.compose.ui.unit.dp
+import com.android.shaftschematic.model.MM_PER_IN
+import com.android.shaftschematic.util.LengthFormat
+import com.android.shaftschematic.util.UnitSystem
+import com.android.shaftschematic.util.parseLengthInUnit
+import java.util.Locale
+
+/**
+ * UnitConverterDialog — quick inline mm ↔ in calculator.
+ *
+ * Same tool posture as [BoreKeywayCalcDialog]: it reads nothing from the shaft, stores nothing
+ * (the field starts blank every open — a fresh scratchpad each time), marks nothing dirty, and
+ * prints on no sheet. That standalone posture is also why it recomputes live per keystroke
+ * instead of committing on blur — there is no model write for the commit-on-blur contract to
+ * guard. Because it writes no component value, it sits OUTSIDE the add-dialog-parity invariant:
+ * a launcher icon is enough — it never has to appear on a carousel card.
+ *
+ * The `in | mm` chip labels the ENTRY unit and is unit-reinterpreting, not converting: the typed
+ * number is simply read in the selected unit (defaulted from the document, on-device
+ * convention) and the OTHER unit's equivalent is computed and shown. The user reads the result
+ * and types it into whatever field they actually meant it for — this dialog never writes back
+ * into any other field or dialog.
+ */
+@Composable
+fun UnitConverterDialog(
+    defaultUnit: UnitSystem,
+    onDismiss: () -> Unit,
+) {
+    var unit by rememberSaveable { mutableStateOf(defaultUnit) }
+    var value by rememberSaveable { mutableStateOf("") }
+
+    val result = converterResult(value, unit)
+
+    AlertDialog(
+        onDismissRequest = onDismiss,
+        modifier = Modifier.testTag("unit_converter_dialog"),
+        title = { Text("mm ↔ in converter") },
+        text = {
+            Column(
+                Modifier.padding(top = 4.dp),
+                verticalArrangement = Arrangement.spacedBy(8.dp),
+            ) {
+                UnitChipRow(unit = unit, onSelect = { unit = it })
+                OutlinedTextField(
+                    value = value,
+                    onValueChange = { value = it },
+                    label = { Text("Value") },
+                    isError = result is ConverterResult.Invalid,
+                    suffix = { Text(if (unit == UnitSystem.INCHES) "in" else "mm") },
+                    placeholder = { Text("e.g. 1 1/2") },
+                    singleLine = true,
+                    // Text keyboard, not decimal: fraction entry ("1 1/2") needs '/' and space.
+                    keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Text),
+                    modifier = Modifier.fillMaxWidth().testTag("unit_converter_value"),
+                )
+                when (result) {
+                    is ConverterResult.Value -> result.lines.forEach { line ->
+                        Text(
+                            line,
+                            style = MaterialTheme.typography.bodyMedium,
+                            modifier = Modifier.testTag("unit_converter_result"),
+                        )
+                    }
+                    ConverterResult.Invalid -> Text(
+                        "Unreadable value",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.error,
+                        modifier = Modifier.testTag("unit_converter_error"),
+                    )
+                    ConverterResult.Blank -> {}
+                }
+            }
+        },
+        confirmButton = {
+            TextButton(onClick = onDismiss, modifier = Modifier.testTag("unit_converter_close")) {
+                Text("Close")
+            }
+        },
+    )
+}
+
+/** [UnitConverterDialog]'s live result — distinguishes "nothing typed yet" from "unreadable". */
+internal sealed class ConverterResult {
+    object Blank : ConverterResult()
+    object Invalid : ConverterResult()
+    data class Value(val lines: List<String>) : ConverterResult()
+}
+
+/**
+ * Pure conversion core for [UnitConverterDialog] — no Compose, unit-tested directly.
+ *
+ * [entryUnit] INCHES reads [raw] as inches and shows the mm equivalent to 3 decimals (the app's
+ * shop-print convention — [LengthFormat], `formatDiaWithUnit`/`formatLenDim`). [entryUnit]
+ * MILLIMETERS reads [raw] as mm and shows both the decimal-inch equivalent (4 decimals) and the
+ * nearest 64th via [LengthFormat.formatInchesSmart], called with a tolerance of exactly half a
+ * 64th (the largest possible distance from any value to its nearest 64th) so it always resolves
+ * to a whole/fraction label instead of ever falling back to its own bare-decimal branch.
+ */
+internal fun converterResult(raw: String, entryUnit: UnitSystem): ConverterResult {
+    if (raw.isBlank()) return ConverterResult.Blank
+    // A unit suffix is read: `260mm` typed with the inch chip selected converts as 260 mm.
+    val value = parseLengthInUnit(raw, entryUnit) ?: return ConverterResult.Invalid
+    return if (entryUnit == UnitSystem.INCHES) {
+        val mm = value * MM_PER_IN
+        ConverterResult.Value(listOf("${fmt(mm, 3)} mm"))
+    } else {
+        val inches = value / MM_PER_IN
+        val decimalLine = "${fmt(inches, 4)} in"
+        val fracLabel = LengthFormat.formatInchesSmart(
+            inches,
+            LengthFormat.InchFormatOptions(maxDenominator = 64, snapToleranceInches = HALF_64TH_TOLERANCE),
+        )
+        ConverterResult.Value(listOf(decimalLine, "≈ $fracLabel in"))
+    }
+}
+
+/** Half the 1/64" grid spacing (plus float slop) — see [converterResult]'s KDoc. */
+private const val HALF_64TH_TOLERANCE = 1.0 / 128.0 + 1e-9
+
+private fun fmt(v: Double, places: Int): String = String.format(Locale.US, "%.${places}f", v)

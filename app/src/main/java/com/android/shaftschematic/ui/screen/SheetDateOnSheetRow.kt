@@ -1,1 +1,168 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5zY3JlZW4KCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkNvbHVtbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Sb3cKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuU3BhY2VyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmZpbGxNYXhXaWR0aAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC53aWR0aAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuTWF0ZXJpYWxUaGVtZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuU3dpdGNoCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9zYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLmNvbGxlY3RBc1N0YXRlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuZ2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuQWxpZ25tZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLkNvbG9yCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnBsYXRmb3JtLnRlc3RUYWcKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuU2hlZXREYXRlTW9kZQppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuU2hlZXREYXRlU2hlZXQKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLmNhblByaW50Tm90ZXMKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLnNoZWV0UHJpbnRzRGF0ZQppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuc2hlZXRQcmludHNOb3RlcwppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudWkudmlld21vZGVsLlNoYWZ0Vmlld01vZGVsCgovKioKICogVGhlIHBlci1qb2IgIkRhdGUgb24gdGhpcyBzaGVldCIgc3dpdGNoIOKAlCB3aGV0aGVyIE9ORSBzaGVldCBwcmludHMgdGhlIGpvYidzIGRhdGUgKG9uLWRldmljZQogKiByZXF1ZXN0OiB0aGUgc2NoZW1hdGljIGFuZCB0aGUgY29uc29saWRhdGVkIHNoZWV0IGNhcnJ5IHRoZSBkYXRlOyB0aGUgd29ya2luZyBzaGVldHMgdXN1YWxseSBkbwogKiBub3QpLiBPTkUgcm93IGJlaGluZCBldmVyeSBzaGVldCdzIFBERiBvcHRpb25zIHBhbmVsIGFuZCB0aGUgVW5kZXJjdXQgdGFiJ3MgRHJhd2luZyBzZXR0aW5ncy4KICogVGhlIGRhdGUgaXRzZWxmIGlzIGNob3NlbiBvbiB0aGUgc3RhcnQgY2FyZDsgdGhpcyByb3cgb25seSBzYXlzIHdoZXRoZXIgdGhpcyBzaGVldCBwcmludHMgaXQuCiAqCiAqIFdoaWxlIFtlbmFibGVkXSBpcyBmYWxzZSAodGhlIGpvYidzIGRhdGUgaXMgTm9uZSwgc28gbm8gc2hlZXQgcHJpbnRzIG9uZSkgdGhlIHN3aXRjaCBncmV5cyBvdXQKICogYW5kIGtlZXBzIGl0cyB2YWx1ZS4gW3Rlc3RUYWddIGlzIHRoZSBzd2l0Y2gncyB0YWcg4oCUIGVhY2ggaG9zdCBrZWVwcyBpdHMgb3duLgogKi8KQENvbXBvc2FibGUKaW50ZXJuYWwgZnVuIFNoZWV0RGF0ZU9uU2hlZXRSb3coCiAgICBjaGVja2VkOiBCb29sZWFuLAogICAgb25DaGVja2VkQ2hhbmdlOiAoQm9vbGVhbikgLT4gVW5pdCwKICAgIGNhcHRpb246IFN0cmluZywKICAgIHRlc3RUYWc6IFN0cmluZywKICAgIG1vZGlmaWVyOiBNb2RpZmllciA9IE1vZGlmaWVyLAogICAgZW5hYmxlZDogQm9vbGVhbiA9IHRydWUsCikgewogICAgUm93KG1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpLCB2ZXJ0aWNhbEFsaWdubWVudCA9IEFsaWdubWVudC5DZW50ZXJWZXJ0aWNhbGx5KSB7CiAgICAgICAgQ29sdW1uKE1vZGlmaWVyLndlaWdodCgxZikpIHsKICAgICAgICAgICAgVGV4dCgKICAgICAgICAgICAgICAgIFNIRUVUX0RBVEVfT05fU0hFRVRfTEFCRUwsCiAgICAgICAgICAgICAgICBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5ib2R5TGFyZ2UsCiAgICAgICAgICAgICAgICBjb2xvciA9IGlmIChlbmFibGVkKSBDb2xvci5VbnNwZWNpZmllZCBlbHNlIE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUub25TdXJmYWNlVmFyaWFudCwKICAgICAgICAgICAgKQogICAgICAgICAgICBUZXh0KAogICAgICAgICAgICAgICAgY2FwdGlvbiwKICAgICAgICAgICAgICAgIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmJvZHlTbWFsbCwKICAgICAgICAgICAgICAgIGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2VWYXJpYW50LAogICAgICAgICAgICApCiAgICAgICAgfQogICAgICAgIFNwYWNlcihNb2RpZmllci53aWR0aCg4LmRwKSkKICAgICAgICBTd2l0Y2goCiAgICAgICAgICAgIGNoZWNrZWQgPSBjaGVja2VkLAogICAgICAgICAgICBvbkNoZWNrZWRDaGFuZ2UgPSBvbkNoZWNrZWRDaGFuZ2UsCiAgICAgICAgICAgIGVuYWJsZWQgPSBlbmFibGVkLAogICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLnRlc3RUYWcodGVzdFRhZyksCiAgICAgICAgKQogICAgfQp9CgovKioKICogW1NoZWV0RGF0ZU9uU2hlZXRSb3ddIGJvdW5kIHRvIHRoZSBkb2N1bWVudDogW3NoZWV0XSdzIHN3aXRjaCwgdGhlIGNhcHRpb24gZnJvbSB0aGUgam9iJ3MgZGF0ZQogKiBjaG9pY2UsIGdyZXllZCB3aGlsZSB0aGF0IGNob2ljZSBpcyBOb25lLiBbdGVzdFRhZ10gZGVmYXVsdHMgdG8gdGhlIG9wdGlvbnMgcGFuZWxzJyB0YWcuCiAqLwpAQ29tcG9zYWJsZQppbnRlcm5hbCBmdW4gU2hlZXREYXRlT25TaGVldFJvdygKICAgIHZtOiBTaGFmdFZpZXdNb2RlbCwKICAgIHNoZWV0OiBTaGVldERhdGVTaGVldCwKICAgIG1vZGlmaWVyOiBNb2RpZmllciA9IE1vZGlmaWVyLAogICAgdGVzdFRhZzogU3RyaW5nID0gc2hlZXREYXRlT25TaGVldFRhZyhzaGVldCksCikgewogICAgdmFsIG1vZGUgYnkgdm0uc2hlZXREYXRlTW9kZS5jb2xsZWN0QXNTdGF0ZSgpCiAgICB2YWwgdGV4dCBieSB2bS5zaGVldERhdGVUZXh0LmNvbGxlY3RBc1N0YXRlKCkKICAgIHZhbCBvdmVycmlkZXMgYnkgdm0uc2hlZXREYXRlU2hlZXRzLmNvbGxlY3RBc1N0YXRlKCkKICAgIFNoZWV0RGF0ZU9uU2hlZXRSb3coCiAgICAgICAgY2hlY2tlZCA9IHNoZWV0UHJpbnRzRGF0ZShzaGVldCwgb3ZlcnJpZGVzKSwKICAgICAgICBvbkNoZWNrZWRDaGFuZ2UgPSB7IHZtLnNldFNoZWV0RGF0ZU9uU2hlZXQoc2hlZXQsIGl0KSB9LAogICAgICAgIGNhcHRpb24gPSBzaGVldERhdGVPblNoZWV0Q2FwdGlvbihtb2RlLCB0ZXh0KSwKICAgICAgICB0ZXN0VGFnID0gdGVzdFRhZywKICAgICAgICBtb2RpZmllciA9IG1vZGlmaWVyLAogICAgICAgIGVuYWJsZWQgPSBtb2RlICE9IFNoZWV0RGF0ZU1vZGUuTk9ORSwKICAgICkKfQoKLyoqCiAqIFRoZSBjYXB0aW9uIHVuZGVyICJEYXRlIG9uIHRoaXMgc2hlZXQiLCBmcm9tIHRoZSBqb2IncyBkYXRlIGNob2ljZTogd2hhdCB0aGUgc3dpdGNoIHByaW50cywgb3Ig4oCUCiAqIHdoaWxlIHRoZSBqb2IncyBkYXRlIGlzIE5vbmUg4oCUIHdoZXJlIHRoYXQgaXMgc2V0LiBBIEN1c3RvbSBkYXRlIG5vdCB0eXBlZCB5ZXQgcHJpbnRzIHRvZGF5J3MsCiAqIGFzIHRoZSBzaGVldCBkb2VzLgogKi8KaW50ZXJuYWwgZnVuIHNoZWV0RGF0ZU9uU2hlZXRDYXB0aW9uKG1vZGU6IFNoZWV0RGF0ZU1vZGUsIHRleHQ6IFN0cmluZyk6IFN0cmluZyA9IHdoZW4gewogICAgbW9kZSA9PSBTaGVldERhdGVNb2RlLk5PTkUgLT4gU0hFRVRfREFURV9PTl9TSEVFVF9OT05FX0NBUFRJT04KICAgIG1vZGUgPT0gU2hlZXREYXRlTW9kZS5DVVNUT00gJiYgdGV4dC5pc05vdEJsYW5rKCkgLT4gIlByaW50cyAkdGV4dC4gU2F2ZWQgd2l0aCB0aGlzIGpvYi4iCiAgICBlbHNlIC0+ICJQcmludHMgdG9kYXkncyBkYXRlLiBTYXZlZCB3aXRoIHRoaXMgam9iLiIKfQoKaW50ZXJuYWwgY29uc3QgdmFsIFNIRUVUX0RBVEVfT05fU0hFRVRfTEFCRUwgPSAiRGF0ZSBvbiB0aGlzIHNoZWV0IgoKLyoqIFRoZSBjYXB0aW9uIHdoaWxlIHRoZSBqb2IgcHJpbnRzIG5vIGRhdGUgYXQgYWxsOyB0aGUgc3dpdGNoIGlzIGdyZXllZCBhbmQga2VlcHMgaXRzIHZhbHVlLiAqLwppbnRlcm5hbCBjb25zdCB2YWwgU0hFRVRfREFURV9PTl9TSEVFVF9OT05FX0NBUFRJT04gPQogICAgIlRoZSBqb2IncyBkYXRlIGlzIHNldCB0byBOb25lIG9uIHRoZSBTaGFmdCAmIGpvYiBjYXJkLiIKCi8qKiBUaGUgc3RhcnQgY2FyZCdzIGxpbmUgdW5kZXIgIkRhdGUgb24gc2hlZXRzIjogdGhlIHN3aXRjaGVzIGV4aXN0LCBhbmQgd2hlcmUgdGhleSBzdGFydC4gKi8KaW50ZXJuYWwgY29uc3QgdmFsIFNIRUVUX0RBVEVfU0hFRVRTX05PVEUgPQogICAgIkVhY2ggc2hlZXQncyBQREYgb3B0aW9ucyBjaG9vc2Ugd2hldGhlciBpdCBwcmludHMgdGhlIGRhdGUuICIgKwogICAgICAgICJPZmYgYnkgZGVmYXVsdCBvbiB0aGUgcnVub3V0LCB3ZWFyIGFuZCB1bmRlcmN1dCBzaGVldHMuIgoKLyoqIFRoZSBvcHRpb25zIHBhbmVscycgc3dpdGNoIHRhZzogYHNoZWV0X2RhdGVfb25fc2NoZW1hdGljYCDigKYgYHNoZWV0X2RhdGVfb25fZmluYWxgLiAqLwppbnRlcm5hbCBmdW4gc2hlZXREYXRlT25TaGVldFRhZyhzaGVldDogU2hlZXREYXRlU2hlZXQpOiBTdHJpbmcgPQogICAgInNoZWV0X2RhdGVfb25fJHtzaGVldC5uYW1lLmxvd2VyY2FzZSgpfSIKCi8qKiBUaGUgc2FtZSBzd2l0Y2ggb24gdGhlIFVuZGVyY3V0IHRhYidzIERyYXdpbmcgc2V0dGluZ3MuICovCmludGVybmFsIGNvbnN0IHZhbCBVTkRFUkNVVF9EQVRFX09OX1NIRUVUX1RBRyA9ICJ1bmRlcmN1dF9kYXRlX29uX3NoZWV0IgoKLyoqCiAqIFRoZSBwZXItam9iICJOb3RlcyBvbiB0aGlzIHNoZWV0IiBzd2l0Y2gg4oCUIHdoZXRoZXIgT05FIHNoZWV0IHByaW50cyB0aGUgam9iJ3Mgbm90ZXMgKHR5cGVkIG9uIHRoZQogKiBzdGFydCBjYXJkKSB1bmRlciBpdHMgZm9vdGVyJ3Mgam9iIGJsb2NrIChvbi1kZXZpY2UgcmVxdWVzdDogdGhlIGZvcmVtYW4ncyBoYW5kIG5vdGVzIGJlbG9uZyBvbgogKiB0aGUgcHJpbnRlZCBzaGVldCkuIE9mZiBieSBkZWZhdWx0IG9uIGV2ZXJ5IHNoZWV0LiBTaG93biBvbmx5IG9uIGEgc2hlZXQgdGhhdCBjYXJyaWVzIHRoZSBmb290ZXIKICogKFtjYW5QcmludE5vdGVzXSk7IGdyZXllZCwgdmFsdWUga2VwdCwgd2hpbGUgdGhlIGpvYiBoYXMgbm8gbm90ZXMuIFNhbWUgcm93IGNvbnN0cnVjdGlvbiBhcwogKiBbU2hlZXREYXRlT25TaGVldFJvd10uCiAqLwpAQ29tcG9zYWJsZQppbnRlcm5hbCBmdW4gU2hlZXROb3Rlc09uU2hlZXRSb3coCiAgICB2bTogU2hhZnRWaWV3TW9kZWwsCiAgICBzaGVldDogU2hlZXREYXRlU2hlZXQsCiAgICBtb2RpZmllcjogTW9kaWZpZXIgPSBNb2RpZmllciwKKSB7CiAgICBpZiAoIXNoZWV0LmNhblByaW50Tm90ZXMpIHJldHVybgogICAgdmFsIG5vdGVzIGJ5IHZtLm5vdGVzLmNvbGxlY3RBc1N0YXRlKCkKICAgIHZhbCBvdmVycmlkZXMgYnkgdm0uc2hlZXROb3Rlc1NoZWV0cy5jb2xsZWN0QXNTdGF0ZSgpCiAgICB2YWwgaGFzTm90ZXMgPSBub3Rlcy5pc05vdEJsYW5rKCkKICAgIFJvdyhtb2RpZmllci5maWxsTWF4V2lkdGgoKSwgdmVydGljYWxBbGlnbm1lbnQgPSBBbGlnbm1lbnQuQ2VudGVyVmVydGljYWxseSkgewogICAgICAgIENvbHVtbihNb2RpZmllci53ZWlnaHQoMWYpKSB7CiAgICAgICAgICAgIFRleHQoCiAgICAgICAgICAgICAgICBTSEVFVF9OT1RFU19PTl9TSEVFVF9MQUJFTCwKICAgICAgICAgICAgICAgIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmJvZHlMYXJnZSwKICAgICAgICAgICAgICAgIGNvbG9yID0gaWYgKGhhc05vdGVzKSBDb2xvci5VbnNwZWNpZmllZCBlbHNlIE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUub25TdXJmYWNlVmFyaWFudCwKICAgICAgICAgICAgKQogICAgICAgICAgICBUZXh0KAogICAgICAgICAgICAgICAgaWYgKGhhc05vdGVzKSBTSEVFVF9OT1RFU19PTl9TSEVFVF9DQVBUSU9OIGVsc2UgU0hFRVRfTk9URVNfT05fU0hFRVRfRU1QVFlfQ0FQVElPTiwKICAgICAgICAgICAgICAgIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmJvZHlTbWFsbCwKICAgICAgICAgICAgICAgIGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2VWYXJpYW50LAogICAgICAgICAgICApCiAgICAgICAgfQogICAgICAgIFNwYWNlcihNb2RpZmllci53aWR0aCg4LmRwKSkKICAgICAgICBTd2l0Y2goCiAgICAgICAgICAgIGNoZWNrZWQgPSBzaGVldFByaW50c05vdGVzKHNoZWV0LCBvdmVycmlkZXMpLAogICAgICAgICAgICBvbkNoZWNrZWRDaGFuZ2UgPSB7IHZtLnNldFNoZWV0Tm90ZXNPblNoZWV0KHNoZWV0LCBpdCkgfSwKICAgICAgICAgICAgZW5hYmxlZCA9IGhhc05vdGVzLAogICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLnRlc3RUYWcoc2hlZXROb3Rlc09uU2hlZXRUYWcoc2hlZXQpKSwKICAgICAgICApCiAgICB9Cn0KCmludGVybmFsIGNvbnN0IHZhbCBTSEVFVF9OT1RFU19PTl9TSEVFVF9MQUJFTCA9ICJOb3RlcyBvbiB0aGlzIHNoZWV0IgppbnRlcm5hbCBjb25zdCB2YWwgU0hFRVRfTk9URVNfT05fU0hFRVRfQ0FQVElPTiA9CiAgICAiUHJpbnRzIHRoZSBqb2IncyBub3RlcyB1bmRlciB0aGUgZm9vdGVyJ3Mgam9iIGJsb2NrLiBTYXZlZCB3aXRoIHRoaXMgam9iLiIKaW50ZXJuYWwgY29uc3QgdmFsIFNIRUVUX05PVEVTX09OX1NIRUVUX0VNUFRZX0NBUFRJT04gPQogICAgIk5vIG5vdGVzIHlldCDigJQgdHlwZSB0aGVtIG9uIHRoZSBTaGFmdCAmIGpvYiBjYXJkLiIKCi8qKiBUaGUgb3B0aW9ucyBwYW5lbHMnIHN3aXRjaCB0YWc6IGBzaGVldF9ub3Rlc19vbl9zY2hlbWF0aWNgIOKApiBgc2hlZXRfbm90ZXNfb25fZmluYWxgLiAqLwppbnRlcm5hbCBmdW4gc2hlZXROb3Rlc09uU2hlZXRUYWcoc2hlZXQ6IFNoZWV0RGF0ZVNoZWV0KTogU3RyaW5nID0KICAgICJzaGVldF9ub3Rlc19vbl8ke3NoZWV0Lm5hbWUubG93ZXJjYXNlKCl9Igo=
+package com.android.shaftschematic.ui.screen
+
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.width
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Switch
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.unit.dp
+import com.android.shaftschematic.model.SheetDateMode
+import com.android.shaftschematic.model.SheetDateSheet
+import com.android.shaftschematic.model.canPrintNotes
+import com.android.shaftschematic.model.sheetPrintsDate
+import com.android.shaftschematic.model.sheetPrintsNotes
+import com.android.shaftschematic.ui.viewmodel.ShaftViewModel
+
+/**
+ * The per-job "Date on this sheet" switch — whether ONE sheet prints the job's date (on-device
+ * request: the schematic and the consolidated sheet carry the date; the working sheets usually do
+ * not). ONE row behind every sheet's PDF options panel and the Undercut tab's Drawing settings.
+ * The date itself is chosen on the start card; this row only says whether this sheet prints it.
+ *
+ * While [enabled] is false (the job's date is None, so no sheet prints one) the switch greys out
+ * and keeps its value. [testTag] is the switch's tag — each host keeps its own.
+ */
+@Composable
+internal fun SheetDateOnSheetRow(
+    checked: Boolean,
+    onCheckedChange: (Boolean) -> Unit,
+    caption: String,
+    testTag: String,
+    modifier: Modifier = Modifier,
+    enabled: Boolean = true,
+) {
+    Row(modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+        Column(Modifier.weight(1f)) {
+            Text(
+                SHEET_DATE_ON_SHEET_LABEL,
+                style = MaterialTheme.typography.bodyLarge,
+                color = if (enabled) Color.Unspecified else MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+            Text(
+                caption,
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+        }
+        Spacer(Modifier.width(8.dp))
+        Switch(
+            checked = checked,
+            onCheckedChange = onCheckedChange,
+            enabled = enabled,
+            modifier = Modifier.testTag(testTag),
+        )
+    }
+}
+
+/**
+ * [SheetDateOnSheetRow] bound to the document: [sheet]'s switch, the caption from the job's date
+ * choice, greyed while that choice is None. [testTag] defaults to the options panels' tag.
+ */
+@Composable
+internal fun SheetDateOnSheetRow(
+    vm: ShaftViewModel,
+    sheet: SheetDateSheet,
+    modifier: Modifier = Modifier,
+    testTag: String = sheetDateOnSheetTag(sheet),
+) {
+    val mode by vm.sheetDateMode.collectAsState()
+    val text by vm.sheetDateText.collectAsState()
+    val overrides by vm.sheetDateSheets.collectAsState()
+    SheetDateOnSheetRow(
+        checked = sheetPrintsDate(sheet, overrides),
+        onCheckedChange = { vm.setSheetDateOnSheet(sheet, it) },
+        caption = sheetDateOnSheetCaption(mode, text),
+        testTag = testTag,
+        modifier = modifier,
+        enabled = mode != SheetDateMode.NONE,
+    )
+}
+
+/**
+ * The caption under "Date on this sheet", from the job's date choice: what the switch prints, or —
+ * while the job's date is None — where that is set. A Custom date not typed yet prints today's,
+ * as the sheet does.
+ */
+internal fun sheetDateOnSheetCaption(mode: SheetDateMode, text: String): String = when {
+    mode == SheetDateMode.NONE -> SHEET_DATE_ON_SHEET_NONE_CAPTION
+    mode == SheetDateMode.CUSTOM && text.isNotBlank() -> "Prints $text. Saved with this job."
+    else -> "Prints today's date. Saved with this job."
+}
+
+internal const val SHEET_DATE_ON_SHEET_LABEL = "Date on this sheet"
+
+/** The caption while the job prints no date at all; the switch is greyed and keeps its value. */
+internal const val SHEET_DATE_ON_SHEET_NONE_CAPTION =
+    "The job's date is set to None on the Shaft & job card."
+
+/** The start card's line under "Date on sheets": the switches exist, and where they start. */
+internal const val SHEET_DATE_SHEETS_NOTE =
+    "Each sheet's PDF options choose whether it prints the date. " +
+        "Off by default on the runout, wear and undercut sheets."
+
+/** The options panels' switch tag: `sheet_date_on_schematic` … `sheet_date_on_final`. */
+internal fun sheetDateOnSheetTag(sheet: SheetDateSheet): String =
+    "sheet_date_on_${sheet.name.lowercase()}"
+
+/** The same switch on the Undercut tab's Drawing settings. */
+internal const val UNDERCUT_DATE_ON_SHEET_TAG = "undercut_date_on_sheet"
+
+/**
+ * The per-job "Notes on this sheet" switch — whether ONE sheet prints the job's notes (typed on the
+ * start card) under its footer's job block (on-device request: the foreman's hand notes belong on
+ * the printed sheet). Off by default on every sheet. Shown only on a sheet that carries the footer
+ * ([canPrintNotes]); greyed, value kept, while the job has no notes. Same row construction as
+ * [SheetDateOnSheetRow].
+ */
+@Composable
+internal fun SheetNotesOnSheetRow(
+    vm: ShaftViewModel,
+    sheet: SheetDateSheet,
+    modifier: Modifier = Modifier,
+) {
+    if (!sheet.canPrintNotes) return
+    val notes by vm.notes.collectAsState()
+    val overrides by vm.sheetNotesSheets.collectAsState()
+    val hasNotes = notes.isNotBlank()
+    Row(modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+        Column(Modifier.weight(1f)) {
+            Text(
+                SHEET_NOTES_ON_SHEET_LABEL,
+                style = MaterialTheme.typography.bodyLarge,
+                color = if (hasNotes) Color.Unspecified else MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+            Text(
+                if (hasNotes) SHEET_NOTES_ON_SHEET_CAPTION else SHEET_NOTES_ON_SHEET_EMPTY_CAPTION,
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+        }
+        Spacer(Modifier.width(8.dp))
+        Switch(
+            checked = sheetPrintsNotes(sheet, overrides),
+            onCheckedChange = { vm.setSheetNotesOnSheet(sheet, it) },
+            enabled = hasNotes,
+            modifier = Modifier.testTag(sheetNotesOnSheetTag(sheet)),
+        )
+    }
+}
+
+internal const val SHEET_NOTES_ON_SHEET_LABEL = "Notes on this sheet"
+internal const val SHEET_NOTES_ON_SHEET_CAPTION =
+    "Prints the job's notes under the footer's job block. Saved with this job."
+internal const val SHEET_NOTES_ON_SHEET_EMPTY_CAPTION =
+    "No notes yet — type them on the Shaft & job card."
+
+/** The options panels' switch tag: `sheet_notes_on_schematic` … `sheet_notes_on_final`. */
+internal fun sheetNotesOnSheetTag(sheet: SheetDateSheet): String =
+    "sheet_notes_on_${sheet.name.lowercase()}"

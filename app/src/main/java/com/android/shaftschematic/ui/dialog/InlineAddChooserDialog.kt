@@ -1,1 +1,48 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5kaWFsb2cKCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkFycmFuZ2VtZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkNvbHVtbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5maWxsTWF4V2lkdGgKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkFsZXJ0RGlhbG9nCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5CdXR0b24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlRleHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlRleHRCdXR0b24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuZHAKCi8qKgogKiBJbmxpbmVBZGRDaG9vc2VyRGlhbG9nLm1kLm1kICh2MS4wKQogKgogKiBQdXJwb3NlOiBTbWFsbCwgc3RhYmxlIGNob29zZXIgZm9yIGFkZGluZyBhIGNvbXBvbmVudCB0byB0aGUgY3VycmVudCBzaGFmdCBzcGVjLgogKiBTdGFibGUgTWF0ZXJpYWwzIG9ubHkuIE5vIGV4cGVyaW1lbnRhbCBBUElzLiBObyBidXNpbmVzcyBsb2dpYy4KICoKICogQVBJIChsYW1iZGEtYmFzZWQpCiAqIC0gb25EaXNtaXNzKCk6IGNsb3NlIGRpYWxvZyB3aXRob3V0IGFjdGlvbgogKiAtIG9uQWRkQm9keSgpLCBvbkFkZExpbmVyKCksIG9uQWRkVGhyZWFkKCksIG9uQWRkVGFwZXIoKTogZmlyZS1hbmQtY2xvc2UgYWN0aW9ucwogKi8KQENvbXBvc2FibGUKZnVuIElubGluZUFkZENob29zZXJEaWFsb2coCiAgICBvbkRpc21pc3M6ICgpIC0+IFVuaXQsCiAgICBvbkFkZEJvZHk6ICgpIC0+IFVuaXQsCiAgICBvbkFkZExpbmVyOiAoKSAtPiBVbml0LAogICAgb25BZGRUaHJlYWQ6ICgpIC0+IFVuaXQsCiAgICBvbkFkZFRhcGVyOiAoKSAtPiBVbml0LAogICAgb25BZGRDb3VwbGVyQm9sdFNsb3Q6ICgpIC0+IFVuaXQsCikgewogICAgQWxlcnREaWFsb2coCiAgICAgICAgb25EaXNtaXNzUmVxdWVzdCA9IG9uRGlzbWlzcywKICAgICAgICB0aXRsZSA9IHsgVGV4dCgiQWRkIENvbXBvbmVudCIpIH0sCiAgICAgICAgdGV4dCA9IHsKICAgICAgICAgICAgQ29sdW1uKHZlcnRpY2FsQXJyYW5nZW1lbnQgPSBBcnJhbmdlbWVudC5zcGFjZWRCeSgxMi5kcCkpIHsKICAgICAgICAgICAgICAgIEJ1dHRvbihvbkNsaWNrID0geyBvbkFkZEJvZHkoKSB9LCAgbW9kaWZpZXIgPSBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpKSB7IFRleHQoIkJvZHkiKSB9CiAgICAgICAgICAgICAgICBCdXR0b24ob25DbGljayA9IHsgb25BZGRMaW5lcigpIH0sIG1vZGlmaWVyID0gYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllci5maWxsTWF4V2lkdGgoKSkgeyBUZXh0KCJMaW5lciIpIH0KICAgICAgICAgICAgICAgIEJ1dHRvbihvbkNsaWNrID0geyBvbkFkZFRhcGVyKCkgfSwgbW9kaWZpZXIgPSBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpKSB7IFRleHQoIlRhcGVyIikgfQogICAgICAgICAgICAgICAgQnV0dG9uKG9uQ2xpY2sgPSB7IG9uQWRkVGhyZWFkKCkgfSxtb2RpZmllciA9IGFuZHJvaWR4LmNvbXBvc2UudWkuTW9kaWZpZXIuZmlsbE1heFdpZHRoKCkpIHsgVGV4dCgiVGhyZWFkIikgfQogICAgICAgICAgICAgICAgQnV0dG9uKG9uQ2xpY2sgPSB7IG9uQWRkQ291cGxlckJvbHRTbG90KCkgfSwgbW9kaWZpZXIgPSBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpKSB7IFRleHQoIkNvdXBsZXIgQm9sdCBTbG90IC8gSG9sZSIpIH0KICAgICAgICAgICAgfQogICAgICAgIH0sCiAgICAgICAgY29uZmlybUJ1dHRvbiA9IHsKICAgICAgICAgICAgVGV4dEJ1dHRvbihvbkNsaWNrID0gb25EaXNtaXNzKSB7IFRleHQoIkNsb3NlIikgfQogICAgICAgIH0KICAgICkKfQo=
+package com.android.shaftschematic.ui.dialog
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.Button
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.unit.dp
+
+/**
+ * InlineAddChooserDialog.md.md (v1.0)
+ *
+ * Purpose: Small, stable chooser for adding a component to the current shaft spec.
+ * Stable Material3 only. No experimental APIs. No business logic.
+ *
+ * API (lambda-based)
+ * - onDismiss(): close dialog without action
+ * - onAddBody(), onAddLiner(), onAddThread(), onAddTaper(): fire-and-close actions
+ */
+@Composable
+fun InlineAddChooserDialog(
+    onDismiss: () -> Unit,
+    onAddBody: () -> Unit,
+    onAddLiner: () -> Unit,
+    onAddThread: () -> Unit,
+    onAddTaper: () -> Unit,
+    onAddCouplerBoltSlot: () -> Unit,
+) {
+    AlertDialog(
+        onDismissRequest = onDismiss,
+        title = { Text("Add Component") },
+        text = {
+            Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                Button(onClick = { onAddBody() },  modifier = androidx.compose.ui.Modifier.fillMaxWidth()) { Text("Body") }
+                Button(onClick = { onAddLiner() }, modifier = androidx.compose.ui.Modifier.fillMaxWidth()) { Text("Liner") }
+                Button(onClick = { onAddTaper() }, modifier = androidx.compose.ui.Modifier.fillMaxWidth()) { Text("Taper") }
+                Button(onClick = { onAddThread() },modifier = androidx.compose.ui.Modifier.fillMaxWidth()) { Text("Thread") }
+                Button(onClick = { onAddCouplerBoltSlot() }, modifier = androidx.compose.ui.Modifier.fillMaxWidth()) { Text("Coupler Bolt Slot / Hole") }
+            }
+        },
+        confirmButton = {
+            TextButton(onClick = onDismiss) { Text("Close") }
+        }
+    )
+}

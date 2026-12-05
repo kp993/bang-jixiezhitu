@@ -1,1 +1,207 @@
-Ly8gZmlsZTogc2hhcmVkL3NyYy9jb21tb25NYWluL2tvdGxpbi9jb20vYW5kcm9pZC9zaGFmdHNjaGVtYXRpYy9nZW9tL0tleXdheVNpbGhvdWV0dGVNYXRoLmt0CnBhY2thZ2UgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2VvbQoKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLkJvZHkKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLktleXdheUNsb2NraW5nCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbC5UYXBlcgppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuaGFzS2V5d2F5CmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbC5rZXl3YXlBYnNTcGFuTW0KaW1wb3J0IGtvdGxpbi5tYXRoLm1heAppbXBvcnQga290bGluLm1hdGgubWluCgovKioKICogU2lsaG91ZXR0ZS1ub3RjaCBwdXJlIG1hdGggZm9yIGtleXdheXMgY2xvY2tlZCAqKjkwwrAgYXBhcnQqKiDigJQgdGhlIHRydWUgZW5naW5lZXJpbmcKICogcHJvamVjdGlvbiBvZiBhIGtleXdheSBzZWVuIGVkZ2Utb24sIHdoZXJlIHRoZSBzbG90J3MgKipkZXB0aCoqIGlzIHdoYXQgc2hvd3MgaW4gcHJvZmlsZS4KICoKICogS2VwdCBhcyBzbWFsbCwgZGVwZW5kZW5jeS1mcmVlIHRvcC1sZXZlbCBmdW5jdGlvbnMgKG5vIENvbXBvc2UvQW5kcm9pZCBpbXBvcnRzLCBgZ2VvbWAKICogcGFja2FnZSwgbm8gYHBkZiDihpIgdWlgIGRlcGVuZGVuY3kpIHNvIHRoZSBnZW9tZXRyeSBpcyBkaXJlY3RseSB1bml0LXRlc3RhYmxlIG9uIGEgcGxhaW4gSlZNIOKAlAogKiB0aGUgc2FtZSBwb3N0dXJlIGFzIGBnZW9tL0tleXdheVNwb29uTWF0aC5rdGAgYW5kIGBnZW9tL1dlYXJQaXRNYXRoLmt0YC4KICoKICogVGhlIG5vdGNoIGlzIGRyYXduICoqaWRlbnRpY2FsbHkqKiBpbiBib3RoIGRyYXcgc2l0ZXMsIHdoaWNoIG11c3Qgc3RheSBpbiBsb2Nrc3RlcDoKICogLSBjYW52YXM6IGBTaGFmdFJlbmRlcmVyYCAoYGRyYXdLZXl3YXlTaWxob3VldHRlTm90Y2hgLCBDb21wb3NlIGBEcmF3U2NvcGVgKSwKICogLSBQREY6IGBTaGFmdFBkZkNvbXBvc2VyYCAoYGRyYXdLZXl3YXlTaWxob3VldHRlTm90Y2hQZGZgLCBgYW5kcm9pZC5ncmFwaGljcy5DYW52YXNgL2BQYWludGApLgogKgogKiBTaWRlIGNvbnZlbnRpb24gY29tZXMgZnJvbSBbS2V5d2F5Q2xvY2tpbmddIChzZWUgaXRzIEtEb2MgZm9yIHRoZSBkZXJpdmF0aW9uKTogQ1cgdmlld2VkIGZyb20KICogYWZ0IOKGkiB0aGUgZHJhd2luZydzICoqYm90dG9tKiogZWRnZSwgQ0NXIOKGkiB0aGUgKip0b3AqKiBlZGdlLgogKgogKiBUaGUgYGtleXdheVNwb29uZWRgIGZsYWcgaGFzIG5vIGVmZmVjdCBoZXJlOiB0aGUgc3Bvb24gYm93bCBpcyBhIGZhY2UtdmlldyBjb25zdHJ1Y3Qgd2l0aCBubwogKiBlZGdlLW9uIHByb2plY3Rpb24sIHNvIGEgc3Bvb25lZCBzZWNvbmRhcnkga2V5d2F5IGRyYXdzIGFzIGEgcGxhaW4gbm90Y2guCiAqLwoKLyoqIEF4aWFsL3JhZGlhbCB0b2xlcmFuY2UgZm9yIHNwYW4gYW5kIGRlcHRoIGRlZ2VuZXJhY3kgY2hlY2tzIChtbSkuICovCnByaXZhdGUgY29uc3QgdmFsIFNJTEhPVUVUVEVfRVBTX01NID0gMWUtM2YKCi8qKiBXaGljaCBzaWxob3VldHRlIGVkZ2Ugb2YgdGhlIHByb2ZpbGUgYSA5MMKwLWNsb2NrZWQga2V5d2F5IGlzIGN1dCBpbnRvLiAqLwplbnVtIGNsYXNzIEtleXdheVNpbGhvdWV0dGVTaWRlIHsgVE9QLCBCT1RUT00gfQoKLyoqIE9uZSBub3RjaCBvdXRsaW5lIHZlcnRleDogYXhpYWwgcG9zaXRpb24gYW5kIHRoZSAqKnJhZGl1cyoqIChub3QgWSkgaXQgc2l0cyBhdCwgYm90aCBtbS4gKi8KZGF0YSBjbGFzcyBLZXl3YXlTaWxob3VldHRlUG9pbnQodmFsIHhNbTogRmxvYXQsIHZhbCByYWRpdXNNbTogRmxvYXQpCgovKioKICogQSA5MMKwLWNsb2NrZWQga2V5d2F5IHByb2plY3RlZCBvbnRvIG9uZSBzaWxob3VldHRlIGVkZ2UsIGluICoqbW0qKiDigJQgdGhlIGRyYXcgc2l0ZSBtYXBzIHRvCiAqIHB4L3B0IGFuZCBwaWNrcyBZIGZyb20gW3NpZGVdIHZpYSBbeUZvcl0uCiAqCiAqIFRoZSBzdXJmYWNlIHJhZGlpIHRyYWNrIHRoZSBob3N0J3Mgb3V0ZXIgc3VyZmFjZSBhY3Jvc3MgdGhlIG5vdGNoIChjb25zdGFudCBvbiBhIGJvZHksIGxpbmVhcgogKiBvbiBhIHRhcGVyKSwgc28gdGhlIGZsb29yIHJ1bnMgcGFyYWxsZWwgdG8gYSBzbG9wZWQgc2lsaG91ZXR0ZS4KICoKICogQHByb3BlcnR5IHN0YXJ0TW0gICAgICAgICAgICBBRlQtc2lkZSBlbmQgb2YgdGhlIG5vdGNoLCBjbGFtcGVkIHRvIHRoZSBob3N0IHNwYW4KICogQHByb3BlcnR5IGVuZE1tICAgICAgICAgICAgICBGV0Qtc2lkZSBlbmQgb2YgdGhlIG5vdGNoLCBjbGFtcGVkIHRvIHRoZSBob3N0IHNwYW4KICogQHByb3BlcnR5IHN1cmZhY2VSYWRpdXNTdGFydE1tIGhvc3Qgb3V0ZXIgcmFkaXVzIGF0IFtzdGFydE1tXQogKiBAcHJvcGVydHkgc3VyZmFjZVJhZGl1c0VuZE1tICAgaG9zdCBvdXRlciByYWRpdXMgYXQgW2VuZE1tXQogKiBAcHJvcGVydHkgZmxvb3JSYWRpdXNTdGFydE1tICAgbm90Y2ggZmxvb3IgcmFkaXVzIGF0IFtzdGFydE1tXSAoc3VyZmFjZSDiiJIgZGVwdGgpCiAqIEBwcm9wZXJ0eSBmbG9vclJhZGl1c0VuZE1tICAgICBub3RjaCBmbG9vciByYWRpdXMgYXQgW2VuZE1tXQogKiBAcHJvcGVydHkgc2lkZSAgICAgICAgICAgICAgICAgd2hpY2ggc2lsaG91ZXR0ZSBlZGdlIHRoZSBub3RjaCBpcyBjdXQgaW50bwogKi8KZGF0YSBjbGFzcyBLZXl3YXlTaWxob3VldHRlTm90Y2goCiAgICB2YWwgc3RhcnRNbTogRmxvYXQsCiAgICB2YWwgZW5kTW06IEZsb2F0LAogICAgdmFsIHN1cmZhY2VSYWRpdXNTdGFydE1tOiBGbG9hdCwKICAgIHZhbCBzdXJmYWNlUmFkaXVzRW5kTW06IEZsb2F0LAogICAgdmFsIGZsb29yUmFkaXVzU3RhcnRNbTogRmxvYXQsCiAgICB2YWwgZmxvb3JSYWRpdXNFbmRNbTogRmxvYXQsCiAgICB2YWwgc2lkZTogS2V5d2F5U2lsaG91ZXR0ZVNpZGUsCikKCi8qKgogKiBTaWxob3VldHRlIGVkZ2UgZm9yIGEgY2xvY2tpbmcgbW9kZSwgb3IgbnVsbCB3aGVuIG5vIG5vdGNoIGlzIGRyYXduIOKAlCBbS2V5d2F5Q2xvY2tpbmcuTk9ORV0KICogaGFzIG5vIHNlY29uZGFyaWVzIGFuZCBbS2V5d2F5Q2xvY2tpbmcuREVHXzE4MF0gZHJhd3MgaGlkZGVuIHBsYW4tdmlldyBzbG90cyBpbnN0ZWFkLgogKi8KZnVuIGtleXdheVNpbGhvdWV0dGVTaWRlRm9yKGNsb2NraW5nOiBLZXl3YXlDbG9ja2luZyk6IEtleXdheVNpbGhvdWV0dGVTaWRlPyA9IHdoZW4gKGNsb2NraW5nKSB7CiAgICBLZXl3YXlDbG9ja2luZy5ERUdfOTBfQ1cgIC0+IEtleXdheVNpbGhvdWV0dGVTaWRlLkJPVFRPTQogICAgS2V5d2F5Q2xvY2tpbmcuREVHXzkwX0NDVyAtPiBLZXl3YXlTaWxob3VldHRlU2lkZS5UT1AKICAgIEtleXdheUNsb2NraW5nLkRFR18xODAsIEtleXdheUNsb2NraW5nLk5PTkUgLT4gbnVsbAp9CgovKioKICogTWFwIGEgcmFkaXVzIChtbSkgdG8gYSBjYW52YXMvUERGIFkgb24gdGhpcyBzaWxob3VldHRlIGVkZ2UuIFRoZSBzaW5nbGUgcGxhY2UgZWl0aGVyIGRyYXcKICogc2l0ZSB0dXJucyByYWRpaSBpbnRvIFksIHNvIHRvcC9ib3R0b20gcGxhY2VtZW50IGNhbid0IGRyaWZ0IGJldHdlZW4gdGhlbS4KICovCmZ1biBLZXl3YXlTaWxob3VldHRlU2lkZS55Rm9yKGNlbnRlcmxpbmVZOiBGbG9hdCwgcmFkaXVzTW06IEZsb2F0LCBzY2FsZTogRmxvYXQpOiBGbG9hdCA9CiAgICB3aGVuICh0aGlzKSB7CiAgICAgICAgS2V5d2F5U2lsaG91ZXR0ZVNpZGUuVE9QICAgIC0+IGNlbnRlcmxpbmVZIC0gcmFkaXVzTW0gKiBzY2FsZQogICAgICAgIEtleXdheVNpbGhvdWV0dGVTaWRlLkJPVFRPTSAtPiBjZW50ZXJsaW5lWSArIHJhZGl1c01tICogc2NhbGUKICAgIH0KCi8qKgogKiBUaGUgbm90Y2gncyBjbG9zZWQgZmlsbCBwb2x5Z29uLCBpbiBkcmF3IG9yZGVyOgogKiBzdXJmYWNlIGF0IFtLZXl3YXlTaWxob3VldHRlTm90Y2guc3RhcnRNbV0g4oaSIGZsb29yIGF0IHN0YXJ0IOKGkiBmbG9vciBhdCBlbmQg4oaSIHN1cmZhY2UgYXQgZW5kLgogKgogKiBGaWxsIHRoaXMgd2l0aCB0aGUgdm9pZC9iYWNrZ3JvdW5kIGNvbG91ciB0byBlcmFzZSB0aGUgaG9zdCBvdXRsaW5lIHNlZ21lbnQgY3Jvc3NpbmcgdGhlCiAqIG5vdGNoLCB0aGVuIHN0cm9rZSB0aGUgdHdvIHdhbGxzIGFuZCB0aGUgZmxvb3IgKFt3YWxsU3RhcnRNbV0vW3dhbGxFbmRNbV0vW2Zsb29yTW1dKS4gVGhlCiAqIG9yaWdpbmFsIHN1cmZhY2UgbGluZSBpcyAqKm5vdCoqIHN0cm9rZWQg4oCUIHRoZSBub3RjaCBpcyBvcGVuIGF0IHRoZSBzdXJmYWNlLgogKi8KZnVuIEtleXdheVNpbGhvdWV0dGVOb3RjaC5maWxsUG9seWdvbk1tKCk6IExpc3Q8S2V5d2F5U2lsaG91ZXR0ZVBvaW50PiA9IGxpc3RPZigKICAgIEtleXdheVNpbGhvdWV0dGVQb2ludChzdGFydE1tLCBzdXJmYWNlUmFkaXVzU3RhcnRNbSksCiAgICBLZXl3YXlTaWxob3VldHRlUG9pbnQoc3RhcnRNbSwgZmxvb3JSYWRpdXNTdGFydE1tKSwKICAgIEtleXdheVNpbGhvdWV0dGVQb2ludChlbmRNbSwgZmxvb3JSYWRpdXNFbmRNbSksCiAgICBLZXl3YXlTaWxob3VldHRlUG9pbnQoZW5kTW0sIHN1cmZhY2VSYWRpdXNFbmRNbSksCikKCi8qKiBBRlQtc2lkZSB3YWxsIG9mIHRoZSBub3RjaCwgc3VyZmFjZSDihpIgZmxvb3IuICovCmZ1biBLZXl3YXlTaWxob3VldHRlTm90Y2gud2FsbFN0YXJ0TW0oKTogUGFpcjxLZXl3YXlTaWxob3VldHRlUG9pbnQsIEtleXdheVNpbGhvdWV0dGVQb2ludD4gPQogICAgS2V5d2F5U2lsaG91ZXR0ZVBvaW50KHN0YXJ0TW0sIHN1cmZhY2VSYWRpdXNTdGFydE1tKSB0byBLZXl3YXlTaWxob3VldHRlUG9pbnQoc3RhcnRNbSwgZmxvb3JSYWRpdXNTdGFydE1tKQoKLyoqIEZXRC1zaWRlIHdhbGwgb2YgdGhlIG5vdGNoLCBmbG9vciDihpIgc3VyZmFjZS4gKi8KZnVuIEtleXdheVNpbGhvdWV0dGVOb3RjaC53YWxsRW5kTW0oKTogUGFpcjxLZXl3YXlTaWxob3VldHRlUG9pbnQsIEtleXdheVNpbGhvdWV0dGVQb2ludD4gPQogICAgS2V5d2F5U2lsaG91ZXR0ZVBvaW50KGVuZE1tLCBmbG9vclJhZGl1c0VuZE1tKSB0byBLZXl3YXlTaWxob3VldHRlUG9pbnQoZW5kTW0sIHN1cmZhY2VSYWRpdXNFbmRNbSkKCi8qKiBOb3RjaCBmbG9vciwgQUZUIOKGkiBGV0Q7IHBhcmFsbGVsIHRvIHRoZSBzdXJmYWNlLCBzbyBzbG9wZWQgb24gYSB0YXBlci4gKi8KZnVuIEtleXdheVNpbGhvdWV0dGVOb3RjaC5mbG9vck1tKCk6IFBhaXI8S2V5d2F5U2lsaG91ZXR0ZVBvaW50LCBLZXl3YXlTaWxob3VldHRlUG9pbnQ+ID0KICAgIEtleXdheVNpbGhvdWV0dGVQb2ludChzdGFydE1tLCBmbG9vclJhZGl1c1N0YXJ0TW0pIHRvIEtleXdheVNpbGhvdWV0dGVQb2ludChlbmRNbSwgZmxvb3JSYWRpdXNFbmRNbSkKCi8qKgogKiBCdWlsZCB0aGUgc2lsaG91ZXR0ZSBub3RjaCBmb3IgYSBrZXl3YXkgc3Bhbm5pbmcgW3NwYW5Mb01tXS4uW3NwYW5IaU1tXSBvbiBhIGhvc3Qgd2hvc2Ugb3V0ZXIKICogcmFkaXVzIHJ1bnMgbGluZWFybHkgZnJvbSBbaG9zdFN0YXJ0UmFkaXVzTW1dIGF0IFtob3N0U3RhcnRNbV0gdG8gW2hvc3RFbmRSYWRpdXNNbV0gYXQKICogW2hvc3RFbmRNbV0gKGEgYm9keSBwYXNzZXMgdGhlIHNhbWUgcmFkaXVzIHR3aWNlKS4KICoKICogQ2xhbXBzLCBpbiBvcmRlcjoKICogLSB0aGUga2V5d2F5IHNwYW4gaXMgY2xhbXBlZCB0byB0aGUgaG9zdCBzcGFuOyBhIHNwYW4gdGhhdCBzdXJ2aXZlcyBhcyDiiaQgMCBsb25nIHlpZWxkcyBudWxsLAogKiAtIFtkZXB0aE1tXSBpcyBjbGFtcGVkIHRvIHN0YXkgc3RyaWN0bHkgaW5zaWRlIHRoZSBzdXJmYWNlIHJhZGl1cywgc28gdGhlIGZsb29yIG5ldmVyIHJlYWNoZXMKICogICBvciBjcm9zc2VzIHRoZSBjZW50ZXJsaW5lOyBhIG5vbi1wb3NpdGl2ZSBkZXB0aCBvciBhIGRlZ2VuZXJhdGUgaG9zdCByYWRpdXMgeWllbGRzIG51bGwuCiAqCiAqIFJldHVybnMgbnVsbCBmb3IgYW55dGhpbmcgdGhhdCB3b3VsZCBub3QgZHJhdyDigJQgdGhlIGNhbGxlciBza2lwcyBpdC4KICovCmZ1biBidWlsZEtleXdheVNpbGhvdWV0dGVOb3RjaCgKICAgIHNwYW5Mb01tOiBGbG9hdCwKICAgIHNwYW5IaU1tOiBGbG9hdCwKICAgIGhvc3RTdGFydE1tOiBGbG9hdCwKICAgIGhvc3RFbmRNbTogRmxvYXQsCiAgICBob3N0U3RhcnRSYWRpdXNNbTogRmxvYXQsCiAgICBob3N0RW5kUmFkaXVzTW06IEZsb2F0LAogICAgZGVwdGhNbTogRmxvYXQsCiAgICBzaWRlOiBLZXl3YXlTaWxob3VldHRlU2lkZSwKKTogS2V5d2F5U2lsaG91ZXR0ZU5vdGNoPyB7CiAgICBpZiAoZGVwdGhNbSA8PSAwZikgcmV0dXJuIG51bGwKCiAgICB2YWwgaG9zdExvID0gbWluKGhvc3RTdGFydE1tLCBob3N0RW5kTW0pCiAgICB2YWwgaG9zdEhpID0gbWF4KGhvc3RTdGFydE1tLCBob3N0RW5kTW0pCiAgICBpZiAoaG9zdEhpIC0gaG9zdExvIDw9IFNJTEhPVUVUVEVfRVBTX01NKSByZXR1cm4gbnVsbAoKICAgIHZhbCBsbyA9IG1heChtaW4oc3BhbkxvTW0sIHNwYW5IaU1tKSwgaG9zdExvKQogICAgdmFsIGhpID0gbWluKG1heChzcGFuTG9NbSwgc3BhbkhpTW0pLCBob3N0SGkpCiAgICBpZiAoaGkgLSBsbyA8PSBTSUxIT1VFVFRFX0VQU19NTSkgcmV0dXJuIG51bGwKCiAgICAvLyBIb3N0IHJhZGl1cyBhdCBhbiBheGlhbCBwb3NpdGlvbjsgaG9zdFN0YXJ0TW0vaG9zdEVuZE1tIGNhcnJ5IHRoZSByYWRpaSBpbiBob3N0IG9yZGVyLAogICAgLy8gc28gaW50ZXJwb2xhdGUgYWdhaW5zdCB0aG9zZSAobm90IHRoZSBzb3J0ZWQgYm91bmRzKSB0byBrZWVwIGEgcmV2ZXJzZWQgaG9zdCBjb3JyZWN0LgogICAgZnVuIHJhZGl1c0F0KHhNbTogRmxvYXQpOiBGbG9hdCB7CiAgICAgICAgdmFsIHNwYW4gPSBob3N0RW5kTW0gLSBob3N0U3RhcnRNbQogICAgICAgIGlmIChzcGFuID09IDBmKSByZXR1cm4gaG9zdFN0YXJ0UmFkaXVzTW0KICAgICAgICB2YWwgdCA9ICgoeE1tIC0gaG9zdFN0YXJ0TW0pIC8gc3BhbikuY29lcmNlSW4oMGYsIDFmKQogICAgICAgIHJldHVybiBob3N0U3RhcnRSYWRpdXNNbSArIChob3N0RW5kUmFkaXVzTW0gLSBob3N0U3RhcnRSYWRpdXNNbSkgKiB0CiAgICB9CgogICAgdmFsIHIwID0gcmFkaXVzQXQobG8pCiAgICB2YWwgcjEgPSByYWRpdXNBdChoaSkKICAgIHZhbCBtaW5SID0gbWluKHIwLCByMSkKICAgIGlmIChtaW5SIDw9IFNJTEhPVUVUVEVfRVBTX01NKSByZXR1cm4gbnVsbAoKICAgIC8vIEtlZXAgdGhlIGZsb29yIHN0cmljdGx5IGFib3ZlIHRoZSBjZW50ZXJsaW5lOiBhIGN1dCBkZWVwZXIgdGhhbiB0aGUgc2hhZnQgcmFkaXVzIGlzIG5vdCBhCiAgICAvLyBub3RjaCwgYW5kIGRyYXdpbmcgaXQgd291bGQgZm9sZCB0aGUgcG9seWdvbiB0aHJvdWdoIHRoZSBheGlzLgogICAgdmFsIGRlcHRoID0gbWluKGRlcHRoTW0sIG1pblIgLSBTSUxIT1VFVFRFX0VQU19NTSkKICAgIGlmIChkZXB0aCA8PSAwZikgcmV0dXJuIG51bGwKCiAgICByZXR1cm4gS2V5d2F5U2lsaG91ZXR0ZU5vdGNoKAogICAgICAgIHN0YXJ0TW0gPSBsbywKICAgICAgICBlbmRNbSA9IGhpLAogICAgICAgIHN1cmZhY2VSYWRpdXNTdGFydE1tID0gcjAsCiAgICAgICAgc3VyZmFjZVJhZGl1c0VuZE1tID0gcjEsCiAgICAgICAgZmxvb3JSYWRpdXNTdGFydE1tID0gcjAgLSBkZXB0aCwKICAgICAgICBmbG9vclJhZGl1c0VuZE1tID0gcjEgLSBkZXB0aCwKICAgICAgICBzaWRlID0gc2lkZSwKICAgICkKfQoKLyoqCiAqIFNpbGhvdWV0dGUgbm90Y2ggZm9yIHRoaXMgYm9keSdzIGtleXdheSB1bmRlciBbY2xvY2tpbmddLCBvciBudWxsIHdoZW4gdGhlIGJvZHkgaGFzIG5vIGtleXdheSwKICogdGhlIG1vZGUgZHJhd3Mgbm8gbm90Y2gsIG9yIHRoZSBnZW9tZXRyeSBpcyBkZWdlbmVyYXRlLiBTdXJmYWNlIHJhZGl1cyBpcyBjb25zdGFudCAoYGRpYU1tLzJgKSwKICogc28gdGhlIGZsb29yIGlzIHBhcmFsbGVsIHRvIHRoZSBmbGF0IHNpbGhvdWV0dGUuCiAqLwpmdW4gQm9keS5rZXl3YXlTaWxob3VldHRlTm90Y2goY2xvY2tpbmc6IEtleXdheUNsb2NraW5nKTogS2V5d2F5U2lsaG91ZXR0ZU5vdGNoPyB7CiAgICBpZiAoIWhhc0tleXdheSkgcmV0dXJuIG51bGwKICAgIHZhbCBzaWRlID0ga2V5d2F5U2lsaG91ZXR0ZVNpZGVGb3IoY2xvY2tpbmcpID86IHJldHVybiBudWxsCiAgICB2YWwgKGxvLCBoaSkgPSBrZXl3YXlBYnNTcGFuTW0oKSA/OiByZXR1cm4gbnVsbAogICAgdmFsIHIgPSBkaWFNbSAqIDAuNWYKICAgIHJldHVybiBidWlsZEtleXdheVNpbGhvdWV0dGVOb3RjaCgKICAgICAgICBzcGFuTG9NbSA9IGxvLCBzcGFuSGlNbSA9IGhpLAogICAgICAgIGhvc3RTdGFydE1tID0gc3RhcnRGcm9tQWZ0TW0sIGhvc3RFbmRNbSA9IHN0YXJ0RnJvbUFmdE1tICsgbGVuZ3RoTW0sCiAgICAgICAgaG9zdFN0YXJ0UmFkaXVzTW0gPSByLCBob3N0RW5kUmFkaXVzTW0gPSByLAogICAgICAgIGRlcHRoTW0gPSBrZXl3YXlEZXB0aE1tLCBzaWRlID0gc2lkZSwKICAgICkKfQoKLyoqCiAqIFNpbGhvdWV0dGUgbm90Y2ggZm9yIHRoaXMgdGFwZXIncyBrZXl3YXkgdW5kZXIgW2Nsb2NraW5nXSwgb3IgbnVsbCB3aGVuIHRoZSB0YXBlciBoYXMgbm8KICoga2V5d2F5LCB0aGUgbW9kZSBkcmF3cyBubyBub3RjaCwgb3IgdGhlIGdlb21ldHJ5IGlzIGRlZ2VuZXJhdGUuIFN1cmZhY2UgcmFkaXVzIGludGVycG9sYXRlcwogKiBiZXR3ZWVuIHRoZSB0YXBlcidzIGVuZCByYWRpaSwgc28gdGhlIGZsb29yIHJ1bnMgcGFyYWxsZWwgdG8gdGhlIHNsb3BlZCBzaWxob3VldHRlLgogKi8KZnVuIFRhcGVyLmtleXdheVNpbGhvdWV0dGVOb3RjaChjbG9ja2luZzogS2V5d2F5Q2xvY2tpbmcpOiBLZXl3YXlTaWxob3VldHRlTm90Y2g/IHsKICAgIGlmICghaGFzS2V5d2F5KSByZXR1cm4gbnVsbAogICAgdmFsIHNpZGUgPSBrZXl3YXlTaWxob3VldHRlU2lkZUZvcihjbG9ja2luZykgPzogcmV0dXJuIG51bGwKICAgIHZhbCAobG8sIGhpKSA9IGtleXdheUFic1NwYW5NbSgpID86IHJldHVybiBudWxsCiAgICByZXR1cm4gYnVpbGRLZXl3YXlTaWxob3VldHRlTm90Y2goCiAgICAgICAgc3BhbkxvTW0gPSBsbywgc3BhbkhpTW0gPSBoaSwKICAgICAgICBob3N0U3RhcnRNbSA9IHN0YXJ0RnJvbUFmdE1tLCBob3N0RW5kTW0gPSBzdGFydEZyb21BZnRNbSArIGxlbmd0aE1tLAogICAgICAgIGhvc3RTdGFydFJhZGl1c01tID0gc3RhcnREaWFNbSAqIDAuNWYsIGhvc3RFbmRSYWRpdXNNbSA9IGVuZERpYU1tICogMC41ZiwKICAgICAgICBkZXB0aE1tID0ga2V5d2F5RGVwdGhNbSwgc2lkZSA9IHNpZGUsCiAgICApCn0K
+// file: shared/src/commonMain/kotlin/com/android/shaftschematic/geom/KeywaySilhouetteMath.kt
+package com.android.shaftschematic.geom
+
+import com.android.shaftschematic.model.Body
+import com.android.shaftschematic.model.KeywayClocking
+import com.android.shaftschematic.model.Taper
+import com.android.shaftschematic.model.hasKeyway
+import com.android.shaftschematic.model.keywayAbsSpanMm
+import kotlin.math.max
+import kotlin.math.min
+
+/**
+ * Silhouette-notch pure math for keyways clocked **90° apart** — the true engineering
+ * projection of a keyway seen edge-on, where the slot's **depth** is what shows in profile.
+ *
+ * Kept as small, dependency-free top-level functions (no Compose/Android imports, `geom`
+ * package, no `pdf → ui` dependency) so the geometry is directly unit-testable on a plain JVM —
+ * the same posture as `geom/KeywaySpoonMath.kt` and `geom/WearPitMath.kt`.
+ *
+ * The notch is drawn **identically** in both draw sites, which must stay in lockstep:
+ * - canvas: `ShaftRenderer` (`drawKeywaySilhouetteNotch`, Compose `DrawScope`),
+ * - PDF: `ShaftPdfComposer` (`drawKeywaySilhouetteNotchPdf`, `android.graphics.Canvas`/`Paint`).
+ *
+ * Side convention comes from [KeywayClocking] (see its KDoc for the derivation): CW viewed from
+ * aft → the drawing's **bottom** edge, CCW → the **top** edge.
+ *
+ * The `keywaySpooned` flag has no effect here: the spoon bowl is a face-view construct with no
+ * edge-on projection, so a spooned secondary keyway draws as a plain notch.
+ */
+
+/** Axial/radial tolerance for span and depth degeneracy checks (mm). */
+private const val SILHOUETTE_EPS_MM = 1e-3f
+
+/** Which silhouette edge of the profile a 90°-clocked keyway is cut into. */
+enum class KeywaySilhouetteSide { TOP, BOTTOM }
+
+/** One notch outline vertex: axial position and the **radius** (not Y) it sits at, both mm. */
+data class KeywaySilhouettePoint(val xMm: Float, val radiusMm: Float)
+
+/**
+ * A 90°-clocked keyway projected onto one silhouette edge, in **mm** — the draw site maps to
+ * px/pt and picks Y from [side] via [yFor].
+ *
+ * The surface radii track the host's outer surface across the notch (constant on a body, linear
+ * on a taper), so the floor runs parallel to a sloped silhouette.
+ *
+ * @property startMm            AFT-side end of the notch, clamped to the host span
+ * @property endMm              FWD-side end of the notch, clamped to the host span
+ * @property surfaceRadiusStartMm host outer radius at [startMm]
+ * @property surfaceRadiusEndMm   host outer radius at [endMm]
+ * @property floorRadiusStartMm   notch floor radius at [startMm] (surface − depth)
+ * @property floorRadiusEndMm     notch floor radius at [endMm]
+ * @property side                 which silhouette edge the notch is cut into
+ */
+data class KeywaySilhouetteNotch(
+    val startMm: Float,
+    val endMm: Float,
+    val surfaceRadiusStartMm: Float,
+    val surfaceRadiusEndMm: Float,
+    val floorRadiusStartMm: Float,
+    val floorRadiusEndMm: Float,
+    val side: KeywaySilhouetteSide,
+)
+
+/**
+ * Silhouette edge for a clocking mode, or null when no notch is drawn — [KeywayClocking.NONE]
+ * has no secondaries and [KeywayClocking.DEG_180] draws hidden plan-view slots instead.
+ */
+fun keywaySilhouetteSideFor(clocking: KeywayClocking): KeywaySilhouetteSide? = when (clocking) {
+    KeywayClocking.DEG_90_CW  -> KeywaySilhouetteSide.BOTTOM
+    KeywayClocking.DEG_90_CCW -> KeywaySilhouetteSide.TOP
+    KeywayClocking.DEG_180, KeywayClocking.NONE -> null
+}
+
+/**
+ * Map a radius (mm) to a canvas/PDF Y on this silhouette edge. The single place either draw
+ * site turns radii into Y, so top/bottom placement can't drift between them.
+ */
+fun KeywaySilhouetteSide.yFor(centerlineY: Float, radiusMm: Float, scale: Float): Float =
+    when (this) {
+        KeywaySilhouetteSide.TOP    -> centerlineY - radiusMm * scale
+        KeywaySilhouetteSide.BOTTOM -> centerlineY + radiusMm * scale
+    }
+
+/**
+ * The notch's closed fill polygon, in draw order:
+ * surface at [KeywaySilhouetteNotch.startMm] → floor at start → floor at end → surface at end.
+ *
+ * Fill this with the void/background colour to erase the host outline segment crossing the
+ * notch, then stroke the two walls and the floor ([wallStartMm]/[wallEndMm]/[floorMm]). The
+ * original surface line is **not** stroked — the notch is open at the surface.
+ */
+fun KeywaySilhouetteNotch.fillPolygonMm(): List<KeywaySilhouettePoint> = listOf(
+    KeywaySilhouettePoint(startMm, surfaceRadiusStartMm),
+    KeywaySilhouettePoint(startMm, floorRadiusStartMm),
+    KeywaySilhouettePoint(endMm, floorRadiusEndMm),
+    KeywaySilhouettePoint(endMm, surfaceRadiusEndMm),
+)
+
+/** AFT-side wall of the notch, surface → floor. */
+fun KeywaySilhouetteNotch.wallStartMm(): Pair<KeywaySilhouettePoint, KeywaySilhouettePoint> =
+    KeywaySilhouettePoint(startMm, surfaceRadiusStartMm) to KeywaySilhouettePoint(startMm, floorRadiusStartMm)
+
+/** FWD-side wall of the notch, floor → surface. */
+fun KeywaySilhouetteNotch.wallEndMm(): Pair<KeywaySilhouettePoint, KeywaySilhouettePoint> =
+    KeywaySilhouettePoint(endMm, floorRadiusEndMm) to KeywaySilhouettePoint(endMm, surfaceRadiusEndMm)
+
+/** Notch floor, AFT → FWD; parallel to the surface, so sloped on a taper. */
+fun KeywaySilhouetteNotch.floorMm(): Pair<KeywaySilhouettePoint, KeywaySilhouettePoint> =
+    KeywaySilhouettePoint(startMm, floorRadiusStartMm) to KeywaySilhouettePoint(endMm, floorRadiusEndMm)
+
+/**
+ * Build the silhouette notch for a keyway spanning [spanLoMm]..[spanHiMm] on a host whose outer
+ * radius runs linearly from [hostStartRadiusMm] at [hostStartMm] to [hostEndRadiusMm] at
+ * [hostEndMm] (a body passes the same radius twice).
+ *
+ * Clamps, in order:
+ * - the keyway span is clamped to the host span; a span that survives as ≤ 0 long yields null,
+ * - [depthMm] is clamped to stay strictly inside the surface radius, so the floor never reaches
+ *   or crosses the centerline; a non-positive depth or a degenerate host radius yields null.
+ *
+ * Returns null for anything that would not draw — the caller skips it.
+ */
+fun buildKeywaySilhouetteNotch(
+    spanLoMm: Float,
+    spanHiMm: Float,
+    hostStartMm: Float,
+    hostEndMm: Float,
+    hostStartRadiusMm: Float,
+    hostEndRadiusMm: Float,
+    depthMm: Float,
+    side: KeywaySilhouetteSide,
+): KeywaySilhouetteNotch? {
+    if (depthMm <= 0f) return null
+
+    val hostLo = min(hostStartMm, hostEndMm)
+    val hostHi = max(hostStartMm, hostEndMm)
+    if (hostHi - hostLo <= SILHOUETTE_EPS_MM) return null
+
+    val lo = max(min(spanLoMm, spanHiMm), hostLo)
+    val hi = min(max(spanLoMm, spanHiMm), hostHi)
+    if (hi - lo <= SILHOUETTE_EPS_MM) return null
+
+    // Host radius at an axial position; hostStartMm/hostEndMm carry the radii in host order,
+    // so interpolate against those (not the sorted bounds) to keep a reversed host correct.
+    fun radiusAt(xMm: Float): Float {
+        val span = hostEndMm - hostStartMm
+        if (span == 0f) return hostStartRadiusMm
+        val t = ((xMm - hostStartMm) / span).coerceIn(0f, 1f)
+        return hostStartRadiusMm + (hostEndRadiusMm - hostStartRadiusMm) * t
+    }
+
+    val r0 = radiusAt(lo)
+    val r1 = radiusAt(hi)
+    val minR = min(r0, r1)
+    if (minR <= SILHOUETTE_EPS_MM) return null
+
+    // Keep the floor strictly above the centerline: a cut deeper than the shaft radius is not a
+    // notch, and drawing it would fold the polygon through the axis.
+    val depth = min(depthMm, minR - SILHOUETTE_EPS_MM)
+    if (depth <= 0f) return null
+
+    return KeywaySilhouetteNotch(
+        startMm = lo,
+        endMm = hi,
+        surfaceRadiusStartMm = r0,
+        surfaceRadiusEndMm = r1,
+        floorRadiusStartMm = r0 - depth,
+        floorRadiusEndMm = r1 - depth,
+        side = side,
+    )
+}
+
+/**
+ * Silhouette notch for this body's keyway under [clocking], or null when the body has no keyway,
+ * the mode draws no notch, or the geometry is degenerate. Surface radius is constant (`diaMm/2`),
+ * so the floor is parallel to the flat silhouette.
+ */
+fun Body.keywaySilhouetteNotch(clocking: KeywayClocking): KeywaySilhouetteNotch? {
+    if (!hasKeyway) return null
+    val side = keywaySilhouetteSideFor(clocking) ?: return null
+    val (lo, hi) = keywayAbsSpanMm() ?: return null
+    val r = diaMm * 0.5f
+    return buildKeywaySilhouetteNotch(
+        spanLoMm = lo, spanHiMm = hi,
+        hostStartMm = startFromAftMm, hostEndMm = startFromAftMm + lengthMm,
+        hostStartRadiusMm = r, hostEndRadiusMm = r,
+        depthMm = keywayDepthMm, side = side,
+    )
+}
+
+/**
+ * Silhouette notch for this taper's keyway under [clocking], or null when the taper has no
+ * keyway, the mode draws no notch, or the geometry is degenerate. Surface radius interpolates
+ * between the taper's end radii, so the floor runs parallel to the sloped silhouette.
+ */
+fun Taper.keywaySilhouetteNotch(clocking: KeywayClocking): KeywaySilhouetteNotch? {
+    if (!hasKeyway) return null
+    val side = keywaySilhouetteSideFor(clocking) ?: return null
+    val (lo, hi) = keywayAbsSpanMm() ?: return null
+    return buildKeywaySilhouetteNotch(
+        spanLoMm = lo, spanHiMm = hi,
+        hostStartMm = startFromAftMm, hostEndMm = startFromAftMm + lengthMm,
+        hostStartRadiusMm = startDiaMm * 0.5f, hostEndRadiusMm = endDiaMm * 0.5f,
+        depthMm = keywayDepthMm, side = side,
+    )
+}

@@ -1,1 +1,450 @@
-Ly8gZmlsZTogYXBwL3NyYy9tYWluL2phdmEvY29tL2FuZHJvaWQvc2hhZnRzY2hlbWF0aWMvdWkvc2NyZWVuL0JsZW5kU2VjdGlvbi5rdApwYWNrYWdlIGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnVpLnNjcmVlbgoKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5Cb3JkZXJTdHJva2UKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQXJyYW5nZW1lbnQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQ29sdW1uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LlJvdwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5TcGFjZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuZmlsbE1heFdpZHRoCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmhlaWdodAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5oZWlnaHRJbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5wYWRkaW5nCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uc2VsZWN0aW9uLnRvZ2dsZWFibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkNoZWNrYm94CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5GaWx0ZXJDaGlwCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5GaWx0ZXJDaGlwRGVmYXVsdHMKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLk1hdGVyaWFsVGhlbWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlRleHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLkFsaWdubWVudAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5wbGF0Zm9ybS50ZXN0VGFnCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnNlbWFudGljcy5Sb2xlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnRleHQuc3R5bGUuVGV4dEFsaWduCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnRleHQuc3R5bGUuVGV4dE92ZXJmbG93CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuZHAKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLmdlb20uaXNWYWxpZEJsZW5kQW5nbGUKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnV0aWwuVW5pdFN5c3RlbQppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudXRpbC5wYXJzZUZyYWN0aW9uT3JEZWNpbWFsCgovKioKICogSG93IG9uZSBib2R5IGZhY2UgbWVldHMgaXRzIG5laWdoYm91ciDigJQgdGhlICJDb21wb25lbnQgYmxlbmQiIGNoaXBzOiBbU1FVQVJFXSwgb3IgW0JMRU5EXSDigJQgYQogKiBzaG91bGRlciByYW1waW5nIGZyb20gdGhlIG5laWdoYm91cidzIGRpYW1ldGVyIHRvIHRoZSBib2R5J3Mgb3duLiBUaGF0IGlzIHRoZSB3aG9sZSBvZiB0aGUKICogYmxlbmQuIEEgc2VhbCBhcmVhIGlzIE5PVCBwYXJ0IG9mIHRoZSBibGVuZDsgaXQgaXMgYSBwcm9wZXJ0eSBvZiB0aGUgYm9keSBzZWN0aW9uIGFuZCBoYXMgaXRzCiAqIG93biBjb250cm9sIChzZWUgW0JsZW5kU2VjdGlvbl0pLgogKi8KZW51bSBjbGFzcyBCbGVuZEZhY2VNb2RlIHsgU1FVQVJFLCBCTEVORCB9CgovKiogU2hvcC1mYWNpbmcgY2hpcCB0ZXh0OyB0aGUgZW51bSBuYW1lcyBzdGF5IHRoZSBzdG9yZWQgdm9jYWJ1bGFyeS4gKi8KcHJpdmF0ZSBmdW4gQmxlbmRGYWNlTW9kZS5jaGlwTGFiZWwoKTogU3RyaW5nID0gd2hlbiAodGhpcykgewogICAgQmxlbmRGYWNlTW9kZS5TUVVBUkUgLT4gIlNxdWFyZSIKICAgIEJsZW5kRmFjZU1vZGUuQkxFTkQgLT4gIkJsZW5kIgp9CgovKioKICogV2hlcmUgYSBibGVuZGVkIGZhY2UncyBjdXJ2ZSBsZWF2ZXMgZnJvbSB3aGVuIGEgTElORVIgYnV0dHMgaXQg4oCUIHRoZSAiQXQgYSBsaW5lciIgY2hpcHMuCiAqIFtTRUFUXSAodGhlIGRlZmF1bHQpIGlzIHRoZSBkZXJpdmVkIGhhbGYtd2F5IHNob3VsZGVyIGJldHdlZW4gdGhlIGxpbmVyIE9EIGFuZCB0aGUgYm9keSDDmDsKICogW0xJTkVSX09EXSBydW5zIHRoZSBjdXJ2ZSBhbGwgdGhlIHdheSB1cCB0byB0aGUgbGluZXIncyBPRCwgYSBzaG9ydCBjb25lIHdpdGggbm8gc2VhdAogKiAob24tZGV2aWNlIHJlcXVlc3QpLiBVSS1lZGdlIHZvY2FidWxhcnkgb3ZlciB0aGUgc3RvcmVkIGDigKZUb0xpbmVyT2RgIGJvb2xlYW5zLCB0aGUKICogW0JsZW5kRmFjZU1vZGVdLW92ZXItbGVuZ3RoIHBvc3R1cmUuCiAqLwplbnVtIGNsYXNzIEJsZW5kTGluZXJUYXJnZXQgeyBTRUFULCBMSU5FUl9PRCB9CgovKiogVGhlIGNoaXAgYSBzdG9yZWQgYOKAplRvTGluZXJPZGAgZmxhZyBzZWxlY3RzLiAqLwpmdW4gYmxlbmRMaW5lclRhcmdldCh0b0xpbmVyT2Q6IEJvb2xlYW4pOiBCbGVuZExpbmVyVGFyZ2V0ID0KICAgIGlmICh0b0xpbmVyT2QpIEJsZW5kTGluZXJUYXJnZXQuTElORVJfT0QgZWxzZSBCbGVuZExpbmVyVGFyZ2V0LlNFQVQKCi8qKiBUaGUgc3RvcmVkIGZsYWcgYSBjaGlwIHdyaXRlcy4gKi8KdmFsIEJsZW5kTGluZXJUYXJnZXQudG9MaW5lck9kOiBCb29sZWFuIGdldCgpID0gdGhpcyA9PSBCbGVuZExpbmVyVGFyZ2V0LkxJTkVSX09ECgpwcml2YXRlIGZ1biBCbGVuZExpbmVyVGFyZ2V0LmNoaXBMYWJlbCgpOiBTdHJpbmcgPSB3aGVuICh0aGlzKSB7CiAgICBCbGVuZExpbmVyVGFyZ2V0LlNFQVQgLT4gIlNlYXQiCiAgICBCbGVuZExpbmVyVGFyZ2V0LkxJTkVSX09EIC0+ICJMaW5lciBPRCIKfQoKLyoqCiAqIEhvdyBhIGJsZW5kZWQgZmFjZSBpcyBFTlRFUkVEIOKAlCB0aGUgIkJsZW5kIGJ5OiBMZW5ndGggfCBBbmdsZSIgY2hpcHMgKG9uLWRldmljZSByZXF1ZXN0OiAic29tZQogKiBibGVuZHMgaGF2ZSBleHByZXNzaW9ucyBpbiBkZWdyZWVzIikuIFtMRU5HVEhdIHR5cGVzIHRoZSBjdXJ2ZSdzIGF4aWFsIGxlbmd0aDsgW0FOR0xFXSB0eXBlcyB0aGUKICogYW5nbGUgZnJvbSB0aGUgc2hhZnQgYXhpcyBhbmQgYW4gb3B0aW9uYWwgY29ybmVyIHJhZGl1cywgYW5kIHRoZSBsZW5ndGggaXMgREVSSVZFRCBmcm9tIHRoZQogKiBkaWFtZXRlciBzdGVwLiBVSS1lZGdlIHZvY2FidWxhcnkgb3ZlciB0aGUgc3RvcmVkIG51bGxhYmxlIGFuZ2xlIChudWxsID0gTGVuZ3RoKSwgdGhlCiAqIFtCbGVuZEZhY2VNb2RlXS1vdmVyLWxlbmd0aCBwb3N0dXJlLgogKi8KZW51bSBjbGFzcyBCbGVuZEVudHJ5IHsgTEVOR1RILCBBTkdMRSB9CgovKiogVGhlIGNoaXAgYSBzdG9yZWQgYW5nbGUgc2VsZWN0czogbm9uZSBpcyBMZW5ndGggbW9kZS4gKi8KZnVuIGJsZW5kRW50cnkoYW5nbGVEZWc6IEZsb2F0Pyk6IEJsZW5kRW50cnkgPSBpZiAoYW5nbGVEZWcgPT0gbnVsbCkgQmxlbmRFbnRyeS5MRU5HVEggZWxzZSBCbGVuZEVudHJ5LkFOR0xFCgpwcml2YXRlIGZ1biBCbGVuZEVudHJ5LmNoaXBMYWJlbCgpOiBTdHJpbmcgPSB3aGVuICh0aGlzKSB7CiAgICBCbGVuZEVudHJ5LkxFTkdUSCAtPiAiTGVuZ3RoIgogICAgQmxlbmRFbnRyeS5BTkdMRSAtPiAiQW5nbGUiCn0KCi8qKgogKiBTdGFydGluZyBhbmdsZSB3aGVuIGEgZmFjZSBpcyBmaXJzdCBzd2l0Y2hlZCB0byBBbmdsZSDigJQgdGhlIGNvbW1vbiA0NcKwIGNoYW1mZXIuIEEgc3RhcnRpbmcgdmFsdWUKICogb25seSwgbGlrZSBbZGVmYXVsdEJsZW5kTW1dOiB0aGUgdXNlciB0eXBlcyBvdmVyIGl0LCBhbmQgbm90aGluZyByZS1kZXJpdmVzIGl0IGFmdGVyd2FyZHMuCiAqLwpjb25zdCB2YWwgREVGQVVMVF9CTEVORF9BTkdMRV9ERUcgPSA0NWYKCi8qKiBUaGUgYW5nbGUgYSBmaWVsZCdzIHRleHQgcmVhZHMgYXMgKGRlZ3JlZXM7IGEgdHJhaWxpbmcgYMKwYCBpcyBhbGxvd2VkKSwgb3IgbnVsbCB3aGVuIHVucmVhZGFibGUuICovCmludGVybmFsIGZ1biBwYXJzZUJsZW5kQW5nbGVEZWcocmF3OiBTdHJpbmcpOiBGbG9hdD8gPQogICAgcGFyc2VGcmFjdGlvbk9yRGVjaW1hbChyYXcudHJpbSgpLnJlbW92ZVN1ZmZpeCgiwrAiKS50cmltKCkpPy50b0Zsb2F0KCkKCi8qKiBUaGUgcmVmdXNhbCBhbiBhbmdsZSBmaWVsZCBzaG93cyBmb3IgW3Jhd10sIG9yIG51bGwgd2hlbiBpdCBpcyBhIHVzYWJsZSBhbmdsZS4gKi8KaW50ZXJuYWwgZnVuIGJsZW5kQW5nbGVFcnJvcihyYXc6IFN0cmluZyk6IFN0cmluZz8gewogICAgdmFsIGRlZyA9IHBhcnNlQmxlbmRBbmdsZURlZyhyYXcpID86IHJldHVybiAiRW50ZXIgYW4gYW5nbGUgaW4gZGVncmVlcyIKICAgIHJldHVybiBpZiAoaXNWYWxpZEJsZW5kQW5nbGUoZGVnKSkgbnVsbCBlbHNlIEJMRU5EX0FOR0xFX1JBTkdFX01TRwp9CgppbnRlcm5hbCBjb25zdCB2YWwgQkxFTkRfQU5HTEVfUkFOR0VfTVNHID0gIkFuZ2xlIG11c3QgYmUgYmV0d2VlbiAwwrAgYW5kIDkwwrAgZnJvbSB0aGUgYXhpcyIKCi8qKiBUaGUgcmVmdXNhbCBhIGNvcm5lci1yYWRpdXMgZmllbGQgc2hvd3MgZm9yIGEgcGFyc2VkIHZhbHVlLCBvciBudWxsIHdoZW4gaXQgaXMgdXNhYmxlLiBCbGFuayBpcyAwLiAqLwppbnRlcm5hbCBmdW4gYmxlbmRDb3JuZXJSYWRpdXNFcnJvcihtbTogRmxvYXQ/KTogU3RyaW5nPyA9IHdoZW4gewogICAgbW0gPT0gbnVsbCAtPiAiRW50ZXIgYSBudW1iZXIiCiAgICBtbSA8IDBmIC0+ICJSYWRpdXMgY2FuJ3QgYmUgbmVnYXRpdmUiCiAgICBlbHNlIC0+IG51bGwKfQoKLyoqCiAqIFRoZSByZWFkLW9ubHkgbGluZSB1bmRlciBhbiBBbmdsZS1tb2RlIGZhY2UncyBhbmdsZSBmaWVsZDogdGhlIGNvbmUgbGVuZ3RoIHRoZSBhbmdsZSBkZXJpdmVzIGZyb20KICogdGhlIGZhY2UncyBkaWFtZXRlciBzdGVwIChbY29uZUxlbk1tXSwgZnJvbSBgYW5nbGVCbGVuZENvbmVMZW5ndGhNbWApLCBvciBhIGhpbnQgdGhhdCB0aGVyZSBpcyBubwogKiBzdGVwIHRvIGNoYW1mZXIgeWV0LiBbZGlzcGxheV0gZm9ybWF0cyBhIGxlbmd0aCBpbiB0aGUgZmllbGQgdW5pdCAodGhlIGNhcmRzJyBgZGlzcGApLgogKi8KaW50ZXJuYWwgZnVuIGFuZ2xlQmxlbmROb3RlKGNvbmVMZW5NbTogRmxvYXQ/LCB1bml0OiBVbml0U3lzdGVtLCBkaXNwbGF5OiAoRmxvYXQsIFVuaXRTeXN0ZW0pIC0+IFN0cmluZyk6IFN0cmluZyA9CiAgICBpZiAoY29uZUxlbk1tID09IG51bGwpIEFOR0xFX0JMRU5EX05PX1NURVBfTk9URQogICAgZWxzZSAiTGVuZ3RoICR7ZGlzcGxheShjb25lTGVuTW0sIHVuaXQpfSAke2FiYnIodW5pdCl9IGZyb20gdGhlIHN0ZXAiCgppbnRlcm5hbCBjb25zdCB2YWwgQU5HTEVfQkxFTkRfTk9fU1RFUF9OT1RFID0KICAgICJObyBkaWFtZXRlciBzdGVwIGF0IHRoaXMgZmFjZSDigJQgdGhlIGxlbmd0aCBmb2xsb3dzIHRoZSBzdGVwIG9uY2UgdGhlcmUgaXMgb25lIgoKLyoqCiAqIFRoZSBjb21wb25lbnQtYmxlbmQgYW5kIHNlYWwtYXJlYSBjb250cm9scyBmb3IgYSBib2R5IOKAlCBPTkUgc3RydWN0dXJlIHNoYXJlZCBieSB0aGUgY2Fyb3VzZWwKICogY2FyZHMgKGV4cGxpY2l0IGFuZCBhdXRvKSBhbmQgYEFkZEJvZHlEaWFsb2dgLgogKgogKiBUd28gaW5kZXBlbmRlbnQgcXVlc3Rpb25zLCB0d28gc2VjdGlvbnM6CiAqIC0gKipDb21wb25lbnQgYmxlbmQqKiDigJQgcGVyIGZhY2UsIFNxdWFyZSBvciBCbGVuZDogd2hldGhlciB0aGUgYm9keSBFTkQgaGFzIGEgc2hvdWxkZXIgcmFtcGluZwogKiAgIHVwIHRvIGl0cyBuZWlnaGJvdXIgKGUuZy4gdG8gd2hlcmUgdGhlIGxpbmVyJ3MgZnVsbCBoZWlnaHQgYmVnaW5zKSBvciBpcyBzcXVhcmUuIEEgYmxlbmRlZAogKiAgIGZhY2UgYWxzbyBzYXlzIHdoZXJlIHRoZSBjdXJ2ZSBsZWF2ZXMgZnJvbSB3aGVuIGEgbGluZXIgYnV0dHMgaXQgKCJBdCBhIGxpbmVyIjogdGhlIGRlcml2ZWQKICogICBoYWxmLXdheSBTZWF0LCBvciB0aGUgZnVsbCBMaW5lciBPRCkuCiAqIC0gKipTZWFsIGFyZWFzKiog4oCUIHBlciBmYWNlLCBvbi9vZmYgcGx1cyBpdHMgb3duIGxlbmd0aDogdGhlIHJhZGl1cyBjdXRzIHRoZSBmaWJlcmdsYXNzIHNlYXRzCiAqICAgaW50by4gQSBzZWFsIGFyZWEgYmVsb25ncyB0byB0aGUgYm9keSBTRUNUSU9OLCBub3QgdG8gdGhlIGJsZW5kLCBzbyBhIGJvZHkgY2FuIGNhcnJ5CiAqICAgZ3Jvb3ZlcyBhdCBhIHNxdWFyZSBlbmQsIGdyb292ZXMgYmVoaW5kIGEgYmxlbmRlZCBzaG91bGRlciwgb3IgYSBzaG91bGRlciB3aXRoIG5vIGdyb292ZXMKICogICAob24tZGV2aWNlIHJlcG9ydDogdGhlIHBob3RvZ3JhcGhlZCBzaGFmdCBoYXMgZ3Jvb3ZlcyBvbiB0aGUgZmliZXJnbGFzc2VkIGJvZHkgYW5kLCBiZXlvbmQKICogICB0aGVtLCBhIHJhbXAgdXAgdG8gdGhlIGxpbmVyKS4gVGhlIHNlYWwgYXJlYSBpcyBtZWFzdXJlZCBmcm9tIHRoZSBmYWNlIGVpdGhlciB3YXksIHNvIGl0CiAqICAgc2l0cyBpbiB0aGUgc2FtZSBwbGFjZSB3aGV0aGVyIHRoZSBlbmQgaXMgc3F1YXJlIG9yIGJsZW5kZWQuCiAqCiAqIEJvdGggY2hhbmdlIHRoZSBkcmF3biBnZW9tZXRyeSwgc28gdGhleSBsaXZlIHVuZGVyIHRoZSBhZGQtZGlhbG9nLXBhcml0eSBpbnZhcmlhbnQsIG5vdCB0aGUKICogY2FyZC1vbmx5IGNhcnZlLW91dCB0aGF0IGNvdmVycyAiU2hvdyDDmCBvbiBkcmF3aW5nIiBhbmQgdGhlIHVuaXQgY2hpcC4gU2hhcmluZyB0aGUgY29tcG9zYWJsZQogKiBpcyB3aGF0IGtlZXBzIHRoZSBzdXJmYWNlcyBmcm9tIGRyaWZ0aW5nOiB0aGUgbGVuZ3RoIEZJRUxEUyBhcmUgc2xvdHMgYmVjYXVzZSB0aGUgY2FyZHMgY29tbWl0CiAqIG9uIGJsdXIgd2hpbGUgdGhlIGRpYWxvZyBob2xkcyBsb2NhbCBzdGF0ZSB1bnRpbCBzdWJtaXQsIGJ1dCBldmVyeSBjb250cm9sIGFuZCBldmVyeSB2aXNpYmlsaXR5CiAqIGNvbmRpdGlvbiBpcyBkZWNpZGVkIGhlcmUsIG9uY2Ug4oCUIGEgYmxlbmQgbGVuZ3RoIGFuZCB0aGUgIkF0IGEgbGluZXIiIGNoaXBzIHVuZGVyIGEgYmxlbmRlZAogKiBmYWNlLCBhIHNlYWwtYXJlYSBsZW5ndGggdW5kZXIgYSBmYWNlIHdob3NlIHNlYWwgaXMgb24uIFRoZSAiQXQgYSBsaW5lciIgcm93IHNob3dzIHdoZXRoZXIgb3IKICogbm90IGEgbGluZXIgYnV0dHMgdGhlIGZhY2UgdG9kYXk6IHRoZSBkaWFsb2cgY2Fubm90IGtub3cgdGhlIG5laWdoYm91ciwgYW5kIG9uZSBydWxlIG9uIGJvdGgKICogc3VyZmFjZXMgYmVhdHMgdHdvLgogKgogKiBUaGUgc2VhbC1hcmVhIGNoZWNrYm94ZXMgc2l0IGluIHRoZWlyIG93biBzZWN0aW9uLCBhIHNpYmxpbmcgb2YgIkNvbXBvbmVudCBibGVuZCIg4oCUIG5ldmVyCiAqIG5lc3RlZCB1bmRlciBhIGJsZW5kIGNvbnRyb2wgKGEgbmVzdGVkIGxheW91dCBoaWQgdGhlIHNlYWwgYmVoaW5kIGEgY29udHJvbCBub2JvZHkgd291bGQgdGhpbmsKICogdG8gdGljayBmaXJzdCDigJQgb24tZGV2aWNlIHJlcG9ydCkgYW5kIG5ldmVyIGZvbGRlZCBpbnRvIHRoZSBTcXVhcmUgfCBCbGVuZCBjaGlwcyBhcyBhIHRoaXJkCiAqIG1vZGUgKGEgc2VhbCBhcmVhIGlzIGEgc2VjdGlvbiBwcm9wZXJ0eSwgbm90IHBhcnQgb2YgdGhlIGJsZW5kIOKAlCBvbi1kZXZpY2UgcmVwb3J0KS4gTm8gY29udHJvbAogKiBjaG9vc2VzIHRoZSBjdXJ2ZSdzIHNoYXBlOiBhIExlbmd0aCBmYWNlIGRyYXdzIHRoZSBTLWN1cnZlLCBhbmQgYSBzaGFwZSBwaWNrZXIgd291bGQgb2ZmZXIKICogY3VydmVzIHRoYXQgZGlmZmVyIGJ5IGxlc3MgdGhhbiBhIGxpbmUgd2lkdGggYXQgdGhlIHNpemUgYSBibGVuZCBwcmludHMgKG9uLWRldmljZSByZXBvcnQpLgogKiBBIGJvZHkgd2hvc2Ugc3RvcmVkIGBibGVuZFByb2ZpbGVgIGlzIGFub3RoZXIgc2hhcGUga2VlcHMgZHJhd2luZyBpdC4KICoKICogVGhlICJGaWJlcmdsYXNzIHdyYXAiIHJvdyBzaXRzIGFib3ZlIHRoZSBzZWFsIGFyZWFzIG9uIGFsbCB0aHJlZSBzdXJmYWNlczogdGlja2luZyBpdCBtYXJrcyB0aGUKICogc2VjdGlvbiB3cmFwcGVkIGFuZCBzd2l0Y2hlcyBvbiBhIHNlYWwgYXJlYSBhdCBlYWNoIGZhY2UgdGhhdCBoYXMgbm9uZSAodGhlIGdyb292ZXMgdGhlIHdyYXAKICogc2VhdHMgaW50byk7IHVudGlja2luZyBpdCBsZWF2ZXMgdGhlIHNlYWwgYXJlYXMgYXMgdGhleSBhcmUuCiAqCiAqIEEgYmxlbmRlZCBmYWNlIGlzIGVudGVyZWQgb25lIG9mIHR3byB3YXlzIOKAlCAiQmxlbmQgYnk6IExlbmd0aCB8IEFuZ2xlIiAoW0JsZW5kRW50cnldKS4gTGVuZ3RoCiAqIHNob3dzIHRoZSBsZW5ndGggZmllbGQ7IEFuZ2xlIHNob3dzIHRoZSBhbmdsZSBmaWVsZCwgdGhlIGRlcml2ZWQgbGVuZ3RoIHJlYWQtb25seSB1bmRlciBpdAogKiAoW2FmdEFuZ2xlTm90ZV0vW2Z3ZEFuZ2xlTm90ZV0sIGNvbXB1dGVkIGJ5IHRoZSBob3N0IGJlY2F1c2Ugb25seSBpdCBrbm93cyB0aGUgc2hhZnQpLCBhbmQgdGhlCiAqIG9wdGlvbmFsICJDb3JuZXIgcmFkaXVzIiBmaWVsZC4gVGhlICJBdCBhIGxpbmVyIiBjaGlwcyBzaG93IGluIGJvdGg6IHRoZXkgZGVjaWRlIHRoZSBzdGVwIGFuCiAqIGFuZ2xlIGNsaW1icyBhcyBzdXJlbHkgYXMgd2hlcmUgYSBsZW5ndGgncyBjdXJ2ZSBsZWF2ZXMgZnJvbS4KICovCkBDb21wb3NhYmxlCmZ1biBCbGVuZFNlY3Rpb24oCiAgICBhZnRNb2RlOiBCbGVuZEZhY2VNb2RlLAogICAgZndkTW9kZTogQmxlbmRGYWNlTW9kZSwKICAgIGFmdFNlYWw6IEJvb2xlYW4sCiAgICBmd2RTZWFsOiBCb29sZWFuLAogICAgb25TZXRBZnRNb2RlOiAoQmxlbmRGYWNlTW9kZSkgLT4gVW5pdCwKICAgIG9uU2V0RndkTW9kZTogKEJsZW5kRmFjZU1vZGUpIC0+IFVuaXQsCiAgICBvblNldEFmdFNlYWw6IChCb29sZWFuKSAtPiBVbml0LAogICAgb25TZXRGd2RTZWFsOiAoQm9vbGVhbikgLT4gVW5pdCwKICAgIGFmdExpbmVyVGFyZ2V0OiBCbGVuZExpbmVyVGFyZ2V0LAogICAgZndkTGluZXJUYXJnZXQ6IEJsZW5kTGluZXJUYXJnZXQsCiAgICBvblNldEFmdExpbmVyVGFyZ2V0OiAoQmxlbmRMaW5lclRhcmdldCkgLT4gVW5pdCwKICAgIG9uU2V0RndkTGluZXJUYXJnZXQ6IChCbGVuZExpbmVyVGFyZ2V0KSAtPiBVbml0LAogICAgYWZ0TGVuZ3RoRmllbGQ6IEBDb21wb3NhYmxlICgpIC0+IFVuaXQsCiAgICBmd2RMZW5ndGhGaWVsZDogQENvbXBvc2FibGUgKCkgLT4gVW5pdCwKICAgIGFmdFNlYWxMZW5ndGhGaWVsZDogQENvbXBvc2FibGUgKCkgLT4gVW5pdCwKICAgIGZ3ZFNlYWxMZW5ndGhGaWVsZDogQENvbXBvc2FibGUgKCkgLT4gVW5pdCwKICAgIGFmdEVudHJ5OiBCbGVuZEVudHJ5LAogICAgZndkRW50cnk6IEJsZW5kRW50cnksCiAgICBvblNldEFmdEVudHJ5OiAoQmxlbmRFbnRyeSkgLT4gVW5pdCwKICAgIG9uU2V0RndkRW50cnk6IChCbGVuZEVudHJ5KSAtPiBVbml0LAogICAgYWZ0QW5nbGVGaWVsZDogQENvbXBvc2FibGUgKCkgLT4gVW5pdCwKICAgIGZ3ZEFuZ2xlRmllbGQ6IEBDb21wb3NhYmxlICgpIC0+IFVuaXQsCiAgICBhZnRSYWRpdXNGaWVsZDogQENvbXBvc2FibGUgKCkgLT4gVW5pdCwKICAgIGZ3ZFJhZGl1c0ZpZWxkOiBAQ29tcG9zYWJsZSAoKSAtPiBVbml0LAogICAgYWZ0QW5nbGVOb3RlOiBTdHJpbmcsCiAgICBmd2RBbmdsZU5vdGU6IFN0cmluZywKICAgIC8qKgogICAgICogV2hldGhlciB0aGUgYm9keSBzZWN0aW9uIGlzIHdyYXBwZWQgaW4gZmliZXJnbGFzcywgYW5kIGl0cyB0b2dnbGUg4oCUIGBudWxsYCBoaWRlcyB0aGUgcm93LgogICAgICogVGlja2luZyBpdCBzd2l0Y2hlcyBvbiB0aGUgc2VhbCBhcmVhcyBiZWxvdyAodGhlIGhvc3QncyBjYWxsYmFjayBkb2VzIHRoYXQgaW4gdGhlIHNhbWUKICAgICAqIGVkaXQpLCBzbyBpdCBzaXRzIGRpcmVjdGx5IGFib3ZlIHRoZW0uCiAgICAgKi8KICAgIGZpYmVyZ2xhc3M6IEJvb2xlYW4gPSBmYWxzZSwKICAgIG9uU2V0RmliZXJnbGFzczogKChCb29sZWFuKSAtPiBVbml0KT8gPSBudWxsLAopIHsKICAgIENvbHVtbihNb2RpZmllci5maWxsTWF4V2lkdGgoKSkgewogICAgICAgIFRleHQoCiAgICAgICAgICAgICJDb21wb25lbnQgYmxlbmQiLAogICAgICAgICAgICBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5sYWJlbExhcmdlLAogICAgICAgICAgICBjb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUub25TdXJmYWNlVmFyaWFudCwKICAgICAgICApCgogICAgICAgIEJsZW5kRmFjZVJvdygiQUZUIiwgYWZ0TW9kZSwgImJvZHlfYmxlbmRfYWZ0Iiwgb25TZXRBZnRNb2RlKQogICAgICAgIGlmIChhZnRNb2RlID09IEJsZW5kRmFjZU1vZGUuQkxFTkQpIHsKICAgICAgICAgICAgQmxlbmRGYWNlRW50cnkoCiAgICAgICAgICAgICAgICBlbnRyeSA9IGFmdEVudHJ5LCB0YWdQcmVmaXggPSAiYm9keV9ibGVuZF9hZnQiLCBvblNldEVudHJ5ID0gb25TZXRBZnRFbnRyeSwKICAgICAgICAgICAgICAgIGxlbmd0aEZpZWxkID0gYWZ0TGVuZ3RoRmllbGQsIGFuZ2xlRmllbGQgPSBhZnRBbmdsZUZpZWxkLAogICAgICAgICAgICAgICAgYW5nbGVOb3RlID0gYWZ0QW5nbGVOb3RlLCByYWRpdXNGaWVsZCA9IGFmdFJhZGl1c0ZpZWxkLAogICAgICAgICAgICApCiAgICAgICAgICAgIEJsZW5kTGluZXJUYXJnZXRSb3coYWZ0TGluZXJUYXJnZXQsICJib2R5X2JsZW5kX2FmdF9saW5lcl90YXJnZXQiLCBvblNldEFmdExpbmVyVGFyZ2V0KQogICAgICAgIH0KICAgICAgICBCbGVuZEZhY2VSb3coIkZXRCIsIGZ3ZE1vZGUsICJib2R5X2JsZW5kX2Z3ZCIsIG9uU2V0RndkTW9kZSkKICAgICAgICBpZiAoZndkTW9kZSA9PSBCbGVuZEZhY2VNb2RlLkJMRU5EKSB7CiAgICAgICAgICAgIEJsZW5kRmFjZUVudHJ5KAogICAgICAgICAgICAgICAgZW50cnkgPSBmd2RFbnRyeSwgdGFnUHJlZml4ID0gImJvZHlfYmxlbmRfZndkIiwgb25TZXRFbnRyeSA9IG9uU2V0RndkRW50cnksCiAgICAgICAgICAgICAgICBsZW5ndGhGaWVsZCA9IGZ3ZExlbmd0aEZpZWxkLCBhbmdsZUZpZWxkID0gZndkQW5nbGVGaWVsZCwKICAgICAgICAgICAgICAgIGFuZ2xlTm90ZSA9IGZ3ZEFuZ2xlTm90ZSwgcmFkaXVzRmllbGQgPSBmd2RSYWRpdXNGaWVsZCwKICAgICAgICAgICAgKQogICAgICAgICAgICBCbGVuZExpbmVyVGFyZ2V0Um93KGZ3ZExpbmVyVGFyZ2V0LCAiYm9keV9ibGVuZF9md2RfbGluZXJfdGFyZ2V0Iiwgb25TZXRGd2RMaW5lclRhcmdldCkKICAgICAgICB9CgogICAgICAgIGlmIChvblNldEZpYmVyZ2xhc3MgIT0gbnVsbCkgewogICAgICAgICAgICBTcGFjZXIoTW9kaWZpZXIuaGVpZ2h0KDguZHApKQogICAgICAgICAgICBTZWFsRmFjZUNoZWNrYm94KAogICAgICAgICAgICAgICAgIkZpYmVyZ2xhc3Mgd3JhcCIsIGZpYmVyZ2xhc3MsICJib2R5X2ZpYmVyZ2xhc3MiLCBvblNldEZpYmVyZ2xhc3MsIE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpLAogICAgICAgICAgICApCiAgICAgICAgICAgIFRleHQoCiAgICAgICAgICAgICAgICAiQWRkcyBhIHNlYWwgYXJlYSBhdCBlYWNoIGVuZC4gUHJpbnRzIGNvbG91cmVkIGFuZCBsYWJlbGxlZCBvbiB0aGUgRmluYWwgdGFiJ3MgIiArCiAgICAgICAgICAgICAgICAgICAgIkZ1bGwgbGVuZ3RoIHNoZWV0LiIsCiAgICAgICAgICAgICAgICBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5ib2R5U21hbGwsCiAgICAgICAgICAgICAgICBjb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUub25TdXJmYWNlVmFyaWFudCwKICAgICAgICAgICAgKQogICAgICAgIH0KCiAgICAgICAgU3BhY2VyKE1vZGlmaWVyLmhlaWdodCg4LmRwKSkKICAgICAgICBUZXh0KAogICAgICAgICAgICAiU2VhbCBhcmVhcyIsCiAgICAgICAgICAgIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmxhYmVsTGFyZ2UsCiAgICAgICAgICAgIGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2VWYXJpYW50LAogICAgICAgICkKICAgICAgICBSb3coCiAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIuZmlsbE1heFdpZHRoKCksCiAgICAgICAgICAgIHZlcnRpY2FsQWxpZ25tZW50ID0gQWxpZ25tZW50LkNlbnRlclZlcnRpY2FsbHksCiAgICAgICAgKSB7CiAgICAgICAgICAgIFNlYWxGYWNlQ2hlY2tib3goIkFGVCIsIGFmdFNlYWwsICJib2R5X3NlYWxfYWZ0Iiwgb25TZXRBZnRTZWFsLCBNb2RpZmllci53ZWlnaHQoMWYpKQogICAgICAgICAgICBTZWFsRmFjZUNoZWNrYm94KCJGV0QiLCBmd2RTZWFsLCAiYm9keV9zZWFsX2Z3ZCIsIG9uU2V0RndkU2VhbCwgTW9kaWZpZXIud2VpZ2h0KDFmKSkKICAgICAgICB9CiAgICAgICAgaWYgKGFmdFNlYWwpIGFmdFNlYWxMZW5ndGhGaWVsZCgpCiAgICAgICAgaWYgKGFmdFNlYWwgJiYgZndkU2VhbCkgQ2FyZEZpZWxkR2FwKCkKICAgICAgICBpZiAoZndkU2VhbCkgZndkU2VhbExlbmd0aEZpZWxkKCkKICAgIH0KfQoKLyoqCiAqIE9uZSBmYWNlJ3Mgc2VhbC1hcmVhIGNoZWNrYm94OiB0aGUgd2hvbGUgcm93IHRvZ2dsZXMgKGEgNDggZHAgdG91Y2ggdGFyZ2V0KSwgdGhlIGNoZWNrYm94CiAqIGl0c2VsZiBpcyBkaXNwbGF5LW9ubHksIG1hdGNoaW5nIHRoZSBjYXJkJ3Mgb3RoZXIgY2hlY2tib3ggcm93cy4KICovCkBDb21wb3NhYmxlCnByaXZhdGUgZnVuIFNlYWxGYWNlQ2hlY2tib3goCiAgICBsYWJlbDogU3RyaW5nLAogICAgY2hlY2tlZDogQm9vbGVhbiwKICAgIHRhZzogU3RyaW5nLAogICAgb25DaGVja2VkQ2hhbmdlOiAoQm9vbGVhbikgLT4gVW5pdCwKICAgIG1vZGlmaWVyOiBNb2RpZmllciA9IE1vZGlmaWVyLAopIHsKICAgIC8vIEluIGFuIEFkZCBkaWFsb2cgYSB0aWNrIGlzIGFuIGVkaXQgZm9yIGl0cyBkaXNjYXJkIGd1YXJkOyBvbiBhIGNhcmQgdGhlcmUgaXMgbm9uZS4KICAgIHZhbCBlZGl0cyA9IExvY2FsRGlhbG9nRWRpdHMuY3VycmVudAogICAgUm93KAogICAgICAgIG1vZGlmaWVyID0gbW9kaWZpZXIKICAgICAgICAgICAgLmhlaWdodEluKG1pbiA9IDQ4LmRwKQogICAgICAgICAgICAudG9nZ2xlYWJsZSgKICAgICAgICAgICAgICAgIHZhbHVlID0gY2hlY2tlZCwKICAgICAgICAgICAgICAgIHJvbGUgPSBSb2xlLkNoZWNrYm94LAogICAgICAgICAgICAgICAgb25WYWx1ZUNoYW5nZSA9IHsgb24gLT4KICAgICAgICAgICAgICAgICAgICBlZGl0cz8ubWFyaygpCiAgICAgICAgICAgICAgICAgICAgb25DaGVja2VkQ2hhbmdlKG9uKQogICAgICAgICAgICAgICAgfSwKICAgICAgICAgICAgKQogICAgICAgICAgICAudGVzdFRhZyh0YWcpLAogICAgICAgIHZlcnRpY2FsQWxpZ25tZW50ID0gQWxpZ25tZW50LkNlbnRlclZlcnRpY2FsbHksCiAgICApIHsKICAgICAgICBDaGVja2JveChjaGVja2VkID0gY2hlY2tlZCwgb25DaGVja2VkQ2hhbmdlID0gbnVsbCkKICAgICAgICBUZXh0KGxhYmVsLCBjb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUub25TdXJmYWNlKQogICAgfQp9CgovKioKICogT25lIGJsZW5kZWQgZmFjZSdzIGVudHJ5OiB0aGUgIkJsZW5kIGJ5OiBMZW5ndGggfCBBbmdsZSIgY2hpcHMsIHRoZW4gZWl0aGVyIHRoZSBsZW5ndGggZmllbGQgb3IKICogdGhlIGFuZ2xlIGZpZWxkLCBpdHMgZGVyaXZlZC1sZW5ndGggbGluZSBhbmQgdGhlIGNvcm5lci1yYWRpdXMgZmllbGQuCiAqLwpAQ29tcG9zYWJsZQpwcml2YXRlIGZ1biBCbGVuZEZhY2VFbnRyeSgKICAgIGVudHJ5OiBCbGVuZEVudHJ5LAogICAgdGFnUHJlZml4OiBTdHJpbmcsCiAgICBvblNldEVudHJ5OiAoQmxlbmRFbnRyeSkgLT4gVW5pdCwKICAgIGxlbmd0aEZpZWxkOiBAQ29tcG9zYWJsZSAoKSAtPiBVbml0LAogICAgYW5nbGVGaWVsZDogQENvbXBvc2FibGUgKCkgLT4gVW5pdCwKICAgIGFuZ2xlTm90ZTogU3RyaW5nLAogICAgcmFkaXVzRmllbGQ6IEBDb21wb3NhYmxlICgpIC0+IFVuaXQsCikgewogICAgQ2hpcFJvdygKICAgICAgICBsYWJlbCA9ICJCbGVuZCBieSIsCiAgICAgICAgb3B0aW9ucyA9IEJsZW5kRW50cnkudmFsdWVzKCkudG9MaXN0KCksCiAgICAgICAgc2VsZWN0ZWQgPSBlbnRyeSwKICAgICAgICBsYWJlbE9mID0geyBpdC5jaGlwTGFiZWwoKSB9LAogICAgICAgIHRhZ09mID0geyAiJHt0YWdQcmVmaXh9X2VudHJ5XyR7aXQubmFtZX0iIH0sCiAgICAgICAgb25TZWxlY3QgPSBvblNldEVudHJ5LAogICAgKQogICAgLy8gT24gYSBjYXJkIHRoZSBmaWVsZHMgY2Fycnkgbm8gZW1wdHkgc3VwcG9ydGluZyBsaW5lLCBzbyB0aGUgY2FyZCdzIHJvdyBnYXAgZ29lcyB1bmRlciBlYWNoCiAgICAvLyBvbmUgKFtDYXJkRmllbGRHYXBdKTsgdGhlIGFuZ2xlIG5vdGUgc2l0cyB1bmRlciBpdHMgZmllbGQgd2hlcmUgdGhhdCBsaW5lIHdvdWxkLCB0aGUKICAgIC8vIHN1cHBvcnRpbmcgbGluZSdzIG93biA0IGRwIGJlbG93IHRoZSBib3ggb24gYSBjYXJkLgogICAgd2hlbiAoZW50cnkpIHsKICAgICAgICBCbGVuZEVudHJ5LkxFTkdUSCAtPiB7CiAgICAgICAgICAgIGxlbmd0aEZpZWxkKCkKICAgICAgICAgICAgQ2FyZEZpZWxkR2FwKCkKICAgICAgICB9CiAgICAgICAgQmxlbmRFbnRyeS5BTkdMRSAtPiB7CiAgICAgICAgICAgIGFuZ2xlRmllbGQoKQogICAgICAgICAgICBUZXh0KAogICAgICAgICAgICAgICAgYW5nbGVOb3RlLAogICAgICAgICAgICAgICAgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkuYm9keVNtYWxsLAogICAgICAgICAgICAgICAgY29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm9uU3VyZmFjZVZhcmlhbnQsCiAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyCiAgICAgICAgICAgICAgICAgICAgLnBhZGRpbmcoc3RhcnQgPSA0LmRwLCB0b3AgPSBMb2NhbENhcmRSb3dHYXAuY3VycmVudCAvIDIsIGJvdHRvbSA9IDQuZHApCiAgICAgICAgICAgICAgICAgICAgLnRlc3RUYWcoIiR7dGFnUHJlZml4fV9hbmdsZV9ub3RlIiksCiAgICAgICAgICAgICkKICAgICAgICAgICAgcmFkaXVzRmllbGQoKQogICAgICAgICAgICBDYXJkRmllbGRHYXAoKQogICAgICAgIH0KICAgIH0KfQoKLyoqIE9uZSBibGVuZGVkIGZhY2UncyAiQXQgYSBsaW5lciIgY2hpcHM6IFNlYXQgKHRoZSBkZWZhdWx0KSB8IExpbmVyIE9ELiAqLwpAQ29tcG9zYWJsZQpwcml2YXRlIGZ1biBCbGVuZExpbmVyVGFyZ2V0Um93KAogICAgdGFyZ2V0OiBCbGVuZExpbmVyVGFyZ2V0LAogICAgdGFnUHJlZml4OiBTdHJpbmcsCiAgICBvblNlbGVjdDogKEJsZW5kTGluZXJUYXJnZXQpIC0+IFVuaXQsCikgewogICAgQ2hpcFJvdygKICAgICAgICBsYWJlbCA9ICJBdCBhIGxpbmVyIiwKICAgICAgICBvcHRpb25zID0gQmxlbmRMaW5lclRhcmdldC52YWx1ZXMoKS50b0xpc3QoKSwKICAgICAgICBzZWxlY3RlZCA9IHRhcmdldCwKICAgICAgICBsYWJlbE9mID0geyBpdC5jaGlwTGFiZWwoKSB9LAogICAgICAgIHRhZ09mID0geyAiJHt0YWdQcmVmaXh9XyR7aXQubmFtZX0iIH0sCiAgICAgICAgb25TZWxlY3QgPSBvblNlbGVjdCwKICAgICkKfQoKQENvbXBvc2FibGUKcHJpdmF0ZSBmdW4gQmxlbmRGYWNlUm93KAogICAgbGFiZWw6IFN0cmluZywKICAgIG1vZGU6IEJsZW5kRmFjZU1vZGUsCiAgICB0YWdQcmVmaXg6IFN0cmluZywKICAgIG9uU2VsZWN0OiAoQmxlbmRGYWNlTW9kZSkgLT4gVW5pdCwKKSB7CiAgICBDaGlwUm93KAogICAgICAgIGxhYmVsID0gbGFiZWwsCiAgICAgICAgb3B0aW9ucyA9IEJsZW5kRmFjZU1vZGUudmFsdWVzKCkudG9MaXN0KCksCiAgICAgICAgc2VsZWN0ZWQgPSBtb2RlLAogICAgICAgIGxhYmVsT2YgPSB7IGl0LmNoaXBMYWJlbCgpIH0sCiAgICAgICAgdGFnT2YgPSB7ICIke3RhZ1ByZWZpeH1fJHtpdC5uYW1lLmxvd2VyY2FzZSgpfSIgfSwKICAgICAgICBvblNlbGVjdCA9IG9uU2VsZWN0LAogICAgKQp9CgovKioKICogT25lIGxhYmVsbGVkIHJvdyBvZiBtdXR1YWxseSBleGNsdXNpdmUgY2hpcHMuCiAqCiAqIFRocmVlIHJ1bGVzIGtlZXAgdGhlIHJvd3MgcmVhZGFibGUsIGFsbCBsZWFybmVkIG9uIGRldmljZS4KICoKICogVGhlIGxhYmVsIHNpdHMgKiphYm92ZSoqIGl0cyBjaGlwcyByYXRoZXIgdGhhbiBpbiBhIGxlYWRpbmcgZ3V0dGVyLiBJbmxpbmUsIHRoZSBndXR0ZXIgcGx1cyBlYWNoCiAqIGNoaXAncyB+MzIgZHAgb2YgaW50ZXJuYWwgcGFkZGluZyBsZWZ0IGJhcmVseSA1MCBkcCBmb3IgdGV4dCwgc28gZXZlbiAiU3F1YXJlIiBlbGxpcHNpemVkIHRvCiAqICJTcXXigKYiOyBkcm9wcGluZyBpdCBoYW5kcyB0aGUgcm93IGl0cyBmdWxsIHdpZHRoIGFuZCByb3VnaGx5IDQwJSBtb3JlIHJvb20gcGVyIGNoaXAuIEl0IGFsc28KICogcmVtb3ZlcyB0aGUgYWxpZ25tZW50IHRyYXAgdGhhdCBjYXVzZWQgdGhlIGZpcnN0IHN5bXB0b20g4oCUICJGV0QiIHJlbmRlcnMgd2lkZXIgdGhhbiAiQUZUIiwgd2hpY2gKICogYWxvbmUgd2FzIGVub3VnaCB0byBwdXNoIHRoYXQgcm93J3MgbGFzdCBjaGlwIG9udG8gYSBzZWNvbmQgbGluZSB3aGlsZSB0aGUgQUZUIHJvdyBmaXQuCiAqCiAqIFRoZSBjaGlwcyAqKnNoYXJlIHRoZSByZW1haW5pbmcgd2lkdGggZXF1YWxseSoqLCBzbyB0aGUgbG9uZ2VzdCBsYWJlbCBpbiBhIHJvdyAoIkVhc2VkIGNvbmUiKQogKiBzaXplcyBldmVyeSBjaGlwIGluIGl0IGFuZCBub25lIGNhbiB3cmFwIHdoaWxlIGl0cyBuZWlnaGJvdXJzIHNpdCBoYWxmIGVtcHR5LiBUZXh0IGlzIG9uZSBsaW5lCiAqIGF0IGBsYWJlbE1lZGl1bWAg4oCUIGEgc3RlcCBkb3duIGZyb20gdGhlIGNoaXAgZGVmYXVsdCwgc28gIkVhc2VkIGNvbmUiIGNsZWFycyBpdHMgYm94IHdpdGgKICogbWFyZ2luIGxlZnQgZm9yIGEgbGFyZ2Ugc3lzdGVtIGZvbnQgc2NhbGU7IGFueSBvdmVyZmxvdyBwYXN0IHRoYXQgZWxsaXBzaXplcyB2aXNpYmx5IHJhdGhlcgogKiB0aGFuIHNpbGVudGx5IGdyb3dpbmcgdGhlIHJvdy4KICoKICogKipFdmVyeSBvcHRpb24ga2VlcHMgYSB2aXNpYmxlIG91dGxpbmUsIHNlbGVjdGVkIG9yIG5vdC4qKiBNMydzIGRlZmF1bHQgZmlsdGVyIGNoaXAgZHJhd3MgYW4KICogdW5zZWxlY3RlZCBjaGlwIHdpdGggYSB0cmFuc3BhcmVudCBjb250YWluZXIgYW5kIG5vIGJvcmRlciwgd2hpY2ggbGVmdCAiU3F1YXJlIiBhbmQgIkJsZW5kIgogKiByZWFkaW5nIGFzIHBsYWluIHdvcmRzIGJlc2lkZSB0aGUgb25lIGNoaXAgdGhhdCBsb29rZWQgbGlrZSBhIGNvbnRyb2wg4oCUIHNvIHRoZSB3YXkgdG8gdHVybiBhCiAqIGZhY2Ugb2ZmIGRpZCBub3QgbG9vayB0YXBwYWJsZSBhdCBhbGwgKG9uLWRldmljZTogIkkgY2FuJ3QgZGlzYWJsZSB0aGUgYmxlbmQgb3Igc2VhbCBhcmVhIikuCiAqIFRoZSB1bnNlbGVjdGVkIG91dGxpbmUgaXMgd2hhdCBtYWtlcyB0aGlzIHJvdyByZWFkIGFzIGEgc2VnbWVudGVkIGNob2ljZTsgZG8gbm90IGRyb3AgaXQgYmFjawogKiB0byBgYm9yZGVyID0gbnVsbGAuCiAqLwpAQ29tcG9zYWJsZQppbnRlcm5hbCBmdW4gPFQ+IENoaXBSb3coCiAgICBsYWJlbDogU3RyaW5nLAogICAgb3B0aW9uczogTGlzdDxUPiwKICAgIHNlbGVjdGVkOiBULAogICAgbGFiZWxPZjogKFQpIC0+IFN0cmluZywKICAgIHRhZ09mOiAoVCkgLT4gU3RyaW5nLAogICAgb25TZWxlY3Q6IChUKSAtPiBVbml0LAopIHsKICAgIHZhbCBjb2xvcnMgPSBGaWx0ZXJDaGlwRGVmYXVsdHMuZmlsdGVyQ2hpcENvbG9ycygKICAgICAgICBjb250YWluZXJDb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUuc3VyZmFjZSwKICAgICAgICBzZWxlY3RlZENvbnRhaW5lckNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5zZWNvbmRhcnlDb250YWluZXIsCiAgICApCiAgICB2YWwgcmVzdGluZ0JvcmRlciA9IEJvcmRlclN0cm9rZSgxLmRwLCBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm91dGxpbmUpCiAgICB2YWwgY2hvc2VuQm9yZGVyID0gQm9yZGVyU3Ryb2tlKDIuZHAsIE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUucHJpbWFyeSkKICAgIC8vIEluIGFuIEFkZCBkaWFsb2cgYSBtb3ZlIHRvIGFub3RoZXIgb3B0aW9uIGlzIGFuIGVkaXQgZm9yIGl0cyBkaXNjYXJkIGd1YXJkLgogICAgdmFsIGVkaXRzID0gTG9jYWxEaWFsb2dFZGl0cy5jdXJyZW50CgogICAgQ29sdW1uKE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpLnBhZGRpbmcodG9wID0gNi5kcCkpIHsKICAgICAgICBUZXh0KAogICAgICAgICAgICBsYWJlbCwKICAgICAgICAgICAgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkubGFiZWxNZWRpdW0sCiAgICAgICAgICAgIGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2VWYXJpYW50LAogICAgICAgICAgICBtYXhMaW5lcyA9IDEsCiAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIucGFkZGluZyhib3R0b20gPSAyLmRwKSwKICAgICAgICApCiAgICAgICAgUm93KAogICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpLAogICAgICAgICAgICBob3Jpem9udGFsQXJyYW5nZW1lbnQgPSBBcnJhbmdlbWVudC5zcGFjZWRCeSg2LmRwKSwKICAgICAgICAgICAgdmVydGljYWxBbGlnbm1lbnQgPSBBbGlnbm1lbnQuQ2VudGVyVmVydGljYWxseSwKICAgICAgICApIHsKICAgICAgICAgICAgb3B0aW9ucy5mb3JFYWNoIHsgb3B0IC0+CiAgICAgICAgICAgICAgICB2YWwgb24gPSBvcHQgPT0gc2VsZWN0ZWQKICAgICAgICAgICAgICAgIEZpbHRlckNoaXAoCiAgICAgICAgICAgICAgICAgICAgc2VsZWN0ZWQgPSBvbiwKICAgICAgICAgICAgICAgICAgICBvbkNsaWNrID0gewogICAgICAgICAgICAgICAgICAgICAgICBpZiAoIW9uKSBlZGl0cz8ubWFyaygpCiAgICAgICAgICAgICAgICAgICAgICAgIG9uU2VsZWN0KG9wdCkKICAgICAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgICAgIGxhYmVsID0gewogICAgICAgICAgICAgICAgICAgICAgICBUZXh0KAogICAgICAgICAgICAgICAgICAgICAgICAgICAgbGFiZWxPZihvcHQpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkubGFiZWxNZWRpdW0sCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBtYXhMaW5lcyA9IDEsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBvdmVyZmxvdyA9IFRleHRPdmVyZmxvdy5FbGxpcHNpcywKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRleHRBbGlnbiA9IFRleHRBbGlnbi5DZW50ZXIsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpLAogICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgfSwKICAgICAgICAgICAgICAgICAgICBjb2xvcnMgPSBjb2xvcnMsCiAgICAgICAgICAgICAgICAgICAgYm9yZGVyID0gaWYgKG9uKSBjaG9zZW5Cb3JkZXIgZWxzZSByZXN0aW5nQm9yZGVyLAogICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIud2VpZ2h0KDFmKS50ZXN0VGFnKHRhZ09mKG9wdCkpLAogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQp9Cg==
+// file: app/src/main/java/com/android/shaftschematic/ui/screen/BlendSection.kt
+package com.android.shaftschematic.ui.screen
+
+import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.selection.toggleable
+import androidx.compose.material3.Checkbox
+import androidx.compose.material3.FilterChip
+import androidx.compose.material3.FilterChipDefaults
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.dp
+import com.android.shaftschematic.geom.isValidBlendAngle
+import com.android.shaftschematic.util.UnitSystem
+import com.android.shaftschematic.util.parseFractionOrDecimal
+
+/**
+ * How one body face meets its neighbour — the "Component blend" chips: [SQUARE], or [BLEND] — a
+ * shoulder ramping from the neighbour's diameter to the body's own. That is the whole of the
+ * blend. A seal area is NOT part of the blend; it is a property of the body section and has its
+ * own control (see [BlendSection]).
+ */
+enum class BlendFaceMode { SQUARE, BLEND }
+
+/** Shop-facing chip text; the enum names stay the stored vocabulary. */
+private fun BlendFaceMode.chipLabel(): String = when (this) {
+    BlendFaceMode.SQUARE -> "Square"
+    BlendFaceMode.BLEND -> "Blend"
+}
+
+/**
+ * Where a blended face's curve leaves from when a LINER butts it — the "At a liner" chips.
+ * [SEAT] (the default) is the derived half-way shoulder between the liner OD and the body Ø;
+ * [LINER_OD] runs the curve all the way up to the liner's OD, a short cone with no seat
+ * (on-device request). UI-edge vocabulary over the stored `…ToLinerOd` booleans, the
+ * [BlendFaceMode]-over-length posture.
+ */
+enum class BlendLinerTarget { SEAT, LINER_OD }
+
+/** The chip a stored `…ToLinerOd` flag selects. */
+fun blendLinerTarget(toLinerOd: Boolean): BlendLinerTarget =
+    if (toLinerOd) BlendLinerTarget.LINER_OD else BlendLinerTarget.SEAT
+
+/** The stored flag a chip writes. */
+val BlendLinerTarget.toLinerOd: Boolean get() = this == BlendLinerTarget.LINER_OD
+
+private fun BlendLinerTarget.chipLabel(): String = when (this) {
+    BlendLinerTarget.SEAT -> "Seat"
+    BlendLinerTarget.LINER_OD -> "Liner OD"
+}
+
+/**
+ * How a blended face is ENTERED — the "Blend by: Length | Angle" chips (on-device request: "some
+ * blends have expressions in degrees"). [LENGTH] types the curve's axial length; [ANGLE] types the
+ * angle from the shaft axis and an optional corner radius, and the length is DERIVED from the
+ * diameter step. UI-edge vocabulary over the stored nullable angle (null = Length), the
+ * [BlendFaceMode]-over-length posture.
+ */
+enum class BlendEntry { LENGTH, ANGLE }
+
+/** The chip a stored angle selects: none is Length mode. */
+fun blendEntry(angleDeg: Float?): BlendEntry = if (angleDeg == null) BlendEntry.LENGTH else BlendEntry.ANGLE
+
+private fun BlendEntry.chipLabel(): String = when (this) {
+    BlendEntry.LENGTH -> "Length"
+    BlendEntry.ANGLE -> "Angle"
+}
+
+/**
+ * Starting angle when a face is first switched to Angle — the common 45° chamfer. A starting value
+ * only, like [defaultBlendMm]: the user types over it, and nothing re-derives it afterwards.
+ */
+const val DEFAULT_BLEND_ANGLE_DEG = 45f
+
+/** The angle a field's text reads as (degrees; a trailing `°` is allowed), or null when unreadable. */
+internal fun parseBlendAngleDeg(raw: String): Float? =
+    parseFractionOrDecimal(raw.trim().removeSuffix("°").trim())?.toFloat()
+
+/** The refusal an angle field shows for [raw], or null when it is a usable angle. */
+internal fun blendAngleError(raw: String): String? {
+    val deg = parseBlendAngleDeg(raw) ?: return "Enter an angle in degrees"
+    return if (isValidBlendAngle(deg)) null else BLEND_ANGLE_RANGE_MSG
+}
+
+internal const val BLEND_ANGLE_RANGE_MSG = "Angle must be between 0° and 90° from the axis"
+
+/** The refusal a corner-radius field shows for a parsed value, or null when it is usable. Blank is 0. */
+internal fun blendCornerRadiusError(mm: Float?): String? = when {
+    mm == null -> "Enter a number"
+    mm < 0f -> "Radius can't be negative"
+    else -> null
+}
+
+/**
+ * The read-only line under an Angle-mode face's angle field: the cone length the angle derives from
+ * the face's diameter step ([coneLenMm], from `angleBlendConeLengthMm`), or a hint that there is no
+ * step to chamfer yet. [display] formats a length in the field unit (the cards' `disp`).
+ */
+internal fun angleBlendNote(coneLenMm: Float?, unit: UnitSystem, display: (Float, UnitSystem) -> String): String =
+    if (coneLenMm == null) ANGLE_BLEND_NO_STEP_NOTE
+    else "Length ${display(coneLenMm, unit)} ${abbr(unit)} from the step"
+
+internal const val ANGLE_BLEND_NO_STEP_NOTE =
+    "No diameter step at this face — the length follows the step once there is one"
+
+/**
+ * The component-blend and seal-area controls for a body — ONE structure shared by the carousel
+ * cards (explicit and auto) and `AddBodyDialog`.
+ *
+ * Two independent questions, two sections:
+ * - **Component blend** — per face, Square or Blend: whether the body END has a shoulder ramping
+ *   up to its neighbour (e.g. to where the liner's full height begins) or is square. A blended
+ *   face also says where the curve leaves from when a liner butts it ("At a liner": the derived
+ *   half-way Seat, or the full Liner OD).
+ * - **Seal areas** — per face, on/off plus its own length: the radius cuts the fiberglass seats
+ *   into. A seal area belongs to the body SECTION, not to the blend, so a body can carry
+ *   grooves at a square end, grooves behind a blended shoulder, or a shoulder with no grooves
+ *   (on-device report: the photographed shaft has grooves on the fiberglassed body and, beyond
+ *   them, a ramp up to the liner). The seal area is measured from the face either way, so it
+ *   sits in the same place whether the end is square or blended.
+ *
+ * Both change the drawn geometry, so they live under the add-dialog-parity invariant, not the
+ * card-only carve-out that covers "Show Ø on drawing" and the unit chip. Sharing the composable
+ * is what keeps the surfaces from drifting: the length FIELDS are slots because the cards commit
+ * on blur while the dialog holds local state until submit, but every control and every visibility
+ * condition is decided here, once — a blend length and the "At a liner" chips under a blended
+ * face, a seal-area length under a face whose seal is on. The "At a liner" row shows whether or
+ * not a liner butts the face today: the dialog cannot know the neighbour, and one rule on both
+ * surfaces beats two.
+ *
+ * The seal-area checkboxes sit in their own section, a sibling of "Component blend" — never
+ * nested under a blend control (a nested layout hid the seal behind a control nobody would think
+ * to tick first — on-device report) and never folded into the Square | Blend chips as a third
+ * mode (a seal area is a section property, not part of the blend — on-device report). No control
+ * chooses the curve's shape: a Length face draws the S-curve, and a shape picker would offer
+ * curves that differ by less than a line width at the size a blend prints (on-device report).
+ * A body whose stored `blendProfile` is another shape keeps drawing it.
+ *
+ * The "Fiberglass wrap" row sits above the seal areas on all three surfaces: ticking it marks the
+ * section wrapped and switches on a seal area at each face that has none (the grooves the wrap
+ * seats into); unticking it leaves the seal areas as they are.
+ *
+ * A blended face is entered one of two ways — "Blend by: Length | Angle" ([BlendEntry]). Length
+ * shows the length field; Angle shows the angle field, the derived length read-only under it
+ * ([aftAngleNote]/[fwdAngleNote], computed by the host because only it knows the shaft), and the
+ * optional "Corner radius" field. The "At a liner" chips show in both: they decide the step an
+ * angle climbs as surely as where a length's curve leaves from.
+ */
+@Composable
+fun BlendSection(
+    aftMode: BlendFaceMode,
+    fwdMode: BlendFaceMode,
+    aftSeal: Boolean,
+    fwdSeal: Boolean,
+    onSetAftMode: (BlendFaceMode) -> Unit,
+    onSetFwdMode: (BlendFaceMode) -> Unit,
+    onSetAftSeal: (Boolean) -> Unit,
+    onSetFwdSeal: (Boolean) -> Unit,
+    aftLinerTarget: BlendLinerTarget,
+    fwdLinerTarget: BlendLinerTarget,
+    onSetAftLinerTarget: (BlendLinerTarget) -> Unit,
+    onSetFwdLinerTarget: (BlendLinerTarget) -> Unit,
+    aftLengthField: @Composable () -> Unit,
+    fwdLengthField: @Composable () -> Unit,
+    aftSealLengthField: @Composable () -> Unit,
+    fwdSealLengthField: @Composable () -> Unit,
+    aftEntry: BlendEntry,
+    fwdEntry: BlendEntry,
+    onSetAftEntry: (BlendEntry) -> Unit,
+    onSetFwdEntry: (BlendEntry) -> Unit,
+    aftAngleField: @Composable () -> Unit,
+    fwdAngleField: @Composable () -> Unit,
+    aftRadiusField: @Composable () -> Unit,
+    fwdRadiusField: @Composable () -> Unit,
+    aftAngleNote: String,
+    fwdAngleNote: String,
+    /**
+     * Whether the body section is wrapped in fiberglass, and its toggle — `null` hides the row.
+     * Ticking it switches on the seal areas below (the host's callback does that in the same
+     * edit), so it sits directly above them.
+     */
+    fiberglass: Boolean = false,
+    onSetFiberglass: ((Boolean) -> Unit)? = null,
+) {
+    Column(Modifier.fillMaxWidth()) {
+        Text(
+            "Component blend",
+            style = MaterialTheme.typography.labelLarge,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+        )
+
+        BlendFaceRow("AFT", aftMode, "body_blend_aft", onSetAftMode)
+        if (aftMode == BlendFaceMode.BLEND) {
+            BlendFaceEntry(
+                entry = aftEntry, tagPrefix = "body_blend_aft", onSetEntry = onSetAftEntry,
+                lengthField = aftLengthField, angleField = aftAngleField,
+                angleNote = aftAngleNote, radiusField = aftRadiusField,
+            )
+            BlendLinerTargetRow(aftLinerTarget, "body_blend_aft_liner_target", onSetAftLinerTarget)
+        }
+        BlendFaceRow("FWD", fwdMode, "body_blend_fwd", onSetFwdMode)
+        if (fwdMode == BlendFaceMode.BLEND) {
+            BlendFaceEntry(
+                entry = fwdEntry, tagPrefix = "body_blend_fwd", onSetEntry = onSetFwdEntry,
+                lengthField = fwdLengthField, angleField = fwdAngleField,
+                angleNote = fwdAngleNote, radiusField = fwdRadiusField,
+            )
+            BlendLinerTargetRow(fwdLinerTarget, "body_blend_fwd_liner_target", onSetFwdLinerTarget)
+        }
+
+        if (onSetFiberglass != null) {
+            Spacer(Modifier.height(8.dp))
+            SealFaceCheckbox(
+                "Fiberglass wrap", fiberglass, "body_fiberglass", onSetFiberglass, Modifier.fillMaxWidth(),
+            )
+            Text(
+                "Adds a seal area at each end. Prints coloured and labelled on the Final tab's " +
+                    "Full length sheet.",
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+        }
+
+        Spacer(Modifier.height(8.dp))
+        Text(
+            "Seal areas",
+            style = MaterialTheme.typography.labelLarge,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+        )
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            SealFaceCheckbox("AFT", aftSeal, "body_seal_aft", onSetAftSeal, Modifier.weight(1f))
+            SealFaceCheckbox("FWD", fwdSeal, "body_seal_fwd", onSetFwdSeal, Modifier.weight(1f))
+        }
+        if (aftSeal) aftSealLengthField()
+        if (aftSeal && fwdSeal) CardFieldGap()
+        if (fwdSeal) fwdSealLengthField()
+    }
+}
+
+/**
+ * One face's seal-area checkbox: the whole row toggles (a 48 dp touch target), the checkbox
+ * itself is display-only, matching the card's other checkbox rows.
+ */
+@Composable
+private fun SealFaceCheckbox(
+    label: String,
+    checked: Boolean,
+    tag: String,
+    onCheckedChange: (Boolean) -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    // In an Add dialog a tick is an edit for its discard guard; on a card there is none.
+    val edits = LocalDialogEdits.current
+    Row(
+        modifier = modifier
+            .heightIn(min = 48.dp)
+            .toggleable(
+                value = checked,
+                role = Role.Checkbox,
+                onValueChange = { on ->
+                    edits?.mark()
+                    onCheckedChange(on)
+                },
+            )
+            .testTag(tag),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Checkbox(checked = checked, onCheckedChange = null)
+        Text(label, color = MaterialTheme.colorScheme.onSurface)
+    }
+}
+
+/**
+ * One blended face's entry: the "Blend by: Length | Angle" chips, then either the length field or
+ * the angle field, its derived-length line and the corner-radius field.
+ */
+@Composable
+private fun BlendFaceEntry(
+    entry: BlendEntry,
+    tagPrefix: String,
+    onSetEntry: (BlendEntry) -> Unit,
+    lengthField: @Composable () -> Unit,
+    angleField: @Composable () -> Unit,
+    angleNote: String,
+    radiusField: @Composable () -> Unit,
+) {
+    ChipRow(
+        label = "Blend by",
+        options = BlendEntry.values().toList(),
+        selected = entry,
+        labelOf = { it.chipLabel() },
+        tagOf = { "${tagPrefix}_entry_${it.name}" },
+        onSelect = onSetEntry,
+    )
+    // On a card the fields carry no empty supporting line, so the card's row gap goes under each
+    // one ([CardFieldGap]); the angle note sits under its field where that line would, the
+    // supporting line's own 4 dp below the box on a card.
+    when (entry) {
+        BlendEntry.LENGTH -> {
+            lengthField()
+            CardFieldGap()
+        }
+        BlendEntry.ANGLE -> {
+            angleField()
+            Text(
+                angleNote,
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                modifier = Modifier
+                    .padding(start = 4.dp, top = LocalCardRowGap.current / 2, bottom = 4.dp)
+                    .testTag("${tagPrefix}_angle_note"),
+            )
+            radiusField()
+            CardFieldGap()
+        }
+    }
+}
+
+/** One blended face's "At a liner" chips: Seat (the default) | Liner OD. */
+@Composable
+private fun BlendLinerTargetRow(
+    target: BlendLinerTarget,
+    tagPrefix: String,
+    onSelect: (BlendLinerTarget) -> Unit,
+) {
+    ChipRow(
+        label = "At a liner",
+        options = BlendLinerTarget.values().toList(),
+        selected = target,
+        labelOf = { it.chipLabel() },
+        tagOf = { "${tagPrefix}_${it.name}" },
+        onSelect = onSelect,
+    )
+}
+
+@Composable
+private fun BlendFaceRow(
+    label: String,
+    mode: BlendFaceMode,
+    tagPrefix: String,
+    onSelect: (BlendFaceMode) -> Unit,
+) {
+    ChipRow(
+        label = label,
+        options = BlendFaceMode.values().toList(),
+        selected = mode,
+        labelOf = { it.chipLabel() },
+        tagOf = { "${tagPrefix}_${it.name.lowercase()}" },
+        onSelect = onSelect,
+    )
+}
+
+/**
+ * One labelled row of mutually exclusive chips.
+ *
+ * Three rules keep the rows readable, all learned on device.
+ *
+ * The label sits **above** its chips rather than in a leading gutter. Inline, the gutter plus each
+ * chip's ~32 dp of internal padding left barely 50 dp for text, so even "Square" ellipsized to
+ * "Squ…"; dropping it hands the row its full width and roughly 40% more room per chip. It also
+ * removes the alignment trap that caused the first symptom — "FWD" renders wider than "AFT", which
+ * alone was enough to push that row's last chip onto a second line while the AFT row fit.
+ *
+ * The chips **share the remaining width equally**, so the longest label in a row ("Eased cone")
+ * sizes every chip in it and none can wrap while its neighbours sit half empty. Text is one line
+ * at `labelMedium` — a step down from the chip default, so "Eased cone" clears its box with
+ * margin left for a large system font scale; any overflow past that ellipsizes visibly rather
+ * than silently growing the row.
+ *
+ * **Every option keeps a visible outline, selected or not.** M3's default filter chip draws an
+ * unselected chip with a transparent container and no border, which left "Square" and "Blend"
+ * reading as plain words beside the one chip that looked like a control — so the way to turn a
+ * face off did not look tappable at all (on-device: "I can't disable the blend or seal area").
+ * The unselected outline is what makes this row read as a segmented choice; do not drop it back
+ * to `border = null`.
+ */
+@Composable
+internal fun <T> ChipRow(
+    label: String,
+    options: List<T>,
+    selected: T,
+    labelOf: (T) -> String,
+    tagOf: (T) -> String,
+    onSelect: (T) -> Unit,
+) {
+    val colors = FilterChipDefaults.filterChipColors(
+        containerColor = MaterialTheme.colorScheme.surface,
+        selectedContainerColor = MaterialTheme.colorScheme.secondaryContainer,
+    )
+    val restingBorder = BorderStroke(1.dp, MaterialTheme.colorScheme.outline)
+    val chosenBorder = BorderStroke(2.dp, MaterialTheme.colorScheme.primary)
+    // In an Add dialog a move to another option is an edit for its discard guard.
+    val edits = LocalDialogEdits.current
+
+    Column(Modifier.fillMaxWidth().padding(top = 6.dp)) {
+        Text(
+            label,
+            style = MaterialTheme.typography.labelMedium,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+            maxLines = 1,
+            modifier = Modifier.padding(bottom = 2.dp),
+        )
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.spacedBy(6.dp),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            options.forEach { opt ->
+                val on = opt == selected
+                FilterChip(
+                    selected = on,
+                    onClick = {
+                        if (!on) edits?.mark()
+                        onSelect(opt)
+                    },
+                    label = {
+                        Text(
+                            labelOf(opt),
+                            style = MaterialTheme.typography.labelMedium,
+                            maxLines = 1,
+                            overflow = TextOverflow.Ellipsis,
+                            textAlign = TextAlign.Center,
+                            modifier = Modifier.fillMaxWidth(),
+                        )
+                    },
+                    colors = colors,
+                    border = if (on) chosenBorder else restingBorder,
+                    modifier = Modifier.weight(1f).testTag(tagOf(opt)),
+                )
+            }
+        }
+    }
+}

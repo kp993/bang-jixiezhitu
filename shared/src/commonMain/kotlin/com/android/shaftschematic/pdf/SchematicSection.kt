@@ -1,1 +1,246 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5wZGYKCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZW9tLmRyYXduRXh0ZW50TW0KaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLmdlb20ub3V0ZXJEaWFBdAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuQm9keQppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuTGluZXJBdXRob3JlZFJlZmVyZW5jZQppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuU2hhZnRFbmRIb2xlcwppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuU2hhZnRTcGVjCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5wZGYuZGltLkRpbVNwYW4KaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnBkZi5kaW0uUmFpbFNwYW4KaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnVpLnJlc29sdmVkLkJvZHlCbGVuZAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudWkucmVzb2x2ZWQuUmVzb2x2ZWRDb21wb25lbnQKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnVpLnJlc29sdmVkLmJvZHlCbGVuZHMKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnVpLnJlc29sdmVkLnJlc29sdmVkQm9keUJhc2VJZAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudWkucmVzb2x2ZWQuc3VyZmFjZVNlZ3NGcm9tCmltcG9ydCBrb3RsaW4ubWF0aC5tYXgKaW1wb3J0IGtvdGxpbi5tYXRoLm1pbgoKLy8g4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSACi8vIFNlY3Rpb24gc2hlZXRzIOKAlCBvbmUgc3RyZXRjaCBvZiB0aGUgc2hhZnQgZHJhd24gYWxvbmUgb24gdGhlIHNjaGVtYXRpYydzIHBhZ2UuCi8vCi8vIEEgc2VjdGlvbiBpcyBhIFdJTkRPVyBvbiB0aGUgZG9jdW1lbnQncyBvd24gZ2VvbWV0cnksIG5ldmVyIGEgY3JvcHBlZCBjb3B5IG9mIGl0OiB0aGUKLy8gY29tcG9zZXIgZHJhd3MgdGhlIHNhbWUgc3BlYyB0aHJvdWdoIGFuIHggbWFwIHRoYXQgY292ZXJzIG9ubHkgdGhlIHdpbmRvdywgc28gZXZlcnkgcmFpbAovLyBrZWVwcyB0aGUgdmFsdWUgdGhlIGZ1bGwgc2hlZXQgcHJpbnRzIGFuZCBldmVyeSBpZCBzdGlsbCByZXNvbHZlcy4gV2hlcmUgdGhlIHdpbmRvdyBzdG9wcwovLyBzaG9ydCBvZiBhIHNoYWZ0IGVuZCBpdCBjdXRzIHRocm91Z2ggdGhlIHN0b2NrIGFuZCB0aGUgY3V0IGRyYXdzIGFzIGFuIFMtYnJlYWsuCi8vIOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgAoKLyoqCiAqIFRoZSBzdHJldGNoIG9mIHNoYWZ0IG9uZSBzZWN0aW9uIHNoZWV0IGRyYXdzOiBbc3RhcnRNbV0uLltlbmRNbV0gaW4gc2hhZnQgbW0gKEFGVCA9IDApLCBhbmQgdGhlCiAqIFt0aXRsZV0gcHJpbnRlZCBpbiB0aGUgc2hlZXQncyBsYWJlbCByb3cgKGJsYW5rIHByaW50cyBub25lKS4gQnVpbHQgYnkgW3Jlc29sdmVTaGVldFNlY3Rpb25dLgogKgogKiBbY29yZVN0YXJ0TW1dLi5bY29yZUVuZE1tXSBpcyB0aGUgcGFydCB0aGUgc2VjdGlvbiBpcyBBQk9VVCDigJQgdGhlIGNvbXBvbmVudHMgaXQgd2FzIGFza2VkIGZvci4KICogVGhlIHdpbmRvdyBtYXkgcnVuIHBhc3QgaXQgYXQgYSBjdXQgZW5kIGJ5IGEgc3R1YiBvZiB0aGUgbmVpZ2hib3VyaW5nIHN0b2NrLCB3aGljaCBpcyB0aGVyZSBzbwogKiB0aGUgY3V0IHJlYWRzIGFzIGEgYnJlYWsgaW4gYSBzaGFmdCB0aGF0IGNhcnJpZXMgb246IHdoYXRldmVyIHRoZSBzdHViIGNsaXBzIGlzIGRyYXduLCBidXQgYQogKiB0YXBlciwgdGhyZWFkIG9yIGxpbmVyIGl0IGNsaXBzIHByaW50cyBubyBuYW1lLCBubyBkaW1lbnNpb24gYW5kIG5vIGZvb3RlciBsaW5lcy4KICovCmRhdGEgY2xhc3MgU2hlZXRTZWN0aW9uKAogICAgdmFsIHN0YXJ0TW06IEZsb2F0LAogICAgdmFsIGVuZE1tOiBGbG9hdCwKICAgIHZhbCB0aXRsZTogU3RyaW5nID0gIiIsCiAgICB2YWwgY29yZVN0YXJ0TW06IEZsb2F0ID0gc3RhcnRNbSwKICAgIHZhbCBjb3JlRW5kTW06IEZsb2F0ID0gZW5kTW0sCikgewogICAgLyoqIFRydWUgd2hlbiBbbW1dIGxpZXMgaW5zaWRlIHRoZSBjb3JlLCB3aXRoaW4gW1NFQ1RJT05fRVBTX01NXS4gKi8KICAgIGZ1biBjb3JlSG9sZHMobW06IEZsb2F0KTogQm9vbGVhbiA9IG1tID49IGNvcmVTdGFydE1tIC0gU0VDVElPTl9FUFNfTU0gJiYgbW0gPD0gY29yZUVuZE1tICsgU0VDVElPTl9FUFNfTU0KCiAgICAvKiogVHJ1ZSB3aGVuIFthXS4uW2JdIHNoYXJlcyBtb3JlIHRoYW4gYSBmYWNlIHdpdGggdGhlIGNvcmUuICovCiAgICBmdW4gY29yZU92ZXJsYXBzKGE6IEZsb2F0LCBiOiBGbG9hdCk6IEJvb2xlYW4gPQogICAgICAgIG1pbihhLCBiKSA8IGNvcmVFbmRNbSAtIFNFQ1RJT05fRVBTX01NICYmIG1heChhLCBiKSA+IGNvcmVTdGFydE1tICsgU0VDVElPTl9FUFNfTU0KCiAgICAvKiogVHJ1ZSB3aGVuIFttbV0gbGllcyBpbnNpZGUgdGhlIHdpbmRvdywgd2l0aGluIFtTRUNUSU9OX0VQU19NTV0uICovCiAgICBmdW4gaG9sZHMobW06IEZsb2F0KTogQm9vbGVhbiA9IG1tID49IHN0YXJ0TW0gLSBTRUNUSU9OX0VQU19NTSAmJiBtbSA8PSBlbmRNbSArIFNFQ1RJT05fRVBTX01NCgogICAgLyoqIFRydWUgd2hlbiBbYV0uLltiXSBzaGFyZXMgbW9yZSB0aGFuIGEgZmFjZSB3aXRoIHRoZSB3aW5kb3cuICovCiAgICBmdW4gb3ZlcmxhcHMoYTogRmxvYXQsIGI6IEZsb2F0KTogQm9vbGVhbiA9CiAgICAgICAgbWluKGEsIGIpIDwgZW5kTW0gLSBTRUNUSU9OX0VQU19NTSAmJiBtYXgoYSwgYikgPiBzdGFydE1tICsgU0VDVElPTl9FUFNfTU0KfQoKLyoqIFNsb3AgZm9yICJhdCB0aGUgd2luZG93IGVkZ2UiIGFuZCAiYXQgdGhlIHNoYWZ0IGVuZCIgY29tcGFyaXNvbnMuICovCmNvbnN0IHZhbCBTRUNUSU9OX0VQU19NTSA9IDAuMDVmCgovKiogQSBjdXQgZW5kJ3Mgc3R1YiBvZiBuZWlnaGJvdXJpbmcgc3RvY2ssIGFzIGEgZnJhY3Rpb24gb2YgdGhlIGRpYW1ldGVyIGl0IGN1dHMgdGhyb3VnaC4gKi8KY29uc3QgdmFsIFNFQ1RJT05fU1RVQl9GUkFDX09GX0RJQSA9IDAuNzVmCgovKiogU3RvY2sgYSBzdHViIGtlZXBzIHBhc3QgYSBzZWFsIGFyZWEgb3IgYmxlbmQgaXQgc2hvd3MsIGFzIGEgZnJhY3Rpb24gb2YgdGhlIGN1dCBkaWFtZXRlci4gKi8KY29uc3QgdmFsIFNFQ1RJT05fU1RVQl9GRUFUVVJFX1BBRF9GUkFDID0gMC4yNWYKCi8qKiBTLWJyZWFrIGFtcGxpdHVkZSBhdCBhIHNlY3Rpb24ncyBjdXQgZW5kLCBhcyBhIGZyYWN0aW9uIG9mIHRoZSBkcmF3biByYWRpdXMgdGhlcmUg4oCmICovCmNvbnN0IHZhbCBTRUNUSU9OX0JSRUFLX0FNUF9GUkFDX09GX1IgPSAwLjZmCgovKiog4oCmIGFuZCBpdHMgYWJzb2x1dGUgY2FwICh0aGUgdW5kZXJjdXQgc3RyaXBzJyB3aW5kb3ctZW5kIGdseXBoLCB0aGUgc2FtZSBjb25zdHJ1Y3Rpb24pLiAqLwpjb25zdCB2YWwgU0VDVElPTl9CUkVBS19BTVBfTUFYX1BUID0gMThmCgovKiogUGFnZSByb29tIHRoZSB4IG1hcCBsZWF2ZXMgb3V0c2lkZSBhIGN1dCBlbmQsIHNvIHRoZSBTLWJyZWFrJ3MgbG9iZXMgc3RheSBvbiB0aGUgY29udGVudC4gKi8KY29uc3QgdmFsIFNFQ1RJT05fQlJFQUtfUk9PTV9QVCA9IFNFQ1RJT05fQlJFQUtfQU1QX01BWF9QVCAqIDAuNWYgKyAyZgoKLyoqCiAqIFRoZSB3aW5kb3cgYSBzdG9yZWQgc2VjdGlvbiByZXNvbHZlcyB0bywgb3IgbnVsbCB3aGVuIGEgY29tcG9uZW50IGl0IG5hbWVzIG5vIGxvbmdlciBleGlzdHMuCiAqCiAqIFtmaXJzdElkXSAvIFtsYXN0SWRdIGFyZSBTVE9SRUQgY29tcG9uZW50IGlkcyAoYSBib2R5IHNwbGl0IGJ5IGxpbmVycyBpcyBvbmUgY29tcG9uZW50OiBldmVyeQogKiBmcmFnbWVudCBjb3VudHMpOyBudWxsIG1lYW5zICJmcm9tIHRoZSBBRlQgZW5kIiAvICJ0byB0aGUgRldEIGVuZCIgb2YgdGhlIGRyYXduIHNoYWZ0LiBUaGUgdHdvCiAqIG1heSBiZSBnaXZlbiBpbiBlaXRoZXIgb3JkZXIuIFdoZXJlIHRoZSB3aW5kb3cgc3RvcHMgc2hvcnQgb2YgYSBzaGFmdCBlbmQgaXQgdGFrZXMgYSBzdHViIG9mCiAqIHRoZSBuZWlnaGJvdXJpbmcgc3RvY2sg4oCUIFtTRUNUSU9OX1NUVUJfRlJBQ19PRl9ESUFdIG9mIHRoZSBkaWFtZXRlciB0aGVyZSwgYW5kIG5ldmVyIGxlc3MgdGhhbgogKiBhIHNlYWwgYXJlYSBvciBibGVuZCBvbiB0aGUgZmFjZSBpdCBidXR0cyBhZ2FpbnN0IHBsdXMgW1NFQ1RJT05fU1RVQl9GRUFUVVJFX1BBRF9GUkFDXSDigJQgc28gdGhlCiAqIGN1dCByZWFkcyBhcyBhIGJyZWFrIGluIGEgc2hhZnQgdGhhdCBjYXJyaWVzIG9uLCBhbmQgYSBzdHViIHRoYXQgd291bGQgbGVhdmUgb25seSBhIHNsaXZlcgogKiBiZWZvcmUgdGhlIHNoYWZ0IGVuZCBydW5zIHRvIHRoZSBlbmQgaW5zdGVhZC4KICovCmZ1biByZXNvbHZlU2hlZXRTZWN0aW9uKAogICAgc3BlYzogU2hhZnRTcGVjLAogICAgY29tcG9uZW50czogTGlzdDxSZXNvbHZlZENvbXBvbmVudD4sCiAgICBmaXJzdElkOiBTdHJpbmc/LAogICAgbGFzdElkOiBTdHJpbmc/LAogICAgdGl0bGU6IFN0cmluZyA9ICIiLAopOiBTaGVldFNlY3Rpb24/IHsKICAgIHZhbCBleHRlbnQgPSBzcGVjLmRyYXduRXh0ZW50TW0oKQogICAgZnVuIHNwYW5PZihpZDogU3RyaW5nKTogUGFpcjxGbG9hdCwgRmxvYXQ+PyB7CiAgICAgICAgdmFsIHJ1bnMgPSBjb21wb25lbnRzLmZpbHRlciB7IHJlc29sdmVkQm9keUJhc2VJZChpdC5pZCkgPT0gaWQgfQogICAgICAgIGlmIChydW5zLmlzRW1wdHkoKSkgcmV0dXJuIG51bGwKICAgICAgICByZXR1cm4gcnVucy5taW5PZiB7IGl0LnN0YXJ0TW1QaHlzaWNhbCB9IHRvIHJ1bnMubWF4T2YgeyBpdC5lbmRNbVBoeXNpY2FsIH0KICAgIH0KICAgIHZhbCBmaXJzdCA9IGlmIChmaXJzdElkID09IG51bGwpIG51bGwgZWxzZSAoc3Bhbk9mKGZpcnN0SWQpID86IHJldHVybiBudWxsKQogICAgdmFsIGxhc3QgPSBpZiAobGFzdElkID09IG51bGwpIG51bGwgZWxzZSAoc3Bhbk9mKGxhc3RJZCkgPzogcmV0dXJuIG51bGwpCiAgICB2YWwgc3RhcnRzID0gbGlzdE9mTm90TnVsbChmaXJzdD8uZmlyc3QsIGxhc3Q/LmZpcnN0KQogICAgdmFsIGVuZHMgPSBsaXN0T2ZOb3ROdWxsKGZpcnN0Py5zZWNvbmQsIGxhc3Q/LnNlY29uZCkKICAgIHZhciBzdGFydCA9IGlmIChmaXJzdElkID09IG51bGwpIGV4dGVudC5zdGFydE1tIGVsc2Ugc3RhcnRzLm1pbigpCiAgICB2YXIgZW5kID0gaWYgKGxhc3RJZCA9PSBudWxsKSBleHRlbnQuZW5kTW0gZWxzZSBlbmRzLm1heCgpCiAgICBzdGFydCA9IHN0YXJ0LmNvZXJjZUluKGV4dGVudC5zdGFydE1tLCBleHRlbnQuZW5kTW0pCiAgICBlbmQgPSBlbmQuY29lcmNlSW4oZXh0ZW50LnN0YXJ0TW0sIGV4dGVudC5lbmRNbSkKICAgIGlmIChlbmQgLSBzdGFydCA8PSBTRUNUSU9OX0VQU19NTSkgcmV0dXJuIG51bGwKICAgIHZhbCBjb3JlU3RhcnQgPSBzdGFydAogICAgdmFsIGNvcmVFbmQgPSBlbmQKCiAgICB2YWwgc2VncyA9IHN1cmZhY2VTZWdzRnJvbShjb21wb25lbnRzKQogICAgdmFsIGJsZW5kcyA9IGJvZHlCbGVuZHMoc3BlYywgY29tcG9uZW50cykKICAgIC8vIFdoYXQgYSBib2R5IGZhY2UgYnV0dGluZyB0aGUgd2luZG93IGZyb20gT1VUU0lERSBjYXJyaWVzIGlud2FyZCBvZiBpdHNlbGY6IGl0cyBibGVuZCBhbmQKICAgIC8vIGl0cyBzZWFsIGFyZWEgYm90aCBydW4gYXdheSBmcm9tIHRoZSB3aW5kb3csIGludG8gdGhlIHN0dWIuCiAgICBmdW4gZmVhdHVyZUF0KGZhY2VNbTogRmxvYXQsIGVuZDogTGluZXJBdXRob3JlZFJlZmVyZW5jZSk6IEZsb2F0ID0gYmxlbmRzCiAgICAgICAgLmZpbHRlciB7IGl0LmVuZCA9PSBlbmQgJiYga290bGluLm1hdGguYWJzKGl0LmZhY2VNbSAtIGZhY2VNbSkgPD0gU0VDVElPTl9FUFNfTU0gKiA0ZiB9CiAgICAgICAgLm1heE9mT3JOdWxsIHsgbWF4KGl0Lmxlbmd0aE1tLCBpdC5zZWFsTGVuTW0pIH0gPzogMGYKCiAgICBpZiAoc3RhcnQgPiBleHRlbnQuc3RhcnRNbSArIFNFQ1RJT05fRVBTX01NKSB7CiAgICAgICAgdmFsIGRpYSA9IG91dGVyRGlhQXQoc2Vncywgc3RhcnQgLSAxZikudGFrZUlmIHsgaXQgPiAwZiB9ID86IG91dGVyRGlhQXQoc2Vncywgc3RhcnQgKyAxZikKICAgICAgICB2YWwgZmVhdHVyZSA9IGZlYXR1cmVBdChzdGFydCwgTGluZXJBdXRob3JlZFJlZmVyZW5jZS5GV0QpCiAgICAgICAgdmFsIHN0dWIgPSBtYXgoZGlhICogU0VDVElPTl9TVFVCX0ZSQUNfT0ZfRElBLCBmZWF0dXJlICsgZGlhICogU0VDVElPTl9TVFVCX0ZFQVRVUkVfUEFEX0ZSQUMpCiAgICAgICAgc3RhcnQgPSAoc3RhcnQgLSBzdHViKS5jb2VyY2VBdExlYXN0KGV4dGVudC5zdGFydE1tKQogICAgICAgIGlmIChzdGFydCAtIGV4dGVudC5zdGFydE1tIDwgZGlhICogU0VDVElPTl9TVFVCX0ZFQVRVUkVfUEFEX0ZSQUMpIHN0YXJ0ID0gZXh0ZW50LnN0YXJ0TW0KICAgIH0KICAgIGlmIChlbmQgPCBleHRlbnQuZW5kTW0gLSBTRUNUSU9OX0VQU19NTSkgewogICAgICAgIHZhbCBkaWEgPSBvdXRlckRpYUF0KHNlZ3MsIGVuZCArIDFmKS50YWtlSWYgeyBpdCA+IDBmIH0gPzogb3V0ZXJEaWFBdChzZWdzLCBlbmQgLSAxZikKICAgICAgICB2YWwgZmVhdHVyZSA9IGZlYXR1cmVBdChlbmQsIExpbmVyQXV0aG9yZWRSZWZlcmVuY2UuQUZUKQogICAgICAgIHZhbCBzdHViID0gbWF4KGRpYSAqIFNFQ1RJT05fU1RVQl9GUkFDX09GX0RJQSwgZmVhdHVyZSArIGRpYSAqIFNFQ1RJT05fU1RVQl9GRUFUVVJFX1BBRF9GUkFDKQogICAgICAgIGVuZCA9IChlbmQgKyBzdHViKS5jb2VyY2VBdE1vc3QoZXh0ZW50LmVuZE1tKQogICAgICAgIGlmIChleHRlbnQuZW5kTW0gLSBlbmQgPCBkaWEgKiBTRUNUSU9OX1NUVUJfRkVBVFVSRV9QQURfRlJBQykgZW5kID0gZXh0ZW50LmVuZE1tCiAgICB9CiAgICByZXR1cm4gU2hlZXRTZWN0aW9uKHN0YXJ0LCBlbmQsIHRpdGxlLCBjb3JlU3RhcnQsIGNvcmVFbmQpCn0KCi8qKiBUcnVlIHdoZW4gdGhlIHdpbmRvdydzIEFGVCBlZGdlIGN1dHMgdGhyb3VnaCBzdG9jayByYXRoZXIgdGhhbiBzaXR0aW5nIG9uIHRoZSBzaGFmdCdzIG93biBlbmQuICovCmZ1biBTaGVldFNlY3Rpb24uY3V0c0FmdChzcGVjOiBTaGFmdFNwZWMpOiBCb29sZWFuID0gc3RhcnRNbSA+IHNwZWMuZHJhd25FeHRlbnRNbSgpLnN0YXJ0TW0gKyBTRUNUSU9OX0VQU19NTQoKLyoqIFRydWUgd2hlbiB0aGUgd2luZG93J3MgRldEIGVkZ2UgY3V0cyB0aHJvdWdoIHN0b2NrIHJhdGhlciB0aGFuIHNpdHRpbmcgb24gdGhlIHNoYWZ0J3Mgb3duIGVuZC4gKi8KZnVuIFNoZWV0U2VjdGlvbi5jdXRzRndkKHNwZWM6IFNoYWZ0U3BlYyk6IEJvb2xlYW4gPSBlbmRNbSA8IHNwZWMuZHJhd25FeHRlbnRNbSgpLmVuZE1tIC0gU0VDVElPTl9FUFNfTU0KCi8qKgogKiBbdGhpc10gd2l0aCBvbmx5IHdoYXQgdGhlIHNlY3Rpb24gc2hvd3M6IGV2ZXJ5IHRhcGVyLCB0aHJlYWQsIGxpbmVyLCBib2x0IHJvdyBhbmQgc3RvcmVkIGJvZHkKICogdGhhdCBzaGFyZXMgbW9yZSB0aGFuIGEgZmFjZSB3aXRoIHRoZSB3aW5kb3csIGVhY2ggZXhhY3RseSBhcyBzdG9yZWQg4oCUIG5vdGhpbmcgbW92ZXMsIHRoZQogKiBvdmVyYWxsIGxlbmd0aCBpbmNsdWRlZCwgc28gQUZUIC8gRldEIHN0aWxsIG1lYW4gdGhlIHNoYWZ0J3Mgb3duIGVuZHMuIEFuIGVuZCdzIGRyYXctcGxhdGUKICogaG9sZXMgc3RheSBvbmx5IHdoZXJlIHRoZSB3aW5kb3cgcmVhY2hlcyB0aGF0IGVuZC4gVGhlIGRyYXcgcGFzc2VzIGFuZCB0aGUgZm9vdGVyIHJlYWQgdGhpcy4KICovCmZ1biBTaGFmdFNwZWMuaW5TZWN0aW9uKHNlY3Rpb246IFNoZWV0U2VjdGlvbik6IFNoYWZ0U3BlYyA9IGNvcHkoCiAgICBib2RpZXMgPSBib2RpZXMuZmlsdGVyIHsgc2VjdGlvbi5vdmVybGFwcyhpdC5zdGFydEZyb21BZnRNbSwgaXQuc3RhcnRGcm9tQWZ0TW0gKyBpdC5sZW5ndGhNbSkgfSwKICAgIHRhcGVycyA9IHRhcGVycy5maWx0ZXIgeyBzZWN0aW9uLm92ZXJsYXBzKGl0LnN0YXJ0RnJvbUFmdE1tLCBpdC5zdGFydEZyb21BZnRNbSArIGl0Lmxlbmd0aE1tKSB9LAogICAgdGhyZWFkcyA9IHRocmVhZHMuZmlsdGVyIHsgc2VjdGlvbi5vdmVybGFwcyhpdC5zdGFydEZyb21BZnRNbSwgaXQuc3RhcnRGcm9tQWZ0TW0gKyBpdC5sZW5ndGhNbSkgfSwKICAgIGxpbmVycyA9IGxpbmVycy5maWx0ZXIgeyBzZWN0aW9uLm92ZXJsYXBzKGl0LnN0YXJ0RnJvbUFmdE1tLCBpdC5zdGFydEZyb21BZnRNbSArIGl0Lmxlbmd0aE1tKSB9LAogICAgY291cGxlckJvbHRTbG90cyA9IGNvdXBsZXJCb2x0U2xvdHMuZmlsdGVyIHsgcyAtPgogICAgICAgIHMuY291bnQgPj0gMSAmJiBzZWN0aW9uLm92ZXJsYXBzKAogICAgICAgICAgICBzLmNlbnRlck1tQXQoMCkgLSBzLmhvbGVEaWFNbSAqIDAuNWYsCiAgICAgICAgICAgIHMuY2VudGVyTW1BdChzLmNvdW50IC0gMSkgKyBzLmhvbGVEaWFNbSAqIDAuNWYsCiAgICAgICAgKQogICAgfSwKICAgIGFmdEVuZEhvbGVzID0gaWYgKHNlY3Rpb24uY3V0c0FmdCh0aGlzKSkgU2hhZnRFbmRIb2xlcygpIGVsc2UgYWZ0RW5kSG9sZXMsCiAgICBmd2RFbmRIb2xlcyA9IGlmIChzZWN0aW9uLmN1dHNGd2QodGhpcykpIFNoYWZ0RW5kSG9sZXMoKSBlbHNlIGZ3ZEVuZEhvbGVzLAopCgovKioKICogV2hhdCBhIHNlY3Rpb24gc2hlZXQncyBURVhUIGlzIGFib3V0IOKAlCB0aGUgZm9vdGVyIGFuZCB0aGUgw5ggY2FsbG91dHMgcmVhZCB0aGlzOiBbaW5TZWN0aW9uXQogKiBsZXNzIGV2ZXJ5IHRhcGVyLCB0aHJlYWQsIGxpbmVyIGFuZCBib2x0IHJvdyB0aGF0IG9ubHkgYSBjdXQgZW5kJ3Mgc3R1YiBjbGlwcy4gQm9kaWVzIHN0YXk6CiAqIHRoZSBzdG9jayBpbiBhIHN0dWIgaXMgdGhlIHNhbWUgYm9keSB0aGUgc2VjdGlvbidzIG93biBjb21wb25lbnRzIHNpdCBvbi4KICovCmZ1biBTaGFmdFNwZWMuaW5TZWN0aW9uQ29yZShzZWN0aW9uOiBTaGVldFNlY3Rpb24pOiBTaGFmdFNwZWMgPSBpblNlY3Rpb24oc2VjdGlvbikubGV0IHsgc2hvd24gLT4KICAgIHNob3duLmNvcHkoCiAgICAgICAgdGFwZXJzID0gc2hvd24udGFwZXJzLmZpbHRlciB7IHNlY3Rpb24uY29yZU92ZXJsYXBzKGl0LnN0YXJ0RnJvbUFmdE1tLCBpdC5zdGFydEZyb21BZnRNbSArIGl0Lmxlbmd0aE1tKSB9LAogICAgICAgIHRocmVhZHMgPSBzaG93bi50aHJlYWRzLmZpbHRlciB7IHNlY3Rpb24uY29yZU92ZXJsYXBzKGl0LnN0YXJ0RnJvbUFmdE1tLCBpdC5zdGFydEZyb21BZnRNbSArIGl0Lmxlbmd0aE1tKSB9LAogICAgICAgIGxpbmVycyA9IHNob3duLmxpbmVycy5maWx0ZXIgeyBzZWN0aW9uLmNvcmVPdmVybGFwcyhpdC5zdGFydEZyb21BZnRNbSwgaXQuc3RhcnRGcm9tQWZ0TW0gKyBpdC5sZW5ndGhNbSkgfSwKICAgICAgICBjb3VwbGVyQm9sdFNsb3RzID0gc2hvd24uY291cGxlckJvbHRTbG90cy5maWx0ZXIgeyBzIC0+CiAgICAgICAgICAgIHNlY3Rpb24uY29yZU92ZXJsYXBzKHMuY2VudGVyTW1BdCgwKSAtIHMuaG9sZURpYU1tICogMC41Ziwgcy5jZW50ZXJNbUF0KHMuY291bnQgLSAxKSArIHMuaG9sZURpYU1tICogMC41ZikKICAgICAgICB9LAogICAgKQp9CgovKioKICogVGhlIGRyYXduIGJvZHkgcnVucyBvZiBhIHNlY3Rpb246IGVhY2ggcnVuIG9mIFtib2RpZXNdIGN1dCBiYWNrIHRvIHRoZSB3aW5kb3csIHJ1bm5pbmcKICogW3JlYWNoQWZ0TW1dIC8gW3JlYWNoRndkTW1dIFBBU1QgYSBjdXQgZW5kIHNvIGl0cyBmaWxsIGFuZCBvdXRsaW5lIGhhdmUgc29tZXRoaW5nIGZvciB0aGUKICogUy1icmVhaydzIGNsaXAgdG8gY3V0IChbYnJlYWtXaW5kb3dDbGlwUGF0aF0pIGFuZCBpdHMgc3F1YXJlIGVuZCBmYWNlIGZhbGxzIG91dHNpZGUgdGhlIGNsaXAuCiAqIFJ1bnMgdGhhdCBzaGFyZSBubyBtb3JlIHRoYW4gYSBmYWNlIHdpdGggdGhlIHdpbmRvdyBhcmUgZHJvcHBlZC4KICovCmZ1biBib2RpZXNJblNlY3Rpb24oCiAgICBib2RpZXM6IExpc3Q8Qm9keT4sCiAgICBzZWN0aW9uOiBTaGVldFNlY3Rpb24sCiAgICByZWFjaEFmdE1tOiBGbG9hdCwKICAgIHJlYWNoRndkTW06IEZsb2F0LAopOiBMaXN0PEJvZHk+ID0gYm9kaWVzLm1hcE5vdE51bGwgeyBiIC0+CiAgICB2YWwgYSA9IGIuc3RhcnRGcm9tQWZ0TW0KICAgIHZhbCBlID0gYi5zdGFydEZyb21BZnRNbSArIGIubGVuZ3RoTW0KICAgIGlmICghc2VjdGlvbi5vdmVybGFwcyhhLCBlKSkgcmV0dXJuQG1hcE5vdE51bGwgbnVsbAogICAgdmFsIGxvID0gbWF4KGEsIHNlY3Rpb24uc3RhcnRNbSAtIHJlYWNoQWZ0TW0pCiAgICB2YWwgaGkgPSBtaW4oZSwgc2VjdGlvbi5lbmRNbSArIHJlYWNoRndkTW0pCiAgICBpZiAobG8gPT0gYSAmJiBoaSA9PSBlKSBiIGVsc2UgYi5jb3B5KHN0YXJ0RnJvbUFmdE1tID0gbG8sIGxlbmd0aE1tID0gaGkgLSBsbykKfQoKLyoqIFRoZSBibGVuZHMgd2hvc2UgZmFjZSB0aGUgc2VjdGlvbiBzaG93czsgYSBmYWNlIHRoZSB3aW5kb3cgY3V0IGF3YXkgaGFzIG5vIGJsZW5kIHRvIGRyYXcuICovCmZ1biBibGVuZHNJblNlY3Rpb24oYmxlbmRzOiBMaXN0PEJvZHlCbGVuZD4sIHNlY3Rpb246IFNoZWV0U2VjdGlvbik6IExpc3Q8Qm9keUJsZW5kPiA9CiAgICBibGVuZHMuZmlsdGVyIHsgc2VjdGlvbi5ob2xkcyhpdC5mYWNlTW0pIH0KCi8qKgogKiBbc3BhbnNdIGN1dCBiYWNrIHRvIHRoZSB3aW5kb3cuIEEgbmFtZSB3aG9zZSBjb21wb25lbnQgdGhlIHdpbmRvdyBkb2VzIG5vdCBzaG93IGlzIGRyb3BwZWQsIGFuZAogKiBzbyBpcyB0aGUgbmFtZSBvZiBhIHRhcGVyLCB0aHJlYWQgb3IgbGluZXIgdGhhdCBvbmx5IGEgY3V0IGVuZCdzIHN0dWIgY2xpcHM7IGEgYm9keSdzIG5hbWUKICogcHJpbnRzIHdoZXJldmVyIHRoZSBib2R5IHNob3dzLgogKi8KZnVuIGxhYmVsU3BhbnNJblNlY3Rpb24oc3BhbnM6IExpc3Q8Q29tcG9uZW50TGFiZWxTcGFuPiwgc2VjdGlvbjogU2hlZXRTZWN0aW9uKTogTGlzdDxDb21wb25lbnRMYWJlbFNwYW4+ID0KICAgIHNwYW5zLm1hcE5vdE51bGwgeyBzIC0+CiAgICAgICAgdmFsIHNob3duID0gaWYgKHMuaXNCb2R5KSBzZWN0aW9uLm92ZXJsYXBzKHMuc3RhcnRNbSwgcy5lbmRNbSkgZWxzZSBzZWN0aW9uLmNvcmVPdmVybGFwcyhzLnN0YXJ0TW0sIHMuZW5kTW0pCiAgICAgICAgaWYgKCFzaG93bikgbnVsbAogICAgICAgIGVsc2Ugcy5jb3B5KHN0YXJ0TW0gPSBtYXgocy5zdGFydE1tLCBzZWN0aW9uLnN0YXJ0TW0pLCBlbmRNbSA9IG1pbihzLmVuZE1tLCBzZWN0aW9uLmVuZE1tKSkKICAgIH0KCi8qKgogKiBUaGUgcmFpbHMgYSBzZWN0aW9uIHNoZWV0IHByaW50cywgb3V0IG9mIHRoZSBmdWxsIHNoZWV0J3MsIG9uIGNvbnNlY3V0aXZlIHJhaWxzIChhIHJhaWwgbGVmdAogKiBlbXB0eSBjbG9zZXMgdXApLiBBIHNwYW4gcHJpbnRzIHdoZW4gaXQgZGltZW5zaW9ucyBzb21ldGhpbmcgdGhlIHNlY3Rpb24gaXMgYWJvdXQg4oCUIGF0IGxlYXN0CiAqIG9uZSBlbmQgb24gdGhlIHNlY3Rpb24ncyBjb3JlIOKAlCBhbmQgaXRzIG90aGVyIGVuZCBpcyBlaXRoZXIgb24gdGhlIHNoZWV0IHRvbywgb3IgaXMgYSBEQVRVTQogKiAoYSBTLkUuVC4gb3IgYSBzaGFmdCBlbmQsIFtkYXR1bXNNbV0pIHRoZSBzaGVldCBkb2VzIG5vdCBzaG93OiB0aGF0IHNwYW4ga2VlcHMgaXRzIGZ1bGwgdmFsdWUKICogYW5kIHByaW50cyBvcGVuIGF0IHRoZSBjdXQgKGBQZGZEaW1lbnNpb25SZW5kZXJlcmAgY2xpcHMgaXQgdG8gdGhlIHdpbmRvdykuIEEgc3BhbiBmcm9tIGEgZGF0dW0KICogb24gdGhlIHNoZWV0IHRvIGEgZmVhdHVyZSBvZmYgaXQgZGltZW5zaW9ucyBub3RoaW5nIGhlcmUgYW5kIGlzIGRyb3BwZWQuIFRoZSBvdmVyYWxsLWxlbmd0aAogKiByYWlsIHByaW50cyBvbmx5IHdoZW4gdGhlIHdpbmRvdyBob2xkcyBib3RoIG9mIGl0cyBlbmRzLgogKi8KZnVuIFNjaGVtYXRpY1JhaWxTcGFucy5pblNlY3Rpb24oc2VjdGlvbjogU2hlZXRTZWN0aW9uKTogU2NoZW1hdGljUmFpbFNwYW5zIHsKICAgIGZ1biBzaGFmdE1tKGRpbU1tOiBEb3VibGUpID0gKGRpbU1tICsgd2luLm1lYXN1cmVTdGFydE1tKS50b0Zsb2F0KCkKICAgIGZ1biBpbnNpZGUoZGltTW06IERvdWJsZSkgPSBzZWN0aW9uLmhvbGRzKHNoYWZ0TW0oZGltTW0pKQogICAgZnVuIGluQ29yZShkaW1NbTogRG91YmxlKSA9IHNlY3Rpb24uY29yZUhvbGRzKHNoYWZ0TW0oZGltTW0pKQogICAgZnVuIGlzRGF0dW0oZGltTW06IERvdWJsZSkgPSBkYXR1bXNNbS5hbnkgeyBrb3RsaW4ubWF0aC5hYnMoaXQgLSBkaW1NbSkgPD0gU0VDVElPTl9FUFNfTU0gfQogICAgZnVuIHNob3duKHNwYW46IERpbVNwYW4pOiBCb29sZWFuIHsKICAgICAgICB2YWwgYSA9IHNwYW4ueDFNbQogICAgICAgIHZhbCBiID0gc3Bhbi54Mk1tCiAgICAgICAgaWYgKCFpbkNvcmUoYSkgJiYgIWluQ29yZShiKSkgcmV0dXJuIGZhbHNlCiAgICAgICAgcmV0dXJuIChpbnNpZGUoYSkgfHwgaXNEYXR1bShhKSkgJiYgKGluc2lkZShiKSB8fCBpc0RhdHVtKGIpKQogICAgfQogICAgdmFsIGtlcHQgPSBhc3NpZ25tZW50cy5maWx0ZXIgeyBzaG93bihpdC5zcGFuKSB9CiAgICB2YWwgcmFuayA9IGtlcHQubWFwIHsgaXQucmFpbCB9LmRpc3RpbmN0KCkuc29ydGVkKCkud2l0aEluZGV4KCkuYXNzb2NpYXRlIHsgKGksIHJhaWwpIC0+IHJhaWwgdG8gaSB9CiAgICByZXR1cm4gU2NoZW1hdGljUmFpbFNwYW5zKAogICAgICAgIHdpbiA9IHdpbiwKICAgICAgICBhc3NpZ25tZW50cyA9IGtlcHQubWFwIHsgUmFpbFNwYW4ocmFuay5nZXRWYWx1ZShpdC5yYWlsKSwgaXQuc3BhbikgfSwKICAgICAgICBvYWxEaW1TcGFuID0gb2FsRGltU3BhbiwKICAgICAgICBkYXR1bXNNbSA9IGRhdHVtc01tLAogICAgICAgIHByaW50c09hbCA9IGluc2lkZShvYWxEaW1TcGFuLngxTW0pICYmIGluc2lkZShvYWxEaW1TcGFuLngyTW0pLAogICAgKQp9Cg==
+package com.android.shaftschematic.pdf
+
+import com.android.shaftschematic.geom.drawnExtentMm
+import com.android.shaftschematic.geom.outerDiaAt
+import com.android.shaftschematic.model.Body
+import com.android.shaftschematic.model.LinerAuthoredReference
+import com.android.shaftschematic.model.ShaftEndHoles
+import com.android.shaftschematic.model.ShaftSpec
+import com.android.shaftschematic.pdf.dim.DimSpan
+import com.android.shaftschematic.pdf.dim.RailSpan
+import com.android.shaftschematic.ui.resolved.BodyBlend
+import com.android.shaftschematic.ui.resolved.ResolvedComponent
+import com.android.shaftschematic.ui.resolved.bodyBlends
+import com.android.shaftschematic.ui.resolved.resolvedBodyBaseId
+import com.android.shaftschematic.ui.resolved.surfaceSegsFrom
+import kotlin.math.max
+import kotlin.math.min
+
+// ──────────────────────────────────────────────────────────────────────────────
+// Section sheets — one stretch of the shaft drawn alone on the schematic's page.
+//
+// A section is a WINDOW on the document's own geometry, never a cropped copy of it: the
+// composer draws the same spec through an x map that covers only the window, so every rail
+// keeps the value the full sheet prints and every id still resolves. Where the window stops
+// short of a shaft end it cuts through the stock and the cut draws as an S-break.
+// ──────────────────────────────────────────────────────────────────────────────
+
+/**
+ * The stretch of shaft one section sheet draws: [startMm]..[endMm] in shaft mm (AFT = 0), and the
+ * [title] printed in the sheet's label row (blank prints none). Built by [resolveSheetSection].
+ *
+ * [coreStartMm]..[coreEndMm] is the part the section is ABOUT — the components it was asked for.
+ * The window may run past it at a cut end by a stub of the neighbouring stock, which is there so
+ * the cut reads as a break in a shaft that carries on: whatever the stub clips is drawn, but a
+ * taper, thread or liner it clips prints no name, no dimension and no footer lines.
+ */
+data class SheetSection(
+    val startMm: Float,
+    val endMm: Float,
+    val title: String = "",
+    val coreStartMm: Float = startMm,
+    val coreEndMm: Float = endMm,
+) {
+    /** True when [mm] lies inside the core, within [SECTION_EPS_MM]. */
+    fun coreHolds(mm: Float): Boolean = mm >= coreStartMm - SECTION_EPS_MM && mm <= coreEndMm + SECTION_EPS_MM
+
+    /** True when [a]..[b] shares more than a face with the core. */
+    fun coreOverlaps(a: Float, b: Float): Boolean =
+        min(a, b) < coreEndMm - SECTION_EPS_MM && max(a, b) > coreStartMm + SECTION_EPS_MM
+
+    /** True when [mm] lies inside the window, within [SECTION_EPS_MM]. */
+    fun holds(mm: Float): Boolean = mm >= startMm - SECTION_EPS_MM && mm <= endMm + SECTION_EPS_MM
+
+    /** True when [a]..[b] shares more than a face with the window. */
+    fun overlaps(a: Float, b: Float): Boolean =
+        min(a, b) < endMm - SECTION_EPS_MM && max(a, b) > startMm + SECTION_EPS_MM
+}
+
+/** Slop for "at the window edge" and "at the shaft end" comparisons. */
+const val SECTION_EPS_MM = 0.05f
+
+/** A cut end's stub of neighbouring stock, as a fraction of the diameter it cuts through. */
+const val SECTION_STUB_FRAC_OF_DIA = 0.75f
+
+/** Stock a stub keeps past a seal area or blend it shows, as a fraction of the cut diameter. */
+const val SECTION_STUB_FEATURE_PAD_FRAC = 0.25f
+
+/** S-break amplitude at a section's cut end, as a fraction of the drawn radius there … */
+const val SECTION_BREAK_AMP_FRAC_OF_R = 0.6f
+
+/** … and its absolute cap (the undercut strips' window-end glyph, the same construction). */
+const val SECTION_BREAK_AMP_MAX_PT = 18f
+
+/** Page room the x map leaves outside a cut end, so the S-break's lobes stay on the content. */
+const val SECTION_BREAK_ROOM_PT = SECTION_BREAK_AMP_MAX_PT * 0.5f + 2f
+
+/**
+ * The window a stored section resolves to, or null when a component it names no longer exists.
+ *
+ * [firstId] / [lastId] are STORED component ids (a body split by liners is one component: every
+ * fragment counts); null means "from the AFT end" / "to the FWD end" of the drawn shaft. The two
+ * may be given in either order. Where the window stops short of a shaft end it takes a stub of
+ * the neighbouring stock — [SECTION_STUB_FRAC_OF_DIA] of the diameter there, and never less than
+ * a seal area or blend on the face it butts against plus [SECTION_STUB_FEATURE_PAD_FRAC] — so the
+ * cut reads as a break in a shaft that carries on, and a stub that would leave only a sliver
+ * before the shaft end runs to the end instead.
+ */
+fun resolveSheetSection(
+    spec: ShaftSpec,
+    components: List<ResolvedComponent>,
+    firstId: String?,
+    lastId: String?,
+    title: String = "",
+): SheetSection? {
+    val extent = spec.drawnExtentMm()
+    fun spanOf(id: String): Pair<Float, Float>? {
+        val runs = components.filter { resolvedBodyBaseId(it.id) == id }
+        if (runs.isEmpty()) return null
+        return runs.minOf { it.startMmPhysical } to runs.maxOf { it.endMmPhysical }
+    }
+    val first = if (firstId == null) null else (spanOf(firstId) ?: return null)
+    val last = if (lastId == null) null else (spanOf(lastId) ?: return null)
+    val starts = listOfNotNull(first?.first, last?.first)
+    val ends = listOfNotNull(first?.second, last?.second)
+    var start = if (firstId == null) extent.startMm else starts.min()
+    var end = if (lastId == null) extent.endMm else ends.max()
+    start = start.coerceIn(extent.startMm, extent.endMm)
+    end = end.coerceIn(extent.startMm, extent.endMm)
+    if (end - start <= SECTION_EPS_MM) return null
+    val coreStart = start
+    val coreEnd = end
+
+    val segs = surfaceSegsFrom(components)
+    val blends = bodyBlends(spec, components)
+    // What a body face butting the window from OUTSIDE carries inward of itself: its blend and
+    // its seal area both run away from the window, into the stub.
+    fun featureAt(faceMm: Float, end: LinerAuthoredReference): Float = blends
+        .filter { it.end == end && kotlin.math.abs(it.faceMm - faceMm) <= SECTION_EPS_MM * 4f }
+        .maxOfOrNull { max(it.lengthMm, it.sealLenMm) } ?: 0f
+
+    if (start > extent.startMm + SECTION_EPS_MM) {
+        val dia = outerDiaAt(segs, start - 1f).takeIf { it > 0f } ?: outerDiaAt(segs, start + 1f)
+        val feature = featureAt(start, LinerAuthoredReference.FWD)
+        val stub = max(dia * SECTION_STUB_FRAC_OF_DIA, feature + dia * SECTION_STUB_FEATURE_PAD_FRAC)
+        start = (start - stub).coerceAtLeast(extent.startMm)
+        if (start - extent.startMm < dia * SECTION_STUB_FEATURE_PAD_FRAC) start = extent.startMm
+    }
+    if (end < extent.endMm - SECTION_EPS_MM) {
+        val dia = outerDiaAt(segs, end + 1f).takeIf { it > 0f } ?: outerDiaAt(segs, end - 1f)
+        val feature = featureAt(end, LinerAuthoredReference.AFT)
+        val stub = max(dia * SECTION_STUB_FRAC_OF_DIA, feature + dia * SECTION_STUB_FEATURE_PAD_FRAC)
+        end = (end + stub).coerceAtMost(extent.endMm)
+        if (extent.endMm - end < dia * SECTION_STUB_FEATURE_PAD_FRAC) end = extent.endMm
+    }
+    return SheetSection(start, end, title, coreStart, coreEnd)
+}
+
+/** True when the window's AFT edge cuts through stock rather than sitting on the shaft's own end. */
+fun SheetSection.cutsAft(spec: ShaftSpec): Boolean = startMm > spec.drawnExtentMm().startMm + SECTION_EPS_MM
+
+/** True when the window's FWD edge cuts through stock rather than sitting on the shaft's own end. */
+fun SheetSection.cutsFwd(spec: ShaftSpec): Boolean = endMm < spec.drawnExtentMm().endMm - SECTION_EPS_MM
+
+/**
+ * [this] with only what the section shows: every taper, thread, liner, bolt row and stored body
+ * that shares more than a face with the window, each exactly as stored — nothing moves, the
+ * overall length included, so AFT / FWD still mean the shaft's own ends. An end's draw-plate
+ * holes stay only where the window reaches that end. The draw passes and the footer read this.
+ */
+fun ShaftSpec.inSection(section: SheetSection): ShaftSpec = copy(
+    bodies = bodies.filter { section.overlaps(it.startFromAftMm, it.startFromAftMm + it.lengthMm) },
+    tapers = tapers.filter { section.overlaps(it.startFromAftMm, it.startFromAftMm + it.lengthMm) },
+    threads = threads.filter { section.overlaps(it.startFromAftMm, it.startFromAftMm + it.lengthMm) },
+    liners = liners.filter { section.overlaps(it.startFromAftMm, it.startFromAftMm + it.lengthMm) },
+    couplerBoltSlots = couplerBoltSlots.filter { s ->
+        s.count >= 1 && section.overlaps(
+            s.centerMmAt(0) - s.holeDiaMm * 0.5f,
+            s.centerMmAt(s.count - 1) + s.holeDiaMm * 0.5f,
+        )
+    },
+    aftEndHoles = if (section.cutsAft(this)) ShaftEndHoles() else aftEndHoles,
+    fwdEndHoles = if (section.cutsFwd(this)) ShaftEndHoles() else fwdEndHoles,
+)
+
+/**
+ * What a section sheet's TEXT is about — the footer and the Ø callouts read this: [inSection]
+ * less every taper, thread, liner and bolt row that only a cut end's stub clips. Bodies stay:
+ * the stock in a stub is the same body the section's own components sit on.
+ */
+fun ShaftSpec.inSectionCore(section: SheetSection): ShaftSpec = inSection(section).let { shown ->
+    shown.copy(
+        tapers = shown.tapers.filter { section.coreOverlaps(it.startFromAftMm, it.startFromAftMm + it.lengthMm) },
+        threads = shown.threads.filter { section.coreOverlaps(it.startFromAftMm, it.startFromAftMm + it.lengthMm) },
+        liners = shown.liners.filter { section.coreOverlaps(it.startFromAftMm, it.startFromAftMm + it.lengthMm) },
+        couplerBoltSlots = shown.couplerBoltSlots.filter { s ->
+            section.coreOverlaps(s.centerMmAt(0) - s.holeDiaMm * 0.5f, s.centerMmAt(s.count - 1) + s.holeDiaMm * 0.5f)
+        },
+    )
+}
+
+/**
+ * The drawn body runs of a section: each run of [bodies] cut back to the window, running
+ * [reachAftMm] / [reachFwdMm] PAST a cut end so its fill and outline have something for the
+ * S-break's clip to cut ([breakWindowClipPath]) and its square end face falls outside the clip.
+ * Runs that share no more than a face with the window are dropped.
+ */
+fun bodiesInSection(
+    bodies: List<Body>,
+    section: SheetSection,
+    reachAftMm: Float,
+    reachFwdMm: Float,
+): List<Body> = bodies.mapNotNull { b ->
+    val a = b.startFromAftMm
+    val e = b.startFromAftMm + b.lengthMm
+    if (!section.overlaps(a, e)) return@mapNotNull null
+    val lo = max(a, section.startMm - reachAftMm)
+    val hi = min(e, section.endMm + reachFwdMm)
+    if (lo == a && hi == e) b else b.copy(startFromAftMm = lo, lengthMm = hi - lo)
+}
+
+/** The blends whose face the section shows; a face the window cut away has no blend to draw. */
+fun blendsInSection(blends: List<BodyBlend>, section: SheetSection): List<BodyBlend> =
+    blends.filter { section.holds(it.faceMm) }
+
+/**
+ * [spans] cut back to the window. A name whose component the window does not show is dropped, and
+ * so is the name of a taper, thread or liner that only a cut end's stub clips; a body's name
+ * prints wherever the body shows.
+ */
+fun labelSpansInSection(spans: List<ComponentLabelSpan>, section: SheetSection): List<ComponentLabelSpan> =
+    spans.mapNotNull { s ->
+        val shown = if (s.isBody) section.overlaps(s.startMm, s.endMm) else section.coreOverlaps(s.startMm, s.endMm)
+        if (!shown) null
+        else s.copy(startMm = max(s.startMm, section.startMm), endMm = min(s.endMm, section.endMm))
+    }
+
+/**
+ * The rails a section sheet prints, out of the full sheet's, on consecutive rails (a rail left
+ * empty closes up). A span prints when it dimensions something the section is about — at least
+ * one end on the section's core — and its other end is either on the sheet too, or is a DATUM
+ * (a S.E.T. or a shaft end, [datumsMm]) the sheet does not show: that span keeps its full value
+ * and prints open at the cut (`PdfDimensionRenderer` clips it to the window). A span from a datum
+ * on the sheet to a feature off it dimensions nothing here and is dropped. The overall-length
+ * rail prints only when the window holds both of its ends.
+ */
+fun SchematicRailSpans.inSection(section: SheetSection): SchematicRailSpans {
+    fun shaftMm(dimMm: Double) = (dimMm + win.measureStartMm).toFloat()
+    fun inside(dimMm: Double) = section.holds(shaftMm(dimMm))
+    fun inCore(dimMm: Double) = section.coreHolds(shaftMm(dimMm))
+    fun isDatum(dimMm: Double) = datumsMm.any { kotlin.math.abs(it - dimMm) <= SECTION_EPS_MM }
+    fun shown(span: DimSpan): Boolean {
+        val a = span.x1Mm
+        val b = span.x2Mm
+        if (!inCore(a) && !inCore(b)) return false
+        return (inside(a) || isDatum(a)) && (inside(b) || isDatum(b))
+    }
+    val kept = assignments.filter { shown(it.span) }
+    val rank = kept.map { it.rail }.distinct().sorted().withIndex().associate { (i, rail) -> rail to i }
+    return SchematicRailSpans(
+        win = win,
+        assignments = kept.map { RailSpan(rank.getValue(it.rail), it.span) },
+        oalDimSpan = oalDimSpan,
+        datumsMm = datumsMm,
+        printsOal = inside(oalDimSpan.x1Mm) && inside(oalDimSpan.x2Mm),
+    )
+}

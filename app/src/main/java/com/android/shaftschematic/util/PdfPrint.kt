@@ -1,1 +1,94 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MucGRmLlBkZkRvY3VtZW50CmltcG9ydCBhbmRyb2lkLm9zLkJ1bmRsZQppbXBvcnQgYW5kcm9pZC5vcy5DYW5jZWxsYXRpb25TaWduYWwKaW1wb3J0IGFuZHJvaWQub3MuUGFyY2VsRmlsZURlc2NyaXB0b3IKaW1wb3J0IGFuZHJvaWQucHJpbnQuUGFnZVJhbmdlCmltcG9ydCBhbmRyb2lkLnByaW50LlByaW50QXR0cmlidXRlcwppbXBvcnQgYW5kcm9pZC5wcmludC5QcmludERvY3VtZW50QWRhcHRlcgppbXBvcnQgYW5kcm9pZC5wcmludC5QcmludERvY3VtZW50SW5mbwppbXBvcnQgYW5kcm9pZC5wcmludC5QcmludE1hbmFnZXIKaW1wb3J0IGphdmEuaW8uRmlsZU91dHB1dFN0cmVhbQoKLyoqCiAqIERpcmVjdC1wcmludCBzdXBwb3J0IGZvciB0aGUgYXBwJ3Mgc2luZ2xlLXBhZ2UgUERGIGRvY3VtZW50cyAoc2NoZW1hdGljLCBydW5vdXQgc2hlZXQsCiAqIHdlYXIgcmVjb3JkKSB2aWEgdGhlIEFuZHJvaWQgcHJpbnQgZnJhbWV3b3JrIOKAlCBubyBleHBvcnQtdG8tZmlsZSBzdGVwIG5lZWRlZC4KICoKICogVGhlIHBhZ2UgaXMgY29tcG9zZWQgd2l0aCB0aGUgZXhhY3Qgc2FtZSBjb21wb3NlciBjYWxsIHRoZSBQREYgZXhwb3J0IHBhdGggdXNlcywgYXQgdGhlCiAqIHNhbWUgVVMgTGV0dGVyIHNpemUg4oCUIFtvcmllbnRhdGlvbl0ncywgbGFuZHNjYXBlICg3OTIgw5cgNjEyIHB0KSBieSBkZWZhdWx0IOKAlCBzbyBhIHByaW50IGFuZCBhbgogKiBleHBvcnQgYXJlIGFsd2F5cyBwaXhlbC1pZGVudGljYWwuIFRoZSBwcmludCBmcmFtZXdvcmsgaGFuZGxlcyBwcmludGVyIHNlbGVjdGlvbiwgc2NhbGluZywgYW5kCiAqIHNhdmUtdG8tUERGOyB0aGUgcmVxdWVzdGVkIG1lZGlhIGZvbGxvd3MgdGhlIHBhZ2UncyBvcmllbnRhdGlvbi4KICovCmZ1biBwcmludFNoYWZ0UGRmUGFnZSgKICAgIGNvbnRleHQ6IENvbnRleHQsCiAgICBqb2JOYW1lOiBTdHJpbmcsCiAgICBvcmllbnRhdGlvbjogUGRmUGFnZU9yaWVudGF0aW9uID0gUGRmUGFnZU9yaWVudGF0aW9uLkxBTkRTQ0FQRSwKICAgIGNvbXBvc2VQYWdlOiAoUGRmRG9jdW1lbnQuUGFnZSkgLT4gVW5pdCwKKSB7CiAgICB2YWwgcHJpbnRNYW5hZ2VyID0gY29udGV4dC5nZXRTeXN0ZW1TZXJ2aWNlKENvbnRleHQuUFJJTlRfU0VSVklDRSkgYXMgUHJpbnRNYW5hZ2VyCgogICAgdmFsIGFkYXB0ZXIgPSBvYmplY3QgOiBQcmludERvY3VtZW50QWRhcHRlcigpIHsKICAgICAgICBvdmVycmlkZSBmdW4gb25MYXlvdXQoCiAgICAgICAgICAgIG9sZEF0dHJpYnV0ZXM6IFByaW50QXR0cmlidXRlcz8sCiAgICAgICAgICAgIG5ld0F0dHJpYnV0ZXM6IFByaW50QXR0cmlidXRlcywKICAgICAgICAgICAgY2FuY2VsbGF0aW9uU2lnbmFsOiBDYW5jZWxsYXRpb25TaWduYWw/LAogICAgICAgICAgICBjYWxsYmFjazogTGF5b3V0UmVzdWx0Q2FsbGJhY2ssCiAgICAgICAgICAgIGV4dHJhczogQnVuZGxlPywKICAgICAgICApIHsKICAgICAgICAgICAgaWYgKGNhbmNlbGxhdGlvblNpZ25hbD8uaXNDYW5jZWxlZCA9PSB0cnVlKSB7CiAgICAgICAgICAgICAgICBjYWxsYmFjay5vbkxheW91dENhbmNlbGxlZCgpCiAgICAgICAgICAgICAgICByZXR1cm4KICAgICAgICAgICAgfQogICAgICAgICAgICB2YWwgaW5mbyA9IFByaW50RG9jdW1lbnRJbmZvLkJ1aWxkZXIoIiRqb2JOYW1lLnBkZiIpCiAgICAgICAgICAgICAgICAuc2V0Q29udGVudFR5cGUoUHJpbnREb2N1bWVudEluZm8uQ09OVEVOVF9UWVBFX0RPQ1VNRU5UKQogICAgICAgICAgICAgICAgLnNldFBhZ2VDb3VudCgxKQogICAgICAgICAgICAgICAgLmJ1aWxkKCkKICAgICAgICAgICAgY2FsbGJhY2sub25MYXlvdXRGaW5pc2hlZChpbmZvLCBuZXdBdHRyaWJ1dGVzICE9IG9sZEF0dHJpYnV0ZXMpCiAgICAgICAgfQoKICAgICAgICBvdmVycmlkZSBmdW4gb25Xcml0ZSgKICAgICAgICAgICAgcGFnZXM6IEFycmF5PG91dCBQYWdlUmFuZ2U+PywKICAgICAgICAgICAgZGVzdGluYXRpb246IFBhcmNlbEZpbGVEZXNjcmlwdG9yLAogICAgICAgICAgICBjYW5jZWxsYXRpb25TaWduYWw6IENhbmNlbGxhdGlvblNpZ25hbD8sCiAgICAgICAgICAgIGNhbGxiYWNrOiBXcml0ZVJlc3VsdENhbGxiYWNrLAogICAgICAgICkgewogICAgICAgICAgICB2YWwgZG9jID0gUGRmRG9jdW1lbnQoKQogICAgICAgICAgICB0cnkgewogICAgICAgICAgICAgICAgLy8gVVMgTGV0dGVyIGluIHRoZSByZXF1ZXN0ZWQgb3JpZW50YXRpb24gKHB0KSDigJQgc2FtZSBwYWdlIGJveCBhcyB0aGUgZXhwb3J0IHBhdGguCiAgICAgICAgICAgICAgICB2YWwgcGFnZUluZm8gPSBQZGZEb2N1bWVudC5QYWdlSW5mby5CdWlsZGVyKG9yaWVudGF0aW9uLndpZHRoUHQsIG9yaWVudGF0aW9uLmhlaWdodFB0LCAxKS5jcmVhdGUoKQogICAgICAgICAgICAgICAgdmFsIHBhZ2UgPSBkb2Muc3RhcnRQYWdlKHBhZ2VJbmZvKQogICAgICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgICAgICBjb21wb3NlUGFnZShwYWdlKQogICAgICAgICAgICAgICAgfSBmaW5hbGx5IHsKICAgICAgICAgICAgICAgICAgICBkb2MuZmluaXNoUGFnZShwYWdlKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgaWYgKGNhbmNlbGxhdGlvblNpZ25hbD8uaXNDYW5jZWxlZCA9PSB0cnVlKSB7CiAgICAgICAgICAgICAgICAgICAgY2FsbGJhY2sub25Xcml0ZUNhbmNlbGxlZCgpCiAgICAgICAgICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBGaWxlT3V0cHV0U3RyZWFtKGRlc3RpbmF0aW9uLmZpbGVEZXNjcmlwdG9yKS51c2UgeyBkb2Mud3JpdGVUbyhpdCkgfQogICAgICAgICAgICAgICAgY2FsbGJhY2sub25Xcml0ZUZpbmlzaGVkKGFycmF5T2YoUGFnZVJhbmdlLkFMTF9QQUdFUykpCiAgICAgICAgICAgIH0gY2F0Y2ggKHQ6IFRocm93YWJsZSkgewogICAgICAgICAgICAgICAgVmVyYm9zZUxvZy5lKFZlcmJvc2VMb2cuQ2F0ZWdvcnkuUERGLCAiUGRmUHJpbnQiKSB7CiAgICAgICAgICAgICAgICAgICAgInByaW50IHdyaXRlIGZhaWxlZDogJHt0LmphdmFDbGFzcy5zaW1wbGVOYW1lfTogJHt0Lm1lc3NhZ2V9IgogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgY2FsbGJhY2sub25Xcml0ZUZhaWxlZCh0Lm1lc3NhZ2UpCiAgICAgICAgICAgIH0gZmluYWxseSB7CiAgICAgICAgICAgICAgICBkb2MuY2xvc2UoKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIHZhbCBhdHRyaWJ1dGVzID0gUHJpbnRBdHRyaWJ1dGVzLkJ1aWxkZXIoKQogICAgICAgIC5zZXRNZWRpYVNpemUoCiAgICAgICAgICAgIHdoZW4gKG9yaWVudGF0aW9uKSB7CiAgICAgICAgICAgICAgICBQZGZQYWdlT3JpZW50YXRpb24uTEFORFNDQVBFIC0+IFByaW50QXR0cmlidXRlcy5NZWRpYVNpemUuTkFfTEVUVEVSLmFzTGFuZHNjYXBlKCkKICAgICAgICAgICAgICAgIFBkZlBhZ2VPcmllbnRhdGlvbi5QT1JUUkFJVCAtPiBQcmludEF0dHJpYnV0ZXMuTWVkaWFTaXplLk5BX0xFVFRFUi5hc1BvcnRyYWl0KCkKICAgICAgICAgICAgfSwKICAgICAgICApCiAgICAgICAgLmJ1aWxkKCkKCiAgICBwcmludE1hbmFnZXIucHJpbnQoam9iTmFtZSwgYWRhcHRlciwgYXR0cmlidXRlcykKfQo=
+package com.android.shaftschematic.util
+
+import android.content.Context
+import android.graphics.pdf.PdfDocument
+import android.os.Bundle
+import android.os.CancellationSignal
+import android.os.ParcelFileDescriptor
+import android.print.PageRange
+import android.print.PrintAttributes
+import android.print.PrintDocumentAdapter
+import android.print.PrintDocumentInfo
+import android.print.PrintManager
+import java.io.FileOutputStream
+
+/**
+ * Direct-print support for the app's single-page PDF documents (schematic, runout sheet,
+ * wear record) via the Android print framework — no export-to-file step needed.
+ *
+ * The page is composed with the exact same composer call the PDF export path uses, at the
+ * same US Letter size — [orientation]'s, landscape (792 × 612 pt) by default — so a print and an
+ * export are always pixel-identical. The print framework handles printer selection, scaling, and
+ * save-to-PDF; the requested media follows the page's orientation.
+ */
+fun printShaftPdfPage(
+    context: Context,
+    jobName: String,
+    orientation: PdfPageOrientation = PdfPageOrientation.LANDSCAPE,
+    composePage: (PdfDocument.Page) -> Unit,
+) {
+    val printManager = context.getSystemService(Context.PRINT_SERVICE) as PrintManager
+
+    val adapter = object : PrintDocumentAdapter() {
+        override fun onLayout(
+            oldAttributes: PrintAttributes?,
+            newAttributes: PrintAttributes,
+            cancellationSignal: CancellationSignal?,
+            callback: LayoutResultCallback,
+            extras: Bundle?,
+        ) {
+            if (cancellationSignal?.isCanceled == true) {
+                callback.onLayoutCancelled()
+                return
+            }
+            val info = PrintDocumentInfo.Builder("$jobName.pdf")
+                .setContentType(PrintDocumentInfo.CONTENT_TYPE_DOCUMENT)
+                .setPageCount(1)
+                .build()
+            callback.onLayoutFinished(info, newAttributes != oldAttributes)
+        }
+
+        override fun onWrite(
+            pages: Array<out PageRange>?,
+            destination: ParcelFileDescriptor,
+            cancellationSignal: CancellationSignal?,
+            callback: WriteResultCallback,
+        ) {
+            val doc = PdfDocument()
+            try {
+                // US Letter in the requested orientation (pt) — same page box as the export path.
+                val pageInfo = PdfDocument.PageInfo.Builder(orientation.widthPt, orientation.heightPt, 1).create()
+                val page = doc.startPage(pageInfo)
+                try {
+                    composePage(page)
+                } finally {
+                    doc.finishPage(page)
+                }
+                if (cancellationSignal?.isCanceled == true) {
+                    callback.onWriteCancelled()
+                    return
+                }
+                FileOutputStream(destination.fileDescriptor).use { doc.writeTo(it) }
+                callback.onWriteFinished(arrayOf(PageRange.ALL_PAGES))
+            } catch (t: Throwable) {
+                VerboseLog.e(VerboseLog.Category.PDF, "PdfPrint") {
+                    "print write failed: ${t.javaClass.simpleName}: ${t.message}"
+                }
+                callback.onWriteFailed(t.message)
+            } finally {
+                doc.close()
+            }
+        }
+    }
+
+    val attributes = PrintAttributes.Builder()
+        .setMediaSize(
+            when (orientation) {
+                PdfPageOrientation.LANDSCAPE -> PrintAttributes.MediaSize.NA_LETTER.asLandscape()
+                PdfPageOrientation.PORTRAIT -> PrintAttributes.MediaSize.NA_LETTER.asPortrait()
+            },
+        )
+        .build()
+
+    printManager.print(jobName, adapter, attributes)
+}

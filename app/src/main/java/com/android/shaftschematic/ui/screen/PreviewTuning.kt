@@ -1,1 +1,359 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5zY3JlZW4KCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9zYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLmRlcml2ZWRTdGF0ZU9mCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuZ2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5tdXRhYmxlU3RhdGVPZgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnJlbWVtYmVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuc2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MuSW1hZ2VCaXRtYXAKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MuZHJhd3Njb3BlLkRyYXdTY29wZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LkludE9mZnNldAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LkludFNpemUKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnNldHRpbmdzLlBkZlByZWZzCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5zZXR0aW5ncy5SdW5vdXRDb25maWcKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnVpLmFkYXB0aXZlLldpbmRvd1dpZHRoQ2xhc3MKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnVpLmFkYXB0aXZlLnR3b1BhbmUKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnV0aWwuSW5rQmFuZAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudXRpbC5QREZfUEFHRV9IRUlHSFRfUFQKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnV0aWwuUERGX1BBR0VfV0lEVEhfUFQKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnV0aWwuUERGX1BSRVZJRVdfUkVOREVSX1NDQUxFCmltcG9ydCBrb3RsaW4ubWF0aC5jZWlsCmltcG9ydCBrb3RsaW4ubWF0aC5mbG9vcgppbXBvcnQga290bGluLm1hdGgucm91bmRUb0ludAoKLyoqCiAqIFByZXZpZXdUdW5pbmcg4oCUIHRoZSBsaXZlLCB2aXN1YWwtb25seSBvdmVycmlkZXMgYmVoaW5kIGFuIG9wZW4gUERGIHByZXZpZXcgd2hpbGUgYQogKiB0dW5pbmcgc2xpZGVyIGlzIGJlaW5nIGRyYWdnZWQuCiAqCiAqIFRoZSB0dW5pbmcgc2xpZGVycyAoTGluZSB0aGlja25lc3MsIEJvZHkgUy1icmVhaywgU2hhZnQgaGVpZ2h0LCBMaW5lciBjb21wcmVzc2lvbiwgYW5kIHRoZQogKiB1bmRlcmN1dCBzaGVldCdzIENvbXByZXNzIGxvbmcgc2VjdGlvbnMpIHJlcG9ydCB0aGVpciBpbi1wcm9ncmVzcyB2YWx1ZSB0aHJvdWdoIHRoZWlyIGBvbkRyYWdgIGNoYW5uZWw7IHRoZSBob3N0aW5nIHByZXZpZXcKICogc2NyZWVuIHBhcmtzIGl0IGhlcmUgYW5kIHJlbmRlcnMgdGhlIHBhZ2UgZnJvbSBpdCwgc28gdGhlIGRyYXdpbmcgcmVzaGFwZXMgdW5kZXIgdGhlCiAqIGZpbmdlciBpbnN0ZWFkIG9mIG9ubHkgb24gcmVsZWFzZSAoInNlZSB0aGUgZGlmZmVyZW5jZXMgd2l0aG91dCBjaG9vc2luZywgY2xvc2luZyBtZW51LAogKiBvcGVuaW5nIG1lbnUsIGNob29zaW5nIiDigJQgb24tZGV2aWNlIHJlcXVlc3QpLgogKgogKiAqKlRoZXNlIG92ZXJyaWRlcyBhcmUgZHJhd2luZyBzdGF0ZSwgbmV2ZXIgc3RvcmFnZS4qKiBObyBEYXRhU3RvcmUgd3JpdGUgYW5kIG5vCiAqIGBSdW5vdXRDb25maWdgIHVwZGF0ZSBtYXkgaGFwcGVuIG9uIGEgZHJhZyBmcmFtZTogcGVyc2lzdGVuY2UgYW5kIHRoZSBwZXItam9iIGRpcnR5IG1hcmsKICogc3RheSBvbiB0aGUgc2xpZGVycycgY29tbWl0LW9uLXJlbGVhc2UgcGF0aCwgZXhhY3RseSBhcyBiZWZvcmUuIEEgZmllbGQgcmV0dXJucyB0byBudWxsCiAqIHdoZW4gaXRzIGRyYWcgZW5kcywgYW5kIHRoZSBjb21taXR0ZWQgdmFsdWUgdGFrZXMgb3ZlciBhZ2Fpbi4KICoKICogW2FjdGl2ZV0gaXMgYSBgZGVyaXZlZFN0YXRlT2ZgIHNvIHRoZSBzY3JlZW5zIHRoYXQgcmVhZCBpdCAodGhlIHJhc3RlciByZXNvbHV0aW9uKSByZWNvbXBvc2UKICogd2hlbiB0aGUgZHJhZyBTVEFSVFMgYW5kIEVORFMsIG5vdCBvbiBldmVyeSBmcmFtZS4KICoKICogVGhlIGZpbGUgYWxzbyBvd25zIHRoZSBwdXJlICoqdHVuaW5nIGxheW91dCoqIG1hdGggKFt0dW5pbmdQYWdlU3RyaXBIZWlnaHREcF0sCiAqIFt0dW5pbmdTaGVldE1heEhlaWdodERwXSkgcGx1cyB0aGUgb25lIHN0cmlwIGRyYXcgaGVscGVyIChbZHJhd1BhZ2VCYW5kXSkg4oCUIHdoZXJlIHRoZSBwYWdlCiAqIHNpdHMgYW5kIGhvdyB0YWxsIHRoZSBvcHRpb25zIHBhbmVsIChbUHJldmlld09wdGlvbnNQYW5lbF0pIG1heSBncm93IHdoaWxlIGl0IGlzIG9wZW4uIExpdmUKICogcmVuZGVyaW5nIGlzIHdvcnRobGVzcyBpZiB0aGUgbWVudSBjb3ZlcnMgdGhlIHBhZ2U6IHRoZSBzdHJpcCBpcyBzaXplZCBmcm9tIHRoZSBwYWdlJ3MgSU5LCiAqIEJBTkQgc28gYmxhbmsgcGFwZXIgbmV2ZXIgdGFrZXMgcm9vbSBmcm9tIHRoZSBkcmF3aW5nLCBhbmQgdGhlIHBhbmVsIGJ1ZGdldCBjb3VudHMgdGhlCiAqIHBhbmVsJ3Mgb3duIGNocm9tZSAoW1RVTklOR19TSEVFVF9DSFJPTUVfRFBdICsgdGhlIG5hdmlnYXRpb24tYmFyIGluc2V0IGJlbG93IGl0KSwgd2hpY2ggbm8KICogY29udGVudCBjYXAgY292ZXJzLiBUaGF0IHN0cmlwIGlzIHRoZSBDT01QQUNUIC8gTUVESVVNIGFuc3dlcjsgYXQgRVhQQU5ERUQgdGhlIHBhbmVsIGRvY2tzCiAqIGJlc2lkZSB0aGUgcGFnZSBpbnN0ZWFkIChbcHJldmlld1BhZ2VMYXlvdXRdLCBbZG9ja2VkUGFnZVdpZHRoRHBdKS4KICovCmNsYXNzIFByZXZpZXdUdW5pbmcgewogICAgLyoqIEluLXByb2dyZXNzICJMaW5lIHRoaWNrbmVzcyIgbXVsdGlwbGllciwgb3IgbnVsbCB3aGVuIG5vIHRoaWNrbmVzcyBkcmFnIGlzIGxpdmUuICovCiAgICB2YXIgbGluZVRoaWNrbmVzcyBieSBtdXRhYmxlU3RhdGVPZjxGbG9hdD8+KG51bGwpCgogICAgLyoqIEluLXByb2dyZXNzICJCb2R5IFMtYnJlYWsiIHRocmVzaG9sZCBmcmFjdGlvbiwgb3IgbnVsbC4gKi8KICAgIHZhciBzQnJlYWtGcmFjIGJ5IG11dGFibGVTdGF0ZU9mPEZsb2F0Pz4obnVsbCkKCiAgICAvKiogSW4tcHJvZ3Jlc3MgIlNoYWZ0IGhlaWdodCIgbXVsdGlwbGllciDigJQgdW5kZXRlbnRlZCwgc2VlIGBTaGFmdEhlaWdodFNsaWRlcmAuICovCiAgICB2YXIgaGVpZ2h0U2NhbGUgYnkgbXV0YWJsZVN0YXRlT2Y8RmxvYXQ/PihudWxsKQoKICAgIC8qKiBJbi1wcm9ncmVzcyByYXcgIkxpbmVyIGNvbXByZXNzaW9uIiB2YWx1ZSAobm90IHRoZSBkZXJpdmVkIHdpZHRoIGZsb29yKS4gKi8KICAgIHZhciBsaW5lckNvbXByZXNzaW9uIGJ5IG11dGFibGVTdGF0ZU9mPEZsb2F0Pz4obnVsbCkKCiAgICAvKioKICAgICAqIEluLXByb2dyZXNzIHVuZGVyY3V0ICJDb21wcmVzcyBsb25nIHNlY3Rpb25zIiBmcmFjdGlvbiwgb3IgbnVsbCDigJQgdGhlIHVuZGVyY3V0IHByZXZpZXcKICAgICAqIGRyYXdzIGl0cyByZWNvcmQgd2l0aCB0aGlzIGluIHBsYWNlIG9mIHRoZSBzdG9yZWQgYFVuZGVyY3V0UmVjb3JkLmxvbmdDb21wcmVzc0ZyYWNgLgogICAgICovCiAgICB2YXIgdW5kZXJjdXRMb25nQ29tcHJlc3MgYnkgbXV0YWJsZVN0YXRlT2Y8RmxvYXQ/PihudWxsKQoKICAgIC8qKgogICAgICogSW4tcHJvZ3Jlc3MgdW5kZXJjdXQgIkRyYXduIGRlcHRoIiBmcmFjdGlvbiwgb3IgbnVsbCDigJQgdGhlIHVuZGVyY3V0IHByZXZpZXcgZHJhd3MgaXRzIHJlY29yZAogICAgICogd2l0aCB0aGlzIGluIHBsYWNlIG9mIHRoZSBzdG9yZWQgYFVuZGVyY3V0UmVjb3JkLmV4YWdnZXJhdGlvbkZyYWNgLgogICAgICovCiAgICB2YXIgdW5kZXJjdXRFeGFnZ2VyYXRpb24gYnkgbXV0YWJsZVN0YXRlT2Y8RmxvYXQ/PihudWxsKQoKICAgIHByaXZhdGUgdmFsIGFjdGl2ZVN0YXRlID0gZGVyaXZlZFN0YXRlT2YgewogICAgICAgIGxpbmVUaGlja25lc3MgIT0gbnVsbCB8fCBzQnJlYWtGcmFjICE9IG51bGwgfHwKICAgICAgICAgICAgaGVpZ2h0U2NhbGUgIT0gbnVsbCB8fCBsaW5lckNvbXByZXNzaW9uICE9IG51bGwgfHwgdW5kZXJjdXRMb25nQ29tcHJlc3MgIT0gbnVsbCB8fAogICAgICAgICAgICB1bmRlcmN1dEV4YWdnZXJhdGlvbiAhPSBudWxsCiAgICB9CgogICAgLyoqIFRydWUgd2hpbGUgYW55IHR1bmluZyBzbGlkZXIgaXMgYmVpbmcgZHJhZ2dlZC4gKi8KICAgIHZhbCBhY3RpdmU6IEJvb2xlYW4gZ2V0KCkgPSBhY3RpdmVTdGF0ZS52YWx1ZQp9CgovKiogU2NyZWVuLXNjb3BlZCBbUHJldmlld1R1bmluZ10g4oCUIG9uZSBob2xkZXIgcGVyIHByZXZpZXcgc3VyZmFjZS4gKi8KQENvbXBvc2FibGUKaW50ZXJuYWwgZnVuIHJlbWVtYmVyUHJldmlld1R1bmluZygpOiBQcmV2aWV3VHVuaW5nID0gcmVtZW1iZXIgeyBQcmV2aWV3VHVuaW5nKCkgfQoKLyoqCiAqIFtwcmVmc10gY2FycnlpbmcgdGhlIFtzQnJlYWtUaHJlc2hvbGRGcmFjXSB0aGlzIHJlbmRlciBwYXNzIHNob3VsZCBkcmF3IHdpdGgg4oCUIHRoZQogKiBjb21taXR0ZWQgcHJlZiBub3JtYWxseSwgdGhlIGluLXByb2dyZXNzIHZhbHVlIGR1cmluZyBhICJCb2R5IFMtYnJlYWsiIGRyYWcuIFRoZQogKiBjb21wb3NlcnMgcmVhZCB0aGUgdGhyZXNob2xkIG9mZiBgUGRmUHJlZnNgLCBzbyB0aGUgZHJhZyB2YWx1ZSByaWRlcyBpbiBvbiBhIGNvcHkgYW5kCiAqIHRoZSBzdG9yZWQgcHJlZiBpcyB1bnRvdWNoZWQuCiAqLwppbnRlcm5hbCBmdW4gdHVuZWRQZGZQcmVmcyhwcmVmczogUGRmUHJlZnMsIHNCcmVha1RocmVzaG9sZEZyYWM6IEZsb2F0KTogUGRmUHJlZnMgPQogICAgaWYgKHNCcmVha1RocmVzaG9sZEZyYWMgPT0gcHJlZnMuc0JyZWFrVGhyZXNob2xkRnJhYykgcHJlZnMKICAgIGVsc2UgcHJlZnMuY29weShzQnJlYWtUaHJlc2hvbGRGcmFjID0gc0JyZWFrVGhyZXNob2xkRnJhYykKCi8qKgogKiBbY29uZmlnXSB3aXRoIGxpdmUgIlNoYWZ0IGhlaWdodCIgLyAiTGluZXIgY29tcHJlc3Npb24iIGRyYWdzIGFwcGxpZWQuIFRoZSBsaW5lciBmbG9vcgogKiB0aGUgY29tcG9zZXJzIGNvbnN1bWUgaXMgZGVyaXZlZCBieSBgUnVub3V0Q29uZmlnLmxpbmVyTWluRnJhY09mVHJ1ZWAgb2ZmIHRoaXMgY29weSDigJQKICogbmV2ZXIgYSByZS1zdGF0ZWQgZm9ybXVsYSDigJQgc28gdGhlIGRyYWcgZHJhd3MgZXhhY3RseSB3aGF0IHRoZSByZWxlYXNlIHdpbGwgY29tbWl0LgogKi8KaW50ZXJuYWwgZnVuIHR1bmVkUnVub3V0Q29uZmlnKAogICAgY29uZmlnOiBSdW5vdXRDb25maWcsCiAgICBoZWlnaHRTY2FsZTogRmxvYXQ/LAogICAgbGluZXJDb21wcmVzc2lvbjogRmxvYXQ/LAopOiBSdW5vdXRDb25maWcgPQogICAgaWYgKGhlaWdodFNjYWxlID09IG51bGwgJiYgbGluZXJDb21wcmVzc2lvbiA9PSBudWxsKSB7CiAgICAgICAgY29uZmlnCiAgICB9IGVsc2UgewogICAgICAgIGNvbmZpZy5jb3B5KAogICAgICAgICAgICBoZWlnaHRTY2FsZSA9IGhlaWdodFNjYWxlID86IGNvbmZpZy5oZWlnaHRTY2FsZSwKICAgICAgICAgICAgbGluZXJDb21wcmVzc2lvbiA9IGxpbmVyQ29tcHJlc3Npb24gPzogY29uZmlnLmxpbmVyQ29tcHJlc3Npb24sCiAgICAgICAgKQogICAgfQoKLyoqCiAqIFJhc3RlciByZXNvbHV0aW9uIGZvciBvbmUgcHJldmlldyBwYXNzOiBoYWxmIHJlcyAo4omIwrwgdGhlIHBpeGVscykgd2hpbGUgYSBzbGlkZXIgZHJhZyBpcwogKiBsaXZlIHNvIHRoZSBwYWdlIGtlZXBzIHVwIHdpdGggdGhlIGZpbmdlciwgZnVsbCBbUERGX1BSRVZJRVdfUkVOREVSX1NDQUxFXSBvdGhlcndpc2Ug4oCUCiAqIHRoZSByZWxlYXNlIHBhc3MgYWx3YXlzIHJlc3RvcmVzIHRoZSBzaGFycCBwYWdlLgogKi8KaW50ZXJuYWwgZnVuIHByZXZpZXdSZW5kZXJTY2FsZSh0dW5pbmdBY3RpdmU6IEJvb2xlYW4pOiBJbnQgPQogICAgaWYgKHR1bmluZ0FjdGl2ZSkgMSBlbHNlIFBERl9QUkVWSUVXX1JFTkRFUl9TQ0FMRQoKLy8g4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSACi8vIFR1bmluZyBsYXlvdXQg4oCUIHRoZSBwYWdlIHN0cmlwIGFib3ZlIGFuIG9wZW4gb3B0aW9ucyBwYW5lbAovLyDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIAKCi8qKgogKiBTdGF0dXMgYmFyICsgcHJldmlldyBhcHAgYmFyLCBpbiBkcC4gQ292ZXJzIHRoZSBNMyBzbWFsbCB0b3AgYXBwIGJhciAoNjQgZHApIG9uIHRoZQogKiBzY2hlbWF0aWMgcHJldmlldyBhbmQgdGhlIHNoYXJlZCBvdmVybGF5J3MgaWNvbi1idXR0b24gdG9vbGJhciAo4omINTYgZHApIHBsdXMgdGhlIHN0YXR1cwogKiBiYXIsIHNvIE9ORSBhbGxvd2FuY2Ugc2VydmVzIGJvdGggc3VyZmFjZXMuCiAqLwppbnRlcm5hbCBjb25zdCB2YWwgUFJFVklFV19UT1BfQ0hST01FX0RQID0gODhmCgovKioKICogRmxvb3IgZm9yIGEgdHVuaW5nIHBhbmVsJ3MgY29udGVudCBoZWlnaHQsIGFzIGEgZnJhY3Rpb24gb2YgdGhlIHNjcmVlbi4gQSBzaG9ydC93aWRlIGRldmljZQogKiBjYW5ub3QgaG9zdCBib3RoIGEgZnVsbC13aWR0aCBwYWdlIGFuZCBhIHVzYWJsZSBwYW5lbDsgdGhlIHBhbmVsIGtlZXBzIHRoaXMgbXVjaCBhbmQgdGhlCiAqIHBhZ2Ugc3RyaXAgdGFrZXMgd2hhdCBpcyBsZWZ0IChpdCBpcyB6b29tYWJsZSwgdGhlIHNsaWRlcnMgYXJlIG5vdCkuCiAqLwppbnRlcm5hbCBjb25zdCB2YWwgVFVOSU5HX1NIRUVUX01JTl9GUkFDID0gMC40MGYKCi8qKgogKiBDZWlsaW5nIGZvciBhbnkgb3B0aW9ucyBwYW5lbCdzIGNvbnRlbnQsIGFzIGEgZnJhY3Rpb24gb2YgdGhlIHNjcmVlbiDigJQgaXQga2VlcHMgYSBiYW5kIG9mCiAqIHRoZSBwYWdlIHZpc2libGUgYWJvdmUgdGhlIHBhbmVsIG9uIGEgdmVyeSB0YWxsIHdpbmRvdyAoW3R1bmluZ1NoZWV0TWF4SGVpZ2h0RHBdJ3MgdXBwZXIKICogY2xhbXApLCBhbmQgaXMgdGhlIHdob2xlIGNhcCBmb3IgYSBwYW5lbCB3aXRoIG5vIHBhZ2Ugc3RyaXAgdG8gc3RheSBjbGVhciBvZi4gVGhlIHBhbmVsCiAqIGNsb3NlcyBieSBpdHMgY2xvc2UgYnV0dG9uIG9yIEJhY2ssIHNvIG5vIGVkZ2UgbmVlZHMga2VlcGluZyBmb3IgYSBkaXNtaXNzIGdlc3R1cmUuCiAqLwppbnRlcm5hbCBjb25zdCB2YWwgUFJFVklFV19TSEVFVF9NQVhfRlJBQyA9IDAuNzhmCgovKioKICogVGhlIHBhbmVsIGNocm9tZSB0aGF0IHNpdHMgT1VUU0lERSB0aGUgY29udGVudCBzbG90J3MgYGhlaWdodEluYCBjYXA6IHRoZQogKiBbUHJldmlld09wdGlvbnNQYW5lbF0gaGVhZGVyIHJvdyAodGl0bGUgKyBjbG9zZSBidXR0b24pLCBoZWxkIHRvIGV4YWN0bHkgdGhpcyBoZWlnaHQuIFRoZQogKiBuYXZpZ2F0aW9uLWJhciBpbnNldCBiZWxvdyB0aGUgcGFuZWwgdGFrZXMgc2NyZWVuIGhlaWdodCBvdXRzaWRlIHRoZSBjYXAgdG9vIOKAlCB0aGUgaG9zdHMgcGF5CiAqIGl0IGFzIGxheW91dCBwYWRkaW5nIOKAlCBzbyBhIGNhbGxlciBidWRnZXRpbmcgZnJvbSB0aGUgU0NSRUVOIGFkZHMgdGhlIG1lYXN1cmVkCiAqIGBXaW5kb3dJbnNldHMubmF2aWdhdGlvbkJhcnNgIGJvdHRvbSB0byB0aGlzIGNvbnN0YW50OyBvbmUgYnVkZ2V0aW5nIGZyb20gdGhlIG1lYXN1cmVkIHByZXZpZXcKICogYm94IChgYXZhaWxhYmxlSGVpZ2h0RHBgKSwgd2hpY2ggYWxyZWFkeSBzaXRzIGFib3ZlIHRoYXQgaW5zZXQsIGRvZXMgbm90LiBCb3RoIGhhdmUgdG8gY29tZQogKiBvdXQgb2YgdGhlIGNvbnRlbnQgYnVkZ2V0IOKAlCBjYXBwaW5nIHRoZSBjb250ZW50IGFsb25lCiAqIGxlYXZlcyB0aGUgcGFuZWwgdGFsbGVyIHRoYW4gdGhlIGNhcCBhbmQgb3ZlcmxhcHBpbmcgdGhlIHBhZ2Ugc3RyaXAsIHdoaWNoIGNvc3QgdGhlIGRyYXdpbmcKICogaXRzIGxvd2VzdCBjYWxsb3V0cyBhbmQgaXRzIGZvb3RlciAob24tZGV2aWNlIHJlcG9ydCkuCiAqLwppbnRlcm5hbCBjb25zdCB2YWwgVFVOSU5HX1NIRUVUX0NIUk9NRV9EUCA9IDQ4ZgoKLyoqIEhlaWdodCDDtyB3aWR0aCBvZiB0aGUgbGFuZHNjYXBlIHNoZWV0IChgUERGX1BBR0VfV0lEVEhfUFRgIMOXIGBQREZfUEFHRV9IRUlHSFRfUFRgKS4gKi8KaW50ZXJuYWwgdmFsIExBTkRTQ0FQRV9QQUdFX0FTUEVDVDogRmxvYXQgPQogICAgUERGX1BBR0VfSEVJR0hUX1BULnRvRmxvYXQoKSAvIFBERl9QQUdFX1dJRFRIX1BULnRvRmxvYXQoKQoKLyoqCiAqIEhlaWdodCDDtyB3aWR0aCBvZiBhIHJlbmRlcmVkIHBhZ2Ugb2YgW3dpZHRoUHhdIMOXIFtoZWlnaHRQeF0sIG9yIFtMQU5EU0NBUEVfUEFHRV9BU1BFQ1RdIHdoZW4KICogdGhlcmUgaXMgbm8gdXNhYmxlIHBhZ2UgeWV0LiBSZWFkIG9mZiB0aGUgcmFzdGVyLCBuZXZlciBhc3N1bWVkOiB0aGUgdW5kZXJjdXQgc2hlZXQgaXMKICogcG9ydHJhaXQgYXQgdGhyZWUgb3IgbW9yZSBwcmludGVkIHNlY3Rpb25zLCBhbmQgYSBzdHJpcCBzaXplZCBmb3IgYSBsYW5kc2NhcGUgcGFnZSB3b3VsZCBmaXQgYQogKiBwb3J0cmFpdCBvbmUgaW50byB+NjAlIG9mIHRoZSBzY3JlZW4gd2lkdGguCiAqLwppbnRlcm5hbCBmdW4gcGFnZUFzcGVjdE9mKHdpZHRoUHg6IEludCwgaGVpZ2h0UHg6IEludCk6IEZsb2F0ID0KICAgIGlmICh3aWR0aFB4ID4gMCAmJiBoZWlnaHRQeCA+IDApIGhlaWdodFB4LnRvRmxvYXQoKSAvIHdpZHRoUHgudG9GbG9hdCgpIGVsc2UgTEFORFNDQVBFX1BBR0VfQVNQRUNUCgovKioKICogSGVpZ2h0IG9mIHRoZSBleHBvcnRlZCBwYWdlIGRyYXduIGF0IGZpdC13aWR0aCwgaW4gZHAuIE1vc3Qgc2hlZXRzIGFyZSBMQU5EU0NBUEUKICogKGBQREZfUEFHRV9XSURUSF9QVGAgw5cgYFBERl9QQUdFX0hFSUdIVF9QVGAsIHRoZSBkZWZhdWx0IFtwYWdlQXNwZWN0XSksIHNvIGEgcGFnZSBmaXR0ZWQgdG8gYQogKiBwb3J0cmFpdCBzY3JlZW4ncyB3aWR0aCBuZWVkcyBvbmx5IHRoaXMgbXVjaCBoZWlnaHQg4oCUIHRoZSB3aG9sZSBkcmF3aW5nIGxpdmVzIGluIGEgc3RyaXAgbmVhcgogKiB0aGUgdG9wLiBBIHBvcnRyYWl0IHBhZ2UgKHRoZSB1bmRlcmN1dCBzaGVldCBhdCB0aHJlZSBvciBtb3JlIHNlY3Rpb25zKSBwYXNzZXMgaXRzIG93biBhc3BlY3QuCiAqLwppbnRlcm5hbCBmdW4gZml0V2lkdGhQYWdlSGVpZ2h0RHAoCiAgICBzY3JlZW5XaWR0aERwOiBGbG9hdCwKICAgIHBhZ2VBc3BlY3Q6IEZsb2F0ID0gTEFORFNDQVBFX1BBR0VfQVNQRUNULAopOiBGbG9hdCA9IHNjcmVlbldpZHRoRHAgKiBwYWdlQXNwZWN0CgovKioKICogSGVpZ2h0IG9mIHRoZSBwYWdlIHN0cmlwIHRoZSBwcmV2aWV3IGRyYXdzIGludG8gd2hpbGUgYSB0dW5pbmcgcGFuZWwgaXMgb3BlbiDigJQgdGhlIGZpcnN0CiAqIG9mIHRoZSBwYWlyLCB3aXRoIHRoZSBwYW5lbCBjYXAgZGVyaXZlZCBmcm9tIGl0LgogKgogKiBUaGUgc3RyaXAgc2hvd3MgdGhlIHBhZ2UncyBJTksgQkFORCwgbm90IHRoZSB3aG9sZSBzaGVldDogW2lua0ZyYWNdIGlzIHRoZSBzaGFyZSBvZiBwYWdlCiAqIGhlaWdodCB0aGF0IGNhcnJpZXMgZHJhd2luZyAoYElua0JhbmQuZnJhY2ApLCBzbyB0aGUgYmxhbmsgdG9wIG1hcmdpbiBuZXZlciBvY2N1cGllcyB0aGUKICogc3RyaXAgd2hpbGUgdGhlIHNsaWRlcnMgbW92ZSAoIlRoZSBzaGFmdCByZW5kZXJpbmcgaGFzIGEgTE9UIG9mIHdoaXRlIHNwYWNlIG9uIHRvcCBhbmQKICogd2UncmUgbG9zaW5nIHNvbWUgb2YgdGhlIGl0ZW1zIHVuZGVyIHRoZSBzaGFmdCIg4oCUIG9uLWRldmljZSByZXBvcnQpLiBJbmsgaXMgbmV2ZXIgY3JvcHBlZDsKICogb25seSBwYXBlciBpcy4gQSBwYWdlIHdob3NlIGJhbmQgaGFzIG5vdCBiZWVuIG1lYXN1cmVkIHBhc3NlcyAxZiBhbmQgZ2V0cyB0aGUgZnVsbCBzaGVldC4KICoKICogW3NoZWV0Q2hyb21lRHBdIGlzIHRoZSBwYW5lbCBmdXJuaXR1cmUgYmVsb3cgdGhlIHN0cmlwIHRoYXQgbm8gY29udGVudCBjYXAgY292ZXJzIOKAlAogKiBbVFVOSU5HX1NIRUVUX0NIUk9NRV9EUF0gcGx1cyB0aGUgbWVhc3VyZWQgbmF2aWdhdGlvbi1iYXIgaW5zZXQuIE9uIGEgc2NyZWVuIHRvbyBzaG9ydCB0bwogKiBob3N0IGJvdGgsIHRoZSBQQU5FTCBrZWVwcyBpdHMgW1RVTklOR19TSEVFVF9NSU5fRlJBQ10gZmxvb3IgYW5kIHRoZSBzdHJpcCB5aWVsZHMgdGhlCiAqIHJlbWFpbmRlciAodGhlIHBhZ2UgZml0cyB0byB0aGF0IGhlaWdodCBpbnN0ZWFkLCBhbmQgc3RheXMgcGluY2gtem9vbWFibGUgdW5kZXIgdGhlIG9wZW4KICogcGFuZWwpLgogKgogKiBbcGFnZUFzcGVjdF0gaXMgdGhlIHJlbmRlcmVkIHBhZ2UncyBoZWlnaHQgw7cgd2lkdGggKFtwYWdlQXNwZWN0T2ZdKTsgW2lua0ZyYWNdIGlzIGEgc2hhcmUgb2YKICogVEhBVCBwYWdlJ3MgaGVpZ2h0LCBzbyB0aGUgdHdvIHRvZ2V0aGVyIHNpemUgdGhlIGJhbmQgYSBwb3J0cmFpdCBwYWdlIGFjdHVhbGx5IGlua3MuCiAqCiAqIFthdmFpbGFibGVIZWlnaHREcF0gaXMgdGhlIE1FQVNVUkVEIGhlaWdodCBvZiB0aGUgcHJldmlldyBib3ggdGhlIHN0cmlwIGFuZCB0aGUgcGFuZWwgc2hhcmUKICogKHRoZSBhcmVhIHVuZGVyIHRoZSBhcHAgYmFyLCBhYm92ZSB0aGUgbmF2aWdhdGlvbiBiYXIpLiBXaGVuIHRoZSBob3N0IHBhc3NlcyBpdCwgdGhlIHN0cmlwIGlzCiAqIGJ1ZGdldGVkIGZyb20gaXQg4oCUIFtzaGVldENocm9tZURwXSBpcyB0aGVuIHRoZSBwYW5lbCBjaHJvbWUgSU5TSURFIHRoYXQgYm94LCB0aGUgaGVhZGVyIHJvdyDigJQKICogaW5zdGVhZCBvZiBmcm9tIHRoZSBzY3JlZW4gbGVzcyBbUFJFVklFV19UT1BfQ0hST01FX0RQXTogdGhlIHJlYWwgc3RhdHVzIGJhciBwbHVzIGFwcCBiYXIgaXMKICogZGV2aWNlLWRlcGVuZGVudCAoYSBkaXNwbGF5IGN1dG91dCdzIHN0YXR1cyBiYXIgYWxvbmUgY2FuIHBhc3MgNTAgZHApLCBhbmQgd2hlcmUgdGhlIHNjcmVlbgogKiBoZWlnaHQgY291bnRzIHRoZSBzeXN0ZW0gYmFycyBhbiBhbGxvd2FuY2Ugc2hvcnQgb2YgdGhlIHJlYWwgY2hyb21lIGxldCB0aGUgcGFuZWwgcnVuIHVwIG92ZXIKICogdGhlIHN0cmlwJ3MgbGFzdCByb3dzIChvbi1kZXZpY2UgcmVwb3J0OiB0aGUgdW5kZXJjdXQgc2hlZXQncyAiTm90ZXMiIGxpbmUgaGlkZGVuIHVuZGVyIHRoZQogKiBwYW5lbCkuIFRoZSBzY3JlZW4gaGVpZ2h0IHN0aWxsIHNpemVzIHRoZSBwYW5lbCdzIFtUVU5JTkdfU0hFRVRfTUlOX0ZSQUNdIGZsb29yLgogKi8KaW50ZXJuYWwgZnVuIHR1bmluZ1BhZ2VTdHJpcEhlaWdodERwKAogICAgc2NyZWVuV2lkdGhEcDogRmxvYXQsCiAgICBzY3JlZW5IZWlnaHREcDogRmxvYXQsCiAgICBzaGVldENocm9tZURwOiBGbG9hdCwKICAgIGlua0ZyYWM6IEZsb2F0ID0gMWYsCiAgICBwYWdlQXNwZWN0OiBGbG9hdCA9IExBTkRTQ0FQRV9QQUdFX0FTUEVDVCwKICAgIGF2YWlsYWJsZUhlaWdodERwOiBGbG9hdD8gPSBudWxsLAopOiBGbG9hdCA9IG1pbk9mKAogICAgZml0V2lkdGhQYWdlSGVpZ2h0RHAoc2NyZWVuV2lkdGhEcCwgcGFnZUFzcGVjdCkgKiBpbmtGcmFjLmNvZXJjZUluKDAuMDVmLCAxZiksCiAgICB0dW5pbmdSb29tRHAoc2NyZWVuSGVpZ2h0RHAsIGF2YWlsYWJsZUhlaWdodERwKSAtIHNoZWV0Q2hyb21lRHAgLQogICAgICAgIHNjcmVlbkhlaWdodERwICogVFVOSU5HX1NIRUVUX01JTl9GUkFDLAopLmNvZXJjZUF0TGVhc3QoMGYpCgovKiogVGhlIGhlaWdodCB0aGUgc3RyaXAgYW5kIHRoZSBwYW5lbCBzcGxpdDogdGhlIG1lYXN1cmVkIHByZXZpZXcgYm94LCBlbHNlIHRoZSBzY3JlZW4gbGVzcyB0aGUgdG9wIGNocm9tZSBhbGxvd2FuY2UuICovCnByaXZhdGUgZnVuIHR1bmluZ1Jvb21EcChzY3JlZW5IZWlnaHREcDogRmxvYXQsIGF2YWlsYWJsZUhlaWdodERwOiBGbG9hdD8pOiBGbG9hdCA9CiAgICBhdmFpbGFibGVIZWlnaHREcCA/OiAoc2NyZWVuSGVpZ2h0RHAgLSBQUkVWSUVXX1RPUF9DSFJPTUVfRFApCgovKioKICogSGVpZ2h0IGNhcCBmb3IgdGhlIENPTlRFTlQgU0xPVCBvZiBhbiBvcHRpb25zIHBhbmVsIHRoYXQgdHVuZXMgdGhlIHBhZ2UgYWJvdmUgaXQ6CiAqIHdoYXRldmVyIGlzIGxlZnQgdW5kZXIgdGhlIHBhZ2Ugc3RyaXAgb25jZSB0aGUgdG9wIGNocm9tZSBhbmQgdGhlIHBhbmVsJ3Mgb3duCiAqIFtzaGVldENocm9tZURwXSBhcmUgcGFpZCBmb3IsIHNvIHRoZSBkcmF3aW5nIGJlaW5nIGp1ZGdlZCBzdGF5cyB2aXNpYmxlIHdoaWxlIHRoZSBzbGlkZXJzCiAqIG1vdmUgKCJJdCBtYXkgcmVuZGVyIGxpdmUgYnV0IHRoZSBtZW51IHdpdGggdGhlIHNsaWRlcnMgaXMgaW4gdGhlIHdheSIg4oCUIG9uLWRldmljZQogKiByZXBvcnQpLiBDbGFtcGVkIGJldHdlZW4gW1RVTklOR19TSEVFVF9NSU5fRlJBQ10gYW5kIFtQUkVWSUVXX1NIRUVUX01BWF9GUkFDXSBvZiB0aGUKICogc2NyZWVuOiB0aGUgZmxvb3Iga2VlcHMgdGhlIHBhbmVsIHVzYWJsZSBvbiBzaG9ydC93aWRlIGRldmljZXMsIHRoZSBjZWlsaW5nIGtlZXBzIGEgYmFuZCBvZgogKiBwYWdlIGluIHZpZXcgb24gdmVyeSB0YWxsIG9uZXMuCiAqCiAqIFRha2VzIFtzdHJpcEhlaWdodERwXSByYXRoZXIgdGhhbiByZWNvbXB1dGluZyBpdCwgc28gY2FwIGFuZCBzdHJpcCBjYW4gbmV2ZXIgZGlzYWdyZWUuCiAqIFthdmFpbGFibGVIZWlnaHREcF0gaXMgW3R1bmluZ1BhZ2VTdHJpcEhlaWdodERwXSdzOiB3aXRoIHRoZSBtZWFzdXJlZCBwcmV2aWV3IGJveCB0aGUgcGFuZWwKICogc3RvcHMgZXhhY3RseSBhdCB0aGUgc3RyaXAncyBib3R0b20gZWRnZSB3aGF0ZXZlciB0aGUgZGV2aWNlJ3MgdG9wIGNocm9tZS4gV2l0aG91dCBpdCB0aGUgY2FwCiAqIHJlc3RzIG9uIHRoZSBbUFJFVklFV19UT1BfQ0hST01FX0RQXSBhbGxvd2FuY2UsIHdoaWNoIGEgdGFsbGVyIHN0YXR1cyBiYXIgb3ZlcnJ1bnMuCiAqLwppbnRlcm5hbCBmdW4gdHVuaW5nU2hlZXRNYXhIZWlnaHREcCgKICAgIHNjcmVlbkhlaWdodERwOiBGbG9hdCwKICAgIHN0cmlwSGVpZ2h0RHA6IEZsb2F0LAogICAgc2hlZXRDaHJvbWVEcDogRmxvYXQsCiAgICBhdmFpbGFibGVIZWlnaHREcDogRmxvYXQ/ID0gbnVsbCwKKTogRmxvYXQgPSAodHVuaW5nUm9vbURwKHNjcmVlbkhlaWdodERwLCBhdmFpbGFibGVIZWlnaHREcCkgLSBzdHJpcEhlaWdodERwIC0gc2hlZXRDaHJvbWVEcCkKICAgIC5jb2VyY2VBdExlYXN0KHNjcmVlbkhlaWdodERwICogVFVOSU5HX1NIRUVUX01JTl9GUkFDKQogICAgLmNvZXJjZUF0TW9zdChzY3JlZW5IZWlnaHREcCAqIFBSRVZJRVdfU0hFRVRfTUFYX0ZSQUMpCgovLyDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIAKLy8gRG9ja2VkIGxheW91dCDigJQgdGhlIHBhbmVsIGJlc2lkZSB0aGUgcGFnZSAoRVhQQU5ERUQpCi8vIOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgAoKLyoqCiAqIFdoZXJlIGFuIG9wZW4gcHJldmlldyBwdXRzIGl0cyBwYWdlIHJlbGF0aXZlIHRvIHRoZSBvcHRpb25zIHBhbmVsLiBPTkUgcmVzb2x2ZXIKICogKFtwcmV2aWV3UGFnZUxheW91dF0pIGRlY2lkZXMgaXQgZm9yIGJvdGggcHJldmlldyBob3N0cywgYW5kIGJvdGggcmVzZXQgdGhlaXIgem9vbSB3aGVuIHRoZQogKiB2YWx1ZSBjaGFuZ2VzLCBiZWNhdXNlIGVhY2ggbGF5b3V0IGZpdHMgdGhlIHBhZ2UgaW50byBhIGRpZmZlcmVudCBib3guCiAqLwppbnRlcm5hbCBlbnVtIGNsYXNzIFByZXZpZXdQYWdlTGF5b3V0IHsKICAgIC8qKgogICAgICogVGhlIHdob2xlIHBhZ2UgZml0dGVkIGludG8gdGhlIHByZXZpZXcgYm94OiB0aGUgcGFuZWwgaXMgY2xvc2VkLCBvciBpdCByZXN0eWxlcyBub3RoaW5nIG9uCiAgICAgKiB0aGUgcGFnZSBhbmQgZmxvYXRzIG92ZXIgaXQgdW5kZXIgdGhlIFtQUkVWSUVXX1NIRUVUX01BWF9GUkFDXSBjYXAuCiAgICAgKi8KICAgIEZVTEwsCgogICAgLyoqCiAgICAgKiBDT01QQUNUIC8gTUVESVVNIHdpdGggYSBwYWdlLXR1bmluZyBwYW5lbCBvcGVuOiB0aGUgcGFnZSdzIGluayBiYW5kIGluIGEgZml0LXdpZHRoIHN0cmlwCiAgICAgKiB1bmRlciB0aGUgYXBwIGJhciwgdGhlIHBhbmVsIGNhcHBlZCBiZWxvdyBpdCAoW3R1bmluZ1BhZ2VTdHJpcEhlaWdodERwXSwKICAgICAqIFt0dW5pbmdTaGVldE1heEhlaWdodERwXSkuCiAgICAgKi8KICAgIFNUUklQLAoKICAgIC8qKgogICAgICogRVhQQU5ERUQgd2l0aCB0aGUgcGFuZWwgb3BlbjogdGhlIHBhbmVsIGlzIGEgcmlnaHQtaGFuZCBjb2x1bW4gKFtkb2NrZWRQYW5lbFdpZHRoRHBdKSBhbmQKICAgICAqIHRoZSBwYWdlIGlzIHRoZSBvcmRpbmFyeSBmdWxsIHBhZ2UsIGZpdHRlZCBhdCBmdWxsIGhlaWdodCBpbnRvIHRoZSB3aWR0aCBsZWZ0IGJlc2lkZSBpdAogICAgICogKFtkb2NrZWRQYWdlV2lkdGhEcF0pLgogICAgICovCiAgICBET0NLRUQsCn0KCi8qKgogKiBXaWR0aCBvZiB0aGUgZG9ja2VkIG9wdGlvbnMgY29sdW1uLCBpbiBkcCDigJQgYSBwaG9uZS13aWR0aCBjb2x1bW4sIHRoZSB3aWR0aCB0aGUgb3B0aW9ucwogKiBzaGVldHMgYXJlIGRlc2lnbmVkIGF0LgogKi8KaW50ZXJuYWwgY29uc3QgdmFsIFBSRVZJRVdfUEFORUxfRE9DS19XSURUSF9EUCA9IDM4MGYKCi8qKgogKiBXaGV0aGVyIGFuIG9wZW4gb3B0aW9ucyBwYW5lbCBkb2NrcyBCRVNJREUgdGhlIHBhZ2UgcmF0aGVyIHRoYW4gdW5kZXIgYSBwYWdlIHN0cmlwLiBFWFBBTkRFRAogKiBvbmx5LCB0aGUgYXBwJ3Mgb25lIHR3by1wYW5lIGNsYXNzOiBvbiBhIGxhbmRzY2FwZSB0YWJsZXQgdGhlIHN0cmlwLWFuZC1jYXAgbGF5b3V0IGxlZnQgdGhlCiAqIHN0cmlwIGEgdGhpcmQgb2YgdGhlIHNjcmVlbiB0YWxsLCBzbyBhIHBvcnRyYWl0IHVuZGVyY3V0IHBhZ2UgZHJldyBhdCBhIHF1YXJ0ZXIgb2YgdGhlIHN0cmlwJ3MKICogd2lkdGggd2l0aCB2YWx1ZXMgYSBmZXcgcGl4ZWxzIGhpZ2ggKG9uLWRldmljZSByZXBvcnQpLiBBdCBDT01QQUNUIGFuZCBNRURJVU0gdGhlcmUgaXMgbm8gcm9vbQogKiBmb3IgYSBwYWdlIGJlc2lkZSBhIHBob25lLXdpZHRoIGNvbHVtbiwgYW5kIHRoZSBzdHJpcCBzdGF5cy4KICovCmludGVybmFsIGZ1biBwcmV2aWV3UGFuZWxEb2Nrc0Jlc2lkZSh3aWR0aENsYXNzOiBXaW5kb3dXaWR0aENsYXNzKTogQm9vbGVhbiA9IHdpZHRoQ2xhc3MudHdvUGFuZQoKLyoqCiAqIFRoZSBwYWdlIGxheW91dCBmb3IgYW4gb3Blbi1vci1jbG9zZWQgcGFuZWwuIFtzaGVldFR1bmVzUGFnZV0gY2hvb3NlcyB0aGUgc3RyaXAgb3ZlciB0aGUKICogY2VudGVyZWQgZnVsbCBwYWdlIG9ubHkgd2hlcmUgdGhlIHBhbmVsIHdvdWxkIG90aGVyd2lzZSBzaXQgT1ZFUiB0aGUgcGFnZTsgYSBkb2NrZWQgcGFuZWwgc2l0cwogKiBiZXNpZGUgaXQsIHNvIGV2ZXJ5IGRvY2tlZCBwYW5lbCBnZXRzIHRoZSBzYW1lIGxheW91dC4KICovCmludGVybmFsIGZ1biBwcmV2aWV3UGFnZUxheW91dCgKICAgIG9wdGlvbnNPcGVuOiBCb29sZWFuLAogICAgc2hlZXRUdW5lc1BhZ2U6IEJvb2xlYW4sCiAgICBkb2Nrc0Jlc2lkZTogQm9vbGVhbiwKKTogUHJldmlld1BhZ2VMYXlvdXQgPSB3aGVuIHsKICAgICFvcHRpb25zT3BlbiAtPiBQcmV2aWV3UGFnZUxheW91dC5GVUxMCiAgICBkb2Nrc0Jlc2lkZSAtPiBQcmV2aWV3UGFnZUxheW91dC5ET0NLRUQKICAgIHNoZWV0VHVuZXNQYWdlIC0+IFByZXZpZXdQYWdlTGF5b3V0LlNUUklQCiAgICBlbHNlIC0+IFByZXZpZXdQYWdlTGF5b3V0LkZVTEwKfQoKLyoqCiAqIFdpZHRoIG9mIHRoZSBkb2NrZWQgcGFuZWwgaW5zaWRlIGEgcHJldmlldyBib3ggW2JveFdpZHRoRHBdIHdpZGU6IFtQUkVWSUVXX1BBTkVMX0RPQ0tfV0lEVEhfRFBdLAogKiBidXQgbmV2ZXIgbW9yZSB0aGFuIGhhbGYgdGhlIGJveCwgc28gdGhlIHBhZ2Uga2VlcHMgYXQgbGVhc3QgaGFsZiBvbiBhIG5hcnJvdyBFWFBBTkRFRCB3aW5kb3cKICogKGEgd2luZG93IGp1c3QgcGFzdCB0aGUgYnJlYWtwb2ludCwgYmVzaWRlIHRoZSBwZXJtYW5lbnQgc2lkZWJhcikuCiAqLwppbnRlcm5hbCBmdW4gZG9ja2VkUGFuZWxXaWR0aERwKGJveFdpZHRoRHA6IEZsb2F0KTogRmxvYXQgPQogICAgbWluT2YoUFJFVklFV19QQU5FTF9ET0NLX1dJRFRIX0RQLCBib3hXaWR0aERwIC8gMmYpLmNvZXJjZUF0TGVhc3QoMGYpCgovKiogV2lkdGggdGhlIHBhZ2UgYm94IGtlZXBzIGJlc2lkZSB0aGUgZG9ja2VkIHBhbmVsIChbZG9ja2VkUGFuZWxXaWR0aERwXSkgaW4gYSBib3ggW2JveFdpZHRoRHBdIHdpZGUuICovCmludGVybmFsIGZ1biBkb2NrZWRQYWdlV2lkdGhEcChib3hXaWR0aERwOiBGbG9hdCk6IEZsb2F0ID0KICAgIChib3hXaWR0aERwIC0gZG9ja2VkUGFuZWxXaWR0aERwKGJveFdpZHRoRHApKS5jb2VyY2VBdExlYXN0KDBmKQoKLyoqCiAqIERyYXdzIFtiaXRtYXBdIGludG8gdGhlIHR1bmluZyBzdHJpcDogY3JvcHBlZCB0byBbYmFuZF0gKGl0cyBpbmspLCBmaXR0ZWQgdG8gdGhlIHN0cmlwJ3MKICogd2lkdGggYW5kIFtzdHJpcEhlaWdodFB4XSwgaG9yaXpvbnRhbGx5IGNlbnRlcmVkIGFuZCBUT1AtYWxpZ25lZC4gQSBudWxsIGJhbmQgZHJhd3MgdGhlCiAqIHdob2xlIHBhZ2Ug4oCUIHRoZSBwb3N0dXJlIGJlZm9yZSBhIGJhbmQgaGFzIGJlZW4gbWVhc3VyZWQuCiAqCiAqIE9ORSBpbXBsZW1lbnRhdGlvbiBmb3IgYm90aCBzdHJpcCBkcmF3IHNpdGVzICh0aGUgc2NoZW1hdGljIHByZXZpZXcncyBDYW52YXMgYW5kIHRoZQogKiBzaGFyZWQgYFBkZlByZXZpZXdPdmVybGF5YCksIHNvIHRoZSB0d28gY2FuIG5ldmVyIGRyaWZ0IGFwYXJ0LgogKi8KaW50ZXJuYWwgZnVuIERyYXdTY29wZS5kcmF3UGFnZUJhbmQoYml0bWFwOiBJbWFnZUJpdG1hcCwgYmFuZDogSW5rQmFuZD8sIHN0cmlwSGVpZ2h0UHg6IEZsb2F0KSB7CiAgICB2YWwgaW1nVyA9IGJpdG1hcC53aWR0aAogICAgdmFsIGltZ0ggPSBiaXRtYXAuaGVpZ2h0CiAgICBpZiAoaW1nVyA8PSAwIHx8IGltZ0ggPD0gMCB8fCBzdHJpcEhlaWdodFB4IDw9IDBmIHx8IHNpemUud2lkdGggPD0gMGYpIHJldHVybgoKICAgIHZhbCBzcmNUb3AgPSBmbG9vcihpbWdIICogKGJhbmQ/LnRvcEZyYWMgPzogMGYpKS50b0ludCgpLmNvZXJjZUluKDAsIGltZ0ggLSAxKQogICAgdmFsIHNyY0JvdHRvbSA9IGNlaWwoaW1nSCAqIChiYW5kPy5ib3R0b21GcmFjID86IDFmKSkudG9JbnQoKS5jb2VyY2VJbihzcmNUb3AgKyAxLCBpbWdIKQogICAgdmFsIHNyY0ggPSBzcmNCb3R0b20gLSBzcmNUb3AKCiAgICB2YWwgZml0ID0gbWluT2Yoc2l6ZS53aWR0aCAvIGltZ1csIHN0cmlwSGVpZ2h0UHggLyBzcmNIKQogICAgaWYgKGZpdCA8PSAwZikgcmV0dXJuCiAgICBkcmF3SW1hZ2UoCiAgICAgICAgaW1hZ2UgPSBiaXRtYXAsCiAgICAgICAgc3JjT2Zmc2V0ID0gSW50T2Zmc2V0KDAsIHNyY1RvcCksCiAgICAgICAgc3JjU2l6ZSA9IEludFNpemUoaW1nVywgc3JjSCksCiAgICAgICAgZHN0T2Zmc2V0ID0gSW50T2Zmc2V0KCgoc2l6ZS53aWR0aCAtIGltZ1cgKiBmaXQpIC8gMmYpLnJvdW5kVG9JbnQoKSwgMCksCiAgICAgICAgZHN0U2l6ZSA9IEludFNpemUoKGltZ1cgKiBmaXQpLnJvdW5kVG9JbnQoKSwgKHNyY0ggKiBmaXQpLnJvdW5kVG9JbnQoKSksCiAgICApCn0K
+package com.android.shaftschematic.ui.screen
+
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.derivedStateOf
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.graphics.ImageBitmap
+import androidx.compose.ui.graphics.drawscope.DrawScope
+import androidx.compose.ui.unit.IntOffset
+import androidx.compose.ui.unit.IntSize
+import com.android.shaftschematic.settings.PdfPrefs
+import com.android.shaftschematic.settings.RunoutConfig
+import com.android.shaftschematic.ui.adaptive.WindowWidthClass
+import com.android.shaftschematic.ui.adaptive.twoPane
+import com.android.shaftschematic.util.InkBand
+import com.android.shaftschematic.util.PDF_PAGE_HEIGHT_PT
+import com.android.shaftschematic.util.PDF_PAGE_WIDTH_PT
+import com.android.shaftschematic.util.PDF_PREVIEW_RENDER_SCALE
+import kotlin.math.ceil
+import kotlin.math.floor
+import kotlin.math.roundToInt
+
+/**
+ * PreviewTuning — the live, visual-only overrides behind an open PDF preview while a
+ * tuning slider is being dragged.
+ *
+ * The tuning sliders (Line thickness, Body S-break, Shaft height, Liner compression, and the
+ * undercut sheet's Compress long sections) report their in-progress value through their `onDrag` channel; the hosting preview
+ * screen parks it here and renders the page from it, so the drawing reshapes under the
+ * finger instead of only on release ("see the differences without choosing, closing menu,
+ * opening menu, choosing" — on-device request).
+ *
+ * **These overrides are drawing state, never storage.** No DataStore write and no
+ * `RunoutConfig` update may happen on a drag frame: persistence and the per-job dirty mark
+ * stay on the sliders' commit-on-release path, exactly as before. A field returns to null
+ * when its drag ends, and the committed value takes over again.
+ *
+ * [active] is a `derivedStateOf` so the screens that read it (the raster resolution) recompose
+ * when the drag STARTS and ENDS, not on every frame.
+ *
+ * The file also owns the pure **tuning layout** math ([tuningPageStripHeightDp],
+ * [tuningSheetMaxHeightDp]) plus the one strip draw helper ([drawPageBand]) — where the page
+ * sits and how tall the options panel ([PreviewOptionsPanel]) may grow while it is open. Live
+ * rendering is worthless if the menu covers the page: the strip is sized from the page's INK
+ * BAND so blank paper never takes room from the drawing, and the panel budget counts the
+ * panel's own chrome ([TUNING_SHEET_CHROME_DP] + the navigation-bar inset below it), which no
+ * content cap covers. That strip is the COMPACT / MEDIUM answer; at EXPANDED the panel docks
+ * beside the page instead ([previewPageLayout], [dockedPageWidthDp]).
+ */
+class PreviewTuning {
+    /** In-progress "Line thickness" multiplier, or null when no thickness drag is live. */
+    var lineThickness by mutableStateOf<Float?>(null)
+
+    /** In-progress "Body S-break" threshold fraction, or null. */
+    var sBreakFrac by mutableStateOf<Float?>(null)
+
+    /** In-progress "Shaft height" multiplier — undetented, see `ShaftHeightSlider`. */
+    var heightScale by mutableStateOf<Float?>(null)
+
+    /** In-progress raw "Liner compression" value (not the derived width floor). */
+    var linerCompression by mutableStateOf<Float?>(null)
+
+    /**
+     * In-progress undercut "Compress long sections" fraction, or null — the undercut preview
+     * draws its record with this in place of the stored `UndercutRecord.longCompressFrac`.
+     */
+    var undercutLongCompress by mutableStateOf<Float?>(null)
+
+    /**
+     * In-progress undercut "Drawn depth" fraction, or null — the undercut preview draws its record
+     * with this in place of the stored `UndercutRecord.exaggerationFrac`.
+     */
+    var undercutExaggeration by mutableStateOf<Float?>(null)
+
+    private val activeState = derivedStateOf {
+        lineThickness != null || sBreakFrac != null ||
+            heightScale != null || linerCompression != null || undercutLongCompress != null ||
+            undercutExaggeration != null
+    }
+
+    /** True while any tuning slider is being dragged. */
+    val active: Boolean get() = activeState.value
+}
+
+/** Screen-scoped [PreviewTuning] — one holder per preview surface. */
+@Composable
+internal fun rememberPreviewTuning(): PreviewTuning = remember { PreviewTuning() }
+
+/**
+ * [prefs] carrying the [sBreakThresholdFrac] this render pass should draw with — the
+ * committed pref normally, the in-progress value during a "Body S-break" drag. The
+ * composers read the threshold off `PdfPrefs`, so the drag value rides in on a copy and
+ * the stored pref is untouched.
+ */
+internal fun tunedPdfPrefs(prefs: PdfPrefs, sBreakThresholdFrac: Float): PdfPrefs =
+    if (sBreakThresholdFrac == prefs.sBreakThresholdFrac) prefs
+    else prefs.copy(sBreakThresholdFrac = sBreakThresholdFrac)
+
+/**
+ * [config] with live "Shaft height" / "Liner compression" drags applied. The liner floor
+ * the composers consume is derived by `RunoutConfig.linerMinFracOfTrue` off this copy —
+ * never a re-stated formula — so the drag draws exactly what the release will commit.
+ */
+internal fun tunedRunoutConfig(
+    config: RunoutConfig,
+    heightScale: Float?,
+    linerCompression: Float?,
+): RunoutConfig =
+    if (heightScale == null && linerCompression == null) {
+        config
+    } else {
+        config.copy(
+            heightScale = heightScale ?: config.heightScale,
+            linerCompression = linerCompression ?: config.linerCompression,
+        )
+    }
+
+/**
+ * Raster resolution for one preview pass: half res (≈¼ the pixels) while a slider drag is
+ * live so the page keeps up with the finger, full [PDF_PREVIEW_RENDER_SCALE] otherwise —
+ * the release pass always restores the sharp page.
+ */
+internal fun previewRenderScale(tuningActive: Boolean): Int =
+    if (tuningActive) 1 else PDF_PREVIEW_RENDER_SCALE
+
+// ─────────────────────────────────────────────────────────────────────────────
+// Tuning layout — the page strip above an open options panel
+// ─────────────────────────────────────────────────────────────────────────────
+
+/**
+ * Status bar + preview app bar, in dp. Covers the M3 small top app bar (64 dp) on the
+ * schematic preview and the shared overlay's icon-button toolbar (≈56 dp) plus the status
+ * bar, so ONE allowance serves both surfaces.
+ */
+internal const val PREVIEW_TOP_CHROME_DP = 88f
+
+/**
+ * Floor for a tuning panel's content height, as a fraction of the screen. A short/wide device
+ * cannot host both a full-width page and a usable panel; the panel keeps this much and the
+ * page strip takes what is left (it is zoomable, the sliders are not).
+ */
+internal const val TUNING_SHEET_MIN_FRAC = 0.40f
+
+/**
+ * Ceiling for any options panel's content, as a fraction of the screen — it keeps a band of
+ * the page visible above the panel on a very tall window ([tuningSheetMaxHeightDp]'s upper
+ * clamp), and is the whole cap for a panel with no page strip to stay clear of. The panel
+ * closes by its close button or Back, so no edge needs keeping for a dismiss gesture.
+ */
+internal const val PREVIEW_SHEET_MAX_FRAC = 0.78f
+
+/**
+ * The panel chrome that sits OUTSIDE the content slot's `heightIn` cap: the
+ * [PreviewOptionsPanel] header row (title + close button), held to exactly this height. The
+ * navigation-bar inset below the panel takes screen height outside the cap too — the hosts pay
+ * it as layout padding — so a caller budgeting from the SCREEN adds the measured
+ * `WindowInsets.navigationBars` bottom to this constant; one budgeting from the measured preview
+ * box (`availableHeightDp`), which already sits above that inset, does not. Both have to come
+ * out of the content budget — capping the content alone
+ * leaves the panel taller than the cap and overlapping the page strip, which cost the drawing
+ * its lowest callouts and its footer (on-device report).
+ */
+internal const val TUNING_SHEET_CHROME_DP = 48f
+
+/** Height ÷ width of the landscape sheet (`PDF_PAGE_WIDTH_PT` × `PDF_PAGE_HEIGHT_PT`). */
+internal val LANDSCAPE_PAGE_ASPECT: Float =
+    PDF_PAGE_HEIGHT_PT.toFloat() / PDF_PAGE_WIDTH_PT.toFloat()
+
+/**
+ * Height ÷ width of a rendered page of [widthPx] × [heightPx], or [LANDSCAPE_PAGE_ASPECT] when
+ * there is no usable page yet. Read off the raster, never assumed: the undercut sheet is
+ * portrait at three or more printed sections, and a strip sized for a landscape page would fit a
+ * portrait one into ~60% of the screen width.
+ */
+internal fun pageAspectOf(widthPx: Int, heightPx: Int): Float =
+    if (widthPx > 0 && heightPx > 0) heightPx.toFloat() / widthPx.toFloat() else LANDSCAPE_PAGE_ASPECT
+
+/**
+ * Height of the exported page drawn at fit-width, in dp. Most sheets are LANDSCAPE
+ * (`PDF_PAGE_WIDTH_PT` × `PDF_PAGE_HEIGHT_PT`, the default [pageAspect]), so a page fitted to a
+ * portrait screen's width needs only this much height — the whole drawing lives in a strip near
+ * the top. A portrait page (the undercut sheet at three or more sections) passes its own aspect.
+ */
+internal fun fitWidthPageHeightDp(
+    screenWidthDp: Float,
+    pageAspect: Float = LANDSCAPE_PAGE_ASPECT,
+): Float = screenWidthDp * pageAspect
+
+/**
+ * Height of the page strip the preview draws into while a tuning panel is open — the first
+ * of the pair, with the panel cap derived from it.
+ *
+ * The strip shows the page's INK BAND, not the whole sheet: [inkFrac] is the share of page
+ * height that carries drawing (`InkBand.frac`), so the blank top margin never occupies the
+ * strip while the sliders move ("The shaft rendering has a LOT of white space on top and
+ * we're losing some of the items under the shaft" — on-device report). Ink is never cropped;
+ * only paper is. A page whose band has not been measured passes 1f and gets the full sheet.
+ *
+ * [sheetChromeDp] is the panel furniture below the strip that no content cap covers —
+ * [TUNING_SHEET_CHROME_DP] plus the measured navigation-bar inset. On a screen too short to
+ * host both, the PANEL keeps its [TUNING_SHEET_MIN_FRAC] floor and the strip yields the
+ * remainder (the page fits to that height instead, and stays pinch-zoomable under the open
+ * panel).
+ *
+ * [pageAspect] is the rendered page's height ÷ width ([pageAspectOf]); [inkFrac] is a share of
+ * THAT page's height, so the two together size the band a portrait page actually inks.
+ *
+ * [availableHeightDp] is the MEASURED height of the preview box the strip and the panel share
+ * (the area under the app bar, above the navigation bar). When the host passes it, the strip is
+ * budgeted from it — [sheetChromeDp] is then the panel chrome INSIDE that box, the header row —
+ * instead of from the screen less [PREVIEW_TOP_CHROME_DP]: the real status bar plus app bar is
+ * device-dependent (a display cutout's status bar alone can pass 50 dp), and where the screen
+ * height counts the system bars an allowance short of the real chrome let the panel run up over
+ * the strip's last rows (on-device report: the undercut sheet's "Notes" line hidden under the
+ * panel). The screen height still sizes the panel's [TUNING_SHEET_MIN_FRAC] floor.
+ */
+internal fun tuningPageStripHeightDp(
+    screenWidthDp: Float,
+    screenHeightDp: Float,
+    sheetChromeDp: Float,
+    inkFrac: Float = 1f,
+    pageAspect: Float = LANDSCAPE_PAGE_ASPECT,
+    availableHeightDp: Float? = null,
+): Float = minOf(
+    fitWidthPageHeightDp(screenWidthDp, pageAspect) * inkFrac.coerceIn(0.05f, 1f),
+    tuningRoomDp(screenHeightDp, availableHeightDp) - sheetChromeDp -
+        screenHeightDp * TUNING_SHEET_MIN_FRAC,
+).coerceAtLeast(0f)
+
+/** The height the strip and the panel split: the measured preview box, else the screen less the top chrome allowance. */
+private fun tuningRoomDp(screenHeightDp: Float, availableHeightDp: Float?): Float =
+    availableHeightDp ?: (screenHeightDp - PREVIEW_TOP_CHROME_DP)
+
+/**
+ * Height cap for the CONTENT SLOT of an options panel that tunes the page above it:
+ * whatever is left under the page strip once the top chrome and the panel's own
+ * [sheetChromeDp] are paid for, so the drawing being judged stays visible while the sliders
+ * move ("It may render live but the menu with the sliders is in the way" — on-device
+ * report). Clamped between [TUNING_SHEET_MIN_FRAC] and [PREVIEW_SHEET_MAX_FRAC] of the
+ * screen: the floor keeps the panel usable on short/wide devices, the ceiling keeps a band of
+ * page in view on very tall ones.
+ *
+ * Takes [stripHeightDp] rather than recomputing it, so cap and strip can never disagree.
+ * [availableHeightDp] is [tuningPageStripHeightDp]'s: with the measured preview box the panel
+ * stops exactly at the strip's bottom edge whatever the device's top chrome. Without it the cap
+ * rests on the [PREVIEW_TOP_CHROME_DP] allowance, which a taller status bar overruns.
+ */
+internal fun tuningSheetMaxHeightDp(
+    screenHeightDp: Float,
+    stripHeightDp: Float,
+    sheetChromeDp: Float,
+    availableHeightDp: Float? = null,
+): Float = (tuningRoomDp(screenHeightDp, availableHeightDp) - stripHeightDp - sheetChromeDp)
+    .coerceAtLeast(screenHeightDp * TUNING_SHEET_MIN_FRAC)
+    .coerceAtMost(screenHeightDp * PREVIEW_SHEET_MAX_FRAC)
+
+// ─────────────────────────────────────────────────────────────────────────────
+// Docked layout — the panel beside the page (EXPANDED)
+// ─────────────────────────────────────────────────────────────────────────────
+
+/**
+ * Where an open preview puts its page relative to the options panel. ONE resolver
+ * ([previewPageLayout]) decides it for both preview hosts, and both reset their zoom when the
+ * value changes, because each layout fits the page into a different box.
+ */
+internal enum class PreviewPageLayout {
+    /**
+     * The whole page fitted into the preview box: the panel is closed, or it restyles nothing on
+     * the page and floats over it under the [PREVIEW_SHEET_MAX_FRAC] cap.
+     */
+    FULL,
+
+    /**
+     * COMPACT / MEDIUM with a page-tuning panel open: the page's ink band in a fit-width strip
+     * under the app bar, the panel capped below it ([tuningPageStripHeightDp],
+     * [tuningSheetMaxHeightDp]).
+     */
+    STRIP,
+
+    /**
+     * EXPANDED with the panel open: the panel is a right-hand column ([dockedPanelWidthDp]) and
+     * the page is the ordinary full page, fitted at full height into the width left beside it
+     * ([dockedPageWidthDp]).
+     */
+    DOCKED,
+}
+
+/**
+ * Width of the docked options column, in dp — a phone-width column, the width the options
+ * sheets are designed at.
+ */
+internal const val PREVIEW_PANEL_DOCK_WIDTH_DP = 380f
+
+/**
+ * Whether an open options panel docks BESIDE the page rather than under a page strip. EXPANDED
+ * only, the app's one two-pane class: on a landscape tablet the strip-and-cap layout left the
+ * strip a third of the screen tall, so a portrait undercut page drew at a quarter of the strip's
+ * width with values a few pixels high (on-device report). At COMPACT and MEDIUM there is no room
+ * for a page beside a phone-width column, and the strip stays.
+ */
+internal fun previewPanelDocksBeside(widthClass: WindowWidthClass): Boolean = widthClass.twoPane
+
+/**
+ * The page layout for an open-or-closed panel. [sheetTunesPage] chooses the strip over the
+ * centered full page only where the panel would otherwise sit OVER the page; a docked panel sits
+ * beside it, so every docked panel gets the same layout.
+ */
+internal fun previewPageLayout(
+    optionsOpen: Boolean,
+    sheetTunesPage: Boolean,
+    docksBeside: Boolean,
+): PreviewPageLayout = when {
+    !optionsOpen -> PreviewPageLayout.FULL
+    docksBeside -> PreviewPageLayout.DOCKED
+    sheetTunesPage -> PreviewPageLayout.STRIP
+    else -> PreviewPageLayout.FULL
+}
+
+/**
+ * Width of the docked panel inside a preview box [boxWidthDp] wide: [PREVIEW_PANEL_DOCK_WIDTH_DP],
+ * but never more than half the box, so the page keeps at least half on a narrow EXPANDED window
+ * (a window just past the breakpoint, beside the permanent sidebar).
+ */
+internal fun dockedPanelWidthDp(boxWidthDp: Float): Float =
+    minOf(PREVIEW_PANEL_DOCK_WIDTH_DP, boxWidthDp / 2f).coerceAtLeast(0f)
+
+/** Width the page box keeps beside the docked panel ([dockedPanelWidthDp]) in a box [boxWidthDp] wide. */
+internal fun dockedPageWidthDp(boxWidthDp: Float): Float =
+    (boxWidthDp - dockedPanelWidthDp(boxWidthDp)).coerceAtLeast(0f)
+
+/**
+ * Draws [bitmap] into the tuning strip: cropped to [band] (its ink), fitted to the strip's
+ * width and [stripHeightPx], horizontally centered and TOP-aligned. A null band draws the
+ * whole page — the posture before a band has been measured.
+ *
+ * ONE implementation for both strip draw sites (the schematic preview's Canvas and the
+ * shared `PdfPreviewOverlay`), so the two can never drift apart.
+ */
+internal fun DrawScope.drawPageBand(bitmap: ImageBitmap, band: InkBand?, stripHeightPx: Float) {
+    val imgW = bitmap.width
+    val imgH = bitmap.height
+    if (imgW <= 0 || imgH <= 0 || stripHeightPx <= 0f || size.width <= 0f) return
+
+    val srcTop = floor(imgH * (band?.topFrac ?: 0f)).toInt().coerceIn(0, imgH - 1)
+    val srcBottom = ceil(imgH * (band?.bottomFrac ?: 1f)).toInt().coerceIn(srcTop + 1, imgH)
+    val srcH = srcBottom - srcTop
+
+    val fit = minOf(size.width / imgW, stripHeightPx / srcH)
+    if (fit <= 0f) return
+    drawImage(
+        image = bitmap,
+        srcOffset = IntOffset(0, srcTop),
+        srcSize = IntSize(imgW, srcH),
+        dstOffset = IntOffset(((size.width - imgW * fit) / 2f).roundToInt(), 0),
+        dstSize = IntSize((imgW * fit).roundToInt(), (srcH * fit).roundToInt()),
+    )
+}

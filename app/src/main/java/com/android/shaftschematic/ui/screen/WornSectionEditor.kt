@@ -1,1 +1,257 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5zY3JlZW4KCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uY2xpY2thYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkFycmFuZ2VtZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkNvbHVtbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Sb3cKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuZmlsbE1heFdpZHRoCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LnBhZGRpbmcKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5yZW1lbWJlclNjcm9sbFN0YXRlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24udGV4dC5LZXlib2FyZE9wdGlvbnMKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi52ZXJ0aWNhbFNjcm9sbAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuRmlsdGVyQ2hpcAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuTWF0ZXJpYWxUaGVtZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuT3V0bGluZWRUZXh0RmllbGQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlRleHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlRleHRCdXR0b24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuZ2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5tdXRhYmxlU3RhdGVMaXN0T2YKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5tdXRhYmxlU3RhdGVPZgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnJlbWVtYmVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuc2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS50b011dGFibGVTdGF0ZUxpc3QKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuQWxpZ25tZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuZHAKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLmdlb20uY2Fub25pY2FsVG9VbmRlcmN1dFN0YXJ0TW0KaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLmdlb20udW5kZXJjdXRTdGFydFRvQ2Fub25pY2FsTW0KaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLlVuZGVyY3V0UmVmZXJlbmNlCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbC5Xb3JuU2VjdGlvbgppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudXRpbC50b01tT3JOdWxsCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsLnZhbHVlRm9yU2F2ZQppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudXRpbC5Vbml0U3lzdGVtCgovKioKICogV29ybi1zZWN0aW9uIGVkaXRvciAobGlzdCByb3cgKyBhZGQvZWRpdCBkaWFsb2cpIOKAlCBhdXRob3JlZCBvbiB0aGUgQ29uc29saWRhdGVkIE91dHB1dAogKiB0YWIsIHdoZXJlIHRoZSBzZWN0aW9ucyBwcmludCAoaW5zaWRlIHRoZSBjb25zb2xpZGF0ZWQgc2hlZXQncyBwcm9maWxlKS4KICovCgovKioKICogT25lIHdvcm4gc2VjdGlvbiBpbiB0aGUgbGlzdDogZGlzcGxheWVkIERpc3RhbmNlIGlzIHJlLXByb2plY3RlZCBmcm9tIGNhbm9uaWNhbCBhZ2FpbnN0CiAqIHRoZSBzZWN0aW9uJ3MgYXV0aG9yZWQgUy5FLlQuIHJlZmVyZW5jZSDigJQgZGlzcGxheSBvbmx5LCBjYW5vbmljYWwgbmV2ZXIgbW92ZXMgKHRoZQogKiBXZWFyU3BvdFJlZmVyZW5jZSBwYXR0ZXJuKS4gVGFwIHRvIGVkaXQuCiAqLwpAQ29tcG9zYWJsZQppbnRlcm5hbCBmdW4gV29yblNlY3Rpb25Sb3coCiAgICBpbmRleDogSW50LAogICAgc2VjdGlvbjogV29yblNlY3Rpb24sCiAgICB1bml0OiBVbml0U3lzdGVtLAogICAgYWZ0U2V0WE1tOiBGbG9hdCwKICAgIGZ3ZFNldFhNbTogRmxvYXQsCiAgICBvbkNsaWNrOiAoKSAtPiBVbml0LAopIHsKICAgIHZhbCByZWZlcmVuY2UgPSB3b3JuU2VjdGlvblNldFJlZmVyZW5jZShzZWN0aW9uLmF1dGhvcmVkUmVmZXJlbmNlKQogICAgdmFsIGRpc3RNbSA9IGNhbm9uaWNhbFRvVW5kZXJjdXRTdGFydE1tKAogICAgICAgIHJlZmVyZW5jZSwgc2VjdGlvbi5zdGFydEZyb21BZnRNbSwgc2VjdGlvbi5sZW5ndGhNbSwgYWZ0U2V0WE1tLCBmd2RTZXRYTW0sCiAgICApCiAgICB2YWwgcmVmTGFiZWwgPSBpZiAocmVmZXJlbmNlID09IFVuZGVyY3V0UmVmZXJlbmNlLkZXRF9TRVQpICJGV0QgUy5FLlQuIiBlbHNlICJBRlQgUy5FLlQuIgogICAgdmFsIHZhbHVlcyA9IHNlY3Rpb24uZGlhTW0uZmlsdGVyIHsgaXQgPiAwZiB9CiAgICBSb3coCiAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllcgogICAgICAgICAgICAuZmlsbE1heFdpZHRoKCkKICAgICAgICAgICAgLmNsaWNrYWJsZShvbkNsaWNrID0gb25DbGljaykKICAgICAgICAgICAgLnBhZGRpbmcodmVydGljYWwgPSA2LmRwKSwKICAgICAgICB2ZXJ0aWNhbEFsaWdubWVudCA9IEFsaWdubWVudC5DZW50ZXJWZXJ0aWNhbGx5LAogICAgKSB7CiAgICAgICAgQ29sdW1uKE1vZGlmaWVyLndlaWdodCgxZikpIHsKICAgICAgICAgICAgVGV4dCgiV29ybiBzZWN0aW9uICRpbmRleCIsIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmJvZHlMYXJnZSkKICAgICAgICAgICAgVGV4dCgKICAgICAgICAgICAgICAgICIke2Rpc3AoZGlzdE1tLCB1bml0KX0ke2FiYnIodW5pdCl9IGZyb20gJHJlZkxhYmVsIMK3ICIgKwogICAgICAgICAgICAgICAgICAgICJMICR7ZGlzcChzZWN0aW9uLmxlbmd0aE1tLCB1bml0KX0ke2FiYnIodW5pdCl9IMK3ICIgKwogICAgICAgICAgICAgICAgICAgIGlmICh2YWx1ZXMuaXNFbXB0eSgpKSAibm8gcmVhZGluZ3MgeWV0IiBlbHNlICIke3ZhbHVlcy5zaXplfSDDmCIsCiAgICAgICAgICAgICAgICBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5ib2R5U21hbGwsCiAgICAgICAgICAgICAgICBjb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUub25TdXJmYWNlVmFyaWFudCwKICAgICAgICAgICAgKQogICAgICAgIH0KICAgIH0KfQoKLyoqIFdvcm4gc2VjdGlvbnMgYXV0aG9yIGFnYWluc3QgdGhlIFMuRS5ULnMgb25seSDigJQgbWFwIGFueSBub24tU0VUIHZhbHVlIHRvIEFGVF9TRVQuICovCmludGVybmFsIGZ1biB3b3JuU2VjdGlvblNldFJlZmVyZW5jZShyZWZlcmVuY2U6IFVuZGVyY3V0UmVmZXJlbmNlKTogVW5kZXJjdXRSZWZlcmVuY2UgPQogICAgaWYgKHJlZmVyZW5jZSA9PSBVbmRlcmN1dFJlZmVyZW5jZS5GV0RfU0VUKSBVbmRlcmN1dFJlZmVyZW5jZS5GV0RfU0VUCiAgICBlbHNlIFVuZGVyY3V0UmVmZXJlbmNlLkFGVF9TRVQKCi8qKgogKiBBZGQvZWRpdCBkaWFsb2cgZm9yIGEgd29ybiBzZWN0aW9uOiBTLkUuVC4gcmVmZXJlbmNlIGNoaXBzLCBEaXN0YW5jZSArIExlbmd0aCwgYW5kIHRoZQogKiBtZWFzdXJlZCDDmCBsaXN0LiBBbGwgZmllbGRzIGFyZSB1bml0LWF3YXJlIHRleHQgaW5wdXRzIHBhcnNlZCBvbiBTYXZlIOKAlCB0eXBlZCB2YWx1ZXMgYXJlCiAqIHN0b3JlZCB2ZXJiYXRpbSAoZ29sZGVuIHJ1bGUpOyBjYW5vbmljYWwgc3RhcnQgaXMgZGVyaXZlZCBmcm9tIHRoZSBhdXRob3JlZCBEaXN0YW5jZQogKiBvbmNlLCBhdCBjb21taXQuIFN3aXRjaGluZyB0aGUgcmVmZXJlbmNlIGNoaXBzIHJlLXByb2plY3RzIHRoZSBESVNQTEFZRUQgZGlzdGFuY2Ugc28KICogdGhlIHNlY3Rpb24gbmV2ZXIgbW92ZXMgb24gYSByZWZlcmVuY2Ugc3dpdGNoLiBBIGZpZWxkIGxlZnQgYXMgaXQgb3BlbmVkIHNhdmVzIHRoZSBzdG9yZWQKICogdmFsdWUgaXQgc2hvd3MsIG5ldmVyIGEgcmUtcGFyc2Ugb2YgaXRzIHJvdW5kZWQgZGlzcGxheS4KICovCkBDb21wb3NhYmxlCmludGVybmFsIGZ1biBXb3JuU2VjdGlvbkRpYWxvZygKICAgIGV4aXN0aW5nOiBXb3JuU2VjdGlvbj8sCiAgICB1bml0OiBVbml0U3lzdGVtLAogICAgYWZ0U2V0WE1tOiBGbG9hdCwKICAgIGZ3ZFNldFhNbTogRmxvYXQsCiAgICBvblNhdmU6IChzdGFydEZyb21BZnRNbTogRmxvYXQsIGxlbmd0aE1tOiBGbG9hdCwgZGlhTW06IExpc3Q8RmxvYXQ+LCByZWZlcmVuY2U6IFVuZGVyY3V0UmVmZXJlbmNlKSAtPiBVbml0LAogICAgb25EZWxldGU6ICgoKSAtPiBVbml0KT8sCiAgICBvbkRpc21pc3M6ICgpIC0+IFVuaXQsCikgewogICAgdmFyIHJlZmVyZW5jZSBieSByZW1lbWJlcihleGlzdGluZz8uaWQpIHsKICAgICAgICBtdXRhYmxlU3RhdGVPZih3b3JuU2VjdGlvblNldFJlZmVyZW5jZShleGlzdGluZz8uYXV0aG9yZWRSZWZlcmVuY2UgPzogVW5kZXJjdXRSZWZlcmVuY2UuQUZUX1NFVCkpCiAgICB9CiAgICAvLyBFdmVyeSBmaWVsZCBvcGVucyBvbiBhIHJvdW5kZWQgZGlzcGxheSBvZiBhIHN0b3JlZCB2YWx1ZSwgYW5kIFNhdmUgY29tbWl0cyB0aGUgU1RPUkVEIHZhbHVlCiAgICAvLyBmb3IgYW55IGZpZWxkIHRoZSB1c2VyIGhhcyBub3QgZWRpdGVkIChbdmFsdWVGb3JTYXZlXSkg4oCUIHJlLXBhcnNpbmcgYDkuOTg0NGAgd291bGQgcmV3cml0ZQogICAgLy8gYSB0eXBlZCBgOSA2My82NGAgKGdvbGRlbiBydWxlKS4gVGhlIHVuZWRpdGVkIGRpc3RhbmNlJ3MgZXhhY3QgdmFsdWUgbW92ZXMgd2l0aCBhIHJlZmVyZW5jZQogICAgLy8gc3dpdGNoOiB0aGUgY2hpcHMgcmUtcHJvamVjdCB0aGUgc2hvd24gZGlzdGFuY2UsIGFuZCB0aGUgZXhhY3QgcmUtcHJvamVjdGlvbiBpcyB3aGF0IGFuCiAgICAvLyB1bmVkaXRlZCBmaWVsZCB0aGVuIHN0YW5kcyBmb3IuCiAgICB2YXIgZGlzdFN0b3JlZE1tIGJ5IHJlbWVtYmVyKGV4aXN0aW5nPy5pZCkgewogICAgICAgIG11dGFibGVTdGF0ZU9mKAogICAgICAgICAgICBleGlzdGluZz8ubGV0IHsKICAgICAgICAgICAgICAgIGNhbm9uaWNhbFRvVW5kZXJjdXRTdGFydE1tKAogICAgICAgICAgICAgICAgICAgIHdvcm5TZWN0aW9uU2V0UmVmZXJlbmNlKGl0LmF1dGhvcmVkUmVmZXJlbmNlKSwKICAgICAgICAgICAgICAgICAgICBpdC5zdGFydEZyb21BZnRNbSwgaXQubGVuZ3RoTW0sIGFmdFNldFhNbSwgZndkU2V0WE1tLAogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CiAgICAgICAgKQogICAgfQogICAgdmFyIGRpc3RhbmNlVGV4dCBieSByZW1lbWJlcihleGlzdGluZz8uaWQpIHsgbXV0YWJsZVN0YXRlT2YoZGlzdFN0b3JlZE1tPy5sZXQgeyBkaXNwKGl0LCB1bml0KSB9ID86ICIiKSB9CiAgICB2YXIgZGlzdEVkaXRlZCBieSByZW1lbWJlcihleGlzdGluZz8uaWQpIHsgbXV0YWJsZVN0YXRlT2YoZmFsc2UpIH0KICAgIHZhciBsZW5ndGhUZXh0IGJ5IHJlbWVtYmVyKGV4aXN0aW5nPy5pZCkgeyBtdXRhYmxlU3RhdGVPZihleGlzdGluZz8ubGV0IHsgZGlzcChpdC5sZW5ndGhNbSwgdW5pdCkgfSA/OiAiIikgfQogICAgdmFyIGxlbkVkaXRlZCBieSByZW1lbWJlcihleGlzdGluZz8uaWQpIHsgbXV0YWJsZVN0YXRlT2YoZmFsc2UpIH0KICAgIHZhbCBzdG9yZWREaWFzID0gZXhpc3Rpbmc/LmRpYU1tID86IGVtcHR5TGlzdCgpCiAgICB2YWwgdmFsdWVUZXh0cyA9IHJlbWVtYmVyKGV4aXN0aW5nPy5pZCkgewogICAgICAgIHN0b3JlZERpYXMubWFwIHsgZGlzcChpdCwgdW5pdCkgfQogICAgICAgICAgICAuaWZFbXB0eSB7IGxpc3RPZigiIiwgIiIsICIiKSB9CiAgICAgICAgICAgIC50b011dGFibGVTdGF0ZUxpc3QoKQogICAgfQogICAgLy8gSW5kaWNlcyBvZiB0aGUgw5ggZmllbGRzIHRoZSB1c2VyIGhhcyB0eXBlZCBpbjsgdGhlIHJlc3Qgc3RhbmQgZm9yIHRoZWlyIHN0b3JlZCB2YWx1ZXMuCiAgICB2YWwgZWRpdGVkRGlhcyA9IHJlbWVtYmVyKGV4aXN0aW5nPy5pZCkgeyBtdXRhYmxlU3RhdGVMaXN0T2Y8SW50PigpIH0KCiAgICB2YWwgZGlzdE1tID0gdmFsdWVGb3JTYXZlKGRpc3RhbmNlVGV4dCwgZGlzdEVkaXRlZCwgZGlzdFN0b3JlZE1tKSB7IHRvTW1Pck51bGwoaXQsIHVuaXQpIH0KICAgIHZhbCBsZW5NbSA9IHZhbHVlRm9yU2F2ZShsZW5ndGhUZXh0LCBsZW5FZGl0ZWQsIGV4aXN0aW5nPy5sZW5ndGhNbSkgeyB0b01tT3JOdWxsKGl0LCB1bml0KSB9CiAgICB2YWwgY2FuU2F2ZSA9IGRpc3RNbSAhPSBudWxsICYmIGxlbk1tICE9IG51bGwgJiYgbGVuTW0gPiAwZgoKICAgIC8vIEJhY2sgb3IgYSB0YXAgb3V0c2lkZSBhc2tzIGJlZm9yZSB0aHJvd2luZyBhd2F5IGEgdHlwZWQgdmFsdWUgb3IgYSBtb3ZlZCBkYXR1bSBjaGlwOyB0aGlzCiAgICAvLyBkaWFsb2cncyBjb250cm9scyBhcmUgaXRzIG93biwgc28gZWFjaCBtYXJrcyB0aGUgZ3VhcmQgaW4gaXRzIG93biBjYWxsYmFjay4KICAgIHZhbCBlZGl0cyA9IHJlbWVtYmVyRGlhbG9nRWRpdHMoZXhpc3Rpbmc/LmlkKQoKICAgIERpc2NhcmRHdWFyZGVkRGlhbG9nKAogICAgICAgIGRpc2NhcmRUaXRsZSA9IGlmIChleGlzdGluZyA9PSBudWxsKSAiRGlzY2FyZCB0aGlzIHdvcm4gc2VjdGlvbj8iCiAgICAgICAgICAgICAgICAgICAgICAgZWxzZSAiRGlzY2FyZCBjaGFuZ2VzIHRvIHRoaXMgd29ybiBzZWN0aW9uPyIsCiAgICAgICAgb25EaXNtaXNzID0gb25EaXNtaXNzLAogICAgICAgIGVkaXRzID0gZWRpdHMsCiAgICAgICAgdGl0bGUgPSB7IFRleHQoaWYgKGV4aXN0aW5nID09IG51bGwpICJBZGQgd29ybiBzZWN0aW9uIiBlbHNlICJFZGl0IHdvcm4gc2VjdGlvbiIpIH0sCiAgICAgICAgdGV4dCA9IHsKICAgICAgICAgICAgQ29sdW1uKAogICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci52ZXJ0aWNhbFNjcm9sbChyZW1lbWJlclNjcm9sbFN0YXRlKCkpLAogICAgICAgICAgICAgICAgdmVydGljYWxBcnJhbmdlbWVudCA9IEFycmFuZ2VtZW50LnNwYWNlZEJ5KDEwLmRwKSwKICAgICAgICAgICAgKSB7CiAgICAgICAgICAgICAgICBUZXh0KCJNZWFzdXJlIGZyb20iLCBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5sYWJlbExhcmdlKQogICAgICAgICAgICAgICAgUm93KGhvcml6b250YWxBcnJhbmdlbWVudCA9IEFycmFuZ2VtZW50LnNwYWNlZEJ5KDguZHApKSB7CiAgICAgICAgICAgICAgICAgICAgbGlzdE9mKAogICAgICAgICAgICAgICAgICAgICAgICBVbmRlcmN1dFJlZmVyZW5jZS5BRlRfU0VUIHRvICJBRlQgUy5FLlQuIiwKICAgICAgICAgICAgICAgICAgICAgICAgVW5kZXJjdXRSZWZlcmVuY2UuRldEX1NFVCB0byAiRldEIFMuRS5ULiIsCiAgICAgICAgICAgICAgICAgICAgKS5mb3JFYWNoIHsgKHJlZiwgbGFiZWwpIC0+CiAgICAgICAgICAgICAgICAgICAgICAgIEZpbHRlckNoaXAoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBzZWxlY3RlZCA9IHJlZmVyZW5jZSA9PSByZWYsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBvbkNsaWNrID0gewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlmIChyZWZlcmVuY2UgIT0gcmVmKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGVkaXRzLm1hcmsoKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAvLyBSZS1wcm9qZWN0IHRoZSBkaXNwbGF5ZWQgZGlzdGFuY2UgdW5kZXIgdGhlIG5ldyBkYXR1bQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAvLyBzbyB0aGUgc2VjdGlvbiBzdGF5cyBwdXQg4oCUIHRoZSBjYW5vbmljYWwgcG9zaXRpb24gaXMKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLy8gd2hhdCBib3RoIHByb2plY3Rpb25zIHNoYXJlLgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YWwgZCA9IGRpc3RNbQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YWwgbCA9IGxlbk1tID86IDBmCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlmIChkICE9IG51bGwpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBjYW5vbmljYWwgPSB1bmRlcmN1dFN0YXJ0VG9DYW5vbmljYWxNbSgKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICByZWZlcmVuY2UsIGQsIGwsIGFmdFNldFhNbSwgZndkU2V0WE1tLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdmFsIHByb2plY3RlZCA9CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgY2Fub25pY2FsVG9VbmRlcmN1dFN0YXJ0TW0ocmVmLCBjYW5vbmljYWwsIGwsIGFmdFNldFhNbSwgZndkU2V0WE1tKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLy8gQW4gdW5lZGl0ZWQgZGlzdGFuY2Ugc3RheXMgdW5lZGl0ZWQgdW5kZXIgdGhlIG5ldwogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLy8gZGF0dW06IGl0IG5vdyBzdGFuZHMgZm9yIHRoZSBleGFjdCByZS1wcm9qZWN0aW9uLgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgaWYgKCFkaXN0RWRpdGVkKSBkaXN0U3RvcmVkTW0gPSBwcm9qZWN0ZWQKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGRpc3RhbmNlVGV4dCA9IGRpc3AocHJvamVjdGVkLCB1bml0KQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHJlZmVyZW5jZSA9IHJlZgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBsYWJlbCA9IHsgVGV4dChsYWJlbCkgfSwKICAgICAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIE91dGxpbmVkVGV4dEZpZWxkKAogICAgICAgICAgICAgICAgICAgIHZhbHVlID0gZGlzdGFuY2VUZXh0LAogICAgICAgICAgICAgICAgICAgIG9uVmFsdWVDaGFuZ2UgPSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGlmIChpdCAhPSBkaXN0YW5jZVRleHQpIHsgZGlzdEVkaXRlZCA9IHRydWU7IGVkaXRzLm1hcmsoKSB9CiAgICAgICAgICAgICAgICAgICAgICAgIGRpc3RhbmNlVGV4dCA9IGl0CiAgICAgICAgICAgICAgICAgICAgfSwKICAgICAgICAgICAgICAgICAgICBsYWJlbCA9IHsgVGV4dCgiRGlzdGFuY2UgKCR7YWJicih1bml0KX0pIikgfSwKICAgICAgICAgICAgICAgICAgICBzaW5nbGVMaW5lID0gdHJ1ZSwKICAgICAgICAgICAgICAgICAgICBrZXlib2FyZE9wdGlvbnMgPSBLZXlib2FyZE9wdGlvbnMoa2V5Ym9hcmRUeXBlID0gYW5kcm9pZHguY29tcG9zZS51aS50ZXh0LmlucHV0LktleWJvYXJkVHlwZS5EZWNpbWFsKSwKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIE91dGxpbmVkVGV4dEZpZWxkKAogICAgICAgICAgICAgICAgICAgIHZhbHVlID0gbGVuZ3RoVGV4dCwKICAgICAgICAgICAgICAgICAgICBvblZhbHVlQ2hhbmdlID0gewogICAgICAgICAgICAgICAgICAgICAgICBpZiAoaXQgIT0gbGVuZ3RoVGV4dCkgeyBsZW5FZGl0ZWQgPSB0cnVlOyBlZGl0cy5tYXJrKCkgfQogICAgICAgICAgICAgICAgICAgICAgICBsZW5ndGhUZXh0ID0gaXQKICAgICAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgICAgIGxhYmVsID0geyBUZXh0KCJMZW5ndGggKCR7YWJicih1bml0KX0pIikgfSwKICAgICAgICAgICAgICAgICAgICBzaW5nbGVMaW5lID0gdHJ1ZSwKICAgICAgICAgICAgICAgICAgICBrZXlib2FyZE9wdGlvbnMgPSBLZXlib2FyZE9wdGlvbnMoa2V5Ym9hcmRUeXBlID0gYW5kcm9pZHguY29tcG9zZS51aS50ZXh0LmlucHV0LktleWJvYXJkVHlwZS5EZWNpbWFsKSwKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIFRleHQoIk1lYXN1cmVkIGRpYW1ldGVycyIsIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmxhYmVsTGFyZ2UpCiAgICAgICAgICAgICAgICB2YWx1ZVRleHRzLmZvckVhY2hJbmRleGVkIHsgaSwgdiAtPgogICAgICAgICAgICAgICAgICAgIE91dGxpbmVkVGV4dEZpZWxkKAogICAgICAgICAgICAgICAgICAgICAgICB2YWx1ZSA9IHYsCiAgICAgICAgICAgICAgICAgICAgICAgIG9uVmFsdWVDaGFuZ2UgPSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpZiAoaXQgIT0gdmFsdWVUZXh0c1tpXSkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGVkaXRzLm1hcmsoKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlmIChpICFpbiBlZGl0ZWREaWFzKSBlZGl0ZWREaWFzLmFkZChpKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICAgICAgdmFsdWVUZXh0c1tpXSA9IGl0CiAgICAgICAgICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICAgICAgICAgIGxhYmVsID0geyBUZXh0KCLDmCAke2kgKyAxfSAoJHthYmJyKHVuaXQpfSkiKSB9LAogICAgICAgICAgICAgICAgICAgICAgICBzaW5nbGVMaW5lID0gdHJ1ZSwKICAgICAgICAgICAgICAgICAgICAgICAga2V5Ym9hcmRPcHRpb25zID0gS2V5Ym9hcmRPcHRpb25zKGtleWJvYXJkVHlwZSA9IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5pbnB1dC5LZXlib2FyZFR5cGUuRGVjaW1hbCksCiAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgVGV4dEJ1dHRvbigKICAgICAgICAgICAgICAgICAgICBvbkNsaWNrID0geyB2YWx1ZVRleHRzLmFkZCgiIikgfSwKICAgICAgICAgICAgICAgICAgICBlbmFibGVkID0gdmFsdWVUZXh0cy5zaXplIDwgNiwKICAgICAgICAgICAgICAgICkgeyBUZXh0KCJBZGQgYW5vdGhlciDDmCIpIH0KICAgICAgICAgICAgfQogICAgICAgIH0sCiAgICAgICAgY29uZmlybUJ1dHRvbiA9IHsKICAgICAgICAgICAgVGV4dEJ1dHRvbigKICAgICAgICAgICAgICAgIGVuYWJsZWQgPSBjYW5TYXZlLAogICAgICAgICAgICAgICAgb25DbGljayA9IHsKICAgICAgICAgICAgICAgICAgICB2YWwgZCA9IGRpc3RNbSA/OiByZXR1cm5AVGV4dEJ1dHRvbgogICAgICAgICAgICAgICAgICAgIHZhbCBsID0gbGVuTW0gPzogcmV0dXJuQFRleHRCdXR0b24KICAgICAgICAgICAgICAgICAgICAvLyBEaXN0YW5jZSBhbmQgTGVuZ3RoIGJvdGggdW50b3VjaGVkOiB0aGUgc2VjdGlvbiBoYXMgbm90IG1vdmVkLCBzbyBpdHMKICAgICAgICAgICAgICAgICAgICAvLyBzdG9yZWQgY2Fub25pY2FsIHN0YXJ0IHN0YW5kcyDigJQgcmUtZGVyaXZpbmcgaXQgdGhyb3VnaCB0aGUgZGF0dW0gbWF0aAogICAgICAgICAgICAgICAgICAgIC8vIHdvdWxkIG9ubHkgYWRkIGZsb2F0IG5vaXNlLgogICAgICAgICAgICAgICAgICAgIHZhbCBwb3NpdGlvblVudG91Y2hlZCA9IGV4aXN0aW5nICE9IG51bGwgJiYgIWRpc3RFZGl0ZWQgJiYgIWxlbkVkaXRlZAogICAgICAgICAgICAgICAgICAgIHZhbCBjYW5vbmljYWwgPSBpZiAocG9zaXRpb25VbnRvdWNoZWQpIGV4aXN0aW5nISEuc3RhcnRGcm9tQWZ0TW0KICAgICAgICAgICAgICAgICAgICBlbHNlIHVuZGVyY3V0U3RhcnRUb0Nhbm9uaWNhbE1tKHJlZmVyZW5jZSwgZCwgbCwgYWZ0U2V0WE1tLCBmd2RTZXRYTW0pCiAgICAgICAgICAgICAgICAgICAgdmFsIHZhbHVlcyA9IHZhbHVlVGV4dHMubWFwSW5kZXhlZE5vdE51bGwgeyBpLCB0ZXh0IC0+CiAgICAgICAgICAgICAgICAgICAgICAgIHZhbHVlRm9yU2F2ZSh0ZXh0LCBpIGluIGVkaXRlZERpYXMsIHN0b3JlZERpYXMuZ2V0T3JOdWxsKGkpKSB7IHRvTW1Pck51bGwoaXQsIHVuaXQpIH0KICAgICAgICAgICAgICAgICAgICB9LmZpbHRlciB7IGl0ID4gMGYgfQogICAgICAgICAgICAgICAgICAgIG9uU2F2ZShjYW5vbmljYWwsIGwsIHZhbHVlcywgcmVmZXJlbmNlKQogICAgICAgICAgICAgICAgfSwKICAgICAgICAgICAgKSB7IFRleHQoIlNhdmUiKSB9CiAgICAgICAgfSwKICAgICAgICBkaXNtaXNzQnV0dG9uID0gewogICAgICAgICAgICBSb3coaG9yaXpvbnRhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnkoNC5kcCkpIHsKICAgICAgICAgICAgICAgIGlmIChvbkRlbGV0ZSAhPSBudWxsKSB7CiAgICAgICAgICAgICAgICAgICAgVGV4dEJ1dHRvbihvbkNsaWNrID0gb25EZWxldGUpIHsgVGV4dCgiRGVsZXRlIikgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgVGV4dEJ1dHRvbihvbkNsaWNrID0gb25EaXNtaXNzKSB7IFRleHQoIkNhbmNlbCIpIH0KICAgICAgICAgICAgfQogICAgICAgIH0sCiAgICApCn0K
+package com.android.shaftschematic.ui.screen
+
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.FilterChip
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateListOf
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.runtime.toMutableStateList
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.unit.dp
+import com.android.shaftschematic.geom.canonicalToUndercutStartMm
+import com.android.shaftschematic.geom.undercutStartToCanonicalMm
+import com.android.shaftschematic.model.UndercutReference
+import com.android.shaftschematic.model.WornSection
+import com.android.shaftschematic.util.toMmOrNull
+import com.android.shaftschematic.util.valueForSave
+import com.android.shaftschematic.util.UnitSystem
+
+/**
+ * Worn-section editor (list row + add/edit dialog) — authored on the Consolidated Output
+ * tab, where the sections print (inside the consolidated sheet's profile).
+ */
+
+/**
+ * One worn section in the list: displayed Distance is re-projected from canonical against
+ * the section's authored S.E.T. reference — display only, canonical never moves (the
+ * WearSpotReference pattern). Tap to edit.
+ */
+@Composable
+internal fun WornSectionRow(
+    index: Int,
+    section: WornSection,
+    unit: UnitSystem,
+    aftSetXMm: Float,
+    fwdSetXMm: Float,
+    onClick: () -> Unit,
+) {
+    val reference = wornSectionSetReference(section.authoredReference)
+    val distMm = canonicalToUndercutStartMm(
+        reference, section.startFromAftMm, section.lengthMm, aftSetXMm, fwdSetXMm,
+    )
+    val refLabel = if (reference == UndercutReference.FWD_SET) "FWD S.E.T." else "AFT S.E.T."
+    val values = section.diaMm.filter { it > 0f }
+    Row(
+        modifier = Modifier
+            .fillMaxWidth()
+            .clickable(onClick = onClick)
+            .padding(vertical = 6.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Column(Modifier.weight(1f)) {
+            Text("Worn section $index", style = MaterialTheme.typography.bodyLarge)
+            Text(
+                "${disp(distMm, unit)}${abbr(unit)} from $refLabel · " +
+                    "L ${disp(section.lengthMm, unit)}${abbr(unit)} · " +
+                    if (values.isEmpty()) "no readings yet" else "${values.size} Ø",
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+        }
+    }
+}
+
+/** Worn sections author against the S.E.T.s only — map any non-SET value to AFT_SET. */
+internal fun wornSectionSetReference(reference: UndercutReference): UndercutReference =
+    if (reference == UndercutReference.FWD_SET) UndercutReference.FWD_SET
+    else UndercutReference.AFT_SET
+
+/**
+ * Add/edit dialog for a worn section: S.E.T. reference chips, Distance + Length, and the
+ * measured Ø list. All fields are unit-aware text inputs parsed on Save — typed values are
+ * stored verbatim (golden rule); canonical start is derived from the authored Distance
+ * once, at commit. Switching the reference chips re-projects the DISPLAYED distance so
+ * the section never moves on a reference switch. A field left as it opened saves the stored
+ * value it shows, never a re-parse of its rounded display.
+ */
+@Composable
+internal fun WornSectionDialog(
+    existing: WornSection?,
+    unit: UnitSystem,
+    aftSetXMm: Float,
+    fwdSetXMm: Float,
+    onSave: (startFromAftMm: Float, lengthMm: Float, diaMm: List<Float>, reference: UndercutReference) -> Unit,
+    onDelete: (() -> Unit)?,
+    onDismiss: () -> Unit,
+) {
+    var reference by remember(existing?.id) {
+        mutableStateOf(wornSectionSetReference(existing?.authoredReference ?: UndercutReference.AFT_SET))
+    }
+    // Every field opens on a rounded display of a stored value, and Save commits the STORED value
+    // for any field the user has not edited ([valueForSave]) — re-parsing `9.9844` would rewrite
+    // a typed `9 63/64` (golden rule). The unedited distance's exact value moves with a reference
+    // switch: the chips re-project the shown distance, and the exact re-projection is what an
+    // unedited field then stands for.
+    var distStoredMm by remember(existing?.id) {
+        mutableStateOf(
+            existing?.let {
+                canonicalToUndercutStartMm(
+                    wornSectionSetReference(it.authoredReference),
+                    it.startFromAftMm, it.lengthMm, aftSetXMm, fwdSetXMm,
+                )
+            }
+        )
+    }
+    var distanceText by remember(existing?.id) { mutableStateOf(distStoredMm?.let { disp(it, unit) } ?: "") }
+    var distEdited by remember(existing?.id) { mutableStateOf(false) }
+    var lengthText by remember(existing?.id) { mutableStateOf(existing?.let { disp(it.lengthMm, unit) } ?: "") }
+    var lenEdited by remember(existing?.id) { mutableStateOf(false) }
+    val storedDias = existing?.diaMm ?: emptyList()
+    val valueTexts = remember(existing?.id) {
+        storedDias.map { disp(it, unit) }
+            .ifEmpty { listOf("", "", "") }
+            .toMutableStateList()
+    }
+    // Indices of the Ø fields the user has typed in; the rest stand for their stored values.
+    val editedDias = remember(existing?.id) { mutableStateListOf<Int>() }
+
+    val distMm = valueForSave(distanceText, distEdited, distStoredMm) { toMmOrNull(it, unit) }
+    val lenMm = valueForSave(lengthText, lenEdited, existing?.lengthMm) { toMmOrNull(it, unit) }
+    val canSave = distMm != null && lenMm != null && lenMm > 0f
+
+    // Back or a tap outside asks before throwing away a typed value or a moved datum chip; this
+    // dialog's controls are its own, so each marks the guard in its own callback.
+    val edits = rememberDialogEdits(existing?.id)
+
+    DiscardGuardedDialog(
+        discardTitle = if (existing == null) "Discard this worn section?"
+                       else "Discard changes to this worn section?",
+        onDismiss = onDismiss,
+        edits = edits,
+        title = { Text(if (existing == null) "Add worn section" else "Edit worn section") },
+        text = {
+            Column(
+                modifier = Modifier.verticalScroll(rememberScrollState()),
+                verticalArrangement = Arrangement.spacedBy(10.dp),
+            ) {
+                Text("Measure from", style = MaterialTheme.typography.labelLarge)
+                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    listOf(
+                        UndercutReference.AFT_SET to "AFT S.E.T.",
+                        UndercutReference.FWD_SET to "FWD S.E.T.",
+                    ).forEach { (ref, label) ->
+                        FilterChip(
+                            selected = reference == ref,
+                            onClick = {
+                                if (reference != ref) {
+                                    edits.mark()
+                                    // Re-project the displayed distance under the new datum
+                                    // so the section stays put — the canonical position is
+                                    // what both projections share.
+                                    val d = distMm
+                                    val l = lenMm ?: 0f
+                                    if (d != null) {
+                                        val canonical = undercutStartToCanonicalMm(
+                                            reference, d, l, aftSetXMm, fwdSetXMm,
+                                        )
+                                        val projected =
+                                            canonicalToUndercutStartMm(ref, canonical, l, aftSetXMm, fwdSetXMm)
+                                        // An unedited distance stays unedited under the new
+                                        // datum: it now stands for the exact re-projection.
+                                        if (!distEdited) distStoredMm = projected
+                                        distanceText = disp(projected, unit)
+                                    }
+                                    reference = ref
+                                }
+                            },
+                            label = { Text(label) },
+                        )
+                    }
+                }
+                OutlinedTextField(
+                    value = distanceText,
+                    onValueChange = {
+                        if (it != distanceText) { distEdited = true; edits.mark() }
+                        distanceText = it
+                    },
+                    label = { Text("Distance (${abbr(unit)})") },
+                    singleLine = true,
+                    keyboardOptions = KeyboardOptions(keyboardType = androidx.compose.ui.text.input.KeyboardType.Decimal),
+                )
+                OutlinedTextField(
+                    value = lengthText,
+                    onValueChange = {
+                        if (it != lengthText) { lenEdited = true; edits.mark() }
+                        lengthText = it
+                    },
+                    label = { Text("Length (${abbr(unit)})") },
+                    singleLine = true,
+                    keyboardOptions = KeyboardOptions(keyboardType = androidx.compose.ui.text.input.KeyboardType.Decimal),
+                )
+                Text("Measured diameters", style = MaterialTheme.typography.labelLarge)
+                valueTexts.forEachIndexed { i, v ->
+                    OutlinedTextField(
+                        value = v,
+                        onValueChange = {
+                            if (it != valueTexts[i]) {
+                                edits.mark()
+                                if (i !in editedDias) editedDias.add(i)
+                            }
+                            valueTexts[i] = it
+                        },
+                        label = { Text("Ø ${i + 1} (${abbr(unit)})") },
+                        singleLine = true,
+                        keyboardOptions = KeyboardOptions(keyboardType = androidx.compose.ui.text.input.KeyboardType.Decimal),
+                    )
+                }
+                TextButton(
+                    onClick = { valueTexts.add("") },
+                    enabled = valueTexts.size < 6,
+                ) { Text("Add another Ø") }
+            }
+        },
+        confirmButton = {
+            TextButton(
+                enabled = canSave,
+                onClick = {
+                    val d = distMm ?: return@TextButton
+                    val l = lenMm ?: return@TextButton
+                    // Distance and Length both untouched: the section has not moved, so its
+                    // stored canonical start stands — re-deriving it through the datum math
+                    // would only add float noise.
+                    val positionUntouched = existing != null && !distEdited && !lenEdited
+                    val canonical = if (positionUntouched) existing!!.startFromAftMm
+                    else undercutStartToCanonicalMm(reference, d, l, aftSetXMm, fwdSetXMm)
+                    val values = valueTexts.mapIndexedNotNull { i, text ->
+                        valueForSave(text, i in editedDias, storedDias.getOrNull(i)) { toMmOrNull(it, unit) }
+                    }.filter { it > 0f }
+                    onSave(canonical, l, values, reference)
+                },
+            ) { Text("Save") }
+        },
+        dismissButton = {
+            Row(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
+                if (onDelete != null) {
+                    TextButton(onClick = onDelete) { Text("Delete") }
+                }
+                TextButton(onClick = onDismiss) { Text("Cancel") }
+            }
+        },
+    )
+}

@@ -1,1 +1,28 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbAoKLyoqCiAqIENvbW1vbiBjb250cmFjdCBmb3IgbGluZWFyIHNoYWZ0IHNlZ21lbnRzIG1lYXN1cmVkIGZyb20gdGhlICoqQUZUKiogZW5kLgogKgogKiBBbGwgZGlzdGFuY2VzIGFyZSBpbiAqKm1pbGxpbWV0ZXJzKiogKG1tKS4KICoKICogLSBbc3RhcnRGcm9tQWZ0TW1dOiBkaXN0YW5jZSBmcm9tIHRoZSBBRlQgZmFjZSB0b3dhcmQgdGhlIEZXRCBkaXJlY3Rpb24gKD49IDApLgogKiAtIFtsZW5ndGhNbV06IGF4aWFsIGxlbmd0aCBvZiB0aGUgc2VnbWVudCAoPj0gMCkuCiAqLwppbnRlcmZhY2UgU2VnbWVudCB7CiAgICB2YWwgaWQ6IFN0cmluZwogICAgdmFsIHN0YXJ0RnJvbUFmdE1tOiBGbG9hdAogICAgdmFsIGxlbmd0aE1tOiBGbG9hdAp9CgovKiDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIAKICogVmFsaWRhdGlvbiBoZWxwZXJzIChub24tdGhyb3dpbmcpIGZvciBiYXNpYyBnZW9tZXRyeSBjb25zdHJhaW50cwogKiDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIAgKi8KCi8qKiBUaGUgc2VnbWVudCBmaXRzIHdpdGhpbiBbb3ZlcmFsbExlbmd0aE1tXSBhbmQgaGFzIG5vbi1uZWdhdGl2ZSBmaWVsZHMuICovCmZ1biBTZWdtZW50LmlzV2l0aGluKG92ZXJhbGxMZW5ndGhNbTogRmxvYXQpOiBCb29sZWFuIHsKICAgIGlmIChzdGFydEZyb21BZnRNbSA8IDBmIHx8IGxlbmd0aE1tIDwgMGYpIHJldHVybiBmYWxzZQogICAgcmV0dXJuIHN0YXJ0RnJvbUFmdE1tICsgbGVuZ3RoTW0gPD0gb3ZlcmFsbExlbmd0aE1tICsgMWUtM2YKfQoKLyoqIEVuZCBwb3NpdGlvbiBmcm9tIEFGVCBpbiBtbSAoc3RhcnQgKyBsZW5ndGgpLiAqLwp2YWwgU2VnbWVudC5lbmRGcm9tQWZ0TW06IEZsb2F0IGdldCgpID0gc3RhcnRGcm9tQWZ0TW0gKyBsZW5ndGhNbQo=
+package com.android.shaftschematic.model
+
+/**
+ * Common contract for linear shaft segments measured from the **AFT** end.
+ *
+ * All distances are in **millimeters** (mm).
+ *
+ * - [startFromAftMm]: distance from the AFT face toward the FWD direction (>= 0).
+ * - [lengthMm]: axial length of the segment (>= 0).
+ */
+interface Segment {
+    val id: String
+    val startFromAftMm: Float
+    val lengthMm: Float
+}
+
+/* ────────────────────────────────────────────────────────────────────────────
+ * Validation helpers (non-throwing) for basic geometry constraints
+ * ──────────────────────────────────────────────────────────────────────────── */
+
+/** The segment fits within [overallLengthMm] and has non-negative fields. */
+fun Segment.isWithin(overallLengthMm: Float): Boolean {
+    if (startFromAftMm < 0f || lengthMm < 0f) return false
+    return startFromAftMm + lengthMm <= overallLengthMm + 1e-3f
+}
+
+/** End position from AFT in mm (start + length). */
+val Segment.endFromAftMm: Float get() = startFromAftMm + lengthMm

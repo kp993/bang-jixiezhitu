@@ -1,1 +1,124 @@
-Ly8gc2hhcmVkL3NyYy9jb21tb25NYWluL2tvdGxpbi9jb20vYW5kcm9pZC9zaGFmdHNjaGVtYXRpYy9wZGYvV2VhclN0cmlwQ29tcG9uZW50cy5rdApwYWNrYWdlIGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnBkZgoKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLlNoYWZ0U3BlYwppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudWkucmVzb2x2ZWQuUmVzb2x2ZWRCb2R5CmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5yZXNvbHZlZC5SZXNvbHZlZENvbXBvbmVudAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudWkucmVzb2x2ZWQuUmVzb2x2ZWRDb21wb25lbnRTb3VyY2UKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnVpLnJlc29sdmVkLlJlc29sdmVkTGluZXIKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnVpLnJlc29sdmVkLlJlc29sdmVkVGFwZXIKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnVpLnJlc29sdmVkLnJlc29sdmVkQm9keUJhc2VJZAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudXRpbC5idWlsZEJvZHlUaXRsZUJ5SWQKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnV0aWwuYnVpbGRMaW5lclRpdGxlQnlJZAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudXRpbC5idWlsZFRhcGVyVGl0bGVCeUlkCgovKioKICogVGhlIGJyaWRnZSBiZXR3ZWVuIHRoZSByZXNvbHZlZCBjb21wb25lbnQgbGlzdCBhbmQgdGhlIHdlYXIgc2hlZXQncyBwdXJlIHN0cmlwIGxheW91dAogKiAoYHBkZi9XZWFyU3RyaXBMYXlvdXQua3RgLCB3aGljaCBzdGF5cyBmcmVlIG9mIGFueSBgdWlgIGltcG9ydCBzbyBpdHMgcnVsZXMgdW5pdC10ZXN0CiAqIGRpcmVjdGx5KS4gS2VwdCBiZXNpZGUgdGhlIGNvbXBvc2VyIHJhdGhlciB0aGFuIGluIHRoZSBsYXlvdXQgZmlsZSBmb3IgZXhhY3RseSB0aGF0IHJlYXNvbi4KICoKICogQm90aCB0aGUgcHJpbnRlZCBzdHJpcHMgYW5kIHRoZSB3ZWFyIFBERiBvcHRpb25zIHNoZWV0J3MgIkNvbXBvbmVudHMiIGNoZWNrYm94ZXMgcmVhZCB0aGVzZQogKiB0d28gZnVuY3Rpb25zLCBzbyBhIGNoZWNrYm94IGFuZCB0aGUgc3RyaXAgaXQgZWxlY3RzIGFsd2F5cyBjYXJyeSB0aGUgc2FtZSB0aXRsZS4KICovCgovKioKICogRXZlcnkgc3RyaXAtZWxpZ2libGUgY29tcG9uZW50IOKAlCBsaW5lciwgdGFwZXIsIG9yIGJvZHkgKGV4cGxpY2l0IG9yIGF1dG8pIOKAlCBmbGF0dGVuZWQgdG8KICogW1dlYXJTdHJpcENvbXBvbmVudF0gYW5kIG9yZGVyZWQgQUZU4oaSRldELCBrZXllZCBieSAqKnJlc29sdmVkIGNvbXBvbmVudCBpZCoqICh0aGUgc2FtZSBrZXkKICogd2VhciBwaXRzIGFuZCBtZWFzdXJlZC3DmCByZWFkaW5ncyB1c2UpLgogKgogKiBbcmVzb2x2ZWRdIGlzIHRoZSBWaWV3TW9kZWwncyByZXNvbHZlZCBsaXN0OyB3aXRoIGl0LCBzcGxpdCBib2R5IHJ1bnMgYW5kIGJhcmUtc2hhZnQgKGF1dG8pCiAqIHNwYW5zIGFyZSBpbmNsdWRlZCBleGFjdGx5IGFzIHRoZXkgZHJhdy4gV2l0aG91dCBpdCB0aGUgcmF3IFtzcGVjXSBpcyB1c2VkLCB3aGljaCBoYXMgbm8gYXV0bwogKiBzcGFucyB0byBvZmZlciDigJQgdGhlIHNhbWUgZGVncmFkYXRpb24gZXZlcnkgb3RoZXIgY29tcG9zZXIgcGF0aCB0YWtlcyB3aGVuIGEgY2FsbGVyIHN1cHBsaWVzCiAqIG5vIHJlc29sdmVkIGxpc3QuCiAqLwpmdW4gd2VhclN0cmlwQ29tcG9uZW50c0ZvcigKICAgIHNwZWM6IFNoYWZ0U3BlYywKICAgIHJlc29sdmVkOiBMaXN0PFJlc29sdmVkQ29tcG9uZW50Pj8sCik6IExpc3Q8V2VhclN0cmlwQ29tcG9uZW50PiB7CiAgICB2YWwgb3V0ID0gaWYgKHJlc29sdmVkICE9IG51bGwpIHsKICAgICAgICByZXNvbHZlZC5tYXBOb3ROdWxsIHsgcmMgLT4KICAgICAgICAgICAgd2hlbiAocmMpIHsKICAgICAgICAgICAgICAgIGlzIFJlc29sdmVkTGluZXIgLT4gV2VhclN0cmlwQ29tcG9uZW50KAogICAgICAgICAgICAgICAgICAgIHJjLmlkLCBXZWFyU3RyaXBDb21wb25lbnRLaW5kLkxJTkVSLAogICAgICAgICAgICAgICAgICAgIHJjLnN0YXJ0TW1QaHlzaWNhbCwgcmMuZW5kTW1QaHlzaWNhbCwgcmMub2RNbSwgcmMub2RNbSwKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIGlzIFJlc29sdmVkVGFwZXIgLT4gV2VhclN0cmlwQ29tcG9uZW50KAogICAgICAgICAgICAgICAgICAgIHJjLmlkLCBXZWFyU3RyaXBDb21wb25lbnRLaW5kLlRBUEVSLAogICAgICAgICAgICAgICAgICAgIHJjLnN0YXJ0TW1QaHlzaWNhbCwgcmMuZW5kTW1QaHlzaWNhbCwgcmMuc3RhcnREaWFNbSwgcmMuZW5kRGlhTW0sCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICBpcyBSZXNvbHZlZEJvZHkgLT4gV2VhclN0cmlwQ29tcG9uZW50KAogICAgICAgICAgICAgICAgICAgIHJjLmlkLCBXZWFyU3RyaXBDb21wb25lbnRLaW5kLkJPRFksCiAgICAgICAgICAgICAgICAgICAgcmMuc3RhcnRNbVBoeXNpY2FsLCByYy5lbmRNbVBoeXNpY2FsLCByYy5kaWFNbSwgcmMuZGlhTW0sCiAgICAgICAgICAgICAgICAgICAgYXV0byA9IHJjLnNvdXJjZSA9PSBSZXNvbHZlZENvbXBvbmVudFNvdXJjZS5BVVRPLAogICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgZWxzZSAtPiBudWxsICAgLy8gdGhyZWFkcyBhbmQgY291cGxlciBib2x0IHNsb3RzIHRha2Ugbm8gd2VhciBzdHJpcAogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfSBlbHNlIHsKICAgICAgICBidWlsZExpc3QgewogICAgICAgICAgICBzcGVjLmxpbmVycy5mb3JFYWNoIHsKICAgICAgICAgICAgICAgIGFkZChXZWFyU3RyaXBDb21wb25lbnQoCiAgICAgICAgICAgICAgICAgICAgaXQuaWQsIFdlYXJTdHJpcENvbXBvbmVudEtpbmQuTElORVIsCiAgICAgICAgICAgICAgICAgICAgaXQuc3RhcnRGcm9tQWZ0TW0sIGl0LnN0YXJ0RnJvbUFmdE1tICsgaXQubGVuZ3RoTW0sIGl0Lm9kTW0sIGl0Lm9kTW0sCiAgICAgICAgICAgICAgICApKQogICAgICAgICAgICB9CiAgICAgICAgICAgIHNwZWMudGFwZXJzLmZvckVhY2ggewogICAgICAgICAgICAgICAgYWRkKFdlYXJTdHJpcENvbXBvbmVudCgKICAgICAgICAgICAgICAgICAgICBpdC5pZCwgV2VhclN0cmlwQ29tcG9uZW50S2luZC5UQVBFUiwKICAgICAgICAgICAgICAgICAgICBpdC5zdGFydEZyb21BZnRNbSwgaXQuc3RhcnRGcm9tQWZ0TW0gKyBpdC5sZW5ndGhNbSwgaXQuc3RhcnREaWFNbSwgaXQuZW5kRGlhTW0sCiAgICAgICAgICAgICAgICApKQogICAgICAgICAgICB9CiAgICAgICAgICAgIHNwZWMuYm9kaWVzLmZvckVhY2ggewogICAgICAgICAgICAgICAgYWRkKFdlYXJTdHJpcENvbXBvbmVudCgKICAgICAgICAgICAgICAgICAgICBpdC5pZCwgV2VhclN0cmlwQ29tcG9uZW50S2luZC5CT0RZLAogICAgICAgICAgICAgICAgICAgIGl0LnN0YXJ0RnJvbUFmdE1tLCBpdC5zdGFydEZyb21BZnRNbSArIGl0Lmxlbmd0aE1tLCBpdC5kaWFNbSwgaXQuZGlhTW0sCiAgICAgICAgICAgICAgICApKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQogICAgcmV0dXJuIG91dC5zb3J0ZWRCeSB7IGl0LnN0YXJ0TW0gfQp9CgovKioKICogRGlzcGxheSB0aXRsZSBwZXIgc3RyaXAtZWxpZ2libGUgY29tcG9uZW50IGlkLCBmcm9tIHRoZSBTQU1FIGJ1aWxkZXJzIHRoZSBjYXJvdXNlbCBjYXJkcyBhbmQKICogdGhlIHJlc3Qgb2YgdGhlIHByaW50ZWQgc2hlZXQgdXNlIChgdXRpbC9MaW5lclRpdGxlcy5rdGAsIGB1dGlsL1RhcGVyVGl0bGVzLmt0YCwKICogYHV0aWwvQm9keVRpdGxlcy5rdGApLCBzbyBhIHN0cmlwJ3MgcHJpbnRlZCB0aXRsZSBhbmQgaXRzIG9wdGlvbnMtc2hlZXQgY2hlY2tib3ggYWx3YXlzIHJlYWQKICogdGhlIHNhbWUuCiAqCiAqIFtzcGVjXSBtdXN0IGJlIHRoZSBhdXRob3JlZCBzcGVjLCBub3QgYSByZXNvbHZlZCBvbmU6IGEgYm9keSBzcGxpdCBpbnRvIHNldmVyYWwgZHJhd24gcnVucwogKiBjYXJyaWVzIGZyYWdtZW50IGlkcyAoYCI8aWQ+IzIiYCksIHdoaWNoIGFyZSBsb29rZWQgdXAgYnkgYmFzZSBpZCBhbmQgdGhlbiBkaXNhbWJpZ3VhdGVkIHdpdGgKICogYSAiKHJ1biBuKSIgc3VmZml4IHNvIHR3byByb3dzIGFyZSBuZXZlciBpbmRpc3Rpbmd1aXNoYWJsZS4gQmFyZS1zaGFmdCAoYXV0bykgc3BhbnMgaGF2ZSBubwogKiBzdG9yZWQgYm9keSB0byBuYW1lIGFuZCB0YWtlIHRoZSBwb3NpdGlvbmFsICJCYXJlIHNoYWZ0IiBsYWJlbCB0aGUgY2Fyb3VzZWwgc2hvd3MuCiAqLwpmdW4gYnVpbGRXZWFyU3RyaXBUaXRsZUJ5SWQoCiAgICBzcGVjOiBTaGFmdFNwZWMsCiAgICBjb21wb25lbnRzOiBMaXN0PFdlYXJTdHJpcENvbXBvbmVudD4sCik6IE1hcDxTdHJpbmcsIFN0cmluZz4gewogICAgdmFsIGxpbmVyVGl0bGVzID0gYnVpbGRMaW5lclRpdGxlQnlJZChzcGVjKQogICAgdmFsIHRhcGVyVGl0bGVzID0gYnVpbGRUYXBlclRpdGxlQnlJZChzcGVjKQogICAgdmFsIGJvZHlUaXRsZXMgPSBidWlsZEJvZHlUaXRsZUJ5SWQoc3BlYykKICAgIHZhbCBhdXRvQ291bnQgPSBjb21wb25lbnRzLmNvdW50IHsgaXQua2luZCA9PSBXZWFyU3RyaXBDb21wb25lbnRLaW5kLkJPRFkgJiYgaXQuYXV0byB9CiAgICB2YXIgYXV0b1NlZW4gPSAwCiAgICB2YWwgcmF3ID0gY29tcG9uZW50cy5tYXAgeyBjIC0+CiAgICAgICAgdmFsIGxhYmVsID0gd2hlbiAoYy5raW5kKSB7CiAgICAgICAgICAgIFdlYXJTdHJpcENvbXBvbmVudEtpbmQuTElORVIgLT4gbGluZXJUaXRsZXNbYy5pZF0gPzogIkxpbmVyIgogICAgICAgICAgICBXZWFyU3RyaXBDb21wb25lbnRLaW5kLlRBUEVSIC0+IHRhcGVyVGl0bGVzW2MuaWRdID86ICJUYXBlciIKICAgICAgICAgICAgV2VhclN0cmlwQ29tcG9uZW50S2luZC5CT0RZIC0+IGlmIChjLmF1dG8pIHsKICAgICAgICAgICAgICAgIGF1dG9TZWVuICs9IDEKICAgICAgICAgICAgICAgIGlmIChhdXRvQ291bnQgPiAxKSAiQmFyZSBzaGFmdCAjJGF1dG9TZWVuIiBlbHNlICJCYXJlIHNoYWZ0IgogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgYm9keVRpdGxlc1tyZXNvbHZlZEJvZHlCYXNlSWQoYy5pZCldID86ICJCb2R5IgogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIGMuaWQgdG8gbGFiZWwKICAgIH0KICAgIHZhbCByZXBlYXRlZCA9IHJhdy5ncm91cGluZ0J5IHsgaXQuc2Vjb25kIH0uZWFjaENvdW50KCkKICAgIHZhbCBydW5TZWVuID0gbXV0YWJsZU1hcE9mPFN0cmluZywgSW50PigpCiAgICByZXR1cm4gcmF3LmFzc29jaWF0ZSB7IChpZCwgbGFiZWwpIC0+CiAgICAgICAgaWYgKChyZXBlYXRlZFtsYWJlbF0gPzogMCkgPD0gMSkgaWQgdG8gbGFiZWwgZWxzZSB7CiAgICAgICAgICAgIHZhbCBuID0gKHJ1blNlZW5bbGFiZWxdID86IDApICsgMQogICAgICAgICAgICBydW5TZWVuW2xhYmVsXSA9IG4KICAgICAgICAgICAgaWQgdG8gIiRsYWJlbCAocnVuICRuKSIKICAgICAgICB9CiAgICB9Cn0K
+// shared/src/commonMain/kotlin/com/android/shaftschematic/pdf/WearStripComponents.kt
+package com.android.shaftschematic.pdf
+
+import com.android.shaftschematic.model.ShaftSpec
+import com.android.shaftschematic.ui.resolved.ResolvedBody
+import com.android.shaftschematic.ui.resolved.ResolvedComponent
+import com.android.shaftschematic.ui.resolved.ResolvedComponentSource
+import com.android.shaftschematic.ui.resolved.ResolvedLiner
+import com.android.shaftschematic.ui.resolved.ResolvedTaper
+import com.android.shaftschematic.ui.resolved.resolvedBodyBaseId
+import com.android.shaftschematic.util.buildBodyTitleById
+import com.android.shaftschematic.util.buildLinerTitleById
+import com.android.shaftschematic.util.buildTaperTitleById
+
+/**
+ * The bridge between the resolved component list and the wear sheet's pure strip layout
+ * (`pdf/WearStripLayout.kt`, which stays free of any `ui` import so its rules unit-test
+ * directly). Kept beside the composer rather than in the layout file for exactly that reason.
+ *
+ * Both the printed strips and the wear PDF options sheet's "Components" checkboxes read these
+ * two functions, so a checkbox and the strip it elects always carry the same title.
+ */
+
+/**
+ * Every strip-eligible component — liner, taper, or body (explicit or auto) — flattened to
+ * [WearStripComponent] and ordered AFT→FWD, keyed by **resolved component id** (the same key
+ * wear pits and measured-Ø readings use).
+ *
+ * [resolved] is the ViewModel's resolved list; with it, split body runs and bare-shaft (auto)
+ * spans are included exactly as they draw. Without it the raw [spec] is used, which has no auto
+ * spans to offer — the same degradation every other composer path takes when a caller supplies
+ * no resolved list.
+ */
+fun wearStripComponentsFor(
+    spec: ShaftSpec,
+    resolved: List<ResolvedComponent>?,
+): List<WearStripComponent> {
+    val out = if (resolved != null) {
+        resolved.mapNotNull { rc ->
+            when (rc) {
+                is ResolvedLiner -> WearStripComponent(
+                    rc.id, WearStripComponentKind.LINER,
+                    rc.startMmPhysical, rc.endMmPhysical, rc.odMm, rc.odMm,
+                )
+                is ResolvedTaper -> WearStripComponent(
+                    rc.id, WearStripComponentKind.TAPER,
+                    rc.startMmPhysical, rc.endMmPhysical, rc.startDiaMm, rc.endDiaMm,
+                )
+                is ResolvedBody -> WearStripComponent(
+                    rc.id, WearStripComponentKind.BODY,
+                    rc.startMmPhysical, rc.endMmPhysical, rc.diaMm, rc.diaMm,
+                    auto = rc.source == ResolvedComponentSource.AUTO,
+                )
+                else -> null   // threads and coupler bolt slots take no wear strip
+            }
+        }
+    } else {
+        buildList {
+            spec.liners.forEach {
+                add(WearStripComponent(
+                    it.id, WearStripComponentKind.LINER,
+                    it.startFromAftMm, it.startFromAftMm + it.lengthMm, it.odMm, it.odMm,
+                ))
+            }
+            spec.tapers.forEach {
+                add(WearStripComponent(
+                    it.id, WearStripComponentKind.TAPER,
+                    it.startFromAftMm, it.startFromAftMm + it.lengthMm, it.startDiaMm, it.endDiaMm,
+                ))
+            }
+            spec.bodies.forEach {
+                add(WearStripComponent(
+                    it.id, WearStripComponentKind.BODY,
+                    it.startFromAftMm, it.startFromAftMm + it.lengthMm, it.diaMm, it.diaMm,
+                ))
+            }
+        }
+    }
+    return out.sortedBy { it.startMm }
+}
+
+/**
+ * Display title per strip-eligible component id, from the SAME builders the carousel cards and
+ * the rest of the printed sheet use (`util/LinerTitles.kt`, `util/TaperTitles.kt`,
+ * `util/BodyTitles.kt`), so a strip's printed title and its options-sheet checkbox always read
+ * the same.
+ *
+ * [spec] must be the authored spec, not a resolved one: a body split into several drawn runs
+ * carries fragment ids (`"<id>#2"`), which are looked up by base id and then disambiguated with
+ * a "(run n)" suffix so two rows are never indistinguishable. Bare-shaft (auto) spans have no
+ * stored body to name and take the positional "Bare shaft" label the carousel shows.
+ */
+fun buildWearStripTitleById(
+    spec: ShaftSpec,
+    components: List<WearStripComponent>,
+): Map<String, String> {
+    val linerTitles = buildLinerTitleById(spec)
+    val taperTitles = buildTaperTitleById(spec)
+    val bodyTitles = buildBodyTitleById(spec)
+    val autoCount = components.count { it.kind == WearStripComponentKind.BODY && it.auto }
+    var autoSeen = 0
+    val raw = components.map { c ->
+        val label = when (c.kind) {
+            WearStripComponentKind.LINER -> linerTitles[c.id] ?: "Liner"
+            WearStripComponentKind.TAPER -> taperTitles[c.id] ?: "Taper"
+            WearStripComponentKind.BODY -> if (c.auto) {
+                autoSeen += 1
+                if (autoCount > 1) "Bare shaft #$autoSeen" else "Bare shaft"
+            } else {
+                bodyTitles[resolvedBodyBaseId(c.id)] ?: "Body"
+            }
+        }
+        c.id to label
+    }
+    val repeated = raw.groupingBy { it.second }.eachCount()
+    val runSeen = mutableMapOf<String, Int>()
+    return raw.associate { (id, label) ->
+        if ((repeated[label] ?: 0) <= 1) id to label else {
+            val n = (runSeen[label] ?: 0) + 1
+            runSeen[label] = n
+            id to "$label (run $n)"
+        }
+    }
+}

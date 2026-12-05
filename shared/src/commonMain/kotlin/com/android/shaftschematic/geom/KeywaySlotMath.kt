@@ -1,1 +1,87 @@
-Ly8gZmlsZTogc2hhcmVkL3NyYy9jb21tb25NYWluL2tvdGxpbi9jb20vYW5kcm9pZC9zaGFmdHNjaGVtYXRpYy9nZW9tL0tleXdheVNsb3RNYXRoLmt0CnBhY2thZ2UgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2VvbQoKLyoqCiAqIFBsYW4tdmlldyBrZXl3YXkgc2xvdCBkcmF3IG1hdGgg4oCUIHRoZSBwYXJ0IG9mIHRoZSBzbG90IHRoYXQgaXMgYSBUUkFOU1ZFUlNFIGRpbWVuc2lvbi4KICoKICogQSBzaGVldCBjYXJyaWVzIHR3byBzY2FsZXM6IHRoZSBkaWFtZXRlciBzY2FsZSAodmVydGljYWwg4oCUIHRoZSBkcmF3biBzaGFmdCBoZWlnaHQsIHdoYXQgdGhlCiAqICJTaGFmdCBoZWlnaHQiIHNsaWRlciBtb3ZlcykgYW5kIHRoZSBjb21wcmVzc2VkIGF4aWFsIG1hcCAoaG9yaXpvbnRhbCkuIEEga2V5d2F5J3MgV0lEVEggaXMgYQogKiB0cmFuc3ZlcnNlIGRpbWVuc2lvbiwgc28gaXQgcmlkZXMgdGhlIERJQU1FVEVSIHNjYWxlIGFuZCBzdGF5cyBwcm9wb3J0aW9uYWwgdG8gdGhlIGRyYXduIHNoYWZ0CiAqIGF0IGV2ZXJ5IGhlaWdodDsgaXRzIG9mZnNldCBhbmQgbGVuZ3RoIHJpZGUgdGhlIGF4aWFsIG1hcC4gU2l6aW5nIHRoZSB3aWR0aCBvZmYgdGhlIGF4aWFsCiAqIHNjYWxlIGluc3RlYWQgcGlucyBpdCB0byB0aGUgcGFnZSB3aWR0aCwgYW5kIHJhaXNpbmcgdGhlIGhlaWdodCB0aGVuIGdyb3dzIHRoZSBzaGFmdCB3aGlsZSB0aGUKICoga2V5d2F5IHN0YXlzIHB1dCAob24tZGV2aWNlIHJlcG9ydCkuCiAqCiAqICoqRXZlcnkgcm91bmQgcGFydCBvZiB0aGUgc2xvdCBpcyBhbiBFTExJUFNFLCB4IGZyb20gdGhlIGF4aWFsIHNjYWxlIGFuZCB5IGZyb20gdGhlIGRpYW1ldGVyCiAqIHNjYWxlKiog4oCUIHRoZSBtaWxsIGFyY3MgYW5kIHRoZSBzcG9vbiBib3dsIGFsaWtlLiBEcmF3aW5nIHRoZW0gYXMgdHJ1ZSBjaXJjbGVzIGF0IHRoZQogKiB0cmFuc3ZlcnNlIHNjYWxlIGluc3RlYWQgbWFrZXMgdGhlaXIgQVhJQUwgZXh0ZW50IGdyb3cgd2l0aCB0aGUgaGVpZ2h0IHNsaWRlciB3aGlsZSB0aGUgc2xvdCdzCiAqIGxlbmd0aCBzdGF5cyBwYWdlLWJvdW5kLCBhbmQgdGhlIHNwb29uIGJvd2wgKDIuNMOXIHRoZSBrZXl3YXkgd2lkdGgpIGJsb3dzIHVwIHVudGlsIGl0IHN3YWxsb3dzCiAqIGl0cyBvd24gc2xvdCAob24tZGV2aWNlIHJlcG9ydCkuIEFuIGVsbGlwc2UgY29zdHMgbm90aGluZyB0byBkcmF3OiBgZHJhd0FyY2Agc3dlZXBzIGEKICogUEFSQU1FVFJJQyBhbmdsZSBvbiBpdHMgb3ZhbCwgYW5kIHNjYWxpbmcgeSBhbG9uZSBsZWF2ZXMgZXZlcnkgYW5nbGUg4oCUIHRoZSB3YWxsIHRhbmdlbnQKICogaW5jbHVkZWQg4oCUIGV4YWN0bHkgd2hlcmUgdGhlIGNpcmNsZSBwdXQgaXQsIHNvIHRoZSBzaGFyZWQgYm93bCBtYXRoIG5lZWRzIG5vIGFuaXNvdHJvcGljIHRlcm0uCiAqCiAqIFB1cmUgYW5kIGFuZHJvaWQtZnJlZSAoYGdlb21gIHBvc3R1cmUpIHNvIGJvdGggZHJhdyBzaXRlcyBidWlsZCB0aGUgc2xvdCBmcm9tIG9uZSBwbGFjZToKICogLSBjYW52YXM6IGBTaGFmdFJlbmRlcmVyLmRyYXdLZXl3YXlTbG90YCwKICogLSBQREY6IGBTaGFmdFBkZkNvbXBvc2VyLmRyYXdLZXl3YXlTbG90UGRmYC4KICovCgovKiogQSBkcmF3biBzbG90IG5ldmVyIHNwYW5zIG1vcmUgdGhhbiB0aGlzIGZyYWN0aW9uIG9mIGl0cyBob3N0J3MgZHJhd24gZGlhbWV0ZXIuICovCmNvbnN0IHZhbCBNQVhfS0VZV0FZX0ZSQUNfT0ZfSE9TVF9ESUEgPSAwLjRmCgovKiogTWluaW11bSBkcmF3biBrZXl3YXkgd2lkdGggc28gdGhlIHNsb3Qgc3RpbGwgcmVhZHMgb24gcGFwZXIgKFBERiBwb2ludHMpLiAqLwpjb25zdCB2YWwgTUlOX0tFWVdBWV9XSURUSF9QVCA9IDNmCgovKiogTWluaW11bSBkcmF3biBrZXl3YXkgd2lkdGggb24gdGhlIHByZXZpZXcgY2FudmFzIChweCBhdCB0aGUgY2FudmFzJ3Mgb3duIHNjYWxlKS4gKi8KY29uc3QgdmFsIE1JTl9LRVlXQVlfV0lEVEhfUFggPSA0ZgoKLyoqCiAqIFN0cm9rZSB3aWR0aHMgdGhlIHNsb3QgbXVzdCBzcGFuIGJlZm9yZSB0aGUgZmxvb3Igc3RvcHMgcmFpc2luZyBpdC4gVHdvIGlzIHRoZSBsZWdpYmlsaXR5CiAqIGNyaXRlcmlvbiBleGFjdGx5OiB3YWxscyBjZW50cmVkIGF0IMKxd2lkdGgvMiBsZWF2ZSBgd2lkdGgg4oiSIHN0cm9rZWAgb2YgZGF5bGlnaHQgYmV0d2VlbiB0aGVpcgogKiBpbm5lciBlZGdlcywgc28gYSBzbG90IHR3byBzdHJva2VzIHdpZGUgcmVhZHMgYXMgYSBzbG90IHdpdGggb25lIGZ1bGwgbGluZSB3aWR0aCBvZiB3aGl0ZSBpbgogKiBpdC4gRGVtYW5kaW5nIG1vcmUgdGhhbiB0aGF0IHN0YXJ0cyBsaWZ0aW5nIG9yZGluYXJ5IHNoYWZ0cyBvZmYgdHJ1ZSBzY2FsZSDigJQgc2VlCiAqIGBLZXl3YXlXaWR0aEZpZGVsaXR5VGVzdGAsIHdoaWNoIHBpbnMgd2hlcmUgdGhlIGZsb29yIG1heSBhbmQgbWF5IG5vdCByZWFjaC4KICovCmNvbnN0IHZhbCBLRVlXQVlfTUlOX1dJRFRIX1NUUk9LRVMgPSAyLjBmCgovKioKICogRHJhd24gaGFsZi13aWR0aCAocHgvcHQpIG9mIGEga2V5d2F5IHNsb3Qgd2hvc2UgdHJ1ZSBoYWxmLXdpZHRoIEFUIFRIRSBESUFNRVRFUiBTQ0FMRSBpcwogKiBbdHJ1ZUhhbGZXaWR0aFB4XSwgaW5zaWRlIGEgaG9zdCBvZiBkcmF3biByYWRpdXMgW2hvc3RSYWRpdXNQeF0uCiAqCiAqICoqVGhlIHRydWUgd2lkdGggaXMgbmV2ZXIgc2hydW5rLioqIEEga2V5d2F5IGlzIGEgZmlmdGggb2YgaXRzIHNoYWZ0LCBub3QgYSBjb3VwbGUgb2YgaW5jaGVzCiAqIG9uIGEgdHdlbnR5LWZpdmUgZm9vdCBvbmUsIHNvIHVubGlrZSB0aGUgYmxlbmQgd2lkdGggaXQgaXMgbGVnaWJsZSBhdCB0cnVlIHNjYWxlIG9uIGFueQogKiBkcmF3aW5nIHRoYXQgaXNuJ3QgdGlueTogdGhlIG5vcm1hbCByZXN1bHQgaGVyZSBpcyBleGFjdGx5IFt0cnVlSGFsZldpZHRoUHhdLCBhbmQgdGhlIHNsb3QgaXMKICogdGhlbiBwcm9wb3J0aW9uYWwgdG8gaXRzIGhvc3QgdG8gdGhlIHBpeGVsLgogKgogKiBUaGUgb25seSBleGFnZ2VyYXRpb24gaXMgYSBGTE9PUiBmb3IgdGhlIGNvcm5lciB3aGVyZSB0aGUgZHJhd24gc2hhZnQgaXMgc21hbGwgZW5vdWdoIHRoYXQgYQogKiB0cnVlIHNsb3Qgd291bGQgY2xvc2UgdXAg4oCUIFttaW5XaWR0aFB4XSwgb3IgW0tFWVdBWV9NSU5fV0lEVEhfU1RST0tFU10gw5cgW3N0cm9rZVdpZHRoUHhdIHdoZW4KICogdGhlIGxpbmUtdGhpY2tuZXNzIHNsaWRlciBpcyBoZWF2eSBlbm91Z2ggdGhhdCB0aGlubmVyIHdhbGxzIHdvdWxkIG1lcmdlIGludG8gb25lIGxpbmUuIFNhZmUKICogaW4gdGhlIGJsZW5kLWZsb29yIHBvc3R1cmU6IGEga2V5d2F5IHByaW50cyBubyBkaW1lbnNpb24gcmFpbCwgb25seSBmb290ZXIgdGV4dCBidWlsdCBmcm9tIHRoZQogKiBzdG9yZWQgVyDDlyBEIMOXIEwsIHNvIG5vIGV4YWdnZXJhdGVkIG51bWJlciBjYW4gcmVhY2ggYSBtYWNoaW5pc3QuCiAqCiAqIE9ubHkgdGhhdCBmbG9vciB5aWVsZHMgdG8gW01BWF9LRVlXQVlfRlJBQ19PRl9IT1NUX0RJQV0gb2YgdGhlIGhvc3QncyBkcmF3biBkaWFtZXRlciwgc28gYQogKiBzbWFsbCBzaGFmdCBjYW4ndCBiZSBzd2FsbG93ZWQgYnkgaXRzIG93biBrZXl3YXkuIENsYW1waW5nIHRoZSBUUlVFIHdpZHRoIHRoZXJlIGluc3RlYWQgd291bGQKICogc2lsZW50bHkgbmFycm93IGFuIGF1dGhvcmVkIGtleXdheSBvbiBhIHN0dWJieSB0YXBlciBlbmQsIHdoaWNoIGlzIHRoZSBvbmUgdGhpbmcgdGhpcyBtdXN0CiAqIG5vdCBkbzsgdGhlIG9ubHkgYm91bmQgb24gYSB0cnVlIHdpZHRoIGlzIHRoZSBzaGFmdCBpdHNlbGYuCiAqLwpmdW4gZHJhd25LZXl3YXlIYWxmV2lkdGhQeCgKICAgIHRydWVIYWxmV2lkdGhQeDogRmxvYXQsCiAgICBob3N0UmFkaXVzUHg6IEZsb2F0LAogICAgbWluV2lkdGhQeDogRmxvYXQsCiAgICBzdHJva2VXaWR0aFB4OiBGbG9hdCwKKTogRmxvYXQgewogICAgaWYgKHRydWVIYWxmV2lkdGhQeCA8PSAwZikgcmV0dXJuIDBmCiAgICB2YWwgZmxvb3JIYWxmID0gbWF4T2YobWluV2lkdGhQeCwgc3Ryb2tlV2lkdGhQeCAqIEtFWVdBWV9NSU5fV0lEVEhfU1RST0tFUykgLyAyZgogICAgaWYgKGhvc3RSYWRpdXNQeCA8PSAwZikgcmV0dXJuIG1heE9mKHRydWVIYWxmV2lkdGhQeCwgZmxvb3JIYWxmKQogICAgcmV0dXJuIG1heE9mKHRydWVIYWxmV2lkdGhQeCwgbWluT2YoZmxvb3JIYWxmLCBob3N0UmFkaXVzUHggKiBNQVhfS0VZV0FZX0ZSQUNfT0ZfSE9TVF9ESUEpKQogICAgICAgIC5jb2VyY2VBdE1vc3QoaG9zdFJhZGl1c1B4KQp9CgovKioKICogTWluaW11bSBkcmF3biBheGlhbCBsZW5ndGggZm9yIGEgc2xvdCB3aG9zZSBlbmQgYXJjcyByZWFjaCBbaGFsZldpZHRoUHhdIGlud2FyZCBhbG9uZyB0aGUgYXhpcyDigJQKICogb25lIGFyYyB3aGVuIHRoZSBzbG90IGlzIG9wZW4gYXQgaXRzIHJlZmVyZW5jZWQgZmFjZSAodGhhdCBmYWNlIGNsb3NlcyB0aGUgb3RoZXIgZW5kKSwgdHdvIHdoZW4KICogaXQgZmxvYXRzLiBQYXNzIHRoZSBBWElBTCBoYWxmLXdpZHRoOiB0aGUgYXJjcyBhcmUgZWxsaXBzZXMsIGFuZCB0aGlzIGlzIHRoZSB4IHRlcm0uCiAqCiAqIEd1YXJkcyBhdXRob3JlZCBnZW9tZXRyeSwgbm90IHRoZSBzY2FsZSBzcGxpdDogYSBrZXl3YXkgc2hvcnRlciB0aGFuIGhhbGYgaXRzIG93biB3aWR0aCB3b3VsZAogKiBvdGhlcndpc2UgcnVuIGl0cyBhcmNzIHBhc3QgaXRzIHN0cmFpZ2h0IHdhbGxzIGFuZCBpbnZlcnQgdGhlIHNsb3QuCiAqLwpmdW4gbWluS2V5d2F5U2xvdExlblB4KGhhbGZXaWR0aFB4OiBGbG9hdCwgb3BlbkVuZDogQm9vbGVhbik6IEZsb2F0ID0KICAgIGhhbGZXaWR0aFB4ICogKGlmIChvcGVuRW5kKSAxZiBlbHNlIDJmKQo=
+// file: shared/src/commonMain/kotlin/com/android/shaftschematic/geom/KeywaySlotMath.kt
+package com.android.shaftschematic.geom
+
+/**
+ * Plan-view keyway slot draw math — the part of the slot that is a TRANSVERSE dimension.
+ *
+ * A sheet carries two scales: the diameter scale (vertical — the drawn shaft height, what the
+ * "Shaft height" slider moves) and the compressed axial map (horizontal). A keyway's WIDTH is a
+ * transverse dimension, so it rides the DIAMETER scale and stays proportional to the drawn shaft
+ * at every height; its offset and length ride the axial map. Sizing the width off the axial
+ * scale instead pins it to the page width, and raising the height then grows the shaft while the
+ * keyway stays put (on-device report).
+ *
+ * **Every round part of the slot is an ELLIPSE, x from the axial scale and y from the diameter
+ * scale** — the mill arcs and the spoon bowl alike. Drawing them as true circles at the
+ * transverse scale instead makes their AXIAL extent grow with the height slider while the slot's
+ * length stays page-bound, and the spoon bowl (2.4× the keyway width) blows up until it swallows
+ * its own slot (on-device report). An ellipse costs nothing to draw: `drawArc` sweeps a
+ * PARAMETRIC angle on its oval, and scaling y alone leaves every angle — the wall tangent
+ * included — exactly where the circle put it, so the shared bowl math needs no anisotropic term.
+ *
+ * Pure and android-free (`geom` posture) so both draw sites build the slot from one place:
+ * - canvas: `ShaftRenderer.drawKeywaySlot`,
+ * - PDF: `ShaftPdfComposer.drawKeywaySlotPdf`.
+ */
+
+/** A drawn slot never spans more than this fraction of its host's drawn diameter. */
+const val MAX_KEYWAY_FRAC_OF_HOST_DIA = 0.4f
+
+/** Minimum drawn keyway width so the slot still reads on paper (PDF points). */
+const val MIN_KEYWAY_WIDTH_PT = 3f
+
+/** Minimum drawn keyway width on the preview canvas (px at the canvas's own scale). */
+const val MIN_KEYWAY_WIDTH_PX = 4f
+
+/**
+ * Stroke widths the slot must span before the floor stops raising it. Two is the legibility
+ * criterion exactly: walls centred at ±width/2 leave `width − stroke` of daylight between their
+ * inner edges, so a slot two strokes wide reads as a slot with one full line width of white in
+ * it. Demanding more than that starts lifting ordinary shafts off true scale — see
+ * `KeywayWidthFidelityTest`, which pins where the floor may and may not reach.
+ */
+const val KEYWAY_MIN_WIDTH_STROKES = 2.0f
+
+/**
+ * Drawn half-width (px/pt) of a keyway slot whose true half-width AT THE DIAMETER SCALE is
+ * [trueHalfWidthPx], inside a host of drawn radius [hostRadiusPx].
+ *
+ * **The true width is never shrunk.** A keyway is a fifth of its shaft, not a couple of inches
+ * on a twenty-five foot one, so unlike the blend width it is legible at true scale on any
+ * drawing that isn't tiny: the normal result here is exactly [trueHalfWidthPx], and the slot is
+ * then proportional to its host to the pixel.
+ *
+ * The only exaggeration is a FLOOR for the corner where the drawn shaft is small enough that a
+ * true slot would close up — [minWidthPx], or [KEYWAY_MIN_WIDTH_STROKES] × [strokeWidthPx] when
+ * the line-thickness slider is heavy enough that thinner walls would merge into one line. Safe
+ * in the blend-floor posture: a keyway prints no dimension rail, only footer text built from the
+ * stored W × D × L, so no exaggerated number can reach a machinist.
+ *
+ * Only that floor yields to [MAX_KEYWAY_FRAC_OF_HOST_DIA] of the host's drawn diameter, so a
+ * small shaft can't be swallowed by its own keyway. Clamping the TRUE width there instead would
+ * silently narrow an authored keyway on a stubby taper end, which is the one thing this must
+ * not do; the only bound on a true width is the shaft itself.
+ */
+fun drawnKeywayHalfWidthPx(
+    trueHalfWidthPx: Float,
+    hostRadiusPx: Float,
+    minWidthPx: Float,
+    strokeWidthPx: Float,
+): Float {
+    if (trueHalfWidthPx <= 0f) return 0f
+    val floorHalf = maxOf(minWidthPx, strokeWidthPx * KEYWAY_MIN_WIDTH_STROKES) / 2f
+    if (hostRadiusPx <= 0f) return maxOf(trueHalfWidthPx, floorHalf)
+    return maxOf(trueHalfWidthPx, minOf(floorHalf, hostRadiusPx * MAX_KEYWAY_FRAC_OF_HOST_DIA))
+        .coerceAtMost(hostRadiusPx)
+}
+
+/**
+ * Minimum drawn axial length for a slot whose end arcs reach [halfWidthPx] inward along the axis —
+ * one arc when the slot is open at its referenced face (that face closes the other end), two when
+ * it floats. Pass the AXIAL half-width: the arcs are ellipses, and this is the x term.
+ *
+ * Guards authored geometry, not the scale split: a keyway shorter than half its own width would
+ * otherwise run its arcs past its straight walls and invert the slot.
+ */
+fun minKeywaySlotLenPx(halfWidthPx: Float, openEnd: Boolean): Float =
+    halfWidthPx * (if (openEnd) 1f else 2f)

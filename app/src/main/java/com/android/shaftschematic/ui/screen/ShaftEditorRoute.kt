@@ -1,1 +1,364 @@
-Ly8gZmlsZTogYXBwL3NyYy9tYWluL2phdmEvY29tL2FuZHJvaWQvc2hhZnRzY2hlbWF0aWMvdWkvc2NyZWVuL1NoYWZ0RWRpdG9yUm91dGUua3QKcGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5zY3JlZW4KCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkJveAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Sb3cKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuZmlsbE1heEhlaWdodAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5maWxsTWF4U2l6ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC53aWR0aAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuRXhwZXJpbWVudGFsTWF0ZXJpYWwzQXBpCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5NYXRlcmlhbFRoZW1lCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5TbmFja2JhckR1cmF0aW9uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5TbmFja2Jhckhvc3QKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlNuYWNrYmFySG9zdFN0YXRlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5TbmFja2JhclJlc3VsdAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuU3VyZmFjZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuVmVydGljYWxEaXZpZGVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9zYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2l0aW9uTG9jYWxQcm92aWRlcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLmNvbGxlY3RBc1N0YXRlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuZ2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5tdXRhYmxlU3RhdGVPZgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnJlbWVtYmVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUucmVtZW1iZXJDb3JvdXRpbmVTY29wZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnNhdmVhYmxlLnJlbWVtYmVyU2F2ZWFibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5zZXRWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5BbGlnbm1lbnQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuTW9kaWZpZXIKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnVpLmFkYXB0aXZlLkxvY2FsU2lkZWJhclBlcm1hbmVudAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudWkuYWRhcHRpdmUuY3VycmVudFdpbmRvd1dpZHRoQ2xhc3MKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnVpLmFkYXB0aXZlLnR3b1BhbmUKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnVpLmlucHV0LlRhcGVyQ2FsY1ZhbHVlcwppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudWkuaW5wdXQuVGFwZXJTaWRlCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS51dGlsLmJ1aWxkVGFwZXJUaXRsZUJ5SWQKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnVpLnZpZXdtb2RlbC5TaGFmdFZpZXdNb2RlbAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudWkudmlld21vZGVsLlNwZWNUYXJnZXQKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnVpLnZpZXdtb2RlbC5hZGRUYXBlckF0CmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS52aWV3bW9kZWwuYXBwbHlUYXBlckNhbGNWYWx1ZXMKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5sYXVuY2gKCi8qKgogKiBBZGRzIGEgbmV3IHRhcGVyIGZyb20gYSBzb2x2ZWQgY2FsY3VsYXRvciBhdCBbc2lkZV0gdGhyb3VnaCB0aGUgT05FIGFkZCBwYXRoLCBzbyBib2RpZXMgc3BsaXQgYW5kCiAqIHRoZSBuZXcgY2FyZCBpcyBzZWxlY3RlZCBleGFjdGx5IGFzIGFuIEFkZCBkaWFsb2cncyB3b3VsZCBiZS4KICovCmludGVybmFsIGZ1biBTaGFmdFZpZXdNb2RlbC5hZGRUYXBlckZyb21DYWxjKAogICAgdmFsdWVzOiBUYXBlckNhbGNWYWx1ZXMsCiAgICBzaWRlOiBUYXBlclNpZGUsCiAgICB0YXJnZXQ6IFNwZWNUYXJnZXQgPSBTcGVjVGFyZ2V0Lk9SSUdJTkFMLAopIHsKICAgIHZhbCB0YXBlciA9IG5ld1RhcGVyRnJvbUNhbGMoc3BlY1ZhbHVlKHRhcmdldCksIHZhbHVlcywgc2lkZSkKICAgIGFkZFRhcGVyQXQoCiAgICAgICAgc3RhcnRNbSA9IHRhcGVyLnN0YXJ0RnJvbUFmdE1tLAogICAgICAgIGxlbmd0aE1tID0gdGFwZXIubGVuZ3RoTW0sCiAgICAgICAgc3RhcnREaWFNbSA9IHRhcGVyLnN0YXJ0RGlhTW0sCiAgICAgICAgZW5kRGlhTW0gPSB0YXBlci5lbmREaWFNbSwKICAgICAgICByYXRlVGV4dCA9IHRhcGVyLnRhcGVyUmF0ZVRleHQsCiAgICAgICAgcmVmZXJlbmNlID0gdGFwZXIuYXV0aG9yZWRSZWZlcmVuY2UsCiAgICAgICAgdGFyZ2V0ID0gdGFyZ2V0LAogICAgICAgIHJhdGVNYW51YWwgPSB0YXBlci50YXBlclJhdGVNYW51YWwsCiAgICApCn0KCi8qKgogKiBTaGFmdEVkaXRvclJvdXRlCiAqCiAqIFRvcC1sZXZlbCBjb250YWluZXIgZm9yIHRoZSBlZGl0b3IgZG9jdW1lbnQgdmlld3M6CiAqIFNjaGVtYXRpYyAoc2hhZnQgZWRpdG9yKSwgUnVub3V0IFNoZWV0LCBXZWFyIERvY3VtZW50LCBVbmRlcmN1dCBEcmF3aW5nLCBGaW5hbCBTY2hlbWF0aWMsCiAqIGFuZCBDb25zb2xpZGF0ZWQgT3V0cHV0LgogKgogKiAjIyBOYXZpZ2F0aW9uIG1vZGVsCiAqIE9uIGEgQ09NUEFDVCBvciBNRURJVU0gd2luZG93IG5hdmlnYXRpb24gaXMgaGFuZGxlZCBieSBbRWRpdG9yU2lkZWJhck92ZXJsYXldLCBhIG1vZGFsCiAqIG92ZXJsYXkgZHJhd2VyLiBUaGUgc2lkZWJhciBuZXZlciBkaXNwbGFjZXMgY29udGVudCDigJQgaXQgc2xpZGVzIGluIGZyb20gdGhlIGxlZnQgYW5kCiAqIG92ZXJsYXlzIHRoZSBjb250ZW50IHdpdGggYSBzY3JpbS4gQ29udGVudCBhbHdheXMgb2NjdXBpZXMgdGhlIGZ1bGwgc2NyZWVuIHdpZHRoLgogKgogKiBUaGlzIGF2b2lkcyB0aGUgImNydXNoZWQgY29udGVudCIgcHJvYmxlbSB0aGF0IG9jY3VycyB3aXRoIGEgcGVyc2lzdGVudCBzaWRlIHJhaWwKICogb24gcGhvbmVzLCBlc3BlY2lhbGx5IHNtYWxsZXIgZGV2aWNlcy4KICoKICogQW4gRVhQQU5ERUQgd2luZG93IGhhcyB0aGUgcm9vbSwgc28gdGhlIHNhbWUgW0VkaXRvclNpZGViYXJQYW5lbF0gaXMgbGFpZCBvdXQgUEVSTUFORU5UTFkKICogYmVzaWRlIHRoZSB0YWIgY29udGVudCDigJQgbm8gc2NyaW0sIG5vIG9wZW4vY2xvc2Ugc3RhdGUsIGEgdGFiIHRhcCBqdXN0IHN3aXRjaGVzLiBUaGUgdGFiCiAqIGNvbnRlbnQgaXMgY29tcG9zZWQgdW5kZXIgW0xvY2FsU2lkZWJhclBlcm1hbmVudF0gYHRydWVgLCB3aGljaCBpcyBob3cgZWFjaCB0YWIncyB0b29sYmFyCiAqIGtub3dzIHRvIGRyb3AgaXRzIGhhbWJ1cmdlcjogdGhlIHBhbmVsIGlzIGFscmVhZHkgb24gc2NyZWVuLCBzbyB0aGVyZSBpcyBub3RoaW5nIHRvIG9wZW4uCiAqIGBzaWRlYmFyT3BlbmAgaXMgc3RpbGwgcmVtZW1iZXJlZCBhbmQgc2ltcGx5IGdvZXMgdW5yZWFkIHRoZXJlLCBzbyBzaHJpbmtpbmcgYmFjayB0byBvbmUKICogcGFuZSByZXN0b3JlcyB0aGUgb3ZlcmxheSBleGFjdGx5IGFzIGl0IHdhcy4KICoKICogIyMgIkJ1aWx0IiBkZWZpbml0aW9uCiAqIFRoZSBSdW5vdXQsIFdlYXIsIFVuZGVyY3V0LCBGaW5hbCBTY2hlbWF0aWMsIGFuZCBDb25zb2xpZGF0ZWQgT3V0cHV0IHRhYnMgYXJlIGVuYWJsZWQgb25jZQogKiB0aGUgc3BlYyBoYXMg4omlMSBjb21wb25lbnQgYW5kIGEgbm9uLXplcm8gT0FMLiBJZiB0aGUgc2hhZnQgbG9zZXMgImJ1aWx0IiBzdGF0dXMgKGFsbAogKiBjb21wb25lbnRzIGRlbGV0ZWQpIHRoZSBhY3RpdmUgdGFiIHJldmVydHMgdG8gU2NoZW1hdGljIGF1dG9tYXRpY2FsbHkuCiAqLwpAT3B0SW4oRXhwZXJpbWVudGFsTWF0ZXJpYWwzQXBpOjpjbGFzcykKQENvbXBvc2FibGUKZnVuIFNoYWZ0RWRpdG9yUm91dGUoCiAgICB2bTogU2hhZnRWaWV3TW9kZWwsCiAgICBvbk5hdmlnYXRlSG9tZTogKCkgLT4gVW5pdCwKICAgIG9uTmV3OiAoKSAtPiBVbml0LAogICAgb25PcGVuOiAoKSAtPiBVbml0LAogICAgb25TYXZlOiAoKSAtPiBVbml0LAogICAgb25TYXZlQXM6ICgpIC0+IFVuaXQgPSB7fSwKICAgIC8qKgogICAgICogVGFwIG9uIHRoZSBkb2N1bWVudCB0aXRsZSBzdHJpcC4gT25lIGFjdGlvbiBmb3IgZXZlcnkgdGFiIOKAlCB0aGUgZGVjaXNpb24gYmV0d2VlbiBuYW1pbmcKICAgICAqIGFuIHVuc2F2ZWQgZG9jdW1lbnQgYW5kIHJlbmFtaW5nIGEgc2F2ZWQgb25lIGJlbG9uZ3MgdG8gdGhlIG5hdiBsYXllciwgd2hpY2ggb3ducyBib3RoCiAgICAgKiBkZXN0aW5hdGlvbnM7IGEgcGVyLXRhYiBicmFuY2ggaGVyZSB3b3VsZCBsZXQgdGhlIHNhbWUgc3RyaXAgbWVhbiBkaWZmZXJlbnQgdGhpbmdzLgogICAgICovCiAgICBvblRpdGxlQ2xpY2s6ICgoKSAtPiBVbml0KT8gPSBudWxsLAogICAgLyoqIE9wZW4gIkR1cGxpY2F0ZSBmb3IgbWF0ZSIg4oCUIHdyaXRlcyBhIHNpYmxpbmcgZG9jdW1lbnQ7IHRoZSBzZXNzaW9uIGlzIHVudG91Y2hlZC4gKi8KICAgIG9uRHVwbGljYXRlRm9yTWF0ZTogKCkgLT4gVW5pdCA9IHt9LAogICAgLyoqIENsb3NlIHRoZSBjdXJyZW50IGRvY3VtZW50IChndWFyZGVkIGZvciB1bnNhdmVkIHdvcmspIGFuZCByZXR1cm4gdG8gU3RhcnQuICovCiAgICBvbkNsb3NlRG9jdW1lbnQ6ICgpIC0+IFVuaXQgPSB7fSwKICAgIG9uT3BlblNldHRpbmdzOiAoKSAtPiBVbml0LAogICAgLyoqIE9wZW4gdGhlIEhlbHAgJiBGQVEgc2NyZWVuIGZyb20gdGhlIHNpZGViYXIncyB0b29scyBncm91cC4gKi8KICAgIG9uT3BlbkhlbHA6ICgpIC0+IFVuaXQgPSB7fSwKICAgIC8qKgogICAgICogT3BlbiBIZWxwIGF0IG9uZSB0b3BpYyDigJQgdGhlICI/IiBidXR0b24gdGhlIFJ1bm91dCwgV2VhciwgVW5kZXJjdXQgYW5kIENvbnNvbGlkYXRlZAogICAgICogT3V0cHV0IHRhYnMgY2FycnkuIFRoZSBzYW1lIHNjcmVlbiBhcyBbb25PcGVuSGVscF0sIHJlYWNoZWQgd2l0aCBpdHMgYHRvcGljYCBhcmd1bWVudAogICAgICogc2V0OyBhIHNlY29uZCBIZWxwIGNoYW5uZWwgd291bGQgbGV0IHRoZSB0d28gZHJpZnQgYXBhcnQuCiAgICAgKi8KICAgIG9uT3BlbkhlbHBUb3BpYzogKFN0cmluZykgLT4gVW5pdCA9IHt9LAogICAgb25PcGVuRGV2ZWxvcGVyT3B0aW9uczogKCkgLT4gVW5pdCwKICAgIC8qKiBFeHBvcnQgdGhlIG1haW4gc2hhZnQgc2NoZW1hdGljIFBERiAoZ29lcyB0byBleGlzdGluZyBwcmV2aWV3L1NBRiBmbG93KS4gKi8KICAgIG9uRXhwb3J0UGRmOiAoKSAtPiBVbml0LAogICAgLyoqCiAgICAgKiBFeHBvcnQgdGhlIEZJTkFMIGRyYXdpbmcncyBzY2hlbWF0aWMgUERGIOKAlCB0aGUgc2FtZSBwcmV2aWV3L1NBRiBmbG93LCB3aXRoIHRoZSBmaW5hbAogICAgICogdGFyZ2V0IGNhcnJpZWQgaW4gaXRzIHJvdXRlIHNvIHRoZSBzaGVldCBwcmV2aWV3ZWQgYW5kIHRoZSBmaWxlIHdyaXR0ZW4gYXJlIHRoZSBzYW1lCiAgICAgKiBnZW9tZXRyeS4gRGVmYXVsdGVkIHRvIGEgbm8tb3Agc28gYSBob3N0IHRoYXQgbmV2ZXIgcmVhY2hlcyB0aGUgRmluYWwgdGFiIGlzIHVuYWZmZWN0ZWQuCiAgICAgKi8KICAgIG9uRXhwb3J0RmluYWxQZGY6ICgpIC0+IFVuaXQgPSB7fSwKKSB7CiAgICB2YXIgYWN0aXZlVGFiIGJ5IHJlbWVtYmVyU2F2ZWFibGUgeyBtdXRhYmxlU3RhdGVPZihFZGl0b3JUYWIuU0NIRU1BVElDKSB9CiAgICB2YXIgc2lkZWJhck9wZW4gYnkgcmVtZW1iZXJTYXZlYWJsZSB7IG11dGFibGVTdGF0ZU9mKGZhbHNlKSB9CiAgICAvLyBTdGFuZGFsb25lIHNob3AtZmxvb3IgdG9vbCwgcmVhY2hhYmxlIGZyb20gZXZlcnkgdGFiOyB0aGUgZGlhbG9nIG93bnMgaXRzIG93biBibGFuawogICAgLy8gc3RhdGUsIHNvIGFsbCB0aGUgcm91dGUgaG9sZHMgaXMgd2hldGhlciBpdCBpcyBvcGVuLgogICAgdmFyIGtleXdheUNhbGNPcGVuIGJ5IHJlbWVtYmVyU2F2ZWFibGUgeyBtdXRhYmxlU3RhdGVPZihmYWxzZSkgfQogICAgLy8gU2FtZSBwb3N0dXJlIGFzIHRoZSBrZXl3YXkgY2FsY3VsYXRvciB1bnRpbCBpdHMgQXBwbHksIHdoaWNoIG5hbWVzIHRoZSBkcmF3aW5nIGl0IHdyaXRlcyB0by4KICAgIHZhciB0YXBlckNhbGNPcGVuIGJ5IHJlbWVtYmVyU2F2ZWFibGUgeyBtdXRhYmxlU3RhdGVPZihmYWxzZSkgfQogICAgdmFyIGNvbnZlcnRlck9wZW4gYnkgcmVtZW1iZXJTYXZlYWJsZSB7IG11dGFibGVTdGF0ZU9mKGZhbHNlKSB9CiAgICB2YXIgZnJhY3Rpb25DaGFydE9wZW4gYnkgcmVtZW1iZXJTYXZlYWJsZSB7IG11dGFibGVTdGF0ZU9mKGZhbHNlKSB9CgogICAgdmFsIHNwZWMgYnkgdm0uc3BlYy5jb2xsZWN0QXNTdGF0ZSgpCiAgICB2YWwgZmluYWxTcGVjIGJ5IHZtLmZpbmFsU3BlYy5jb2xsZWN0QXNTdGF0ZSgpCiAgICB2YWwgc2VsZWN0ZWRDb21wb25lbnRJZCBieSB2bS5zZWxlY3RlZENvbXBvbmVudElkLmNvbGxlY3RBc1N0YXRlKCkKICAgIHZhbCB1bml0IGJ5IHZtLnVuaXQuY29sbGVjdEFzU3RhdGUoKQogICAgLy8gVGhlIGNhbGN1bGF0b3IgaXMgcmVhY2hhYmxlIGZyb20gZXZlcnkgdGFiLCBhbmQgb25seSBTaGFmdFJvdXRlIGNvbGxlY3RzIHRoZSBWaWV3TW9kZWwncwogICAgLy8gc25hY2tiYXIgZXZlbnRzLCBzbyB0aGUgVW5kbyBmb3IgaXRzIEFwcGx5IGlzIGhvc3RlZCBoZXJlIHdoZXJlIGV2ZXJ5IHRhYiBzaG93cyBpdC4KICAgIHZhbCBjYWxjU25hY2tiYXIgPSByZW1lbWJlciB7IFNuYWNrYmFySG9zdFN0YXRlKCkgfQogICAgdmFsIHNjb3BlID0gcmVtZW1iZXJDb3JvdXRpbmVTY29wZSgpCiAgICB2YWwgaXNCdWlsdCA9IHJlbWVtYmVyKHNwZWMuYm9kaWVzLCBzcGVjLnRhcGVycywgc3BlYy50aHJlYWRzLCBzcGVjLmxpbmVycywgc3BlYy5vdmVyYWxsTGVuZ3RoTW0pIHsKICAgICAgICAoc3BlYy5ib2RpZXMuaXNOb3RFbXB0eSgpIHx8IHNwZWMudGFwZXJzLmlzTm90RW1wdHkoKSB8fAogICAgICAgICAgICBzcGVjLnRocmVhZHMuaXNOb3RFbXB0eSgpIHx8IHNwZWMubGluZXJzLmlzTm90RW1wdHkoKSkgJiYKICAgICAgICAgICAgc3BlYy5vdmVyYWxsTGVuZ3RoTW0gPiAwZgogICAgfQoKICAgIC8vIFNuYXAgYmFjayB0byBTY2hlbWF0aWMgd2hlbiBzaGFmdCBpcyBubyBsb25nZXIgYnVpbHQKICAgIGlmICghaXNCdWlsdCAmJiBhY3RpdmVUYWIgIT0gRWRpdG9yVGFiLlNDSEVNQVRJQykgewogICAgICAgIGFjdGl2ZVRhYiA9IEVkaXRvclRhYi5TQ0hFTUFUSUMKICAgIH0KCiAgICAvLyBSZXRpcmVtZW50IGZhbGxiYWNrOiBpZiBXRUFSX1RBQl9FTkFCTEVEIGlzIHR1cm5lZCBvZmYsIGEgcmVzdG9yZWQgc2Vzc2lvbiB3aG9zZQogICAgLy8gYWN0aXZlIHRhYiB3YXMgV2VhciBsYW5kcyBvbiB0aGUgUnVub3V0IHRhYi4KICAgIGlmICghV0VBUl9UQUJfRU5BQkxFRCAmJiBhY3RpdmVUYWIgPT0gRWRpdG9yVGFiLldFQVIpIHsKICAgICAgICBhY3RpdmVUYWIgPSBFZGl0b3JUYWIuUlVOT1VUCiAgICB9CgogICAgLy8gT25lIGFkYXB0aXZlIGRlY2lzaW9uIGZvciB0aGUgd2hvbGUgY29udGFpbmVyOyBzZWUgYGRvY3MvY29udHJhY3RzL0FkYXB0aXZlLm1kYC4KICAgIHZhbCBzaWRlYmFyUGVybWFuZW50ID0gY3VycmVudFdpbmRvd1dpZHRoQ2xhc3MoKS50d29QYW5lCgogICAgdmFsIG9uVGFiU2VsZWN0ZWQ6IChFZGl0b3JUYWIpIC0+IFVuaXQgPSB7IHRhYiAtPgogICAgICAgIGlmIChpc0J1aWx0IHx8IHRhYiA9PSBFZGl0b3JUYWIuU0NIRU1BVElDKSBhY3RpdmVUYWIgPSB0YWIKICAgIH0KCiAgICAvLyBUaGUgYWN0aXZlIGRvY3VtZW50LiBDb21wb3NlZCBmcm9tIGV4YWN0bHkgb25lIHBsYWNlIGJlbG93LCBhdCBldmVyeSB3aWR0aC4KICAgIHZhbCB0YWJDb250ZW50OiBAQ29tcG9zYWJsZSAoKSAtPiBVbml0ID0gewogICAgICAgIHdoZW4gKGFjdGl2ZVRhYikgewogICAgICAgICAgICBFZGl0b3JUYWIuU0NIRU1BVElDIC0+IFNoYWZ0Um91dGUoCiAgICAgICAgICAgICAgICB2bSA9IHZtLAogICAgICAgICAgICAgICAgb25OZXcgPSBvbk5ldywKICAgICAgICAgICAgICAgIG9uT3BlbiA9IG9uT3BlbiwKICAgICAgICAgICAgICAgIG9uU2F2ZSA9IG9uU2F2ZSwKICAgICAgICAgICAgICAgIG9uU2F2ZUFzID0gb25TYXZlQXMsCiAgICAgICAgICAgICAgICBvblRpdGxlQ2xpY2sgPSBvblRpdGxlQ2xpY2ssCiAgICAgICAgICAgICAgICBvbkR1cGxpY2F0ZUZvck1hdGUgPSBvbkR1cGxpY2F0ZUZvck1hdGUsCiAgICAgICAgICAgICAgICBvbkNsb3NlRG9jdW1lbnQgPSBvbkNsb3NlRG9jdW1lbnQsCiAgICAgICAgICAgICAgICBvbkV4cG9ydFBkZiA9IG9uRXhwb3J0UGRmLAogICAgICAgICAgICAgICAgb25PcGVuU2V0dGluZ3MgPSBvbk9wZW5TZXR0aW5ncywKICAgICAgICAgICAgICAgIG9uT3BlbkRldmVsb3Blck9wdGlvbnMgPSBvbk9wZW5EZXZlbG9wZXJPcHRpb25zLAogICAgICAgICAgICAgICAgb25PcGVuU2lkZWJhciA9IHsgc2lkZWJhck9wZW4gPSB0cnVlIH0sCiAgICAgICAgICAgICkKCiAgICAgICAgICAgIEVkaXRvclRhYi5SVU5PVVQgLT4gUnVub3V0Um91dGUoCiAgICAgICAgICAgICAgICB2bSA9IHZtLAogICAgICAgICAgICAgICAgb25PcGVuU2lkZWJhciA9IHsgc2lkZWJhck9wZW4gPSB0cnVlIH0sCiAgICAgICAgICAgICAgICBvblNhdmUgPSBvblNhdmUsCiAgICAgICAgICAgICAgICBvblRpdGxlQ2xpY2sgPSBvblRpdGxlQ2xpY2ssCiAgICAgICAgICAgICAgICBvbk9wZW5IZWxwVG9waWMgPSBvbk9wZW5IZWxwVG9waWMsCiAgICAgICAgICAgICkKCiAgICAgICAgICAgIEVkaXRvclRhYi5XRUFSIC0+IFdlYXJSb3V0ZSgKICAgICAgICAgICAgICAgIHZtID0gdm0sCiAgICAgICAgICAgICAgICBvbk9wZW5TaWRlYmFyID0geyBzaWRlYmFyT3BlbiA9IHRydWUgfSwKICAgICAgICAgICAgICAgIG9uU2F2ZSA9IG9uU2F2ZSwKICAgICAgICAgICAgICAgIG9uVGl0bGVDbGljayA9IG9uVGl0bGVDbGljaywKICAgICAgICAgICAgICAgIG9uT3BlbkhlbHBUb3BpYyA9IG9uT3BlbkhlbHBUb3BpYywKICAgICAgICAgICAgKQoKICAgICAgICAgICAgRWRpdG9yVGFiLlVOREVSQ1VUIC0+IFVuZGVyY3V0Um91dGUoCiAgICAgICAgICAgICAgICB2bSA9IHZtLAogICAgICAgICAgICAgICAgb25PcGVuU2lkZWJhciA9IHsgc2lkZWJhck9wZW4gPSB0cnVlIH0sCiAgICAgICAgICAgICAgICBvblNhdmUgPSBvblNhdmUsCiAgICAgICAgICAgICAgICBvblRpdGxlQ2xpY2sgPSBvblRpdGxlQ2xpY2ssCiAgICAgICAgICAgICAgICBvbk9wZW5IZWxwVG9waWMgPSBvbk9wZW5IZWxwVG9waWMsCiAgICAgICAgICAgICkKCiAgICAgICAgICAgIEVkaXRvclRhYi5GSU5BTCAtPiBGaW5hbFJvdXRlKAogICAgICAgICAgICAgICAgdm0gPSB2bSwKICAgICAgICAgICAgICAgIG9uT3BlblNpZGViYXIgPSB7IHNpZGViYXJPcGVuID0gdHJ1ZSB9LAogICAgICAgICAgICAgICAgb25TYXZlID0gb25TYXZlLAogICAgICAgICAgICAgICAgb25OZXcgPSBvbk5ldywKICAgICAgICAgICAgICAgIG9uT3BlbiA9IG9uT3BlbiwKICAgICAgICAgICAgICAgIG9uU2F2ZUFzID0gb25TYXZlQXMsCiAgICAgICAgICAgICAgICBvbkR1cGxpY2F0ZUZvck1hdGUgPSBvbkR1cGxpY2F0ZUZvck1hdGUsCiAgICAgICAgICAgICAgICBvbkNsb3NlRG9jdW1lbnQgPSBvbkNsb3NlRG9jdW1lbnQsCiAgICAgICAgICAgICAgICBvbkV4cG9ydEZpbmFsUGRmID0gb25FeHBvcnRGaW5hbFBkZiwKICAgICAgICAgICAgICAgIG9uT3BlblNldHRpbmdzID0gb25PcGVuU2V0dGluZ3MsCiAgICAgICAgICAgICAgICBvbk9wZW5EZXZlbG9wZXJPcHRpb25zID0gb25PcGVuRGV2ZWxvcGVyT3B0aW9ucywKICAgICAgICAgICAgKQoKICAgICAgICAgICAgRWRpdG9yVGFiLk9VVFBVVCAtPiBPdXRwdXRSb3V0ZSgKICAgICAgICAgICAgICAgIHZtID0gdm0sCiAgICAgICAgICAgICAgICBvbk9wZW5TaWRlYmFyID0geyBzaWRlYmFyT3BlbiA9IHRydWUgfSwKICAgICAgICAgICAgICAgIG9uT3BlblJ1bm91dFRhYiA9IHsgYWN0aXZlVGFiID0gRWRpdG9yVGFiLlJVTk9VVCB9LAogICAgICAgICAgICAgICAgb25TYXZlID0gb25TYXZlLAogICAgICAgICAgICAgICAgb25UaXRsZUNsaWNrID0gb25UaXRsZUNsaWNrLAogICAgICAgICAgICAgICAgb25PcGVuSGVscFRvcGljID0gb25PcGVuSGVscFRvcGljLAogICAgICAgICAgICApCiAgICAgICAgfQogICAgfQoKICAgIC8vIEZ1bGwtc2l6ZSBCb3ggc28gdGhlIHNpZGViYXIgY2FuIG92ZXJsYXkgdGhlIGNvbnRlbnQKICAgIEJveChNb2RpZmllci5maWxsTWF4U2l6ZSgpKSB7CgogICAgICAgIC8vIFRoZSB0YWIgY29udGVudCBoYXMgT05FIGNhbGwgc2l0ZSBhdCBldmVyeSB3aWR0aCwgYW5kIG9ubHkgdGhlIHBlcm1hbmVudCBwYW5lbCBiZXNpZGUKICAgICAgICAvLyBpdCBjb21lcyBhbmQgZ29lcy4gYHJlbWVtYmVyU2F2ZWFibGVgIGtleXMgaXRzIHZhbHVlcyBieSB0aGUgY29tcG9zaXRpb24gUEFUSCwgc28gYQogICAgICAgIC8vIHRhYiBjb21wb3NlZCBmcm9tIGEgZGlmZmVyZW50IGJyYW5jaCBwZXIgd2lkdGggY2xhc3MgcmVhZHMgbm9uZSBvZiB0aGUgb3RoZXIgYnJhbmNoJ3MKICAgICAgICAvLyBzYXZlZCBzdGF0ZTogYSByb3RhdGlvbiBhY3Jvc3MgdGhlIEVYUEFOREVEIGJvdW5kYXJ5IHdvdWxkIHJlc2V0IGV2ZXJ5IHRhYidzIHN3aXRjaGVzCiAgICAgICAgLy8gYW5kIHBhZ2VzLCBhbmQgdGhlIHVucmVhZCB2YWx1ZXMsIHNhdmVkIGFnYWluLCB3b3VsZCBjb21lIGJhY2sgb24gdGhlIG5leHQgcm90YXRpb24KICAgICAgICAvLyAob24tZGV2aWNlIHJlcG9ydCDigJQgYSBCbGFuayBkcmFmdCBzd2l0Y2ggcmVhZGluZyBPTiwgT0ZGLCBPTiBvdmVyIHR3byByb3RhdGlvbnMpLgogICAgICAgIFJvdyhNb2RpZmllci5maWxsTWF4U2l6ZSgpKSB7CiAgICAgICAgICAgIGlmIChzaWRlYmFyUGVybWFuZW50KSB7CiAgICAgICAgICAgICAgICAvLyDilIDilIAgUGVybWFuZW50IHNpZGViYXI6IHRoZSBwYW5lbCBkaXNwbGFjZXMgdGhlIGNvbnRlbnQgcmF0aGVyIHRoYW4gY292ZXJpbmcgaXQg4pSA4pSACiAgICAgICAgICAgICAgICBTdXJmYWNlKAogICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIKICAgICAgICAgICAgICAgICAgICAgICAgLmZpbGxNYXhIZWlnaHQoKQogICAgICAgICAgICAgICAgICAgICAgICAud2lkdGgoRURJVE9SX1NJREVCQVJfUEVSTUFORU5UX1dJRFRIKSwKICAgICAgICAgICAgICAgICAgICBjb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUuc3VyZmFjZSwKICAgICAgICAgICAgICAgICkgewogICAgICAgICAgICAgICAgICAgIEVkaXRvclNpZGViYXJQYW5lbCgKICAgICAgICAgICAgICAgICAgICAgICAgc2VsZWN0ZWRUYWIgPSBhY3RpdmVUYWIsCiAgICAgICAgICAgICAgICAgICAgICAgIHJ1bm91dEVuYWJsZWQgPSBpc0J1aWx0LAogICAgICAgICAgICAgICAgICAgICAgICBvblRhYlNlbGVjdGVkID0gb25UYWJTZWxlY3RlZCwKICAgICAgICAgICAgICAgICAgICAgICAgb25Ib21lID0gb25OYXZpZ2F0ZUhvbWUsCiAgICAgICAgICAgICAgICAgICAgICAgIG9uU2V0dGluZ3MgPSBvbk9wZW5TZXR0aW5ncywKICAgICAgICAgICAgICAgICAgICAgICAgb25LZXl3YXlDYWxjdWxhdG9yID0geyBrZXl3YXlDYWxjT3BlbiA9IHRydWUgfSwKICAgICAgICAgICAgICAgICAgICAgICAgb25UYXBlckNhbGN1bGF0b3IgPSB7IHRhcGVyQ2FsY09wZW4gPSB0cnVlIH0sCiAgICAgICAgICAgICAgICAgICAgICAgIG9uVW5pdENvbnZlcnRlciA9IHsgY29udmVydGVyT3BlbiA9IHRydWUgfSwKICAgICAgICAgICAgICAgICAgICAgICAgb25GcmFjdGlvbkNoYXJ0ID0geyBmcmFjdGlvbkNoYXJ0T3BlbiA9IHRydWUgfSwKICAgICAgICAgICAgICAgICAgICAgICAgb25IZWxwID0gb25PcGVuSGVscCwKICAgICAgICAgICAgICAgICAgICAgICAgLy8gTm90aGluZyB0byBjbG9zZSDigJQgdGhlIHBhbmVsIHN0YXlzIHB1dCBhbmQgdGhlIHNlbGVjdGlvbiBtb3Zlcy4KICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgVmVydGljYWxEaXZpZGVyKG1vZGlmaWVyID0gTW9kaWZpZXIuZmlsbE1heEhlaWdodCgpKQogICAgICAgICAgICB9CgogICAgICAgICAgICAvLyDilIDilIAgQWN0aXZlIGRvY3VtZW50ICh0aGUgZnVsbCB3aWR0aCB3aXRob3V0IHRoZSBwZXJtYW5lbnQgcGFuZWwpIOKUgOKUgOKUgOKUgOKUgOKUgAogICAgICAgICAgICBCb3goTW9kaWZpZXIud2VpZ2h0KDFmKS5maWxsTWF4SGVpZ2h0KCkpIHsKICAgICAgICAgICAgICAgIENvbXBvc2l0aW9uTG9jYWxQcm92aWRlcihMb2NhbFNpZGViYXJQZXJtYW5lbnQgcHJvdmlkZXMgc2lkZWJhclBlcm1hbmVudCkgewogICAgICAgICAgICAgICAgICAgIHRhYkNvbnRlbnQoKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgICAgICBpZiAoIXNpZGViYXJQZXJtYW5lbnQpIHsKICAgICAgICAgICAgLy8g4pSA4pSAIE92ZXJsYXkgc2lkZWJhciAobW9kYWwgcGFuZWwgd2hlbiBvcGVuKSDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIAKICAgICAgICAgICAgRWRpdG9yU2lkZWJhck92ZXJsYXkoCiAgICAgICAgICAgICAgICBvcGVuID0gc2lkZWJhck9wZW4sCiAgICAgICAgICAgICAgICBzZWxlY3RlZFRhYiA9IGFjdGl2ZVRhYiwKICAgICAgICAgICAgICAgIHJ1bm91dEVuYWJsZWQgPSBpc0J1aWx0LAogICAgICAgICAgICAgICAgb25PcGVuID0geyBzaWRlYmFyT3BlbiA9IHRydWUgfSwKICAgICAgICAgICAgICAgIG9uQ2xvc2UgPSB7IHNpZGViYXJPcGVuID0gZmFsc2UgfSwKICAgICAgICAgICAgICAgIG9uVGFiU2VsZWN0ZWQgPSBvblRhYlNlbGVjdGVkLAogICAgICAgICAgICAgICAgb25Ib21lID0gb25OYXZpZ2F0ZUhvbWUsCiAgICAgICAgICAgICAgICBvblNldHRpbmdzID0gb25PcGVuU2V0dGluZ3MsCiAgICAgICAgICAgICAgICBvbktleXdheUNhbGN1bGF0b3IgPSB7IGtleXdheUNhbGNPcGVuID0gdHJ1ZSB9LAogICAgICAgICAgICAgICAgb25UYXBlckNhbGN1bGF0b3IgPSB7IHRhcGVyQ2FsY09wZW4gPSB0cnVlIH0sCiAgICAgICAgICAgICAgICBvblVuaXRDb252ZXJ0ZXIgPSB7IGNvbnZlcnRlck9wZW4gPSB0cnVlIH0sCiAgICAgICAgICAgICAgICBvbkZyYWN0aW9uQ2hhcnQgPSB7IGZyYWN0aW9uQ2hhcnRPcGVuID0gdHJ1ZSB9LAogICAgICAgICAgICAgICAgb25IZWxwID0gb25PcGVuSGVscCwKICAgICAgICAgICAgKQogICAgICAgIH0KCiAgICAgICAgaWYgKGtleXdheUNhbGNPcGVuKSB7CiAgICAgICAgICAgIEJvcmVLZXl3YXlDYWxjRGlhbG9nKAogICAgICAgICAgICAgICAgZGVmYXVsdFVuaXQgPSB1bml0LAogICAgICAgICAgICAgICAgb25EaXNtaXNzID0geyBrZXl3YXlDYWxjT3BlbiA9IGZhbHNlIH0sCiAgICAgICAgICAgICkKICAgICAgICB9CgogICAgICAgIGlmICh0YXBlckNhbGNPcGVuKSB7CiAgICAgICAgICAgIC8vIFRoZSBkcmF3aW5nIG9uIHNjcmVlbiwgZGVjaWRlZCBoZXJlIGFuZCBwYXNzZWQgZG93biBleHBsaWNpdGx5LiBUaGUgRmluYWwgdGFiIHdpdGgKICAgICAgICAgICAgLy8gbm8gZmluYWwgZHJhd2luZyB5ZXQgaGFzIG5vdGhpbmcgdG8gd3JpdGUgdG8sIHNvIHRoZSBsYWJlbCBzYXlzIE9yaWdpbmFsIGluc3RlYWQuCiAgICAgICAgICAgIHZhbCBvbkZpbmFsVGFiID0gYWN0aXZlVGFiID09IEVkaXRvclRhYi5GSU5BTAogICAgICAgICAgICB2YWwgY2FsY0ZpbmFsID0gZmluYWxTcGVjLnRha2VJZiB7IG9uRmluYWxUYWIgfQogICAgICAgICAgICB2YWwgY2FsY1RhcmdldCA9IGlmIChjYWxjRmluYWwgIT0gbnVsbCkgU3BlY1RhcmdldC5GSU5BTCBlbHNlIFNwZWNUYXJnZXQuT1JJR0lOQUwKICAgICAgICAgICAgVGFwZXJDYWxjRGlhbG9nKAogICAgICAgICAgICAgICAgZGVmYXVsdFVuaXQgPSB1bml0LAogICAgICAgICAgICAgICAgc3BlYyA9IGNhbGNGaW5hbCA/OiBzcGVjLAogICAgICAgICAgICAgICAgc2VsZWN0ZWRDb21wb25lbnRJZCA9IHNlbGVjdGVkQ29tcG9uZW50SWQsCiAgICAgICAgICAgICAgICBkcmF3aW5nTGFiZWwgPSB3aGVuIHsKICAgICAgICAgICAgICAgICAgICBjYWxjRmluYWwgIT0gbnVsbCAtPiAiT24gdGhlIEZpbmFsIGRyYXdpbmciCiAgICAgICAgICAgICAgICAgICAgZmluYWxTcGVjICE9IG51bGwgfHwgb25GaW5hbFRhYiAtPiAiT24gdGhlIE9yaWdpbmFsIGRyYXdpbmciCiAgICAgICAgICAgICAgICAgICAgZWxzZSAtPiBudWxsCiAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgb25BcHBseSA9IHsgY2hvaWNlLCB2YWx1ZXMgLT4KICAgICAgICAgICAgICAgICAgICB0YXBlckNhbGNPcGVuID0gZmFsc2UKICAgICAgICAgICAgICAgICAgICB2YWwgbWVzc2FnZSA9IHdoZW4gKGNob2ljZSkgewogICAgICAgICAgICAgICAgICAgICAgICBpcyBUYXBlckNhbGNDaG9pY2UuRXhpc3RpbmcgLT4gewogICAgICAgICAgICAgICAgICAgICAgICAgICAgdm0uYXBwbHlUYXBlckNhbGNWYWx1ZXMoY2hvaWNlLnRhcGVySWQsIHZhbHVlcywgY2FsY1RhcmdldCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhbCB0aXRsZSA9IGJ1aWxkVGFwZXJUaXRsZUJ5SWQodm0uc3BlY1ZhbHVlKGNhbGNUYXJnZXQpKVtjaG9pY2UudGFwZXJJZF0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICJBcHBsaWVkIHRvICR7dGl0bGUgPzogInRoZSB0YXBlciJ9IgogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgIGlzIFRhcGVyQ2FsY0Nob2ljZS5OZXdBdEVuZCAtPiB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB2bS5hZGRUYXBlckZyb21DYWxjKHZhbHVlcywgY2hvaWNlLnNpZGUsIGNhbGNUYXJnZXQpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAiQWRkZWQgYSB0YXBlciBhdCB0aGUgJHtjaG9pY2Uuc2lkZS5uYW1lfSBlbmQiCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgLy8gVW5kbyB0YWtlcyBiYWNrIHRoaXMgQXBwbHkgb3Igbm90aGluZywgbmV2ZXIgYW4gZWRpdCBtYWRlIHdoaWxlIGl0IHdhcyB1cC4KICAgICAgICAgICAgICAgICAgICB2YWwgZXhwZWN0ZWQgPSB2bS5jdXJyZW50RWRpdFN0YXRlKCkKICAgICAgICAgICAgICAgICAgICBzY29wZS5sYXVuY2ggewogICAgICAgICAgICAgICAgICAgICAgICBjYWxjU25hY2tiYXIuY3VycmVudFNuYWNrYmFyRGF0YT8uZGlzbWlzcygpCiAgICAgICAgICAgICAgICAgICAgICAgIHZhbCByZXN1bHQgPSBjYWxjU25hY2tiYXIuc2hvd1NuYWNrYmFyKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgbWVzc2FnZSA9IG1lc3NhZ2UsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBhY3Rpb25MYWJlbCA9ICJVbmRvIiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHdpdGhEaXNtaXNzQWN0aW9uID0gdHJ1ZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGR1cmF0aW9uID0gU25hY2tiYXJEdXJhdGlvbi5Mb25nLAogICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgICAgIGlmIChyZXN1bHQgPT0gU25hY2tiYXJSZXN1bHQuQWN0aW9uUGVyZm9ybWVkKSB2bS51bmRvRWRpdElmU3RpbGxBdChleHBlY3RlZCkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgb25EaXNtaXNzID0geyB0YXBlckNhbGNPcGVuID0gZmFsc2UgfSwKICAgICAgICAgICAgKQogICAgICAgIH0KCiAgICAgICAgU25hY2tiYXJIb3N0KGNhbGNTbmFja2JhciwgTW9kaWZpZXIuYWxpZ24oQWxpZ25tZW50LkJvdHRvbUNlbnRlcikpCgogICAgICAgIGlmIChjb252ZXJ0ZXJPcGVuKSB7CiAgICAgICAgICAgIFVuaXRDb252ZXJ0ZXJEaWFsb2coCiAgICAgICAgICAgICAgICBkZWZhdWx0VW5pdCA9IHVuaXQsCiAgICAgICAgICAgICAgICBvbkRpc21pc3MgPSB7IGNvbnZlcnRlck9wZW4gPSBmYWxzZSB9LAogICAgICAgICAgICApCiAgICAgICAgfQoKICAgICAgICBpZiAoZnJhY3Rpb25DaGFydE9wZW4pIHsKICAgICAgICAgICAgRnJhY3Rpb25DaGFydERpYWxvZyhvbkRpc21pc3MgPSB7IGZyYWN0aW9uQ2hhcnRPcGVuID0gZmFsc2UgfSkKICAgICAgICB9CiAgICB9Cn0K
+// file: app/src/main/java/com/android/shaftschematic/ui/screen/ShaftEditorRoute.kt
+package com.android.shaftschematic.ui.screen
+
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxHeight
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.width
+import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.SnackbarDuration
+import androidx.compose.material3.SnackbarHost
+import androidx.compose.material3.SnackbarHostState
+import androidx.compose.material3.SnackbarResult
+import androidx.compose.material3.Surface
+import androidx.compose.material3.VerticalDivider
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import com.android.shaftschematic.ui.adaptive.LocalSidebarPermanent
+import com.android.shaftschematic.ui.adaptive.currentWindowWidthClass
+import com.android.shaftschematic.ui.adaptive.twoPane
+import com.android.shaftschematic.ui.input.TaperCalcValues
+import com.android.shaftschematic.ui.input.TaperSide
+import com.android.shaftschematic.ui.util.buildTaperTitleById
+import com.android.shaftschematic.ui.viewmodel.ShaftViewModel
+import com.android.shaftschematic.ui.viewmodel.SpecTarget
+import com.android.shaftschematic.ui.viewmodel.addTaperAt
+import com.android.shaftschematic.ui.viewmodel.applyTaperCalcValues
+import kotlinx.coroutines.launch
+
+/**
+ * Adds a new taper from a solved calculator at [side] through the ONE add path, so bodies split and
+ * the new card is selected exactly as an Add dialog's would be.
+ */
+internal fun ShaftViewModel.addTaperFromCalc(
+    values: TaperCalcValues,
+    side: TaperSide,
+    target: SpecTarget = SpecTarget.ORIGINAL,
+) {
+    val taper = newTaperFromCalc(specValue(target), values, side)
+    addTaperAt(
+        startMm = taper.startFromAftMm,
+        lengthMm = taper.lengthMm,
+        startDiaMm = taper.startDiaMm,
+        endDiaMm = taper.endDiaMm,
+        rateText = taper.taperRateText,
+        reference = taper.authoredReference,
+        target = target,
+        rateManual = taper.taperRateManual,
+    )
+}
+
+/**
+ * ShaftEditorRoute
+ *
+ * Top-level container for the editor document views:
+ * Schematic (shaft editor), Runout Sheet, Wear Document, Undercut Drawing, Final Schematic,
+ * and Consolidated Output.
+ *
+ * ## Navigation model
+ * On a COMPACT or MEDIUM window navigation is handled by [EditorSidebarOverlay], a modal
+ * overlay drawer. The sidebar never displaces content — it slides in from the left and
+ * overlays the content with a scrim. Content always occupies the full screen width.
+ *
+ * This avoids the "crushed content" problem that occurs with a persistent side rail
+ * on phones, especially smaller devices.
+ *
+ * An EXPANDED window has the room, so the same [EditorSidebarPanel] is laid out PERMANENTLY
+ * beside the tab content — no scrim, no open/close state, a tab tap just switches. The tab
+ * content is composed under [LocalSidebarPermanent] `true`, which is how each tab's toolbar
+ * knows to drop its hamburger: the panel is already on screen, so there is nothing to open.
+ * `sidebarOpen` is still remembered and simply goes unread there, so shrinking back to one
+ * pane restores the overlay exactly as it was.
+ *
+ * ## "Built" definition
+ * The Runout, Wear, Undercut, Final Schematic, and Consolidated Output tabs are enabled once
+ * the spec has ≥1 component and a non-zero OAL. If the shaft loses "built" status (all
+ * components deleted) the active tab reverts to Schematic automatically.
+ */
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+fun ShaftEditorRoute(
+    vm: ShaftViewModel,
+    onNavigateHome: () -> Unit,
+    onNew: () -> Unit,
+    onOpen: () -> Unit,
+    onSave: () -> Unit,
+    onSaveAs: () -> Unit = {},
+    /**
+     * Tap on the document title strip. One action for every tab — the decision between naming
+     * an unsaved document and renaming a saved one belongs to the nav layer, which owns both
+     * destinations; a per-tab branch here would let the same strip mean different things.
+     */
+    onTitleClick: (() -> Unit)? = null,
+    /** Open "Duplicate for mate" — writes a sibling document; the session is untouched. */
+    onDuplicateForMate: () -> Unit = {},
+    /** Close the current document (guarded for unsaved work) and return to Start. */
+    onCloseDocument: () -> Unit = {},
+    onOpenSettings: () -> Unit,
+    /** Open the Help & FAQ screen from the sidebar's tools group. */
+    onOpenHelp: () -> Unit = {},
+    /**
+     * Open Help at one topic — the "?" button the Runout, Wear, Undercut and Consolidated
+     * Output tabs carry. The same screen as [onOpenHelp], reached with its `topic` argument
+     * set; a second Help channel would let the two drift apart.
+     */
+    onOpenHelpTopic: (String) -> Unit = {},
+    onOpenDeveloperOptions: () -> Unit,
+    /** Export the main shaft schematic PDF (goes to existing preview/SAF flow). */
+    onExportPdf: () -> Unit,
+    /**
+     * Export the FINAL drawing's schematic PDF — the same preview/SAF flow, with the final
+     * target carried in its route so the sheet previewed and the file written are the same
+     * geometry. Defaulted to a no-op so a host that never reaches the Final tab is unaffected.
+     */
+    onExportFinalPdf: () -> Unit = {},
+) {
+    var activeTab by rememberSaveable { mutableStateOf(EditorTab.SCHEMATIC) }
+    var sidebarOpen by rememberSaveable { mutableStateOf(false) }
+    // Standalone shop-floor tool, reachable from every tab; the dialog owns its own blank
+    // state, so all the route holds is whether it is open.
+    var keywayCalcOpen by rememberSaveable { mutableStateOf(false) }
+    // Same posture as the keyway calculator until its Apply, which names the drawing it writes to.
+    var taperCalcOpen by rememberSaveable { mutableStateOf(false) }
+    var converterOpen by rememberSaveable { mutableStateOf(false) }
+    var fractionChartOpen by rememberSaveable { mutableStateOf(false) }
+
+    val spec by vm.spec.collectAsState()
+    val finalSpec by vm.finalSpec.collectAsState()
+    val selectedComponentId by vm.selectedComponentId.collectAsState()
+    val unit by vm.unit.collectAsState()
+    // The calculator is reachable from every tab, and only ShaftRoute collects the ViewModel's
+    // snackbar events, so the Undo for its Apply is hosted here where every tab shows it.
+    val calcSnackbar = remember { SnackbarHostState() }
+    val scope = rememberCoroutineScope()
+    val isBuilt = remember(spec.bodies, spec.tapers, spec.threads, spec.liners, spec.overallLengthMm) {
+        (spec.bodies.isNotEmpty() || spec.tapers.isNotEmpty() ||
+            spec.threads.isNotEmpty() || spec.liners.isNotEmpty()) &&
+            spec.overallLengthMm > 0f
+    }
+
+    // Snap back to Schematic when shaft is no longer built
+    if (!isBuilt && activeTab != EditorTab.SCHEMATIC) {
+        activeTab = EditorTab.SCHEMATIC
+    }
+
+    // Retirement fallback: if WEAR_TAB_ENABLED is turned off, a restored session whose
+    // active tab was Wear lands on the Runout tab.
+    if (!WEAR_TAB_ENABLED && activeTab == EditorTab.WEAR) {
+        activeTab = EditorTab.RUNOUT
+    }
+
+    // One adaptive decision for the whole container; see `docs/contracts/Adaptive.md`.
+    val sidebarPermanent = currentWindowWidthClass().twoPane
+
+    val onTabSelected: (EditorTab) -> Unit = { tab ->
+        if (isBuilt || tab == EditorTab.SCHEMATIC) activeTab = tab
+    }
+
+    // The active document. Composed from exactly one place below, at every width.
+    val tabContent: @Composable () -> Unit = {
+        when (activeTab) {
+            EditorTab.SCHEMATIC -> ShaftRoute(
+                vm = vm,
+                onNew = onNew,
+                onOpen = onOpen,
+                onSave = onSave,
+                onSaveAs = onSaveAs,
+                onTitleClick = onTitleClick,
+                onDuplicateForMate = onDuplicateForMate,
+                onCloseDocument = onCloseDocument,
+                onExportPdf = onExportPdf,
+                onOpenSettings = onOpenSettings,
+                onOpenDeveloperOptions = onOpenDeveloperOptions,
+                onOpenSidebar = { sidebarOpen = true },
+            )
+
+            EditorTab.RUNOUT -> RunoutRoute(
+                vm = vm,
+                onOpenSidebar = { sidebarOpen = true },
+                onSave = onSave,
+                onTitleClick = onTitleClick,
+                onOpenHelpTopic = onOpenHelpTopic,
+            )
+
+            EditorTab.WEAR -> WearRoute(
+                vm = vm,
+                onOpenSidebar = { sidebarOpen = true },
+                onSave = onSave,
+                onTitleClick = onTitleClick,
+                onOpenHelpTopic = onOpenHelpTopic,
+            )
+
+            EditorTab.UNDERCUT -> UndercutRoute(
+                vm = vm,
+                onOpenSidebar = { sidebarOpen = true },
+                onSave = onSave,
+                onTitleClick = onTitleClick,
+                onOpenHelpTopic = onOpenHelpTopic,
+            )
+
+            EditorTab.FINAL -> FinalRoute(
+                vm = vm,
+                onOpenSidebar = { sidebarOpen = true },
+                onSave = onSave,
+                onNew = onNew,
+                onOpen = onOpen,
+                onSaveAs = onSaveAs,
+                onDuplicateForMate = onDuplicateForMate,
+                onCloseDocument = onCloseDocument,
+                onExportFinalPdf = onExportFinalPdf,
+                onOpenSettings = onOpenSettings,
+                onOpenDeveloperOptions = onOpenDeveloperOptions,
+            )
+
+            EditorTab.OUTPUT -> OutputRoute(
+                vm = vm,
+                onOpenSidebar = { sidebarOpen = true },
+                onOpenRunoutTab = { activeTab = EditorTab.RUNOUT },
+                onSave = onSave,
+                onTitleClick = onTitleClick,
+                onOpenHelpTopic = onOpenHelpTopic,
+            )
+        }
+    }
+
+    // Full-size Box so the sidebar can overlay the content
+    Box(Modifier.fillMaxSize()) {
+
+        // The tab content has ONE call site at every width, and only the permanent panel beside
+        // it comes and goes. `rememberSaveable` keys its values by the composition PATH, so a
+        // tab composed from a different branch per width class reads none of the other branch's
+        // saved state: a rotation across the EXPANDED boundary would reset every tab's switches
+        // and pages, and the unread values, saved again, would come back on the next rotation
+        // (on-device report — a Blank draft switch reading ON, OFF, ON over two rotations).
+        Row(Modifier.fillMaxSize()) {
+            if (sidebarPermanent) {
+                // ── Permanent sidebar: the panel displaces the content rather than covering it ──
+                Surface(
+                    modifier = Modifier
+                        .fillMaxHeight()
+                        .width(EDITOR_SIDEBAR_PERMANENT_WIDTH),
+                    color = MaterialTheme.colorScheme.surface,
+                ) {
+                    EditorSidebarPanel(
+                        selectedTab = activeTab,
+                        runoutEnabled = isBuilt,
+                        onTabSelected = onTabSelected,
+                        onHome = onNavigateHome,
+                        onSettings = onOpenSettings,
+                        onKeywayCalculator = { keywayCalcOpen = true },
+                        onTaperCalculator = { taperCalcOpen = true },
+                        onUnitConverter = { converterOpen = true },
+                        onFractionChart = { fractionChartOpen = true },
+                        onHelp = onOpenHelp,
+                        // Nothing to close — the panel stays put and the selection moves.
+                    )
+                }
+
+                VerticalDivider(modifier = Modifier.fillMaxHeight())
+            }
+
+            // ── Active document (the full width without the permanent panel) ──────
+            Box(Modifier.weight(1f).fillMaxHeight()) {
+                CompositionLocalProvider(LocalSidebarPermanent provides sidebarPermanent) {
+                    tabContent()
+                }
+            }
+        }
+
+        if (!sidebarPermanent) {
+            // ── Overlay sidebar (modal panel when open) ─────────────────────────
+            EditorSidebarOverlay(
+                open = sidebarOpen,
+                selectedTab = activeTab,
+                runoutEnabled = isBuilt,
+                onOpen = { sidebarOpen = true },
+                onClose = { sidebarOpen = false },
+                onTabSelected = onTabSelected,
+                onHome = onNavigateHome,
+                onSettings = onOpenSettings,
+                onKeywayCalculator = { keywayCalcOpen = true },
+                onTaperCalculator = { taperCalcOpen = true },
+                onUnitConverter = { converterOpen = true },
+                onFractionChart = { fractionChartOpen = true },
+                onHelp = onOpenHelp,
+            )
+        }
+
+        if (keywayCalcOpen) {
+            BoreKeywayCalcDialog(
+                defaultUnit = unit,
+                onDismiss = { keywayCalcOpen = false },
+            )
+        }
+
+        if (taperCalcOpen) {
+            // The drawing on screen, decided here and passed down explicitly. The Final tab with
+            // no final drawing yet has nothing to write to, so the label says Original instead.
+            val onFinalTab = activeTab == EditorTab.FINAL
+            val calcFinal = finalSpec.takeIf { onFinalTab }
+            val calcTarget = if (calcFinal != null) SpecTarget.FINAL else SpecTarget.ORIGINAL
+            TaperCalcDialog(
+                defaultUnit = unit,
+                spec = calcFinal ?: spec,
+                selectedComponentId = selectedComponentId,
+                drawingLabel = when {
+                    calcFinal != null -> "On the Final drawing"
+                    finalSpec != null || onFinalTab -> "On the Original drawing"
+                    else -> null
+                },
+                onApply = { choice, values ->
+                    taperCalcOpen = false
+                    val message = when (choice) {
+                        is TaperCalcChoice.Existing -> {
+                            vm.applyTaperCalcValues(choice.taperId, values, calcTarget)
+                            val title = buildTaperTitleById(vm.specValue(calcTarget))[choice.taperId]
+                            "Applied to ${title ?: "the taper"}"
+                        }
+                        is TaperCalcChoice.NewAtEnd -> {
+                            vm.addTaperFromCalc(values, choice.side, calcTarget)
+                            "Added a taper at the ${choice.side.name} end"
+                        }
+                    }
+                    // Undo takes back this Apply or nothing, never an edit made while it was up.
+                    val expected = vm.currentEditState()
+                    scope.launch {
+                        calcSnackbar.currentSnackbarData?.dismiss()
+                        val result = calcSnackbar.showSnackbar(
+                            message = message,
+                            actionLabel = "Undo",
+                            withDismissAction = true,
+                            duration = SnackbarDuration.Long,
+                        )
+                        if (result == SnackbarResult.ActionPerformed) vm.undoEditIfStillAt(expected)
+                    }
+                },
+                onDismiss = { taperCalcOpen = false },
+            )
+        }
+
+        SnackbarHost(calcSnackbar, Modifier.align(Alignment.BottomCenter))
+
+        if (converterOpen) {
+            UnitConverterDialog(
+                defaultUnit = unit,
+                onDismiss = { converterOpen = false },
+            )
+        }
+
+        if (fractionChartOpen) {
+            FractionChartDialog(onDismiss = { fractionChartOpen = false })
+        }
+    }
+}

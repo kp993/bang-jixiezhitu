@@ -1,1 +1,123 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZW9tCgpwcml2YXRlIGNvbnN0IHZhbCBFUFNfTU06IERvdWJsZSA9IDFlLTMKCi8qKiBDbGFzc2lmaWNhdGlvbiBmb3IgYXhpYWwgZGltZW5zaW9uIHRpZXJpbmcgKG1tLXNwYWNlKS4gKi8KZW51bSBjbGFzcyBTcGFuS2luZCB7IERBVFVNLCBMT0NBTCwgT0FMIH0KCi8qKgogKiBEZXRlcm1pbmlzdGljIHRpZXIgYXNzaWdubWVudCBmb3IgYXhpYWwgZGltZW5zaW9uIHNwYW5zIChtbS1zcGFjZSkuCiAqCiAqIFJ1bGVzIGltcGxlbWVudGVkOgogKiAtIE9yZGVyIGJ5IGtpbmQgZmlyc3QgKExPQ0FMIGJlZm9yZSBEQVRVTSk7IExPQ0FMIGJ5IHN0YXJ0IGFzY2VuZGluZyAoQUZU4oaSRldEKS4KICogLSBEQVRVTSBzcGFucyBvcmRlciBieSBsZW5ndGggYXNjZW5kaW5nICh0aGVuIHN0YXJ0KSwgc28gbmVzdGVkIGRhdHVtIGNoYWlucyBzdGFjawogKiAgIGlubmVy4oaSb3V0ZXIgbm8gbWF0dGVyIHdoaWNoIGVuZCB0aGV5IHNoYXJlIChBRlQgY2hhaW5zIHNoYXJlIHRoZWlyIHN0YXJ0LCBGV0QgY2hhaW5zCiAqICAgc2hhcmUgdGhlaXIgZW5kKS4gQSBzcGFuIHRoYXQgY29udGFpbnMgYW5vdGhlciBtdXN0IHNpdCBvbiBhIGhpZ2hlciB0aWVyIOKAlCBvdGhlcndpc2UKICogICB0aGUgaW5uZXIgc3BhbidzIGV4dGVuc2lvbiBsaW5lcyBjdXQgdGhyb3VnaCB0aGUgb3V0ZXIgc3BhbidzIGRpbWVuc2lvbiBsaW5lLgogKiAgIFNob3J0ZXItZmlyc3QgZ3VhcmFudGVlcyB0aGlzOiBldmVyeSB0aWVyIGJsb2NrZWQgZm9yIHRoZSBpbm5lciBzcGFuIGlzIGFsc28gYmxvY2tlZAogKiAgIGZvciB0aGUgb3V0ZXIgKGFueXRoaW5nIG92ZXJsYXBwaW5nIHRoZSBpbm5lciBvdmVybGFwcyB0aGUgb3V0ZXIpLCBhbmQgdGhlIGlubmVyJ3Mgb3duCiAqICAgdGllciBibG9ja3MgdGhlIG91dGVyLCBzbyB0aGUgb3V0ZXIgYWx3YXlzIGxhbmRzIGFib3ZlLgogKiAtIERBVFVNIHNwYW5zIG1heSBub3Qgb3ZlcmxhcCBhbnkgc3BhbiBvbiB0aGUgc2FtZSB0aWVyLgogKiAtIExPQ0FMIHNwYW5zIG1heSBvdmVybGFwIG90aGVyIExPQ0FMIHNwYW5zIG9uIHRoZSBzYW1lIHRpZXIsIGJ1dCBtYXkgbm90IG92ZXJsYXAgREFUVU0KICogICBzcGFucyBvbiB0aGUgc2FtZSB0aWVyLgogKiAtIEVuZHBvaW50cyB0b3VjaGluZyBhcmUgYWxsb3dlZCAod2l0aGluIEVQU19NTSkuCiAqCiAqIFRoaXMgaXMgcHVyZWx5IGdlb21ldHJpYyBhbmQgaW50ZW50aW9uYWxseSBkb2VzIG5vdCBjb25zaWRlciBwaXhlbCBvdmVybGFwLCB0ZXh0IGJvdW5kcywKICogYXJyb3doZWFkcywgb3IgYW55IG1vZGVsIGNvbXBvbmVudCB0eXBlcy4KICovCm9iamVjdCBEZXRlcm1pbmlzdGljVGllckFzc2lnbmVyIHsKCiAgICBkYXRhIGNsYXNzIFRpZXJlZDxUPih2YWwgdGllcjogSW50LCB2YWwgaXRlbTogVCkKCiAgICBmdW4gPFQ+IGFzc2lnbigKICAgICAgICBzcGFuczogTGlzdDxUPiwKICAgICAgICBzdGFydE1tOiAoVCkgLT4gRG91YmxlLAogICAgICAgIGVuZE1tOiAoVCkgLT4gRG91YmxlLAogICAgICAgIGtpbmQ6IChUKSAtPiBTcGFuS2luZCwKICAgICk6IExpc3Q8VGllcmVkPFQ+PiB7CiAgICAgICAgaWYgKHNwYW5zLmlzRW1wdHkoKSkgcmV0dXJuIGVtcHR5TGlzdCgpCgogICAgICAgIGRhdGEgY2xhc3MgTm9ybTxUPih2YWwgaXRlbTogVCwgdmFsIHN0YXJ0OiBEb3VibGUsIHZhbCBlbmQ6IERvdWJsZSwgdmFsIGtpbmQ6IFNwYW5LaW5kKQoKICAgICAgICBmdW4ga2luZE9yZGVyKGs6IFNwYW5LaW5kKTogSW50ID0gd2hlbiAoaykgewogICAgICAgICAgICBTcGFuS2luZC5MT0NBTCAtPiAwCiAgICAgICAgICAgIFNwYW5LaW5kLkRBVFVNIC0+IDEKICAgICAgICAgICAgU3BhbktpbmQuT0FMIC0+IDIKICAgICAgICB9CgogICAgICAgIGZ1biBvdmVybGFwc1N0cmljdChhMTogRG91YmxlLCBiMTogRG91YmxlLCBhMjogRG91YmxlLCBiMjogRG91YmxlKTogQm9vbGVhbiB7CiAgICAgICAgICAgIC8vIGVuZHBvaW50cyB0b3VjaGluZyBhcmUgYWxsb3dlZDsgcmVxdWlyZSBvdmVybGFwIGJleW9uZCBFUFNfTU0KICAgICAgICAgICAgcmV0dXJuIG1heE9mKGExLCBhMikgKyBFUFNfTU0gPCBtaW5PZihiMSwgYjIpCiAgICAgICAgfQoKICAgICAgICB2YWwgc29ydGVkID0gc3BhbnMKICAgICAgICAgICAgLmFzU2VxdWVuY2UoKQogICAgICAgICAgICAubWFwIHsgcyAtPgogICAgICAgICAgICAgICAgdmFsIGEgPSBzdGFydE1tKHMpCiAgICAgICAgICAgICAgICB2YWwgYiA9IGVuZE1tKHMpCiAgICAgICAgICAgICAgICB2YWwgbG8gPSBtaW5PZihhLCBiKQogICAgICAgICAgICAgICAgdmFsIGhpID0gbWF4T2YoYSwgYikKICAgICAgICAgICAgICAgIE5vcm0oaXRlbSA9IHMsIHN0YXJ0ID0gbG8sIGVuZCA9IGhpLCBraW5kID0ga2luZChzKSkKICAgICAgICAgICAgfQogICAgICAgICAgICAuZmlsdGVyIHsgaXQua2luZCAhPSBTcGFuS2luZC5PQUwgfQogICAgICAgICAgICAuc29ydGVkV2l0aCB7IGEsIGIgLT4KICAgICAgICAgICAgICAgIHZhbCBrID0ga2luZE9yZGVyKGEua2luZCkgLSBraW5kT3JkZXIoYi5raW5kKQogICAgICAgICAgICAgICAgaWYgKGsgIT0gMCkgcmV0dXJuQHNvcnRlZFdpdGggawoKICAgICAgICAgICAgICAgIGlmIChhLmtpbmQgPT0gU3BhbktpbmQuREFUVU0pIHsKICAgICAgICAgICAgICAgICAgICAvLyBTaG9ydGVyIGRhdHVtcyBmaXJzdDogbmVzdGVkIGNoYWlucyBzdGFjayBpbm5lcuKGkm91dGVyIHJlZ2FyZGxlc3Mgb2YKICAgICAgICAgICAgICAgICAgICAvLyB3aGljaCBlbmQgdGhleSBzaGFyZSwga2VlcGluZyBleHRlbnNpb24gbGluZXMgb3V0IG9mIGxvd2VyIHJhaWxzLgogICAgICAgICAgICAgICAgICAgIHZhbCBsZW4gPSAoYS5lbmQgLSBhLnN0YXJ0KS5jb21wYXJlVG8oYi5lbmQgLSBiLnN0YXJ0KQogICAgICAgICAgICAgICAgICAgIGlmIChsZW4gIT0gMCkgcmV0dXJuQHNvcnRlZFdpdGggbGVuCiAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgdmFsIHMgPSBhLnN0YXJ0LmNvbXBhcmVUbyhiLnN0YXJ0KQogICAgICAgICAgICAgICAgaWYgKHMgIT0gMCkgcmV0dXJuQHNvcnRlZFdpdGggcwoKICAgICAgICAgICAgICAgIHZhbCBlID0gd2hlbiAoYS5raW5kKSB7CiAgICAgICAgICAgICAgICAgICAgU3BhbktpbmQuREFUVU0gLT4gYS5lbmQuY29tcGFyZVRvKGIuZW5kKQogICAgICAgICAgICAgICAgICAgIFNwYW5LaW5kLkxPQ0FMIC0+IGIuZW5kLmNvbXBhcmVUbyhhLmVuZCkgLy8gbG9uZ2VyIGZpcnN0CiAgICAgICAgICAgICAgICAgICAgU3BhbktpbmQuT0FMIC0+IDAKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGlmIChlICE9IDApIHJldHVybkBzb3J0ZWRXaXRoIGUKICAgICAgICAgICAgICAgIDAKICAgICAgICAgICAgfQogICAgICAgICAgICAudG9MaXN0KCkKCiAgICAgICAgdmFsIHRpZXJzID0gbXV0YWJsZUxpc3RPZjxNdXRhYmxlTGlzdDxOb3JtPFQ+Pj4oKQogICAgICAgIHZhbCBvdXQgPSBBcnJheUxpc3Q8VGllcmVkPFQ+Pihzb3J0ZWQuc2l6ZSkKCiAgICAgICAgZm9yIChuIGluIHNvcnRlZCkgewogICAgICAgICAgICB2YXIgdGllciA9IDAKICAgICAgICAgICAgd2hpbGUgKHRydWUpIHsKICAgICAgICAgICAgICAgIGlmICh0aWVyID49IHRpZXJzLnNpemUpIHsKICAgICAgICAgICAgICAgICAgICB0aWVycy5hZGQobXV0YWJsZUxpc3RPZigpKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgdmFsIGxpbmUgPSB0aWVyc1t0aWVyXQoKICAgICAgICAgICAgICAgIHZhbCBibG9ja3MgPSB3aGVuIChuLmtpbmQpIHsKICAgICAgICAgICAgICAgICAgICBTcGFuS2luZC5EQVRVTSAtPiB7CiAgICAgICAgICAgICAgICAgICAgICAgIC8vIERhdHVtIHNwYW5zIG11c3Qgc3RhaXItc3RlcDogbm8gb3ZlcmxhcCBvbiBzYW1lIHRpZXIgd2l0aCBhbnkgc3Bhbi4KICAgICAgICAgICAgICAgICAgICAgICAgbGluZS5hbnkgeyBwbGFjZWQgLT4gb3ZlcmxhcHNTdHJpY3Qobi5zdGFydCwgbi5lbmQsIHBsYWNlZC5zdGFydCwgcGxhY2VkLmVuZCkgfQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBTcGFuS2luZC5MT0NBTCAtPiB7CiAgICAgICAgICAgICAgICAgICAgICAgIC8vIExvY2FsIHNwYW5zIGh1ZyBsb3cgdGllcnM6IG9ubHkgYXZvaWQgb3ZlcmxhcHBpbmcgZGF0dW0gc3BhbnMgb24gdGhhdCB0aWVyLgogICAgICAgICAgICAgICAgICAgICAgICBsaW5lLmFzU2VxdWVuY2UoKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgLmZpbHRlciB7IGl0LmtpbmQgPT0gU3BhbktpbmQuREFUVU0gfQogICAgICAgICAgICAgICAgICAgICAgICAgICAgLmFueSB7IHBsYWNlZCAtPiBvdmVybGFwc1N0cmljdChuLnN0YXJ0LCBuLmVuZCwgcGxhY2VkLnN0YXJ0LCBwbGFjZWQuZW5kKSB9CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIFNwYW5LaW5kLk9BTCAtPiBmYWxzZQogICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgIGlmICghYmxvY2tzKSB7CiAgICAgICAgICAgICAgICAgICAgbGluZSArPSBuCiAgICAgICAgICAgICAgICAgICAgb3V0ICs9IFRpZXJlZCh0aWVyID0gdGllciwgaXRlbSA9IG4uaXRlbSkKICAgICAgICAgICAgICAgICAgICBicmVhawogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgdGllcisrCiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIHJldHVybiBvdXQKICAgIH0KfQo=
+package com.android.shaftschematic.geom
+
+private const val EPS_MM: Double = 1e-3
+
+/** Classification for axial dimension tiering (mm-space). */
+enum class SpanKind { DATUM, LOCAL, OAL }
+
+/**
+ * Deterministic tier assignment for axial dimension spans (mm-space).
+ *
+ * Rules implemented:
+ * - Order by kind first (LOCAL before DATUM); LOCAL by start ascending (AFT→FWD).
+ * - DATUM spans order by length ascending (then start), so nested datum chains stack
+ *   inner→outer no matter which end they share (AFT chains share their start, FWD chains
+ *   share their end). A span that contains another must sit on a higher tier — otherwise
+ *   the inner span's extension lines cut through the outer span's dimension line.
+ *   Shorter-first guarantees this: every tier blocked for the inner span is also blocked
+ *   for the outer (anything overlapping the inner overlaps the outer), and the inner's own
+ *   tier blocks the outer, so the outer always lands above.
+ * - DATUM spans may not overlap any span on the same tier.
+ * - LOCAL spans may overlap other LOCAL spans on the same tier, but may not overlap DATUM
+ *   spans on the same tier.
+ * - Endpoints touching are allowed (within EPS_MM).
+ *
+ * This is purely geometric and intentionally does not consider pixel overlap, text bounds,
+ * arrowheads, or any model component types.
+ */
+object DeterministicTierAssigner {
+
+    data class Tiered<T>(val tier: Int, val item: T)
+
+    fun <T> assign(
+        spans: List<T>,
+        startMm: (T) -> Double,
+        endMm: (T) -> Double,
+        kind: (T) -> SpanKind,
+    ): List<Tiered<T>> {
+        if (spans.isEmpty()) return emptyList()
+
+        data class Norm<T>(val item: T, val start: Double, val end: Double, val kind: SpanKind)
+
+        fun kindOrder(k: SpanKind): Int = when (k) {
+            SpanKind.LOCAL -> 0
+            SpanKind.DATUM -> 1
+            SpanKind.OAL -> 2
+        }
+
+        fun overlapsStrict(a1: Double, b1: Double, a2: Double, b2: Double): Boolean {
+            // endpoints touching are allowed; require overlap beyond EPS_MM
+            return maxOf(a1, a2) + EPS_MM < minOf(b1, b2)
+        }
+
+        val sorted = spans
+            .asSequence()
+            .map { s ->
+                val a = startMm(s)
+                val b = endMm(s)
+                val lo = minOf(a, b)
+                val hi = maxOf(a, b)
+                Norm(item = s, start = lo, end = hi, kind = kind(s))
+            }
+            .filter { it.kind != SpanKind.OAL }
+            .sortedWith { a, b ->
+                val k = kindOrder(a.kind) - kindOrder(b.kind)
+                if (k != 0) return@sortedWith k
+
+                if (a.kind == SpanKind.DATUM) {
+                    // Shorter datums first: nested chains stack inner→outer regardless of
+                    // which end they share, keeping extension lines out of lower rails.
+                    val len = (a.end - a.start).compareTo(b.end - b.start)
+                    if (len != 0) return@sortedWith len
+                }
+
+                val s = a.start.compareTo(b.start)
+                if (s != 0) return@sortedWith s
+
+                val e = when (a.kind) {
+                    SpanKind.DATUM -> a.end.compareTo(b.end)
+                    SpanKind.LOCAL -> b.end.compareTo(a.end) // longer first
+                    SpanKind.OAL -> 0
+                }
+                if (e != 0) return@sortedWith e
+                0
+            }
+            .toList()
+
+        val tiers = mutableListOf<MutableList<Norm<T>>>()
+        val out = ArrayList<Tiered<T>>(sorted.size)
+
+        for (n in sorted) {
+            var tier = 0
+            while (true) {
+                if (tier >= tiers.size) {
+                    tiers.add(mutableListOf())
+                }
+                val line = tiers[tier]
+
+                val blocks = when (n.kind) {
+                    SpanKind.DATUM -> {
+                        // Datum spans must stair-step: no overlap on same tier with any span.
+                        line.any { placed -> overlapsStrict(n.start, n.end, placed.start, placed.end) }
+                    }
+                    SpanKind.LOCAL -> {
+                        // Local spans hug low tiers: only avoid overlapping datum spans on that tier.
+                        line.asSequence()
+                            .filter { it.kind == SpanKind.DATUM }
+                            .any { placed -> overlapsStrict(n.start, n.end, placed.start, placed.end) }
+                    }
+                    SpanKind.OAL -> false
+                }
+
+                if (!blocks) {
+                    line += n
+                    out += Tiered(tier = tier, item = n.item)
+                    break
+                }
+                tier++
+            }
+        }
+
+        return out
+    }
+}

@@ -1,1 +1,160 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5zZXR0aW5ncwoKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5TZXJpYWxpemFibGUKCi8qKgogKiBSdW5vdXRDb25maWcKICoKICogU3RvcmVzIHBlci1qb2IgcnVub3V0LXNoZWV0IHByZWZlcmVuY2VzLiBTYXZlZCBhbG9uZ3NpZGUgdGhlIHNoYWZ0IHNwZWMgaW4gdGhlIC5zaGFmdCBmaWxlLgogKgogKiAjIyBCdWJibGUgY291bnQgbG9naWMKICogU3RhdGlvbiBjb3VudHMgYXJlICoqbGVuZ3RoLWRyaXZlbioqOiBvbmUgc3RhdGlvbiBwZXIKICogW0NvbXBhbmlvbi5SVU5PVVRfU1RBVElPTl9JTlRFUlZBTF9NTV0gKDIwIGluY2hlcykgb2YgZHJhd24gY29tcG9uZW50LCByZXNvbHZlZCBieQogKiBbQ29tcGFuaW9uLmRlZmF1bHRTdGF0aW9uQ291bnRdIOKAlAogKiAgIC0gVGFwZXIgIOKGkiAyLCBhbHdheXMgKG9uZSBuZWFyIHRoZSBTRVQgZW5kLCBvbmUgbmVhciB0aGUgTEVUIGVuZCDigJQgYm90aCBpbnNldCBmcm9tIHRoZQogKiAgICAgcGh5c2ljYWwgZWRnZTsgdGhlIHNob3AgY29udmVudGlvbiwgbm90IGEgZGVuc2l0eSBjaG9pY2UpCiAqICAgLSBMaW5lciAg4oaSIG9uZSBwZXIgaW50ZXJ2YWwsIG5ldmVyIGZld2VyIHRoYW4gMiAob25lIHBlciBlZGdlKQogKiAgIC0gQm9keSAgIOKGkiBvbmUgcGVyIGludGVydmFsLCBuZXZlciBmZXdlciB0aGFuIDEKICogICAtIFRocmVhZCDihpIgMCAgKHRocmVhZHMgYXJlIG5vdCBtZWFzdXJlZCBmb3IgcnVub3V0KQogKgogKiBBIGJvZHkgc3BsaXQgYnkgbGluZXJzIG9yIHRhcGVycyBpcyBPTkUgY29tcG9uZW50IGhlcmU6IGl0cyBydW5zJyBsZW5ndGhzIGFkZCB1cCwgdGhlIGNvdW50CiAqIGlzIGRlcml2ZWQgb25jZSwgYW5kIHRoZSBzdGF0aW9ucyBhcmUgYXBwb3J0aW9uZWQgYWNyb3NzIHRoZSBydW5zLiBVc2VycyBtYXkgb3ZlcnJpZGUgdGhlCiAqIGRlcml2ZWQgY291bnQgcGVyIGNvbXBvbmVudCB2aWEgW2NvbXBvbmVudE92ZXJyaWRlc10uCiAqCiAqICMjIEVkZ2UgaW5zZXQgY29udmVudGlvbgogKiBGb3IgdGFwZXJzIGFuZCBsaW5lcnMgdGhlIG1lYXN1cmVtZW50IHN0YXRpb25zIGFyZSBOT1QgcGxhY2VkIGRpcmVjdGx5IG9uIHRoZSBjb21wb25lbnQKICogZWRnZXMg4oCUIHRoYXQgaXMgd2hlcmUgdGhlIGdlb21ldHJ5IGNoYW5nZXMgYW5kIGluZGljYXRvciByZWFkaW5ncyBhcmUgdW5yZWxpYWJsZS4KICogSW5zdGVhZCB0aGV5IGFyZSBpbnNldCBieSBbUlVOT1VUX0VER0VfSU5TRVRfTU1dIGZyb20gZWFjaCBlZGdlLiBEZWZhdWx0cyB0byAxIGluY2ggKDI1LjQgbW0pLgogKgogKiBAcGFyYW0gY29tcG9uZW50T3ZlcnJpZGVzIE1hcCBvZiBjb21wb25lbnQgSUQg4oaSIHVzZXItY2hvc2VuIGJ1YmJsZSBjb3VudC4gQW55IGNvbXBvbmVudAogKiAgIG5vdCBpbiB0aGlzIG1hcCB1c2VzIGl0cyBkZWZhdWx0IGNvdW50LiBNaW5pbXVtIGNvdW50IGlzIDEgZm9yIGNvbXBvbmVudHMgdGhhdAogKiAgIG5vcm1hbGx5IGdldCBidWJibGVzOyAwIGhpZGVzIHRoYXQgY29tcG9uZW50J3Mgc3RhdGlvbnMgZW50aXJlbHkuCiAqIEBwYXJhbSB0aXJEaXJlY3Rpb24gV2hpY2ggZGlyZWN0aW9uIHRoZSBpbmRpY2F0b3Igd2FzIHJ1biB3aGVuIHRha2luZyByZWFkaW5ncy4KICogICBQcmludGVkIGFzICJUSVIncyB0YWtlbiBsb29raW5nOiBfX18iIGF0IHRoZSBib3R0b20gb2YgdGhlIHJ1bm91dCBzaGVldC4KICogQHBhcmFtIGhlaWdodFNjYWxlICJTaGFmdCBoZWlnaHQiIHNsaWRlciDigJQgYSBtdWx0aXBsaWVyIG9uIHRoZSBzb2x2ZWQgcHJvZmlsZSBzY2FsZSBzbwogKiAgIHRoZSBkcmF3biBzaGFmdCBjYW4gYmUgZXhhZ2dlcmF0ZWQgKGdyb3duKSBvciBzaHJ1bmsgYXMgYSB3aG9sZSwgb24gdGhlIHJ1bm91dC8KICogICBjb25zb2xpZGF0ZWQgc2hlZXRzIEFORCB0aGUgc2NoZW1hdGljIChvbmUgcGVyLWpvYiB2YWx1ZSBmb3IgZXZlcnkgZHJhd2luZyBvdXRwdXQpLgogKiAgIDEuMCA9IHRoZSBzdGFuZGFyZCBjb252ZW50aW9uLiBDbGFtcGVkIHRvIHRoZSBnZW9tIHNsaWRlciBib3VuZHMKICogICAoYFBST0ZJTEVfSEVJR0hUX1NDQUxFX01JTmAuLmBNQVhgKTsgdGhlIGRyYXduIGhlaWdodCBpcyBoYXJkLWNhcHBlZCBhdAogKiAgIGBQUk9GSUxFX01BWF9TSEFGVF9IRUlHSFRfUFRgICgxLjUiIG9uIHBhcGVyIOKAlCBhbiBBQlNPTFVURSBjZWlsaW5nOiBhIHNob3J0IHNoYWZ0CiAqICAgdGhhdCB3b3VsZCBkcmF3IHRhbGxlciBrZWVwcyBwcm9wb3J0aW9uIGFuZCBzaW1wbHkgZG9lc24ndCBzcGFuIHRoZSBwYWdlKSBhbmQgYnkgdGhlCiAqICAgcGFnZSBidWRnZXQgKGBleGFnZ2VyYXRlZFByb2ZpbGVTY2FsZWApLiBQZXItam9iIChyaWRlcyB0aGUgLnNoYWZ0IGVudmVsb3BlKSBzbyBhCiAqICAgcmVvcGVuZWQgZG9jdW1lbnQgcmVwcmludHMgaWRlbnRpY2FsbHkg4oCUIHNhbWUgcG9zdHVyZSBhcyB0aGUgdW5kZXJjdXQgc2hlZXQncwogKiAgIGV4YWdnZXJhdGlvbiBzbGlkZXIuCiAqIEBwYXJhbSBsaW5lcnNQcm9wb3J0aW9uYWwgIktlZXAgbGluZXJzIGFuZCB0YXBlcnMgcHJvcG9ydGlvbmFsIGxlbmd0aHdpc2UiIOKAlCBsaW5lcnMgYW5kCiAqICAgdGFwZXJzIGhvbGQgdGhlaXIgdHJ1ZS1zY2FsZSBkcmF3biB3aWR0aCB1cCB0byB3aGF0IHRoZSBwYWdlIGFmZm9yZHMgQVQgdGhlIHNlbGVjdGVkCiAqICAgZHJhd24gaGVpZ2h0LiBUaGUgaGVpZ2h0IHRha2VzIFBSRUNFREVOQ0UgKG9uLWRldmljZSBkaXJlY3Rpb24pOiB0aGlzIG5ldmVyIGxvd2VycyB0aGUKICogICBkcmF3biBzaGFmdDsgd2hlbiB0aGUgZnVsbCByZXF1ZXN0IGRvZXNuJ3QgZml0LCB0aGUgZmxvb3JzIHNocmluayB1bmlmb3JtbHkgaW5zdGVhZAogKiAgIChgZnJhY0ZpdEZhY3RvcmApLiBPbmx5IGtleXdheS1waW5uZWQgYm9kaWVzIG1heSB5aWVsZCB0aGUgaGVpZ2h0LiBPdmVycmlkZXMKICogICBbbGluZXJDb21wcmVzc2lvbl0gd2hpbGUgY2hlY2tlZC4KICogQHBhcmFtIGxpbmVyQ29tcHJlc3Npb24gIkxpbmVyICYgdGFwZXIgY29tcHJlc3Npb24iIHNsaWRlciDigJQgaG93IGZhciB0aGUgdHdvIG1lYXN1cmVkCiAqICAga2luZHMgbWF5IGZvcmVzaG9ydGVuIGJlbG93IHRydWUgc2NhbGUgd2hlbiB0aGUgcGFnZSBuZWVkcyB0aGUgcm9vbS4gMS4wID0gZnVsbHkKICogICAobGluZXJzIGRvd24gdG8gdGhlIGBQUk9GSUxFX01JTl9MSU5FUl9QVGAgd3JpdGFibGUgZmxvb3IsIHRhcGVycyB0byB0aGVpcgogKiAgIGBQUk9GSUxFX1RBUEVSX01JTl9GUkFDX09GX1RSVUVgIGJhc2VsaW5lIOKAlCB0aGUgZGVmYXVsdCksIDAuMCA9IG5vdCBhdCBhbGwKICogICAoZXF1aXZhbGVudCB0byBbbGluZXJzUHJvcG9ydGlvbmFsXSkuIEFwcGxpZWQgYXMgYSBiZXN0LWVmZm9ydCB3aWR0aCBmbG9vciBvZgogKiAgICgxIOKIkiB2YWx1ZSkgw5cgdHJ1ZSB3aWR0aDsgdGhlIGdlb21ldHJ5IGNvbnN1bWVzIFtsaW5lck1pbkZyYWNPZlRydWVdIGFuZCBuZXZlciB0cmFkZXMKICogICBkcmF3biBoZWlnaHQgZm9yIGl0LiBQZXItam9iLCBvbiB0aGUgcnVub3V0L2NvbnNvbGlkYXRlZCBzaGVldHMgQU5EIHRoZSBzY2hlbWF0aWMsCiAqICAgbGlrZSBbaGVpZ2h0U2NhbGVdLgogKiBAcGFyYW0gc2hvd0NvdXBsaW5nRmFjZSBEcmF3IHRoZSAqKmNvdXBsaW5nIGVuZCB2aWV3KiogKG91dGVyIE9EIGNpcmNsZSwgcGlsb3QvcmVnaXN0ZXIKICogICBib3JlIHdpdGggaXRzIG91dHdhcmQga2V5c2VhdCwgYm9sdCBjaXJjbGUpIGluIHRoZSBib3R0b20tcmlnaHQgb2YgdGhlIHJ1bm91dCBhbmQKICogICBjb25zb2xpZGF0ZWQgc2hlZXRzLCBjYXB0aW9uZWQgImxvb2tpbmcgZndkIiDigJQgdGhlIGhhbmQtc2tldGNoZWQgZmFjZSB0aGUgc2hvcHMgZHJhdy4KICogICBBZGRpdGl2ZSBhbmQgZGVmYXVsdGVkICoqb2ZmKio6IG5vdCBldmVyeSBpbnNwZWN0aW9uIG1lYXN1cmVzIHRoZSBjb3VwbGluZywgc28gdGhlIGZhY2UKICogICBpcyBlbGVjdGVkIHBlciBqb2IgKG9uLWRldmljZSByZXF1ZXN0KSBhbmQgYSBkb2N1bWVudCB3cml0dGVuIGJlZm9yZSB0aGUgZmllbGQgZXhpc3RlZAogKiAgIHJlcHJpbnRzIHVuY2hhbmdlZC4gRWxlY3RlZCBpbiB0aGUgUERGIG9wdGlvbnMgc2hlZXRzIG9mIGJvdGggdGhlIFJ1bm91dCBhbmQgT3V0cHV0CiAqICAgdGFicyDigJQgcGVyLWpvYiwgc28gaXQgYmVsb25ncyBoZXJlIGFuZCBub3QgaW4gYFBkZlByZWZzYC4gUnVub3V0IGNvbnRlbnQ6IGl0IGZvbGxvd3MgdGhlCiAqICAgYnViYmxlIGVsZWN0aW9uLCBzbyBhIFNjaGVtYXRpYyArIFdlYXIgc2hlZXQgY2FycmllcyBubyBmYWNlLgogKi8KQFNlcmlhbGl6YWJsZQpkYXRhIGNsYXNzIFJ1bm91dENvbmZpZygKICAgIHZhbCBjb21wb25lbnRPdmVycmlkZXM6IE1hcDxTdHJpbmcsIEludD4gPSBlbXB0eU1hcCgpLAogICAgdmFsIHRpckRpcmVjdGlvbjogVGlyRGlyZWN0aW9uID0gVGlyRGlyZWN0aW9uLlVOU0VULAogICAgdmFsIGhlaWdodFNjYWxlOiBGbG9hdCA9IDEuMGYsCiAgICB2YWwgbGluZXJzUHJvcG9ydGlvbmFsOiBCb29sZWFuID0gZmFsc2UsCiAgICB2YWwgbGluZXJDb21wcmVzc2lvbjogRmxvYXQgPSAxLjBmLAogICAgdmFsIHNob3dDb3VwbGluZ0ZhY2U6IEJvb2xlYW4gPSBmYWxzZSwKICAgIC8qKgogICAgICogV2hldGhlciB0aGUgY29uc29saWRhdGVkIHNoZWV0IHByaW50cyB0aGUgIkR5ZSBwZW4gdGVzdDog4piQIFBBU1Mg4piQIEZBSUwiIHJvdyBpbiB0aGUgYmFuZAogICAgICogYWJvdmUgdGhlIGZvb3RlciAodGhlIFRJUiBsaW5lJ3MgbGFuZSkuIFBlciBqb2IsIGFkZGl0aXZlIGFuZCBkZWZhdWx0ZWQgT0ZGIHNvIGV2ZXJ5CiAgICAgKiBleGlzdGluZyBkb2N1bWVudCBwcmludHMgYnl0ZS1pZGVudGljYWxseTsgdGhlIGJveGVzIG1hcmsgZnJvbSB0aGUgT05FCiAgICAgKiBgV2VhclJlY29yZC5keWVQZW5SZXN1bHRgIHRoZSB3ZWFyIHNoZWV0IHByaW50cyAobm9uZSBvciBvbmUsIG5ldmVyIGJvdGgg4oCUIG9uLWRldmljZQogICAgICogcmVxdWVzdCksIGJsYW5rIGZvciBoYW5kLW1hcmtpbmcgd2hpbGUgbm90aGluZyBpcyBzZWxlY3RlZC4KICAgICAqLwogICAgdmFsIHNob3dEeWVQZW5UZXN0OiBCb29sZWFuID0gZmFsc2UsCiAgICAvKioKICAgICAqIFdoZXRoZXIgdGhlIGNvbnNvbGlkYXRlZCBzaGVldCBwcmludHMgdGhlICJTcGFyayB0ZXN0OiDimJAgUEFTUyDimJAgRkFJTCIgcm93LCByaWdodCBhZnRlciB0aGUKICAgICAqIGR5ZSBwZW4gcm93IGluIHRoZSBzYW1lIGxhbmUgKG9uLWRldmljZSByZXF1ZXN0OiB0aGUgcmVzdWx0IHdhcyBoYW5kLXdyaXR0ZW4gYmVzaWRlIHRoZSBkeWUKICAgICAqIHBlbiBib3hlcykuIFBlciBqb2IsIGRlZmF1bHRlZCBPRkYgc28gZXZlcnkgZXhpc3RpbmcgZG9jdW1lbnQgcHJpbnRzIGJ5dGUtaWRlbnRpY2FsbHk7IHRoZQogICAgICogYm94ZXMgbWFyayBmcm9tIGBXZWFyUmVjb3JkLnNwYXJrVGVzdFJlc3VsdGAsIGJsYW5rIGZvciBoYW5kLW1hcmtpbmcgd2hpbGUgbm90aGluZyBpcyBwaWNrZWQuCiAgICAgKi8KICAgIHZhbCBzaG93U3BhcmtUZXN0OiBCb29sZWFuID0gZmFsc2UsCikgewogICAgLyoqCiAgICAgKiBUaGUgbWVhc3VyZWQtY29tcG9uZW50IHdpZHRoIGZsb29yIGFzIGEgZnJhY3Rpb24gb2YgdHJ1ZSBkcmF3biB3aWR0aCDigJQgd2hhdCB0aGUKICAgICAqIGNvbXBvc2VycyBoYW5kIHRvIGBQcm9maWxlRmVhdHVyZVNwYW4ubWluV2lkdGhGcmFjT2ZUcnVlYC4gMCA9IGNvbXByZXNzIGZyZWVseQogICAgICogKGZsb29yIG9ubHkpLCAxID0gcmVxdWVzdCBmdWxsIHRydWUgd2lkdGggKGJlc3QtZWZmb3J0OyDOuy1maXR0ZWQsIG5ldmVyIGxvd2VycyB0aGUKICAgICAqIGRyYXduIGhlaWdodCkuCiAgICAgKgogICAgICogTGluZXJzIHRha2UgaXQgdmVyYmF0aW07IFRBUEVSUyB0YWtlIGl0IHRvbywgZmxvb3JlZCBhdCB0aGVpciBvd24gYmFzZWxpbmUKICAgICAqIChgdGFwZXJNaW5GcmFjT2ZUcnVlYCksIHNvIHRoZSB0d28ga2luZHMgZm9yZXNob3J0ZW4gdG9nZXRoZXIgYW5kIHRoZSBzaGVldCByZWFkcwogICAgICogZXZlbi4gVGhlIG5hbWUgaXMgdGhlIGNvbnRyb2wncywgbm90IGEgbGltaXQgb24gd2hpY2gga2luZHMgcmVhZCBpdC4KICAgICAqLwogICAgdmFsIGxpbmVyTWluRnJhY09mVHJ1ZTogRmxvYXQKICAgICAgICBnZXQoKSA9IGlmIChsaW5lcnNQcm9wb3J0aW9uYWwpIDFmIGVsc2UgKDFmIC0gbGluZXJDb21wcmVzc2lvbikuY29lcmNlSW4oMGYsIDFmKQoKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIC8qKgogICAgICAgICAqIERpc3RhbmNlIGluIG1tIGZyb20gYSBjb21wb25lbnQncyBwaHlzaWNhbCBlZGdlIHRvIHRoZSBmaXJzdC9sYXN0IG1lYXN1cmVtZW50IHN0YXRpb24uCiAgICAgICAgICogMSBpbmNoICgyNS40IG1tKSDigJQgcmVhZGluZ3MgdGFrZW4gcmlnaHQgb24gYSB0YXBlciBvciBsaW5lciBlZGdlIGFyZSB1bnJlbGlhYmxlLgogICAgICAgICAqLwogICAgICAgIGNvbnN0IHZhbCBSVU5PVVRfRURHRV9JTlNFVF9NTSA9IDI1LjRmCgogICAgICAgIC8qKgogICAgICAgICAqIEF4aWFsIGRpc3RhbmNlIGNvdmVyZWQgYnkgb25lIG1lYXN1cmVtZW50IHN0YXRpb246ICoqb25lIGJ1YmJsZSBwZXIgMjAgaW5jaGVzKioKICAgICAgICAgKiAob24tZGV2aWNlIHJlcXVlc3QpLiBSZXBsYWNlcyB0aGUgZm9ybWVyIGZsYXQgIjMgc3RhdGlvbnMgcGVyIGJvZHksIHdoYXRldmVyIGl0cwogICAgICAgICAqIGxlbmd0aCIsIHdoaWNoIHB1dCB0aHJlZSByZWFkaW5ncyBvbiBhIDHigJMyIiBsZWZ0b3ZlciBydW4gYW5kIG9ubHkgdGhyZWUgb24gYQogICAgICAgICAqIDEwMCIgbGluZSBzaGFmdC4KICAgICAgICAgKi8KICAgICAgICBjb25zdCB2YWwgUlVOT1VUX1NUQVRJT05fSU5URVJWQUxfTU0gPSA1MDhmCgogICAgICAgIC8qKgogICAgICAgICAqIENlaWxpbmcgb24gYSBzaW5nbGUgY29tcG9uZW50J3MgZGVyaXZlZCBzdGF0aW9uIGNvdW50LiBBIHZlcnkgbG9uZyBsaW5lIHNoYWZ0CiAgICAgICAgICogd291bGQgb3RoZXJ3aXNlIGFzayBmb3IgbW9yZSBidWJibGVzIHRoYW4gYSBsZXR0ZXIgcGFnZSBjYW4gc2VhdCAodGhlIGxheW91dAogICAgICAgICAqIGVuZ2luZSBzdGFydHMgY29tcHJlc3NpbmcgYXJvdW5kIDI3IHN0YXRpb25zIGFjcm9zcyB0aGUgd2hvbGUgc2hlZXQpLiBSYWlzaW5nIGEKICAgICAgICAgKiBjYXBwZWQgY29tcG9uZW50IHBhc3QgdGhpcyBpcyBzdGlsbCBwb3NzaWJsZSBieSBoYW5kIOKAlCB0aGUgY2FwIG9ubHkgYm91bmRzIHdoYXQKICAgICAgICAgKiBpcyBkZXJpdmVkIGF1dG9tYXRpY2FsbHkuCiAgICAgICAgICovCiAgICAgICAgY29uc3QgdmFsIE1BWF9TVEFUSU9OU19QRVJfQ09NUE9ORU5UID0gMTAKCiAgICAgICAgLyoqCiAgICAgICAgICogVGhlIGRlcml2ZWQgY291bnQgaXRzZWxmIGxpdmVzIGluIGBnZW9tL1J1bm91dEJ1YmJsZUxheW91dC5rdGAKICAgICAgICAgKiAoYGRlZmF1bHRTdGF0aW9uQ291bnRgKSDigJQgYmVzaWRlIHRoZSBbY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2VvbS5SdW5vdXRDb21wb25lbnRLaW5kXQogICAgICAgICAqIGl0IHN3aXRjaGVzIG9uLCBhbmQgb3V0IG9mIHRoaXMgZmlsZSBzbyBgc2V0dGluZ3NgIG5lZWQgbm90IGRlcGVuZCBvbiBgZ2VvbWAuCiAgICAgICAgICovCgogICAgICAgIC8qKgogICAgICAgICAqIFByZS1pbnRlcnZhbCBkZWZhdWx0IGNvdW50cywga2VwdCBPTkxZIGZvciB0aGUgZGVjb2RlLXRpbWUgZnJlZXplIHRoYXQgcHJvdGVjdHMKICAgICAgICAgKiBkb2N1bWVudHMgYXV0aG9yZWQgYmVmb3JlIHRoZSBpbnRlcnZhbCBleGlzdGVkIOKAlCBzZWUKICAgICAgICAgKiBgU2hhZnREb2NDb2RlYy5mcmVlemVMZWdhY3lTdGF0aW9uQ291bnRzYC4gTmV3IGRlZmF1bHRzIGNvbWUgZnJvbQogICAgICAgICAqIFtkZWZhdWx0U3RhdGlvbkNvdW50XTsgZG8gbm90IHJlYWQgdGhlc2UgYW55d2hlcmUgZWxzZS4KICAgICAgICAgKi8KICAgICAgICBjb25zdCB2YWwgTEVHQUNZX0JPRFlfREVGQVVMVF9DT1VOVCA9IDMKICAgICAgICBjb25zdCB2YWwgTEVHQUNZX1RBUEVSX0RFRkFVTFRfQ09VTlQgPSAyCiAgICAgICAgY29uc3QgdmFsIExFR0FDWV9MSU5FUl9ERUZBVUxUX0NPVU5UID0gMgoKICAgICAgICAvKiogRGVmYXVsdCBidWJibGUgY291bnQgZm9yIHRhcGVycyDigJQgdGhlIHNob3AncyB0d28tc3RhdGlvbiBjb252ZW50aW9uLiAqLwogICAgICAgIGNvbnN0IHZhbCBUQVBFUl9ERUZBVUxUX0NPVU5UID0gMgoKICAgICAgICAvKiogRmxvb3Igb24gYSBsaW5lcidzIHN0YXRpb24gY291bnQgKG9uZSBwZXIgZWRnZSkuICovCiAgICAgICAgY29uc3QgdmFsIExJTkVSX0RFRkFVTFRfQ09VTlQgPSAyCiAgICB9Cn0KCi8qKgogKiBUaGUgZGlyZWN0aW9uIHRoZSBkaWFsIGluZGljYXRvciB3YXMgcnVuIHdoZW4gdGFraW5nIFRJUiByZWFkaW5ncy4KICogUHJpbnRlZCBvbiB0aGUgcnVub3V0IHNoZWV0IHNvIHRoZSBzaG9wIGtub3dzIGhvdyB0byBpbnRlcnByZXQgdGhlIGhpZ2gtc3BvdCBhcnJvd3MuCiAqLwplbnVtIGNsYXNzIFRpckRpcmVjdGlvbiB7CiAgICBVTlNFVCwgICAgLy8gTm90IHNwZWNpZmllZCB5ZXQg4oCUIHByaW50cyBhIGJsYW5rIGZpbGwtaW4gbGluZQogICAgQUZULCAgICAgIC8vICJUSVIncyB0YWtlbiBsb29raW5nIEFGVCIKICAgIEZPUldBUkQsICAvLyAiVElSJ3MgdGFrZW4gbG9va2luZyBGT1JXQVJEIgp9Cg==
+package com.android.shaftschematic.settings
+
+import kotlinx.serialization.Serializable
+
+/**
+ * RunoutConfig
+ *
+ * Stores per-job runout-sheet preferences. Saved alongside the shaft spec in the .shaft file.
+ *
+ * ## Bubble count logic
+ * Station counts are **length-driven**: one station per
+ * [Companion.RUNOUT_STATION_INTERVAL_MM] (20 inches) of drawn component, resolved by
+ * [Companion.defaultStationCount] —
+ *   - Taper  → 2, always (one near the SET end, one near the LET end — both inset from the
+ *     physical edge; the shop convention, not a density choice)
+ *   - Liner  → one per interval, never fewer than 2 (one per edge)
+ *   - Body   → one per interval, never fewer than 1
+ *   - Thread → 0  (threads are not measured for runout)
+ *
+ * A body split by liners or tapers is ONE component here: its runs' lengths add up, the count
+ * is derived once, and the stations are apportioned across the runs. Users may override the
+ * derived count per component via [componentOverrides].
+ *
+ * ## Edge inset convention
+ * For tapers and liners the measurement stations are NOT placed directly on the component
+ * edges — that is where the geometry changes and indicator readings are unreliable.
+ * Instead they are inset by [RUNOUT_EDGE_INSET_MM] from each edge. Defaults to 1 inch (25.4 mm).
+ *
+ * @param componentOverrides Map of component ID → user-chosen bubble count. Any component
+ *   not in this map uses its default count. Minimum count is 1 for components that
+ *   normally get bubbles; 0 hides that component's stations entirely.
+ * @param tirDirection Which direction the indicator was run when taking readings.
+ *   Printed as "TIR's taken looking: ___" at the bottom of the runout sheet.
+ * @param heightScale "Shaft height" slider — a multiplier on the solved profile scale so
+ *   the drawn shaft can be exaggerated (grown) or shrunk as a whole, on the runout/
+ *   consolidated sheets AND the schematic (one per-job value for every drawing output).
+ *   1.0 = the standard convention. Clamped to the geom slider bounds
+ *   (`PROFILE_HEIGHT_SCALE_MIN`..`MAX`); the drawn height is hard-capped at
+ *   `PROFILE_MAX_SHAFT_HEIGHT_PT` (1.5" on paper — an ABSOLUTE ceiling: a short shaft
+ *   that would draw taller keeps proportion and simply doesn't span the page) and by the
+ *   page budget (`exaggeratedProfileScale`). Per-job (rides the .shaft envelope) so a
+ *   reopened document reprints identically — same posture as the undercut sheet's
+ *   exaggeration slider.
+ * @param linersProportional "Keep liners and tapers proportional lengthwise" — liners and
+ *   tapers hold their true-scale drawn width up to what the page affords AT the selected
+ *   drawn height. The height takes PRECEDENCE (on-device direction): this never lowers the
+ *   drawn shaft; when the full request doesn't fit, the floors shrink uniformly instead
+ *   (`fracFitFactor`). Only keyway-pinned bodies may yield the height. Overrides
+ *   [linerCompression] while checked.
+ * @param linerCompression "Liner & taper compression" slider — how far the two measured
+ *   kinds may foreshorten below true scale when the page needs the room. 1.0 = fully
+ *   (liners down to the `PROFILE_MIN_LINER_PT` writable floor, tapers to their
+ *   `PROFILE_TAPER_MIN_FRAC_OF_TRUE` baseline — the default), 0.0 = not at all
+ *   (equivalent to [linersProportional]). Applied as a best-effort width floor of
+ *   (1 − value) × true width; the geometry consumes [linerMinFracOfTrue] and never trades
+ *   drawn height for it. Per-job, on the runout/consolidated sheets AND the schematic,
+ *   like [heightScale].
+ * @param showCouplingFace Draw the **coupling end view** (outer OD circle, pilot/register
+ *   bore with its outward keyseat, bolt circle) in the bottom-right of the runout and
+ *   consolidated sheets, captioned "looking fwd" — the hand-sketched face the shops draw.
+ *   Additive and defaulted **off**: not every inspection measures the coupling, so the face
+ *   is elected per job (on-device request) and a document written before the field existed
+ *   reprints unchanged. Elected in the PDF options sheets of both the Runout and Output
+ *   tabs — per-job, so it belongs here and not in `PdfPrefs`. Runout content: it follows the
+ *   bubble election, so a Schematic + Wear sheet carries no face.
+ */
+@Serializable
+data class RunoutConfig(
+    val componentOverrides: Map<String, Int> = emptyMap(),
+    val tirDirection: TirDirection = TirDirection.UNSET,
+    val heightScale: Float = 1.0f,
+    val linersProportional: Boolean = false,
+    val linerCompression: Float = 1.0f,
+    val showCouplingFace: Boolean = false,
+    /**
+     * Whether the consolidated sheet prints the "Dye pen test: ☐ PASS ☐ FAIL" row in the band
+     * above the footer (the TIR line's lane). Per job, additive and defaulted OFF so every
+     * existing document prints byte-identically; the boxes mark from the ONE
+     * `WearRecord.dyePenResult` the wear sheet prints (none or one, never both — on-device
+     * request), blank for hand-marking while nothing is selected.
+     */
+    val showDyePenTest: Boolean = false,
+    /**
+     * Whether the consolidated sheet prints the "Spark test: ☐ PASS ☐ FAIL" row, right after the
+     * dye pen row in the same lane (on-device request: the result was hand-written beside the dye
+     * pen boxes). Per job, defaulted OFF so every existing document prints byte-identically; the
+     * boxes mark from `WearRecord.sparkTestResult`, blank for hand-marking while nothing is picked.
+     */
+    val showSparkTest: Boolean = false,
+) {
+    /**
+     * The measured-component width floor as a fraction of true drawn width — what the
+     * composers hand to `ProfileFeatureSpan.minWidthFracOfTrue`. 0 = compress freely
+     * (floor only), 1 = request full true width (best-effort; λ-fitted, never lowers the
+     * drawn height).
+     *
+     * Liners take it verbatim; TAPERS take it too, floored at their own baseline
+     * (`taperMinFracOfTrue`), so the two kinds foreshorten together and the sheet reads
+     * even. The name is the control's, not a limit on which kinds read it.
+     */
+    val linerMinFracOfTrue: Float
+        get() = if (linersProportional) 1f else (1f - linerCompression).coerceIn(0f, 1f)
+
+    companion object {
+        /**
+         * Distance in mm from a component's physical edge to the first/last measurement station.
+         * 1 inch (25.4 mm) — readings taken right on a taper or liner edge are unreliable.
+         */
+        const val RUNOUT_EDGE_INSET_MM = 25.4f
+
+        /**
+         * Axial distance covered by one measurement station: **one bubble per 20 inches**
+         * (on-device request). Replaces the former flat "3 stations per body, whatever its
+         * length", which put three readings on a 1–2" leftover run and only three on a
+         * 100" line shaft.
+         */
+        const val RUNOUT_STATION_INTERVAL_MM = 508f
+
+        /**
+         * Ceiling on a single component's derived station count. A very long line shaft
+         * would otherwise ask for more bubbles than a letter page can seat (the layout
+         * engine starts compressing around 27 stations across the whole sheet). Raising a
+         * capped component past this is still possible by hand — the cap only bounds what
+         * is derived automatically.
+         */
+        const val MAX_STATIONS_PER_COMPONENT = 10
+
+        /**
+         * The derived count itself lives in `geom/RunoutBubbleLayout.kt`
+         * (`defaultStationCount`) — beside the [com.android.shaftschematic.geom.RunoutComponentKind]
+         * it switches on, and out of this file so `settings` need not depend on `geom`.
+         */
+
+        /**
+         * Pre-interval default counts, kept ONLY for the decode-time freeze that protects
+         * documents authored before the interval existed — see
+         * `ShaftDocCodec.freezeLegacyStationCounts`. New defaults come from
+         * [defaultStationCount]; do not read these anywhere else.
+         */
+        const val LEGACY_BODY_DEFAULT_COUNT = 3
+        const val LEGACY_TAPER_DEFAULT_COUNT = 2
+        const val LEGACY_LINER_DEFAULT_COUNT = 2
+
+        /** Default bubble count for tapers — the shop's two-station convention. */
+        const val TAPER_DEFAULT_COUNT = 2
+
+        /** Floor on a liner's station count (one per edge). */
+        const val LINER_DEFAULT_COUNT = 2
+    }
+}
+
+/**
+ * The direction the dial indicator was run when taking TIR readings.
+ * Printed on the runout sheet so the shop knows how to interpret the high-spot arrows.
+ */
+enum class TirDirection {
+    UNSET,    // Not specified yet — prints a blank fill-in line
+    AFT,      // "TIR's taken looking AFT"
+    FORWARD,  // "TIR's taken looking FORWARD"
+}

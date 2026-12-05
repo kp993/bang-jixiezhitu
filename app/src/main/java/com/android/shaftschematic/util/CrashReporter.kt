@@ -1,1 +1,50 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGNvbS5nb29nbGUuZmlyZWJhc2UuRmlyZWJhc2VBcHAKaW1wb3J0IGNvbS5nb29nbGUuZmlyZWJhc2UuY3Jhc2hseXRpY3MuRmlyZWJhc2VDcmFzaGx5dGljcwoKLyoqCiAqIENyYXNoUmVwb3J0ZXIg4oCUIHRoZSBvbmUgc2VhbSBiZXR3ZWVuIHRoaXMgYXBwIGFuZCBDcmFzaGx5dGljcy4KICoKICogRmlyZWJhc2UgaXMgKipvcHRpb25hbCBjb25maWd1cmF0aW9uKio6IGBhcHAvZ29vZ2xlLXNlcnZpY2VzLmpzb25gIGlzIG5vdCBpbiB0aGUgcmVwbywgc28gYQogKiBsb2NhbCBidWlsZCBoYXMgbm8gRmlyZWJhc2UgcHJvamVjdCBhbmQgYEZpcmViYXNlQXBwYCBuZXZlciBpbml0aWFsaXplcy4gRXZlcnkgY2FsbCBoZXJlIGlzIGEKICogbm8tb3AgaW4gdGhhdCBzdGF0ZSwgd2hpY2ggaXMgd2hhdCBsZXRzIGJyZWFkY3J1bWIgc2l0ZXMgcmVwb3J0IGEgbm9uLWZhdGFsIHVuY29uZGl0aW9uYWxseQogKiB3aXRob3V0IGVhY2ggb25lIGFza2luZyB3aGV0aGVyIHJlcG9ydGluZyBleGlzdHMuCiAqCiAqIE5vdGhpbmcgb3V0c2lkZSB0aGlzIGZpbGUgbWF5IHRhbGsgdG8gRmlyZWJhc2UgZGlyZWN0bHkg4oCUIGEgZGlyZWN0IGBGaXJlYmFzZUNyYXNobHl0aWNzYAogKiBjYWxsIHdvdWxkIHRocm93IG9uIGV4YWN0bHkgdGhlIGJ1aWxkcyB0aGF0IGhhdmUgbm8ganNvbi4KICoKICogQ29sbGVjdGlvbiBzdGF5cyBvbiBpbiBkZWJ1ZyBidWlsZHM6IHRoZSBkZWJ1ZyB2YXJpYW50IGlzIHdoYXQgb3V0c2lkZSB0ZXN0ZXJzIGluc3RhbGwsIHNvIGEKICogZGVidWctb25seSBvcHQtb3V0IHdvdWxkIHNpbGVuY2UgdGhlIG9ubHkgY3Jhc2hlcyBhbnlib2R5IGlzIGdvaW5nIHRvIHNlZS4KICovCm9iamVjdCBDcmFzaFJlcG9ydGVyIHsKCiAgICBAVm9sYXRpbGUgcHJpdmF0ZSB2YXIgYWN0aXZlOiBCb29sZWFuID0gZmFsc2UKCiAgICAvKiogVHJ1ZSB3aGVuIEZpcmViYXNlIGluaXRpYWxpemVkLCBpLmUuIGEgYGdvb2dsZS1zZXJ2aWNlcy5qc29uYCBzaGlwcGVkIGluIHRoaXMgYnVpbGQuICovCiAgICB2YWwgaXNBY3RpdmU6IEJvb2xlYW4gZ2V0KCkgPSBhY3RpdmUKCiAgICAvKioKICAgICAqIFJlc29sdmVkIG9uY2UgZnJvbSB0aGUgQXBwbGljYXRpb24sIGJlY2F1c2UgdGhlIGFuc3dlciBjYW5ub3QgY2hhbmdlIGFmdGVyd2FyZHM6IEZpcmViYXNlJ3MKICAgICAqIGF1dG8taW5pdCBDb250ZW50UHJvdmlkZXIgaGFzIGVpdGhlciBydW4gYnkgdGhlbiBvciB0aGVyZSB3YXMgbm8gY29uZmlnIGZvciBpdCB0byByZWFkLgogICAgICovCiAgICBmdW4gaW5pdChjb250ZXh0OiBDb250ZXh0KSB7CiAgICAgICAgYWN0aXZlID0gcnVuQ2F0Y2hpbmcgeyBGaXJlYmFzZUFwcC5nZXRBcHBzKGNvbnRleHQpLmlzTm90RW1wdHkoKSB9LmdldE9yRGVmYXVsdChmYWxzZSkKICAgIH0KCiAgICAvKiogQSBicmVhZGNydW1iIGF0dGFjaGVkIHRvIHRoZSBuZXh0IGNyYXNoIHJlcG9ydC4gRHJvcHBlZCB3aGVuIHJlcG9ydGluZyBpcyBpbmFjdGl2ZS4gKi8KICAgIGZ1biBsb2cobXNnOiBTdHJpbmcpIHsKICAgICAgICBpZiAoIWFjdGl2ZSkgcmV0dXJuCiAgICAgICAgcnVuQ2F0Y2hpbmcgeyBGaXJlYmFzZUNyYXNobHl0aWNzLmdldEluc3RhbmNlKCkubG9nKG1zZykgfQogICAgfQoKICAgIC8qKgogICAgICogUmVwb3J0cyBhIGNhdWdodCB0aHJvd2FibGUgdGhlIGFwcCByZWNvdmVyZWQgZnJvbSDigJQgdGhlIGZhaWx1cmVzIHRoYXQgbmV2ZXIgcmVhY2ggdGhlCiAgICAgKiB1bmNhdWdodCBoYW5kbGVyIGJlY2F1c2UgdGhlIGNvZGUgaGFuZGxlZCB0aGVtLCBhbmQgc28gd291bGQgb3RoZXJ3aXNlIGJlIGludmlzaWJsZS4KICAgICAqLwogICAgZnVuIHJlY29yZE5vbkZhdGFsKHQ6IFRocm93YWJsZSkgewogICAgICAgIGlmICghYWN0aXZlKSByZXR1cm4KICAgICAgICBydW5DYXRjaGluZyB7IEZpcmViYXNlQ3Jhc2hseXRpY3MuZ2V0SW5zdGFuY2UoKS5yZWNvcmRFeGNlcHRpb24odCkgfQogICAgfQp9Cg==
+package com.android.shaftschematic.util
+
+import android.content.Context
+import com.google.firebase.FirebaseApp
+import com.google.firebase.crashlytics.FirebaseCrashlytics
+
+/**
+ * CrashReporter — the one seam between this app and Crashlytics.
+ *
+ * Firebase is **optional configuration**: `app/google-services.json` is not in the repo, so a
+ * local build has no Firebase project and `FirebaseApp` never initializes. Every call here is a
+ * no-op in that state, which is what lets breadcrumb sites report a non-fatal unconditionally
+ * without each one asking whether reporting exists.
+ *
+ * Nothing outside this file may talk to Firebase directly — a direct `FirebaseCrashlytics`
+ * call would throw on exactly the builds that have no json.
+ *
+ * Collection stays on in debug builds: the debug variant is what outside testers install, so a
+ * debug-only opt-out would silence the only crashes anybody is going to see.
+ */
+object CrashReporter {
+
+    @Volatile private var active: Boolean = false
+
+    /** True when Firebase initialized, i.e. a `google-services.json` shipped in this build. */
+    val isActive: Boolean get() = active
+
+    /**
+     * Resolved once from the Application, because the answer cannot change afterwards: Firebase's
+     * auto-init ContentProvider has either run by then or there was no config for it to read.
+     */
+    fun init(context: Context) {
+        active = runCatching { FirebaseApp.getApps(context).isNotEmpty() }.getOrDefault(false)
+    }
+
+    /** A breadcrumb attached to the next crash report. Dropped when reporting is inactive. */
+    fun log(msg: String) {
+        if (!active) return
+        runCatching { FirebaseCrashlytics.getInstance().log(msg) }
+    }
+
+    /**
+     * Reports a caught throwable the app recovered from — the failures that never reach the
+     * uncaught handler because the code handled them, and so would otherwise be invisible.
+     */
+    fun recordNonFatal(t: Throwable) {
+        if (!active) return
+        runCatching { FirebaseCrashlytics.getInstance().recordException(t) }
+    }
+}

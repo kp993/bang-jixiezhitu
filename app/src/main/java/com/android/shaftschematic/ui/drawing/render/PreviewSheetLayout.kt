@@ -1,1 +1,204 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5kcmF3aW5nLnJlbmRlcgoKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLmdlb20uQ29tcHJlc3NlZFByb2ZpbGVYTWFwCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZW9tLmRyYXduRXh0ZW50TW0KaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLlNoYWZ0U3BlYwppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMucGRmLlNDSEVNQVRJQ19TSEVFVF9DT05URU5UX1dJRFRIX1BUCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5wZGYuc2NoZW1hdGljUHJvZmlsZUZpdAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuc2V0dGluZ3MuUGRmUHJlZnMKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnVpLnJlc29sdmVkLlJlc29sdmVkQ29tcG9uZW50CmltcG9ydCBrb3RsaW4ubWF0aC5tYXgKCi8qCiAqIFRoZSBlZGl0b3IgcHJldmlldyBkcmF3biBsaWtlIHRoZSBzY2hlbWF0aWMgc2hlZXQgKG9uLWRldmljZSByZXF1ZXN0OiAiYWRkIHRoZSBTIGJyZWFrcyBhcyBhbgogKiBvcHRpb24gYXMgd2VsbCBzbyB0aGUgc2hhZnQgcmVuZGVycyBtb3JlIGNsb3NlbHkgdG8gdGhlIG91dHB1dCIpLgogKgogKiBOb3RoaW5nIGhlcmUgc29sdmVzIGEgc2NhbGUgb3IgYSBtYXAuIFRoZSBzaGVldCdzIG93biBwaXBlbGluZSBkb2VzIChgc2NoZW1hdGljUHJvZmlsZUZpdGAgaW4KICogYHBkZi9TaGFmdFBkZkNvbXBvc2VyLmt0YCDigJQgdGhlIHNpemluZyBjdXJ2ZSwgdGhlICJTaGFmdCBoZWlnaHQiIG11bHRpcGxpZXIsIHRoZSBwYXBlciBiYW5kLAogKiB0aGUgcGVyLWtpbmQgd2lkdGggZmxvb3JzLCB0aGUga2V5d2F5IC8gYm9sdC1yb3cgLyBvcHRlZC1vdXQtYm9keSBwaW5zIGFuZCB0aGUgbGluZXIgJiB0YXBlcgogKiBjb21wcmVzc2lvbiBwYWlyKSwgaW4gc2hlZXQgUE9JTlRTIG92ZXIgdGhlIHNjaGVtYXRpYyBzaGVldCdzIG93biBjb250ZW50IHdpZHRoCiAqIChgU0NIRU1BVElDX1NIRUVUX0NPTlRFTlRfV0lEVEhfUFRgKSwgYW5kIHRoZSBzb2x2ZWQgcHJvZmlsZSBpcyBkcmF3biBpbnRvIHRoZSBib3ggdW5kZXIgT05FCiAqIHVuaWZvcm0gc2NhbGUg4oCUIHRoZSBwcmV2aWV3IGlzIGEgbWluaWF0dXJlIG9mIHRoZSBzaGVldCdzIHNoYWZ0LiBUaGUgc2hlZXQncyB3aWR0aCBmbG9vcnMgYXJlCiAqIHBhcGVyIG1lYXN1cmVzOiBzb2x2ZWQgb3ZlciBhIGJveCBuYXJyb3dlciB0aGFuIHRoZSBwYWdlIHRoZXkgd291bGQgc3BlbmQgdGhlIHdob2xlIGJveCBvbgogKiBmbG9vcnMsIGxlYXZlIHRoZSBsaW5lciAmIHRhcGVyIHJhaXNlcyBubyByb29tLCBhbmQgZmxhdHRlbiBldmVyeSBsaW5lciB0byB0aGUgc2FtZSB3aWR0aAogKiAob24tZGV2aWNlIHJlcG9ydDogbGluZXJzIG9mIDQ1IiwgMzEiIGFuZCAxNiAxLzIiIGRyZXcgdGhlIHNhbWUgd2lkdGggb24gYSBwaG9uZSkuIEEgYm94IGF0CiAqIGxlYXN0IGFzIHdpZGUgYXMgdGhlIHBhZ2Ugc29sdmVzIG92ZXIgaXRzIG93biB3aWR0aCBhdCBvbmUgcG9pbnQgcGVyIGRwLCB1bnNjYWxlZC4gV2hhdCBpcyB0aGUKICogcHJldmlldydzIG93bjoKICogIC0gdGhlIGhlaWdodCBidWRnZXQ6IHRoZSBzaGFmdCBtYXkgdGFrZSBhdCBtb3N0IFtQUkVWSUVXX1NIRUVUX1NIQUZUX01BWF9GUkFDXSBvZiB0aGUgYm94J3MKICogICAgY29udGVudCBoZWlnaHQsIHNvIHRoZSByYWlsIGJsb2NrIGtlZXBzIHJvb20gYWJvdmUgaXQ7CiAqICAtIHRoZSBmYWxsYmFja3MgdG8gdGhlIGxpbmVhciBtYXA6IGEgc2hhZnQgd2l0aCBubyBvdmVyYWxsIGxlbmd0aCB5ZXQsIGFuZCBhIHdpbmRvdyB0aGUKICogICAgcHJvYmxlbSBtYXJrcyBoYXZlIHdpZGVuZWQgcGFzdCB0aGUgZHJhd24gZXh0ZW50IOKAlCBhIHBhcnQgaGFuZ2luZyBwYXN0IHRoZSBzaGFmdCBlbmQKICogICAgY2Fubm90IHByaW50IGFueXdheSwgYW5kIHRoZSBsaW5lYXIgbWFwIGlzIHdoYXQgcHV0cyBpdCBpbiB2aWV3LgogKiBUaGUgYm9keSBydW5zLCBTLWJyZWFrcyBpbmNsdWRlZCwgYXJlIHRoZW4gZHJhd24gYnkgdGhlIHNoZWV0J3MgT05FIGJvZHkgcGFzcwogKiAoYGRyYXdCb2R5UnVuc1dpdGhCcmVha3NgKSwgY2FsbGVkIGZyb20gYFNoYWZ0UmVuZGVyZXJgIHVuZGVyIHRoZSBwcm9maWxlJ3MgcG9pbnQg4oaSIHBpeGVsIGNhbnZhcwogKiBzY2FsZSwgc28gdGhlIGJyZWFrIGRlY2lzaW9ucywgZ2FwcyBhbmQgZ2x5cGhzIGFyZSB0aGUgc2hlZXQncyBhdCB0aGUgc2hlZXQncyBwcm9wb3J0aW9uLiBUaGUKICogZGltZW5zaW9uIHJhaWxzIGFyZSBub3QgcGFydCBvZiB0aGUgbWluaWF0dXJlOiB0aGV5IGRyYXcgYXQgb25lIHBvaW50IHBlciBkcAogKiAoYFByZXZpZXdEaW1lbnNpb25SYWlscy5rdGApIGFuZCB0YWtlIG9ubHkgc3BhbiBFTkQgcG9zaXRpb25zIGZyb20gdGhpcyBtYXAuCiAqLwoKLyoqCiAqIExhcmdlc3Qgc2hhcmUgb2YgdGhlIHByZXZpZXcgYm94J3MgY29udGVudCBoZWlnaHQgdGhlIHNoZWV0LWxheW91dCBzaGFmdCBtYXkgdGFrZS4gVGhlIHNoZWV0J3MKICogb3duIHNpemluZyBjdXJ2ZSBwdXRzIGFuIDgiIHNoYWZ0IGF0IGFuIGluY2ggb2YgcGFwZXIsIHdoaWNoIGluIGEgcGhvbmUncyAxMjAgZHAgYm94IHdvdWxkIGxlYXZlCiAqIHRoZSBkaW1lbnNpb24gcmFpbHMgbm8gcm9vbSBhdCBhbGwuIEF0IDQwJSB0aGUgc2hhZnQgc3RpbGwgZHJhd3Mgc2V2ZXJhbCB0aW1lcyB0YWxsZXIgdGhhbiB0aGUKICogbGluZWFyIHByZXZpZXcgZHJldyBhIGxvbmcgb25lLCB3aGlsZSBhIHRocmVlLXJhaWwgam9iICh0YXBlciwgbGluZXIsIE9BTCkga2VlcHMgaXRzIHdob2xlIHJhaWwKICogYmxvY2sgaW4gdGhlIGJveCBvbiBhIHBob25lIOKAlCBhdCBoYWxmLCB0aGUgT0FMIHJhaWwgcmFuIG9mZiB0aGUgdG9wIG9mIHRoYXQgYm94IChyZXZpZXcgcmVuZGVycykuCiAqIEEgam9iIHdpdGggbW9yZSByYWlscyBzdGlsbCBydW5zIHRoZW0gb2ZmIHRoZSB0b3AsIHRoZSByYWlscycgb3duIHJ1bGU7IHRoZSBzaGFmdCBpcyBuZXZlcgogKiBkcmF3biBzbWFsbGVyIGZvciB0aGVtLgogKi8KaW50ZXJuYWwgY29uc3QgdmFsIFBSRVZJRVdfU0hFRVRfU0hBRlRfTUFYX0ZSQUMgPSAwLjRmCgovKiogV2lkZW5pbmcgb2YgdGhlIHdpbmRvdyAobW0pIGJlbG93IHdoaWNoIHRoZSBwcm9ibGVtIG1hcmtzIGNvdW50IGFzIGluc2lkZSB0aGUgZHJhd24gZXh0ZW50LiAqLwpwcml2YXRlIGNvbnN0IHZhbCBFWFRFTlRfV0lERU5FRF9FUFNfTU0gPSAwLjAxZgoKLyoqCiAqIEV2ZXJ5dGhpbmcgdGhlIHNoZWV0IGxheW91dCByZWFkcyBiZXNpZGVzIHRoZSBzcGVjIOKAlCB0aGUgc2FtZSB2YWx1ZXMgYGNvbXBvc2VTaGFmdFBkZmAgaXMKICogaGFuZGVkOiB0aGUgYXBwLXdpZGUgc2l6aW5nLWN1cnZlIGFuY2hvcnMgYW5kIFMtYnJlYWsgdGhyZXNob2xkIChgUGRmUHJlZnNgKSwgYW5kIHRoZSBwZXItam9iCiAqICJTaGFmdCBoZWlnaHQiIG11bHRpcGxpZXIgYW5kIGxpbmVyICYgdGFwZXIgY29tcHJlc3Npb24gKGBSdW5vdXRDb25maWdgKS4gQSBjaGFuZ2UgdG8gYW55IG9mCiAqIHRoZW0gcmUtc29sdmVzIHRoZSBwcmV2aWV3LgogKi8KZGF0YSBjbGFzcyBQcmV2aWV3U2hlZXRTZXR0aW5ncygKICAgIHZhbCBjdXJ2ZUxvSGVpZ2h0SW46IEZsb2F0ID0gUGRmUHJlZnMoKS5jdXJ2ZUxvSGVpZ2h0SW4sCiAgICB2YWwgY3VydmVIaUhlaWdodEluOiBGbG9hdCA9IFBkZlByZWZzKCkuY3VydmVIaUhlaWdodEluLAogICAgdmFsIHNCcmVha1RocmVzaG9sZEZyYWM6IEZsb2F0ID0gUGRmUHJlZnMoKS5zQnJlYWtUaHJlc2hvbGRGcmFjLAogICAgdmFsIGhlaWdodFNjYWxlOiBGbG9hdCA9IDFmLAogICAgdmFsIGxpbmVyTWluRnJhY09mVHJ1ZTogRmxvYXQgPSAwZiwKKSB7CiAgICAvKiogVGhlIGxvb2sgcHJlZnMgdGhlIHByb2ZpbGUgc29sdmUgcmVhZHMsIGFzIHRoZSBzaGVldCBob2xkcyB0aGVtLiAqLwogICAgaW50ZXJuYWwgZnVuIHBkZlByZWZzKCk6IFBkZlByZWZzID0gUGRmUHJlZnMoCiAgICAgICAgY3VydmVMb0hlaWdodEluID0gY3VydmVMb0hlaWdodEluLAogICAgICAgIGN1cnZlSGlIZWlnaHRJbiA9IGN1cnZlSGlIZWlnaHRJbiwKICAgICAgICBzQnJlYWtUaHJlc2hvbGRGcmFjID0gc0JyZWFrVGhyZXNob2xkRnJhYywKICAgICkKfQoKLyoqCiAqIFRoZSBzaGVldCdzIHByb2ZpbGUgc29sdmVkIGZvciBvbmUgcHJldmlldyBib3g6IHRoZSBjb21wcmVzc2VkIHggbWFwIGluIHNoZWV0IFBPSU5UUyBmcm9tIHRoZQogKiBjb250ZW50IGxlZnQgZWRnZSAoW3hNYXBdKSwgdGhlIGRpYW1ldGVyIHNjYWxlIGluIHB0L21tIChbZGlhUHRQZXJNbV0pIGFuZCB0aGUgT05FIHVuaWZvcm0KICogcG9pbnQg4oaSIHBpeGVsIHNjYWxlIHRoZSBib3ggZHJhd3MgdGhlIHByb2ZpbGUgYXQgKFtweFBlclB0XSDigJQgdGhlIGNhbnZhcyBkZW5zaXR5IHRpbWVzIHRoZQogKiBtaW5pYXR1cmUgZmFjdG9yLCBzbyB0aGUgc29sdmVkIHNoZWV0IHdpZHRoIHNwYW5zIHRoZSBib3gncyBjb250ZW50IHdpZHRoKTsgdGhlIGJyZWFrIHRocmVzaG9sZAogKiByaWRlcyBhbG9uZyBiZWNhdXNlIHRoZSBib2R5IHBhc3MgdGhlIHJlbmRlcmVyIGNhbGxzIHJlYWRzIGl0LiBgU2hhZnRMYXlvdXQuUmVzdWx0LnNoZWV0YAogKiBjYXJyaWVzIGl0IHRvIGV2ZXJ5IG1tIOKGkiBweCBtYXBwaW5nIG9uIHRoZSBwcmV2aWV3LiBXaGF0IG11c3Qga2VlcCBpdHMgb24tc2NyZWVuIHNpemUgZG9lcyBub3QKICogc2NhbGUgd2l0aCBpdDogdGhlIGRpbWVuc2lvbiByYWlscyBkcmF3IGF0IHRoZSBjYW52YXMgZGVuc2l0eSwgYW5kIHN0cm9rZSB3aWR0aHMgZ28gaW50byB0aGUKICogYm9keSBwYXNzIGFzIHNjcmVlbiBweCBkaXZpZGVkIGJ5IFtweFBlclB0XS4KICovCmNsYXNzIFByZXZpZXdTaGVldFByb2ZpbGUgaW50ZXJuYWwgY29uc3RydWN0b3IoCiAgICB2YWwgeE1hcDogQ29tcHJlc3NlZFByb2ZpbGVYTWFwLAogICAgdmFsIGRpYVB0UGVyTW06IEZsb2F0LAogICAgdmFsIHB4UGVyUHQ6IEZsb2F0LAogICAgdmFsIHNCcmVha1RocmVzaG9sZEZyYWM6IEZsb2F0LAopCgovKioKICogU29sdmVzIHRoZSBzaGVldCBwcm9maWxlIGZvciBhIHByZXZpZXcgY29udGVudCBib3ggW2NvbnRlbnRXaWR0aFB4XSDDlyBbY29udGVudEhlaWdodFB4XSwgb3IKICogcmV0dXJucyBudWxsIHdoZXJlIHRoZSBwcmV2aWV3IHN0YXlzIGxpbmVhcjogbm8gb3ZlcmFsbCBsZW5ndGggeWV0ICh0aGUgYHJlbmRlclNwYW5TcGVjYAogKiBmYWxsYmFjayBkcmF3cyBzdWNoIGEgc2hhZnQgdG8gaXRzIGNvdmVyYWdlIGVuZCwgYW5kIHRoZSBzaGVldCBoYXMgbm8gT0FMIHRvIG1hcCksIG9yCiAqIFtleHRlbnRNbV0g4oCUIHRoZSBwcm9ibGVtIG1hcmtzJyB3aW5kb3cg4oCUIHJlYWNoaW5nIHBhc3QgdGhlIGRyYXduIGV4dGVudC4KICoKICogVGhlIGZpdCBpcyBzb2x2ZWQgb3ZlciBhIHZpcnR1YWwgd2lkdGggYFcgPSBtYXgoYm94IHdpZHRoLCBzaGVldFdpZHRoUHQpYCBpbiBwb2ludHMgYXQKICogW2RlbnNpdHlQeFBlclB0XSBweCBwZXIgcG9pbnQsIGFuZCB0aGUgYm94IGRyYXdzIGl0IGF0IHRoZSB1bmlmb3JtIHNjYWxlIGBzID0gYm94IHdpZHRoIC8gV2AKICogKOKJpCAxKTogdGhlIHByb2ZpbGUncyBbUHJldmlld1NoZWV0UHJvZmlsZS5weFBlclB0XSBpcyBgZGVuc2l0eVB4UGVyUHQgw5cgc2AsIHNvIGl0cyBtYXAgc3BhbnMKICogZXhhY3RseSB0aGUgYm94J3MgY29udGVudCB3aWR0aCBhbmQgZXZlcnkgbGVuZ3RoIGFuZCBkaWFtZXRlciBrZWVwcyB0aGUgc2hlZXQncyBwcm9wb3J0aW9uLiBUaGUKICogaGVpZ2h0IGJ1ZGdldCBpcyBoYW5kZWQgb3ZlciBpbiB0aGUgc2FtZSB2aXJ0dWFsIHBvaW50cyAodGhlIGNhcCBkaXZpZGVkIGJ5IGBzYCksIHNvIHRoZSBkcmF3bgogKiBzaGFmdCBzdGlsbCB0YWtlcyBhdCBtb3N0IFtQUkVWSUVXX1NIRUVUX1NIQUZUX01BWF9GUkFDXSBvZiB0aGUgYm94LiBBIGJveCBhdCBsZWFzdCBhcyB3aWRlIGFzCiAqIFtzaGVldFdpZHRoUHRdIHNvbHZlcyBvdmVyIGl0cyBvd24gd2lkdGggd2l0aCBgcyA9IDFgLgogKgogKiBUaGUgYnVkZ2V0IGlzIHRoZSBib3gncyBGVUxMIGNvbnRlbnQgaGVpZ2h0LCBuZXZlciB0aGUgc3RyaXAgbGVmdCBhZnRlciB0aGUgcmFpbHMnIHJlc2VydmF0aW9uOgogKiB0aGUgc2hhZnQgaXMgbmV2ZXIgZHJhd24gc21hbGxlciBmb3IgdGhlIHJhaWxzLiBbZHJhd25NYXhEaWFNbV0gaXMgdGhlIGxhcmdlc3QgZGlhbWV0ZXIgdGhlIGJveAogKiBkcmF3cywgYmFyZSBzaGFmdCBpbmNsdWRlZCwgc28gdGhlIGhlaWdodCBidWRnZXQgaG9sZHMgYSBzaGFmdCB0aGF0IGlzIHdpZGVyIHRoYW4gKG9yIGhhcyBub25lCiAqIG9mKSBpdHMgc3RvcmVkIGNvbXBvbmVudHMg4oCUIGEgbmV3IGRyYXdpbmcgd2l0aCBvbmx5IGFuIG92ZXJhbGwgbGVuZ3RoIGFuZCBhIHNoYWZ0IGRpYW1ldGVyLgogKi8KaW50ZXJuYWwgZnVuIHByZXZpZXdTaGVldFByb2ZpbGUoCiAgICBzcGVjOiBTaGFmdFNwZWMsCiAgICBzZXR0aW5nczogUHJldmlld1NoZWV0U2V0dGluZ3MsCiAgICBjb250ZW50V2lkdGhQeDogRmxvYXQsCiAgICBjb250ZW50SGVpZ2h0UHg6IEZsb2F0LAogICAgZGVuc2l0eVB4UGVyUHQ6IEZsb2F0LAogICAgZXh0ZW50TW06IFBhaXI8RmxvYXQsIEZsb2F0Pj8gPSBudWxsLAogICAgZHJhd25NYXhEaWFNbTogRmxvYXQgPSAwZiwKICAgIHNoZWV0V2lkdGhQdDogRmxvYXQgPSBTQ0hFTUFUSUNfU0hFRVRfQ09OVEVOVF9XSURUSF9QVCwKKTogUHJldmlld1NoZWV0UHJvZmlsZT8gewogICAgaWYgKHNwZWMub3ZlcmFsbExlbmd0aE1tIDw9IDBmKSByZXR1cm4gbnVsbAogICAgaWYgKGNvbnRlbnRXaWR0aFB4IDw9IDFmIHx8IGNvbnRlbnRIZWlnaHRQeCA8PSAxZiB8fCBkZW5zaXR5UHhQZXJQdCA8PSAwZikgcmV0dXJuIG51bGwKICAgIGlmIChleHRlbnRNbSAhPSBudWxsKSB7CiAgICAgICAgdmFsIGRyYXduID0gc3BlYy5kcmF3bkV4dGVudE1tKCkKICAgICAgICBpZiAoZXh0ZW50TW0uZmlyc3QgPCBkcmF3bi5zdGFydE1tIC0gRVhURU5UX1dJREVORURfRVBTX01NIHx8CiAgICAgICAgICAgIGV4dGVudE1tLnNlY29uZCA+IGRyYXduLmVuZE1tICsgRVhURU5UX1dJREVORURfRVBTX01NCiAgICAgICAgKSByZXR1cm4gbnVsbAogICAgfQogICAgdmFsIGJveFdpZHRoUHQgPSBjb250ZW50V2lkdGhQeCAvIGRlbnNpdHlQeFBlclB0CiAgICB2YWwgdmlydHVhbFdpZHRoUHQgPSBtYXgoYm94V2lkdGhQdCwgc2hlZXRXaWR0aFB0KQogICAgdmFsIG1pbmlhdHVyZSA9IGJveFdpZHRoUHQgLyB2aXJ0dWFsV2lkdGhQdAogICAgdmFsIGZpdCA9IHNjaGVtYXRpY1Byb2ZpbGVGaXQoCiAgICAgICAgc3BlYywKICAgICAgICBzZXR0aW5ncy5wZGZQcmVmcygpLAogICAgICAgIHNldHRpbmdzLmhlaWdodFNjYWxlLAogICAgICAgIHNldHRpbmdzLmxpbmVyTWluRnJhY09mVHJ1ZSwKICAgICAgICBjb250ZW50TGVmdCA9IDBmLAogICAgICAgIGNvbnRlbnRSaWdodCA9IHZpcnR1YWxXaWR0aFB0LAogICAgICAgIGJ1ZGdldENhcFB0ID0gY29udGVudEhlaWdodFB4IC8gZGVuc2l0eVB4UGVyUHQgKiBQUkVWSUVXX1NIRUVUX1NIQUZUX01BWF9GUkFDIC8gbWluaWF0dXJlLAogICAgICAgIGRyYXduTWF4RGlhTW0gPSBkcmF3bk1heERpYU1tLAogICAgKQogICAgcmV0dXJuIFByZXZpZXdTaGVldFByb2ZpbGUoZml0LnhNYXAsIGZpdC5kaWFQdFBlck1tLCBkZW5zaXR5UHhQZXJQdCAqIG1pbmlhdHVyZSwgc2V0dGluZ3Muc0JyZWFrVGhyZXNob2xkRnJhYykKfQoKLyoqCiAqIFtwcmV2aWV3U2hlZXRQcm9maWxlXSBmb3IgYSBwcmV2aWV3IGJveCBnaXZlbiBhcyBpdHMgbGF5b3V0IHJlY3QgKFtsZWZ0UHhd4oCmW2JvdHRvbVB4XSwgdGhlIHJlY3QKICogYFNoYWZ0TGF5b3V0LmNvbXB1dGVgIGlzIGhhbmRlZCB3aXRoIG5vIHJhaWwgcmVzZXJ2YXRpb24pOiB0aGUgY29udGVudCBib3ggaXMgdGhhdCByZWN0IGluc2lkZQogKiB0aGUgbGF5b3V0J3MgbWFyZ2lucy4gW2xheW91dFNwZWNdIGlzIHRoZSBzcGVjIHRoZSBib3ggbGF5cyBvdXQgKGByZW5kZXJTcGFuU3BlY2ApLCBbc3BlY10gdGhlCiAqIGF1dGhvcmVkIG9uZSB3aG9zZSBvdmVyYWxsIGxlbmd0aCBkZWNpZGVzIHRoZSBmYWxsYmFjazsgW2RlbnNpdHlQeFBlclB0XSBpcyB0aGUgY2FudmFzIGRlbnNpdHkKICogKHB4IHBlciBkcCwgb25lIHBvaW50IHBlciBkcCkuIE9ORSBjb25zdHJ1Y3Rpb24gYmVoaW5kIGBTaGFmdERyYXdpbmdgCiAqIGFuZCB0aGUgcmV2aWV3IHJlbmRlcnMuCiAqLwppbnRlcm5hbCBmdW4gcHJldmlld1NoZWV0UHJvZmlsZUZvckJveCgKICAgIHNwZWM6IFNoYWZ0U3BlYywKICAgIGxheW91dFNwZWM6IFNoYWZ0U3BlYywKICAgIHNldHRpbmdzOiBQcmV2aWV3U2hlZXRTZXR0aW5ncywKICAgIGxlZnRQeDogRmxvYXQsCiAgICB0b3BQeDogRmxvYXQsCiAgICByaWdodFB4OiBGbG9hdCwKICAgIGJvdHRvbVB4OiBGbG9hdCwKICAgIGRlbnNpdHlQeFBlclB0OiBGbG9hdCwKICAgIHJlc29sdmVkQ29tcG9uZW50czogTGlzdDxSZXNvbHZlZENvbXBvbmVudD4/ID0gbnVsbCwKICAgIGV4dGVudE1tOiBQYWlyPEZsb2F0LCBGbG9hdD4/ID0gbnVsbCwKKTogUHJldmlld1NoZWV0UHJvZmlsZT8gewogICAgdmFsIGJhc2UgPSBTaGFmdExheW91dC5jb21wdXRlKAogICAgICAgIHNwZWMgPSBsYXlvdXRTcGVjLAogICAgICAgIGxlZnRQeCA9IGxlZnRQeCwKICAgICAgICB0b3BQeCA9IHRvcFB4LAogICAgICAgIHJpZ2h0UHggPSByaWdodFB4LAogICAgICAgIGJvdHRvbVB4ID0gYm90dG9tUHgsCiAgICAgICAgcmVzb2x2ZWRDb21wb25lbnRzID0gcmVzb2x2ZWRDb21wb25lbnRzLAogICAgICAgIGV4dGVudE1tID0gZXh0ZW50TW0sCiAgICApCiAgICByZXR1cm4gcHJldmlld1NoZWV0UHJvZmlsZSgKICAgICAgICBzcGVjID0gc3BlYywKICAgICAgICBzZXR0aW5ncyA9IHNldHRpbmdzLAogICAgICAgIGNvbnRlbnRXaWR0aFB4ID0gYmFzZS5jb250ZW50UmlnaHRQeCAtIGJhc2UuY29udGVudExlZnRQeCwKICAgICAgICBjb250ZW50SGVpZ2h0UHggPSBiYXNlLmNvbnRlbnRCb3R0b21QeCAtIGJhc2UuY29udGVudFRvcFB4LAogICAgICAgIGRlbnNpdHlQeFBlclB0ID0gZGVuc2l0eVB4UGVyUHQsCiAgICAgICAgZXh0ZW50TW0gPSBleHRlbnRNbSwKICAgICAgICAvLyBUaGUgbGluZWFyIGxheW91dCdzIG93biByYWRpYWwgc3BhbjogdGhlIHJlc29sdmVkIHJ1bnMnIGxhcmdlc3Qgw5gsIGJhcmUgc2hhZnQgaW5jbHVkZWQuCiAgICAgICAgZHJhd25NYXhEaWFNbSA9IGJhc2UubWF4RGlhTW0sCiAgICApCn0KCi8qKgogKiBPbmUgY2FjaGVkIFtQcmV2aWV3U2hlZXRQcm9maWxlXSBwZXIgY2FudmFzIHNpemUg4oCUIHRoZSBbUHJldmlld1JhaWxDYWNoZV0gcG9zdHVyZTogYHJlbWVtYmVyYGVkCiAqIGFnYWluc3QgZXZlcnkgaW5wdXQgdGhhdCBjaGFuZ2VzIHRoZSBzb2x2ZSwgc28gYSBwYW4vem9vbSBmcmFtZSByZXVzZXMgaXQuCiAqLwppbnRlcm5hbCBjbGFzcyBQcmV2aWV3U2hlZXRDYWNoZSB7CiAgICBwcml2YXRlIHZhciB3aWR0aCA9IEZsb2F0Lk5hTgogICAgcHJpdmF0ZSB2YXIgaGVpZ2h0ID0gRmxvYXQuTmFOCiAgICBwcml2YXRlIHZhciBzb2x2ZWQgPSBmYWxzZQogICAgcHJpdmF0ZSB2YXIgcHJvZmlsZTogUHJldmlld1NoZWV0UHJvZmlsZT8gPSBudWxsCgogICAgZnVuIGdldCh3aWR0aDogRmxvYXQsIGhlaWdodDogRmxvYXQsIGNvbXB1dGU6ICgpIC0+IFByZXZpZXdTaGVldFByb2ZpbGU/KTogUHJldmlld1NoZWV0UHJvZmlsZT8gewogICAgICAgIGlmIChzb2x2ZWQgJiYgd2lkdGggPT0gdGhpcy53aWR0aCAmJiBoZWlnaHQgPT0gdGhpcy5oZWlnaHQpIHJldHVybiBwcm9maWxlCiAgICAgICAgcmV0dXJuIGNvbXB1dGUoKS5hbHNvIHsKICAgICAgICAgICAgcHJvZmlsZSA9IGl0CiAgICAgICAgICAgIHNvbHZlZCA9IHRydWUKICAgICAgICAgICAgdGhpcy53aWR0aCA9IHdpZHRoCiAgICAgICAgICAgIHRoaXMuaGVpZ2h0ID0gaGVpZ2h0CiAgICAgICAgfQogICAgfQp9Cg==
+package com.android.shaftschematic.ui.drawing.render
+
+import com.android.shaftschematic.geom.CompressedProfileXMap
+import com.android.shaftschematic.geom.drawnExtentMm
+import com.android.shaftschematic.model.ShaftSpec
+import com.android.shaftschematic.pdf.SCHEMATIC_SHEET_CONTENT_WIDTH_PT
+import com.android.shaftschematic.pdf.schematicProfileFit
+import com.android.shaftschematic.settings.PdfPrefs
+import com.android.shaftschematic.ui.resolved.ResolvedComponent
+import kotlin.math.max
+
+/*
+ * The editor preview drawn like the schematic sheet (on-device request: "add the S breaks as an
+ * option as well so the shaft renders more closely to the output").
+ *
+ * Nothing here solves a scale or a map. The sheet's own pipeline does (`schematicProfileFit` in
+ * `pdf/ShaftPdfComposer.kt` — the sizing curve, the "Shaft height" multiplier, the paper band,
+ * the per-kind width floors, the keyway / bolt-row / opted-out-body pins and the liner & taper
+ * compression pair), in sheet POINTS over the schematic sheet's own content width
+ * (`SCHEMATIC_SHEET_CONTENT_WIDTH_PT`), and the solved profile is drawn into the box under ONE
+ * uniform scale — the preview is a miniature of the sheet's shaft. The sheet's width floors are
+ * paper measures: solved over a box narrower than the page they would spend the whole box on
+ * floors, leave the liner & taper raises no room, and flatten every liner to the same width
+ * (on-device report: liners of 45", 31" and 16 1/2" drew the same width on a phone). A box at
+ * least as wide as the page solves over its own width at one point per dp, unscaled. What is the
+ * preview's own:
+ *  - the height budget: the shaft may take at most [PREVIEW_SHEET_SHAFT_MAX_FRAC] of the box's
+ *    content height, so the rail block keeps room above it;
+ *  - the fallbacks to the linear map: a shaft with no overall length yet, and a window the
+ *    problem marks have widened past the drawn extent — a part hanging past the shaft end
+ *    cannot print anyway, and the linear map is what puts it in view.
+ * The body runs, S-breaks included, are then drawn by the sheet's ONE body pass
+ * (`drawBodyRunsWithBreaks`), called from `ShaftRenderer` under the profile's point → pixel canvas
+ * scale, so the break decisions, gaps and glyphs are the sheet's at the sheet's proportion. The
+ * dimension rails are not part of the miniature: they draw at one point per dp
+ * (`PreviewDimensionRails.kt`) and take only span END positions from this map.
+ */
+
+/**
+ * Largest share of the preview box's content height the sheet-layout shaft may take. The sheet's
+ * own sizing curve puts an 8" shaft at an inch of paper, which in a phone's 120 dp box would leave
+ * the dimension rails no room at all. At 40% the shaft still draws several times taller than the
+ * linear preview drew a long one, while a three-rail job (taper, liner, OAL) keeps its whole rail
+ * block in the box on a phone — at half, the OAL rail ran off the top of that box (review renders).
+ * A job with more rails still runs them off the top, the rails' own rule; the shaft is never
+ * drawn smaller for them.
+ */
+internal const val PREVIEW_SHEET_SHAFT_MAX_FRAC = 0.4f
+
+/** Widening of the window (mm) below which the problem marks count as inside the drawn extent. */
+private const val EXTENT_WIDENED_EPS_MM = 0.01f
+
+/**
+ * Everything the sheet layout reads besides the spec — the same values `composeShaftPdf` is
+ * handed: the app-wide sizing-curve anchors and S-break threshold (`PdfPrefs`), and the per-job
+ * "Shaft height" multiplier and liner & taper compression (`RunoutConfig`). A change to any of
+ * them re-solves the preview.
+ */
+data class PreviewSheetSettings(
+    val curveLoHeightIn: Float = PdfPrefs().curveLoHeightIn,
+    val curveHiHeightIn: Float = PdfPrefs().curveHiHeightIn,
+    val sBreakThresholdFrac: Float = PdfPrefs().sBreakThresholdFrac,
+    val heightScale: Float = 1f,
+    val linerMinFracOfTrue: Float = 0f,
+) {
+    /** The look prefs the profile solve reads, as the sheet holds them. */
+    internal fun pdfPrefs(): PdfPrefs = PdfPrefs(
+        curveLoHeightIn = curveLoHeightIn,
+        curveHiHeightIn = curveHiHeightIn,
+        sBreakThresholdFrac = sBreakThresholdFrac,
+    )
+}
+
+/**
+ * The sheet's profile solved for one preview box: the compressed x map in sheet POINTS from the
+ * content left edge ([xMap]), the diameter scale in pt/mm ([diaPtPerMm]) and the ONE uniform
+ * point → pixel scale the box draws the profile at ([pxPerPt] — the canvas density times the
+ * miniature factor, so the solved sheet width spans the box's content width); the break threshold
+ * rides along because the body pass the renderer calls reads it. `ShaftLayout.Result.sheet`
+ * carries it to every mm → px mapping on the preview. What must keep its on-screen size does not
+ * scale with it: the dimension rails draw at the canvas density, and stroke widths go into the
+ * body pass as screen px divided by [pxPerPt].
+ */
+class PreviewSheetProfile internal constructor(
+    val xMap: CompressedProfileXMap,
+    val diaPtPerMm: Float,
+    val pxPerPt: Float,
+    val sBreakThresholdFrac: Float,
+)
+
+/**
+ * Solves the sheet profile for a preview content box [contentWidthPx] × [contentHeightPx], or
+ * returns null where the preview stays linear: no overall length yet (the `renderSpanSpec`
+ * fallback draws such a shaft to its coverage end, and the sheet has no OAL to map), or
+ * [extentMm] — the problem marks' window — reaching past the drawn extent.
+ *
+ * The fit is solved over a virtual width `W = max(box width, sheetWidthPt)` in points at
+ * [densityPxPerPt] px per point, and the box draws it at the uniform scale `s = box width / W`
+ * (≤ 1): the profile's [PreviewSheetProfile.pxPerPt] is `densityPxPerPt × s`, so its map spans
+ * exactly the box's content width and every length and diameter keeps the sheet's proportion. The
+ * height budget is handed over in the same virtual points (the cap divided by `s`), so the drawn
+ * shaft still takes at most [PREVIEW_SHEET_SHAFT_MAX_FRAC] of the box. A box at least as wide as
+ * [sheetWidthPt] solves over its own width with `s = 1`.
+ *
+ * The budget is the box's FULL content height, never the strip left after the rails' reservation:
+ * the shaft is never drawn smaller for the rails. [drawnMaxDiaMm] is the largest diameter the box
+ * draws, bare shaft included, so the height budget holds a shaft that is wider than (or has none
+ * of) its stored components — a new drawing with only an overall length and a shaft diameter.
+ */
+internal fun previewSheetProfile(
+    spec: ShaftSpec,
+    settings: PreviewSheetSettings,
+    contentWidthPx: Float,
+    contentHeightPx: Float,
+    densityPxPerPt: Float,
+    extentMm: Pair<Float, Float>? = null,
+    drawnMaxDiaMm: Float = 0f,
+    sheetWidthPt: Float = SCHEMATIC_SHEET_CONTENT_WIDTH_PT,
+): PreviewSheetProfile? {
+    if (spec.overallLengthMm <= 0f) return null
+    if (contentWidthPx <= 1f || contentHeightPx <= 1f || densityPxPerPt <= 0f) return null
+    if (extentMm != null) {
+        val drawn = spec.drawnExtentMm()
+        if (extentMm.first < drawn.startMm - EXTENT_WIDENED_EPS_MM ||
+            extentMm.second > drawn.endMm + EXTENT_WIDENED_EPS_MM
+        ) return null
+    }
+    val boxWidthPt = contentWidthPx / densityPxPerPt
+    val virtualWidthPt = max(boxWidthPt, sheetWidthPt)
+    val miniature = boxWidthPt / virtualWidthPt
+    val fit = schematicProfileFit(
+        spec,
+        settings.pdfPrefs(),
+        settings.heightScale,
+        settings.linerMinFracOfTrue,
+        contentLeft = 0f,
+        contentRight = virtualWidthPt,
+        budgetCapPt = contentHeightPx / densityPxPerPt * PREVIEW_SHEET_SHAFT_MAX_FRAC / miniature,
+        drawnMaxDiaMm = drawnMaxDiaMm,
+    )
+    return PreviewSheetProfile(fit.xMap, fit.diaPtPerMm, densityPxPerPt * miniature, settings.sBreakThresholdFrac)
+}
+
+/**
+ * [previewSheetProfile] for a preview box given as its layout rect ([leftPx]…[bottomPx], the rect
+ * `ShaftLayout.compute` is handed with no rail reservation): the content box is that rect inside
+ * the layout's margins. [layoutSpec] is the spec the box lays out (`renderSpanSpec`), [spec] the
+ * authored one whose overall length decides the fallback; [densityPxPerPt] is the canvas density
+ * (px per dp, one point per dp). ONE construction behind `ShaftDrawing`
+ * and the review renders.
+ */
+internal fun previewSheetProfileForBox(
+    spec: ShaftSpec,
+    layoutSpec: ShaftSpec,
+    settings: PreviewSheetSettings,
+    leftPx: Float,
+    topPx: Float,
+    rightPx: Float,
+    bottomPx: Float,
+    densityPxPerPt: Float,
+    resolvedComponents: List<ResolvedComponent>? = null,
+    extentMm: Pair<Float, Float>? = null,
+): PreviewSheetProfile? {
+    val base = ShaftLayout.compute(
+        spec = layoutSpec,
+        leftPx = leftPx,
+        topPx = topPx,
+        rightPx = rightPx,
+        bottomPx = bottomPx,
+        resolvedComponents = resolvedComponents,
+        extentMm = extentMm,
+    )
+    return previewSheetProfile(
+        spec = spec,
+        settings = settings,
+        contentWidthPx = base.contentRightPx - base.contentLeftPx,
+        contentHeightPx = base.contentBottomPx - base.contentTopPx,
+        densityPxPerPt = densityPxPerPt,
+        extentMm = extentMm,
+        // The linear layout's own radial span: the resolved runs' largest Ø, bare shaft included.
+        drawnMaxDiaMm = base.maxDiaMm,
+    )
+}
+
+/**
+ * One cached [PreviewSheetProfile] per canvas size — the [PreviewRailCache] posture: `remember`ed
+ * against every input that changes the solve, so a pan/zoom frame reuses it.
+ */
+internal class PreviewSheetCache {
+    private var width = Float.NaN
+    private var height = Float.NaN
+    private var solved = false
+    private var profile: PreviewSheetProfile? = null
+
+    fun get(width: Float, height: Float, compute: () -> PreviewSheetProfile?): PreviewSheetProfile? {
+        if (solved && width == this.width && height == this.height) return profile
+        return compute().also {
+            profile = it
+            solved = true
+            this.width = width
+            this.height = height
+        }
+    }
+}

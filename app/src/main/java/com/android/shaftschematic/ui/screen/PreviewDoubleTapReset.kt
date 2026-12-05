@@ -1,1 +1,29 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5zY3JlZW4KCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uZ2VzdHVyZXMuZGV0ZWN0VGFwR2VzdHVyZXMKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuZ2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5yZW1lbWJlcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnJlbWVtYmVyVXBkYXRlZFN0YXRlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmlucHV0LnBvaW50ZXIucG9pbnRlcklucHV0CgovKioKICogRG91YmxlLXRhcCBvbiBhIFBERiBwcmV2aWV3IHBhZ2UgcHV0cyBpdHMgem9vbSBhbmQgcGFuIGJhY2sgdG8gdGhlIGZpdHRlZCBwYWdlIOKAlCBPTkUgZ2VzdHVyZQogKiBiZWhpbmQgYm90aCBwcmV2aWV3IGhvc3RzLCB0aGUgc2NoZW1hdGljIGBQZGZQcmV2aWV3U2NyZWVuYCBhbmQgdGhlIHNoYXJlZCBbUGRmUHJldmlld092ZXJsYXldLgogKgogKiBUaGUgZGV0ZWN0b3IgaXMgY3JlYXRlZCBvbmNlIGFuZCByZWFkcyBbb25SZXNldF0gdGhyb3VnaCBbcmVtZW1iZXJVcGRhdGVkU3RhdGVdOiBhIHByZXZpZXcKICogcmVjb21wb3NlcyBvbiBldmVyeSB6b29tIGZyYW1lLCBhbmQgYSBkZXRlY3RvciByZS1rZXllZCBvbiBhIGZyZXNoIGxhbWJkYSB3b3VsZCByZXN0YXJ0IGJldHdlZW4KICogdGhlIHR3byB0YXBzIGFuZCBuZXZlciBzZWUgYSBkb3VibGUuIEJvdGggaG9zdHMgY2hhaW4gaXQgcmlnaHQgYWZ0ZXIgdGhlIHBhZ2UncyBwaW5jaC9wYW4KICogaGFuZGxlciwgd2hpY2ggdGFrZXMgaXRzIGZpcnN0IGRvd24gd2hldGhlciBvciBub3QgaXQgd2FzIGNvbnN1bWVkLCBzbyBhIHBpbmNoIHN0aWxsIHpvb21zOyBhCiAqIHBpbmNoIG9yIHBhbiBjb25zdW1lcyB0aGUgbW92ZXMsIHdoaWNoIGNhbmNlbHMgdGhlIHRhcC4gQSBzaW5nbGUgdGFwIGRvZXMgbm90aGluZy4KICovCkBDb21wb3NhYmxlCmludGVybmFsIGZ1biByZW1lbWJlclByZXZpZXdEb3VibGVUYXBSZXNldChvblJlc2V0OiAoKSAtPiBVbml0KTogTW9kaWZpZXIgewogICAgdmFsIHJlc2V0IGJ5IHJlbWVtYmVyVXBkYXRlZFN0YXRlKG9uUmVzZXQpCiAgICByZXR1cm4gcmVtZW1iZXIgewogICAgICAgIE1vZGlmaWVyLnBvaW50ZXJJbnB1dChVbml0KSB7CiAgICAgICAgICAgIGRldGVjdFRhcEdlc3R1cmVzKG9uRG91YmxlVGFwID0geyByZXNldCgpIH0pCiAgICAgICAgfQogICAgfQp9Cg==
+package com.android.shaftschematic.ui.screen
+
+import androidx.compose.foundation.gestures.detectTapGestures
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberUpdatedState
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.input.pointer.pointerInput
+
+/**
+ * Double-tap on a PDF preview page puts its zoom and pan back to the fitted page — ONE gesture
+ * behind both preview hosts, the schematic `PdfPreviewScreen` and the shared [PdfPreviewOverlay].
+ *
+ * The detector is created once and reads [onReset] through [rememberUpdatedState]: a preview
+ * recomposes on every zoom frame, and a detector re-keyed on a fresh lambda would restart between
+ * the two taps and never see a double. Both hosts chain it right after the page's pinch/pan
+ * handler, which takes its first down whether or not it was consumed, so a pinch still zooms; a
+ * pinch or pan consumes the moves, which cancels the tap. A single tap does nothing.
+ */
+@Composable
+internal fun rememberPreviewDoubleTapReset(onReset: () -> Unit): Modifier {
+    val reset by rememberUpdatedState(onReset)
+    return remember {
+        Modifier.pointerInput(Unit) {
+            detectTapGestures(onDoubleTap = { reset() })
+        }
+    }
+}

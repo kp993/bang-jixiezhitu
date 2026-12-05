@@ -1,1 +1,60 @@
-Ly8gZmlsZTogYXBwL3NyYy9tYWluL2phdmEvY29tL2FuZHJvaWQvc2hhZnRzY2hlbWF0aWMvdWkvc2NyZWVuL1NoZWV0U2VtYW50aWNzLmt0CnBhY2thZ2UgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudWkuc2NyZWVuCgovKioKICogU3Bva2VuIHN1bW1hcmllcyBmb3IgdGhlIGFwcCdzIGZpdmUgd2hpdGUtc2hlZXQgY2FudmFzZXMgKHVuZGVyY3V0IG92ZXJ2aWV3L2RldGFpbCwgd2VhcgogKiBvdmVydmlldy9kZXRhaWwsIHJ1bm91dCBwcmV2aWV3KS4gRWFjaCBjYW52YXMgZHJhd3MgcHJpbnRlZC1zaGVldCBpbmsgd2l0aCBubyBhY2Nlc3NpYmxlCiAqIHN0cnVjdHVyZSBvZiBpdHMgb3duIOKAlCBhIHNjcmVlbiByZWFkZXIgc2VlcyBhIGJsYW5rIHN1cmZhY2Ug4oCUIHNvIGV2ZXJ5IGRyYXcgc2l0ZSBhdHRhY2hlcyBvbmUKICogb2YgdGhlc2UgYXMgaXRzIGBzZW1hbnRpY3MgeyBjb250ZW50RGVzY3JpcHRpb24gPSDigKYgfWAuCiAqCiAqIENvdW50cyBvbmx5LCBuZXZlciBnZW9tZXRyeTogYSBkaWFtZXRlciBvciBhIGxlbmd0aCBzcG9rZW4gaGVyZSB3b3VsZCBiZSBhIG1lYXN1cmVtZW50IHJlYWQKICogb2ZmIGEgc2NyZWVuIHJlYWRlciByYXRoZXIgdGhhbiBvZmYgdGhlIHByaW50LCBhbmQgbm90aGluZyBtYXkgZGVwZW5kIG9uIHRoYXQuIEVhY2ggc3VtbWFyeQogKiBhbHNvIG5hbWVzIHRoZSByZWFsIGFjY2Vzc2libGUgcGF0aCBmb3IgZWRpdGluZyDigJQgdGhlIGxpc3Qgcm93cyBvciB0aGUgY2FudmFzIGdlc3R1cmUgdGhhdAogKiBhbHJlYWR5IGV4aXN0cyBvbiB0aGF0IHRhYiDigJQgYmVjYXVzZSB0aGUgY2FudmFzJ3Mgb3duIHRhcC9kcmFnIHRhcmdldHMgYXJlIG5vdCByZWFjaGFibGUgYnkKICogVGFsa0JhY2suCiAqCiAqIFB1cmU6IG5vIEFuZHJvaWQgaW1wb3J0cywgc28gdGhpcyBmaWxlIGlzIHBsYWluLUpVbml0IHRlc3RhYmxlIChbU2hlZXRTZW1hbnRpY3NUZXN0XSkuCiAqLwpvYmplY3QgU2hlZXRTZW1hbnRpY3MgewoKICAgIC8qKiAiMSA8c2luZ3VsYXI+IiBvciAiTiA8c2luZ3VsYXI+cyIgKGlycmVndWxhciBwbHVyYWxzIHRha2UgYW4gZXhwbGljaXQgW3BsdXJhbF0pLiAqLwogICAgcHJpdmF0ZSBmdW4gY291bnQobjogSW50LCBzaW5ndWxhcjogU3RyaW5nLCBwbHVyYWw6IFN0cmluZyA9ICIke3Npbmd1bGFyfXMiKTogU3RyaW5nID0KICAgICAgICBpZiAobiA9PSAxKSAiMSAkc2luZ3VsYXIiIGVsc2UgIiRuICRwbHVyYWwiCgogICAgLyoqIFVuZGVyY3V0IERyYXdpbmcgdGFiIOKAlCBvdmVydmlldyBjYW52YXMgKGFsbCByZWNvcmRlZCBjdXRzIG9uIHRoZSBmdWxsIHNoYWZ0KS4gKi8KICAgIGZ1biB1bmRlcmN1dE92ZXJ2aWV3KHVuZGVyY3V0Q291bnQ6IEludCk6IFN0cmluZyA9CiAgICAgICAgIlVuZGVyY3V0IGRyYXdpbmcuICR7Y291bnQodW5kZXJjdXRDb3VudCwgInVuZGVyY3V0IHNlY3Rpb24iKX0uICIgKwogICAgICAgICAgICAiRWRpdCB1bmRlcmN1dHMgZnJvbSB0aGUgbGlzdCBiZWxvdy4iCgogICAgLyoqIFVuZGVyY3V0IERyYXdpbmcgdGFiIOKAlCBkZXRhaWwgd2luZG93IG9wZW5lZCBvbiBvbmUgc3RyaXAvY2x1c3Rlci4gKi8KICAgIGZ1biB1bmRlcmN1dERldGFpbCh1bmRlcmN1dENvdW50OiBJbnQpOiBTdHJpbmcgPQogICAgICAgICJVbmRlcmN1dCBkZXRhaWwgd2luZG93LiAke2NvdW50KHVuZGVyY3V0Q291bnQsICJ1bmRlcmN1dCBzZWN0aW9uIil9IGluIHZpZXcuIgoKICAgIC8qKiBXZWFyIERvY3VtZW50IHRhYiDigJQgb3ZlcnZpZXcgY2FudmFzICh0YXAgYSBjb21wb25lbnQgdG8gaW5zcGVjdC9tYXJrIHdlYXIpLiAqLwogICAgZnVuIHdlYXJPdmVydmlldyh3ZWFyQXJlYUNvdW50OiBJbnQsIHBpdENvdW50OiBJbnQsIGRpYVJlYWRpbmdDb3VudDogSW50KTogU3RyaW5nID0KICAgICAgICAiV2VhciBkcmF3aW5nLiAke2NvdW50KHdlYXJBcmVhQ291bnQsICJ3ZWFyIGFyZWEiKX0sICR7Y291bnQocGl0Q291bnQsICJwaXQiKX0sICIgKwogICAgICAgICAgICAiJHtjb3VudChkaWFSZWFkaW5nQ291bnQsICJkaWFtZXRlciByZWFkaW5nIil9LiAiICsKICAgICAgICAgICAgIlRhcCBhIGJvZHksIHRhcGVyLCBvciBsaW5lciB0byBpbnNwZWN0IHdlYXIgYW5kIG1hcmsgcGl0cy4iCgogICAgLyoqCiAgICAgKiBXZWFyIERvY3VtZW50IHRhYiDigJQgb25lIGxpbmVyL2JvZHkvdGFwZXIncyBkZXRhaWwgd2luZG93LiBba2luZF0gbmFtZXMgdGhlIGNvbXBvbmVudAogICAgICogKCJMaW5lciIsICJUYXBlciIsICJCb2R5IiksIHNvIGEgdGFwZXIncyBwYWdlIGlzIG5vdCByZWFkIG91dCBhcyBhIGxpbmVyJ3MuCiAgICAgKi8KICAgIGZ1biB3ZWFyRGV0YWlsKGtpbmQ6IFN0cmluZywgd2VhckFyZWFDb3VudDogSW50LCBwaXRDb3VudDogSW50LCBkaWFSZWFkaW5nQ291bnQ6IEludCk6IFN0cmluZyA9CiAgICAgICAgIiRraW5kIHdlYXIgZGV0YWlsLiAke2NvdW50KHdlYXJBcmVhQ291bnQsICJ3ZWFyIGFyZWEiKX0sICR7Y291bnQocGl0Q291bnQsICJwaXQiKX0sICIgKwogICAgICAgICAgICAiJHtjb3VudChkaWFSZWFkaW5nQ291bnQsICJkaWFtZXRlciByZWFkaW5nIil9IGluIHZpZXcuIgoKICAgIC8qKgogICAgICogUnVub3V0IHRhYiDigJQgcHJldmlldyBjYW52YXMgKGRyYWdnYWJsZSBzdGF0aW9ucywgdGFwLXRvLWVudGVyIHJlYWRpbmdzKS4gW21vdmVNb2RlXSBzd2FwcwogICAgICogdGhlIGdlc3R1cmUgc2VudGVuY2UgZm9yIE1vdmUgbW9kZSdzIG93biDigJQgYSB0YXAgdGhlcmUgc2VsZWN0cyBpbnN0ZWFkIG9mIG9wZW5pbmcgdGhlCiAgICAgKiByZWFkaW5nIGRpYWxvZywgc28gdGhlIHBsYWluIGluc3RydWN0aW9ucyB3b3VsZCByZWFkIG91dCB0aGUgd3JvbmcgZ2VzdHVyZXMuCiAgICAgKi8KICAgIGZ1biBydW5vdXRQcmV2aWV3KHN0YXRpb25Db3VudDogSW50LCByZWFkaW5nQ291bnQ6IEludCwgbW92ZU1vZGU6IEJvb2xlYW4gPSBmYWxzZSk6IFN0cmluZyA9CiAgICAgICAgIlJ1bm91dCBkcmF3aW5nLiAke2NvdW50KHN0YXRpb25Db3VudCwgInN0YXRpb24iKX0sICIgKwogICAgICAgICAgICAiJHtjb3VudChyZWFkaW5nQ291bnQsICJyZWFkaW5nIil9IGVudGVyZWQuICIgKwogICAgICAgICAgICBpZiAobW92ZU1vZGUpIHsKICAgICAgICAgICAgICAgICJNb3ZlIG1vZGUgb246IGRyYWcgYSBidWJibGUgdG8gbW92ZSBpdDsgdGFwIGEgYnViYmxlIG9yIGNvbXBvbmVudCB0byBzZWxlY3QgaXQuIgogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgIkxvbmctcHJlc3MgYSBidWJibGUgdG8gbW92ZSBpdDsgdGFwIHRvIGVudGVyIGEgcmVhZGluZy4iCiAgICAgICAgICAgIH0KfQo=
+// file: app/src/main/java/com/android/shaftschematic/ui/screen/SheetSemantics.kt
+package com.android.shaftschematic.ui.screen
+
+/**
+ * Spoken summaries for the app's five white-sheet canvases (undercut overview/detail, wear
+ * overview/detail, runout preview). Each canvas draws printed-sheet ink with no accessible
+ * structure of its own — a screen reader sees a blank surface — so every draw site attaches one
+ * of these as its `semantics { contentDescription = … }`.
+ *
+ * Counts only, never geometry: a diameter or a length spoken here would be a measurement read
+ * off a screen reader rather than off the print, and nothing may depend on that. Each summary
+ * also names the real accessible path for editing — the list rows or the canvas gesture that
+ * already exists on that tab — because the canvas's own tap/drag targets are not reachable by
+ * TalkBack.
+ *
+ * Pure: no Android imports, so this file is plain-JUnit testable ([SheetSemanticsTest]).
+ */
+object SheetSemantics {
+
+    /** "1 <singular>" or "N <singular>s" (irregular plurals take an explicit [plural]). */
+    private fun count(n: Int, singular: String, plural: String = "${singular}s"): String =
+        if (n == 1) "1 $singular" else "$n $plural"
+
+    /** Undercut Drawing tab — overview canvas (all recorded cuts on the full shaft). */
+    fun undercutOverview(undercutCount: Int): String =
+        "Undercut drawing. ${count(undercutCount, "undercut section")}. " +
+            "Edit undercuts from the list below."
+
+    /** Undercut Drawing tab — detail window opened on one strip/cluster. */
+    fun undercutDetail(undercutCount: Int): String =
+        "Undercut detail window. ${count(undercutCount, "undercut section")} in view."
+
+    /** Wear Document tab — overview canvas (tap a component to inspect/mark wear). */
+    fun wearOverview(wearAreaCount: Int, pitCount: Int, diaReadingCount: Int): String =
+        "Wear drawing. ${count(wearAreaCount, "wear area")}, ${count(pitCount, "pit")}, " +
+            "${count(diaReadingCount, "diameter reading")}. " +
+            "Tap a body, taper, or liner to inspect wear and mark pits."
+
+    /**
+     * Wear Document tab — one liner/body/taper's detail window. [kind] names the component
+     * ("Liner", "Taper", "Body"), so a taper's page is not read out as a liner's.
+     */
+    fun wearDetail(kind: String, wearAreaCount: Int, pitCount: Int, diaReadingCount: Int): String =
+        "$kind wear detail. ${count(wearAreaCount, "wear area")}, ${count(pitCount, "pit")}, " +
+            "${count(diaReadingCount, "diameter reading")} in view."
+
+    /**
+     * Runout tab — preview canvas (draggable stations, tap-to-enter readings). [moveMode] swaps
+     * the gesture sentence for Move mode's own — a tap there selects instead of opening the
+     * reading dialog, so the plain instructions would read out the wrong gestures.
+     */
+    fun runoutPreview(stationCount: Int, readingCount: Int, moveMode: Boolean = false): String =
+        "Runout drawing. ${count(stationCount, "station")}, " +
+            "${count(readingCount, "reading")} entered. " +
+            if (moveMode) {
+                "Move mode on: drag a bubble to move it; tap a bubble or component to select it."
+            } else {
+                "Long-press a bubble to move it; tap to enter a reading."
+            }
+}

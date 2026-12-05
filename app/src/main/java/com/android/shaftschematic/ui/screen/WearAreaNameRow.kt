@@ -1,1 +1,101 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5zY3JlZW4KCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkFycmFuZ2VtZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkNvbHVtbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5maWxsTWF4V2lkdGgKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLk1hdGVyaWFsVGhlbWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLk91dGxpbmVkVGV4dEZpZWxkCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9zYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLmdldFZhbHVlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUubXV0YWJsZVN0YXRlT2YKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5yZW1lbWJlcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnNldFZhbHVlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmZvY3VzLm9uRm9jdXNDaGFuZ2VkCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnBsYXRmb3JtLkxvY2FsRm9jdXNNYW5hZ2VyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnBsYXRmb3JtLnRlc3RUYWcKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuV2VhckFyZWFOYW1lCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5pbnB1dC5uYW1lS2V5Ym9hcmQKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnVpLmlucHV0LnJhaXNlS25vd25Db2RlcwoKLyoqCiAqIFRoZSB3ZWFyLWFyZWEgY2FyZCdzICJBcmVhOiIgcm93IOKAlCB3aGF0IHJ1bnMgb24gdGhlIGFyZWEgKG9uLWRldmljZSByZXF1ZXN0OiB3ZWFyIHdoZXJlIHRoZXJlCiAqIGlzIG5vIGxpbmVyLCBzdWNoIGFzIHBhY2tpbmcgb3IgYSBncm91bmRpbmcgc3RyYXApLiBQYWNraW5nIHwgR3JvdW5kaW5nIHN0cmFwIHwgU2VhbCB3cml0ZSB0aGVpcgogKiBuYW1lOyBPdGhlciBvcGVucyBhIGZpZWxkIGZvciBhIHR5cGVkIG9uZS4gVGFwcGluZyB0aGUgc2VsZWN0ZWQgY2hpcCBhZ2FpbiBjbGVhcnMgdGhlIG5hbWUsIHNvCiAqIGFuIGFyZWEgY2FuIGFsd2F5cyBnbyBiYWNrIHRvIHVubmFtZWQuIFRoZSBuYW1lIGlzIHN0b3JlZCB2ZXJiYXRpbSAoW29uQ29tbWl0XSBoYW5kcyBpdCBvbikuCiAqLwpAQ29tcG9zYWJsZQppbnRlcm5hbCBmdW4gV2VhckFyZWFOYW1lUm93KAogICAgc3BvdElkOiBTdHJpbmcsCiAgICBsYWJlbDogU3RyaW5nLAogICAgb25Db21taXQ6IChTdHJpbmcpIC0+IFVuaXQsCikgewogICAgdmFsIHByZXNldCA9IFdlYXJBcmVhTmFtZS5wcmVzZXRGb3IobGFiZWwpCiAgICAvLyBPdGhlciBpcyBvcGVuIGZvciBhIHR5cGVkIG5hbWUsIG9yIG9uY2UgdGFwcGVkIHdoaWxlIHRoZSBuYW1lIGlzIHN0aWxsIGJsYW5rLgogICAgdmFyIG90aGVyVGFwcGVkIGJ5IHJlbWVtYmVyKHNwb3RJZCkgeyBtdXRhYmxlU3RhdGVPZihmYWxzZSkgfQogICAgdmFsIG90aGVyT3BlbiA9IChsYWJlbC5pc05vdEJsYW5rKCkgJiYgcHJlc2V0ID09IG51bGwpIHx8IChvdGhlclRhcHBlZCAmJiBsYWJlbC5pc0JsYW5rKCkpCiAgICAvLyBBIGNoaXAgY2xlYXJzIGZvY3VzIGJlZm9yZSBpdCBjb21taXRzOiB0aGUgdHlwZWQtbmFtZSBmaWVsZCdzIGJsdXIgY29tbWl0IHRoZW4gbGFuZHMgRklSU1QsCiAgICAvLyBhbmQgdGhlIGNoaXAncyBjaG9pY2UgaXMgdGhlIGxhc3Qgd29yZCDigJQgbmV2ZXIgb3ZlcndyaXR0ZW4gYnkgYSBzdGFsZSBkcmFmdC4KICAgIHZhbCBmb2N1c01hbmFnZXIgPSBMb2NhbEZvY3VzTWFuYWdlci5jdXJyZW50CgogICAgQ29sdW1uKHZlcnRpY2FsQXJyYW5nZW1lbnQgPSBBcnJhbmdlbWVudC5zcGFjZWRCeSg0LmRwKSkgewogICAgICAgIFRleHQoCiAgICAgICAgICAgICJBcmVhOiIsIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmJvZHlNZWRpdW0sCiAgICAgICAgICAgIGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2VWYXJpYW50LAogICAgICAgICkKICAgICAgICBDaGlwRmxvd1JvdyhNb2RpZmllci5maWxsTWF4V2lkdGgoKSkgewogICAgICAgICAgICBXZWFyQXJlYU5hbWUuZW50cmllcy5mb3JFYWNoIHsgbmFtZSAtPgogICAgICAgICAgICAgICAgV2VhckNoaXAoCiAgICAgICAgICAgICAgICAgICAgbmFtZS50ZXh0LCBwcmVzZXQgPT0gbmFtZSwKICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLnRlc3RUYWcoIndlYXJfYXJlYV9uYW1lXyR7bmFtZS5uYW1lfV8kc3BvdElkIiksCiAgICAgICAgICAgICAgICApIHsKICAgICAgICAgICAgICAgICAgICBmb2N1c01hbmFnZXIuY2xlYXJGb2N1cygpCiAgICAgICAgICAgICAgICAgICAgb3RoZXJUYXBwZWQgPSBmYWxzZQogICAgICAgICAgICAgICAgICAgIG9uQ29tbWl0KGlmIChwcmVzZXQgPT0gbmFtZSkgIiIgZWxzZSBuYW1lLnRleHQpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgV2VhckNoaXAoCiAgICAgICAgICAgICAgICAiT3RoZXIiLCBvdGhlck9wZW4sCiAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLnRlc3RUYWcoIndlYXJfYXJlYV9uYW1lX09USEVSXyRzcG90SWQiKSwKICAgICAgICAgICAgKSB7CiAgICAgICAgICAgICAgICBmb2N1c01hbmFnZXIuY2xlYXJGb2N1cygpCiAgICAgICAgICAgICAgICBpZiAob3RoZXJPcGVuKSB7CiAgICAgICAgICAgICAgICAgICAgb3RoZXJUYXBwZWQgPSBmYWxzZQogICAgICAgICAgICAgICAgICAgIGlmIChsYWJlbC5pc05vdEJsYW5rKCkpIG9uQ29tbWl0KCIiKQogICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICBvdGhlclRhcHBlZCA9IHRydWUKICAgICAgICAgICAgICAgICAgICBpZiAocHJlc2V0ICE9IG51bGwpIG9uQ29tbWl0KCIiKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIGlmIChvdGhlck9wZW4pIHsKICAgICAgICAgICAgLy8gQ29tbWl0IG9uIGJsdXIgb25seSB3aGVuIGNoYW5nZWQg4oCUIHRoZSBjYXJkJ3MgTm90ZXMgZGlzY2lwbGluZS4KICAgICAgICAgICAgdmFyIGRyYWZ0IGJ5IHJlbWVtYmVyKHNwb3RJZCwgbGFiZWwpIHsgbXV0YWJsZVN0YXRlT2YobGFiZWwpIH0KICAgICAgICAgICAgdmFyIGZvY3VzVGV4dCBieSByZW1lbWJlcihzcG90SWQsIGxhYmVsKSB7IG11dGFibGVTdGF0ZU9mPFN0cmluZz8+KG51bGwpIH0KICAgICAgICAgICAgT3V0bGluZWRUZXh0RmllbGQoCiAgICAgICAgICAgICAgICB2YWx1ZSA9IGRyYWZ0LAogICAgICAgICAgICAgICAgb25WYWx1ZUNoYW5nZSA9IHsgZHJhZnQgPSByYWlzZUtub3duQ29kZXMoaXQpIH0sCiAgICAgICAgICAgICAgICBsYWJlbCA9IHsgVGV4dCgiQXJlYSBuYW1lIikgfSwKICAgICAgICAgICAgICAgIGtleWJvYXJkT3B0aW9ucyA9IG5hbWVLZXlib2FyZCgpLAogICAgICAgICAgICAgICAgc2luZ2xlTGluZSA9IHRydWUsCiAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyCiAgICAgICAgICAgICAgICAgICAgLmZpbGxNYXhXaWR0aCgpCiAgICAgICAgICAgICAgICAgICAgLnRlc3RUYWcoIndlYXJfYXJlYV9uYW1lX3RleHRfJHNwb3RJZCIpCiAgICAgICAgICAgICAgICAgICAgLm9uRm9jdXNDaGFuZ2VkIHsgZiAtPgogICAgICAgICAgICAgICAgICAgICAgICBpZiAoZi5pc0ZvY3VzZWQpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGZvY3VzVGV4dCA9IGRyYWZ0CiAgICAgICAgICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YWwgY2FwdHVyZWQgPSBmb2N1c1RleHQKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGZvY3VzVGV4dCA9IG51bGwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlmIChjYXB0dXJlZCAhPSBudWxsICYmIGRyYWZ0ICE9IGNhcHR1cmVkKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgZHJhZnQgPSByYWlzZUtub3duQ29kZXMoZHJhZnQsIGZpbmlzaGVkID0gdHJ1ZSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBvbkNvbW1pdChkcmFmdCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICB9Cn0K
+package com.android.shaftschematic.ui.screen
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.focus.onFocusChanged
+import androidx.compose.ui.platform.LocalFocusManager
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.unit.dp
+import com.android.shaftschematic.model.WearAreaName
+import com.android.shaftschematic.ui.input.nameKeyboard
+import com.android.shaftschematic.ui.input.raiseKnownCodes
+
+/**
+ * The wear-area card's "Area:" row — what runs on the area (on-device request: wear where there
+ * is no liner, such as packing or a grounding strap). Packing | Grounding strap | Seal write their
+ * name; Other opens a field for a typed one. Tapping the selected chip again clears the name, so
+ * an area can always go back to unnamed. The name is stored verbatim ([onCommit] hands it on).
+ */
+@Composable
+internal fun WearAreaNameRow(
+    spotId: String,
+    label: String,
+    onCommit: (String) -> Unit,
+) {
+    val preset = WearAreaName.presetFor(label)
+    // Other is open for a typed name, or once tapped while the name is still blank.
+    var otherTapped by remember(spotId) { mutableStateOf(false) }
+    val otherOpen = (label.isNotBlank() && preset == null) || (otherTapped && label.isBlank())
+    // A chip clears focus before it commits: the typed-name field's blur commit then lands FIRST,
+    // and the chip's choice is the last word — never overwritten by a stale draft.
+    val focusManager = LocalFocusManager.current
+
+    Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
+        Text(
+            "Area:", style = MaterialTheme.typography.bodyMedium,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+        )
+        ChipFlowRow(Modifier.fillMaxWidth()) {
+            WearAreaName.entries.forEach { name ->
+                WearChip(
+                    name.text, preset == name,
+                    modifier = Modifier.testTag("wear_area_name_${name.name}_$spotId"),
+                ) {
+                    focusManager.clearFocus()
+                    otherTapped = false
+                    onCommit(if (preset == name) "" else name.text)
+                }
+            }
+            WearChip(
+                "Other", otherOpen,
+                modifier = Modifier.testTag("wear_area_name_OTHER_$spotId"),
+            ) {
+                focusManager.clearFocus()
+                if (otherOpen) {
+                    otherTapped = false
+                    if (label.isNotBlank()) onCommit("")
+                } else {
+                    otherTapped = true
+                    if (preset != null) onCommit("")
+                }
+            }
+        }
+        if (otherOpen) {
+            // Commit on blur only when changed — the card's Notes discipline.
+            var draft by remember(spotId, label) { mutableStateOf(label) }
+            var focusText by remember(spotId, label) { mutableStateOf<String?>(null) }
+            OutlinedTextField(
+                value = draft,
+                onValueChange = { draft = raiseKnownCodes(it) },
+                label = { Text("Area name") },
+                keyboardOptions = nameKeyboard(),
+                singleLine = true,
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .testTag("wear_area_name_text_$spotId")
+                    .onFocusChanged { f ->
+                        if (f.isFocused) {
+                            focusText = draft
+                        } else {
+                            val captured = focusText
+                            focusText = null
+                            if (captured != null && draft != captured) {
+                                draft = raiseKnownCodes(draft, finished = true)
+                                onCommit(draft)
+                            }
+                        }
+                    },
+            )
+        }
+    }
+}

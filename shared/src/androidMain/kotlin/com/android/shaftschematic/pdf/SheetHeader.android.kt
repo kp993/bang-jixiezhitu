@@ -1,1 +1,7 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5wZGYKCmltcG9ydCBqYXZhLnRleHQuU2ltcGxlRGF0ZUZvcm1hdAppbXBvcnQgamF2YS51dGlsLkRhdGUKaW1wb3J0IGphdmEudXRpbC5Mb2NhbGUKCmFjdHVhbCBmdW4gc2hlZXRUb2RheURhdGUoKTogU3RyaW5nID0gU2ltcGxlRGF0ZUZvcm1hdCgieXl5eS1NTS1kZCIsIExvY2FsZS5nZXREZWZhdWx0KCkpLmZvcm1hdChEYXRlKCkpCg==
+package com.android.shaftschematic.pdf
+
+import java.text.SimpleDateFormat
+import java.util.Date
+import java.util.Locale
+
+actual fun sheetTodayDate(): String = SimpleDateFormat("yyyy-MM-dd", Locale.getDefault()).format(Date())

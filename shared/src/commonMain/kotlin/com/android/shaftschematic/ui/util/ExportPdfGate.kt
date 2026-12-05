@@ -1,1 +1,31 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS51dGlsCgppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuU2hhZnRTcGVjCgovKiogV2hldGhlciB0aGUgdG9vbGJhciBFeHBvcnQtUERGIGFjdGlvbiBpcyBhdmFpbGFibGUsIGFuZCB3aHkgbm90IHdoZW4gaXQgaXNuJ3QuICovCmRhdGEgY2xhc3MgRXhwb3J0UGRmR2F0ZSh2YWwgZW5hYmxlZDogQm9vbGVhbiwgdmFsIGRpc2FibGVkTWVzc2FnZTogU3RyaW5nKQoKLyoqCiAqIEV4cG9ydCBpcyBhdmFpbGFibGUgb25seSB3aGVuIHRoZSBzaGFmdCBoYXMgYXQgbGVhc3Qgb25lIHJlYWwgY29tcG9uZW50IGFuZCBubwogKiBjb2xsaXNpb25zLiBDb3VwbGVyIGJvbHQgc2xvdHMgYXJlIHJlZmVyZW5jZSBmZWF0dXJlcyBhbmQgZG8gbm90IGNvdW50IOKAlCBhCiAqIHNsb3RzLW9ubHkgc3BlYyBoYXMgbm90aGluZyBkaW1lbnNpb25hYmxlIHRvIGV4cG9ydC4KICoKICogQSBjb2xsaXNpb24gbmFtZXMgdGhlIHBhcnRzICgiQ2FuJ3QgZXhwb3J0OiBGV0QgTGluZXIgb3ZlcmxhcHMg4oCmIikgdGhyb3VnaAogKiBbb3ZlcmxhcEV4cG9ydE1lc3NhZ2VdIOKAlCB0aGUgd2FybmluZyBiYW5uZXIncyBvd24gZmlyc3Qgb3ZlcmxhcCBsaW5lIOKAlCBzbyB0aGUgZ3JleWVkIGJ1dHRvbiBhbmQKICogdGhlIGJhbm5lciBwb2ludCBhdCB0aGUgc2FtZSB0d28gcGFydHMuCiAqLwpmdW4gZXhwb3J0UGRmR2F0ZShzcGVjOiBTaGFmdFNwZWMsIGNvbGxpZGluZ0lkczogU2V0PFN0cmluZz4pOiBFeHBvcnRQZGZHYXRlIHsKICAgIHZhbCBoYXNDb21wb25lbnRzID0gc3BlYy5ib2RpZXMuaXNOb3RFbXB0eSgpIHx8IHNwZWMudGFwZXJzLmlzTm90RW1wdHkoKSB8fAogICAgICAgIHNwZWMudGhyZWFkcy5pc05vdEVtcHR5KCkgfHwgc3BlYy5saW5lcnMuaXNOb3RFbXB0eSgpCiAgICB2YWwgZGlzYWJsZWRNZXNzYWdlID0gaWYgKGNvbGxpZGluZ0lkcy5pc05vdEVtcHR5KCkpCiAgICAgICAgb3ZlcmxhcEV4cG9ydE1lc3NhZ2Uoc3BlYykgPzogRklYX0NPTExJU0lPTlNfTVNHCiAgICBlbHNlCiAgICAgICAgIlBsZWFzZSBhZGQgYXQgbGVhc3QgMSBjb21wb25lbnQgYmVmb3JlIGV4cG9ydCBpcyBhY3RpdmUuIgogICAgcmV0dXJuIEV4cG9ydFBkZkdhdGUoCiAgICAgICAgZW5hYmxlZCA9IGhhc0NvbXBvbmVudHMgJiYgY29sbGlkaW5nSWRzLmlzRW1wdHkoKSwKICAgICAgICBkaXNhYmxlZE1lc3NhZ2UgPSBkaXNhYmxlZE1lc3NhZ2UKICAgICkKfQoKLyoqIFRoZSBnYXRlJ3MgcmVmdXNhbCB3aGVuIHRoZSBjb2xsaXNpb24gc2V0IG5hbWVzIG5vIHBhaXIgdGhlIHNwZWMgc3RpbGwgaG9sZHMuICovCmludGVybmFsIGNvbnN0IHZhbCBGSVhfQ09MTElTSU9OU19NU0cgPSAiRml4IGNvbXBvbmVudCBjb2xsaXNpb25zIGJlZm9yZSBleHBvcnRpbmcuIgo=
+package com.android.shaftschematic.ui.util
+
+import com.android.shaftschematic.model.ShaftSpec
+
+/** Whether the toolbar Export-PDF action is available, and why not when it isn't. */
+data class ExportPdfGate(val enabled: Boolean, val disabledMessage: String)
+
+/**
+ * Export is available only when the shaft has at least one real component and no
+ * collisions. Coupler bolt slots are reference features and do not count — a
+ * slots-only spec has nothing dimensionable to export.
+ *
+ * A collision names the parts ("Can't export: FWD Liner overlaps …") through
+ * [overlapExportMessage] — the warning banner's own first overlap line — so the greyed button and
+ * the banner point at the same two parts.
+ */
+fun exportPdfGate(spec: ShaftSpec, collidingIds: Set<String>): ExportPdfGate {
+    val hasComponents = spec.bodies.isNotEmpty() || spec.tapers.isNotEmpty() ||
+        spec.threads.isNotEmpty() || spec.liners.isNotEmpty()
+    val disabledMessage = if (collidingIds.isNotEmpty())
+        overlapExportMessage(spec) ?: FIX_COLLISIONS_MSG
+    else
+        "Please add at least 1 component before export is active."
+    return ExportPdfGate(
+        enabled = hasComponents && collidingIds.isEmpty(),
+        disabledMessage = disabledMessage
+    )
+}
+
+/** The gate's refusal when the collision set names no pair the spec still holds. */
+internal const val FIX_COLLISIONS_MSG = "Fix component collisions before exporting."

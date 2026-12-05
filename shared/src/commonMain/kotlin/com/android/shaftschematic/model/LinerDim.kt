@@ -1,1 +1,13 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbAoKLyoqCiAqIE1pbmltYWwsIGV4cG9ydC1vbmx5IHNoYXBlIHVzZWQgYnkgdGhlIFBERiBkaW1lbnNpb25pbmcgcGFzczogYSBjb21wb25lbnQgZGltZW5zaW9uZWQKICogIlNFVCDihpIgbmVhciBlZGdlLCB0aGVuIGxlbmd0aCIg4oCUIGEgbGluZXIsIG9yIGEgdGFwZXIgdGhhdCBzdGFuZHMgb2ZmIGJvdGggU0VUcyAoc2VlCiAqIGBTaGFmdFBkZkNvbXBvc2VyLm1hcFRvTWlkVGFwZXJEaW1zRm9yUGRmYCkuCiAqLwpkYXRhIGNsYXNzIExpbmVyRGltKAogICAgdmFsIGlkOiBTdHJpbmcsCiAgICB2YWwgYW5jaG9yOiBMaW5lckFuY2hvciwKICAgIHZhbCBvZmZzZXRGcm9tU2V0TW06IERvdWJsZSwKICAgIHZhbCBsZW5ndGhNbTogRG91YmxlCikK
+package com.android.shaftschematic.model
+
+/**
+ * Minimal, export-only shape used by the PDF dimensioning pass: a component dimensioned
+ * "SET → near edge, then length" — a liner, or a taper that stands off both SETs (see
+ * `ShaftPdfComposer.mapToMidTaperDimsForPdf`).
+ */
+data class LinerDim(
+    val id: String,
+    val anchor: LinerAnchor,
+    val offsetFromSetMm: Double,
+    val lengthMm: Double
+)

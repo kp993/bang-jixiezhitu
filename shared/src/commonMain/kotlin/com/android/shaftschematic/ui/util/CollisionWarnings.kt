@@ -1,1 +1,42 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS51dGlsCgppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuU2hhZnRTcGVjCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbC5jb2xsaXNpb25QYXJ0bmVySWRzRm9yU3BhbgppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudXRpbC5Vbml0U3lzdGVtCgovKioKICogUmV0dXJucyBodW1hbi1yZWFkYWJsZSB3YXJuaW5nIHN0cmluZ3MgZm9yIGEgcHJvcG9zZWQgY29tcG9uZW50IGF0IFtzdGFydE1tXSAvIFtsZW5ndGhNbV0uCiAqCiAqIENoZWNrcyBleGlzdGluZyB0YXBlcnMsIG5vbi1leGNsdWRlZCB0aHJlYWRzLCBhbmQgbGluZXJzLgogKiBCb2RpZXMgYXJlIGludGVudGlvbmFsbHkgc2tpcHBlZCDigJQgdGhleSBhdXRvLXNwbGl0IHRvIGFjY29tbW9kYXRlIGFueSBuZXcgY29tcG9uZW50LgogKiBPbmNlIHRoZSBzaGFmdCBoYXMgYW4gb3ZlcmFsbCBsZW5ndGgsIGFsc28gd2FybnMgaWYgdGhlIGNvbXBvbmVudCBmYWxscyBvdXRzaWRlIHRoZSBzcGFuIOKAlAogKiB0aHJvdWdoIGBvdXRzaWRlU2hhZnRTcGFuTWVzc2FnZWAgKGB1aS91dGlsL0NvbXBvbmVudFdhcm5pbmdzLmt0YCksIHRoZSBPTkUgYm91bmRzCiAqIGNvbXBhcmlzb24gdGhpcyBhbmQgdGhlIGNhcm91c2VsIGNhcmRzJyBwYXN0LU9BTCBjaGlwIHNoYXJlLiBUaGUgdHdvIG1lc3NhZ2VzIGRpZmZlciBpbgogKiB3b3JkaW5nIG9ubHk7IGRvIG5vdCBmb3JrIHRoZSBjb21wYXJpc29uIGJhY2sgb3V0IGludG8gZWl0aGVyIHN1cmZhY2UuCiAqCiAqIEVhY2ggb3ZlcmxhcCBuYW1lcyBpdHMgcGFydG5lciBieSB0aGUgdGl0bGUgaXRzIGNhcm91c2VsIGNhcmQgc2hvd3MgKCJPdmVybGFwcyBGV0QgVGFwZXIiLCBhCiAqIHVzZXIgbGFiZWwgd2hlbiBvbmUgaXMgc2V0IOKAlCBbb3ZlcmxhcHNNZXNzYWdlXSksIG9uZSBsaW5lIHBlciBwYXJ0bmVyLCBBRlQg4oaSIEZXRDsgYW4gaW5kZXgKICogKCJUYXBlciAxIikgbGVmdCB0aGUgdXNlciBndWVzc2luZyB3aGljaCBjYXJkIHRoYXQgd2FzIChlbXVsYXRvciBRQSkuIFRoZSBwYXJ0bmVycyBhcmUgdGhlCiAqIGV4cG9ydCBnYXRlJ3MgKGBjb2xsaXNpb25QYXJ0bmVySWRzRm9yU3BhbmApLCB0aGUgc2FtZSBzZXQgdGhlIGRpYWxvZ3MnIGlubGluZSBsaW5lIG5hbWVzLgogKgogKiBSZXR1cm5zIGFuIGVtcHR5IGxpc3Qgd2hlbiBldmVyeXRoaW5nIGlzIGNsZWFuLiAgQ2FsbGVycyBzaG91bGQgcHJlc2VudCB0aGUgd2FybmluZ3MgYW5kIG9mZmVyCiAqIGFuICJBZGQgQW55d2F5IiBwYXRoIHJhdGhlciB0aGFuIGJsb2NraW5nIHRoZSBhZGQuCiAqLwpmdW4gY29sbGVjdEFkZFdhcm5pbmdzKAogICAgc3BlYzogU2hhZnRTcGVjLAogICAgc3RhcnRNbTogRmxvYXQsCiAgICBsZW5ndGhNbTogRmxvYXQsCiAgICB1bml0OiBVbml0U3lzdGVtLAopOiBMaXN0PFN0cmluZz4gewogICAgaWYgKHN0YXJ0TW0gPCAwZiB8fCBsZW5ndGhNbSA8PSAwZikgcmV0dXJuIGVtcHR5TGlzdCgpCgogICAgdmFsIHdhcm5pbmdzID0gbXV0YWJsZUxpc3RPZjxTdHJpbmc+KCkKCiAgICBvdXRzaWRlU2hhZnRTcGFuTWVzc2FnZShzcGVjLCBzdGFydE1tLCBsZW5ndGhNbSwgdW5pdCk/LmxldCB7IHdhcm5pbmdzLmFkZChpdCkgfQoKICAgIHNwZWMuY29sbGlzaW9uUGFydG5lcklkc0ZvclNwYW4oc3RhcnRNbSwgbGVuZ3RoTW0pLmZvckVhY2ggeyBpZCAtPgogICAgICAgIG92ZXJsYXBzTWVzc2FnZShzcGVjLCBsaXN0T2YoaWQpKT8ubGV0IHsgd2FybmluZ3MuYWRkKGl0KSB9CiAgICB9CgogICAgcmV0dXJuIHdhcm5pbmdzCn0K
+package com.android.shaftschematic.ui.util
+
+import com.android.shaftschematic.model.ShaftSpec
+import com.android.shaftschematic.model.collisionPartnerIdsForSpan
+import com.android.shaftschematic.util.UnitSystem
+
+/**
+ * Returns human-readable warning strings for a proposed component at [startMm] / [lengthMm].
+ *
+ * Checks existing tapers, non-excluded threads, and liners.
+ * Bodies are intentionally skipped — they auto-split to accommodate any new component.
+ * Once the shaft has an overall length, also warns if the component falls outside the span —
+ * through `outsideShaftSpanMessage` (`ui/util/ComponentWarnings.kt`), the ONE bounds
+ * comparison this and the carousel cards' past-OAL chip share. The two messages differ in
+ * wording only; do not fork the comparison back out into either surface.
+ *
+ * Each overlap names its partner by the title its carousel card shows ("Overlaps FWD Taper", a
+ * user label when one is set — [overlapsMessage]), one line per partner, AFT → FWD; an index
+ * ("Taper 1") left the user guessing which card that was (emulator QA). The partners are the
+ * export gate's (`collisionPartnerIdsForSpan`), the same set the dialogs' inline line names.
+ *
+ * Returns an empty list when everything is clean.  Callers should present the warnings and offer
+ * an "Add Anyway" path rather than blocking the add.
+ */
+fun collectAddWarnings(
+    spec: ShaftSpec,
+    startMm: Float,
+    lengthMm: Float,
+    unit: UnitSystem,
+): List<String> {
+    if (startMm < 0f || lengthMm <= 0f) return emptyList()
+
+    val warnings = mutableListOf<String>()
+
+    outsideShaftSpanMessage(spec, startMm, lengthMm, unit)?.let { warnings.add(it) }
+
+    spec.collisionPartnerIdsForSpan(startMm, lengthMm).forEach { id ->
+        overlapsMessage(spec, listOf(id))?.let { warnings.add(it) }
+    }
+
+    return warnings
+}

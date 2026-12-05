@@ -1,1 +1,308 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5wZGYKCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLnBkZi5QZGZEb2N1bWVudAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2VvbS5XRUFSX1RSQUNFX01BWF9ERVBUSF9GUkFDCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbC5Qcm9qZWN0SW5mbwppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuUnVub3V0UmVhZGluZ3MKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLlJ1bm91dFN0YXRpb25QbGFjZW1lbnRzCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbC5TaGFmdFNwZWMKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLlVuZGVyY3V0UmVjb3JkCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbC5XZWFyUmVjb3JkCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5zZXR0aW5ncy5QZGZQcmVmcwppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuc2V0dGluZ3MuUnVub3V0Q29uZmlnCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5zZXR0aW5ncy5TaGVldFRleHRHcm91cAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudWkucmVzb2x2ZWQuUmVzb2x2ZWRDb21wb25lbnQKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnV0aWwuRGlzcGxheVVuaXRzCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsLlVuaXRTeXN0ZW0KCi8vIFRoZSBjb21wb3NlcnMnIFBkZkRvY3VtZW50LlBhZ2UgZW50cnkgcG9pbnRzOiBlYWNoIHJlYWRzIHRoZSBwYWdlJ3MgY2FudmFzIGFuZCBzaXplIGFuZCBoYW5kcwovLyB0aGVtIHRvIHRoZSBjYW52YXMtbGV2ZWwgY29tcG9zZXIgdGhlIHNoZWV0IGlzIGRyYXduIGJ5LgoKLyoqCiAqIFBERiBDb21wb3NlciDigJQgZHJhd3MgdGhlIHNoYWZ0IHByZXZpZXcgYW5kIGV4cG9ydCBhbm5vdGF0aW9ucy4KICoKICogVW5pdHM6IG1pbGxpbWV0ZXJzIChtbSkgaW4gbW9kZWwgc3BhY2UuIFBhcGVyIHVuaXRzIGFyZSBwb2ludHMgKDEvNzIiKS4KICogQXhpczogQUZUIOKGkiBGV0QuIE1lYXN1cmVtZW50IG9yaWdpbiAoeD0wKSBpcyB0aGUgZmlyc3QgY291bnRlZCBBRlQgc3VyZmFjZSwKICogcmVzcGVjdGluZyBlbmQgdGhyZWFkcyBmbGFnZ2VkIGBleGNsdWRlRnJvbU9BTGAgKHRob3NlIHNoaWZ0IHRoZSBtZWFzdXJlbWVudCB3aW5kb3cpLgogKgogKiBMYXlvdXQgbm90ZXMKICogLSBUaGUgcGFnZSBpcyBleHBsaWNpdGx5IHBhaW50ZWQgd2hpdGUgZm9yIHZpZXdlciBjb21wYXRpYmlsaXR5LgogKiAtIEEgZml4ZWQgZm9vdGVyIGJhbmQgaXMgcmVzZXJ2ZWQgYXQgdGhlIGJvdHRvbSBvZiB0aGUgcGFnZTsgYWxsIGdlb21ldHJ5IGlzIGNsYW1wZWQKICogICB0byBzdGF5IGFib3ZlIGl0LgogKiAtIFZlcnRpY2FsIHBsYWNlbWVudCB1c2VzIGEgc21hbGwgcGFwZXItc3BhY2UgYmlhcyAoc2VlIGBTSEFGVF9ET1dOX1BUYCkgYnV0IGlzIHN0aWxsCiAqICAgY2xhbXBlZCB0byBrZWVwIHRoZSBzY2hlbWF0aWMgYW5kIGZvb3RlciByZWFkYWJsZS4KICoKICogVGhpcyBjb21wb3NlcjoKICogIOKAoiBSZW5kZXJzIGJvZGllcyAod2l0aCBjZW50ZXJlZCBsb25nLWJyZWFrIGNvbXByZXNzaW9uKSwgdGFwZXJzLCB0aHJlYWRzLCBhbmQgbGluZXJzLgogKiAg4oCiIERyYXdzICoqbGluZXItb25seSBkaW1lbnNpb25zKiogaW4gdGhlIFBERjogZm9yIGVhY2ggbGluZXIgd2Ugc2hvdwogKiAgICAgIOKAkyBvZmZzZXQgZnJvbSBTRVQg4oaSIG5lYXIgZWRnZSwgYW5kCiAqICAgICAg4oCTIGxpbmVyIGxlbmd0aCwKICogICAgd2l0aCBzdGFja2VkIHJhaWxzOyB0aGUgKip0b3AgcmFpbCBpcyBPQUwgb25seSoqLgogKiAg4oCiIFVzZXMgUERGLXNwZWNpZmljIHN0eWxpbmc7IHByZXZpZXctb25seSBzdHlsaW5nIG9wdGlvbnMgYXJlIG5vdCBjb25zdW1lZCBoZXJlLgogKi8KZnVuIGNvbXBvc2VTaGFmdFBkZigKICAgIHBhZ2U6IFBkZkRvY3VtZW50LlBhZ2UsCiAgICBzcGVjOiBTaGFmdFNwZWMsCiAgICB1bml0OiBVbml0U3lzdGVtLAogICAgcHJvamVjdDogUHJvamVjdEluZm8sCiAgICBhcHBWZXJzaW9uOiBTdHJpbmcsCiAgICBmaWxlbmFtZTogU3RyaW5nLAogICAgcGRmUHJlZnM6IFBkZlByZWZzID0gUGRmUHJlZnMoKSwKICAgIG9wdGlvbnM6IFBkZkV4cG9ydE9wdGlvbnMgPSBQZGZFeHBvcnRPcHRpb25zKCksCiAgICByZXNvbHZlZENvbXBvbmVudHM6IExpc3Q8UmVzb2x2ZWRDb21wb25lbnQ+PyA9IG51bGwsCiAgICBsaW5lVGhpY2tuZXNzU2NhbGU6IEZsb2F0ID0gMS4wZiwKICAgIGhlaWdodFNjYWxlOiBGbG9hdCA9IDEuMGYsCiAgICBsaW5lck1pbkZyYWNPZlRydWU6IEZsb2F0ID0gMGYsCiAgICBkaXNwbGF5VW5pdHM6IERpc3BsYXlVbml0cyA9IERpc3BsYXlVbml0cy5zaW5nbGUodW5pdCksCiAgICAvKiogQSBzZWN0aW9uIHNoZWV0J3Mgd2luZG93OyBgbnVsbGAgPSB0aGUgd2hvbGUgc2hhZnQuICovCiAgICBzZWN0aW9uOiBTaGVldFNlY3Rpb24/ID0gbnVsbCwKKSA9IGNvbXBvc2VTaGFmdFBkZk9uQ2FudmFzKAogICAgYyA9IHBhZ2UuY2FudmFzLAogICAgcGFnZVcgPSBwYWdlLmluZm8ucGFnZVdpZHRoLnRvRmxvYXQoKSwKICAgIHBhZ2VIID0gcGFnZS5pbmZvLnBhZ2VIZWlnaHQudG9GbG9hdCgpLAogICAgc3BlYyA9IHNwZWMsIHVuaXQgPSB1bml0LCBwcm9qZWN0ID0gcHJvamVjdCwgYXBwVmVyc2lvbiA9IGFwcFZlcnNpb24sIGZpbGVuYW1lID0gZmlsZW5hbWUsCiAgICBwZGZQcmVmcyA9IHBkZlByZWZzLCBvcHRpb25zID0gb3B0aW9ucywgcmVzb2x2ZWRDb21wb25lbnRzID0gcmVzb2x2ZWRDb21wb25lbnRzLAogICAgbGluZVRoaWNrbmVzc1NjYWxlID0gbGluZVRoaWNrbmVzc1NjYWxlLCBoZWlnaHRTY2FsZSA9IGhlaWdodFNjYWxlLAogICAgbGluZXJNaW5GcmFjT2ZUcnVlID0gbGluZXJNaW5GcmFjT2ZUcnVlLCBkaXNwbGF5VW5pdHMgPSBkaXNwbGF5VW5pdHMsCiAgICBzZWN0aW9uID0gc2VjdGlvbiwKKQoKLyoqCiAqIFJ1bm91dFBkZkNvbXBvc2VyCiAqCiAqIEdlbmVyYXRlcyBhIHJ1bm91dCBtZWFzdXJlbWVudCBzaGVldCBQREYgcGFnZSBmb3IgdGhlIGdpdmVuIHNoYWZ0IHNwZWNpZmljYXRpb24sIGluIG9uZQogKiBvZiB0d28gc2VsZWN0YWJsZSBsYXlvdXRzIChsYW5kc2NhcGUgVVMgTGV0dGVyLCA3OTIgw5cgNjEyIHB0KToKICoKICogIyMgQ29uc29saWRhdGVkIE9ORS1TSEVFVCAoYGNvbnNvbGlkYXRlZCA9IHRydWVgLCB0aGUgZGVmYXVsdCkKICoKICogYGBgCiAqIOKUjOKUgOKUgOKUgCB84oaQ4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSAIE9BTCAodG9wIHJhaWwpIOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKGknwg4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSQCiAqIOKUgiAgICAgIHzihpDilIAgbGluZXIvdGFwZXIgZGltZW5zaW9uIHRpZXJzIChSYWlsUGxhbm5lcikg4pSA4oaSfCAgICAgICAgICAgICAgICAgICAg4pSCCiAqIOKUgiAgW3NoYWZ0IHByb2ZpbGU6IGNvbXByZXNzZWQsIHdlYXIgYmFuZHMvcGl0cywgaW4tcHJvZmlsZSDDmCB2YWx1ZXNdICAgICAgICDilIIKICog4pSCICAg4pWyICDilbIgIOKVsiAg4pWyICAg4pWyICDilbIgIOKVsiAgIOKVsiAg4pWyICDilbIgICAgIOKGkCBsZWFkZXIgbGluZXMgKHN0cmFpZ2h0L2RvZ2xlZykgIOKUggogKiDilIIgICDil4sgICAgIOKXiyAgICAgIOKXiyAgICAgIOKXiyAgICAgIOKXiyAgICAgICAg4oaQIHJvdy0wIGJ1YmJsZXMgKGNsb3NlciB0byBzaGFmdCkg4pSCCiAqIOKUgiAgICAgIOKXiyAgICAgIOKXiyAgICAg4peLICAgICAg4peLICAgICAgIOKXiyAgICDihpAgcm93LTEgYnViYmxlcyAoYWx0ZXJuYXRpbmcpICAgICDilIIKICog4pSCICBUSVIncyB0YWtlbiBsb29raW5nOiBfX19fX19fX19fX19fX19fX19fX19fICAgICAgICAgICAgICAoKOKXjikpICDihpAgY291cGxpbmcg4pSCCiAqIOKUgiAgW2Zvb3RlcjogQUZUIHRhcGVyIHwgQ3VzdG9tZXIvVmVzc2VsL0pvYiMvRGF0ZS9TaWRlIHwgRldEIHRhcGVyXSAgZW5kIHZpZXcg4pSCCiAqIOKUlOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUmAogKiBgYGAKICoKICogIyMgQ2xhc3NpYyBydW5vdXQgc2hlZXQgKGBjb25zb2xpZGF0ZWQgPSBmYWxzZWApCiAqCiAqIGBgYAogKiDilIzilIDilIDilIAgaGVhZGVyOiBDdXN0b21lciAvIFZlc3NlbCAvIEpvYiMgLyBEYXRlIC8gU2lkZSDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilJAKICog4pSCICB84oaQ4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSAIE9BTCAoQUZUIFNFVCDihpIgRldEIFNFVCkg4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4oaSfCAg4oaQIHJhaXNlZCAg4pSCCiAqIOKUgiAgfCAgW3NoYWZ0IHByb2ZpbGU6IGJvZGllcywgdGFwZXJzLCBsaW5lcnMsIHRocmVhZHMsIGJyZWFrc10gfCAgd2l0bmVzcyAg4pSCCiAqIOKUgiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICDilIIKICog4pSCICAg4pWyICDilbIgIOKVsiAg4pWyICAg4pWyICDilbIgIOKVsiAgIOKVsiAg4pWyICDilbIgICAgIOKGkCBsZWFkZXIgbGluZXMgKHN0cmFpZ2h0L2RvZ2xlZykgIOKUggogKiDilIIgICDil4sgICAgIOKXiyAgICAgIOKXiyAgICAgIOKXiyAgICAgIOKXiyAgICAgIOKGkCBidWJibGVzLCBzYW1lIGVuZ2luZSBhcyBhYm92ZSAgICAg4pSCCiAqIOKUgiAgVElSJ3MgdGFrZW4gbG9va2luZzogX19fX19fX19fX19fX19fX19fX19fX18gICAgICAgICAgICAgICAgICAgICAgICAgICAgIOKUggogKiDilJTilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilJgKICogYGBgCiAqCiAqIE5vIGRpbWVuc2lvbiByYWlscywgbm8gZm9vdGVyLCBhbmQgbm8gd2VhciBpbmZvIGluIGNsYXNzaWMgbW9kZSDigJQgdGhlIHN0YW5kYWxvbmUgc2hlZXQKICogdGhlIFJ1bm91dCB0YWIgcHJpbnRzIChhbmQgdGhlIFJ1bm91dCBkb2N1bWVudCBpbiB0aGUgT3V0cHV0IHRhYidzIGJhdGNoIGV4cG9ydCkuIEJvdGgKICogbW9kZXMgc2hhcmUgdGhlIGNvbXByZXNzZWQgcHJvZmlsZSwgdGhlIGJ1YmJsZSBlbmdpbmUsIGFuZCB0aGUgIlNoYWZ0IGhlaWdodCIgc2xpZGVyLgogKgogKiAjIyBCdWJibGUgcGxhY2VtZW50IGNvbnZlbnRpb24KICogLSAqKlRhcGVycyoqOiB0d28gc3RhdGlvbnMgaW5zZXQgZnJvbSBlYWNoIGVkZ2UgYnkgW1J1bm91dENvbmZpZy5SVU5PVVRfRURHRV9JTlNFVF9NTV0uCiAqICAgUmVhZGluZ3MgdGFrZW4gcmlnaHQgb24gYSB0YXBlcidzIFNFVCBvciBMRVQgZmFjZSBhcmUgdW5yZWxpYWJsZS4KICogLSAqKkxpbmVycyoqOiBzYW1lIGluc2V0IGNvbnZlbnRpb24gYXMgdGFwZXJzIOKAlCB3b3JuIGFyZWFzIHJhcmVseSByZWFjaCBhIGxpbmVyJ3MgdmVyeQogKiAgIGVkZ2VzLCBzbyBuZWFyLWVkZ2UgcmVhZGluZ3MgYXJlIHRoZSBiZXN0IHJ1bm91dCBzcG90cyAob24tZGV2aWNlIHJ1bGUpLgogKiAtICoqQm9kaWVzKio6IHN0YXRpb25zIHNwcmVhZCBldmVubHkgYWNyb3NzIGVhY2ggYm9keSdzIERSQVdOIHNwYW4gd2l0aCBlcXVhbCBnYXBzLCBlbmRzCiAqICAgaW5jbHVkZWQgKGBrIMK3IHdpZHRoIC8gKGNvdW50ICsgMSlgIGluIHBhZ2UgeCwgaW52ZXJ0ZWQgdG8gcGh5c2ljYWwgbW0gdGhyb3VnaCB0aGUKICogICBjb21wcmVzc2VkIG1hcHBpbmcpIOKAlCBhIGJvZHkgc3VyZmFjZSBpcyB1bmlmb3JtLCBzbyB0aGUgZXhhY3QgcGh5c2ljYWwgc3BvdCBpcyBmcmVlLCBhbmQKICogICBkcmF3bi1ldmVuIHBsYWNlbWVudCBrZWVwcyB0aGUgc2hlZXQgcmVhZGFibGUgd2hlcmUgcGh5c2ljYWwgc3BhY2luZyB3b3VsZCBidW5jaCBpbnRvIGEKICogICBmb3Jlc2hvcnRlbmVkIHJ1biAob24tZGV2aWNlIHJlcXVlc3QpLiBDZWxsIG1pZHBvaW50cyByZWFkIGFzIGNyb3dkaW5nIHRoZSBmYWNlcy4KICogLSAqKlRocmVhZHMqKjogbm8gc3RhdGlvbnMgKHRocmVhZHMgYXJlIG5vdCBtZWFzdXJlZCBmb3IgcnVub3V0KS4gU3RpbGwgZHJhd24gYXMKICogICBoYXRjaGVkIGVudmVsb3BlcyBmb3IgdmlzdWFsIHJlZmVyZW5jZTsgZXhjbHVkZWQtZnJvbS1PQUwgdGhyZWFkcyBzaXQgb3V0c2lkZSB0aGUKICogICBTRVQtdG8tU0VUIGFycm93cyBhdCB0aGVpciBwaHlzaWNhbCBwb3NpdGlvbiwgYW5kIHRoZSB4IG1hcCBzcGFucyB0aGVtCiAqICAgKGBkcmF3bkV4dGVudE1tYCkgc28gdGhleSBzdGF5IG9uIHRoZSBwYWdlLgogKgogKiAjIyBCdWJibGUgcm93cyBhbmQgbGVhZGVyIHJvdXRpbmcKICogUGxhY2VtZW50IGlzIGRlbGVnYXRlZCB0byB0aGUgc2hhcmVkIGVuZ2luZSBpbiBgZ2VvbS9SdW5vdXRCdWJibGVMYXlvdXQua3RgIChhbHNvIHVzZWQKICogYnkgdGhlIFJ1bm91dFJvdXRlIGNhbnZhcyBwcmV2aWV3LCBzbyB0aGUgdHdvIHJlbmRlcmluZ3MgYXJlIGlkZW50aWNhbCkuIFdpdGhpbiBlYWNoCiAqIGNvbXBvbmVudCwgY29uc2VjdXRpdmUgc3RhdGlvbnMgYWx0ZXJuYXRlIGJldHdlZW4gcm93IDAgKGNsb3NlciB0byB0aGUgc2hhZnQpIGFuZAogKiByb3cgMSAoZnVydGhlciBhd2F5KSDigJQgbWF0Y2hpbmcgdGhlIGhhbmQtZHJhd24gY29udmVudGlvbiBpbiB0aGUgc2hvcCByZWZlcmVuY2UKICogZHJhd2luZ3Mg4oCUIGFuZCB0aGUgZW5naW5lIGd1YXJhbnRlZXMgdGhhdCBubyBidWJibGUgdG91Y2hlcyBhbm90aGVyIGJ1YmJsZSBhbmQgbm8KICogbGVhZGVyIGxpbmUgY3Jvc3NlcyBhIGJ1YmJsZSBvciBhbm90aGVyIGxlYWRlci4gU2VlIFJ1bm91dEJ1YmJsZUxheW91dCdzIEtEb2MgZm9yIHRoZQogKiBzcGFjaW5nIGludmFyaWFudHMgYW5kIHRoZSBkb2dsZWcgZmFsbGJhY2suCiAqCiAqICMjIEtleXdheSByZWZlcmVuY2UgbWFya2VyCiAqIEFuIG9wZW4gc3F1YXJlIG5vdGNoIHN0cmFkZGxpbmcgZWFjaCBjaXJjbGUncyByaW0gYXQgMTItbydjbG9jayBpbmRpY2F0ZXMKICoga2V5d2F5LWF0LXRvcCBjZW50cmUsIG1hdGNoaW5nIHRoZSBoYW5kLWRyYXduIHNob3Agc2hlZXRzLiBBIHJlY29yZGVkIGhpZ2ggc3BvdCBwcmludHMKICogYXMgYSBzaG9ydCBkYXNoIHN0cmFkZGxpbmcgdGhlIHJpbSBhdCBpdHMgY2xvY2sgcG9zaXRpb247IHRoZSBub3RjaCBpcyB0aGUgMTItbydjbG9jawogKiByZWZlcmVuY2UuCiAqCiAqICMjIENvdXBsaW5nIGVuZCB2aWV3CiAqIEJvdGggc2hlZXRzIGNhbiBjYXJyeSB0aGUgc2hvcCdzIGhhbmQtc2tldGNoZWQgY291cGxpbmcgZmFjZSBpbiB0aGUgYm90dG9tLXJpZ2h0IG9mIHRoZQogKiBUSVIgYmFuZCDigJQgc2VlIFtkcmF3Q291cGxpbmdGYWNlXS4gRWxlY3RlZCBwZXIgam9iIChgUnVub3V0Q29uZmlnLnNob3dDb3VwbGluZ0ZhY2VgLCBvZmYKICogYnkgZGVmYXVsdCkgYW5kIGdhdGVkIHdpdGggdGhlIGJ1YmJsZXMsIHNpbmNlIGl0IGlzIHJ1bm91dCBjb250ZW50LgogKgogKiBAcGFyYW0gcGFnZSAgICAgVGFyZ2V0IFBERiBwYWdlIChVUyBMZXR0ZXIgbGFuZHNjYXBlLCBhbHJlYWR5IHN0YXJ0ZWQpLgogKiBAcGFyYW0gc3BlYyAgICAgU2hhZnQgc3BlY2lmaWNhdGlvbiBpbiBtaWxsaW1ldGVycy4KICogQHBhcmFtIGNvbmZpZyAgIFJ1bm91dCBwcmVmZXJlbmNlcyDigJQgYnViYmxlIGNvdW50IG92ZXJyaWRlcyBhbmQgVElSIGRpcmVjdGlvbiBsYWJlbC4KICogQHBhcmFtIHByb2plY3QgIEpvYiBpbmZvcm1hdGlvbiAoY3VzdG9tZXIsIHZlc3NlbCwgam9iIywgc2lkZSkuCiAqIEBwYXJhbSB1bml0ICAgICBEaXNwbGF5IHVuaXQgZm9yIHRoZSBPQUwgZGltZW5zaW9uIGxhYmVsLgogKiBAcGFyYW0gcmVzb2x2ZWRDb21wb25lbnRzIFJlc29sdmVkIGNvbXBvbmVudCBsaXN0IGZyb20gdGhlIFZpZXdNb2RlbC4gV2hlbiBwcm92aWRlZCwKICogICAgICAgICAgICAgICAgIHJlc29sdmVkIGJvZGllcyAoc3VidHJhY3RlZCBhZ2FpbnN0IHRhcGVycy9saW5lcnMsIHNwbGl0L21lcmdlZCwgd2l0aAogKiAgICAgICAgICAgICAgICAgYXV0by1maWxsIGdhcHMpIHJlcGxhY2UgYHNwZWMuYm9kaWVzYCBmb3IgdGhlIHByb2ZpbGUgYW5kIHRoZSBzdGF0aW9ucyDigJQKICogICAgICAgICAgICAgICAgIHNhbWUgY29udHJhY3QgYXMgYGNvbXBvc2VTaGFmdFBkZmAuIFJhdyBzcGVjIGJvZGllcyBtYXkgbGVnYWxseSBvdmVybGFwCiAqICAgICAgICAgICAgICAgICB0YXBlcnMvbGluZXJzOyByZXNvbHV0aW9uIGlzIHdoYXQgdHVybnMgdGhlbSBpbnRvIGRyYXdhYmxlIHNlZ21lbnRzLgogKi8KZnVuIGNvbXBvc2VSdW5vdXRQZGYoCiAgICBwYWdlOiBQZGZEb2N1bWVudC5QYWdlLAogICAgc3BlYzogU2hhZnRTcGVjLAogICAgY29uZmlnOiBSdW5vdXRDb25maWcsCiAgICBwcm9qZWN0OiBQcm9qZWN0SW5mbywKICAgIHVuaXQ6IFVuaXRTeXN0ZW0sCiAgICBkaXNwbGF5VW5pdHM6IERpc3BsYXlVbml0cyA9IERpc3BsYXlVbml0cy5zaW5nbGUodW5pdCksCiAgICBwZGZQcmVmczogUGRmUHJlZnMgPSBQZGZQcmVmcygpLAogICAgcmVzb2x2ZWRDb21wb25lbnRzOiBMaXN0PFJlc29sdmVkQ29tcG9uZW50Pj8gPSBudWxsLAogICAgbGluZVRoaWNrbmVzc1NjYWxlOiBGbG9hdCA9IDEuMGYsCiAgICBydW5vdXRSZWFkaW5nczogUnVub3V0UmVhZGluZ3MgPSBSdW5vdXRSZWFkaW5ncygpLAogICAgcnVub3V0U3RhdGlvblBsYWNlbWVudHM6IFJ1bm91dFN0YXRpb25QbGFjZW1lbnRzID0gUnVub3V0U3RhdGlvblBsYWNlbWVudHMoKSwKICAgIHdlYXJSZWNvcmQ6IFdlYXJSZWNvcmQgPSBXZWFyUmVjb3JkKCksCiAgICBibGFua1ZhbHVlczogQm9vbGVhbiA9IGZhbHNlLAogICAgY29uc29saWRhdGVkOiBCb29sZWFuID0gdHJ1ZSwKICAgIGluY2x1ZGVCdWJibGVzOiBCb29sZWFuID0gdHJ1ZSwKICAgIGluY2x1ZGVXZWFySW5mbzogQm9vbGVhbiA9IHRydWUsCiAgICB0ZXh0R3JvdXA6IFNoZWV0VGV4dEdyb3VwID0gU2hlZXRUZXh0R3JvdXAuUlVOT1VULAopID0gY29tcG9zZVJ1bm91dFBkZk9uQ2FudmFzKAogICAgYyA9IHBhZ2UuY2FudmFzLAogICAgcGFnZVcgPSBwYWdlLmluZm8ucGFnZVdpZHRoLnRvRmxvYXQoKSwKICAgIHBhZ2VIID0gcGFnZS5pbmZvLnBhZ2VIZWlnaHQudG9GbG9hdCgpLAogICAgc3BlYyA9IHNwZWMsIGNvbmZpZyA9IGNvbmZpZywgcHJvamVjdCA9IHByb2plY3QsIHVuaXQgPSB1bml0LAogICAgZGlzcGxheVVuaXRzID0gZGlzcGxheVVuaXRzLCBwZGZQcmVmcyA9IHBkZlByZWZzLCByZXNvbHZlZENvbXBvbmVudHMgPSByZXNvbHZlZENvbXBvbmVudHMsCiAgICBsaW5lVGhpY2tuZXNzU2NhbGUgPSBsaW5lVGhpY2tuZXNzU2NhbGUsIHJ1bm91dFJlYWRpbmdzID0gcnVub3V0UmVhZGluZ3MsCiAgICBydW5vdXRTdGF0aW9uUGxhY2VtZW50cyA9IHJ1bm91dFN0YXRpb25QbGFjZW1lbnRzLCB3ZWFyUmVjb3JkID0gd2VhclJlY29yZCwKICAgIGJsYW5rVmFsdWVzID0gYmxhbmtWYWx1ZXMsIGNvbnNvbGlkYXRlZCA9IGNvbnNvbGlkYXRlZCwKICAgIGluY2x1ZGVCdWJibGVzID0gaW5jbHVkZUJ1YmJsZXMsIGluY2x1ZGVXZWFySW5mbyA9IGluY2x1ZGVXZWFySW5mbywKICAgIHRleHRHcm91cCA9IHRleHRHcm91cCwKKQoKLyoqCiAqIFRoZSBGaW5hbCB0YWIncyBiZWZvcmUvYWZ0ZXIgc2hlZXQ6IHRoZSBPUklHSU5BTCBzaGFmdCBvbiB0aGUgdG9wIGhhbGYgb2Ygb25lIGxhbmRzY2FwZSBwYWdlLAogKiB0aGUgRklOQUwgc2hhZnQgb24gdGhlIGJvdHRvbSBoYWxmLCB1bmRlciBPTkUgZm9vdGVyIChvbi1kZXZpY2UgcmVxdWVzdDogc2VlaW5nIGJvdGggZHJhd2luZ3MKICogb24gb25lIHNoZWV0IGlzIHdoYXQgc2hvd3MgdGhlIGNoYW5nZSB0aGUgd2VhciBhbmQgdW5kZXJjdXQgd29yayBtYWRlKS4KICoKICogRWFjaCBoYWxmIGlzIGEgd2hvbGUgc2NoZW1hdGljIOKAlCBPQUwgcmFpbCwgY29tcG9uZW50IHJhaWxzLCDDmCBjYWxsb3V0cywgbmFtZXMsIFMtYnJlYWtzIOKAlCBkcmF3bgogKiB0aHJvdWdoIHRoZSBPTkUgc2NoZW1hdGljIGNvbXBvc2VyIChbY29tcG9zZVNoYWZ0UGRmT25DYW52YXNdKSBpbnNpZGUgYSBbU2hlZXRCYW5kXSwgc28gbmVpdGhlcgogKiBkcmF3aW5nIGNhbiBkcmlmdCBmcm9tIHRoZSBzY2hlbWF0aWMncyBvd24gZHJhd2luZyBjb2RlIG9yIGZyb20gdGhlIG90aGVyLiBBIGJhbmQgaXMgaGFsZiBhIHBhZ2UsCiAqIHNvIGl0cyBzaGFmdCBkcmF3cyBhdCB0aGUgc2NhbGUgdGhlIGJhbmQncyByYWlscyBsZWF2ZSByb29tIGZvciAoW3NjaGVtYXRpY0JhbmRMYXlvdXRdKSwgYW5kCiAqIGJvdGggYmFuZHMgc2hhcmUgT05FIGRpYW1ldGVyIHNjYWxlOiBhIGRpYW1ldGVyIHRoZSB3b3JrIGNoYW5nZWQgcmVhZHMgYXMgYSBjaGFuZ2VkIGhlaWdodC4gVGhlIGJhbmRzIGNhcnJ5IHRoZSBbQkVGT1JFX0FGVEVSX09SSUdJTkFMX0JBREdFXSAvCiAqIFtCRUZPUkVfQUZURVJfRklOQUxfQkFER0VdIGxhYmVscywgc28gdGhlIHR3byBjYW4gbmV2ZXIgYmUgcmVhZCBmb3IgZWFjaCBvdGhlci4KICoKICogVGhlIGZvb3RlciBpcyB0aGUgRklOQUwnczogaXQgZGVzY3JpYmVzIHRoZSBzaGFmdCBiZWluZyBtYWRlLCBhbmQgZXZlcnkgY2FsbGVyIGFscmVhZHkgbWFya3MKICogW3Byb2plY3RdIHdpdGggdGhlICJGaW5hbCIgZHJhd2luZyBsYWJlbCwgc28gdGhlIGpvYiBibG9jayBwcmludHMgYERyYXdpbmc6IEZpbmFsYCBhbmQgdGhlIEZJTkFMCiAqIGJhZGdlIGV4YWN0bHkgYXMgdGhlIHNpbmdsZSBmaW5hbCBzaGVldCBkb2VzLiBCb3RoIGJhbmRzIHRha2UgdGhlIHNhbWUgb3B0aW9ucywgcHJlZnMsIGhlaWdodCwKICogbGluZXIgY29tcHJlc3Npb24sIGRpc3BsYXkgdW5pdHMgYW5kIGxpbmUgd2VpZ2h0IOKAlCB0aGUgdHdvIGRyYXdpbmdzIGFyZSB0dW5lZCBhbGlrZS4KICovCmZ1biBjb21wb3NlQmVmb3JlQWZ0ZXJQZGYoCiAgICBwYWdlOiBQZGZEb2N1bWVudC5QYWdlLAogICAgb3JpZ2luYWxTcGVjOiBTaGFmdFNwZWMsCiAgICBmaW5hbFNwZWM6IFNoYWZ0U3BlYywKICAgIHVuaXQ6IFVuaXRTeXN0ZW0sCiAgICBwcm9qZWN0OiBQcm9qZWN0SW5mbywKICAgIGFwcFZlcnNpb246IFN0cmluZywKICAgIGZpbGVuYW1lOiBTdHJpbmcsCiAgICBwZGZQcmVmczogUGRmUHJlZnMgPSBQZGZQcmVmcygpLAogICAgb3B0aW9uczogUGRmRXhwb3J0T3B0aW9ucyA9IFBkZkV4cG9ydE9wdGlvbnMoKSwKICAgIG9yaWdpbmFsUmVzb2x2ZWQ6IExpc3Q8UmVzb2x2ZWRDb21wb25lbnQ+PyA9IG51bGwsCiAgICBmaW5hbFJlc29sdmVkOiBMaXN0PFJlc29sdmVkQ29tcG9uZW50Pj8gPSBudWxsLAogICAgbGluZVRoaWNrbmVzc1NjYWxlOiBGbG9hdCA9IDFmLAogICAgaGVpZ2h0U2NhbGU6IEZsb2F0ID0gMWYsCiAgICBsaW5lck1pbkZyYWNPZlRydWU6IEZsb2F0ID0gMGYsCiAgICBkaXNwbGF5VW5pdHM6IERpc3BsYXlVbml0cyA9IERpc3BsYXlVbml0cy5zaW5nbGUodW5pdCksCikgPSBjb21wb3NlQmVmb3JlQWZ0ZXJQZGZPbkNhbnZhcygKICAgIGMgPSBwYWdlLmNhbnZhcywKICAgIHBhZ2VXID0gcGFnZS5pbmZvLnBhZ2VXaWR0aC50b0Zsb2F0KCksCiAgICBwYWdlSCA9IHBhZ2UuaW5mby5wYWdlSGVpZ2h0LnRvRmxvYXQoKSwKICAgIG9yaWdpbmFsU3BlYyA9IG9yaWdpbmFsU3BlYywgZmluYWxTcGVjID0gZmluYWxTcGVjLAogICAgdW5pdCA9IHVuaXQsIHByb2plY3QgPSBwcm9qZWN0LCBhcHBWZXJzaW9uID0gYXBwVmVyc2lvbiwgZmlsZW5hbWUgPSBmaWxlbmFtZSwKICAgIHBkZlByZWZzID0gcGRmUHJlZnMsIG9wdGlvbnMgPSBvcHRpb25zLAogICAgb3JpZ2luYWxSZXNvbHZlZCA9IG9yaWdpbmFsUmVzb2x2ZWQsIGZpbmFsUmVzb2x2ZWQgPSBmaW5hbFJlc29sdmVkLAogICAgbGluZVRoaWNrbmVzc1NjYWxlID0gbGluZVRoaWNrbmVzc1NjYWxlLCBoZWlnaHRTY2FsZSA9IGhlaWdodFNjYWxlLAogICAgbGluZXJNaW5GcmFjT2ZUcnVlID0gbGluZXJNaW5GcmFjT2ZUcnVlLCBkaXNwbGF5VW5pdHMgPSBkaXNwbGF5VW5pdHMsCikKCi8qKgogKiBUaGUgRklOQUwgZHJhd2luZydzIEZ1bGwgbGVuZ3RoIHNoZWV0IG9uIFtwYWdlXTogdGhlIHdob2xlIHNoYWZ0IGF0IHRydWUgbGVuZ3RoLCB1bmJyb2tlbiwgd2l0aAogKiBpdHMgZmliZXJnbGFzcyBzZWN0aW9ucyBjb2xvdXJlZCBhbmQgbGFiZWxsZWQsIGFib3ZlIHRoZSBmaW5hbCBzY2hlbWF0aWMg4oCUIGRyYXduIGJ5CiAqIFtjb21wb3NlRnVsbExlbmd0aFBkZk9uQ2FudmFzXSBvbnRvIHRoZSBwYWdlJ3MgY2FudmFzIGF0IHRoZSBwYWdlJ3Mgc2l6ZS4KICovCmZ1biBjb21wb3NlRnVsbExlbmd0aFBkZigKICAgIHBhZ2U6IFBkZkRvY3VtZW50LlBhZ2UsCiAgICBzcGVjOiBTaGFmdFNwZWMsCiAgICB1bml0OiBVbml0U3lzdGVtLAogICAgcHJvamVjdDogUHJvamVjdEluZm8sCiAgICBhcHBWZXJzaW9uOiBTdHJpbmcsCiAgICBmaWxlbmFtZTogU3RyaW5nLAogICAgcGRmUHJlZnM6IFBkZlByZWZzID0gUGRmUHJlZnMoKSwKICAgIG9wdGlvbnM6IFBkZkV4cG9ydE9wdGlvbnMgPSBQZGZFeHBvcnRPcHRpb25zKCksCiAgICByZXNvbHZlZENvbXBvbmVudHM6IExpc3Q8UmVzb2x2ZWRDb21wb25lbnQ+PyA9IG51bGwsCiAgICBsaW5lVGhpY2tuZXNzU2NhbGU6IEZsb2F0ID0gMWYsCiAgICBoZWlnaHRTY2FsZTogRmxvYXQgPSAxZiwKICAgIGxpbmVyTWluRnJhY09mVHJ1ZTogRmxvYXQgPSAwZiwKICAgIGRpc3BsYXlVbml0czogRGlzcGxheVVuaXRzID0gRGlzcGxheVVuaXRzLnNpbmdsZSh1bml0KSwKKSA9IGNvbXBvc2VGdWxsTGVuZ3RoUGRmT25DYW52YXMoCiAgICBjID0gcGFnZS5jYW52YXMsCiAgICBwYWdlVyA9IHBhZ2UuaW5mby5wYWdlV2lkdGgudG9GbG9hdCgpLAogICAgcGFnZUggPSBwYWdlLmluZm8ucGFnZUhlaWdodC50b0Zsb2F0KCksCiAgICBzcGVjID0gc3BlYywgdW5pdCA9IHVuaXQsIHByb2plY3QgPSBwcm9qZWN0LCBhcHBWZXJzaW9uID0gYXBwVmVyc2lvbiwgZmlsZW5hbWUgPSBmaWxlbmFtZSwKICAgIHBkZlByZWZzID0gcGRmUHJlZnMsIG9wdGlvbnMgPSBvcHRpb25zLCByZXNvbHZlZENvbXBvbmVudHMgPSByZXNvbHZlZENvbXBvbmVudHMsCiAgICBsaW5lVGhpY2tuZXNzU2NhbGUgPSBsaW5lVGhpY2tuZXNzU2NhbGUsIGhlaWdodFNjYWxlID0gaGVpZ2h0U2NhbGUsCiAgICBsaW5lck1pbkZyYWNPZlRydWUgPSBsaW5lck1pbkZyYWNPZlRydWUsIGRpc3BsYXlVbml0cyA9IGRpc3BsYXlVbml0cywKKQoKLyoqCiAqIFRoZSB3ZWFyIC8gaW5zcGVjdGlvbiByZWNvcmQgc2hlZXQgb24gW3BhZ2VdIChVUyBMZXR0ZXIgbGFuZHNjYXBlLCBhbHJlYWR5IHN0YXJ0ZWQpIOKAlCBkcmF3biBieQogKiBbY29tcG9zZVdlYXJQZGZPbkNhbnZhc10gb250byB0aGUgcGFnZSdzIGNhbnZhcyBhdCB0aGUgcGFnZSdzIHNpemUuCiAqLwpmdW4gY29tcG9zZVdlYXJQZGYoCiAgICBwYWdlOiBQZGZEb2N1bWVudC5QYWdlLAogICAgc3BlYzogU2hhZnRTcGVjLAogICAgcHJvamVjdDogUHJvamVjdEluZm8sCiAgICB1bml0OiBVbml0U3lzdGVtLAogICAgZGlzcGxheVVuaXRzOiBEaXNwbGF5VW5pdHMgPSBEaXNwbGF5VW5pdHMuc2luZ2xlKHVuaXQpLAogICAgcGRmUHJlZnM6IFBkZlByZWZzID0gUGRmUHJlZnMoKSwKICAgIHJlc29sdmVkQ29tcG9uZW50czogTGlzdDxSZXNvbHZlZENvbXBvbmVudD4/ID0gbnVsbCwKICAgIHdlYXJSZWNvcmQ6IFdlYXJSZWNvcmQgPSBXZWFyUmVjb3JkKCksCiAgICBsaW5lVGhpY2tuZXNzU2NhbGU6IEZsb2F0ID0gMS4wZiwKICAgIGJsYW5rVmFsdWVzOiBCb29sZWFuID0gZmFsc2UsCiAgICB0cmFjZURlcHRoRnJhYzogRmxvYXQgPSBXRUFSX1RSQUNFX01BWF9ERVBUSF9GUkFDLAogICAgaGVpZ2h0U2NhbGU6IEZsb2F0ID0gMWYsCikgPSBjb21wb3NlV2VhclBkZk9uQ2FudmFzKAogICAgYyA9IHBhZ2UuY2FudmFzLAogICAgcGFnZVcgPSBwYWdlLmluZm8ucGFnZVdpZHRoLnRvRmxvYXQoKSwKICAgIHBhZ2VIID0gcGFnZS5pbmZvLnBhZ2VIZWlnaHQudG9GbG9hdCgpLAogICAgc3BlYyA9IHNwZWMsIHByb2plY3QgPSBwcm9qZWN0LCB1bml0ID0gdW5pdCwgZGlzcGxheVVuaXRzID0gZGlzcGxheVVuaXRzLCBwZGZQcmVmcyA9IHBkZlByZWZzLAogICAgcmVzb2x2ZWRDb21wb25lbnRzID0gcmVzb2x2ZWRDb21wb25lbnRzLCB3ZWFyUmVjb3JkID0gd2VhclJlY29yZCwKICAgIGxpbmVUaGlja25lc3NTY2FsZSA9IGxpbmVUaGlja25lc3NTY2FsZSwgYmxhbmtWYWx1ZXMgPSBibGFua1ZhbHVlcywKICAgIHRyYWNlRGVwdGhGcmFjID0gdHJhY2VEZXB0aEZyYWMsIGhlaWdodFNjYWxlID0gaGVpZ2h0U2NhbGUsCikKCi8qKgogKiBUaGUgdW5kZXJjdXQgcmVjb3JkIHNoZWV0IG9uIFtwYWdlXSAoVVMgTGV0dGVyLCBhbHJlYWR5IHN0YXJ0ZWQ7IHBvcnRyYWl0IHdoZW4gaXRzIGhlaWdodAogKiBleGNlZWRzIGl0cyB3aWR0aCkg4oCUIGRyYXduIGJ5IFtjb21wb3NlVW5kZXJjdXRQZGZPbkNhbnZhc10gb250byB0aGUgcGFnZSdzIGNhbnZhcyBhdCB0aGUKICogcGFnZSdzIHNpemUuCiAqLwpmdW4gY29tcG9zZVVuZGVyY3V0UGRmKAogICAgcGFnZTogUGRmRG9jdW1lbnQuUGFnZSwKICAgIHNwZWM6IFNoYWZ0U3BlYywKICAgIHByb2plY3Q6IFByb2plY3RJbmZvLAogICAgdW5pdDogVW5pdFN5c3RlbSwKICAgIGRpc3BsYXlVbml0czogRGlzcGxheVVuaXRzID0gRGlzcGxheVVuaXRzLnNpbmdsZSh1bml0KSwKICAgIHBkZlByZWZzOiBQZGZQcmVmcyA9IFBkZlByZWZzKCksCiAgICByZXNvbHZlZENvbXBvbmVudHM6IExpc3Q8UmVzb2x2ZWRDb21wb25lbnQ+PyA9IG51bGwsCiAgICB1bmRlcmN1dFJlY29yZDogVW5kZXJjdXRSZWNvcmQgPSBVbmRlcmN1dFJlY29yZCgpLAogICAgbGluZVRoaWNrbmVzc1NjYWxlOiBGbG9hdCA9IDEuMGYsCiAgICBibGFua1ZhbHVlczogQm9vbGVhbiA9IGZhbHNlLAopID0gY29tcG9zZVVuZGVyY3V0UGRmT25DYW52YXMoCiAgICBjYW52YXMgPSBwYWdlLmNhbnZhcywKICAgIHBhZ2VXID0gcGFnZS5pbmZvLnBhZ2VXaWR0aCwKICAgIHBhZ2VIID0gcGFnZS5pbmZvLnBhZ2VIZWlnaHQsCiAgICBzcGVjID0gc3BlYywgcHJvamVjdCA9IHByb2plY3QsIHVuaXQgPSB1bml0LCBkaXNwbGF5VW5pdHMgPSBkaXNwbGF5VW5pdHMsIHBkZlByZWZzID0gcGRmUHJlZnMsCiAgICByZXNvbHZlZENvbXBvbmVudHMgPSByZXNvbHZlZENvbXBvbmVudHMsIHVuZGVyY3V0UmVjb3JkID0gdW5kZXJjdXRSZWNvcmQsCiAgICBsaW5lVGhpY2tuZXNzU2NhbGUgPSBsaW5lVGhpY2tuZXNzU2NhbGUsIGJsYW5rVmFsdWVzID0gYmxhbmtWYWx1ZXMsCikK
+package com.android.shaftschematic.pdf
+
+import android.graphics.pdf.PdfDocument
+import com.android.shaftschematic.geom.WEAR_TRACE_MAX_DEPTH_FRAC
+import com.android.shaftschematic.model.ProjectInfo
+import com.android.shaftschematic.model.RunoutReadings
+import com.android.shaftschematic.model.RunoutStationPlacements
+import com.android.shaftschematic.model.ShaftSpec
+import com.android.shaftschematic.model.UndercutRecord
+import com.android.shaftschematic.model.WearRecord
+import com.android.shaftschematic.settings.PdfPrefs
+import com.android.shaftschematic.settings.RunoutConfig
+import com.android.shaftschematic.settings.SheetTextGroup
+import com.android.shaftschematic.ui.resolved.ResolvedComponent
+import com.android.shaftschematic.util.DisplayUnits
+import com.android.shaftschematic.util.UnitSystem
+
+// The composers' PdfDocument.Page entry points: each reads the page's canvas and size and hands
+// them to the canvas-level composer the sheet is drawn by.
+
+/**
+ * PDF Composer — draws the shaft preview and export annotations.
+ *
+ * Units: millimeters (mm) in model space. Paper units are points (1/72").
+ * Axis: AFT → FWD. Measurement origin (x=0) is the first counted AFT surface,
+ * respecting end threads flagged `excludeFromOAL` (those shift the measurement window).
+ *
+ * Layout notes
+ * - The page is explicitly painted white for viewer compatibility.
+ * - A fixed footer band is reserved at the bottom of the page; all geometry is clamped
+ *   to stay above it.
+ * - Vertical placement uses a small paper-space bias (see `SHAFT_DOWN_PT`) but is still
+ *   clamped to keep the schematic and footer readable.
+ *
+ * This composer:
+ *  • Renders bodies (with centered long-break compression), tapers, threads, and liners.
+ *  • Draws **liner-only dimensions** in the PDF: for each liner we show
+ *      – offset from SET → near edge, and
+ *      – liner length,
+ *    with stacked rails; the **top rail is OAL only**.
+ *  • Uses PDF-specific styling; preview-only styling options are not consumed here.
+ */
+fun composeShaftPdf(
+    page: PdfDocument.Page,
+    spec: ShaftSpec,
+    unit: UnitSystem,
+    project: ProjectInfo,
+    appVersion: String,
+    filename: String,
+    pdfPrefs: PdfPrefs = PdfPrefs(),
+    options: PdfExportOptions = PdfExportOptions(),
+    resolvedComponents: List<ResolvedComponent>? = null,
+    lineThicknessScale: Float = 1.0f,
+    heightScale: Float = 1.0f,
+    linerMinFracOfTrue: Float = 0f,
+    displayUnits: DisplayUnits = DisplayUnits.single(unit),
+    /** A section sheet's window; `null` = the whole shaft. */
+    section: SheetSection? = null,
+) = composeShaftPdfOnCanvas(
+    c = page.canvas,
+    pageW = page.info.pageWidth.toFloat(),
+    pageH = page.info.pageHeight.toFloat(),
+    spec = spec, unit = unit, project = project, appVersion = appVersion, filename = filename,
+    pdfPrefs = pdfPrefs, options = options, resolvedComponents = resolvedComponents,
+    lineThicknessScale = lineThicknessScale, heightScale = heightScale,
+    linerMinFracOfTrue = linerMinFracOfTrue, displayUnits = displayUnits,
+    section = section,
+)
+
+/**
+ * RunoutPdfComposer
+ *
+ * Generates a runout measurement sheet PDF page for the given shaft specification, in one
+ * of two selectable layouts (landscape US Letter, 792 × 612 pt):
+ *
+ * ## Consolidated ONE-SHEET (`consolidated = true`, the default)
+ *
+ * ```
+ * ┌─── |←──────────────── OAL (top rail) ────────────────→| ─────────────────┐
+ * │      |←─ liner/taper dimension tiers (RailPlanner) ─→|                    │
+ * │  [shaft profile: compressed, wear bands/pits, in-profile Ø values]        │
+ * │   ╲  ╲  ╲  ╲   ╲  ╲  ╲   ╲  ╲  ╲     ← leader lines (straight/dogleg)  │
+ * │   ○     ○      ○      ○      ○        ← row-0 bubbles (closer to shaft) │
+ * │      ○      ○     ○      ○       ○    ← row-1 bubbles (alternating)     │
+ * │  TIR's taken looking: ______________________              ((◎))  ← coupling │
+ * │  [footer: AFT taper | Customer/Vessel/Job#/Date/Side | FWD taper]  end view │
+ * └───────────────────────────────────────────────────────────────────────────┘
+ * ```
+ *
+ * ## Classic runout sheet (`consolidated = false`)
+ *
+ * ```
+ * ┌─── header: Customer / Vessel / Job# / Date / Side ───────────────────────┐
+ * │  |←────────── OAL (AFT SET → FWD SET) ────────────────────→|  ← raised  │
+ * │  |  [shaft profile: bodies, tapers, liners, threads, breaks] |  witness  │
+ * │                                                                            │
+ * │   ╲  ╲  ╲  ╲   ╲  ╲  ╲   ╲  ╲  ╲     ← leader lines (straight/dogleg)  │
+ * │   ○     ○      ○      ○      ○      ← bubbles, same engine as above     │
+ * │  TIR's taken looking: _______________________                             │
+ * └───────────────────────────────────────────────────────────────────────────┘
+ * ```
+ *
+ * No dimension rails, no footer, and no wear info in classic mode — the standalone sheet
+ * the Runout tab prints (and the Runout document in the Output tab's batch export). Both
+ * modes share the compressed profile, the bubble engine, and the "Shaft height" slider.
+ *
+ * ## Bubble placement convention
+ * - **Tapers**: two stations inset from each edge by [RunoutConfig.RUNOUT_EDGE_INSET_MM].
+ *   Readings taken right on a taper's SET or LET face are unreliable.
+ * - **Liners**: same inset convention as tapers — worn areas rarely reach a liner's very
+ *   edges, so near-edge readings are the best runout spots (on-device rule).
+ * - **Bodies**: stations spread evenly across each body's DRAWN span with equal gaps, ends
+ *   included (`k · width / (count + 1)` in page x, inverted to physical mm through the
+ *   compressed mapping) — a body surface is uniform, so the exact physical spot is free, and
+ *   drawn-even placement keeps the sheet readable where physical spacing would bunch into a
+ *   foreshortened run (on-device request). Cell midpoints read as crowding the faces.
+ * - **Threads**: no stations (threads are not measured for runout). Still drawn as
+ *   hatched envelopes for visual reference; excluded-from-OAL threads sit outside the
+ *   SET-to-SET arrows at their physical position, and the x map spans them
+ *   (`drawnExtentMm`) so they stay on the page.
+ *
+ * ## Bubble rows and leader routing
+ * Placement is delegated to the shared engine in `geom/RunoutBubbleLayout.kt` (also used
+ * by the RunoutRoute canvas preview, so the two renderings are identical). Within each
+ * component, consecutive stations alternate between row 0 (closer to the shaft) and
+ * row 1 (further away) — matching the hand-drawn convention in the shop reference
+ * drawings — and the engine guarantees that no bubble touches another bubble and no
+ * leader line crosses a bubble or another leader. See RunoutBubbleLayout's KDoc for the
+ * spacing invariants and the dogleg fallback.
+ *
+ * ## Keyway reference marker
+ * An open square notch straddling each circle's rim at 12-o'clock indicates
+ * keyway-at-top centre, matching the hand-drawn shop sheets. A recorded high spot prints
+ * as a short dash straddling the rim at its clock position; the notch is the 12-o'clock
+ * reference.
+ *
+ * ## Coupling end view
+ * Both sheets can carry the shop's hand-sketched coupling face in the bottom-right of the
+ * TIR band — see [drawCouplingFace]. Elected per job (`RunoutConfig.showCouplingFace`, off
+ * by default) and gated with the bubbles, since it is runout content.
+ *
+ * @param page     Target PDF page (US Letter landscape, already started).
+ * @param spec     Shaft specification in millimeters.
+ * @param config   Runout preferences — bubble count overrides and TIR direction label.
+ * @param project  Job information (customer, vessel, job#, side).
+ * @param unit     Display unit for the OAL dimension label.
+ * @param resolvedComponents Resolved component list from the ViewModel. When provided,
+ *                 resolved bodies (subtracted against tapers/liners, split/merged, with
+ *                 auto-fill gaps) replace `spec.bodies` for the profile and the stations —
+ *                 same contract as `composeShaftPdf`. Raw spec bodies may legally overlap
+ *                 tapers/liners; resolution is what turns them into drawable segments.
+ */
+fun composeRunoutPdf(
+    page: PdfDocument.Page,
+    spec: ShaftSpec,
+    config: RunoutConfig,
+    project: ProjectInfo,
+    unit: UnitSystem,
+    displayUnits: DisplayUnits = DisplayUnits.single(unit),
+    pdfPrefs: PdfPrefs = PdfPrefs(),
+    resolvedComponents: List<ResolvedComponent>? = null,
+    lineThicknessScale: Float = 1.0f,
+    runoutReadings: RunoutReadings = RunoutReadings(),
+    runoutStationPlacements: RunoutStationPlacements = RunoutStationPlacements(),
+    wearRecord: WearRecord = WearRecord(),
+    blankValues: Boolean = false,
+    consolidated: Boolean = true,
+    includeBubbles: Boolean = true,
+    includeWearInfo: Boolean = true,
+    textGroup: SheetTextGroup = SheetTextGroup.RUNOUT,
+) = composeRunoutPdfOnCanvas(
+    c = page.canvas,
+    pageW = page.info.pageWidth.toFloat(),
+    pageH = page.info.pageHeight.toFloat(),
+    spec = spec, config = config, project = project, unit = unit,
+    displayUnits = displayUnits, pdfPrefs = pdfPrefs, resolvedComponents = resolvedComponents,
+    lineThicknessScale = lineThicknessScale, runoutReadings = runoutReadings,
+    runoutStationPlacements = runoutStationPlacements, wearRecord = wearRecord,
+    blankValues = blankValues, consolidated = consolidated,
+    includeBubbles = includeBubbles, includeWearInfo = includeWearInfo,
+    textGroup = textGroup,
+)
+
+/**
+ * The Final tab's before/after sheet: the ORIGINAL shaft on the top half of one landscape page,
+ * the FINAL shaft on the bottom half, under ONE footer (on-device request: seeing both drawings
+ * on one sheet is what shows the change the wear and undercut work made).
+ *
+ * Each half is a whole schematic — OAL rail, component rails, Ø callouts, names, S-breaks — drawn
+ * through the ONE schematic composer ([composeShaftPdfOnCanvas]) inside a [SheetBand], so neither
+ * drawing can drift from the schematic's own drawing code or from the other. A band is half a page,
+ * so its shaft draws at the scale the band's rails leave room for ([schematicBandLayout]), and
+ * both bands share ONE diameter scale: a diameter the work changed reads as a changed height. The bands carry the [BEFORE_AFTER_ORIGINAL_BADGE] /
+ * [BEFORE_AFTER_FINAL_BADGE] labels, so the two can never be read for each other.
+ *
+ * The footer is the FINAL's: it describes the shaft being made, and every caller already marks
+ * [project] with the "Final" drawing label, so the job block prints `Drawing: Final` and the FINAL
+ * badge exactly as the single final sheet does. Both bands take the same options, prefs, height,
+ * liner compression, display units and line weight — the two drawings are tuned alike.
+ */
+fun composeBeforeAfterPdf(
+    page: PdfDocument.Page,
+    originalSpec: ShaftSpec,
+    finalSpec: ShaftSpec,
+    unit: UnitSystem,
+    project: ProjectInfo,
+    appVersion: String,
+    filename: String,
+    pdfPrefs: PdfPrefs = PdfPrefs(),
+    options: PdfExportOptions = PdfExportOptions(),
+    originalResolved: List<ResolvedComponent>? = null,
+    finalResolved: List<ResolvedComponent>? = null,
+    lineThicknessScale: Float = 1f,
+    heightScale: Float = 1f,
+    linerMinFracOfTrue: Float = 0f,
+    displayUnits: DisplayUnits = DisplayUnits.single(unit),
+) = composeBeforeAfterPdfOnCanvas(
+    c = page.canvas,
+    pageW = page.info.pageWidth.toFloat(),
+    pageH = page.info.pageHeight.toFloat(),
+    originalSpec = originalSpec, finalSpec = finalSpec,
+    unit = unit, project = project, appVersion = appVersion, filename = filename,
+    pdfPrefs = pdfPrefs, options = options,
+    originalResolved = originalResolved, finalResolved = finalResolved,
+    lineThicknessScale = lineThicknessScale, heightScale = heightScale,
+    linerMinFracOfTrue = linerMinFracOfTrue, displayUnits = displayUnits,
+)
+
+/**
+ * The FINAL drawing's Full length sheet on [page]: the whole shaft at true length, unbroken, with
+ * its fiberglass sections coloured and labelled, above the final schematic — drawn by
+ * [composeFullLengthPdfOnCanvas] onto the page's canvas at the page's size.
+ */
+fun composeFullLengthPdf(
+    page: PdfDocument.Page,
+    spec: ShaftSpec,
+    unit: UnitSystem,
+    project: ProjectInfo,
+    appVersion: String,
+    filename: String,
+    pdfPrefs: PdfPrefs = PdfPrefs(),
+    options: PdfExportOptions = PdfExportOptions(),
+    resolvedComponents: List<ResolvedComponent>? = null,
+    lineThicknessScale: Float = 1f,
+    heightScale: Float = 1f,
+    linerMinFracOfTrue: Float = 0f,
+    displayUnits: DisplayUnits = DisplayUnits.single(unit),
+) = composeFullLengthPdfOnCanvas(
+    c = page.canvas,
+    pageW = page.info.pageWidth.toFloat(),
+    pageH = page.info.pageHeight.toFloat(),
+    spec = spec, unit = unit, project = project, appVersion = appVersion, filename = filename,
+    pdfPrefs = pdfPrefs, options = options, resolvedComponents = resolvedComponents,
+    lineThicknessScale = lineThicknessScale, heightScale = heightScale,
+    linerMinFracOfTrue = linerMinFracOfTrue, displayUnits = displayUnits,
+)
+
+/**
+ * The wear / inspection record sheet on [page] (US Letter landscape, already started) — drawn by
+ * [composeWearPdfOnCanvas] onto the page's canvas at the page's size.
+ */
+fun composeWearPdf(
+    page: PdfDocument.Page,
+    spec: ShaftSpec,
+    project: ProjectInfo,
+    unit: UnitSystem,
+    displayUnits: DisplayUnits = DisplayUnits.single(unit),
+    pdfPrefs: PdfPrefs = PdfPrefs(),
+    resolvedComponents: List<ResolvedComponent>? = null,
+    wearRecord: WearRecord = WearRecord(),
+    lineThicknessScale: Float = 1.0f,
+    blankValues: Boolean = false,
+    traceDepthFrac: Float = WEAR_TRACE_MAX_DEPTH_FRAC,
+    heightScale: Float = 1f,
+) = composeWearPdfOnCanvas(
+    c = page.canvas,
+    pageW = page.info.pageWidth.toFloat(),
+    pageH = page.info.pageHeight.toFloat(),
+    spec = spec, project = project, unit = unit, displayUnits = displayUnits, pdfPrefs = pdfPrefs,
+    resolvedComponents = resolvedComponents, wearRecord = wearRecord,
+    lineThicknessScale = lineThicknessScale, blankValues = blankValues,
+    traceDepthFrac = traceDepthFrac, heightScale = heightScale,
+)
+
+/**
+ * The undercut record sheet on [page] (US Letter, already started; portrait when its height
+ * exceeds its width) — drawn by [composeUndercutPdfOnCanvas] onto the page's canvas at the
+ * page's size.
+ */
+fun composeUndercutPdf(
+    page: PdfDocument.Page,
+    spec: ShaftSpec,
+    project: ProjectInfo,
+    unit: UnitSystem,
+    displayUnits: DisplayUnits = DisplayUnits.single(unit),
+    pdfPrefs: PdfPrefs = PdfPrefs(),
+    resolvedComponents: List<ResolvedComponent>? = null,
+    undercutRecord: UndercutRecord = UndercutRecord(),
+    lineThicknessScale: Float = 1.0f,
+    blankValues: Boolean = false,
+) = composeUndercutPdfOnCanvas(
+    canvas = page.canvas,
+    pageW = page.info.pageWidth,
+    pageH = page.info.pageHeight,
+    spec = spec, project = project, unit = unit, displayUnits = displayUnits, pdfPrefs = pdfPrefs,
+    resolvedComponents = resolvedComponents, undercutRecord = undercutRecord,
+    lineThicknessScale = lineThicknessScale, blankValues = blankValues,
+)

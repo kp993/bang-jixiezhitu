@@ -1,1 +1,32 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsCgovKioKICogUmVsYXRpdmVEYXRlIOKAlCAiaG93IGxvbmcgYWdvIiBmb3IgYSBzdG9yZWQgZmlsZSdzIGxhc3QtbW9kaWZpZWQgc3RhbXAuCiAqCiAqIFRoZSBPcGVuIHNjcmVlbiBhbmQgdGhlIFRlbXBsYXRlcyBicm93c2VyIGJvdGggbGlzdCBmaWxlcyB0aGUgdXNlciBzYXZlZCwgYW5kIGEgcm93IHRoYXQgcmVhZHMKICogIlRvZGF5IiBiZXNpZGUgb25lIHRoYXQgcmVhZHMgIjMgZGF5cyBhZ28iIGlzIHRoZSB3aG9sZSBvcmRlcmluZyBjdWUgdGhlIGxpc3QgZ2l2ZXMuIE9uZQogKiBpbXBsZW1lbnRhdGlvbiwgc28gdGhlIHR3byBzY3JlZW5zIGNhbiBuZXZlciBkcmlmdCBpbnRvIHR3byB2b2NhYnVsYXJpZXMgZm9yIHRoZSBzYW1lIGFnZS4KICoKICogUHVyZSBLb3RsaW4g4oCUIFtub3dNc10gaXMgYSBwYXJhbWV0ZXIgcmF0aGVyIHRoYW4gYSBjYWxsIHRvIHRoZSBjbG9jayBzbyB0aGUgYnVja2V0cyBhcmUgdGVzdGFibGUuCiAqLwoKLyoqCiAqIGBUb2RheWAgLyBgWWVzdGVyZGF5YCAvIGAzIGRheXMgYWdvYCAvIGAydyBhZ29gIC8gYDVtbyBhZ29gIGZvciBhIGZpbGUgbGFzdCB0b3VjaGVkIGF0CiAqIFtsYXN0TW9kaWZpZWRNc10uCiAqCiAqIFdob2xlIGVsYXBzZWQgZGF5cywgbm90IGNhbGVuZGFyIGRheXM6IGEgc3RhbXAgZnJvbSAyMzowMCByZWFkIGF0IDAwOjMwIHN0aWxsIHNheXMgIlRvZGF5Ii4gVGhlCiAqIGFwcHJveGltYXRpb24gaXMgZGVsaWJlcmF0ZSDigJQgdGhlIHJvdyBpcyBhIHJlY2VuY3kgY3VlLCBub3QgYSB0aW1lc3RhbXAsIGFuZCBhbiBleGFjdCBkYXRlIGlzIG9uZQogKiB0YXAgYXdheSBpbiB0aGUgZmlsZSBpdHNlbGYuCiAqLwpmdW4gcmVsYXRpdmVPcGVuRGF0ZShsYXN0TW9kaWZpZWRNczogTG9uZywgbm93TXM6IExvbmcgPSBjdXJyZW50VGltZU1pbGxpcygpKTogU3RyaW5nIHsKICAgIHZhbCBkYXlzID0gKChub3dNcyAtIGxhc3RNb2RpZmllZE1zKSAvIE1TX1BFUl9EQVkpLnRvSW50KCkKICAgIHJldHVybiB3aGVuIHsKICAgICAgICBkYXlzIDw9IDAgLT4gIlRvZGF5IgogICAgICAgIGRheXMgPT0gMSAtPiAiWWVzdGVyZGF5IgogICAgICAgIGRheXMgPCA3IC0+ICIkZGF5cyBkYXlzIGFnbyIKICAgICAgICBkYXlzIDwgMzAgLT4gIiR7ZGF5cyAvIDd9dyBhZ28iCiAgICAgICAgZWxzZSAtPiAiJHtkYXlzIC8gMzB9bW8gYWdvIgogICAgfQp9Cgpwcml2YXRlIGNvbnN0IHZhbCBNU19QRVJfREFZID0gMTAwMEwgKiA2MCAqIDYwICogMjQK
+package com.android.shaftschematic.util
+
+/**
+ * RelativeDate — "how long ago" for a stored file's last-modified stamp.
+ *
+ * The Open screen and the Templates browser both list files the user saved, and a row that reads
+ * "Today" beside one that reads "3 days ago" is the whole ordering cue the list gives. One
+ * implementation, so the two screens can never drift into two vocabularies for the same age.
+ *
+ * Pure Kotlin — [nowMs] is a parameter rather than a call to the clock so the buckets are testable.
+ */
+
+/**
+ * `Today` / `Yesterday` / `3 days ago` / `2w ago` / `5mo ago` for a file last touched at
+ * [lastModifiedMs].
+ *
+ * Whole elapsed days, not calendar days: a stamp from 23:00 read at 00:30 still says "Today". The
+ * approximation is deliberate — the row is a recency cue, not a timestamp, and an exact date is one
+ * tap away in the file itself.
+ */
+fun relativeOpenDate(lastModifiedMs: Long, nowMs: Long = currentTimeMillis()): String {
+    val days = ((nowMs - lastModifiedMs) / MS_PER_DAY).toInt()
+    return when {
+        days <= 0 -> "Today"
+        days == 1 -> "Yesterday"
+        days < 7 -> "$days days ago"
+        days < 30 -> "${days / 7}w ago"
+        else -> "${days / 30}mo ago"
+    }
+}
+
+private const val MS_PER_DAY = 1000L * 60 * 60 * 24

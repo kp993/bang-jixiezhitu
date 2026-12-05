@@ -1,1 +1,148 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsCgppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2Z4LlR5cGVmYWNlCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZnguZmFsbGJhY2tTYW5zTWVkaXVtVHlwZWZhY2UKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLmdmeC5mYWxsYmFja1NhbnNUeXBlZmFjZQppbXBvcnQga290bGluLmNvbmN1cnJlbnQuVm9sYXRpbGUKCi8qKgogKiBUaGUgdHlwZWZhY2UgZXZlcnkgcHJpbnRlZCBzaGVldCBpcyBzZXQgaW4g4oCUIFNldHRpbmdzIOKGkiBEcmF3aW5nIOKGkiAiT3V0cHV0IGZvbnQiLCBhbmQgdGhlICJMaW5lcyAmCiAqIHRleHQiIHNlY3Rpb24gb2YgYm90aCBQREYgb3B0aW9ucyBzaGVldHMuCiAqCiAqIEEgZGV2aWNlLXdpZGUgZHJhd2luZyBwcmVmZXJlbmNlIGluIGV4YWN0bHkgdGhlIHBvc3R1cmUgb2YgYFBkZlByZWZzLmZyYWN0aW9uU3R5bGVgOiBjYXB0dXJlZCBieSBhCiAqIERyYXdpbmcgcHJvZmlsZSwgcmVzZXQgYnkgIlJlc3RvcmUgRHJhd2luZyBkZWZhdWx0cyIsIG5ldmVyIGEgcGVyLWRvY3VtZW50IGZpZWxkLgogKgogKiAqKkV2ZXJ5IGZhY2UgaXMgQlVORExFRCoqIChgcmVzL2ZvbnRgLCBsb2FkZWQgb25jZSBhdCBwcm9jZXNzIHN0YXJ0IGJ5IGBCdW5kbGVkRm9udHNgKSwgbmV2ZXIgYQogKiBzeXN0ZW0gZmFtaWx5OiBhIHBob25lIGZyZWUgdG8gc3Vic3RpdHV0ZSBpdHMgb3duIGZvbnQgZm9yIHRoZSBwbGF0Zm9ybSBmYW1pbGllcyBwcmludGVkCiAqIFN0YW5kYXJkLCBDb25kZW5zZWQsIFNlcmlmIGFuZCBNb25vc3BhY2UgaWRlbnRpY2FsbHkgKG9uLWRldmljZSByZXBvcnQsIFNhbXN1bmcpLCB3aGlsZSB0aGUgYnVuZGxlZAogKiBIeXBlcmxlZ2libGUgY2FtZSB0aHJvdWdoLiBBIGJ1bmRsZWQgZmFjZSBwcmludHMgdGhlIHNhbWUgb24gZXZlcnkgcGhvbmUgYW5kIHRhYmxldCBpbiB0aGUgc2hvcC4KICogTGljZW5jZXMgc2hpcCBpbiBgYXNzZXRzL2xpY2Vuc2VzYCAoU0lMIE9GTCAxLjE7IFJvYm90byBBcGFjaGUgMi4wKS4gQSBmYWNlIHdob3NlIGZpbGUgZmFpbGVkIHRvCiAqIGxvYWQgZmFsbHMgYmFjayB0byB0aGUgcGxhdGZvcm0gc2FucyDigJQgYSBsZWdpYmxlIHNoZWV0IGluIHRoZSB3cm9uZyBmYWNlIHJhdGhlciB0aGFuIG5vIHNoZWV0LgogKiBBIGNoYXJhY3RlciBhIGZhY2UgbGFja3MgKHRoZSBBdGtpbnNvbiBmYWNlcyBoYXZlIG5vIOKGkCDihpIg4oCzIOKckykgaXMgZHJhd24gZnJvbSB0aGUgc3lzdGVtIGZvbnRzIGJ5IHRoZQogKiBwbGF0Zm9ybSdzIG93biBmYWxsYmFjay4KICoKICogTm90aGluZyBhYm91dCB0aGUgY2hvaWNlIGVudGVycyBhIGxheW91dCBidWRnZXQ6IGV2ZXJ5IG1lYXN1cmVtZW50IHRoZSBjb21wb3NlcnMgdGFrZQogKiAoYG1lYXN1cmVSaWNoVGV4dGAsIGBtZWFzdXJlRHVhbExhYmVsYCwgdGhlIHJhaWwgcGxhbm5lcidzIHRleHQgbWV0cmljcykgaXMgdGFrZW4gZnJvbSB0aGUKICogbGl2ZSBbUGFpbnRdLCBzbyBhIHdpZGVyIG9yIG5hcnJvd2VyIGZhY2UgaXMgbWVhc3VyZWQgYXMgZHJhd24uCiAqLwplbnVtIGNsYXNzIE91dHB1dEZvbnQgewogICAgLyoqIFJvYm90byBSZWd1bGFyIOKAlCB0aGUgaGlzdG9yaWNhbCBsb29rIChzdG9jayBBbmRyb2lkJ3Mgc2FucyksIGFuZCB0aGUgZG9jdW1lbnRlZCBmYWxsYmFjay4gKi8KICAgIFNUQU5EQVJELAoKICAgIC8qKiBSb2JvdG8gTWVkaXVtOiBoZWF2aWVyIHN0cm9rZXMgdGhhdCBob2xkIHVwIG9uIGEgcGhvdG9jb3B5IGFuZCBmb3IgcmVhZGVycyB3aXRoIHdlYWsgZXllcy4gKi8KICAgIE1FRElVTSwKCiAgICAvKioKICAgICAqIEF0a2luc29uIEh5cGVybGVnaWJsZSDigJQgdGhlIEJyYWlsbGUgSW5zdGl0dXRlJ3MgZmFjZSBmb3IgbG93LXZpc2lvbiByZWFkZXJzLCB3aGljaCBrZWVwcwogICAgICogZWFzaWx5IGNvbmZ1c2VkIGNoYXJhY3RlcnMgKDEgLyBsIC8gSSwgMCAvIE8sIDUgLyBTKSBkaXN0aW5jdCAob24tZGV2aWNlIHJlcXVlc3QpLgogICAgICovCiAgICBIWVBFUkxFR0lCTEUsCgogICAgLyoqIEF0a2luc29uIEh5cGVybGVnaWJsZSBCb2xkIOKAlCB0aGUgc2FtZSBsZXR0ZXJmb3JtcyBhdCBhIGhlYXZpZXIgd2VpZ2h0IChvbi1kZXZpY2UgcmVxdWVzdCkuICovCiAgICBIWVBFUkxFR0lCTEVfQk9MRCwKCiAgICAvKioKICAgICAqIEF0a2luc29uIEh5cGVybGVnaWJsZSBNb25vIOKAlCB0aGUgSHlwZXJsZWdpYmxlIGxldHRlcmZvcm1zIGF0IGZpeGVkIHBpdGNoLCBzbyBkaWdpdHMgY29sdW1uIHVwCiAgICAgKiAob24tZGV2aWNlIHJlcXVlc3QpLgogICAgICovCiAgICBIWVBFUkxFR0lCTEVfTU9OTywKCiAgICAvKioKICAgICAqIEI2MTIg4oCUIGRlc2lnbmVkIGZvciBBaXJidXMgY29ja3BpdCBkaXNwbGF5cywgdG8gcmVhZCBmaWd1cmVzIGF0IGEgZ2xhbmNlIGluIHBvb3IgbGlnaHQKICAgICAqIChvbi1kZXZpY2UgcmVxdWVzdCkuCiAgICAgKi8KICAgIEI2MTI7CgogICAgZnVuIHVpTGFiZWwoKTogU3RyaW5nID0gd2hlbiAodGhpcykgewogICAgICAgIFNUQU5EQVJEIC0+ICJTdGFuZGFyZCIKICAgICAgICBNRURJVU0gLT4gIk1lZGl1bSIKICAgICAgICBIWVBFUkxFR0lCTEUgLT4gIkh5cGVybGVnaWJsZSIKICAgICAgICBIWVBFUkxFR0lCTEVfQk9MRCAtPiAiSHlwZXJsZWdpYmxlIEJvbGQiCiAgICAgICAgSFlQRVJMRUdJQkxFX01PTk8gLT4gIkh5cGVybGVnaWJsZSBNb25vIgogICAgICAgIEI2MTIgLT4gIkI2MTIiCiAgICB9CgogICAgLyoqCiAgICAgKiBUaGUgZmFjZSB0aGlzIGNob2ljZSBkcmF3cyBpbjogaXRzIGJ1bmRsZWQgZm9udCwgb3Ig4oCUIG9ubHkgd2hlbiB0aGF0IGZpbGUgZGlkIG5vdCBsb2FkIOKAlAogICAgICogdGhlIHBsYXRmb3JtIHNhbnMgYXQgdGhlIG1hdGNoaW5nIHdlaWdodC4KICAgICAqLwogICAgZnVuIHR5cGVmYWNlKCk6IFR5cGVmYWNlID0gT3V0cHV0Rm9udEZhY2VzLmdldCh0aGlzKSA/OiB3aGVuICh0aGlzKSB7CiAgICAgICAgTUVESVVNLCBIWVBFUkxFR0lCTEVfQk9MRCAtPiBmYWxsYmFja1NhbnNNZWRpdW1UeXBlZmFjZSgpCiAgICAgICAgZWxzZSAtPiBmYWxsYmFja1NhbnNUeXBlZmFjZSgpCiAgICB9CgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgLyoqCiAgICAgICAgICogVGhlIHNoaXBwZWQgZmFjZSDigJQgdGhlIHNpbmdsZSBzb3VyY2UgZm9yIGBQZGZQcmVmcy5vdXRwdXRGb250YCdzIGRlZmF1bHQgYW5kCiAgICAgICAgICogW2Zyb21OYW1lXSdzIGZhbGxiYWNrLCBzbyBhIGZyZXNoIGluc3RhbGwgYW5kIGFuIHVucmVhZGFibGUgc3RvcmVkIHZhbHVlIGNhbiBuZXZlcgogICAgICAgICAqIGRpc2FncmVlIGFib3V0IHdoYXQgYSBzaGVldCBpcyBzZXQgaW4uCiAgICAgICAgICovCiAgICAgICAgdmFsIERlZmF1bHQ6IE91dHB1dEZvbnQgPSBTVEFOREFSRAoKICAgICAgICAvKioKICAgICAgICAgKiBUb2xlcmFudCBkZWNvZGUgZm9yIGEgcGVyc2lzdGVkIG5hbWUgKHByZWZzIGFuZCBEcmF3aW5nIHByb2ZpbGVzKS4gQW4gdW5rbm93biB2YWx1ZSBmYWxscwogICAgICAgICAqIGJhY2sgdG8gdGhlIHNoaXBwZWQgZmFjZS4gVGhlIHJldGlyZWQgc3lzdGVtLWZhbWlseSBmYWNlcyBtYXAgdG8gdGhlaXIgbmVhcmVzdCBidW5kbGVkCiAgICAgICAgICogc3VjY2Vzc29yIOKAlCBNb25vc3BhY2UgdG8gSHlwZXJsZWdpYmxlIE1vbm8sIENvbmRlbnNlZCBhbmQgU2VyaWYgdG8gU3RhbmRhcmQg4oCUIHNvIGEgc3RvcmVkCiAgICAgICAgICogY2hvaWNlIHN0aWxsIHByaW50cywgYW5kIE1vbm9zcGFjZSBrZWVwcyBpdHMgZml4ZWQgcGl0Y2guCiAgICAgICAgICovCiAgICAgICAgZnVuIGZyb21OYW1lKHJhdzogU3RyaW5nPyk6IE91dHB1dEZvbnQgPSB3aGVuIChyYXcpIHsKICAgICAgICAgICAgbnVsbCwgIiIgLT4gRGVmYXVsdAogICAgICAgICAgICAiTU9OT1NQQUNFIiAtPiBIWVBFUkxFR0lCTEVfTU9OTwogICAgICAgICAgICAiQ09OREVOU0VEIiwgIlNFUklGIiAtPiBTVEFOREFSRAogICAgICAgICAgICBlbHNlIC0+IHJ1bkNhdGNoaW5nIHsgdmFsdWVPZihyYXcpIH0uZ2V0T3JEZWZhdWx0KERlZmF1bHQpCiAgICAgICAgfQogICAgfQp9CgovKioKICogVGhlIGxvYWRlZCBmYWNlIGZvciBlYWNoIFtPdXRwdXRGb250XSwgZmlsbGVkIE9OQ0UgYXQgcHJvY2VzcyBzdGFydCBieSB0aGUgaG9zdCAob24gQW5kcm9pZCwKICogYEJ1bmRsZWRGb250cy5pbml0YCBmcm9tIGBTaGFmdFNjaGVtYXRpY0FwcC5vbkNyZWF0ZWAsIGJlZm9yZSBhbnkgVmlld01vZGVsIGFwcGxpZXMgdGhlIHBlcnNpc3RlZAogKiBbT3V0cHV0Rm9udF0pIGFuZCByZWFkIGJ5IFtPdXRwdXRGb250LnR5cGVmYWNlXSwgd2hpY2ggaGFzIG5vIHBsYXRmb3JtIGNvbnRleHQgYW5kIHJ1bnMgb24KICogd2hhdGV2ZXIgdGhyZWFkIGEgY29tcG9zZXIgZHJhd3Mgb24uIEEgZmFjZSB0aGF0IGRpZCBub3QgbG9hZCBpcyBhYnNlbnQgYW5kIGRyYXdzIGluIHRoZQogKiBwbGF0Zm9ybSBzYW5zLgogKi8Kb2JqZWN0IE91dHB1dEZvbnRGYWNlcyB7CiAgICBAVm9sYXRpbGUKICAgIHByaXZhdGUgdmFyIGZhY2VzOiBNYXA8T3V0cHV0Rm9udCwgVHlwZWZhY2U+ID0gZW1wdHlNYXAoKQoKICAgIC8qKiBUaGUgbG9hZGVkIGZhY2UgZm9yIFtmb250XSwgb3IgbnVsbCB3aGVuIGl0IGRpZCBub3QgbG9hZCAob3Igbm90aGluZyBoYXMgYmVlbiBsb2FkZWQgeWV0KS4gKi8KICAgIGZ1biBnZXQoZm9udDogT3V0cHV0Rm9udCk6IFR5cGVmYWNlPyA9IGZhY2VzW2ZvbnRdCgogICAgLyoqIEhvdyBtYW55IGZhY2VzIGFyZSBsb2FkZWQuICovCiAgICB2YWwgc2l6ZTogSW50IGdldCgpID0gZmFjZXMuc2l6ZQoKICAgIC8qKiBSZXBsYWNlcyB0aGUgbG9hZGVkIGZhY2VzIHdpdGggW2xvYWRlZF0uICovCiAgICBmdW4gc2V0KGxvYWRlZDogTWFwPE91dHB1dEZvbnQsIFR5cGVmYWNlPikgewogICAgICAgIGZhY2VzID0gbG9hZGVkCiAgICB9Cn0KCi8qKgogKiBUaGUgdHlwZWZhY2UgZXZlcnkgY29tcG9zZXIncyByb290IHRleHQgW1BhaW50XSBpcyBidWlsdCB3aXRoIHdoZW4gdGhlIGNhbGxlciBuYW1lcyBub25lIOKAlAogKiB3aGljaCBpcyBhbGwgb2YgdGhlbS4KICoKICogQSBwcm9jZXNzLXdpZGUgYEBWb2xhdGlsZWAgbWlycm9yIG9mIHRoZSBwZXJzaXN0ZWQgYFBkZlByZWZzLm91dHB1dEZvbnRgLCB0aGUgc2libGluZyBvZgogKiBbRnJhY3Rpb25UeXBvZ3JhcGh5XSBhbmQgaGVsZCBmb3IgdGhlIHNhbWUgcmVhc29uOiB0aGlzIGlzIGEgdW5pZm9ybSwgYXBwLXdpZGUgZHJhd2luZwogKiBkZWNpc2lvbiB3aXRoIG5vIHBlci1jYWxsIHZhcmlhdGlvbiwgYW5kIHRocmVhZGluZyBpdCBieSBoYW5kIHRocm91Z2ggZXZlcnkgY29tcG9zZXIncyBwcml2YXRlCiAqIGRyYXcgZnVuY3Rpb25zIHdvdWxkIGNvc3QgZmFyIG1vcmUgdGhhbiBpdCBidXlzLgogKgogKiAqKmBTZXR0aW5nc1N0b3JlLnVwZGF0ZVBkZlByZWZzYCBpcyB0aGUgb25seSB3cml0ZXIuKiogU2V0IGl0IGFueXdoZXJlIGVsc2UgYW5kIHRoZSBTZXR0aW5ncwogKiBjaGlwcyBhbmQgdGhlIGluayBkaXNhZ3JlZS4gQW5kIGJlY2F1c2UgYSBtaXJyb3IgaXMgbm90IHNuYXBzaG90IHN0YXRlLCBldmVyeSBwcmV2aWV3J3MKICogcmVuZGVyLWlucHV0cyByZWNvcmQgbXVzdCBjYXJyeSB0aGUgZm9udCBhcyBhIHJlLXJlbmRlciBLRVkgb3IgdGhhdCB0YWIga2VlcHMgcmFzdGVyaXppbmcgaW4KICogdGhlIGZhY2UgaXQgbGFzdCBkcmV3LgogKgogKiBJdCBob2xkcyB0aGUgQ0hPSUNFIGFuZCByZXNvbHZlcyB0aGUgZmFjZSBvbiByZWFkLCBzbyBhIHJlYWQgdGhhdCBsYW5kcyBiZWZvcmUgYEJ1bmRsZWRGb250c2AKICogaGFzIGxvYWRlZCBjYW4gbmV2ZXIgcGluIHRoZSBmYWxsYmFjayBmYWNlIGZvciB0aGUgcmVzdCBvZiB0aGUgcHJvY2Vzcy4KICovCm9iamVjdCBPdXRwdXRUeXBvZ3JhcGh5IHsKICAgIEBWb2xhdGlsZQogICAgcHJpdmF0ZSB2YXIgZm9udDogT3V0cHV0Rm9udCA9IE91dHB1dEZvbnQuRGVmYXVsdAoKICAgIC8qKiBUaGUgZmFjZSBzaGVldHMgYXJlIHNldCBpbiBub3cuICovCiAgICB2YWwgYWN0aXZlOiBUeXBlZmFjZSBnZXQoKSA9IGZvbnQudHlwZWZhY2UoKQoKICAgIC8qKiBBcHBsaWVzIGEgcGVyc2lzdGVkIGZvbnQgY2hvaWNlIHRvIGV2ZXJ5IHNoZWV0IGRyYXduIGZyb20gaGVyZSBvbi4gKi8KICAgIGZ1biBzZXRGb250KGZvbnQ6IE91dHB1dEZvbnQpIHsKICAgICAgICB0aGlzLmZvbnQgPSBmb250CiAgICB9Cn0K
+package com.android.shaftschematic.util
+
+import com.android.shaftschematic.gfx.Typeface
+import com.android.shaftschematic.gfx.fallbackSansMediumTypeface
+import com.android.shaftschematic.gfx.fallbackSansTypeface
+import kotlin.concurrent.Volatile
+
+/**
+ * The typeface every printed sheet is set in — Settings → Drawing → "Output font", and the "Lines &
+ * text" section of both PDF options sheets.
+ *
+ * A device-wide drawing preference in exactly the posture of `PdfPrefs.fractionStyle`: captured by a
+ * Drawing profile, reset by "Restore Drawing defaults", never a per-document field.
+ *
+ * **Every face is BUNDLED** (`res/font`, loaded once at process start by `BundledFonts`), never a
+ * system family: a phone free to substitute its own font for the platform families printed
+ * Standard, Condensed, Serif and Monospace identically (on-device report, Samsung), while the bundled
+ * Hyperlegible came through. A bundled face prints the same on every phone and tablet in the shop.
+ * Licences ship in `assets/licenses` (SIL OFL 1.1; Roboto Apache 2.0). A face whose file failed to
+ * load falls back to the platform sans — a legible sheet in the wrong face rather than no sheet.
+ * A character a face lacks (the Atkinson faces have no ← → ″ ✓) is drawn from the system fonts by the
+ * platform's own fallback.
+ *
+ * Nothing about the choice enters a layout budget: every measurement the composers take
+ * (`measureRichText`, `measureDualLabel`, the rail planner's text metrics) is taken from the
+ * live [Paint], so a wider or narrower face is measured as drawn.
+ */
+enum class OutputFont {
+    /** Roboto Regular — the historical look (stock Android's sans), and the documented fallback. */
+    STANDARD,
+
+    /** Roboto Medium: heavier strokes that hold up on a photocopy and for readers with weak eyes. */
+    MEDIUM,
+
+    /**
+     * Atkinson Hyperlegible — the Braille Institute's face for low-vision readers, which keeps
+     * easily confused characters (1 / l / I, 0 / O, 5 / S) distinct (on-device request).
+     */
+    HYPERLEGIBLE,
+
+    /** Atkinson Hyperlegible Bold — the same letterforms at a heavier weight (on-device request). */
+    HYPERLEGIBLE_BOLD,
+
+    /**
+     * Atkinson Hyperlegible Mono — the Hyperlegible letterforms at fixed pitch, so digits column up
+     * (on-device request).
+     */
+    HYPERLEGIBLE_MONO,
+
+    /**
+     * B612 — designed for Airbus cockpit displays, to read figures at a glance in poor light
+     * (on-device request).
+     */
+    B612;
+
+    fun uiLabel(): String = when (this) {
+        STANDARD -> "Standard"
+        MEDIUM -> "Medium"
+        HYPERLEGIBLE -> "Hyperlegible"
+        HYPERLEGIBLE_BOLD -> "Hyperlegible Bold"
+        HYPERLEGIBLE_MONO -> "Hyperlegible Mono"
+        B612 -> "B612"
+    }
+
+    /**
+     * The face this choice draws in: its bundled font, or — only when that file did not load —
+     * the platform sans at the matching weight.
+     */
+    fun typeface(): Typeface = OutputFontFaces.get(this) ?: when (this) {
+        MEDIUM, HYPERLEGIBLE_BOLD -> fallbackSansMediumTypeface()
+        else -> fallbackSansTypeface()
+    }
+
+    companion object {
+        /**
+         * The shipped face — the single source for `PdfPrefs.outputFont`'s default and
+         * [fromName]'s fallback, so a fresh install and an unreadable stored value can never
+         * disagree about what a sheet is set in.
+         */
+        val Default: OutputFont = STANDARD
+
+        /**
+         * Tolerant decode for a persisted name (prefs and Drawing profiles). An unknown value falls
+         * back to the shipped face. The retired system-family faces map to their nearest bundled
+         * successor — Monospace to Hyperlegible Mono, Condensed and Serif to Standard — so a stored
+         * choice still prints, and Monospace keeps its fixed pitch.
+         */
+        fun fromName(raw: String?): OutputFont = when (raw) {
+            null, "" -> Default
+            "MONOSPACE" -> HYPERLEGIBLE_MONO
+            "CONDENSED", "SERIF" -> STANDARD
+            else -> runCatching { valueOf(raw) }.getOrDefault(Default)
+        }
+    }
+}
+
+/**
+ * The loaded face for each [OutputFont], filled ONCE at process start by the host (on Android,
+ * `BundledFonts.init` from `ShaftSchematicApp.onCreate`, before any ViewModel applies the persisted
+ * [OutputFont]) and read by [OutputFont.typeface], which has no platform context and runs on
+ * whatever thread a composer draws on. A face that did not load is absent and draws in the
+ * platform sans.
+ */
+object OutputFontFaces {
+    @Volatile
+    private var faces: Map<OutputFont, Typeface> = emptyMap()
+
+    /** The loaded face for [font], or null when it did not load (or nothing has been loaded yet). */
+    fun get(font: OutputFont): Typeface? = faces[font]
+
+    /** How many faces are loaded. */
+    val size: Int get() = faces.size
+
+    /** Replaces the loaded faces with [loaded]. */
+    fun set(loaded: Map<OutputFont, Typeface>) {
+        faces = loaded
+    }
+}
+
+/**
+ * The typeface every composer's root text [Paint] is built with when the caller names none —
+ * which is all of them.
+ *
+ * A process-wide `@Volatile` mirror of the persisted `PdfPrefs.outputFont`, the sibling of
+ * [FractionTypography] and held for the same reason: this is a uniform, app-wide drawing
+ * decision with no per-call variation, and threading it by hand through every composer's private
+ * draw functions would cost far more than it buys.
+ *
+ * **`SettingsStore.updatePdfPrefs` is the only writer.** Set it anywhere else and the Settings
+ * chips and the ink disagree. And because a mirror is not snapshot state, every preview's
+ * render-inputs record must carry the font as a re-render KEY or that tab keeps rasterizing in
+ * the face it last drew.
+ *
+ * It holds the CHOICE and resolves the face on read, so a read that lands before `BundledFonts`
+ * has loaded can never pin the fallback face for the rest of the process.
+ */
+object OutputTypography {
+    @Volatile
+    private var font: OutputFont = OutputFont.Default
+
+    /** The face sheets are set in now. */
+    val active: Typeface get() = font.typeface()
+
+    /** Applies a persisted font choice to every sheet drawn from here on. */
+    fun setFont(font: OutputFont) {
+        this.font = font
+    }
+}

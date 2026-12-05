@@ -1,1 +1,106 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsCgovKioKICogQ2Fub25pY2FsIG51bWVyaWMgaW5wdXQgZmlsdGVyIOKAlCBwZXJtaXNzaXZlIHdoaWxlIHR5cGluZzsgd2hldGhlciB0aGUgdGV4dCBpcyBhIG51bWJlciBpcyB0aGUKICogcGFyc2VyJ3MgY2FsbCBhdCBjb21taXQgKGB1dGlsL1BhcnNpbmcua3RgKSwgc28gdGhpcyBuZXZlciBqdWRnZXMgdGhlIHNoYXBlLCBvbmx5IGRyb3BzCiAqIGNoYXJhY3RlcnMgbm8gc3BlbGxpbmcgdGhlIHBhcnNlciByZWFkcyBjb3VsZCB1c2UuCiAqCiAqIFJ1bGVzOgogKiAtIERpZ2l0cyAw4oCTOSBhbHdheXMgYWxsb3dlZC4KICogLSBPbmUgb3B0aW9uYWwgbGVhZGluZyAnLScgc2lnbiB3aGVuIFthbGxvd05lZ2F0aXZlXSBpcyB0cnVlLgogKiAtIE9uZSAnLicgZGVjaW1hbCBwb2ludDsgJywnIGFueXdoZXJlIGJlZm9yZSBpdCAoYSBkZWNpbWFsIGNvbW1hIGAxLDVgLCBvciB0aG91c2FuZHMgZ3JvdXBzCiAqICAgYDEsMjM0LjVgIOKAlCB0aGUgcGFyc2VyIGRlY2lkZXMgd2hpY2gsIGFuZCByZWZ1c2VzIHRoZSBhbWJpZ3VvdXMgYDEsNTAwYCkuCiAqIC0gV2hlbiBbYWxsb3dGcmFjdGlvbl0gaXMgdHJ1ZTogb25lICcvJyBmcmFjdGlvbiBzbGFzaCwgc3BhY2VzIChgMSAxLzJgKSwgYW5kIE9ORSBoeXBoZW4KICogICBzZXBhcmF0aW5nIGEgd2hvbGUgbnVtYmVyIGZyb20gaXRzIGZyYWN0aW9uIChgMTAtMS80YCkg4oCUIG9ubHkgcmlnaHQgYWZ0ZXIgYSBkaWdpdCBhbmQgb25seQogKiAgIGJlZm9yZSB0aGUgc2xhc2guIERyb3BwaW5nIHRoYXQgaHlwaGVuIHdvdWxkIGpvaW4gdGhlIHdob2xlIG51bWJlciBhbmQgdGhlIG51bWVyYXRvciBpbnRvIGEKICogICBkaWZmZXJlbnQsIHZhbGlkIG51bWJlciAoYDEwMS80YCkuCiAqIC0gT25lICc6JyBmb3IgcmF0aW8gZW50cnkgbGlrZSBgMToxMmAgd2hlbiBbYWxsb3dDb2xvbl0gaXMgdHJ1ZS4KICogLSBUaGUgdHJhaWxpbmcgcnVuIG9mIGxldHRlcnMgYW5kIGluY2ggbWFya3MgKGAiYCwgYOKAs2AsIGAnYCkgaXMga2VwdCBhdCB0aGUgRU5EIG9mIHRoZSB0ZXh0IGFzCiAqICAgdHlwZWQsIHNvIHRoZSBwYXJzZXIgcmVhZHMgaXQgb3IgcmVmdXNlcyBpdDogYDI2MG1tYCBpbiBhbiBpbmNoIGRyYXdpbmcgaXMgMjYwIG1tLCBhbmQgYDEyZnRgCiAqICAgb3IgYDEwIGluY2hlc2AgcmVhY2hlcyB0aGUgcGFyc2VyIHdob2xlIGFuZCBpcyByZWZ1c2VkIGFzIG5vdCBhIG51bWJlci4gQSBzdWZmaXggZWF0ZW4gaGVyZQogKiAgIHdvdWxkIGJlIHN0b3JlZCBpbiB0aGUgd3JvbmcgdW5pdCwgYW5kIGEgd29yZCBlYXRlbiBoZXJlIHdvdWxkIHR1cm4gYDEyZnRgIGludG8gYW4gYWNjZXB0ZWQKICogICAxMi4gQSBzdG9jayBudW1lcmljIGtleXBhZCBjYW5ub3QgdHlwZSBsZXR0ZXJzOyBwYXN0ZSBhbmQgaGFyZHdhcmUga2V5Ym9hcmRzIGNhbi4KICogLSBBbnl0aGluZyBlbHNlIChsZXR0ZXJzIGJlZm9yZSB0aGUgZW5kLCBzY2llbnRpZmljIG5vdGF0aW9uLCBleHRyYSBkb3RzIG9yIHNsYXNoZXMpIGlzIGRyb3BwZWQuCiAqLwpmdW4gZmlsdGVyTnVtZXJpY0lucHV0KAogICAgcmF3OiBTdHJpbmcsCiAgICBhbGxvd05lZ2F0aXZlOiBCb29sZWFuLAogICAgYWxsb3dGcmFjdGlvbjogQm9vbGVhbiwKICAgIGFsbG93Q29sb246IEJvb2xlYW4gPSBmYWxzZQopOiBTdHJpbmcgewogICAgLy8gVGhlIHRyYWlsaW5nIHJ1biBvZiBsZXR0ZXJzIGFuZCBpbmNoIG1hcmtzIHN1cnZpdmVzIGFzIHR5cGVkOyB0aGUgaGVhZCBpcyBmaWx0ZXJlZCBiZWxvdy4KICAgIHZhciB0YWlsU3RhcnQgPSByYXcubGVuZ3RoCiAgICB3aGlsZSAodGFpbFN0YXJ0ID4gMCAmJiByYXdbdGFpbFN0YXJ0IC0gMV0uaXNUcmFpbGluZ1dvcmRDaGFyKCkpIHRhaWxTdGFydC0tCiAgICB2YWwgaGVhZCA9IHJhdy5zdWJzdHJpbmcoMCwgdGFpbFN0YXJ0KQogICAgdmFsIHRhaWwgPSByYXcuc3Vic3RyaW5nKHRhaWxTdGFydCkKCiAgICB2YXIgZG90U2VlbiA9IGZhbHNlCiAgICB2YXIgc2xhc2hTZWVuID0gZmFsc2UKICAgIHZhciBjb2xvblNlZW4gPSBmYWxzZQogICAgdmFyIHNpZ25TZWVuID0gZmFsc2UKICAgIHZhciBoeXBoZW5TZWVuID0gZmFsc2UKICAgIHZhciBzYXdOb25TcGFjZSA9IGZhbHNlCiAgICB2YXIgbGFzdE5vblNwYWNlOiBDaGFyPyA9IG51bGwKICAgIHZhbCBzYiA9IFN0cmluZ0J1aWxkZXIocmF3Lmxlbmd0aCkKCiAgICBmdW4ga2VlcChjaDogQ2hhcikgewogICAgICAgIHNiLmFwcGVuZChjaCkKICAgICAgICBzYXdOb25TcGFjZSA9IHRydWUKICAgICAgICBsYXN0Tm9uU3BhY2UgPSBjaAogICAgfQoKICAgIGhlYWQuZm9yRWFjaCB7IGNoIC0+CiAgICAgICAgd2hlbiB7CiAgICAgICAgICAgIGNoLmlzRGlnaXQoKSAtPiBrZWVwKGNoKQogICAgICAgICAgICBjaCA9PSAnLScgJiYgYWxsb3dOZWdhdGl2ZSAmJiAhc2lnblNlZW4gJiYgIXNhd05vblNwYWNlIC0+IHsKICAgICAgICAgICAgICAgIGtlZXAoY2gpCiAgICAgICAgICAgICAgICBzaWduU2VlbiA9IHRydWUKICAgICAgICAgICAgfQogICAgICAgICAgICBjaCA9PSAnLScgJiYgYWxsb3dGcmFjdGlvbiAmJiAhaHlwaGVuU2VlbiAmJiAhc2xhc2hTZWVuICYmCiAgICAgICAgICAgICAgICBsYXN0Tm9uU3BhY2U/LmlzRGlnaXQoKSA9PSB0cnVlIC0+IHsKICAgICAgICAgICAgICAgIGtlZXAoY2gpCiAgICAgICAgICAgICAgICBoeXBoZW5TZWVuID0gdHJ1ZQogICAgICAgICAgICB9CiAgICAgICAgICAgIGNoID09ICcuJyAmJiAhZG90U2VlbiAtPiB7CiAgICAgICAgICAgICAgICBrZWVwKGNoKQogICAgICAgICAgICAgICAgZG90U2VlbiA9IHRydWUKICAgICAgICAgICAgfQogICAgICAgICAgICBjaCA9PSAnLCcgJiYgIWRvdFNlZW4gLT4ga2VlcChjaCkKICAgICAgICAgICAgY2ggPT0gJy8nICYmIGFsbG93RnJhY3Rpb24gJiYgIXNsYXNoU2VlbiAtPiB7CiAgICAgICAgICAgICAgICBrZWVwKGNoKQogICAgICAgICAgICAgICAgc2xhc2hTZWVuID0gdHJ1ZQogICAgICAgICAgICB9CiAgICAgICAgICAgIGNoID09ICc6JyAmJiBhbGxvd0NvbG9uICYmICFjb2xvblNlZW4gLT4gewogICAgICAgICAgICAgICAga2VlcChjaCkKICAgICAgICAgICAgICAgIGNvbG9uU2VlbiA9IHRydWUKICAgICAgICAgICAgfQogICAgICAgICAgICBjaCA9PSAnICcgJiYgYWxsb3dGcmFjdGlvbiAtPiB7CiAgICAgICAgICAgICAgICBzYi5hcHBlbmQoY2gpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgcmV0dXJuIHNiLmFwcGVuZCh0YWlsKS50b1N0cmluZygpCn0KCi8qKiBBIGNoYXJhY3RlciBvZiB0aGUgdHJhaWxpbmcgcnVuIGtlcHQgZm9yIHRoZSBwYXJzZXI6IGFueSBsZXR0ZXIsIG9yIGFuIGluY2ggbWFyay4gKi8KcHJpdmF0ZSBmdW4gQ2hhci5pc1RyYWlsaW5nV29yZENoYXIoKTogQm9vbGVhbiA9IGlzTGV0dGVyKCkgfHwgdGhpcyBpbiBJTkNIX01BUktfSU5QVVRfQ0hBUlMKCi8qKiBUaGUgaW5jaCBtYXJrcyB0aGUgcGFyc2VyIHJlYWRzIGFzIGEgc3VmZml4IChgImAsIGDigLNgLCBgJydgKS4gKi8KcHJpdmF0ZSBjb25zdCB2YWwgSU5DSF9NQVJLX0lOUFVUX0NIQVJTID0gIlwi4oCzJyIKCi8qKgogKiBJbnB1dCBmaWx0ZXIgZm9yIGEgdGFwZXItcmF0ZSBmaWVsZCDigJQgdGhlIE9ORSBhY2NlcHRhbmNlIHJ1bGUgc2hhcmVkIGJ5IHRoZSB0YXBlciBjYXJkIGFuZAogKiBgQWRkVGFwZXJEaWFsb2dgLCBzbyB0aGUgdHdvIHN1cmZhY2VzIGNhbiByZWNlaXZlIHRoZSBzYW1lIHNwZWxsaW5ncy4KICoKICogSXQga2VlcHMgZXZlcnkgY2hhcmFjdGVyIFtwYXJzZVRhcGVyUmF0ZVRleHRdIGNhbiByZWFkIOKAlCBkaWdpdHMsIGAuYCwgYC9gLCBgOmAsIHNwYWNlcywgdGhlCiAqIGluY2ggbWFya3MgYCJgLCBg4oCzYCwgYCdgLCBhbmQgdGhlIGxldHRlcnMgb2YgYGluYCBhbmQgYGZ0YCDigJQgYW5kIGRyb3BzIHRoZSByZXN0LiBJdCBuZXZlcgogKiBqdWRnZXMgdGhlIHNoYXBlOiB3aGV0aGVyIHRoZSB0ZXh0IGlzIGEgcmVhZGFibGUgcmF0ZSAoYDE6MTJgLCBgMy80Ii9mdGAsIGAzLzRpbi9mdGAsCiAqIGAuMDYyNWApIGlzIHRoZSBwYXJzZXIncyBjYWxsLCBhbmQgYSBiYXJlIGAzLzRgIHN0YXlzIHR5cGVhYmxlIHNvIHRoZSBmaWVsZCBjYW4gZXhwbGFpbiB3aHkKICogaXQgaXMgYW1iaWd1b3VzLiBbZmlsdGVyTnVtZXJpY0lucHV0XSBjYW5ub3Qgc2VydmUgaGVyZTogaXQgZHJvcHMgbGV0dGVycywgaW5jaCBtYXJrcyBhbmQKICogZXZlcnkgc2xhc2ggYWZ0ZXIgdGhlIGZpcnN0LCB3aGljaCBsZWF2ZXMgZXhhY3RseSB0aGUgYmFyZSBmcmFjdGlvbiB0aGUgcGFyc2VyIHJlZnVzZXMuCiAqLwpmdW4gZmlsdGVyVGFwZXJSYXRlSW5wdXQocmF3OiBTdHJpbmcpOiBTdHJpbmcgPQogICAgcmF3LmZpbHRlciB7IGNoIC0+IGNoLmlzRGlnaXQoKSB8fCBjaCBpbiBUQVBFUl9SQVRFX0lOUFVUX0NIQVJTIH0KCnByaXZhdGUgY29uc3QgdmFsIFRBUEVSX1JBVEVfSU5QVVRfQ0hBUlMgPSAiLi86IFwi4oCzJ2luZnRJTkZUIgo=
+package com.android.shaftschematic.util
+
+/**
+ * Canonical numeric input filter — permissive while typing; whether the text is a number is the
+ * parser's call at commit (`util/Parsing.kt`), so this never judges the shape, only drops
+ * characters no spelling the parser reads could use.
+ *
+ * Rules:
+ * - Digits 0–9 always allowed.
+ * - One optional leading '-' sign when [allowNegative] is true.
+ * - One '.' decimal point; ',' anywhere before it (a decimal comma `1,5`, or thousands groups
+ *   `1,234.5` — the parser decides which, and refuses the ambiguous `1,500`).
+ * - When [allowFraction] is true: one '/' fraction slash, spaces (`1 1/2`), and ONE hyphen
+ *   separating a whole number from its fraction (`10-1/4`) — only right after a digit and only
+ *   before the slash. Dropping that hyphen would join the whole number and the numerator into a
+ *   different, valid number (`101/4`).
+ * - One ':' for ratio entry like `1:12` when [allowColon] is true.
+ * - The trailing run of letters and inch marks (`"`, `″`, `'`) is kept at the END of the text as
+ *   typed, so the parser reads it or refuses it: `260mm` in an inch drawing is 260 mm, and `12ft`
+ *   or `10 inches` reaches the parser whole and is refused as not a number. A suffix eaten here
+ *   would be stored in the wrong unit, and a word eaten here would turn `12ft` into an accepted
+ *   12. A stock numeric keypad cannot type letters; paste and hardware keyboards can.
+ * - Anything else (letters before the end, scientific notation, extra dots or slashes) is dropped.
+ */
+fun filterNumericInput(
+    raw: String,
+    allowNegative: Boolean,
+    allowFraction: Boolean,
+    allowColon: Boolean = false
+): String {
+    // The trailing run of letters and inch marks survives as typed; the head is filtered below.
+    var tailStart = raw.length
+    while (tailStart > 0 && raw[tailStart - 1].isTrailingWordChar()) tailStart--
+    val head = raw.substring(0, tailStart)
+    val tail = raw.substring(tailStart)
+
+    var dotSeen = false
+    var slashSeen = false
+    var colonSeen = false
+    var signSeen = false
+    var hyphenSeen = false
+    var sawNonSpace = false
+    var lastNonSpace: Char? = null
+    val sb = StringBuilder(raw.length)
+
+    fun keep(ch: Char) {
+        sb.append(ch)
+        sawNonSpace = true
+        lastNonSpace = ch
+    }
+
+    head.forEach { ch ->
+        when {
+            ch.isDigit() -> keep(ch)
+            ch == '-' && allowNegative && !signSeen && !sawNonSpace -> {
+                keep(ch)
+                signSeen = true
+            }
+            ch == '-' && allowFraction && !hyphenSeen && !slashSeen &&
+                lastNonSpace?.isDigit() == true -> {
+                keep(ch)
+                hyphenSeen = true
+            }
+            ch == '.' && !dotSeen -> {
+                keep(ch)
+                dotSeen = true
+            }
+            ch == ',' && !dotSeen -> keep(ch)
+            ch == '/' && allowFraction && !slashSeen -> {
+                keep(ch)
+                slashSeen = true
+            }
+            ch == ':' && allowColon && !colonSeen -> {
+                keep(ch)
+                colonSeen = true
+            }
+            ch == ' ' && allowFraction -> {
+                sb.append(ch)
+            }
+        }
+    }
+
+    return sb.append(tail).toString()
+}
+
+/** A character of the trailing run kept for the parser: any letter, or an inch mark. */
+private fun Char.isTrailingWordChar(): Boolean = isLetter() || this in INCH_MARK_INPUT_CHARS
+
+/** The inch marks the parser reads as a suffix (`"`, `″`, `''`). */
+private const val INCH_MARK_INPUT_CHARS = "\"″'"
+
+/**
+ * Input filter for a taper-rate field — the ONE acceptance rule shared by the taper card and
+ * `AddTaperDialog`, so the two surfaces can receive the same spellings.
+ *
+ * It keeps every character [parseTaperRateText] can read — digits, `.`, `/`, `:`, spaces, the
+ * inch marks `"`, `″`, `'`, and the letters of `in` and `ft` — and drops the rest. It never
+ * judges the shape: whether the text is a readable rate (`1:12`, `3/4"/ft`, `3/4in/ft`,
+ * `.0625`) is the parser's call, and a bare `3/4` stays typeable so the field can explain why
+ * it is ambiguous. [filterNumericInput] cannot serve here: it drops letters, inch marks and
+ * every slash after the first, which leaves exactly the bare fraction the parser refuses.
+ */
+fun filterTaperRateInput(raw: String): String =
+    raw.filter { ch -> ch.isDigit() || ch in TAPER_RATE_INPUT_CHARS }
+
+private const val TAPER_RATE_INPUT_CHARS = "./: \"″'inftINFT"

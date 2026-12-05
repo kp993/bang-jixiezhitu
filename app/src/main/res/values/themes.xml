@@ -1,1 +1,16 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHJlc291cmNlcz4KICAgIDwhLS0gQXBwIHRoZW1lIHRoYXQgaW5oZXJpdHMgTWF0ZXJpYWwzIERheU5pZ2h0IE5vQWN0aW9uQmFyIC0tPgogICAgPHN0eWxlIG5hbWU9IlRoZW1lLlNoYWZ0U2NoZW1hdGljIiBwYXJlbnQ9IlRoZW1lLk1hdGVyaWFsMy5EYXlOaWdodC5Ob0FjdGlvbkJhciI+CiAgICAgICAgPCEtLSBvcHRpb25hbDogc3RhdHVzL25hdiBiYXIgdHdlYWtzIC0tPgogICAgICAgIDxpdGVtIG5hbWU9ImFuZHJvaWQ6c3RhdHVzQmFyQ29sb3IiPkBhbmRyb2lkOmNvbG9yL3RyYW5zcGFyZW50PC9pdGVtPgogICAgICAgIDxpdGVtIG5hbWU9ImFuZHJvaWQ6bmF2aWdhdGlvbkJhckNvbG9yIj5AYW5kcm9pZDpjb2xvci9ibGFjazwvaXRlbT4KICAgIDwvc3R5bGU+CgogICAgPCEtLSDjgIzpgqbmnLrmorDliLblm77jgI3lkK/liqjpobXvvJrlhajlsY/mt7Hnu78gLS0+CiAgICA8c3R5bGUgbmFtZT0iVGhlbWUuQmFuZ1NwbGFzaCIgcGFyZW50PSJAYW5kcm9pZDpzdHlsZS9UaGVtZS5NYXRlcmlhbC5Ob0FjdGlvbkJhciI+CiAgICAgICAgPGl0ZW0gbmFtZT0iYW5kcm9pZDp3aW5kb3dCYWNrZ3JvdW5kIj4jMUI0RDNFPC9pdGVtPgogICAgICAgIDxpdGVtIG5hbWU9ImFuZHJvaWQ6d2luZG93RnVsbHNjcmVlbiI+dHJ1ZTwvaXRlbT4KICAgICAgICA8aXRlbSBuYW1lPSJhbmRyb2lkOndpbmRvd05vVGl0bGUiPnRydWU8L2l0ZW0+CiAgICA8L3N0eWxlPgo8L3Jlc291cmNlcz4=
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App theme that inherits Material3 DayNight NoActionBar -->
+    <style name="Theme.ShaftSchematic" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- optional: status/nav bar tweaks -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/black</item>
+    </style>
+
+    <!-- 「邦机械制图」启动页：全屏深绿 -->
+    <style name="Theme.BangSplash" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#1B4D3E</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+</resources>

@@ -1,1 +1,400 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS52aWV3bW9kZWwKCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZW9tLldFQVJfVFJBQ0VfTUFYX0RFUFRIX0ZSQUMKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLmdlb20uV0VBUl9UUkFDRV9NSU5fREVQVEhfRlJBQwppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2VvbS5jbGFtcFBpdEFjcm9zc0ZyYWMKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLmdlb20ucGl0U2l6ZUZvckZhY3RvcgppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2VvbS5zbmFwcGVkUGl0U2l6ZUZhY3RvcgppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuRHllUGVuUmVzdWx0CmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbC5VbmRlcmN1dFJlZmVyZW5jZQppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuV2VhckRpYVJlYWRpbmcKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLldlYXJQaXQKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLldlYXJSZWNvcmQKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLldlYXJTcG90CmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbC5XZWFyU3BvdFJlZmVyZW5jZQppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuV29yblNlY3Rpb24KaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnBkZi5XRUFSX1NUUklQX1NJWkVfRlJBQ19NQVgKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnBkZi5XRUFSX1NUUklQX1NJWkVfRlJBQ19NSU4KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LnVwZGF0ZQppbXBvcnQga290bGluLm1hdGgubWF4CmltcG9ydCBrb3RsaW4ubWF0aC5taW4KCi8qKgogKiBTaGFmdFZpZXdNb2RlbFdlYXIg4oCUIGV4dGVuc2lvbiBmdW5jdGlvbnMgZm9yIGV2ZXJ5IHdlYXItcmVjb3JkIG11dGF0b3I6IHdlYXIgc3BvdHMsIHdlYXIKICogcGl0cywgbWVhc3VyZWQtw5ggcmVhZGluZ3MsIHdvcm4gc2VjdGlvbnMsIGFuZCB0aGUgcmVjb3JkJ3Mgb3duIGRpc3BsYXkgc2V0dGluZ3MuCiAqCiAqIEV4dHJhY3RlZCBmcm9tIFNoYWZ0Vmlld01vZGVsIHRvIGtlZXAgdGhlIHJlZmVyZW5jZS1vbmx5IFtXZWFyUmVjb3JkXSdzIGVkaXRpbmcgZ3JvdXBlZCBieQogKiBjb25jZXJuLiBBbGwgZnVuY3Rpb25zIGFyZSBleHRlbnNpb25zIG9uIFNoYWZ0Vmlld01vZGVsIGFuZCBhY2Nlc3MgaW50ZXJuYWwtdmlzaWJpbGl0eQogKiBiYWNraW5nIGZpZWxkcyBkZWNsYXJlZCBpbiB0aGUgcHJpbWFyeSBjbGFzcyBmaWxlLgogKi8KCi8vIOKUgOKUgCBXZWFyIHNwb3RzICh3ZWFyIGFyZWFzIG9uIGxpbmVycyBhbmQgYm9kaWVzKSDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIAKCi8qKgogKiBBZGQgYSBuZXcgd2VhciBzcG90IG9uIFtob3N0SWRdIOKAlCBhIGxpbmVyLCBvciBhIGRyYXduIGJvZHkgcnVuIChleHBsaWNpdCBvciBiYXJlIHNoYWZ0KSwgYnkKICogaXRzIHJlc29sdmVkIGNvbXBvbmVudCBpZCDigJQgd2l0aCBzZW5zaWJsZSBkZWZhdWx0cyAoc3RhcnQgMCwgbm8gcmVhZGluZykuIFRoZSBkZWZhdWx0IGxlbmd0aAogKiBpcyAxaW4gKDI1LjRtbSksIGNsYW1wZWQgdG8gdGhlIGhvc3QncyBvd24gbGVuZ3RoIGZvciB0aW55IGhvc3RzIHNvIGEgbmV3IGNhcmQgbmV2ZXIgb3BlbnMKICogd2l0aCBhbiBvdXQtb2Ytc3BhbiB3YXJuaW5nIChgd2VhclNwb3RTcGFuUHJvYmxlbWApLiBGcm9tIHRoZXJlIHRoZSBhcmVhIGlzIHNpemVkIGJ5IHR5cGluZwogKiBpdHMgU3RhcnQgLyBMZW5ndGggb3IgYnkgZHJhZ2dpbmcgaXRzIHN0YXJ0IGFuZCBlbmQgYmFycyBvbiB0aGUgZGV0YWlsIGNhbnZhcy4KICovCmZ1biBTaGFmdFZpZXdNb2RlbC5hZGRXZWFyU3BvdChob3N0SWQ6IFN0cmluZykgewogICAgdmFsIGhvc3RMZW5ndGhNbSA9IF9zcGVjLnZhbHVlLmxpbmVycy5maXJzdE9yTnVsbCB7IGl0LmlkID09IGhvc3RJZCB9Py5sZW5ndGhNbQogICAgICAgID86IF9yZXNvbHZlZENvbXBvbmVudHMudmFsdWUuZmlyc3RPck51bGwgeyBpdC5pZCA9PSBob3N0SWQgfQogICAgICAgICAgICA/LmxldCB7IGl0LmVuZE1tUGh5c2ljYWwgLSBpdC5zdGFydE1tUGh5c2ljYWwgfQogICAgICAgID86IDI1LjRmCiAgICB2YWwgZGVmYXVsdExlbmd0aE1tID0gbWluKDI1LjRmLCBob3N0TGVuZ3RoTW0uY29lcmNlQXRMZWFzdCgwZikpCiAgICBfd2VhclJlY29yZC51cGRhdGUgeyByZWMgLT4KICAgICAgICByZWMuY29weSgKICAgICAgICAgICAgc3BvdHMgPSByZWMuc3BvdHMgKyBXZWFyU3BvdCgKICAgICAgICAgICAgICAgIGxpbmVySWQgPSBob3N0SWQsCiAgICAgICAgICAgICAgICBzdGFydE1tID0gMGYsCiAgICAgICAgICAgICAgICBsZW5ndGhNbSA9IGRlZmF1bHRMZW5ndGhNbSwKICAgICAgICAgICAgICAgIG1pbkRpYU1tID0gMGYsCiAgICAgICAgICAgICAgICBub3RlID0gIiIsCiAgICAgICAgICAgICkKICAgICAgICApCiAgICB9Cn0KCi8qKgogKiBVcGRhdGUgYW4gZXhpc3Rpbmcgd2VhciBzcG90J3MgZmllbGRzIGJ5IFtpZF0uIE5vLW9wIGlmIHRoZSBpZCBpcyBub3QgZm91bmQuCiAqCiAqIFtzdGFydE1tXS9bbGVuZ3RoTW1dIGFyZSBhbHdheXMgY2Fub25pY2FsIChob3N0LWxvY2FsIEFGVC1lZGdlIG1tKSDigJQgcmVmZXJlbmNlCiAqIGNvbnZlcnNpb24gaGFwcGVucyBpbiB0aGUgVUkgKGBMaW5lcldlYXJNYXRoLmt0YCdzIGB3ZWFyU3RhcnRUb0Nhbm9uaWNhbE1tYCkgYmVmb3JlCiAqIHRoaXMgaXMgY2FsbGVkLiBBIGJhciBkcmFnIG9uIHRoZSBkZXRhaWwgY2FudmFzIHdyaXRlcyB0aHJvdWdoIGhlcmUgdG9vLCBvbmNlLCBvbiByZWxlYXNlIOKAlAogKiBpdHMgdmFsdWVzIGFscmVhZHkgc25hcHBlZCB0byB0aGUgZHJhZyBncmlkIChgV2VhckFyZWFEcmFnTWF0aC5rdGApOyBub3RoaW5nIGhlcmUgc25hcHMuCiAqIFtzdGFydE1tXSBpcyBzdG9yZWQgVkVSQkFUSU0sIG91dC1vZi1zcGFuIG9yIG5lZ2F0aXZlIGluY2x1ZGVkIChhIFN0YXJ0CiAqIHR5cGVkIGFnYWluc3QgYSBTRVQgb3IgdGhlIGxpbmVyJ3MgRldEIGVkZ2UgY2FuIGxhbmQgQUZUIG9mIHRoZSBsaW5lcik6IG5vIHdlYXItc3BvdCBmaWVsZAogKiByZXZlcnRzIGEgdHlwZWQgdmFsdWUgKG9uLWRldmljZSBydWxpbmcpIOKAlCB0aGUgY2FyZCBzdGF0ZXMgdGhlIHByb2JsZW0KICogKGB3ZWFyU3BvdFNwYW5Qcm9ibGVtYCwgZGlzcGxheS1vbmx5KSBhbmQgdGhlIGRyYXdpbmcgY2xhbXBzIHRoZSBiYW5kIHRvIHRoZSBsaW5lci4gVGhlCiAqIExlbmd0aCBmaWVsZCByZWZ1c2VzIGEgbWludXMgc2lnbiBhbmQgW21pbkRpYU1tXSBoYXMgbm8gZmllbGQgKGl0IHBhc3NlcyB0aHJvdWdoIGZvciBvbGRlcgogKiBmaWxlcyksIHNvIHRoZWlyIG5vbi1uZWdhdGl2ZSBmbG9vciBuZXZlciB0b3VjaGVzIGEgdHlwZWQgdmFsdWUuIFNlZSBbdXBkYXRlV2VhclNwb3RSZWZlcmVuY2VdIGZvciB0aGUgc2VwYXJhdGUsIGdlb21ldHJ5LWZyZWUgIk1lYXN1cmUgZnJvbSIgc2V0dGVyLgogKi8KZnVuIFNoYWZ0Vmlld01vZGVsLnVwZGF0ZVdlYXJTcG90KGlkOiBTdHJpbmcsIHN0YXJ0TW06IEZsb2F0LCBsZW5ndGhNbTogRmxvYXQsIG1pbkRpYU1tOiBGbG9hdCwgbm90ZTogU3RyaW5nKSB7CiAgICBfd2VhclJlY29yZC51cGRhdGUgeyByZWMgLT4KICAgICAgICByZWMuY29weSgKICAgICAgICAgICAgc3BvdHMgPSByZWMuc3BvdHMubWFwIHsgc3BvdCAtPgogICAgICAgICAgICAgICAgaWYgKHNwb3QuaWQgIT0gaWQpIHNwb3QgZWxzZSBzcG90LmNvcHkoCiAgICAgICAgICAgICAgICAgICAgc3RhcnRNbSA9IHN0YXJ0TW0sCiAgICAgICAgICAgICAgICAgICAgbGVuZ3RoTW0gPSBtYXgoMGYsIGxlbmd0aE1tKSwKICAgICAgICAgICAgICAgICAgICBtaW5EaWFNbSA9IG1heCgwZiwgbWluRGlhTW0pLAogICAgICAgICAgICAgICAgICAgIG5vdGUgPSBub3RlLAogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CiAgICAgICAgKQogICAgfQp9CgovKioKICogVXBkYXRlIGEgd2VhciBzcG90J3MgYXV0aG9yZWQgIk1lYXN1cmUgZnJvbSIgcmVmZXJlbmNlIGJ5IFtpZF0uIERpc3BsYXktb25seSDigJQgc2FtZQogKiBwYXR0ZXJuIGFzIGB1cGRhdGVMaW5lckF1dGhvcmVkUmVmZXJlbmNlYC9gdXBkYXRlQ291cGxlckJvbHRTbG90UmVmZXJlbmNlYDogaXQgbmV2ZXIKICogdG91Y2hlcyBbV2VhclNwb3Quc3RhcnRNbV0vW1dlYXJTcG90Lmxlbmd0aE1tXSwgb25seSB3aGljaCByZWZlcmVuY2UgcG9pbnQgdGhlIFN0YXJ0CiAqIGZpZWxkIHJlLXByb2plY3RzIGFnYWluc3QuCiAqLwpmdW4gU2hhZnRWaWV3TW9kZWwudXBkYXRlV2VhclNwb3RSZWZlcmVuY2UoaWQ6IFN0cmluZywgcmVmZXJlbmNlOiBXZWFyU3BvdFJlZmVyZW5jZSkgewogICAgX3dlYXJSZWNvcmQudXBkYXRlIHsgcmVjIC0+CiAgICAgICAgcmVjLmNvcHkoCiAgICAgICAgICAgIHNwb3RzID0gcmVjLnNwb3RzLm1hcCB7IHNwb3QgLT4KICAgICAgICAgICAgICAgIGlmIChzcG90LmlkICE9IGlkIHx8IHNwb3QuYXV0aG9yZWRSZWZlcmVuY2UgPT0gcmVmZXJlbmNlKSBzcG90CiAgICAgICAgICAgICAgICBlbHNlIHNwb3QuY29weShhdXRob3JlZFJlZmVyZW5jZSA9IHJlZmVyZW5jZSkKICAgICAgICAgICAgfQogICAgICAgICkKICAgIH0KfQoKLyoqCiAqIE5hbWUgYSB3ZWFyIHNwb3QgYnkgW2lkXSDigJQgd2hhdCBydW5zIHRoZXJlICgiUGFja2luZyIsICJHcm91bmRpbmcgc3RyYXAiLCBhIHR5cGVkIG5hbWUpLCBzdG9yZWQKICogdmVyYmF0aW07IGJsYW5rIGNsZWFycyBpdC4gR2VvbWV0cnktZnJlZSwgbGlrZSBbdXBkYXRlV2VhclNwb3RSZWZlcmVuY2VdLgogKi8KZnVuIFNoYWZ0Vmlld01vZGVsLnVwZGF0ZVdlYXJTcG90TGFiZWwoaWQ6IFN0cmluZywgbGFiZWw6IFN0cmluZykgewogICAgX3dlYXJSZWNvcmQudXBkYXRlIHsgcmVjIC0+CiAgICAgICAgcmVjLmNvcHkoCiAgICAgICAgICAgIHNwb3RzID0gcmVjLnNwb3RzLm1hcCB7IHNwb3QgLT4KICAgICAgICAgICAgICAgIGlmIChzcG90LmlkICE9IGlkIHx8IHNwb3QubGFiZWwgPT0gbGFiZWwpIHNwb3QgZWxzZSBzcG90LmNvcHkobGFiZWwgPSBsYWJlbCkKICAgICAgICAgICAgfQogICAgICAgICkKICAgIH0KfQoKLyoqCiAqIFJlbW92ZSBhIHdlYXIgc3BvdCBieSBbaWRdLiBDb25maXJtLWZyZWUsIGFzIGF1dGhvcmVkIGluIHRoZSBkZXRhaWwtdmlldyBVSSDigJQgdGhlIHBhZ2Ugb2ZmZXJzCiAqIGEgc25hY2tiYXIgVW5kbyB0aGF0IHB1dHMgdGhlIGV4YWN0IHNwb3QgYmFjayAoW3Jlc3RvcmVXZWFyU3BvdF0pLgogKi8KZnVuIFNoYWZ0Vmlld01vZGVsLnJlbW92ZVdlYXJTcG90KGlkOiBTdHJpbmcpIHsKICAgIF93ZWFyUmVjb3JkLnVwZGF0ZSB7IHJlYyAtPiByZWMuY29weShzcG90cyA9IHJlYy5zcG90cy5maWx0ZXJOb3QgeyBpdC5pZCA9PSBpZCB9KSB9Cn0KCi8qKgogKiBQdXQgYmFjayBhIHdlYXIgc3BvdCBhIGRlbGV0ZSByZW1vdmVkIOKAlCB0aGUgc25hY2tiYXIgVW5kbywgdGhlIGByZXN0b3JlVW5kZXJjdXRgIHBhdHRlcm46IHRoZQogKiBleGFjdCBzcG90ICh0eXBlZCBTdGFydCAvIExlbmd0aCAvIG5vdGVzIHZlcmJhdGltKSBhdCBpdHMgb2xkIFtpbmRleF0gaW4gdGhlIHJlY29yZCwgYW5kIGEKICogbm8tb3Agd2hlbiBhIHNwb3Qgd2l0aCBpdHMgaWQgaXMgYWxyZWFkeSB0aGVyZSAoYSBoaXN0b3J5IFVuZG8gZ290IHRoZXJlIGZpcnN0KS4gTm90IGEKICogaGlzdG9yeSBzdGVwIG9mIGl0cyBvd246IGl0IGlzIHRoZSBkZWxldGUncyBvd24gVW5kbywgYW5kIGFzIGEgc3RlcCBpdCBjb3VsZCBmb2xkIGluIGFuIGVkaXQKICogY29hbGVzY2VkIHdpdGggdGhlIGRlbGV0ZS4KICovCmZ1biBTaGFmdFZpZXdNb2RlbC5yZXN0b3JlV2VhclNwb3Qoc3BvdDogV2VhclNwb3QsIGluZGV4OiBJbnQpIHsKICAgIF93ZWFyUmVjb3JkLnVwZGF0ZSB7IHJlYyAtPgogICAgICAgIHJlYy5jb3B5KHNwb3RzID0gcmVjLnNwb3RzLndpdGhSZXN0b3JlZChsaXN0T2YoSW5kZXhlZFZhbHVlKGluZGV4LCBzcG90KSkpIHsgaXQuaWQgfSkKICAgIH0KfQoKLyoqCiAqIFRoZSBsaXN0IHdpdGggZWFjaCBvZiBbcmVtb3ZlZF0gcHV0IGJhY2sgYXQgaXRzIG9sZCBpbmRleCwgaW4gYXNjZW5kaW5nIGluZGV4IG9yZGVyIHNvIGVhY2gKICogbGFuZHMgd2hlcmUgaXQgd2FzOyBhbiBpdGVtIHdob3NlIGlkIGlzIGFscmVhZHkgcHJlc2VudCBpcyBza2lwcGVkLiBTaGFyZWQgYnkgZXZlcnkgd2VhcgogKiBzbmFja2JhciBVbmRvLgogKi8KaW50ZXJuYWwgZnVuIDxUPiBMaXN0PFQ+LndpdGhSZXN0b3JlZChyZW1vdmVkOiBMaXN0PEluZGV4ZWRWYWx1ZTxUPj4sIGlkT2Y6IChUKSAtPiBTdHJpbmcpOiBMaXN0PFQ+IHsKICAgIHZhbCBwcmVzZW50ID0gbWFwVG8oSGFzaFNldCgpKSB7IGlkT2YoaXQpIH0KICAgIHZhbCBiYWNrID0gcmVtb3ZlZC5maWx0ZXIgeyBpZE9mKGl0LnZhbHVlKSAhaW4gcHJlc2VudCB9LnNvcnRlZEJ5IHsgaXQuaW5kZXggfQogICAgaWYgKGJhY2suaXNFbXB0eSgpKSByZXR1cm4gdGhpcwogICAgdmFsIG91dCA9IHRvTXV0YWJsZUxpc3QoKQogICAgYmFjay5mb3JFYWNoIHsgKGksIGl0ZW0pIC0+IGlmIChpIGluIDAuLm91dC5zaXplKSBvdXQuYWRkKGksIGl0ZW0pIGVsc2Ugb3V0LmFkZChpdGVtKSB9CiAgICByZXR1cm4gb3V0Cn0KCi8vIOKUgOKUgCBXZWFyIHBpdHMgKHRoZSAiWCIgbWFya2Vycykg4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSACi8vIFN0b3JlZCBpbiB0aGUgc2FtZSByZWZlcmVuY2Utb25seSBbV2VhclJlY29yZF0gYXMgd2VhciBzcG90cyAoc28gdGhleSByaWRlIHRoZSBzYW1lCi8vIGF1dG9zYXZlL3NuYXBzaG90L2ltcG9ydCBwYXRocykgYW5kIGtleWVkIHRoZSBzYW1lIHdheSwgYnkgKnJlc29sdmVkIGNvbXBvbmVudCBpZCog4oCUIGEgcGl0Ci8vIGNhbiBzaXQgb24gYSBsaW5lciwgdGFwZXIsIG9yIGJvZHkgKGV4cGxpY2l0IG9yIGF1dG8pOyBhIHNwb3Qgb24gYSBsaW5lciBvciBib2R5LiBObyBnZW9tZXRyeSBzaWRlCi8vIGVmZmVjdHM7IG9ycGhhbiBwaXRzIChjb21wb25lbnQgbm8gbG9uZ2VyIHJlc29sdmVzKSBhcmUgc2tpcHBlZCBhdCB0aGUgcmVuZGVyIGxheWVyLCBzYW1lCi8vIHBvc3R1cmUgYXMgcnVub3V0IHJlYWRpbmdzLiBTZWUgbW9kZWwvV2VhclNwb3Qua3QgKFdlYXJQaXQpIGFuZCBnZW9tL1dlYXJQaXRNYXRoLmt0LgoKLyoqCiAqIERyb3AgYSBuZXcgcGl0ICJYIiBvbiBbY29tcG9uZW50SWRdIGF0IGNvbXBvbmVudC1sb2NhbCBbYXhpYWxNbV0gKGZyb20gdGhlIEFGVCBlZGdlKSBhbmQKICogW2Fjcm9zc0ZyYWNdICgwID0gdG9wIG91dGxpbmUgLi4gMSA9IGJvdHRvbSksIGRyYXduIGF0IFtzaXplRmFjdG9yXSDDlyB0aGUgU21hbGwgWCDigJQgdGhlCiAqIGluc3BlY3Rpb24gcGFnZSdzIHNpemUgc2xpZGVyLCBzdG9yZWQgdmVyYmF0aW0gb24gdGhlIHBpdCBhbmQga2VwdCB1bnRpbCBpdCBpcyByZW1vdmVkLiBUaGUKICogbmVhcmVyIG9mIFNtYWxsIC8gTGFyZ2UgaXMgcmVjb3JkZWQgYmVzaWRlIGl0IGZvciBidWlsZHMgdGhhdCBwcmVkYXRlIHRoZSBzbGlkZXIuIGBhY3Jvc3NGcmFjYAogKiBpcyBjbGFtcGVkIHRvIHRoZSBpbnRlcmlvciBiYW5kIChbY2xhbXBQaXRBY3Jvc3NGcmFjXSkgYW5kIGBheGlhbE1tYCB0byBub24tbmVnYXRpdmUuCiAqLwpmdW4gU2hhZnRWaWV3TW9kZWwuYWRkV2VhclBpdChjb21wb25lbnRJZDogU3RyaW5nLCBheGlhbE1tOiBGbG9hdCwgYWNyb3NzRnJhYzogRmxvYXQsIHNpemVGYWN0b3I6IEZsb2F0KSB7CiAgICBfd2VhclJlY29yZC51cGRhdGUgeyByZWMgLT4KICAgICAgICByZWMuY29weSgKICAgICAgICAgICAgcGl0cyA9IHJlYy5waXRzICsgV2VhclBpdCgKICAgICAgICAgICAgICAgIGNvbXBvbmVudElkID0gY29tcG9uZW50SWQsCiAgICAgICAgICAgICAgICBheGlhbE1tID0gbWF4KDBmLCBheGlhbE1tKSwKICAgICAgICAgICAgICAgIGFjcm9zc0ZyYWMgPSBjbGFtcFBpdEFjcm9zc0ZyYWMoYWNyb3NzRnJhYyksCiAgICAgICAgICAgICAgICBzaXplID0gcGl0U2l6ZUZvckZhY3RvcihzaXplRmFjdG9yKSwKICAgICAgICAgICAgICAgIHNpemVGYWN0b3IgPSBzaXplRmFjdG9yLAogICAgICAgICAgICApCiAgICAgICAgKQogICAgfQp9CgovKioKICogVGhlIGluc3BlY3Rpb24gcGFnZSdzIFgtc2l6ZSBzbGlkZXI6IHRoZSBzaXplIHRoZSBORVhUIHBsYWNlZCBwaXQgdGFrZXMuIFNlc3Npb24gc3RhdGUgb25seSDigJQKICogaXQgY2FycmllcyBmcm9tIG9uZSBjb21wb25lbnQncyBwYWdlIHRvIHRoZSBuZXh0LCBhbmQgaXMgaW4gbm8gZG9jdW1lbnQgYW5kIG5vIGhpc3RvcnkuCiAqLwpmdW4gU2hhZnRWaWV3TW9kZWwuc2V0V2VhclBpdEJydXNoU2l6ZUZhY3RvcihmYWN0b3I6IEZsb2F0KSB7CiAgICBfd2VhclBpdEJydXNoU2l6ZUZhY3Rvci52YWx1ZSA9IHNuYXBwZWRQaXRTaXplRmFjdG9yKGZhY3RvcikKfQoKLyoqIFJlbW92ZSBhIHBpdCBieSBbaWRdLiBDb25maXJtLWZyZWUg4oCUIHRoZSBkZXRhaWwgY2FudmFzIHJlbW92ZXMgYSBwaXQgYnkgdGFwcGluZyBpdHMgIlgiLiAqLwpmdW4gU2hhZnRWaWV3TW9kZWwucmVtb3ZlV2VhclBpdChpZDogU3RyaW5nKSB7CiAgICBfd2VhclJlY29yZC51cGRhdGUgeyByZWMgLT4gcmVjLmNvcHkocGl0cyA9IHJlYy5waXRzLmZpbHRlck5vdCB7IGl0LmlkID09IGlkIH0pIH0KfQoKLyoqIFJlbW92ZSBldmVyeSBwaXQgaW4gW2lkc10gaW4gT05FIHdyaXRlIOKAlCB0aGUgZGV0YWlsIHBhZ2UncyAiQ2xlYXIgYWxsIHBpdHMiLiAqLwpmdW4gU2hhZnRWaWV3TW9kZWwucmVtb3ZlV2VhclBpdHMoaWRzOiBTZXQ8U3RyaW5nPikgewogICAgaWYgKGlkcy5pc0VtcHR5KCkpIHJldHVybgogICAgX3dlYXJSZWNvcmQudXBkYXRlIHsgcmVjIC0+IHJlYy5jb3B5KHBpdHMgPSByZWMucGl0cy5maWx0ZXJOb3QgeyBpdC5pZCBpbiBpZHMgfSkgfQp9CgovKioKICogUHV0IGJhY2sgdGhlIHBpdHMgYSAiQ2xlYXIgYWxsIHBpdHMiIHJlbW92ZWQsIGVhY2ggYXQgaXRzIG9sZCBpbmRleCAodGhlIFtyZXN0b3JlV2VhclNwb3RdCiAqIHBvc3R1cmU6IGV4YWN0IHBpdHMsIGlkcyBhbHJlYWR5IHByZXNlbnQgc2tpcHBlZCwgbmV2ZXIgYSBoaXN0b3J5IHN0ZXApLgogKi8KZnVuIFNoYWZ0Vmlld01vZGVsLnJlc3RvcmVXZWFyUGl0cyhwaXRzOiBMaXN0PEluZGV4ZWRWYWx1ZTxXZWFyUGl0Pj4pIHsKICAgIF93ZWFyUmVjb3JkLnVwZGF0ZSB7IHJlYyAtPiByZWMuY29weShwaXRzID0gcmVjLnBpdHMud2l0aFJlc3RvcmVkKHBpdHMpIHsgaXQuaWQgfSkgfQp9CgovLyDilIDilIAgV2VhciBkaWFtZXRlciByZWFkaW5ncyAobWVhc3VyZWQtw5ggY2FsbG91dHMpIOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgAovLyBTYW1lIHJlZmVyZW5jZS1vbmx5IHBvc3R1cmUgYW5kIHN0b3JhZ2UgYXMgcGl0czoga2V5ZWQgYnkgcmVzb2x2ZWQgY29tcG9uZW50IGlkLAovLyBjb21wb25lbnQtbG9jYWwgYXhpYWwgcG9zaXRpb24sIG5vIGdlb21ldHJ5IHNpZGUgZWZmZWN0cywgcmVuZGVyLWxheWVyIG9ycGhhbnMuCi8vIFNlZSBtb2RlbC9XZWFyU3BvdC5rdCAoV2VhckRpYVJlYWRpbmcpIGFuZCBnZW9tL1dlYXJEaWFDYWxsb3V0TGF5b3V0Lmt0LgoKLyoqCiAqIFJlY29yZCBhIG1lYXN1cmVkIGRpYW1ldGVyIFtkaWFNbV0gb24gW2NvbXBvbmVudElkXSBhdCBjb21wb25lbnQtbG9jYWwgW2F4aWFsTW1dCiAqIChmcm9tIHRoZSBBRlQgZWRnZSkuIFtkaWFNbV0gaXMgc3RvcmVkIHZlcmJhdGltIOKAlCB1c2VyIGlucHV0cyBhcmUgc2FjcmVkOyBvbmx5IHRoZQogKiB0YXAtZGVyaXZlZCBbYXhpYWxNbV0gaXMgY29lcmNlZCBub24tbmVnYXRpdmUgKGNvYXJzZS1nZXN0dXJlIGNsYW1wKS4KICovCmZ1biBTaGFmdFZpZXdNb2RlbC5hZGRXZWFyRGlhUmVhZGluZyhjb21wb25lbnRJZDogU3RyaW5nLCBheGlhbE1tOiBGbG9hdCwgZGlhTW06IEZsb2F0KSB7CiAgICBfd2VhclJlY29yZC51cGRhdGUgeyByZWMgLT4KICAgICAgICByZWMuY29weSgKICAgICAgICAgICAgZGlhUmVhZGluZ3MgPSByZWMuZGlhUmVhZGluZ3MgKyBXZWFyRGlhUmVhZGluZygKICAgICAgICAgICAgICAgIGNvbXBvbmVudElkID0gY29tcG9uZW50SWQsCiAgICAgICAgICAgICAgICBheGlhbE1tID0gbWF4KDBmLCBheGlhbE1tKSwKICAgICAgICAgICAgICAgIGRpYU1tID0gZGlhTW0sCiAgICAgICAgICAgICkKICAgICAgICApCiAgICB9Cn0KCi8qKiBSZXBsYWNlIGFuIGV4aXN0aW5nIHJlYWRpbmcncyBtZWFzdXJlZCB2YWx1ZSBieSBbaWRdLiBOby1vcCBpZiB0aGUgaWQgaXMgYWJzZW50LiAqLwpmdW4gU2hhZnRWaWV3TW9kZWwudXBkYXRlV2VhckRpYVJlYWRpbmcoaWQ6IFN0cmluZywgZGlhTW06IEZsb2F0KSB7CiAgICBfd2VhclJlY29yZC51cGRhdGUgeyByZWMgLT4KICAgICAgICByZWMuY29weShkaWFSZWFkaW5ncyA9IHJlYy5kaWFSZWFkaW5ncy5tYXAgeyBpZiAoaXQuaWQgPT0gaWQpIGl0LmNvcHkoZGlhTW0gPSBkaWFNbSkgZWxzZSBpdCB9KQogICAgfQp9CgovKiogUmVtb3ZlIGEgcmVhZGluZyBieSBbaWRdLiBDb25maXJtLWZyZWUg4oCUIGRlbGV0ZWQgZnJvbSBpdHMgZWRpdCBkaWFsb2cuICovCmZ1biBTaGFmdFZpZXdNb2RlbC5yZW1vdmVXZWFyRGlhUmVhZGluZyhpZDogU3RyaW5nKSB7CiAgICBfd2VhclJlY29yZC51cGRhdGUgeyByZWMgLT4gcmVjLmNvcHkoZGlhUmVhZGluZ3MgPSByZWMuZGlhUmVhZGluZ3MuZmlsdGVyTm90IHsgaXQuaWQgPT0gaWQgfSkgfQp9CgovLyDilIDilIAgV2VhciBzaGVldCBkaXNwbGF5IHNldHRpbmdzIOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgAoKLyoqCiAqIFBpbiB0aGlzIGpvYidzIHdvcm4tcHJvZmlsZSB0cmFjZSBleGFnZ2VyYXRpb24gKFtXZWFyUmVjb3JkLnRyYWNlRGVwdGhGcmFjXSksIGNsYW1wZWQgdG8KICogW1dFQVJfVFJBQ0VfTUlOX0RFUFRIX0ZSQUNdLi5bV0VBUl9UUkFDRV9NQVhfREVQVEhfRlJBQ107IGBudWxsYCBjbGVhcnMgdGhlIG92ZXJyaWRlIHNvCiAqIHRoZSBkb2N1bWVudCBmb2xsb3dzIHRoZSBTZXR0aW5ncyDihpIgRHJhd2luZyBkZWZhdWx0IGFnYWluLgogKgogKiBEaXNwbGF5LW9ubHkgc3R5bGluZyBmb3IgdGhlIHdlYXIgZHJhd2luZywgdGhlIHVuZGVyY3V0LWV4YWdnZXJhdGlvbiBwb3N0dXJlOiB0aGUgdHJhY2UKICogbmV2ZXIgZHJhd3Mgc2hhbGxvd2VyIHRoYW4gdHJ1ZSBzY2FsZSBhbmQgc3RvcmVkL3ByaW50ZWQgw5ggdmFsdWVzIG5ldmVyIG1vdmUsIHNvIHRoZQogKiBnb2xkZW4gcnVsZSBpcyB1bnRvdWNoZWQg4oCUIGJ1dCBpdCBpcyBwZXItZG9jdW1lbnQsIHNvIGl0IGxpdmVzIGluIHRoZSByZWNvcmQuCiAqLwpmdW4gU2hhZnRWaWV3TW9kZWwuc2V0V2VhclRyYWNlRGVwdGhGcmFjKGZyYWM6IEZsb2F0PykgewogICAgdmFsIGNsYW1wZWQgPSBmcmFjPy5jb2VyY2VJbihXRUFSX1RSQUNFX01JTl9ERVBUSF9GUkFDLCBXRUFSX1RSQUNFX01BWF9ERVBUSF9GUkFDKQogICAgX3dlYXJSZWNvcmQudXBkYXRlIHsgcmVjIC0+CiAgICAgICAgaWYgKHJlYy50cmFjZURlcHRoRnJhYyA9PSBjbGFtcGVkKSByZWMgZWxzZSByZWMuY29weSh0cmFjZURlcHRoRnJhYyA9IGNsYW1wZWQpCiAgICB9Cn0KCi8qKgogKiBFbGVjdCB3aGljaCBjb21wb25lbnRzIGdldCBhIGJyb2tlbi1vdXQgZGV0YWlsIHN0cmlwIG9uIHRoZSB3ZWFyIHNoZWV0CiAqIChbV2VhclJlY29yZC5zdHJpcENvbXBvbmVudElkc10g4oCUIHJlc29sdmVkIGNvbXBvbmVudCBpZHM6IGxpbmVycywgdGFwZXJzLCBib2RpZXMpLgogKiBgbnVsbGAgcmVzdG9yZXMgdGhlIGRlZmF1bHQgZWxlY3Rpb24gKGV2ZXJ5IGRyYXdhYmxlIGxpbmVyKTsgYW4gZW1wdHkgbGlzdCBwcmludHMgbm8KICogc3RyaXBzIGF0IGFsbC4KICoKICogTGF5b3V0LW9ubHksIHJlZmVyZW5jZS1vbmx5OiBubyBnZW9tZXRyeSBzaWRlIGVmZmVjdHMsIGFuZCBpZHMgdGhhdCBubyBsb25nZXIgcmVzb2x2ZSBhcmUKICogc2tpcHBlZCB3aGVuIHRoZSBzaGVldCBpcyBkcmF3biByYXRoZXIgdGhhbiBwcnVuZWQgaGVyZSAodGhlIHBpdC9yZWFkaW5nIHBvc3R1cmUpLgogKi8KZnVuIFNoYWZ0Vmlld01vZGVsLnNldFdlYXJTdHJpcENvbXBvbmVudHMoaWRzOiBMaXN0PFN0cmluZz4/KSB7CiAgICBfd2VhclJlY29yZC51cGRhdGUgeyByZWMgLT4KICAgICAgICBpZiAocmVjLnN0cmlwQ29tcG9uZW50SWRzID09IGlkcykgcmVjIGVsc2UgcmVjLmNvcHkoc3RyaXBDb21wb25lbnRJZHMgPSBpZHMpCiAgICB9Cn0KCi8qKgogKiBTaG93IG9yIGhpZGUgdGhlIHdlYXIgc2hlZXQncyB3aG9sZS1zaGFmdCBwcm9maWxlIGJhbmQgKFtXZWFyUmVjb3JkLnNob3dTaGFmdFByb2ZpbGVdKS4KICogSGlkaW5nIGl0IGhhbmRzIHRoYXQgdmVydGljYWwgYnVkZ2V0IHRvIHRoZSBkZXRhaWwgc3RyaXBzOyB0aGUgaGVhZGVyLCBkeWUtcGVuIHJvdywgYW5kCiAqIGVsZWN0ZWQgc3RyaXBzIGFyZSB1bmFmZmVjdGVkLiBMYXlvdXQtb25seSwgcGVyIGRvY3VtZW50LgogKi8KZnVuIFNoYWZ0Vmlld01vZGVsLnNldFdlYXJTaG93U2hhZnRQcm9maWxlKHNob3c6IEJvb2xlYW4pIHsKICAgIF93ZWFyUmVjb3JkLnVwZGF0ZSB7IHJlYyAtPgogICAgICAgIGlmIChyZWMuc2hvd1NoYWZ0UHJvZmlsZSA9PSBzaG93KSByZWMgZWxzZSByZWMuY29weShzaG93U2hhZnRQcm9maWxlID0gc2hvdykKICAgIH0KfQoKLyoqCiAqIFByaW50IHRoZSB3ZWFyIHNoZWV0J3MgZGV0YWlsIHN0cmlwcyBhdCB0aGUgc2hhZnQncyBvd24gcGFnZSBzY2FsZSByYXRoZXIgdGhhbiBzdHJldGNoZWQKICogdG93YXJkIHRoZSBjb250ZW50IHdpZHRoIChbV2VhclJlY29yZC5jb21wYWN0U3RyaXBzXSkuIFRoZSBzaGVldCBrZWVwcyBPTkUgc2hhcmVkIHN0cmlwIHNjYWxlCiAqIGVpdGhlciB3YXk7IHRoaXMgb25seSBsb3dlcnMgaXRzIGNlaWxpbmcuIExheW91dC1vbmx5LCBwZXIgZG9jdW1lbnQuCiAqLwpmdW4gU2hhZnRWaWV3TW9kZWwuc2V0V2VhckNvbXBhY3RTdHJpcHMoY29tcGFjdDogQm9vbGVhbikgewogICAgX3dlYXJSZWNvcmQudXBkYXRlIHsgcmVjIC0+CiAgICAgICAgaWYgKHJlYy5jb21wYWN0U3RyaXBzID09IGNvbXBhY3QpIHJlYyBlbHNlIHJlYy5jb3B5KGNvbXBhY3RTdHJpcHMgPSBjb21wYWN0KQogICAgfQp9CgovKioKICogU2NhbGUgdGhlIHdlYXIgc2hlZXQncyBkZXRhaWwgc3RyaXBzIChbV2VhclJlY29yZC5zdHJpcFNpemVGcmFjXSksIGNsYW1wZWQgdG8KICogW1dFQVJfU1RSSVBfU0laRV9GUkFDX01JTl0uLltXRUFSX1NUUklQX1NJWkVfRlJBQ19NQVhdOyAxIGlzIHRoZSBoZWlnaHQgdGhlIHBhZ2UncyBvd24gcm93CiAqIGJ1ZGdldCBnaXZlcyBhIHN0cmlwIChgd2VhclJvd0hlaWdodENhcFB0YCkuCiAqCiAqIERpc3BsYXktb25seSwgcGVyIGRvY3VtZW50OiBpdCBtb3ZlcyB0aGUgc3RyaXBzJyBoZWlnaHQgY2VpbGluZyBhbmQgbm90aGluZyBlbHNlIOKAlCBubyBzdG9yZWQKICogb3IgcHJpbnRlZCBtZWFzdXJlbWVudCBjaGFuZ2VzLgogKi8KZnVuIFNoYWZ0Vmlld01vZGVsLnNldFdlYXJTdHJpcFNpemVGcmFjKGZyYWM6IEZsb2F0KSB7CiAgICB2YWwgY2xhbXBlZCA9IGZyYWMuY29lcmNlSW4oV0VBUl9TVFJJUF9TSVpFX0ZSQUNfTUlOLCBXRUFSX1NUUklQX1NJWkVfRlJBQ19NQVgpCiAgICBfd2VhclJlY29yZC51cGRhdGUgeyByZWMgLT4KICAgICAgICBpZiAocmVjLnN0cmlwU2l6ZUZyYWMgPT0gY2xhbXBlZCkgcmVjIGVsc2UgcmVjLmNvcHkoc3RyaXBTaXplRnJhYyA9IGNsYW1wZWQpCiAgICB9Cn0KCi8qKgogKiBSZWNvcmQgdGhlIGR5ZSBwZW5ldHJhbnQgaW5zcGVjdGlvbidzIG91dGNvbWUgKFtXZWFyUmVjb3JkLmR5ZVBlblJlc3VsdF0pIOKAlCBwcmludGVkIGFzCiAqIGFuICJYIiBpbiB0aGUgbWF0Y2hpbmcgUEFTUy9GQUlMIGNoZWNrYm94IG9uIHRoZSB3ZWFyIHNoZWV0OyBgbnVsbGAgcmV0dXJucyBib3RoIGJveGVzCiAqIHRvIGJsYW5rIGZvciBoYW5kLW1hcmtpbmcuIFJlZmVyZW5jZS1vbmx5LCBubyBnZW9tZXRyeSBlZmZlY3QuCiAqLwpmdW4gU2hhZnRWaWV3TW9kZWwuc2V0RHllUGVuUmVzdWx0KHJlc3VsdDogRHllUGVuUmVzdWx0PykgewogICAgX3dlYXJSZWNvcmQudXBkYXRlIHsgcmVjIC0+CiAgICAgICAgaWYgKHJlYy5keWVQZW5SZXN1bHQgPT0gcmVzdWx0KSByZWMgZWxzZSByZWMuY29weShkeWVQZW5SZXN1bHQgPSByZXN1bHQpCiAgICB9Cn0KCi8qKgogKiBSZWNvcmQgdGhlIHNwYXJrIHRlc3QncyBvdXRjb21lIChbV2VhclJlY29yZC5zcGFya1Rlc3RSZXN1bHRdKSDigJQgYW4gIlgiIGluIHRoZSBtYXRjaGluZyBib3ggb2YKICogdGhlIGNvbnNvbGlkYXRlZCBzaGVldCdzICJTcGFyayB0ZXN0OiIgcm93OyBgbnVsbGAgcmV0dXJucyBib3RoIGJveGVzIHRvIGJsYW5rLgogKi8KZnVuIFNoYWZ0Vmlld01vZGVsLnNldFNwYXJrVGVzdFJlc3VsdChyZXN1bHQ6IER5ZVBlblJlc3VsdD8pIHsKICAgIF93ZWFyUmVjb3JkLnVwZGF0ZSB7IHJlYyAtPgogICAgICAgIGlmIChyZWMuc3BhcmtUZXN0UmVzdWx0ID09IHJlc3VsdCkgcmVjIGVsc2UgcmVjLmNvcHkoc3BhcmtUZXN0UmVzdWx0ID0gcmVzdWx0KQogICAgfQp9CgovLyDilIDilIAgV29ybiBzZWN0aW9ucyAoY29uc29saWRhdGVkIHJ1bm91dC93ZWFyIHNoZWV0KSDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIAKLy8gUmVmZXJlbmNlLW9ubHksIHNhbWUgcG9zdHVyZSBhcyBwaXRzL2RpYVJlYWRpbmdzOiBwbGFpbiBfd2VhclJlY29yZCB1cGRhdGVzLCBubwovLyBnZW9tZXRyeSBzaWRlIGVmZmVjdHMuIFNoYWZ0LXNwYWNlIGNhbm9uaWNhbCAobm8gY29tcG9uZW50IGtleSDihpIgbm8gb3JwaGFucykuCi8vIFNlZSBtb2RlbC9Xb3JuU2VjdGlvbi5rdCBhbmQgZG9jcy9jb250cmFjdHMvUnVub3V0U2hlZXQubWQgKFdvcm4gU2VjdGlvbnMpLgoKLyoqCiAqIEFkZCBhIGRlc2lnbmF0ZWQgd29ybiBzZWN0aW9uLiBbZGlhTW1dIHZhbHVlcyBhcmUgdGhlIG1hY2hpbmlzdCdzIHR5cGVkIG1lYXN1cmVtZW50cywKICogc3RvcmVkIHZlcmJhdGltIGluIGxpc3Qgb3JkZXIuIFJldHVybnMgdGhlIG5ldyBpZCBzbyB0aGUgZWRpdG9yIGNhbiBmb2xsb3cgdGhlIHJvdy4KICovCmZ1biBTaGFmdFZpZXdNb2RlbC5hZGRXb3JuU2VjdGlvbigKICAgIHN0YXJ0RnJvbUFmdE1tOiBGbG9hdCwKICAgIGxlbmd0aE1tOiBGbG9hdCwKICAgIGRpYU1tOiBMaXN0PEZsb2F0PiwKICAgIHJlZmVyZW5jZTogVW5kZXJjdXRSZWZlcmVuY2UsCik6IFN0cmluZyB7CiAgICB2YWwgc2VjdGlvbiA9IFdvcm5TZWN0aW9uKAogICAgICAgIHN0YXJ0RnJvbUFmdE1tID0gbWF4KDBmLCBzdGFydEZyb21BZnRNbSksCiAgICAgICAgbGVuZ3RoTW0gPSBtYXgoMGYsIGxlbmd0aE1tKSwKICAgICAgICBkaWFNbSA9IGRpYU1tLAogICAgICAgIGF1dGhvcmVkUmVmZXJlbmNlID0gcmVmZXJlbmNlLAogICAgKQogICAgX3dlYXJSZWNvcmQudXBkYXRlIHsgcmVjIC0+IHJlYy5jb3B5KHdvcm5TZWN0aW9ucyA9IHJlYy53b3JuU2VjdGlvbnMgKyBzZWN0aW9uKSB9CiAgICByZXR1cm4gc2VjdGlvbi5pZAp9CgovKiogUmVwbGFjZSBhIHNlY3Rpb24ncyBzcGFuIGFuZCBtZWFzdXJlZCB2YWx1ZXMgYnkgW2lkXS4gTm8tb3AgaWYgdGhlIGlkIGlzIGFic2VudC4gKi8KZnVuIFNoYWZ0Vmlld01vZGVsLnVwZGF0ZVdvcm5TZWN0aW9uKGlkOiBTdHJpbmcsIHN0YXJ0RnJvbUFmdE1tOiBGbG9hdCwgbGVuZ3RoTW06IEZsb2F0LCBkaWFNbTogTGlzdDxGbG9hdD4pIHsKICAgIF93ZWFyUmVjb3JkLnVwZGF0ZSB7IHJlYyAtPgogICAgICAgIHJlYy5jb3B5KHdvcm5TZWN0aW9ucyA9IHJlYy53b3JuU2VjdGlvbnMubWFwIHsKICAgICAgICAgICAgaWYgKGl0LmlkID09IGlkKSBpdC5jb3B5KAogICAgICAgICAgICAgICAgc3RhcnRGcm9tQWZ0TW0gPSBtYXgoMGYsIHN0YXJ0RnJvbUFmdE1tKSwKICAgICAgICAgICAgICAgIGxlbmd0aE1tID0gbWF4KDBmLCBsZW5ndGhNbSksCiAgICAgICAgICAgICAgICBkaWFNbSA9IGRpYU1tLAogICAgICAgICAgICApIGVsc2UgaXQKICAgICAgICB9KQogICAgfQp9CgovKioKICogU3dpdGNoIHdoaWNoIFMuRS5ULiB0aGUgRGlzdGFuY2UgZmllbGQgZGlzcGxheXMgYWdhaW5zdCDigJQgZGlzcGxheSBtZXRhZGF0YSBvbmx5LAogKiBjYW5vbmljYWwgcG9zaXRpb24gdW50b3VjaGVkICh0aGUgV2VhclNwb3RSZWZlcmVuY2UgcGF0dGVybikuCiAqLwpmdW4gU2hhZnRWaWV3TW9kZWwudXBkYXRlV29yblNlY3Rpb25SZWZlcmVuY2UoaWQ6IFN0cmluZywgcmVmZXJlbmNlOiBVbmRlcmN1dFJlZmVyZW5jZSkgewogICAgX3dlYXJSZWNvcmQudXBkYXRlIHsgcmVjIC0+CiAgICAgICAgcmVjLmNvcHkod29yblNlY3Rpb25zID0gcmVjLndvcm5TZWN0aW9ucy5tYXAgewogICAgICAgICAgICBpZiAoaXQuaWQgPT0gaWQpIGl0LmNvcHkoYXV0aG9yZWRSZWZlcmVuY2UgPSByZWZlcmVuY2UpIGVsc2UgaXQKICAgICAgICB9KQogICAgfQp9CgovKioKICogUmVtb3ZlIGEgc2VjdGlvbiBieSBbaWRdLiBDb25maXJtLWZyZWUg4oCUIGRlbGV0ZWQgZnJvbSBpdHMgZWRpdCBkaWFsb2c7IHRoZSBPdXRwdXQgdGFiIG9mZmVycyBhCiAqIHNuYWNrYmFyIFVuZG8gdGhhdCBwdXRzIHRoZSBleGFjdCBzZWN0aW9uIGJhY2sgKFtyZXN0b3JlV29yblNlY3Rpb25dKS4KICovCmZ1biBTaGFmdFZpZXdNb2RlbC5yZW1vdmVXb3JuU2VjdGlvbihpZDogU3RyaW5nKSB7CiAgICBfd2VhclJlY29yZC51cGRhdGUgeyByZWMgLT4gcmVjLmNvcHkod29yblNlY3Rpb25zID0gcmVjLndvcm5TZWN0aW9ucy5maWx0ZXJOb3QgeyBpdC5pZCA9PSBpZCB9KSB9Cn0KCi8qKgogKiBQdXQgYmFjayBhIHdvcm4gc2VjdGlvbiBhIGRlbGV0ZSByZW1vdmVkIOKAlCBpdHMgdHlwZWQgw5ggbGlzdCB2ZXJiYXRpbSwgYXQgaXRzIG9sZCBbaW5kZXhdOyBhCiAqIG5vLW9wIHdoZW4gaXRzIGlkIGlzIGFscmVhZHkgdGhlcmUgKHRoZSBbcmVzdG9yZVdlYXJTcG90XSBwb3N0dXJlLCBuZXZlciBhIGhpc3Rvcnkgc3RlcCkuCiAqLwpmdW4gU2hhZnRWaWV3TW9kZWwucmVzdG9yZVdvcm5TZWN0aW9uKHNlY3Rpb246IFdvcm5TZWN0aW9uLCBpbmRleDogSW50KSB7CiAgICBfd2VhclJlY29yZC51cGRhdGUgeyByZWMgLT4KICAgICAgICByZWMuY29weSh3b3JuU2VjdGlvbnMgPSByZWMud29yblNlY3Rpb25zLndpdGhSZXN0b3JlZChsaXN0T2YoSW5kZXhlZFZhbHVlKGluZGV4LCBzZWN0aW9uKSkpIHsgaXQuaWQgfSkKICAgIH0KfQo=
+package com.android.shaftschematic.ui.viewmodel
+
+import com.android.shaftschematic.geom.WEAR_TRACE_MAX_DEPTH_FRAC
+import com.android.shaftschematic.geom.WEAR_TRACE_MIN_DEPTH_FRAC
+import com.android.shaftschematic.geom.clampPitAcrossFrac
+import com.android.shaftschematic.geom.pitSizeForFactor
+import com.android.shaftschematic.geom.snappedPitSizeFactor
+import com.android.shaftschematic.model.DyePenResult
+import com.android.shaftschematic.model.UndercutReference
+import com.android.shaftschematic.model.WearDiaReading
+import com.android.shaftschematic.model.WearPit
+import com.android.shaftschematic.model.WearRecord
+import com.android.shaftschematic.model.WearSpot
+import com.android.shaftschematic.model.WearSpotReference
+import com.android.shaftschematic.model.WornSection
+import com.android.shaftschematic.pdf.WEAR_STRIP_SIZE_FRAC_MAX
+import com.android.shaftschematic.pdf.WEAR_STRIP_SIZE_FRAC_MIN
+import kotlinx.coroutines.flow.update
+import kotlin.math.max
+import kotlin.math.min
+
+/**
+ * ShaftViewModelWear — extension functions for every wear-record mutator: wear spots, wear
+ * pits, measured-Ø readings, worn sections, and the record's own display settings.
+ *
+ * Extracted from ShaftViewModel to keep the reference-only [WearRecord]'s editing grouped by
+ * concern. All functions are extensions on ShaftViewModel and access internal-visibility
+ * backing fields declared in the primary class file.
+ */
+
+// ── Wear spots (wear areas on liners and bodies) ─────────────────────────────
+
+/**
+ * Add a new wear spot on [hostId] — a liner, or a drawn body run (explicit or bare shaft), by
+ * its resolved component id — with sensible defaults (start 0, no reading). The default length
+ * is 1in (25.4mm), clamped to the host's own length for tiny hosts so a new card never opens
+ * with an out-of-span warning (`wearSpotSpanProblem`). From there the area is sized by typing
+ * its Start / Length or by dragging its start and end bars on the detail canvas.
+ */
+fun ShaftViewModel.addWearSpot(hostId: String) {
+    val hostLengthMm = _spec.value.liners.firstOrNull { it.id == hostId }?.lengthMm
+        ?: _resolvedComponents.value.firstOrNull { it.id == hostId }
+            ?.let { it.endMmPhysical - it.startMmPhysical }
+        ?: 25.4f
+    val defaultLengthMm = min(25.4f, hostLengthMm.coerceAtLeast(0f))
+    _wearRecord.update { rec ->
+        rec.copy(
+            spots = rec.spots + WearSpot(
+                linerId = hostId,
+                startMm = 0f,
+                lengthMm = defaultLengthMm,
+                minDiaMm = 0f,
+                note = "",
+            )
+        )
+    }
+}
+
+/**
+ * Update an existing wear spot's fields by [id]. No-op if the id is not found.
+ *
+ * [startMm]/[lengthMm] are always canonical (host-local AFT-edge mm) — reference
+ * conversion happens in the UI (`LinerWearMath.kt`'s `wearStartToCanonicalMm`) before
+ * this is called. A bar drag on the detail canvas writes through here too, once, on release —
+ * its values already snapped to the drag grid (`WearAreaDragMath.kt`); nothing here snaps.
+ * [startMm] is stored VERBATIM, out-of-span or negative included (a Start
+ * typed against a SET or the liner's FWD edge can land AFT of the liner): no wear-spot field
+ * reverts a typed value (on-device ruling) — the card states the problem
+ * (`wearSpotSpanProblem`, display-only) and the drawing clamps the band to the liner. The
+ * Length field refuses a minus sign and [minDiaMm] has no field (it passes through for older
+ * files), so their non-negative floor never touches a typed value. See [updateWearSpotReference] for the separate, geometry-free "Measure from" setter.
+ */
+fun ShaftViewModel.updateWearSpot(id: String, startMm: Float, lengthMm: Float, minDiaMm: Float, note: String) {
+    _wearRecord.update { rec ->
+        rec.copy(
+            spots = rec.spots.map { spot ->
+                if (spot.id != id) spot else spot.copy(
+                    startMm = startMm,
+                    lengthMm = max(0f, lengthMm),
+                    minDiaMm = max(0f, minDiaMm),
+                    note = note,
+                )
+            }
+        )
+    }
+}
+
+/**
+ * Update a wear spot's authored "Measure from" reference by [id]. Display-only — same
+ * pattern as `updateLinerAuthoredReference`/`updateCouplerBoltSlotReference`: it never
+ * touches [WearSpot.startMm]/[WearSpot.lengthMm], only which reference point the Start
+ * field re-projects against.
+ */
+fun ShaftViewModel.updateWearSpotReference(id: String, reference: WearSpotReference) {
+    _wearRecord.update { rec ->
+        rec.copy(
+            spots = rec.spots.map { spot ->
+                if (spot.id != id || spot.authoredReference == reference) spot
+                else spot.copy(authoredReference = reference)
+            }
+        )
+    }
+}
+
+/**
+ * Name a wear spot by [id] — what runs there ("Packing", "Grounding strap", a typed name), stored
+ * verbatim; blank clears it. Geometry-free, like [updateWearSpotReference].
+ */
+fun ShaftViewModel.updateWearSpotLabel(id: String, label: String) {
+    _wearRecord.update { rec ->
+        rec.copy(
+            spots = rec.spots.map { spot ->
+                if (spot.id != id || spot.label == label) spot else spot.copy(label = label)
+            }
+        )
+    }
+}
+
+/**
+ * Remove a wear spot by [id]. Confirm-free, as authored in the detail-view UI — the page offers
+ * a snackbar Undo that puts the exact spot back ([restoreWearSpot]).
+ */
+fun ShaftViewModel.removeWearSpot(id: String) {
+    _wearRecord.update { rec -> rec.copy(spots = rec.spots.filterNot { it.id == id }) }
+}
+
+/**
+ * Put back a wear spot a delete removed — the snackbar Undo, the `restoreUndercut` pattern: the
+ * exact spot (typed Start / Length / notes verbatim) at its old [index] in the record, and a
+ * no-op when a spot with its id is already there (a history Undo got there first). Not a
+ * history step of its own: it is the delete's own Undo, and as a step it could fold in an edit
+ * coalesced with the delete.
+ */
+fun ShaftViewModel.restoreWearSpot(spot: WearSpot, index: Int) {
+    _wearRecord.update { rec ->
+        rec.copy(spots = rec.spots.withRestored(listOf(IndexedValue(index, spot))) { it.id })
+    }
+}
+
+/**
+ * The list with each of [removed] put back at its old index, in ascending index order so each
+ * lands where it was; an item whose id is already present is skipped. Shared by every wear
+ * snackbar Undo.
+ */
+internal fun <T> List<T>.withRestored(removed: List<IndexedValue<T>>, idOf: (T) -> String): List<T> {
+    val present = mapTo(HashSet()) { idOf(it) }
+    val back = removed.filter { idOf(it.value) !in present }.sortedBy { it.index }
+    if (back.isEmpty()) return this
+    val out = toMutableList()
+    back.forEach { (i, item) -> if (i in 0..out.size) out.add(i, item) else out.add(item) }
+    return out
+}
+
+// ── Wear pits (the "X" markers) ───────────────────────────────────────────────
+// Stored in the same reference-only [WearRecord] as wear spots (so they ride the same
+// autosave/snapshot/import paths) and keyed the same way, by *resolved component id* — a pit
+// can sit on a liner, taper, or body (explicit or auto); a spot on a liner or body. No geometry side
+// effects; orphan pits (component no longer resolves) are skipped at the render layer, same
+// posture as runout readings. See model/WearSpot.kt (WearPit) and geom/WearPitMath.kt.
+
+/**
+ * Drop a new pit "X" on [componentId] at component-local [axialMm] (from the AFT edge) and
+ * [acrossFrac] (0 = top outline .. 1 = bottom), drawn at [sizeFactor] × the Small X — the
+ * inspection page's size slider, stored verbatim on the pit and kept until it is removed. The
+ * nearer of Small / Large is recorded beside it for builds that predate the slider. `acrossFrac`
+ * is clamped to the interior band ([clampPitAcrossFrac]) and `axialMm` to non-negative.
+ */
+fun ShaftViewModel.addWearPit(componentId: String, axialMm: Float, acrossFrac: Float, sizeFactor: Float) {
+    _wearRecord.update { rec ->
+        rec.copy(
+            pits = rec.pits + WearPit(
+                componentId = componentId,
+                axialMm = max(0f, axialMm),
+                acrossFrac = clampPitAcrossFrac(acrossFrac),
+                size = pitSizeForFactor(sizeFactor),
+                sizeFactor = sizeFactor,
+            )
+        )
+    }
+}
+
+/**
+ * The inspection page's X-size slider: the size the NEXT placed pit takes. Session state only —
+ * it carries from one component's page to the next, and is in no document and no history.
+ */
+fun ShaftViewModel.setWearPitBrushSizeFactor(factor: Float) {
+    _wearPitBrushSizeFactor.value = snappedPitSizeFactor(factor)
+}
+
+/** Remove a pit by [id]. Confirm-free — the detail canvas removes a pit by tapping its "X". */
+fun ShaftViewModel.removeWearPit(id: String) {
+    _wearRecord.update { rec -> rec.copy(pits = rec.pits.filterNot { it.id == id }) }
+}
+
+/** Remove every pit in [ids] in ONE write — the detail page's "Clear all pits". */
+fun ShaftViewModel.removeWearPits(ids: Set<String>) {
+    if (ids.isEmpty()) return
+    _wearRecord.update { rec -> rec.copy(pits = rec.pits.filterNot { it.id in ids }) }
+}
+
+/**
+ * Put back the pits a "Clear all pits" removed, each at its old index (the [restoreWearSpot]
+ * posture: exact pits, ids already present skipped, never a history step).
+ */
+fun ShaftViewModel.restoreWearPits(pits: List<IndexedValue<WearPit>>) {
+    _wearRecord.update { rec -> rec.copy(pits = rec.pits.withRestored(pits) { it.id }) }
+}
+
+// ── Wear diameter readings (measured-Ø callouts) ─────────────────────────────
+// Same reference-only posture and storage as pits: keyed by resolved component id,
+// component-local axial position, no geometry side effects, render-layer orphans.
+// See model/WearSpot.kt (WearDiaReading) and geom/WearDiaCalloutLayout.kt.
+
+/**
+ * Record a measured diameter [diaMm] on [componentId] at component-local [axialMm]
+ * (from the AFT edge). [diaMm] is stored verbatim — user inputs are sacred; only the
+ * tap-derived [axialMm] is coerced non-negative (coarse-gesture clamp).
+ */
+fun ShaftViewModel.addWearDiaReading(componentId: String, axialMm: Float, diaMm: Float) {
+    _wearRecord.update { rec ->
+        rec.copy(
+            diaReadings = rec.diaReadings + WearDiaReading(
+                componentId = componentId,
+                axialMm = max(0f, axialMm),
+                diaMm = diaMm,
+            )
+        )
+    }
+}
+
+/** Replace an existing reading's measured value by [id]. No-op if the id is absent. */
+fun ShaftViewModel.updateWearDiaReading(id: String, diaMm: Float) {
+    _wearRecord.update { rec ->
+        rec.copy(diaReadings = rec.diaReadings.map { if (it.id == id) it.copy(diaMm = diaMm) else it })
+    }
+}
+
+/** Remove a reading by [id]. Confirm-free — deleted from its edit dialog. */
+fun ShaftViewModel.removeWearDiaReading(id: String) {
+    _wearRecord.update { rec -> rec.copy(diaReadings = rec.diaReadings.filterNot { it.id == id }) }
+}
+
+// ── Wear sheet display settings ──────────────────────────────────────────────
+
+/**
+ * Pin this job's worn-profile trace exaggeration ([WearRecord.traceDepthFrac]), clamped to
+ * [WEAR_TRACE_MIN_DEPTH_FRAC]..[WEAR_TRACE_MAX_DEPTH_FRAC]; `null` clears the override so
+ * the document follows the Settings → Drawing default again.
+ *
+ * Display-only styling for the wear drawing, the undercut-exaggeration posture: the trace
+ * never draws shallower than true scale and stored/printed Ø values never move, so the
+ * golden rule is untouched — but it is per-document, so it lives in the record.
+ */
+fun ShaftViewModel.setWearTraceDepthFrac(frac: Float?) {
+    val clamped = frac?.coerceIn(WEAR_TRACE_MIN_DEPTH_FRAC, WEAR_TRACE_MAX_DEPTH_FRAC)
+    _wearRecord.update { rec ->
+        if (rec.traceDepthFrac == clamped) rec else rec.copy(traceDepthFrac = clamped)
+    }
+}
+
+/**
+ * Elect which components get a broken-out detail strip on the wear sheet
+ * ([WearRecord.stripComponentIds] — resolved component ids: liners, tapers, bodies).
+ * `null` restores the default election (every drawable liner); an empty list prints no
+ * strips at all.
+ *
+ * Layout-only, reference-only: no geometry side effects, and ids that no longer resolve are
+ * skipped when the sheet is drawn rather than pruned here (the pit/reading posture).
+ */
+fun ShaftViewModel.setWearStripComponents(ids: List<String>?) {
+    _wearRecord.update { rec ->
+        if (rec.stripComponentIds == ids) rec else rec.copy(stripComponentIds = ids)
+    }
+}
+
+/**
+ * Show or hide the wear sheet's whole-shaft profile band ([WearRecord.showShaftProfile]).
+ * Hiding it hands that vertical budget to the detail strips; the header, dye-pen row, and
+ * elected strips are unaffected. Layout-only, per document.
+ */
+fun ShaftViewModel.setWearShowShaftProfile(show: Boolean) {
+    _wearRecord.update { rec ->
+        if (rec.showShaftProfile == show) rec else rec.copy(showShaftProfile = show)
+    }
+}
+
+/**
+ * Print the wear sheet's detail strips at the shaft's own page scale rather than stretched
+ * toward the content width ([WearRecord.compactStrips]). The sheet keeps ONE shared strip scale
+ * either way; this only lowers its ceiling. Layout-only, per document.
+ */
+fun ShaftViewModel.setWearCompactStrips(compact: Boolean) {
+    _wearRecord.update { rec ->
+        if (rec.compactStrips == compact) rec else rec.copy(compactStrips = compact)
+    }
+}
+
+/**
+ * Scale the wear sheet's detail strips ([WearRecord.stripSizeFrac]), clamped to
+ * [WEAR_STRIP_SIZE_FRAC_MIN]..[WEAR_STRIP_SIZE_FRAC_MAX]; 1 is the height the page's own row
+ * budget gives a strip (`wearRowHeightCapPt`).
+ *
+ * Display-only, per document: it moves the strips' height ceiling and nothing else — no stored
+ * or printed measurement changes.
+ */
+fun ShaftViewModel.setWearStripSizeFrac(frac: Float) {
+    val clamped = frac.coerceIn(WEAR_STRIP_SIZE_FRAC_MIN, WEAR_STRIP_SIZE_FRAC_MAX)
+    _wearRecord.update { rec ->
+        if (rec.stripSizeFrac == clamped) rec else rec.copy(stripSizeFrac = clamped)
+    }
+}
+
+/**
+ * Record the dye penetrant inspection's outcome ([WearRecord.dyePenResult]) — printed as
+ * an "X" in the matching PASS/FAIL checkbox on the wear sheet; `null` returns both boxes
+ * to blank for hand-marking. Reference-only, no geometry effect.
+ */
+fun ShaftViewModel.setDyePenResult(result: DyePenResult?) {
+    _wearRecord.update { rec ->
+        if (rec.dyePenResult == result) rec else rec.copy(dyePenResult = result)
+    }
+}
+
+/**
+ * Record the spark test's outcome ([WearRecord.sparkTestResult]) — an "X" in the matching box of
+ * the consolidated sheet's "Spark test:" row; `null` returns both boxes to blank.
+ */
+fun ShaftViewModel.setSparkTestResult(result: DyePenResult?) {
+    _wearRecord.update { rec ->
+        if (rec.sparkTestResult == result) rec else rec.copy(sparkTestResult = result)
+    }
+}
+
+// ── Worn sections (consolidated runout/wear sheet) ────────────────────────────
+// Reference-only, same posture as pits/diaReadings: plain _wearRecord updates, no
+// geometry side effects. Shaft-space canonical (no component key → no orphans).
+// See model/WornSection.kt and docs/contracts/RunoutSheet.md (Worn Sections).
+
+/**
+ * Add a designated worn section. [diaMm] values are the machinist's typed measurements,
+ * stored verbatim in list order. Returns the new id so the editor can follow the row.
+ */
+fun ShaftViewModel.addWornSection(
+    startFromAftMm: Float,
+    lengthMm: Float,
+    diaMm: List<Float>,
+    reference: UndercutReference,
+): String {
+    val section = WornSection(
+        startFromAftMm = max(0f, startFromAftMm),
+        lengthMm = max(0f, lengthMm),
+        diaMm = diaMm,
+        authoredReference = reference,
+    )
+    _wearRecord.update { rec -> rec.copy(wornSections = rec.wornSections + section) }
+    return section.id
+}
+
+/** Replace a section's span and measured values by [id]. No-op if the id is absent. */
+fun ShaftViewModel.updateWornSection(id: String, startFromAftMm: Float, lengthMm: Float, diaMm: List<Float>) {
+    _wearRecord.update { rec ->
+        rec.copy(wornSections = rec.wornSections.map {
+            if (it.id == id) it.copy(
+                startFromAftMm = max(0f, startFromAftMm),
+                lengthMm = max(0f, lengthMm),
+                diaMm = diaMm,
+            ) else it
+        })
+    }
+}
+
+/**
+ * Switch which S.E.T. the Distance field displays against — display metadata only,
+ * canonical position untouched (the WearSpotReference pattern).
+ */
+fun ShaftViewModel.updateWornSectionReference(id: String, reference: UndercutReference) {
+    _wearRecord.update { rec ->
+        rec.copy(wornSections = rec.wornSections.map {
+            if (it.id == id) it.copy(authoredReference = reference) else it
+        })
+    }
+}
+
+/**
+ * Remove a section by [id]. Confirm-free — deleted from its edit dialog; the Output tab offers a
+ * snackbar Undo that puts the exact section back ([restoreWornSection]).
+ */
+fun ShaftViewModel.removeWornSection(id: String) {
+    _wearRecord.update { rec -> rec.copy(wornSections = rec.wornSections.filterNot { it.id == id }) }
+}
+
+/**
+ * Put back a worn section a delete removed — its typed Ø list verbatim, at its old [index]; a
+ * no-op when its id is already there (the [restoreWearSpot] posture, never a history step).
+ */
+fun ShaftViewModel.restoreWornSection(section: WornSection, index: Int) {
+    _wearRecord.update { rec ->
+        rec.copy(wornSections = rec.wornSections.withRestored(listOf(IndexedValue(index, section))) { it.id })
+    }
+}

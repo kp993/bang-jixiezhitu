@@ -1,1 +1,104 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsCgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLmdldFZhbHVlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUubXV0YWJsZVN0YXRlT2YKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5zZXRWYWx1ZQppbXBvcnQgamF2YS51dGlsLkxvY2FsZQppbXBvcnQga290bGluLm1hdGguYWJzCmltcG9ydCBrb3RsaW4ubWF0aC5yb3VuZFRvTG9uZwoKLyoqCiAqIEhvdyBhbiBpbmNoIHZhbHVlIHJlYWRzIGluIGFuIGVkaXRhYmxlIG51bWJlciBmaWVsZCDigJQgU2V0dGluZ3Mg4oaSIFVuaXRzIOKGkiAiSW5jaCBmaWVsZHMgc2hvdyIuCiAqCiAqIFRoZSBjaG9pY2Ugb25seSBkZWNpZGVzIHZhbHVlcyB0aGF0IHNpdCBvbiB0aGUgW0lOQ0hfRklFTERfRlJBQ1RJT05fREVOT01JTkFUT1JdIGdyaWQsIHdoZXJlCiAqIGEgZnJhY3Rpb24gYW5kIGEgZGVjaW1hbCBhcmUgdGhlIFNBTUUgbnVtYmVyIChgMC41YCBpcyBgMS8yYCkuIEEgdmFsdWUgb2ZmIHRoZSBncmlkIChhIHR5cGVkCiAqIGAxMC45OTBgKSByZWFkcyBhcyBhIGRlY2ltYWwgaW4gYm90aCBzdHlsZXMsIGFuZCBhIHZhbHVlIG9uIGl0IG5ldmVyIHJlYWRzIGFzIGEgcm91bmRlZAogKiBkZWNpbWFsIGluIGVpdGhlcjogYDExLzMyYCBzaG93cyBgMTEvMzJgIG9yIGAwLjM0Mzc1YCwgbmV2ZXIgYDAuMzQzOGAuCiAqLwplbnVtIGNsYXNzIEluY2hGaWVsZFN0eWxlIHsKICAgIEZSQUNUSU9OLAogICAgREVDSU1BTDsKCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICAvKiogRnJhY3Rpb25zOiBhIHNob3Agd3JpdGVzIGluY2hlcyBhcyBmcmFjdGlvbnMsIGFuZCB0aGUgZmllbGQgc2hvd3Mgd2hhdCB3YXMgdHlwZWQuICovCiAgICAgICAgdmFsIERlZmF1bHQ6IEluY2hGaWVsZFN0eWxlID0gRlJBQ1RJT04KCiAgICAgICAgZnVuIGZyb21OYW1lKG5hbWU6IFN0cmluZz8pOiBJbmNoRmllbGRTdHlsZSA9CiAgICAgICAgICAgIGVudHJpZXMuZmlyc3RPck51bGwgeyBpdC5uYW1lID09IG5hbWUgfSA/OiBEZWZhdWx0CiAgICB9Cn0KCi8qKiBUaGUgZmluZXN0IGZyYWN0aW9uIGFuIGluY2ggZmllbGQgc2hvd3Mg4oCUIHRoZSBzaG9wJ3MgZmluZXN0IHN0ZXAgKG9uLWRldmljZSBydWxpbmcpLiAqLwpjb25zdCB2YWwgSU5DSF9GSUVMRF9GUkFDVElPTl9ERU5PTUlOQVRPUiA9IDMyCgovKioKICogSG93IGZhciBmcm9tIHRoZSBncmlkIGEgc3RvcmVkIHZhbHVlIG1heSBzaXQgYW5kIHN0aWxsIHJlYWQgYXMgaXRzIGZyYWN0aW9uLCBpbiBpbmNoZXMuCiAqCiAqIENvdmVycyBgRmxvYXRgIHN0b3JhZ2U6IGF0IHNoYWZ0IGxlbmd0aHMgYSBtaWxsaW1ldHJlIGBGbG9hdGAgaG9sZHMgYWJvdXQgMC4wMDAwMuKAsywgYW5kIGEKICogRldELXJlZmVyZW5jZWQgZGlzdGFuY2UgcmUtZGVyaXZlZCBmcm9tIHR3byBzdG9yZWQgdmFsdWVzIGNhcnJpZXMgdGhlIGVycm9yIG9mIGJvdGguIFRoZSBvbmx5CiAqIHR5cGVkIGRlY2ltYWxzIGluc2lkZSBpdCBhcmUgYW4gb2RkIDMybmQgd3JpdHRlbiB0byBmb3VyIHBsYWNlcyAoYDAuMDMxM2AgZm9yIDEvMzIpLgogKi8KY29uc3QgdmFsIElOQ0hfRklFTERfR1JJRF9UT0xFUkFOQ0VfSU4gPSAxZS00CgovKioKICogVGhlIHByb2Nlc3Mtd2lkZSBpbmNoLWZpZWxkIHN0eWxlIHRoZSBkaXNwbGF5IGhlbHBlcnMgcmVhZC4gU25hcHNob3Qgc3RhdGUsIHNvIGEgZmllbGQKICogY29tcG9zZWQgZnJvbSBpdCByZWNvbXBvc2VzIHdoZW4gdGhlIHNldHRpbmcgY2hhbmdlcy4gVGhlIE9ORSB3cml0ZXIgaXMgdGhlIHJvb3QgY29sbGVjdG9yCiAqIGluIGBNYWluQWN0aXZpdHlgLCB3aGljaCBmb2xsb3dzIGBTZXR0aW5nc1N0b3JlLmluY2hGaWVsZFN0eWxlRmxvd2AuCiAqLwpvYmplY3QgSW5jaEZpZWxkRGlzcGxheSB7CiAgICB2YXIgc3R5bGU6IEluY2hGaWVsZFN0eWxlIGJ5IG11dGFibGVTdGF0ZU9mKEluY2hGaWVsZFN0eWxlLkRlZmF1bHQpCiAgICAgICAgcHJpdmF0ZSBzZXQKCiAgICBmdW4gdXBkYXRlKG5leHQ6IEluY2hGaWVsZFN0eWxlKSB7CiAgICAgICAgc3R5bGUgPSBuZXh0CiAgICB9Cn0KCi8qKgogKiBUaGUgZWRpdGFibGUgdGV4dCBmb3IgW2luY2hlc10gaW4gYW4gaW5jaCBmaWVsZC4KICoKICogLSBPbiB0aGUgMS8zMiBncmlkOiBhIHJlZHVjZWQgc2hvcCBmcmFjdGlvbiAoYDEyIDExLzMyYCwgYDMvNGAsIGAxMmApIHVuZGVyCiAqICAgW0luY2hGaWVsZFN0eWxlLkZSQUNUSU9OXSwgb3IgdGhlIGdyaWQgdmFsdWUncyBleGFjdCBkZWNpbWFsIChgMTIuMzQzNzVgKSB1bmRlcgogKiAgIFtJbmNoRmllbGRTdHlsZS5ERUNJTUFMXS4KICogLSBPZmYgdGhlIGdyaWQ6IFtkZWNpbWFsUGxhY2VzXSBkZWNpbWFscywgdHJhaWxpbmcgemVyb3MgdHJpbW1lZC4KICoKICogRXZlcnkgZm9ybSBwYXJzZXMgYmFjayB0aHJvdWdoIGBwYXJzZUxlbmd0aE1tT3JOdWxsYC4gRm9ybWF0dGVkIGluIFtMb2NhbGUuVVNdIHdoYXRldmVyIHRoZQogKiBkZXZpY2UgbG9jYWxlIChhIGNvbW1hLWRlY2ltYWwgbG9jYWxlJ3MgYDEyLDAwMDBgIHRyaW1zIHRvIGAxMixgLCB3aGljaCB0aGUgcGFyc2VyIHJlZnVzZXMpLAogKiBhbmQgYSB2YWx1ZSB0aGF0IHJvdW5kcyB0byB6ZXJvIHByaW50cyBgMGAsIG5ldmVyIGAtMGAuCiAqLwpmdW4gaW5jaEZpZWxkVGV4dCgKICAgIGluY2hlczogRG91YmxlLAogICAgc3R5bGU6IEluY2hGaWVsZFN0eWxlID0gSW5jaEZpZWxkRGlzcGxheS5zdHlsZSwKICAgIGRlY2ltYWxQbGFjZXM6IEludCA9IDQsCik6IFN0cmluZyB7CiAgICB2YWwgZGVuID0gSU5DSF9GSUVMRF9GUkFDVElPTl9ERU5PTUlOQVRPUgogICAgdmFsIG4gPSAoaW5jaGVzICogZGVuKS5yb3VuZFRvTG9uZygpCiAgICB2YWwgb25HcmlkID0gYWJzKGluY2hlcyAtIG4udG9Eb3VibGUoKSAvIGRlbikgPD0gSU5DSF9GSUVMRF9HUklEX1RPTEVSQU5DRV9JTgogICAgdmFsIHRleHQgPSB3aGVuIHsKICAgICAgICAhb25HcmlkIC0+IHRyaW1tZWREZWNpbWFsKGluY2hlcywgZGVjaW1hbFBsYWNlcykKICAgICAgICBzdHlsZSA9PSBJbmNoRmllbGRTdHlsZS5GUkFDVElPTiAtPiBncmlkRnJhY3Rpb24obiwgZGVuKQogICAgICAgIGVsc2UgLT4gdHJpbW1lZERlY2ltYWwobi50b0RvdWJsZSgpIC8gZGVuLCBFWEFDVF8zMk5EX1BMQUNFUykKICAgIH0KICAgIHJldHVybiBpZiAodGV4dCA9PSAiLTAiKSAiMCIgZWxzZSB0ZXh0Cn0KCi8qKiBEZWNpbWFsIHBsYWNlcyB0aGF0IHdyaXRlIGFueSAzMm5kIGV4YWN0bHkgKGAxLzMyYCA9IGAwLjAzMTI1YCkuICovCnByaXZhdGUgY29uc3QgdmFsIEVYQUNUXzMyTkRfUExBQ0VTID0gNQoKcHJpdmF0ZSBmdW4gdHJpbW1lZERlY2ltYWwodjogRG91YmxlLCBwbGFjZXM6IEludCk6IFN0cmluZyA9CiAgICAiJS4ke3BsYWNlc31mIi5mb3JtYXQoTG9jYWxlLlVTLCB2KS50cmltRW5kKCcwJykudHJpbUVuZCgnLicpLmlmRW1wdHkgeyAiMCIgfQoKLyoqIGBuIC8gZGVuYCBhcyBhIHJlZHVjZWQgbWl4ZWQgZnJhY3Rpb247IHdob2xlIG51bWJlcnMgcHJpbnQgYmFyZS4gKi8KcHJpdmF0ZSBmdW4gZ3JpZEZyYWN0aW9uKG46IExvbmcsIGRlbjogSW50KTogU3RyaW5nIHsKICAgIGlmIChuID09IDBMKSByZXR1cm4gIjAiCiAgICB2YWwgc2lnbiA9IGlmIChuIDwgMCkgIi0iIGVsc2UgIiIKICAgIHZhbCBhID0gYWJzKG4pCiAgICB2YWwgd2hvbGUgPSBhIC8gZGVuCiAgICB2YWwgcmVtID0gYSAlIGRlbgogICAgaWYgKHJlbSA9PSAwTCkgcmV0dXJuICIkc2lnbiR3aG9sZSIKICAgIHZhciBnID0gcmVtCiAgICB2YXIgYiA9IGRlbi50b0xvbmcoKQogICAgd2hpbGUgKGIgIT0gMEwpIHsgdmFsIHQgPSBnICUgYjsgZyA9IGI7IGIgPSB0IH0KICAgIHZhbCBmcmFjID0gIiR7cmVtIC8gZ30vJHtkZW4gLyBnfSIKICAgIHJldHVybiBpZiAod2hvbGUgPT0gMEwpICIkc2lnbiRmcmFjIiBlbHNlICIkc2lnbiR3aG9sZSAkZnJhYyIKfQo=
+package com.android.shaftschematic.util
+
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
+import java.util.Locale
+import kotlin.math.abs
+import kotlin.math.roundToLong
+
+/**
+ * How an inch value reads in an editable number field — Settings → Units → "Inch fields show".
+ *
+ * The choice only decides values that sit on the [INCH_FIELD_FRACTION_DENOMINATOR] grid, where
+ * a fraction and a decimal are the SAME number (`0.5` is `1/2`). A value off the grid (a typed
+ * `10.990`) reads as a decimal in both styles, and a value on it never reads as a rounded
+ * decimal in either: `11/32` shows `11/32` or `0.34375`, never `0.3438`.
+ */
+enum class InchFieldStyle {
+    FRACTION,
+    DECIMAL;
+
+    companion object {
+        /** Fractions: a shop writes inches as fractions, and the field shows what was typed. */
+        val Default: InchFieldStyle = FRACTION
+
+        fun fromName(name: String?): InchFieldStyle =
+            entries.firstOrNull { it.name == name } ?: Default
+    }
+}
+
+/** The finest fraction an inch field shows — the shop's finest step (on-device ruling). */
+const val INCH_FIELD_FRACTION_DENOMINATOR = 32
+
+/**
+ * How far from the grid a stored value may sit and still read as its fraction, in inches.
+ *
+ * Covers `Float` storage: at shaft lengths a millimetre `Float` holds about 0.00002″, and a
+ * FWD-referenced distance re-derived from two stored values carries the error of both. The only
+ * typed decimals inside it are an odd 32nd written to four places (`0.0313` for 1/32).
+ */
+const val INCH_FIELD_GRID_TOLERANCE_IN = 1e-4
+
+/**
+ * The process-wide inch-field style the display helpers read. Snapshot state, so a field
+ * composed from it recomposes when the setting changes. The ONE writer is the root collector
+ * in `MainActivity`, which follows `SettingsStore.inchFieldStyleFlow`.
+ */
+object InchFieldDisplay {
+    var style: InchFieldStyle by mutableStateOf(InchFieldStyle.Default)
+        private set
+
+    fun update(next: InchFieldStyle) {
+        style = next
+    }
+}
+
+/**
+ * The editable text for [inches] in an inch field.
+ *
+ * - On the 1/32 grid: a reduced shop fraction (`12 11/32`, `3/4`, `12`) under
+ *   [InchFieldStyle.FRACTION], or the grid value's exact decimal (`12.34375`) under
+ *   [InchFieldStyle.DECIMAL].
+ * - Off the grid: [decimalPlaces] decimals, trailing zeros trimmed.
+ *
+ * Every form parses back through `parseLengthMmOrNull`. Formatted in [Locale.US] whatever the
+ * device locale (a comma-decimal locale's `12,0000` trims to `12,`, which the parser refuses),
+ * and a value that rounds to zero prints `0`, never `-0`.
+ */
+fun inchFieldText(
+    inches: Double,
+    style: InchFieldStyle = InchFieldDisplay.style,
+    decimalPlaces: Int = 4,
+): String {
+    val den = INCH_FIELD_FRACTION_DENOMINATOR
+    val n = (inches * den).roundToLong()
+    val onGrid = abs(inches - n.toDouble() / den) <= INCH_FIELD_GRID_TOLERANCE_IN
+    val text = when {
+        !onGrid -> trimmedDecimal(inches, decimalPlaces)
+        style == InchFieldStyle.FRACTION -> gridFraction(n, den)
+        else -> trimmedDecimal(n.toDouble() / den, EXACT_32ND_PLACES)
+    }
+    return if (text == "-0") "0" else text
+}
+
+/** Decimal places that write any 32nd exactly (`1/32` = `0.03125`). */
+private const val EXACT_32ND_PLACES = 5
+
+private fun trimmedDecimal(v: Double, places: Int): String =
+    "%.${places}f".format(Locale.US, v).trimEnd('0').trimEnd('.').ifEmpty { "0" }
+
+/** `n / den` as a reduced mixed fraction; whole numbers print bare. */
+private fun gridFraction(n: Long, den: Int): String {
+    if (n == 0L) return "0"
+    val sign = if (n < 0) "-" else ""
+    val a = abs(n)
+    val whole = a / den
+    val rem = a % den
+    if (rem == 0L) return "$sign$whole"
+    var g = rem
+    var b = den.toLong()
+    while (b != 0L) { val t = g % b; g = b; b = t }
+    val frac = "${rem / g}/${den / g}"
+    return if (whole == 0L) "$sign$frac" else "$sign$whole $frac"
+}

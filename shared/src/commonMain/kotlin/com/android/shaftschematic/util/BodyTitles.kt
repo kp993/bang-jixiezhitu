@@ -1,1 +1,18 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsCgppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuQm9keQppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuU2hhZnRTcGVjCgovKiogRGV0ZXJtaW5pc3RpYyBkaXNwbGF5IHRpdGxlcyBmb3IgYm9kaWVzIChhZnTihpJmd2QgcGh5c2ljYWwgb3JkZXIpLiBDdXN0b20gbGFiZWwgd2lucyB3aGVuIHNldC4gKi8KZnVuIGJ1aWxkQm9keVRpdGxlQnlJZChzcGVjOiBTaGFmdFNwZWMpOiBNYXA8U3RyaW5nLCBTdHJpbmc+IHsKICAgIHZhbCBib2RpZXMgPSBzcGVjLmJvZGllcwogICAgaWYgKGJvZGllcy5pc0VtcHR5KCkpIHJldHVybiBlbXB0eU1hcCgpCgogICAgdmFsIHNvcnRlZCA9IGJvZGllcy5zb3J0ZWRXaXRoKGNvbXBhcmVCeTxCb2R5Pih7IGl0LnN0YXJ0RnJvbUFmdE1tIH0sIHsgaXQuaWQgfSkpCiAgICByZXR1cm4gc29ydGVkCiAgICAgICAgLm1hcEluZGV4ZWQgeyBpLCBiIC0+CiAgICAgICAgICAgIHZhbCBsYWJlbCA9IGIubGFiZWw/LnRyaW0oKT8udGFrZUlmIHsgaXQuaXNOb3RFbXB0eSgpIH0KICAgICAgICAgICAgYi5pZCB0byAobGFiZWwgPzogIkJvZHkgIyR7aSArIDF9IikKICAgICAgICB9CiAgICAgICAgLnRvTWFwKCkKfQo=
+package com.android.shaftschematic.util
+
+import com.android.shaftschematic.model.Body
+import com.android.shaftschematic.model.ShaftSpec
+
+/** Deterministic display titles for bodies (aft→fwd physical order). Custom label wins when set. */
+fun buildBodyTitleById(spec: ShaftSpec): Map<String, String> {
+    val bodies = spec.bodies
+    if (bodies.isEmpty()) return emptyMap()
+
+    val sorted = bodies.sortedWith(compareBy<Body>({ it.startFromAftMm }, { it.id }))
+    return sorted
+        .mapIndexed { i, b ->
+            val label = b.label?.trim()?.takeIf { it.isNotEmpty() }
+            b.id to (label ?: "Body #${i + 1}")
+        }
+        .toMap()
+}

@@ -1,1 +1,78 @@
-ewogICJ2ZXJzaW9uIjogMSwKICAicHJlZmVycmVkX3VuaXQiOiAiSU5DSEVTIiwKICAidW5pdF9sb2NrZWQiOiB0cnVlLAogICJqb2JfbnVtYmVyIjogIjgxNDMxOCIsCiAgImN1c3RvbWVyIjogIkhhcmJvcmxpbmUgUHJvcHVsc2lvbiIsCiAgInZlc3NlbCI6ICJNViBTb3VuZCBSdW5uZXIiLAogICJzaGFmdF9wb3NpdGlvbiI6ICJTVEJEIiwKICAibm90ZXMiOiAiW1NBTVBMRV0gRmVycnkgU1RCRDogY29hcnNlIGFmdCB0aHJlYWRzIOKGkiBwcm9wIHRhcGVyIHcvIGtleXdheSDihpIgN1wiIGJvZHkg4oaSIHR3byBsaW5lcnMgKHNlYWwgKyBjdXRsZXNzKSDihpIgZm9yd2FyZCB0YXBlci4iLAogICJzcGVjIjogewogICAgIm92ZXJhbGxMZW5ndGhNbSI6IDMyMDAuMCwKICAgICJib2RpZXMiOiBbCiAgICAgIHsKICAgICAgICAiaWQiOiAiYjEiLAogICAgICAgICJzdGFydEZyb21BZnRNbSI6IDUzMy40LAogICAgICAgICJsZW5ndGhNbSI6IDY2Ni42LAogICAgICAgICJkaWFNbSI6IDE3Ny44CiAgICAgIH0sCiAgICAgIHsKICAgICAgICAiaWQiOiAiYjIiLAogICAgICAgICJzdGFydEZyb21BZnRNbSI6IDIxMDAuMCwKICAgICAgICAibGVuZ3RoTW0iOiA3OTUuMiwKICAgICAgICAiZGlhTW0iOiAxNzcuOAogICAgICB9CiAgICBdLAogICAgInRhcGVycyI6IFsKICAgICAgewogICAgICAgICJpZCI6ICJ0MSIsCiAgICAgICAgInN0YXJ0RnJvbUFmdE1tIjogMTI3LjAsCiAgICAgICAgImxlbmd0aE1tIjogNDA2LjQsCiAgICAgICAgInN0YXJ0RGlhTW0iOiAxNTIuNCwKICAgICAgICAiZW5kRGlhTW0iOiAxNzcuOCwKICAgICAgICAia2V5d2F5V2lkdGhNbSI6IDMxLjc1LAogICAgICAgICJrZXl3YXlEZXB0aE1tIjogMTQuMjg3NSwKICAgICAgICAia2V5d2F5TGVuZ3RoTW0iOiAzMDQuOCwKICAgICAgICAia2V5d2F5U3Bvb25lZCI6IGZhbHNlCiAgICAgIH0sCiAgICAgIHsKICAgICAgICAiaWQiOiAidDIiLAogICAgICAgICJzdGFydEZyb21BZnRNbSI6IDI4OTUuMiwKICAgICAgICAibGVuZ3RoTW0iOiAzMDQuOCwKICAgICAgICAic3RhcnREaWFNbSI6IDE3Ny44LAogICAgICAgICJlbmREaWFNbSI6IDE1Mi40LAogICAgICAgICJrZXl3YXlXaWR0aE1tIjogMzEuNzUsCiAgICAgICAgImtleXdheURlcHRoTW0iOiAxNC4yODc1LAogICAgICAgICJrZXl3YXlMZW5ndGhNbSI6IDIyOC42LAogICAgICAgICJrZXl3YXlTcG9vbmVkIjogZmFsc2UKICAgICAgfQogICAgXSwKICAgICJ0aHJlYWRzIjogWwogICAgICB7CiAgICAgICAgImlkIjogInRoMSIsCiAgICAgICAgInN0YXJ0RnJvbUFmdE1tIjogMC4wLAogICAgICAgICJtYWpvckRpYU1tIjogMTUyLjQsCiAgICAgICAgInBpdGNoTW0iOiA2LjM1LAogICAgICAgICJsZW5ndGhNbSI6IDEyNy4wLAogICAgICAgICJleGNsdWRlRnJvbU9BTCI6IHRydWUsCiAgICAgICAgInRwaSI6IDQuMAogICAgICB9CiAgICBdLAogICAgImxpbmVycyI6IFsKICAgICAgewogICAgICAgICJpZCI6ICJsMSIsCiAgICAgICAgInN0YXJ0RnJvbUFmdE1tIjogMTIwMC4wLAogICAgICAgICJsZW5ndGhNbSI6IDQwMC4wLAogICAgICAgICJvZE1tIjogMTg3LjAsCiAgICAgICAgImxhYmVsIjogIlNlYWwgc2xlZXZlIgogICAgICB9LAogICAgICB7CiAgICAgICAgImlkIjogImwyIiwKICAgICAgICAic3RhcnRGcm9tQWZ0TW0iOiAxNjAwLjAsCiAgICAgICAgImxlbmd0aE1tIjogNTAwLjAsCiAgICAgICAgIm9kTW0iOiAxODYuMCwKICAgICAgICAibGFiZWwiOiAiQ3V0bGVzcyIKICAgICAgfQogICAgXQogIH0KfQo=
+{
+  "version": 1,
+  "preferred_unit": "INCHES",
+  "unit_locked": true,
+  "job_number": "814318",
+  "customer": "Harborline Propulsion",
+  "vessel": "MV Sound Runner",
+  "shaft_position": "STBD",
+  "notes": "[SAMPLE] Ferry STBD: coarse aft threads → prop taper w/ keyway → 7\" body → two liners (seal + cutless) → forward taper.",
+  "spec": {
+    "overallLengthMm": 3200.0,
+    "bodies": [
+      {
+        "id": "b1",
+        "startFromAftMm": 533.4,
+        "lengthMm": 666.6,
+        "diaMm": 177.8
+      },
+      {
+        "id": "b2",
+        "startFromAftMm": 2100.0,
+        "lengthMm": 795.2,
+        "diaMm": 177.8
+      }
+    ],
+    "tapers": [
+      {
+        "id": "t1",
+        "startFromAftMm": 127.0,
+        "lengthMm": 406.4,
+        "startDiaMm": 152.4,
+        "endDiaMm": 177.8,
+        "keywayWidthMm": 31.75,
+        "keywayDepthMm": 14.2875,
+        "keywayLengthMm": 304.8,
+        "keywaySpooned": false
+      },
+      {
+        "id": "t2",
+        "startFromAftMm": 2895.2,
+        "lengthMm": 304.8,
+        "startDiaMm": 177.8,
+        "endDiaMm": 152.4,
+        "keywayWidthMm": 31.75,
+        "keywayDepthMm": 14.2875,
+        "keywayLengthMm": 228.6,
+        "keywaySpooned": false
+      }
+    ],
+    "threads": [
+      {
+        "id": "th1",
+        "startFromAftMm": 0.0,
+        "majorDiaMm": 152.4,
+        "pitchMm": 6.35,
+        "lengthMm": 127.0,
+        "excludeFromOAL": true,
+        "tpi": 4.0
+      }
+    ],
+    "liners": [
+      {
+        "id": "l1",
+        "startFromAftMm": 1200.0,
+        "lengthMm": 400.0,
+        "odMm": 187.0,
+        "label": "Seal sleeve"
+      },
+      {
+        "id": "l2",
+        "startFromAftMm": 1600.0,
+        "lengthMm": 500.0,
+        "odMm": 186.0,
+        "label": "Cutless"
+      }
+    ]
+  }
+}

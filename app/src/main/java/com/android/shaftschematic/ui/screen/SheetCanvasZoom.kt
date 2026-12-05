@@ -1,1 +1,94 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5zY3JlZW4KCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uZ2VzdHVyZXMuVHJhbnNmb3JtYWJsZVN0YXRlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uZ2VzdHVyZXMudHJhbnNmb3JtYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5TdGFibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5nZXRWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLm11dGFibGVGbG9hdFN0YXRlT2YKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5tdXRhYmxlU3RhdGVPZgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnJlbWVtYmVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuc2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuTW9kaWZpZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ2VvbWV0cnkuT2Zmc2V0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLmdyYXBoaWNzTGF5ZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkubGF5b3V0Lm9uU2l6ZUNoYW5nZWQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5JbnRTaXplCgovKioKICogUGluY2gtem9vbSBmb3IgYSB3aG9sZS1zaGFmdCB0YWIgY2FudmFzICh0aGUgV2VhciBhbmQgVW5kZXJjdXQgb3ZlcnZpZXdzOyBvbi1kZXZpY2UgcmVwb3J0OiBhCiAqIHNob3J0IGxpbmVyIG9uIGEgbG9uZyBzaGFmdCB3YXMgdG9vIHNtYWxsIHRvIHRhcCkuIFRoZSBwYXR0ZXJuIG9mIHRoZSBSdW5vdXQgcHJldmlldyBhbmQgdGhlCiAqIHR3byBkZXRhaWwgcGFnZXM6IHRoZSB0cmFuc2Zvcm0gZHJpdmVzIHRoZSBDYW52YXMgYGdyYXBoaWNzTGF5ZXJgIOKAlCBzY2FsZSBhYm91dCB0aGUgY2VudHJlCiAqIHBpdm90LCB0aGVuIHRyYW5zbGF0ZSDigJQgYW5kIGEgdGFwIGlzIG1hcHBlZCBiYWNrIHRocm91Z2ggW3RvQ2FudmFzXSBiZWZvcmUgaXQgaXMgaGl0LXRlc3RlZC4KICoKICogVW5saWtlIHRob3NlLCBhbiBvdmVydmlldyBzaXRzIGluIHRoZSB0YWIncyBzY3JvbGxpbmcgY29sdW1uIG9uIGEgcGhvbmUsIHNvIGEgT05FLWZpbmdlciBkcmFnCiAqIHBhbnMgb25seSB3aGlsZSB6b29tZWQgaW4gKFtpc1pvb21lZF0pOyBhdCAxw5cgaXQgc2Nyb2xscyB0aGUgcGFnZSBhcyBpdCBhbHdheXMgZGlkLiBUaGUgc2NhbGUKICogcnVucyAxw5figJNbTUFYX1NDQUxFXSAodGhlIHdob2xlIGRyYXdpbmcgaXMgYWxyZWFkeSBvbiBzY3JlZW4gYXQgMcOXKSwgYW5kIHRoZSBwYW4gaXMgaGVsZCBzbyB0aGUKICogZHJhd2luZyBuZXZlciBsZWF2ZXMgaXRzIGJveC4gU2NyZWVuIHN0YXRlIG9ubHkg4oCUIG5vdGhpbmcgaGVyZSByZWFjaGVzIGEgZG9jdW1lbnQuCiAqLwpAU3RhYmxlCmludGVybmFsIGNsYXNzIFNoZWV0Q2FudmFzWm9vbSB7CiAgICB2YXIgc2NhbGUgYnkgbXV0YWJsZUZsb2F0U3RhdGVPZigxZikKICAgICAgICBwcml2YXRlIHNldAogICAgdmFyIG9mZnNldCBieSBtdXRhYmxlU3RhdGVPZihPZmZzZXQuWmVybykKICAgICAgICBwcml2YXRlIHNldAogICAgcHJpdmF0ZSB2YXIgYm94U2l6ZSBieSBtdXRhYmxlU3RhdGVPZihJbnRTaXplLlplcm8pCgogICAgdmFsIGlzWm9vbWVkOiBCb29sZWFuIGdldCgpID0gc2NhbGUgPiAxZgoKICAgIHZhbCB0cmFuc2Zvcm1TdGF0ZSA9IFRyYW5zZm9ybWFibGVTdGF0ZSB7IHpvb21DaGFuZ2UsIHBhbkNoYW5nZSwgXyAtPiB0cmFuc2Zvcm0oem9vbUNoYW5nZSwgcGFuQ2hhbmdlKSB9CgogICAgZnVuIHRyYW5zZm9ybSh6b29tQ2hhbmdlOiBGbG9hdCwgcGFuQ2hhbmdlOiBPZmZzZXQpIHsKICAgICAgICBzY2FsZSA9IChzY2FsZSAqIHpvb21DaGFuZ2UpLmNvZXJjZUluKDFmLCBNQVhfU0NBTEUpCiAgICAgICAgb2Zmc2V0ID0gY2xhbXBlZFNoZWV0Wm9vbU9mZnNldChvZmZzZXQgKyBwYW5DaGFuZ2UsIHNjYWxlLCBib3hTaXplKQogICAgfQoKICAgIGZ1biBvbkJveFNpemUoc2l6ZTogSW50U2l6ZSkgewogICAgICAgIGJveFNpemUgPSBzaXplCiAgICAgICAgb2Zmc2V0ID0gY2xhbXBlZFNoZWV0Wm9vbU9mZnNldChvZmZzZXQsIHNjYWxlLCBzaXplKQogICAgfQoKICAgIC8qKiBbcmF3XSAoYSB0b3VjaCBpbiB0aGUgYm94KSBpbiB0aGUgdW50cmFuc2Zvcm1lZCBjYW52YXMgdGhlIGRyYXdpbmcgd2FzIGxhaWQgb3V0IGluLiAqLwogICAgZnVuIHRvQ2FudmFzKHJhdzogT2Zmc2V0LCBzaXplOiBJbnRTaXplKTogT2Zmc2V0ID0gc2hlZXRab29tVG9DYW52YXMocmF3LCBzaXplLCBzY2FsZSwgb2Zmc2V0KQoKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIGNvbnN0IHZhbCBNQVhfU0NBTEUgPSA2ZgogICAgfQp9CgpAQ29tcG9zYWJsZQppbnRlcm5hbCBmdW4gcmVtZW1iZXJTaGVldENhbnZhc1pvb20oKTogU2hlZXRDYW52YXNab29tID0gcmVtZW1iZXIgeyBTaGVldENhbnZhc1pvb20oKSB9CgovKiogVGhlIGdlc3R1cmVzLCBvbiB0aGUgYm94IHRoYXQgb3ducyB0aGUgdGFwIGhhbmRsZXI6IHBpbmNoIGFsd2F5cywgb25lLWZpbmdlciBwYW4gd2hpbGUgem9vbWVkLiAqLwppbnRlcm5hbCBmdW4gTW9kaWZpZXIuc2hlZXRDYW52YXNab29tR2VzdHVyZXMoem9vbTogU2hlZXRDYW52YXNab29tKTogTW9kaWZpZXIgPQogICAgb25TaXplQ2hhbmdlZCh6b29tOjpvbkJveFNpemUpLnRyYW5zZm9ybWFibGUoem9vbS50cmFuc2Zvcm1TdGF0ZSwgY2FuUGFuID0geyB6b29tLmlzWm9vbWVkIH0pCgovKiogVGhlIHRyYW5zZm9ybSwgb24gdGhlIENhbnZhcyBpdHNlbGYuICovCmludGVybmFsIGZ1biBNb2RpZmllci5zaGVldENhbnZhc1pvb21MYXllcih6b29tOiBTaGVldENhbnZhc1pvb20pOiBNb2RpZmllciA9CiAgICBncmFwaGljc0xheWVyKAogICAgICAgIHNjYWxlWCA9IHpvb20uc2NhbGUsCiAgICAgICAgc2NhbGVZID0gem9vbS5zY2FsZSwKICAgICAgICB0cmFuc2xhdGlvblggPSB6b29tLm9mZnNldC54LAogICAgICAgIHRyYW5zbGF0aW9uWSA9IHpvb20ub2Zmc2V0LnksCiAgICApCgovKioKICogVGhlIHBhbiB0aGF0IGtlZXBzIGEgZHJhd2luZyBzY2FsZWQgYnkgW3NjYWxlXSBhYm91dCBpdHMgY2VudHJlIGNvdmVyaW5nIGl0cyBbc2l6ZV0gYm94OiBhdAogKiBtb3N0IGhhbGYgdGhlIG92ZXJoYW5nIGVhY2ggd2F5LCBub25lIGF0IDHDly4KICovCmludGVybmFsIGZ1biBjbGFtcGVkU2hlZXRab29tT2Zmc2V0KG9mZnNldDogT2Zmc2V0LCBzY2FsZTogRmxvYXQsIHNpemU6IEludFNpemUpOiBPZmZzZXQgewogICAgaWYgKHNjYWxlIDw9IDFmKSByZXR1cm4gT2Zmc2V0Llplcm8KICAgIHZhbCBtYXhYID0gKHNjYWxlIC0gMWYpICogc2l6ZS53aWR0aCAvIDJmCiAgICB2YWwgbWF4WSA9IChzY2FsZSAtIDFmKSAqIHNpemUuaGVpZ2h0IC8gMmYKICAgIHJldHVybiBPZmZzZXQob2Zmc2V0LnguY29lcmNlSW4oLW1heFgsIG1heFgpLCBvZmZzZXQueS5jb2VyY2VJbigtbWF4WSwgbWF4WSkpCn0KCi8qKiBJbnZlcnRzIHRoZSBgZ3JhcGhpY3NMYXllcmAgdHJhbnNmb3JtOiB1bmRvIHRoZSB0cmFuc2xhdGlvbiwgdGhlbiB0aGUgc2NhbGUgYWJvdXQgdGhlIGNlbnRyZS4gKi8KaW50ZXJuYWwgZnVuIHNoZWV0Wm9vbVRvQ2FudmFzKHJhdzogT2Zmc2V0LCBzaXplOiBJbnRTaXplLCBzY2FsZTogRmxvYXQsIG9mZnNldDogT2Zmc2V0KTogT2Zmc2V0IHsKICAgIHZhbCBwaXZvdFggPSBzaXplLndpZHRoIC8gMmYKICAgIHZhbCBwaXZvdFkgPSBzaXplLmhlaWdodCAvIDJmCiAgICByZXR1cm4gT2Zmc2V0KAogICAgICAgIChyYXcueCAtIG9mZnNldC54IC0gcGl2b3RYKSAvIHNjYWxlICsgcGl2b3RYLAogICAgICAgIChyYXcueSAtIG9mZnNldC55IC0gcGl2b3RZKSAvIHNjYWxlICsgcGl2b3RZLAogICAgKQp9Cg==
+package com.android.shaftschematic.ui.screen
+
+import androidx.compose.foundation.gestures.TransformableState
+import androidx.compose.foundation.gestures.transformable
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.Stable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableFloatStateOf
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.layout.onSizeChanged
+import androidx.compose.ui.unit.IntSize
+
+/**
+ * Pinch-zoom for a whole-shaft tab canvas (the Wear and Undercut overviews; on-device report: a
+ * short liner on a long shaft was too small to tap). The pattern of the Runout preview and the
+ * two detail pages: the transform drives the Canvas `graphicsLayer` — scale about the centre
+ * pivot, then translate — and a tap is mapped back through [toCanvas] before it is hit-tested.
+ *
+ * Unlike those, an overview sits in the tab's scrolling column on a phone, so a ONE-finger drag
+ * pans only while zoomed in ([isZoomed]); at 1× it scrolls the page as it always did. The scale
+ * runs 1×–[MAX_SCALE] (the whole drawing is already on screen at 1×), and the pan is held so the
+ * drawing never leaves its box. Screen state only — nothing here reaches a document.
+ */
+@Stable
+internal class SheetCanvasZoom {
+    var scale by mutableFloatStateOf(1f)
+        private set
+    var offset by mutableStateOf(Offset.Zero)
+        private set
+    private var boxSize by mutableStateOf(IntSize.Zero)
+
+    val isZoomed: Boolean get() = scale > 1f
+
+    val transformState = TransformableState { zoomChange, panChange, _ -> transform(zoomChange, panChange) }
+
+    fun transform(zoomChange: Float, panChange: Offset) {
+        scale = (scale * zoomChange).coerceIn(1f, MAX_SCALE)
+        offset = clampedSheetZoomOffset(offset + panChange, scale, boxSize)
+    }
+
+    fun onBoxSize(size: IntSize) {
+        boxSize = size
+        offset = clampedSheetZoomOffset(offset, scale, size)
+    }
+
+    /** [raw] (a touch in the box) in the untransformed canvas the drawing was laid out in. */
+    fun toCanvas(raw: Offset, size: IntSize): Offset = sheetZoomToCanvas(raw, size, scale, offset)
+
+    companion object {
+        const val MAX_SCALE = 6f
+    }
+}
+
+@Composable
+internal fun rememberSheetCanvasZoom(): SheetCanvasZoom = remember { SheetCanvasZoom() }
+
+/** The gestures, on the box that owns the tap handler: pinch always, one-finger pan while zoomed. */
+internal fun Modifier.sheetCanvasZoomGestures(zoom: SheetCanvasZoom): Modifier =
+    onSizeChanged(zoom::onBoxSize).transformable(zoom.transformState, canPan = { zoom.isZoomed })
+
+/** The transform, on the Canvas itself. */
+internal fun Modifier.sheetCanvasZoomLayer(zoom: SheetCanvasZoom): Modifier =
+    graphicsLayer(
+        scaleX = zoom.scale,
+        scaleY = zoom.scale,
+        translationX = zoom.offset.x,
+        translationY = zoom.offset.y,
+    )
+
+/**
+ * The pan that keeps a drawing scaled by [scale] about its centre covering its [size] box: at
+ * most half the overhang each way, none at 1×.
+ */
+internal fun clampedSheetZoomOffset(offset: Offset, scale: Float, size: IntSize): Offset {
+    if (scale <= 1f) return Offset.Zero
+    val maxX = (scale - 1f) * size.width / 2f
+    val maxY = (scale - 1f) * size.height / 2f
+    return Offset(offset.x.coerceIn(-maxX, maxX), offset.y.coerceIn(-maxY, maxY))
+}
+
+/** Inverts the `graphicsLayer` transform: undo the translation, then the scale about the centre. */
+internal fun sheetZoomToCanvas(raw: Offset, size: IntSize, scale: Float, offset: Offset): Offset {
+    val pivotX = size.width / 2f
+    val pivotY = size.height / 2f
+    return Offset(
+        (raw.x - offset.x - pivotX) / scale + pivotX,
+        (raw.y - offset.y - pivotY) / scale + pivotY,
+    )
+}

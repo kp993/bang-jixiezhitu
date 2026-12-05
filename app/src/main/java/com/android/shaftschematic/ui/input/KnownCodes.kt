@@ -1,1 +1,44 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5pbnB1dAoKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5pbnB1dC5UZXh0RmllbGRWYWx1ZQoKLyoqCiAqIFNob3AgY29kZXMgYSBuYW1lIGZpZWxkIGFsd2F5cyB3cml0ZXMgaW4gY2FwaXRhbHMsIG1hdGNoZWQgYXMgV0hPTEUgd29yZHMgaW4gYW55IGNhc2U6ICJhY21lCiAqIGJjIiDihpIgImFjbWUgQkMiLCB3aGlsZSAiYmNkIiBvciAiYWJjIiBpcyBsZWZ0IGFsb25lLiBBZGQgYSBjb2RlIGhlcmUgYW5kIGV2ZXJ5IG5hbWUgZmllbGQKICogcmFpc2VzIGl0LgogKi8KdmFsIEtOT1dOX0NPREVTOiBTZXQ8U3RyaW5nPiA9IHNldE9mKAogICAgIk5DIiwgIk5GIiwgIlVOQyIsICJVTkYiLCAiTlBUIiwgLy8gdGhyZWFkIHNlcmllcwogICAgIkJDIiwgLy8gYm9sdCBjaXJjbGUKICAgICJPRCIsICJJRCIsCiAgICAiU0tGIiwKICAgICJMTEMiLAopCgovKioKICogW3ZhbHVlXSB3aXRoIGV2ZXJ5IFtLTk9XTl9DT0RFU10gd29yZCBpbiBjYXBpdGFscy4gTm90aGluZyBlbHNlIGNoYW5nZXMsIGFuZCB0aGUgbGVuZ3RoIG5ldmVyCiAqIGNoYW5nZXMsIHNvIHRoZSBjdXJzb3Igb3Igc2VsZWN0aW9uIHN0YXlzIHdoZXJlIGl0IHdhcy4KICoKICogV2hpbGUgdGhlIHVzZXIgaXMgdHlwaW5nIChbZmluaXNoZWRdIGZhbHNlKSBhIHdvcmQgdGhhdCBydW5zIHRvIHRoZSBlbmQgb2YgdGhlIHRleHQgaXMgbGVmdCBhcwogKiBpdCBpcyDigJQgaXQgbWF5IGJlIHRoZSBzdGFydCBvZiBhIGxvbmdlciB3b3JkICgidW5jIiBvbiB0aGUgd2F5IHRvICJ1bmNsZSIpIOKAlCBhbmQgaXMgcmFpc2VkIG9uY2UgYQogKiBzcGFjZSBvciBwdW5jdHVhdGlvbiBmb2xsb3dzIGl0LiBBIGZpZWxkIGNhbGxzIHRoaXMgd2l0aCBbZmluaXNoZWRdIHRydWUgd2hlcmUgaXQgc2F2ZXMsIHNvIGEKICogY29kZSB0eXBlZCBsYXN0IGlzIHJhaXNlZCB0b28uCiAqLwpmdW4gcmFpc2VLbm93bkNvZGVzKHZhbHVlOiBUZXh0RmllbGRWYWx1ZSwgZmluaXNoZWQ6IEJvb2xlYW4gPSBmYWxzZSk6IFRleHRGaWVsZFZhbHVlID0KICAgIHJhaXNlS25vd25Db2Rlcyh2YWx1ZS50ZXh0LCBmaW5pc2hlZCkubGV0IHsgaWYgKGl0ID09IHZhbHVlLnRleHQpIHZhbHVlIGVsc2UgdmFsdWUuY29weSh0ZXh0ID0gaXQpIH0KCi8qKiBTZWUgdGhlIFtUZXh0RmllbGRWYWx1ZV0gb3ZlcmxvYWQ7IHRoZSBzYW1lIHJ1bGUgZm9yIGEgcGxhaW4tdGV4dCBmaWVsZC4gKi8KZnVuIHJhaXNlS25vd25Db2Rlcyh0ZXh0OiBTdHJpbmcsIGZpbmlzaGVkOiBCb29sZWFuID0gZmFsc2UpOiBTdHJpbmcgewogICAgaWYgKHRleHQuaXNFbXB0eSgpKSByZXR1cm4gdGV4dAogICAgdmFsIG91dCA9IFN0cmluZ0J1aWxkZXIodGV4dCkKICAgIHZhciBpID0gMAogICAgd2hpbGUgKGkgPCB0ZXh0Lmxlbmd0aCkgewogICAgICAgIGlmICghdGV4dFtpXS5pc0xldHRlck9yRGlnaXQoKSkgeyBpKys7IGNvbnRpbnVlIH0KICAgICAgICB2YWwgc3RhcnQgPSBpCiAgICAgICAgd2hpbGUgKGkgPCB0ZXh0Lmxlbmd0aCAmJiB0ZXh0W2ldLmlzTGV0dGVyT3JEaWdpdCgpKSBpKysKICAgICAgICBpZiAoaSA9PSB0ZXh0Lmxlbmd0aCAmJiAhZmluaXNoZWQpIGJyZWFrCiAgICAgICAgdmFsIHVwcGVyID0gdGV4dC5zdWJzdHJpbmcoc3RhcnQsIGkpLnVwcGVyY2FzZSgpCiAgICAgICAgaWYgKHVwcGVyLmxlbmd0aCA9PSBpIC0gc3RhcnQgJiYgdXBwZXIgaW4gS05PV05fQ09ERVMpIG91dC5yZXBsYWNlKHN0YXJ0LCBpLCB1cHBlcikKICAgIH0KICAgIHJldHVybiBvdXQudG9TdHJpbmcoKQp9Cg==
+package com.android.shaftschematic.ui.input
+
+import androidx.compose.ui.text.input.TextFieldValue
+
+/**
+ * Shop codes a name field always writes in capitals, matched as WHOLE words in any case: "acme
+ * bc" → "acme BC", while "bcd" or "abc" is left alone. Add a code here and every name field
+ * raises it.
+ */
+val KNOWN_CODES: Set<String> = setOf(
+    "NC", "NF", "UNC", "UNF", "NPT", // thread series
+    "BC", // bolt circle
+    "OD", "ID",
+    "SKF",
+    "LLC",
+)
+
+/**
+ * [value] with every [KNOWN_CODES] word in capitals. Nothing else changes, and the length never
+ * changes, so the cursor or selection stays where it was.
+ *
+ * While the user is typing ([finished] false) a word that runs to the end of the text is left as
+ * it is — it may be the start of a longer word ("unc" on the way to "uncle") — and is raised once a
+ * space or punctuation follows it. A field calls this with [finished] true where it saves, so a
+ * code typed last is raised too.
+ */
+fun raiseKnownCodes(value: TextFieldValue, finished: Boolean = false): TextFieldValue =
+    raiseKnownCodes(value.text, finished).let { if (it == value.text) value else value.copy(text = it) }
+
+/** See the [TextFieldValue] overload; the same rule for a plain-text field. */
+fun raiseKnownCodes(text: String, finished: Boolean = false): String {
+    if (text.isEmpty()) return text
+    val out = StringBuilder(text)
+    var i = 0
+    while (i < text.length) {
+        if (!text[i].isLetterOrDigit()) { i++; continue }
+        val start = i
+        while (i < text.length && text[i].isLetterOrDigit()) i++
+        if (i == text.length && !finished) break
+        val upper = text.substring(start, i).uppercase()
+        if (upper.length == i - start && upper in KNOWN_CODES) out.replace(start, i, upper)
+    }
+    return out.toString()
+}

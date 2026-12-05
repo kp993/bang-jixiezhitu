@@ -1,1 +1,246 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5zZXR0aW5ncwoKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnV0aWwuRHVhbFVuaXRMYXlvdXQKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnV0aWwuRnJhY3Rpb25TdHlsZQppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudXRpbC5PdXRwdXRGb250CmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uU2VyaWFsaXphYmxlCmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uYnVpbHRpbnMuTWFwU2VyaWFsaXplcgppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmJ1aWx0aW5zLnNlcmlhbGl6ZXIKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5qc29uLkpzb24KCi8qKgogKiBEcmF3aW5nIGxpbmUgdGhpY2tuZXNzIChhIG11bHRpcGxpZXIgb24gZXZlcnkgc3Ryb2tlLCBwcmV2aWV3IGFuZCBQREYgYWxpa2UpLiBUaGUgc2V0dGFibGUKICogcmFuZ2UgYW5kIHRoZSBmcmVzaC1pbnN0YWxsIHZhbHVlOyBvbmUgc291cmNlIGZvciB0aGUgRGF0YVN0b3JlIGNsYW1wLCB0aGUgVmlld01vZGVsIHNldHRlcgogKiBhbmQgYSBbRHJhd2luZ1Byb2ZpbGVdJ3MgY2FwdHVyZWQgdmFsdWUuCiAqLwpjb25zdCB2YWwgRFJBV0lOR19MSU5FX1RISUNLTkVTU19NSU4gPSAwLjVmCmNvbnN0IHZhbCBEUkFXSU5HX0xJTkVfVEhJQ0tORVNTX01BWCA9IDIuMGYKY29uc3QgdmFsIERSQVdJTkdfTElORV9USElDS05FU1NfREVGQVVMVCA9IDEuMGYKCi8qKiBMb25nZXN0IGEgc2F2ZWQgcHJvZmlsZSdzIG5hbWUgbWF5IGJlLiBUaGUgd2hvbGUgbWFwIHJpZGVzIG9uZSBEYXRhU3RvcmUgc3RyaW5nLiAqLwpjb25zdCB2YWwgRFJBV0lOR19QUk9GSUxFX05BTUVfTUFYX0NIQVJTID0gNDAKCi8qKgogKiBIb3cgbWFueSBwcm9maWxlcyBtYXkgYmUgc2F2ZWQuIEEgY2VpbGluZyByYXRoZXIgdGhhbiBhIHByb2R1Y3QgbGltaXQ6IHRoZSBtYXAgaXMgb25lCiAqIHByZWZlcmVuY2UgdmFsdWUsIGFuZCBhbiB1bmJvdW5kZWQgbGlzdCBvZiB0aGVtIHdvdWxkIGdyb3cgdGhlIHNldHRpbmdzIGJsb2Igd2l0aG91dCBib3VuZC4KICovCmNvbnN0IHZhbCBEUkFXSU5HX1BST0ZJTEVfTUFYX0NPVU5UID0gMjAKCi8qKiBUaGUgZnJlc2gtaW5zdGFsbCBkcmF3aW5nIGxvb2sg4oCUIHdoYXQgYW4gdW50b3VjaGVkIGZpZWxkIGluIGEgc2F2ZWQgcHJvZmlsZSBmYWxscyBiYWNrIHRvLiAqLwpwcml2YXRlIHZhbCBTSElQUEVEX1BERl9QUkVGUyA9IFBkZlByZWZzKCkKCi8qKgogKiBBIG5hbWVkIHNldCBvZiBEUkFXSU5HLUxPT0sgcHJlZmVyZW5jZXM6IHRoZSBbUGRmUHJlZnNdIHRoZSBjb21wb3NlcnMgc3R5bGUgYSBzaGVldCB3aXRoLAogKiBwbHVzIHRoZSBkcmF3aW5nIGxpbmUgdGhpY2tuZXNzLgogKgogKiAqKkFwcC13aWRlIGJ5IHByb2R1Y3QgZGVjaXNpb24uKiogQSBwcm9maWxlIGlzIGEgc2V0IG9mIGRldmljZSBwcmVmZXJlbmNlcyBhbmQgbm90aGluZyBlbHNlIOKAlAogKiBubyBkb2N1bWVudCBmaWVsZCwgbm8gZW52ZWxvcGUga2V5LCBhbmQgbm8gbWVtb3J5IGluIGEgZHJhd2luZyBvZiB3aGljaCBwcm9maWxlIG1hZGUgaXQuCiAqIEFwcGx5aW5nIG9uZSBpcyBhICoqb25lLXNob3QgY29weSoqIGludG8gdGhlIGxpdmUgcHJlZmVyZW5jZXM7IHRoZXJlIGlzIG5vICJhY3RpdmUgcHJvZmlsZSIKICogdG8gZHJpZnQgb3V0IG9mIHN5bmMgd2l0aCB0aGUgc2V0dGluZ3MgdGhlIHVzZXIgdGhlbiBhZGp1c3RzIGJ5IGhhbmQuCiAqCiAqIERlbGliZXJhdGVseSBFWENMVURFRCwgYmVjYXVzZSB0aGV5IGFyZSBub3QgdGhlIGRyYXdpbmcncyBsb29rOgogKiAtIGNhcGFiaWxpdHkgZ2F0ZXMgKHBlci1jb21wb25lbnQgdW5pdHMsIGxpbmVyIHNob3VsZGVycykg4oCUIHRoZXkgZGVjaWRlIHdoaWNoIGNvbnRyb2xzIGV4aXN0LAogKiAgIGFuZCBhIHByb2ZpbGUgdGhhdCBoaWQgYSBjb250cm9sIHdvdWxkIHJlYWQgYXMgdGhlIGFwcCBsb3NpbmcgYSBmZWF0dXJlOwogKiAtIHRoZSBkdWFsLXVuaXRzIGRlZmF1bHQg4oCUIGEgc3RhcnRpbmcgdmFsdWUgZm9yIG5ldyBkb2N1bWVudHMsIGkuZS4gZG9jdW1lbnQgYmVoYXZpb3VyLCBhbmQgYQogKiAgIGRvY3VtZW50IHBlcnNpc3RzIGl0cyBvd24gZnJvbSB0aGVuIG9uOwogKiAtIHRoZW1lIC8gaGlnaCBjb250cmFzdCAvIHByZXZpZXcgY29sb3JzIC8gdW5kZXJjdXQgc3R5bGVzIOKAlCBhcHAgY2hyb21lIGFuZCBvbi1zY3JlZW4gc2hlZXQKICogICBzdHlsaW5nLCB3aGljaCBuZXZlciByZWFjaCB0aGUgcHJpbnRlZCBwYWdlIChTZXR0aW5ncyDihpIgQXBwZWFyYW5jZSBvd25zIHRoZW0pOwogKiAtIHRoZSBwZXItam9iIGBSdW5vdXRDb25maWdgIHBhaXIgKFNoYWZ0IGhlaWdodCwgbGluZXIgY29tcHJlc3Npb24pIOKAlCBhICpmaXQqIGZvciBvbmUgc2hhZnQncwogKiAgIHByb3BvcnRpb25zLCBub3QgYSBsb29rLCBzbyBpdCBzdGF5cyBwZXItZG9jdW1lbnQ7CiAqIC0gZGV2ZWxvcGVyIG9wdGlvbnMuCiAqCiAqIEV2ZXJ5IGZpZWxkIGlzIGRlZmF1bHRlZCBhbmQgZW51bS12YWx1ZWQgZmllbGRzIGFyZSBzdG9yZWQgYnkgTkFNRSwgc28gYSBwcm9maWxlIHNhdmVkIGJ5IGFuCiAqIG9sZGVyIGJ1aWxkIGRlY29kZXMgdW5kZXIgYSBuZXdlciBvbmUgKG1pc3NpbmcgZmllbGRzIHRha2UgdGhlIHNoaXBwZWQgdmFsdWUpIGFuZCBhIG5hbWUgdGhpcwogKiBidWlsZCBkb2VzIG5vdCBrbm93IGZhbGxzIGJhY2sgcmF0aGVyIHRoYW4gdGhyb3dpbmcuCiAqLwpAU2VyaWFsaXphYmxlCmRhdGEgY2xhc3MgRHJhd2luZ1Byb2ZpbGUoCiAgICB2YWwgdGllcmluZ01vZGU6IFN0cmluZyA9IFNISVBQRURfUERGX1BSRUZTLnRpZXJpbmdNb2RlLm5hbWUsCiAgICB2YWwgc2hvd0NvbXBvbmVudFRpdGxlczogQm9vbGVhbiA9IFNISVBQRURfUERGX1BSRUZTLnNob3dDb21wb25lbnRUaXRsZXMsCiAgICB2YWwgc2hhZGVkQm9kaWVzOiBCb29sZWFuID0gU0hJUFBFRF9QREZfUFJFRlMuc2hhZGVkQm9kaWVzLAogICAgdmFsIHNoYWRlZFRhcGVyczogQm9vbGVhbiA9IFNISVBQRURfUERGX1BSRUZTLnNoYWRlZFRhcGVycywKICAgIHZhbCBzaGFkZWRMaW5lcnM6IEJvb2xlYW4gPSBTSElQUEVEX1BERl9QUkVGUy5zaGFkZWRMaW5lcnMsCiAgICB2YWwgc2hhZGVFeHBsaWNpdEJvZGllc09ubHk6IEJvb2xlYW4gPSBTSElQUEVEX1BERl9QUkVGUy5zaGFkZUV4cGxpY2l0Qm9kaWVzT25seSwKICAgIHZhbCB1bmRlcmN1dExpbmVBcnQ6IEJvb2xlYW4gPSBTSElQUEVEX1BERl9QUkVGUy51bmRlcmN1dExpbmVBcnQsCiAgICB2YWwgdW5kZXJjdXRMaW5lck91dGxpbmU6IEJvb2xlYW4gPSBTSElQUEVEX1BERl9QUkVGUy51bmRlcmN1dExpbmVyT3V0bGluZSwKICAgIHZhbCB1bmRlcmN1dERlcHRoU2hhZGU6IEJvb2xlYW4gPSBTSElQUEVEX1BERl9QUkVGUy51bmRlcmN1dERlcHRoU2hhZGUsCiAgICB2YWwgdW5kZXJjdXREaWFJbnNpZGU6IEJvb2xlYW4gPSBTSElQUEVEX1BERl9QUkVGUy51bmRlcmN1dERpYUluc2lkZSwKICAgIHZhbCB1bmRlcmN1dEtleXdheXM6IEJvb2xlYW4gPSBTSElQUEVEX1BERl9QUkVGUy51bmRlcmN1dEtleXdheXMsCiAgICB2YWwgdW5kZXJjdXRTaGFkZUxpbmVyczogQm9vbGVhbiA9IFNISVBQRURfUERGX1BSRUZTLnVuZGVyY3V0U2hhZGVMaW5lcnMsCiAgICB2YWwgdW5kZXJjdXRTcGxpdEF0TGluZXJFZGdlOiBCb29sZWFuID0gU0hJUFBFRF9QREZfUFJFRlMudW5kZXJjdXRTcGxpdEF0TGluZXJFZGdlLAogICAgdmFsIHVuZGVyY3V0VG90YWxSYWlsOiBCb29sZWFuID0gU0hJUFBFRF9QREZfUFJFRlMudW5kZXJjdXRUb3RhbFJhaWwsCiAgICB2YWwgcnVub3V0QnViYmxlU2NhbGU6IEZsb2F0ID0gU0hJUFBFRF9QREZfUFJFRlMucnVub3V0QnViYmxlU2NhbGUsCiAgICB2YWwgcnVub3V0QnViYmxlRHJvcFNjYWxlOiBGbG9hdCA9IFNISVBQRURfUERGX1BSRUZTLnJ1bm91dEJ1YmJsZURyb3BTY2FsZSwKICAgIHZhbCBjdXJ2ZUxvSGVpZ2h0SW46IEZsb2F0ID0gU0hJUFBFRF9QREZfUFJFRlMuY3VydmVMb0hlaWdodEluLAogICAgdmFsIGN1cnZlSGlIZWlnaHRJbjogRmxvYXQgPSBTSElQUEVEX1BERl9QUkVGUy5jdXJ2ZUhpSGVpZ2h0SW4sCiAgICB2YWwgc0JyZWFrVGhyZXNob2xkRnJhYzogRmxvYXQgPSBTSElQUEVEX1BERl9QUkVGUy5zQnJlYWtUaHJlc2hvbGRGcmFjLAogICAgdmFsIGFycm93U2l6ZVB0OiBGbG9hdCA9IFNISVBQRURfUERGX1BSRUZTLmFycm93U2l6ZVB0LAogICAgdmFsIHRocmVhZFNsYW50OiBGbG9hdCA9IFNISVBQRURfUERGX1BSRUZTLnRocmVhZFNsYW50LAogICAgdmFsIHRocmVhZERlbnNpdHk6IEZsb2F0ID0gU0hJUFBFRF9QREZfUFJFRlMudGhyZWFkRGVuc2l0eSwKICAgIHZhbCBmcmFjdGlvblN0eWxlOiBTdHJpbmcgPSBTSElQUEVEX1BERl9QUkVGUy5mcmFjdGlvblN0eWxlLm5hbWUsCiAgICB2YWwgb3V0cHV0Rm9udDogU3RyaW5nID0gU0hJUFBFRF9QREZfUFJFRlMub3V0cHV0Rm9udC5uYW1lLAogICAgdmFsIGR1YWxVbml0TGF5b3V0OiBTdHJpbmcgPSBTSElQUEVEX1BERl9QUkVGUy5kdWFsVW5pdExheW91dC5uYW1lLAogICAgdmFsIHNob3dVbml0c05vdGU6IEJvb2xlYW4gPSBTSElQUEVEX1BERl9QUkVGUy5zaG93VW5pdHNOb3RlLAogICAgdmFsIGZvb3RlckNhcHR1cmVkS3dJbnNldDogQm9vbGVhbiA9IFNISVBQRURfUERGX1BSRUZTLmZvb3RlckNhcHR1cmVkS3dJbnNldCwKICAgIHZhbCBmb290ZXJCb2x0SG9sZURpYTogQm9vbGVhbiA9IFNISVBQRURfUERGX1BSRUZTLmZvb3RlckJvbHRIb2xlRGlhLAogICAgdmFsIGluc3BlY3Rpb25TZWFsQXJlYXM6IEJvb2xlYW4gPSBTSElQUEVEX1BERl9QUkVGUy5pbnNwZWN0aW9uU2VhbEFyZWFzLAogICAgdmFsIHRhcGVyUmF0ZVBlckZvb3Q6IEJvb2xlYW4gPSBTSElQUEVEX1BERl9QUkVGUy50YXBlclJhdGVQZXJGb290LAogICAgLyoqCiAgICAgKiBOdWxsIGluIGEgcHJvZmlsZSBzYXZlZCBiZWZvcmUgdGhlIHN0eWxlIGV4aXN0ZWQsIHNvIGl0cyBbd2VhckFyZWFzU2hhZGVkXSBpcyB3aGF0IGRlY2lkZXMg4oCUCiAgICAgKiBhIG5vbi1udWxsIGRlZmF1bHQgaGVyZSB3b3VsZCByZWFkIGV2ZXJ5IG9sZCAib2ZmIiBwcm9maWxlIGFzIHRoZSBncmV5LiBOdWxsIHdpdGggbmVpdGhlcgogICAgICogc2V0IGlzIHRoZSBzaGlwcGVkIGRlZmF1bHQuCiAgICAgKi8KICAgIHZhbCB3ZWFyQXJlYVN0eWxlOiBTdHJpbmc/ID0gbnVsbCwKICAgIC8qKiBUaGUgb2xkIG9uL29mZiBzd2l0Y2g7IHJlYWQgb25seSBmcm9tIGEgcHJvZmlsZSBzYXZlZCBiZWZvcmUgW3dlYXJBcmVhU3R5bGVdIGV4aXN0ZWQuICovCiAgICB2YWwgd2VhckFyZWFzU2hhZGVkOiBCb29sZWFuPyA9IG51bGwsCiAgICB2YWwgd2VhclRyYWNlRGVwdGhGcmFjOiBGbG9hdCA9IFNISVBQRURfUERGX1BSRUZTLndlYXJUcmFjZURlcHRoRnJhYywKICAgIHZhbCB3ZWFyQmFuZFNoYWRlRnJhYzogRmxvYXQgPSBTSElQUEVEX1BERl9QUkVGUy53ZWFyQmFuZFNoYWRlRnJhYywKICAgIHZhbCB3ZWFySm9pbkdhcE1heE1tOiBGbG9hdCA9IFNISVBQRURfUERGX1BSRUZTLndlYXJKb2luR2FwTWF4TW0sCiAgICB2YWwgZm9vdGVyVGV4dFNjYWxlOiBGbG9hdCA9IFNISVBQRURfUERGX1BSRUZTLmZvb3RlclRleHRTY2FsZSwKICAgIHZhbCBkaW1UZXh0U2NhbGU6IEZsb2F0ID0gU0hJUFBFRF9QREZfUFJFRlMuZGltVGV4dFNjYWxlLAogICAgLyoqCiAgICAgKiBUaGUgcnVub3V0IC8gY29uc29saWRhdGVkIGFuZCB1bmRlcmN1dCBncm91cHMnIHRleHQgc2l6ZXMgKGBQZGZQcmVmcy5mb3JUZXh0R3JvdXBgKS4gTnVsbCBpbgogICAgICogYSBwcm9maWxlIHNhdmVkIGJlZm9yZSB0aGUgZ3JvdXBzIGV4aXN0ZWQsIHdoaWNoIHRoZW4gbG9hZHMgdGhlbSBmcm9tIGl0cyBPV04KICAgICAqIFtkaW1UZXh0U2NhbGVdIC8gW2Zvb3RlclRleHRTY2FsZV0g4oCUIHRoYXQgcHJvZmlsZSBkcmV3IGV2ZXJ5IHNoZWV0IGF0IHRob3NlIHNpemVzLCBhbmQgYQogICAgICogc2hpcHBlZC12YWx1ZSBkZWZhdWx0IGhlcmUgd291bGQgcmVzdHlsZSBpdHMgcnVub3V0IGFuZCB1bmRlcmN1dCBzaGVldHMgb24gYXBwbHkuCiAgICAgKi8KICAgIHZhbCBydW5vdXREaW1UZXh0U2NhbGU6IEZsb2F0PyA9IG51bGwsCiAgICB2YWwgcnVub3V0Rm9vdGVyVGV4dFNjYWxlOiBGbG9hdD8gPSBudWxsLAogICAgdmFsIHVuZGVyY3V0RGltVGV4dFNjYWxlOiBGbG9hdD8gPSBudWxsLAogICAgdmFsIGxpbmVUaGlja25lc3NTY2FsZTogRmxvYXQgPSBEUkFXSU5HX0xJTkVfVEhJQ0tORVNTX0RFRkFVTFQsCikgewogICAgLyoqCiAgICAgKiBUaGUgcHJvZmlsZSdzIFtQZGZQcmVmc10sIGFscmVhZHkgYGNsYW1wZWQoKWAg4oCUIGEgcGF5bG9hZCBoYW5kLWVkaXRlZCBvciB3cml0dGVuIGJ5IGEgYnVpbGQKICAgICAqIHdpdGggZGlmZmVyZW50IGJvdW5kcyBjYW4gY2FycnkgYW4gb3V0LW9mLXJhbmdlIG51bWJlciwgYW5kIHRoZSBjbGFtcCBpcyB0aGUgc2FtZSBvbmUgZXZlcnkKICAgICAqIG90aGVyIHdyaXRlIHBhdGggZ29lcyB0aHJvdWdoLgogICAgICovCiAgICBmdW4gdG9QZGZQcmVmcygpOiBQZGZQcmVmcyA9IFBkZlByZWZzKAogICAgICAgIHRpZXJpbmdNb2RlID0gUGRmVGllcmluZ01vZGUuZnJvbU5hbWUodGllcmluZ01vZGUpLAogICAgICAgIHNob3dDb21wb25lbnRUaXRsZXMgPSBzaG93Q29tcG9uZW50VGl0bGVzLAogICAgICAgIHNoYWRlZEJvZGllcyA9IHNoYWRlZEJvZGllcywKICAgICAgICBzaGFkZWRUYXBlcnMgPSBzaGFkZWRUYXBlcnMsCiAgICAgICAgc2hhZGVkTGluZXJzID0gc2hhZGVkTGluZXJzLAogICAgICAgIHNoYWRlRXhwbGljaXRCb2RpZXNPbmx5ID0gc2hhZGVFeHBsaWNpdEJvZGllc09ubHksCiAgICAgICAgdW5kZXJjdXRMaW5lQXJ0ID0gdW5kZXJjdXRMaW5lQXJ0LAogICAgICAgIHVuZGVyY3V0TGluZXJPdXRsaW5lID0gdW5kZXJjdXRMaW5lck91dGxpbmUsCiAgICAgICAgdW5kZXJjdXREZXB0aFNoYWRlID0gdW5kZXJjdXREZXB0aFNoYWRlLAogICAgICAgIHVuZGVyY3V0RGlhSW5zaWRlID0gdW5kZXJjdXREaWFJbnNpZGUsCiAgICAgICAgdW5kZXJjdXRLZXl3YXlzID0gdW5kZXJjdXRLZXl3YXlzLAogICAgICAgIHVuZGVyY3V0U2hhZGVMaW5lcnMgPSB1bmRlcmN1dFNoYWRlTGluZXJzLAogICAgICAgIHVuZGVyY3V0U3BsaXRBdExpbmVyRWRnZSA9IHVuZGVyY3V0U3BsaXRBdExpbmVyRWRnZSwKICAgICAgICB1bmRlcmN1dFRvdGFsUmFpbCA9IHVuZGVyY3V0VG90YWxSYWlsLAogICAgICAgIHJ1bm91dEJ1YmJsZVNjYWxlID0gcnVub3V0QnViYmxlU2NhbGUsCiAgICAgICAgcnVub3V0QnViYmxlRHJvcFNjYWxlID0gcnVub3V0QnViYmxlRHJvcFNjYWxlLAogICAgICAgIGN1cnZlTG9IZWlnaHRJbiA9IGN1cnZlTG9IZWlnaHRJbiwKICAgICAgICBjdXJ2ZUhpSGVpZ2h0SW4gPSBjdXJ2ZUhpSGVpZ2h0SW4sCiAgICAgICAgc0JyZWFrVGhyZXNob2xkRnJhYyA9IHNCcmVha1RocmVzaG9sZEZyYWMsCiAgICAgICAgYXJyb3dTaXplUHQgPSBhcnJvd1NpemVQdCwKICAgICAgICB0aHJlYWRTbGFudCA9IHRocmVhZFNsYW50LAogICAgICAgIHRocmVhZERlbnNpdHkgPSB0aHJlYWREZW5zaXR5LAogICAgICAgIGZyYWN0aW9uU3R5bGUgPSBGcmFjdGlvblN0eWxlLmZyb21OYW1lKGZyYWN0aW9uU3R5bGUpLAogICAgICAgIG91dHB1dEZvbnQgPSBPdXRwdXRGb250LmZyb21OYW1lKG91dHB1dEZvbnQpLAogICAgICAgIGR1YWxVbml0TGF5b3V0ID0gRHVhbFVuaXRMYXlvdXQuZnJvbU5hbWUoZHVhbFVuaXRMYXlvdXQpLAogICAgICAgIHNob3dVbml0c05vdGUgPSBzaG93VW5pdHNOb3RlLAogICAgICAgIGZvb3RlckNhcHR1cmVkS3dJbnNldCA9IGZvb3RlckNhcHR1cmVkS3dJbnNldCwKICAgICAgICBmb290ZXJCb2x0SG9sZURpYSA9IGZvb3RlckJvbHRIb2xlRGlhLAogICAgICAgIGluc3BlY3Rpb25TZWFsQXJlYXMgPSBpbnNwZWN0aW9uU2VhbEFyZWFzLAogICAgICAgIHRhcGVyUmF0ZVBlckZvb3QgPSB0YXBlclJhdGVQZXJGb290LAogICAgICAgIHdlYXJBcmVhU3R5bGUgPSB3ZWFyQXJlYVN0eWxlPy5sZXQgeyBXZWFyQXJlYVN0eWxlLmZyb21OYW1lKGl0KSB9CiAgICAgICAgICAgID86IHdlYXJBcmVhc1NoYWRlZD8ubGV0IHsgV2VhckFyZWFTdHlsZS5mcm9tTGVnYWN5U2hhZGVkKGl0KSB9CiAgICAgICAgICAgID86IFdlYXJBcmVhU3R5bGUuRGVmYXVsdCwKICAgICAgICB3ZWFyVHJhY2VEZXB0aEZyYWMgPSB3ZWFyVHJhY2VEZXB0aEZyYWMsCiAgICAgICAgd2VhckJhbmRTaGFkZUZyYWMgPSB3ZWFyQmFuZFNoYWRlRnJhYywKICAgICAgICB3ZWFySm9pbkdhcE1heE1tID0gd2VhckpvaW5HYXBNYXhNbSwKICAgICAgICBmb290ZXJUZXh0U2NhbGUgPSBmb290ZXJUZXh0U2NhbGUsCiAgICAgICAgZGltVGV4dFNjYWxlID0gZGltVGV4dFNjYWxlLAogICAgICAgIHJ1bm91dERpbVRleHRTY2FsZSA9IHJ1bm91dERpbVRleHRTY2FsZSA/OiBkaW1UZXh0U2NhbGUsCiAgICAgICAgcnVub3V0Rm9vdGVyVGV4dFNjYWxlID0gcnVub3V0Rm9vdGVyVGV4dFNjYWxlID86IGZvb3RlclRleHRTY2FsZSwKICAgICAgICB1bmRlcmN1dERpbVRleHRTY2FsZSA9IHVuZGVyY3V0RGltVGV4dFNjYWxlID86IGRpbVRleHRTY2FsZSwKICAgICkuY2xhbXBlZCgpCgogICAgLyoqIExpbmUgdGhpY2tuZXNzIGluc2lkZSB0aGUgc2V0dGFibGUgcmFuZ2Ug4oCUIFt0b1BkZlByZWZzXSdzIGNsYW1wIGZvciB0aGUgb25lIGZpZWxkIG91dHNpZGUgaXQuICovCiAgICB2YWwgY2xhbXBlZExpbmVUaGlja25lc3NTY2FsZTogRmxvYXQKICAgICAgICBnZXQoKSA9IGxpbmVUaGlja25lc3NTY2FsZS5jb2VyY2VJbihEUkFXSU5HX0xJTkVfVEhJQ0tORVNTX01JTiwgRFJBV0lOR19MSU5FX1RISUNLTkVTU19NQVgpCgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgLyoqIENhcHR1cmVzIHRoZSBsaXZlIGRyYXdpbmcgbG9vay4gW3ByZWZzXSBpcyB0aGUgYXBwLXdpZGUgbWlycm9yLCBub3QgYSBwZXItc2hlZXQgY29weS4gKi8KICAgICAgICBmdW4gb2YocHJlZnM6IFBkZlByZWZzLCBsaW5lVGhpY2tuZXNzU2NhbGU6IEZsb2F0KTogRHJhd2luZ1Byb2ZpbGUgPSBEcmF3aW5nUHJvZmlsZSgKICAgICAgICAgICAgdGllcmluZ01vZGUgPSBwcmVmcy50aWVyaW5nTW9kZS5uYW1lLAogICAgICAgICAgICBzaG93Q29tcG9uZW50VGl0bGVzID0gcHJlZnMuc2hvd0NvbXBvbmVudFRpdGxlcywKICAgICAgICAgICAgc2hhZGVkQm9kaWVzID0gcHJlZnMuc2hhZGVkQm9kaWVzLAogICAgICAgICAgICBzaGFkZWRUYXBlcnMgPSBwcmVmcy5zaGFkZWRUYXBlcnMsCiAgICAgICAgICAgIHNoYWRlZExpbmVycyA9IHByZWZzLnNoYWRlZExpbmVycywKICAgICAgICAgICAgc2hhZGVFeHBsaWNpdEJvZGllc09ubHkgPSBwcmVmcy5zaGFkZUV4cGxpY2l0Qm9kaWVzT25seSwKICAgICAgICAgICAgdW5kZXJjdXRMaW5lQXJ0ID0gcHJlZnMudW5kZXJjdXRMaW5lQXJ0LAogICAgICAgICAgICB1bmRlcmN1dExpbmVyT3V0bGluZSA9IHByZWZzLnVuZGVyY3V0TGluZXJPdXRsaW5lLAogICAgICAgICAgICB1bmRlcmN1dERlcHRoU2hhZGUgPSBwcmVmcy51bmRlcmN1dERlcHRoU2hhZGUsCiAgICAgICAgICAgIHVuZGVyY3V0RGlhSW5zaWRlID0gcHJlZnMudW5kZXJjdXREaWFJbnNpZGUsCiAgICAgICAgICAgIHVuZGVyY3V0S2V5d2F5cyA9IHByZWZzLnVuZGVyY3V0S2V5d2F5cywKICAgICAgICAgICAgdW5kZXJjdXRTaGFkZUxpbmVycyA9IHByZWZzLnVuZGVyY3V0U2hhZGVMaW5lcnMsCiAgICAgICAgICAgIHVuZGVyY3V0U3BsaXRBdExpbmVyRWRnZSA9IHByZWZzLnVuZGVyY3V0U3BsaXRBdExpbmVyRWRnZSwKICAgICAgICAgICAgdW5kZXJjdXRUb3RhbFJhaWwgPSBwcmVmcy51bmRlcmN1dFRvdGFsUmFpbCwKICAgICAgICAgICAgcnVub3V0QnViYmxlU2NhbGUgPSBwcmVmcy5ydW5vdXRCdWJibGVTY2FsZSwKICAgICAgICAgICAgcnVub3V0QnViYmxlRHJvcFNjYWxlID0gcHJlZnMucnVub3V0QnViYmxlRHJvcFNjYWxlLAogICAgICAgICAgICBjdXJ2ZUxvSGVpZ2h0SW4gPSBwcmVmcy5jdXJ2ZUxvSGVpZ2h0SW4sCiAgICAgICAgICAgIGN1cnZlSGlIZWlnaHRJbiA9IHByZWZzLmN1cnZlSGlIZWlnaHRJbiwKICAgICAgICAgICAgc0JyZWFrVGhyZXNob2xkRnJhYyA9IHByZWZzLnNCcmVha1RocmVzaG9sZEZyYWMsCiAgICAgICAgICAgIGFycm93U2l6ZVB0ID0gcHJlZnMuYXJyb3dTaXplUHQsCiAgICAgICAgICAgIHRocmVhZFNsYW50ID0gcHJlZnMudGhyZWFkU2xhbnQsCiAgICAgICAgICAgIHRocmVhZERlbnNpdHkgPSBwcmVmcy50aHJlYWREZW5zaXR5LAogICAgICAgICAgICBmcmFjdGlvblN0eWxlID0gcHJlZnMuZnJhY3Rpb25TdHlsZS5uYW1lLAogICAgICAgICAgICBvdXRwdXRGb250ID0gcHJlZnMub3V0cHV0Rm9udC5uYW1lLAogICAgICAgICAgICBkdWFsVW5pdExheW91dCA9IHByZWZzLmR1YWxVbml0TGF5b3V0Lm5hbWUsCiAgICAgICAgICAgIHNob3dVbml0c05vdGUgPSBwcmVmcy5zaG93VW5pdHNOb3RlLAogICAgICAgICAgICBmb290ZXJDYXB0dXJlZEt3SW5zZXQgPSBwcmVmcy5mb290ZXJDYXB0dXJlZEt3SW5zZXQsCiAgICAgICAgICAgIGZvb3RlckJvbHRIb2xlRGlhID0gcHJlZnMuZm9vdGVyQm9sdEhvbGVEaWEsCiAgICAgICAgICAgIGluc3BlY3Rpb25TZWFsQXJlYXMgPSBwcmVmcy5pbnNwZWN0aW9uU2VhbEFyZWFzLAogICAgICAgICAgICB0YXBlclJhdGVQZXJGb290ID0gcHJlZnMudGFwZXJSYXRlUGVyRm9vdCwKICAgICAgICAgICAgd2VhckFyZWFTdHlsZSA9IHByZWZzLndlYXJBcmVhU3R5bGUubmFtZSwKICAgICAgICAgICAgd2VhclRyYWNlRGVwdGhGcmFjID0gcHJlZnMud2VhclRyYWNlRGVwdGhGcmFjLAogICAgICAgICAgICB3ZWFyQmFuZFNoYWRlRnJhYyA9IHByZWZzLndlYXJCYW5kU2hhZGVGcmFjLAogICAgICAgICAgICB3ZWFySm9pbkdhcE1heE1tID0gcHJlZnMud2VhckpvaW5HYXBNYXhNbSwKICAgICAgICAgICAgZm9vdGVyVGV4dFNjYWxlID0gcHJlZnMuZm9vdGVyVGV4dFNjYWxlLAogICAgICAgICAgICBkaW1UZXh0U2NhbGUgPSBwcmVmcy5kaW1UZXh0U2NhbGUsCiAgICAgICAgICAgIHJ1bm91dERpbVRleHRTY2FsZSA9IHByZWZzLnJ1bm91dERpbVRleHRTY2FsZSwKICAgICAgICAgICAgcnVub3V0Rm9vdGVyVGV4dFNjYWxlID0gcHJlZnMucnVub3V0Rm9vdGVyVGV4dFNjYWxlLAogICAgICAgICAgICB1bmRlcmN1dERpbVRleHRTY2FsZSA9IHByZWZzLnVuZGVyY3V0RGltVGV4dFNjYWxlLAogICAgICAgICAgICBsaW5lVGhpY2tuZXNzU2NhbGUgPSBsaW5lVGhpY2tuZXNzU2NhbGUKICAgICAgICAgICAgICAgIC5jb2VyY2VJbihEUkFXSU5HX0xJTkVfVEhJQ0tORVNTX01JTiwgRFJBV0lOR19MSU5FX1RISUNLTkVTU19NQVgpLAogICAgICAgICkKICAgIH0KfQoKcHJpdmF0ZSB2YWwgZHJhd2luZ1Byb2ZpbGVzU2VyaWFsaXplciA9CiAgICBNYXBTZXJpYWxpemVyKFN0cmluZy5zZXJpYWxpemVyKCksIERyYXdpbmdQcm9maWxlLnNlcmlhbGl6ZXIoKSkKCi8qKgogKiBgZW5jb2RlRGVmYXVsdHNgIGlzIGxvYWQtYmVhcmluZzogYSBzYXZlZCBwcm9maWxlIHJlY29yZHMgd2hhdCB0aGUgdXNlciB3YXMgbG9va2luZyBhdCwgc28KICogZXZlcnkgZmllbGQgaXMgd3JpdHRlbiBldmVuIHdoZW4gaXQgZXF1YWxzIHRvZGF5J3Mgc2hpcHBlZCB2YWx1ZS4gT21pdHRpbmcgdGhlbSB3b3VsZCBsZXQgYQogKiBsYXRlciBjaGFuZ2Ugb2YgYSBgUGRmUHJlZnNgIGRlZmF1bHQgc2lsZW50bHkgcmVzdHlsZSBwcm9maWxlcyBzYXZlZCBiZWZvcmUgaXQuCiAqLwpwcml2YXRlIHZhbCBkcmF3aW5nUHJvZmlsZXNKc29uID0gSnNvbiB7CiAgICBpZ25vcmVVbmtub3duS2V5cyA9IHRydWUKICAgIGVuY29kZURlZmF1bHRzID0gdHJ1ZQp9CgovKiogVGhlIHdob2xlIG5hbWUg4oaSIHByb2ZpbGUgbWFwIGFzIHRoZSBzaW5nbGUgSlNPTiBzdHJpbmcgdGhlIHByZWZlcmVuY2UgaG9sZHMuICovCmZ1biBlbmNvZGVEcmF3aW5nUHJvZmlsZXMocHJvZmlsZXM6IE1hcDxTdHJpbmcsIERyYXdpbmdQcm9maWxlPik6IFN0cmluZyA9CiAgICBkcmF3aW5nUHJvZmlsZXNKc29uLmVuY29kZVRvU3RyaW5nKGRyYXdpbmdQcm9maWxlc1NlcmlhbGl6ZXIsIHByb2ZpbGVzKQoKLyoqCiAqIERlY29kZXMgdGhlIHN0b3JlZCBtYXAuIEFuIGFic2VudCwgZW1wdHkgb3IgdW5yZWFkYWJsZSB2YWx1ZSBkZWdyYWRlcyB0byAibm8gc2F2ZWQgcHJvZmlsZXMiIOKAlAogKiBhIGNvcnJ1cHQgc3RyaW5nIG11c3QgY29zdCB0aGUgdXNlciB0aGVpciBwcmVzZXRzLCBuZXZlciB0aGUgU2V0dGluZ3Mgc2NyZWVuLgogKi8KZnVuIGRlY29kZURyYXdpbmdQcm9maWxlcyhyYXc6IFN0cmluZz8pOiBNYXA8U3RyaW5nLCBEcmF3aW5nUHJvZmlsZT4gewogICAgaWYgKHJhdy5pc051bGxPckJsYW5rKCkpIHJldHVybiBlbXB0eU1hcCgpCiAgICByZXR1cm4gcnVuQ2F0Y2hpbmcgewogICAgICAgIGRyYXdpbmdQcm9maWxlc0pzb24uZGVjb2RlRnJvbVN0cmluZyhkcmF3aW5nUHJvZmlsZXNTZXJpYWxpemVyLCByYXcpCiAgICB9LmdldE9yRGVmYXVsdChlbXB0eU1hcCgpKQp9CgovKioKICogVGhlIGtleSBhIHR5cGVkIG5hbWUgaXMgc3RvcmVkIHVuZGVyOiB0cmltbWVkIGFuZCBsZW5ndGgtY2FwcGVkLCBvciBudWxsIHdoZW4gbm90aGluZyBpcyBsZWZ0LgogKiBUd28gbmFtZXMgdGhhdCBkaWZmZXIgb25seSBieSBzdXJyb3VuZGluZyBzcGFjZSBhcmUgdGhlIHNhbWUgcHJvZmlsZS4KICovCmZ1biBub3JtYWxpemVEcmF3aW5nUHJvZmlsZU5hbWUocmF3OiBTdHJpbmcpOiBTdHJpbmc/ID0KICAgIHJhdy50cmltKCkudGFrZShEUkFXSU5HX1BST0ZJTEVfTkFNRV9NQVhfQ0hBUlMpLnRyaW0oKS5pZkJsYW5rIHsgbnVsbCB9Cg==
+package com.android.shaftschematic.settings
+
+import com.android.shaftschematic.util.DualUnitLayout
+import com.android.shaftschematic.util.FractionStyle
+import com.android.shaftschematic.util.OutputFont
+import kotlinx.serialization.Serializable
+import kotlinx.serialization.builtins.MapSerializer
+import kotlinx.serialization.builtins.serializer
+import kotlinx.serialization.json.Json
+
+/**
+ * Drawing line thickness (a multiplier on every stroke, preview and PDF alike). The settable
+ * range and the fresh-install value; one source for the DataStore clamp, the ViewModel setter
+ * and a [DrawingProfile]'s captured value.
+ */
+const val DRAWING_LINE_THICKNESS_MIN = 0.5f
+const val DRAWING_LINE_THICKNESS_MAX = 2.0f
+const val DRAWING_LINE_THICKNESS_DEFAULT = 1.0f
+
+/** Longest a saved profile's name may be. The whole map rides one DataStore string. */
+const val DRAWING_PROFILE_NAME_MAX_CHARS = 40
+
+/**
+ * How many profiles may be saved. A ceiling rather than a product limit: the map is one
+ * preference value, and an unbounded list of them would grow the settings blob without bound.
+ */
+const val DRAWING_PROFILE_MAX_COUNT = 20
+
+/** The fresh-install drawing look — what an untouched field in a saved profile falls back to. */
+private val SHIPPED_PDF_PREFS = PdfPrefs()
+
+/**
+ * A named set of DRAWING-LOOK preferences: the [PdfPrefs] the composers style a sheet with,
+ * plus the drawing line thickness.
+ *
+ * **App-wide by product decision.** A profile is a set of device preferences and nothing else —
+ * no document field, no envelope key, and no memory in a drawing of which profile made it.
+ * Applying one is a **one-shot copy** into the live preferences; there is no "active profile"
+ * to drift out of sync with the settings the user then adjusts by hand.
+ *
+ * Deliberately EXCLUDED, because they are not the drawing's look:
+ * - capability gates (per-component units, liner shoulders) — they decide which controls exist,
+ *   and a profile that hid a control would read as the app losing a feature;
+ * - the dual-units default — a starting value for new documents, i.e. document behaviour, and a
+ *   document persists its own from then on;
+ * - theme / high contrast / preview colors / undercut styles — app chrome and on-screen sheet
+ *   styling, which never reach the printed page (Settings → Appearance owns them);
+ * - the per-job `RunoutConfig` pair (Shaft height, liner compression) — a *fit* for one shaft's
+ *   proportions, not a look, so it stays per-document;
+ * - developer options.
+ *
+ * Every field is defaulted and enum-valued fields are stored by NAME, so a profile saved by an
+ * older build decodes under a newer one (missing fields take the shipped value) and a name this
+ * build does not know falls back rather than throwing.
+ */
+@Serializable
+data class DrawingProfile(
+    val tieringMode: String = SHIPPED_PDF_PREFS.tieringMode.name,
+    val showComponentTitles: Boolean = SHIPPED_PDF_PREFS.showComponentTitles,
+    val shadedBodies: Boolean = SHIPPED_PDF_PREFS.shadedBodies,
+    val shadedTapers: Boolean = SHIPPED_PDF_PREFS.shadedTapers,
+    val shadedLiners: Boolean = SHIPPED_PDF_PREFS.shadedLiners,
+    val shadeExplicitBodiesOnly: Boolean = SHIPPED_PDF_PREFS.shadeExplicitBodiesOnly,
+    val undercutLineArt: Boolean = SHIPPED_PDF_PREFS.undercutLineArt,
+    val undercutLinerOutline: Boolean = SHIPPED_PDF_PREFS.undercutLinerOutline,
+    val undercutDepthShade: Boolean = SHIPPED_PDF_PREFS.undercutDepthShade,
+    val undercutDiaInside: Boolean = SHIPPED_PDF_PREFS.undercutDiaInside,
+    val undercutKeyways: Boolean = SHIPPED_PDF_PREFS.undercutKeyways,
+    val undercutShadeLiners: Boolean = SHIPPED_PDF_PREFS.undercutShadeLiners,
+    val undercutSplitAtLinerEdge: Boolean = SHIPPED_PDF_PREFS.undercutSplitAtLinerEdge,
+    val undercutTotalRail: Boolean = SHIPPED_PDF_PREFS.undercutTotalRail,
+    val runoutBubbleScale: Float = SHIPPED_PDF_PREFS.runoutBubbleScale,
+    val runoutBubbleDropScale: Float = SHIPPED_PDF_PREFS.runoutBubbleDropScale,
+    val curveLoHeightIn: Float = SHIPPED_PDF_PREFS.curveLoHeightIn,
+    val curveHiHeightIn: Float = SHIPPED_PDF_PREFS.curveHiHeightIn,
+    val sBreakThresholdFrac: Float = SHIPPED_PDF_PREFS.sBreakThresholdFrac,
+    val arrowSizePt: Float = SHIPPED_PDF_PREFS.arrowSizePt,
+    val threadSlant: Float = SHIPPED_PDF_PREFS.threadSlant,
+    val threadDensity: Float = SHIPPED_PDF_PREFS.threadDensity,
+    val fractionStyle: String = SHIPPED_PDF_PREFS.fractionStyle.name,
+    val outputFont: String = SHIPPED_PDF_PREFS.outputFont.name,
+    val dualUnitLayout: String = SHIPPED_PDF_PREFS.dualUnitLayout.name,
+    val showUnitsNote: Boolean = SHIPPED_PDF_PREFS.showUnitsNote,
+    val footerCapturedKwInset: Boolean = SHIPPED_PDF_PREFS.footerCapturedKwInset,
+    val footerBoltHoleDia: Boolean = SHIPPED_PDF_PREFS.footerBoltHoleDia,
+    val inspectionSealAreas: Boolean = SHIPPED_PDF_PREFS.inspectionSealAreas,
+    val taperRatePerFoot: Boolean = SHIPPED_PDF_PREFS.taperRatePerFoot,
+    /**
+     * Null in a profile saved before the style existed, so its [wearAreasShaded] is what decides —
+     * a non-null default here would read every old "off" profile as the grey. Null with neither
+     * set is the shipped default.
+     */
+    val wearAreaStyle: String? = null,
+    /** The old on/off switch; read only from a profile saved before [wearAreaStyle] existed. */
+    val wearAreasShaded: Boolean? = null,
+    val wearTraceDepthFrac: Float = SHIPPED_PDF_PREFS.wearTraceDepthFrac,
+    val wearBandShadeFrac: Float = SHIPPED_PDF_PREFS.wearBandShadeFrac,
+    val wearJoinGapMaxMm: Float = SHIPPED_PDF_PREFS.wearJoinGapMaxMm,
+    val footerTextScale: Float = SHIPPED_PDF_PREFS.footerTextScale,
+    val dimTextScale: Float = SHIPPED_PDF_PREFS.dimTextScale,
+    /**
+     * The runout / consolidated and undercut groups' text sizes (`PdfPrefs.forTextGroup`). Null in
+     * a profile saved before the groups existed, which then loads them from its OWN
+     * [dimTextScale] / [footerTextScale] — that profile drew every sheet at those sizes, and a
+     * shipped-value default here would restyle its runout and undercut sheets on apply.
+     */
+    val runoutDimTextScale: Float? = null,
+    val runoutFooterTextScale: Float? = null,
+    val undercutDimTextScale: Float? = null,
+    val lineThicknessScale: Float = DRAWING_LINE_THICKNESS_DEFAULT,
+) {
+    /**
+     * The profile's [PdfPrefs], already `clamped()` — a payload hand-edited or written by a build
+     * with different bounds can carry an out-of-range number, and the clamp is the same one every
+     * other write path goes through.
+     */
+    fun toPdfPrefs(): PdfPrefs = PdfPrefs(
+        tieringMode = PdfTieringMode.fromName(tieringMode),
+        showComponentTitles = showComponentTitles,
+        shadedBodies = shadedBodies,
+        shadedTapers = shadedTapers,
+        shadedLiners = shadedLiners,
+        shadeExplicitBodiesOnly = shadeExplicitBodiesOnly,
+        undercutLineArt = undercutLineArt,
+        undercutLinerOutline = undercutLinerOutline,
+        undercutDepthShade = undercutDepthShade,
+        undercutDiaInside = undercutDiaInside,
+        undercutKeyways = undercutKeyways,
+        undercutShadeLiners = undercutShadeLiners,
+        undercutSplitAtLinerEdge = undercutSplitAtLinerEdge,
+        undercutTotalRail = undercutTotalRail,
+        runoutBubbleScale = runoutBubbleScale,
+        runoutBubbleDropScale = runoutBubbleDropScale,
+        curveLoHeightIn = curveLoHeightIn,
+        curveHiHeightIn = curveHiHeightIn,
+        sBreakThresholdFrac = sBreakThresholdFrac,
+        arrowSizePt = arrowSizePt,
+        threadSlant = threadSlant,
+        threadDensity = threadDensity,
+        fractionStyle = FractionStyle.fromName(fractionStyle),
+        outputFont = OutputFont.fromName(outputFont),
+        dualUnitLayout = DualUnitLayout.fromName(dualUnitLayout),
+        showUnitsNote = showUnitsNote,
+        footerCapturedKwInset = footerCapturedKwInset,
+        footerBoltHoleDia = footerBoltHoleDia,
+        inspectionSealAreas = inspectionSealAreas,
+        taperRatePerFoot = taperRatePerFoot,
+        wearAreaStyle = wearAreaStyle?.let { WearAreaStyle.fromName(it) }
+            ?: wearAreasShaded?.let { WearAreaStyle.fromLegacyShaded(it) }
+            ?: WearAreaStyle.Default,
+        wearTraceDepthFrac = wearTraceDepthFrac,
+        wearBandShadeFrac = wearBandShadeFrac,
+        wearJoinGapMaxMm = wearJoinGapMaxMm,
+        footerTextScale = footerTextScale,
+        dimTextScale = dimTextScale,
+        runoutDimTextScale = runoutDimTextScale ?: dimTextScale,
+        runoutFooterTextScale = runoutFooterTextScale ?: footerTextScale,
+        undercutDimTextScale = undercutDimTextScale ?: dimTextScale,
+    ).clamped()
+
+    /** Line thickness inside the settable range — [toPdfPrefs]'s clamp for the one field outside it. */
+    val clampedLineThicknessScale: Float
+        get() = lineThicknessScale.coerceIn(DRAWING_LINE_THICKNESS_MIN, DRAWING_LINE_THICKNESS_MAX)
+
+    companion object {
+        /** Captures the live drawing look. [prefs] is the app-wide mirror, not a per-sheet copy. */
+        fun of(prefs: PdfPrefs, lineThicknessScale: Float): DrawingProfile = DrawingProfile(
+            tieringMode = prefs.tieringMode.name,
+            showComponentTitles = prefs.showComponentTitles,
+            shadedBodies = prefs.shadedBodies,
+            shadedTapers = prefs.shadedTapers,
+            shadedLiners = prefs.shadedLiners,
+            shadeExplicitBodiesOnly = prefs.shadeExplicitBodiesOnly,
+            undercutLineArt = prefs.undercutLineArt,
+            undercutLinerOutline = prefs.undercutLinerOutline,
+            undercutDepthShade = prefs.undercutDepthShade,
+            undercutDiaInside = prefs.undercutDiaInside,
+            undercutKeyways = prefs.undercutKeyways,
+            undercutShadeLiners = prefs.undercutShadeLiners,
+            undercutSplitAtLinerEdge = prefs.undercutSplitAtLinerEdge,
+            undercutTotalRail = prefs.undercutTotalRail,
+            runoutBubbleScale = prefs.runoutBubbleScale,
+            runoutBubbleDropScale = prefs.runoutBubbleDropScale,
+            curveLoHeightIn = prefs.curveLoHeightIn,
+            curveHiHeightIn = prefs.curveHiHeightIn,
+            sBreakThresholdFrac = prefs.sBreakThresholdFrac,
+            arrowSizePt = prefs.arrowSizePt,
+            threadSlant = prefs.threadSlant,
+            threadDensity = prefs.threadDensity,
+            fractionStyle = prefs.fractionStyle.name,
+            outputFont = prefs.outputFont.name,
+            dualUnitLayout = prefs.dualUnitLayout.name,
+            showUnitsNote = prefs.showUnitsNote,
+            footerCapturedKwInset = prefs.footerCapturedKwInset,
+            footerBoltHoleDia = prefs.footerBoltHoleDia,
+            inspectionSealAreas = prefs.inspectionSealAreas,
+            taperRatePerFoot = prefs.taperRatePerFoot,
+            wearAreaStyle = prefs.wearAreaStyle.name,
+            wearTraceDepthFrac = prefs.wearTraceDepthFrac,
+            wearBandShadeFrac = prefs.wearBandShadeFrac,
+            wearJoinGapMaxMm = prefs.wearJoinGapMaxMm,
+            footerTextScale = prefs.footerTextScale,
+            dimTextScale = prefs.dimTextScale,
+            runoutDimTextScale = prefs.runoutDimTextScale,
+            runoutFooterTextScale = prefs.runoutFooterTextScale,
+            undercutDimTextScale = prefs.undercutDimTextScale,
+            lineThicknessScale = lineThicknessScale
+                .coerceIn(DRAWING_LINE_THICKNESS_MIN, DRAWING_LINE_THICKNESS_MAX),
+        )
+    }
+}
+
+private val drawingProfilesSerializer =
+    MapSerializer(String.serializer(), DrawingProfile.serializer())
+
+/**
+ * `encodeDefaults` is load-bearing: a saved profile records what the user was looking at, so
+ * every field is written even when it equals today's shipped value. Omitting them would let a
+ * later change of a `PdfPrefs` default silently restyle profiles saved before it.
+ */
+private val drawingProfilesJson = Json {
+    ignoreUnknownKeys = true
+    encodeDefaults = true
+}
+
+/** The whole name → profile map as the single JSON string the preference holds. */
+fun encodeDrawingProfiles(profiles: Map<String, DrawingProfile>): String =
+    drawingProfilesJson.encodeToString(drawingProfilesSerializer, profiles)
+
+/**
+ * Decodes the stored map. An absent, empty or unreadable value degrades to "no saved profiles" —
+ * a corrupt string must cost the user their presets, never the Settings screen.
+ */
+fun decodeDrawingProfiles(raw: String?): Map<String, DrawingProfile> {
+    if (raw.isNullOrBlank()) return emptyMap()
+    return runCatching {
+        drawingProfilesJson.decodeFromString(drawingProfilesSerializer, raw)
+    }.getOrDefault(emptyMap())
+}
+
+/**
+ * The key a typed name is stored under: trimmed and length-capped, or null when nothing is left.
+ * Two names that differ only by surrounding space are the same profile.
+ */
+fun normalizeDrawingProfileName(raw: String): String? =
+    raw.trim().take(DRAWING_PROFILE_NAME_MAX_CHARS).trim().ifBlank { null }

@@ -1,1 +1,68 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5zY3JlZW4KCi8qKgogKiBFZGl0b3JUYWIKICoKICogVGhlIGRvY3VtZW50IHZpZXdzIGF2YWlsYWJsZSBpbnNpZGUgdGhlIHNoYWZ0IGVkaXRvci4KICogVGhlIHNpZGViYXIgbmF2IHJhaWwgc3dpdGNoZXMgYmV0d2VlbiB0aGVzZSB3aXRob3V0IGNoYW5naW5nIHRoZSBOYXZDb250cm9sbGVyIHJvdXRlIOKAlAogKiB0YWIgc3RhdGUgaXMgbG9jYWwgdG8gdGhlIGVkaXRvciBzZXNzaW9uIGFuZCBkb2VzIG5vdCBhZmZlY3QgdGhlIGJhY2sgc3RhY2suCiAqCiAqIEVuYWJsaW5nIHJ1bGVzOgogKiAtIFtTQ0hFTUFUSUNdIGlzIGFsd2F5cyBlbmFibGVkICh5b3UgY2FuIGVkaXQgZXZlbiBhbiBlbXB0eSBzcGVjKS4KICogLSBbUlVOT1VUXSwgW1dFQVJdLCBbVU5ERVJDVVRdLCBbRklOQUxdLCBhbmQgW09VVFBVVF0gYXJlIGRpc2FibGVkIHVudGlsIHRoZSBzaGFmdCBpcwogKiAgICJidWlsdCIgKGhhcyBhdCBsZWFzdCBvbmUgY29tcG9uZW50IGFuZCBhIG5vbi16ZXJvIE9BTCksIGJlY2F1c2UgYSBibGFuayBzcGVjIHByb2R1Y2VzIGEKICogICBtZWFuaW5nbGVzcyBkb2N1bWVudCDigJQgYW5kIGEgZmluYWwgZHJhd2luZyBzdGFydGVkIGZyb20gYSBibGFuayBvcmlnaW5hbCBoYXMgbm90aGluZyB0bwogKiAgIGFkanVzdC4KICogLSBbV0VBUl0gY2FuIGJlIGhpZGRlbiB2aWEgW1dFQVJfVEFCX0VOQUJMRURdIHdoZW4gZnVsbCBjb25zb2xpZGF0aW9uIHJldGlyZXMgaXQuCiAqCiAqIEVudW0gb3JkZXIgaXMgc2lkZWJhciBvcmRlci4gW0ZJTkFMXSBzaXRzIGJldHdlZW4gW1VOREVSQ1VUXSBhbmQgW09VVFBVVF0gYmVjYXVzZSB0aGUKICogZmluYWwgZHJhd2luZyBpcyBkZWNpZGVkIG9uY2UgdGhlIHdlYXIgYW5kIHVuZGVyY3V0IHdvcmsgaXMga25vd24uCiAqLwoKLyoqCiAqIENvbnNvbGlkYXRpb24gcG9zdHVyZSAob24tZGV2aWNlIHJlcXVlc3QpOiB0aGUgV2VhciBwYWdlIHN0YXlzIGFzIHRoZSAqKmF1dGhvcmluZwogKiBzdXJmYWNlKiogZm9yIHdlYXIgZGF0YSDigJQgc3BvdHMsIHBpdHMsIGFuZCBwb2ludCDDmCByZWFkaW5ncyBhcmUgcGxhY2VkL2VkaXRlZCB0aGVyZSDigJQKICogd2hpbGUgdGhlIFtPVVRQVVRdIHRhYiAoYE91dHB1dFJvdXRlYCkgb3ducyB0aGUgY29uc29saWRhdGVkICoqb3V0cHV0KiosIGZlYXR1cmluZyB0aGF0CiAqIHdlYXIgaW5mb3JtYXRpb24gb24gaXRzIHByb2ZpbGUgKGJhbmRzLCBYJ3MsIGluLXByb2ZpbGUgcmVhZGluZ3MpIGFsb25nc2lkZSB3b3JuCiAqIHNlY3Rpb25zIGFuZCBidWJibGVzLiBUaGUgW1JVTk9VVF0gdGFiIGF1dGhvcnMgcnVub3V0cyBvbmx5IGFuZCBwcmludHMgdGhlIGNsYXNzaWMKICogc3RhbmRhbG9uZSBydW5vdXQgc2hlZXQuIFRoaXMgZmxhZyBleGlzdHMgc28gYSBmdXR1cmUgZnVsbCBjb25zb2xpZGF0aW9uIGNhbiByZXRpcmUgdGhlCiAqIFdlYXIgdGFiIGluIG9uZSBsaW5lIHdpdGhvdXQgdG91Y2hpbmcgdGhlIHdlYXIgY29kZSBwYXRocy4KICovCmNvbnN0IHZhbCBXRUFSX1RBQl9FTkFCTEVEID0gdHJ1ZQoKZW51bSBjbGFzcyBFZGl0b3JUYWIoCiAgICAvKiogU2hvcnQgbGFiZWwgc2hvd24gaW4gdGhlIGV4cGFuZGVkIHNpZGViYXIuICovCiAgICB2YWwgbGFiZWw6IFN0cmluZywKICAgIC8qKiBNYXRlcmlhbCBpY29uIG5hbWUgZGVzY3JpcHRpb24gZm9yIGFjY2Vzc2liaWxpdHkuICovCiAgICB2YWwgY29udGVudERlc2NyaXB0aW9uOiBTdHJpbmcsCikgewogICAgU0NIRU1BVElDKAogICAgICAgIGxhYmVsID0gIlNjaGVtYXRpYyIsCiAgICAgICAgY29udGVudERlc2NyaXB0aW9uID0gIlNoYWZ0IHNjaGVtYXRpYyBlZGl0b3IiLAogICAgKSwKICAgIFJVTk9VVCgKICAgICAgICBsYWJlbCA9ICJSdW5vdXQgU2hlZXQiLAogICAgICAgIGNvbnRlbnREZXNjcmlwdGlvbiA9ICJSdW5vdXQgbWVhc3VyZW1lbnQgc2hlZXQiLAogICAgKSwKICAgIFdFQVIoCiAgICAgICAgbGFiZWwgPSAiV2VhciBEb2N1bWVudCIsCiAgICAgICAgY29udGVudERlc2NyaXB0aW9uID0gIlNoYWZ0IHdlYXIgYW5kIGluc3BlY3Rpb24gZG9jdW1lbnQiLAogICAgKSwKICAgIFVOREVSQ1VUKAogICAgICAgIGxhYmVsID0gIlVuZGVyY3V0IERyYXdpbmciLAogICAgICAgIGNvbnRlbnREZXNjcmlwdGlvbiA9ICJTaGFmdCB1bmRlcmN1dCBzZWN0aW9ucyBkcmF3aW5nIiwKICAgICksCiAgICAvKioKICAgICAqIFRoZSBkb2N1bWVudCdzIHNlY29uZCBnZW9tZXRyeSDigJQgdGhlIHNoYWZ0IGFzIGl0IGxlYXZlcywgZWRpdGVkIGluIHRoZSBzYW1lIGVkaXRvciBhcwogICAgICogW1NDSEVNQVRJQ10gdW5kZXIgYFNwZWNUYXJnZXQuRklOQUxgLiBJdHMgb3duIHNjaGVtYXRpYyBhbmQgYmxhbmsgcnVub3V0IHNoZWV0IHByaW50CiAgICAgKiBtYXJrZWQgIkZpbmFsIjsgZXZlcnkgb3RoZXIgdGFiIGtlZXBzIGRyYXdpbmcgdGhlIG9yaWdpbmFsLgogICAgICovCiAgICBGSU5BTCgKICAgICAgICBsYWJlbCA9ICJGaW5hbCBTY2hlbWF0aWMiLAogICAgICAgIGNvbnRlbnREZXNjcmlwdGlvbiA9ICJGaW5hbCBzY2hlbWF0aWMgZWRpdG9yIiwKICAgICksCiAgICBPVVRQVVQoCiAgICAgICAgbGFiZWwgPSAiQ29uc29saWRhdGVkIE91dHB1dCIsCiAgICAgICAgY29udGVudERlc2NyaXB0aW9uID0gIkNvbnNvbGlkYXRlZCBzaGVldCBwcmV2aWV3LCB2YXJpYW50cywgYW5kIGJhdGNoIGV4cG9ydCIsCiAgICApLAp9Cg==
+package com.android.shaftschematic.ui.screen
+
+/**
+ * EditorTab
+ *
+ * The document views available inside the shaft editor.
+ * The sidebar nav rail switches between these without changing the NavController route —
+ * tab state is local to the editor session and does not affect the back stack.
+ *
+ * Enabling rules:
+ * - [SCHEMATIC] is always enabled (you can edit even an empty spec).
+ * - [RUNOUT], [WEAR], [UNDERCUT], [FINAL], and [OUTPUT] are disabled until the shaft is
+ *   "built" (has at least one component and a non-zero OAL), because a blank spec produces a
+ *   meaningless document — and a final drawing started from a blank original has nothing to
+ *   adjust.
+ * - [WEAR] can be hidden via [WEAR_TAB_ENABLED] when full consolidation retires it.
+ *
+ * Enum order is sidebar order. [FINAL] sits between [UNDERCUT] and [OUTPUT] because the
+ * final drawing is decided once the wear and undercut work is known.
+ */
+
+/**
+ * Consolidation posture (on-device request): the Wear page stays as the **authoring
+ * surface** for wear data — spots, pits, and point Ø readings are placed/edited there —
+ * while the [OUTPUT] tab (`OutputRoute`) owns the consolidated **output**, featuring that
+ * wear information on its profile (bands, X's, in-profile readings) alongside worn
+ * sections and bubbles. The [RUNOUT] tab authors runouts only and prints the classic
+ * standalone runout sheet. This flag exists so a future full consolidation can retire the
+ * Wear tab in one line without touching the wear code paths.
+ */
+const val WEAR_TAB_ENABLED = true
+
+enum class EditorTab(
+    /** Short label shown in the expanded sidebar. */
+    val label: String,
+    /** Material icon name description for accessibility. */
+    val contentDescription: String,
+) {
+    SCHEMATIC(
+        label = "Schematic",
+        contentDescription = "Shaft schematic editor",
+    ),
+    RUNOUT(
+        label = "Runout Sheet",
+        contentDescription = "Runout measurement sheet",
+    ),
+    WEAR(
+        label = "Wear Document",
+        contentDescription = "Shaft wear and inspection document",
+    ),
+    UNDERCUT(
+        label = "Undercut Drawing",
+        contentDescription = "Shaft undercut sections drawing",
+    ),
+    /**
+     * The document's second geometry — the shaft as it leaves, edited in the same editor as
+     * [SCHEMATIC] under `SpecTarget.FINAL`. Its own schematic and blank runout sheet print
+     * marked "Final"; every other tab keeps drawing the original.
+     */
+    FINAL(
+        label = "Final Schematic",
+        contentDescription = "Final schematic editor",
+    ),
+    OUTPUT(
+        label = "Consolidated Output",
+        contentDescription = "Consolidated sheet preview, variants, and batch export",
+    ),
+}

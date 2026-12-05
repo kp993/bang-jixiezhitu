@@ -1,1 +1,123 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5zY3JlZW4KCi8qKgogKiBSdW5vdXRNb3ZlTW9kZUxvZ2ljIOKAlCB0aGUgcHVyZSBkZWNpc2lvbnMgYmVoaW5kIHRoZSBSdW5vdXQgdGFiJ3MgTW92ZSBtb2RlLgogKgogKiBNb3ZlIG1vZGUgaXMgdGhlIGV4cGxpY2l0IGFsdGVybmF0aXZlIHRvIHByZXNzLWFuZC1ob2xkIChvbi1kZXZpY2UgcmVxdWVzdDogdGhlIGxvbmcgcHJlc3MKICogd2FzIG5vdCBkaXNjb3ZlcmFibGUgYW5kIHNsb3dlZCBkb3duIHBsYWNpbmcgc2V2ZXJhbCBidWJibGVzKTogYSB0YXAgc2VsZWN0cyBhIGJ1YmJsZSBvciBhCiAqIGNvbXBvbmVudCwgYSBidWJibGUgZHJhZ3MgdGhlIGluc3RhbnQgdGhlIGZpbmdlciBsYW5kcyBvbiBpdCwgYW5kIOKIki8rIGFjdCBvbiB0aGUgc2VsZWN0ZWQKICogY29tcG9uZW50LiBFdmVyeXRoaW5nIGhlcmUgaXMgcGxhaW4gS290bGluIOKAlCBubyBDb21wb3NlLCBubyBBbmRyb2lkIOKAlCBzbyB0aGUgc2VsZWN0aW9uIHJ1bGVzCiAqIGFyZSB1bml0LXRlc3RlZCBkaXJlY3RseTsgYFJ1bm91dFJvdXRlYCBvd25zIHRoZSBnZXN0dXJlcyBhbmQgdGhlIGRyYXdpbmcuCiAqCiAqIFNlbGVjdGlvbiBpcyBzY3JlZW4gc3RhdGUgb25seS4gTm90aGluZyBpbiB0aGlzIGZpbGUgd3JpdGVzIHRoZSBtb2RlbDogYSBkcmFnIHN0aWxsIGNvbW1pdHMKICogdGhyb3VnaCB0aGUgc2FtZSBjb21taXQtb24tcmVsZWFzZSBwYXRoIGFzIGEgbG9uZy1wcmVzcyBkcmFnLCBhbmQg4oiSLysgY2FsbCB0aGUgc3RhdGlvbgogKiBlZGl0b3IncyBvd24gVmlld01vZGVsIGFjdGlvbnMuCiAqLwoKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLmdlb20uUGxhY2VkUnVub3V0QnViYmxlCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZW9tLlJ1bm91dENvbXBvbmVudFNwYW4KaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLmdlb20ucGlja0J1YmJsZUF0CmltcG9ydCBrb3RsaW4ubWF0aC5oeXBvdAoKLyoqCiAqIFdoYXQgTW92ZSBtb2RlIGhhcyBzZWxlY3RlZDogYSBjb21wb25lbnQsIGFuZCBvcHRpb25hbGx5IG9uZSBvZiBpdHMgc3RhdGlvbnMuCiAqCiAqIEBwcm9wZXJ0eSBjb21wb25lbnRJZCBTdGF0aW9uIGtleSDigJQgdGhlIEJBU0UgYm9keSBpZCBmb3IgYm9kaWVzLCBhcyBgcnVub3V0Q29tcG9uZW50U3BhbnNgCiAqICAgYW5kIHRoZSBzdGF0aW9uIGVkaXRvciBrZXkgdGhlbS4KICogQHByb3BlcnR5IHN0YXRpb25JbmRleCBUaGUgc2VsZWN0ZWQgYnViYmxlJ3MgMC1iYXNlZCBzdGF0aW9uIGluZGV4LCBvciBudWxsIHdoZW4gdGhlCiAqICAgY29tcG9uZW50IGl0c2VsZiBpcyBzZWxlY3RlZCAoYSB0YXAgb24gaXRzIGRyYXduIHJ1biwgb3IgYWZ0ZXIgYSBjb3VudCBjaGFuZ2UgcmVudW1iZXJlZAogKiAgIGl0cyBzdGF0aW9ucykuCiAqLwpkYXRhIGNsYXNzIFJ1bm91dE1vdmVTZWxlY3Rpb24oCiAgICB2YWwgY29tcG9uZW50SWQ6IFN0cmluZywKICAgIHZhbCBzdGF0aW9uSW5kZXg6IEludD8sCikKCi8qKgogKiBUaGUgc2VsZWN0aW9uIGEgTW92ZS1tb2RlIHRhcCBwcm9kdWNlcy4gQSBidWJibGUgYmVhdHMgdGhlIGNvbXBvbmVudCB1bmRlciBpdCAodGhlIGJ1YmJsZQogKiBpcyB0aGUgbW9yZSBzcGVjaWZpYyB0YXJnZXQpLCBhIGNvbXBvbmVudCBydW4gc2VsZWN0cyB0aGUgd2hvbGUgY29tcG9uZW50LCBhbmQgYSB0YXAgb24KICogYmFyZSBwYXBlciBjbGVhcnMgdGhlIHNlbGVjdGlvbi4KICovCmZ1biBtb3ZlTW9kZVNlbGVjdGlvbkZvclRhcCgKICAgIGhpdEJ1YmJsZTogUGxhY2VkUnVub3V0QnViYmxlPywKICAgIGhpdENvbXBvbmVudElkOiBTdHJpbmc/LAopOiBSdW5vdXRNb3ZlU2VsZWN0aW9uPyA9IHdoZW4gewogICAgaGl0QnViYmxlICE9IG51bGwgLT4gUnVub3V0TW92ZVNlbGVjdGlvbihoaXRCdWJibGUuY29tcG9uZW50SWQsIGhpdEJ1YmJsZS5zdGF0aW9uSW5kZXgpCiAgICBoaXRDb21wb25lbnRJZCAhPSBudWxsIC0+IFJ1bm91dE1vdmVTZWxlY3Rpb24oaGl0Q29tcG9uZW50SWQsIG51bGwpCiAgICBlbHNlIC0+IG51bGwKfQoKLyoqCiAqIFRoZSBidWJibGUgYSBNb3ZlLW1vZGUgcHJlc3MgcGlja3MgdXAuIFRoZSBjdXJyZW50bHkgc2VsZWN0ZWQgc3RhdGlvbiB3aW5zIHdoZW5ldmVyIHRoZQogKiBwcmVzcyBpcyB3aXRoaW4gcmVhY2ggb2YgaXQg4oCUIGJ1YmJsZXMgc2l0IGNsb3NlIHRvZ2V0aGVyIG9uIGEgYnVzeSBzaGFmdCwgYW5kIGEgcHJlc3MgdGhhdAogKiBsYW5kcyBiZXR3ZWVuIHRoZSBzZWxlY3RlZCBidWJibGUgYW5kIGl0cyBuZWlnaGJvdXIgbWVhbnMgdGhlIG9uZSBhbHJlYWR5IGNob3NlbiDigJQgYW5kCiAqIG90aGVyd2lzZSB0aGUgbmVhcmVzdCBidWJibGUgaW4gcmVhY2ggd2lucywgZXhhY3RseSBhcyBbcGlja0J1YmJsZUF0XSBkZWNpZGVzLgogKi8KZnVuIHBpY2tCdWJibGVGb3JNb3ZlKAogICAgYnViYmxlczogTGlzdDxQbGFjZWRSdW5vdXRCdWJibGU+LAogICAgcmFkaXVzOiBGbG9hdCwKICAgIHB4OiBGbG9hdCwKICAgIHB5OiBGbG9hdCwKICAgIHRvbGVyYW5jZTogRmxvYXQsCiAgICBzZWxlY3RlZDogUnVub3V0TW92ZVNlbGVjdGlvbj8sCik6IFBsYWNlZFJ1bm91dEJ1YmJsZT8gewogICAgdmFsIHNlbGVjdGVkSW5kZXggPSBzZWxlY3RlZD8uc3RhdGlvbkluZGV4CiAgICBpZiAoc2VsZWN0ZWRJbmRleCAhPSBudWxsKSB7CiAgICAgICAgdmFsIGNob3NlbiA9IGJ1YmJsZXMuZmlyc3RPck51bGwgewogICAgICAgICAgICBpdC5jb21wb25lbnRJZCA9PSBzZWxlY3RlZC5jb21wb25lbnRJZCAmJiBpdC5zdGF0aW9uSW5kZXggPT0gc2VsZWN0ZWRJbmRleAogICAgICAgIH0KICAgICAgICBpZiAoY2hvc2VuICE9IG51bGwgJiYgaHlwb3QocHggLSBjaG9zZW4uYnViYmxlWCwgcHkgLSBjaG9zZW4uYnViYmxlQ2VudGVyWSkgPD0gcmFkaXVzICsgdG9sZXJhbmNlKSB7CiAgICAgICAgICAgIHJldHVybiBjaG9zZW4KICAgICAgICB9CiAgICB9CiAgICByZXR1cm4gcGlja0J1YmJsZUF0KGJ1YmJsZXMsIHJhZGl1cywgcHgsIHB5LCB0b2xlcmFuY2UpCn0KCi8qKgogKiBUaGUgc2VsZWN0aW9uIGFmdGVyIGEg4oiSLysgb24gdGhlIHNlbGVjdGVkIGNvbXBvbmVudC4gVGhlIGNvbXBvbmVudCBzdGF5cyBzZWxlY3RlZCBzbyB0aGUKICogbmV4dCDiiJIvKyBuZWVkcyBubyByZS10YXAsIGJ1dCB0aGUgc3RhdGlvbiBkcm9wczogYW4gaW5zZXJ0IG9yIGEgcmVtb3ZhbCByZW51bWJlcnMgdGhlCiAqIGNvbXBvbmVudCdzIHN0YXRpb25zLCBzbyB0aGUgb2xkIGluZGV4IHdvdWxkIHBvaW50IGF0IGEgZGlmZmVyZW50IGJ1YmJsZS4KICovCmZ1biBzZWxlY3Rpb25BZnRlckNvdW50Q2hhbmdlKHNlbDogUnVub3V0TW92ZVNlbGVjdGlvbj8pOiBSdW5vdXRNb3ZlU2VsZWN0aW9uPyA9CiAgICBzZWw/LmNvcHkoc3RhdGlvbkluZGV4ID0gbnVsbCkKCi8qKgogKiBUaGUgc2VsZWN0aW9uIGFzIGl0IGFwcGxpZXMgdG8gdGhlIGN1cnJlbnQgZHJhd2luZy4gQSBjb21wb25lbnQgdGhhdCBubyBsb25nZXIgcmVzb2x2ZXMKICogKGFic2VudCBmcm9tIFtzdGF0aW9uQ291bnRzXSkgcmVhZHMgYXMgbm90aGluZyBzZWxlY3RlZDsgYSBzdGF0aW9uIGluZGV4IHBhc3QgdGhlCiAqIGNvbXBvbmVudCdzIGN1cnJlbnQgY291bnQgKGFuIHVuZG8gb3IgYSBjb3VudCBjaGFuZ2UgZWxzZXdoZXJlKSBmYWxscyBiYWNrIHRvIHRoZSBjb21wb25lbnQuCiAqIE5ldmVyIHdyaXR0ZW4gYmFjayDigJQgdGhlIHN0b3JlZCBzZWxlY3Rpb24gc3Vydml2ZXMsIHNvIGEgZ2VvbWV0cnkgdW5kbyB0aGF0IGJyaW5ncyB0aGUKICogY29tcG9uZW50IGJhY2sgYnJpbmdzIGl0cyBzZWxlY3Rpb24gYmFjayB3aXRoIGl0LgogKgogKiBAcGFyYW0gc3RhdGlvbkNvdW50cyBDdXJyZW50IHN0YXRpb24gY291bnQgcGVyIGxpdmUgY29tcG9uZW50LCBrZXllZCBsaWtlIHRoZSBzZWxlY3Rpb24uCiAqLwpmdW4gbGl2ZU1vdmVTZWxlY3Rpb24oCiAgICBzZWw6IFJ1bm91dE1vdmVTZWxlY3Rpb24/LAogICAgc3RhdGlvbkNvdW50czogTWFwPFN0cmluZywgSW50PiwKKTogUnVub3V0TW92ZVNlbGVjdGlvbj8gewogICAgaWYgKHNlbCA9PSBudWxsKSByZXR1cm4gbnVsbAogICAgdmFsIGNvdW50ID0gc3RhdGlvbkNvdW50c1tzZWwuY29tcG9uZW50SWRdID86IHJldHVybiBudWxsCiAgICB2YWwgaW5kZXggPSBzZWwuc3RhdGlvbkluZGV4CiAgICByZXR1cm4gaWYgKGluZGV4ICE9IG51bGwgJiYgaW5kZXggIWluIDAgdW50aWwgY291bnQpIHNlbC5jb3B5KHN0YXRpb25JbmRleCA9IG51bGwpIGVsc2Ugc2VsCn0KCi8qKgogKiBUaGUgY29tcG9uZW50IHdob3NlIGRyYXduIHJ1biBjb250YWlucyB0aGUgYXhpYWwgcG9zaXRpb24gW21tXSAoc2hhZnQgc3BhY2UpLCBvciBudWxsIG9uCiAqIGJhcmUgc2hhZnQgcGFzdCBlaXRoZXIgZW5kLiBSdW5zIGFidXQgYnV0IG5ldmVyIG92ZXJsYXAg4oCUIHRoZSByZXNvbHZlIGxheWVyIHRyaW1zIGEgYm9keQogKiBvdXQgZnJvbSB1bmRlciBpdHMgbGluZXJzIOKAlCBzbyB0aGUgZmlyc3QgbWF0Y2ggaXMgdGhlIG9ubHkgb25lLgogKi8KZnVuIHJ1bm91dFNwYW5JZEF0KHNwYW5zOiBMaXN0PFJ1bm91dENvbXBvbmVudFNwYW4+LCBtbTogRmxvYXQpOiBTdHJpbmc/ID0KICAgIHNwYW5zLmZpcnN0T3JOdWxsIHsgbW0gPj0gaXQuc3RhcnRNbSAmJiBtbSA8PSBpdC5zdGFydE1tICsgaXQubGVuZ3RoTW0gfT8uaWQKCi8qKgogKiBEaXNwbGF5IGxhYmVsIGZvciBhIHNlbGVjdGlvbiwgZS5nLiAiQm9keSAyIMK3IFN0YXRpb24gMyIsICJCb2R5IDIiIGZvciBhIGNvbXBvbmVudC1vbmx5CiAqIHNlbGVjdGlvbiwgb3IgIk5vdGhpbmcgc2VsZWN0ZWQiLiBUaGUgc2FtZSBsYWJlbCB0aGUgYnViYmxlJ3MgcmVhZGluZyBkaWFsb2cgaXMgdGl0bGVkCiAqIHdpdGgsIGJ1aWx0IGZyb20gdGhlIHNhbWUgc3RhdGlvbi1lZGl0b3Igcm93cy4KICovCmludGVybmFsIGZ1biBtb3ZlU2VsZWN0aW9uTGFiZWwoCiAgICBzZWw6IFJ1bm91dE1vdmVTZWxlY3Rpb24/LAogICAgZW50cmllczogTGlzdDxSdW5vdXRDb21wb25lbnRFbnRyeT4sCik6IFN0cmluZyB7CiAgICBpZiAoc2VsID09IG51bGwpIHJldHVybiAiTm90aGluZyBzZWxlY3RlZCIKICAgIHZhbCBsYWJlbCA9IGVudHJpZXMuZmlyc3RPck51bGwgeyBpdC5pZCA9PSBzZWwuY29tcG9uZW50SWQgfT8ubGFiZWwgPzogIkNvbXBvbmVudCIKICAgIHJldHVybiBzZWwuc3RhdGlvbkluZGV4Py5sZXQgeyAiJGxhYmVsIMK3IFN0YXRpb24gJHtpdCArIDF9IiB9ID86IGxhYmVsCn0K
+package com.android.shaftschematic.ui.screen
+
+/**
+ * RunoutMoveModeLogic — the pure decisions behind the Runout tab's Move mode.
+ *
+ * Move mode is the explicit alternative to press-and-hold (on-device request: the long press
+ * was not discoverable and slowed down placing several bubbles): a tap selects a bubble or a
+ * component, a bubble drags the instant the finger lands on it, and −/+ act on the selected
+ * component. Everything here is plain Kotlin — no Compose, no Android — so the selection rules
+ * are unit-tested directly; `RunoutRoute` owns the gestures and the drawing.
+ *
+ * Selection is screen state only. Nothing in this file writes the model: a drag still commits
+ * through the same commit-on-release path as a long-press drag, and −/+ call the station
+ * editor's own ViewModel actions.
+ */
+
+import com.android.shaftschematic.geom.PlacedRunoutBubble
+import com.android.shaftschematic.geom.RunoutComponentSpan
+import com.android.shaftschematic.geom.pickBubbleAt
+import kotlin.math.hypot
+
+/**
+ * What Move mode has selected: a component, and optionally one of its stations.
+ *
+ * @property componentId Station key — the BASE body id for bodies, as `runoutComponentSpans`
+ *   and the station editor key them.
+ * @property stationIndex The selected bubble's 0-based station index, or null when the
+ *   component itself is selected (a tap on its drawn run, or after a count change renumbered
+ *   its stations).
+ */
+data class RunoutMoveSelection(
+    val componentId: String,
+    val stationIndex: Int?,
+)
+
+/**
+ * The selection a Move-mode tap produces. A bubble beats the component under it (the bubble
+ * is the more specific target), a component run selects the whole component, and a tap on
+ * bare paper clears the selection.
+ */
+fun moveModeSelectionForTap(
+    hitBubble: PlacedRunoutBubble?,
+    hitComponentId: String?,
+): RunoutMoveSelection? = when {
+    hitBubble != null -> RunoutMoveSelection(hitBubble.componentId, hitBubble.stationIndex)
+    hitComponentId != null -> RunoutMoveSelection(hitComponentId, null)
+    else -> null
+}
+
+/**
+ * The bubble a Move-mode press picks up. The currently selected station wins whenever the
+ * press is within reach of it — bubbles sit close together on a busy shaft, and a press that
+ * lands between the selected bubble and its neighbour means the one already chosen — and
+ * otherwise the nearest bubble in reach wins, exactly as [pickBubbleAt] decides.
+ */
+fun pickBubbleForMove(
+    bubbles: List<PlacedRunoutBubble>,
+    radius: Float,
+    px: Float,
+    py: Float,
+    tolerance: Float,
+    selected: RunoutMoveSelection?,
+): PlacedRunoutBubble? {
+    val selectedIndex = selected?.stationIndex
+    if (selectedIndex != null) {
+        val chosen = bubbles.firstOrNull {
+            it.componentId == selected.componentId && it.stationIndex == selectedIndex
+        }
+        if (chosen != null && hypot(px - chosen.bubbleX, py - chosen.bubbleCenterY) <= radius + tolerance) {
+            return chosen
+        }
+    }
+    return pickBubbleAt(bubbles, radius, px, py, tolerance)
+}
+
+/**
+ * The selection after a −/+ on the selected component. The component stays selected so the
+ * next −/+ needs no re-tap, but the station drops: an insert or a removal renumbers the
+ * component's stations, so the old index would point at a different bubble.
+ */
+fun selectionAfterCountChange(sel: RunoutMoveSelection?): RunoutMoveSelection? =
+    sel?.copy(stationIndex = null)
+
+/**
+ * The selection as it applies to the current drawing. A component that no longer resolves
+ * (absent from [stationCounts]) reads as nothing selected; a station index past the
+ * component's current count (an undo or a count change elsewhere) falls back to the component.
+ * Never written back — the stored selection survives, so a geometry undo that brings the
+ * component back brings its selection back with it.
+ *
+ * @param stationCounts Current station count per live component, keyed like the selection.
+ */
+fun liveMoveSelection(
+    sel: RunoutMoveSelection?,
+    stationCounts: Map<String, Int>,
+): RunoutMoveSelection? {
+    if (sel == null) return null
+    val count = stationCounts[sel.componentId] ?: return null
+    val index = sel.stationIndex
+    return if (index != null && index !in 0 until count) sel.copy(stationIndex = null) else sel
+}
+
+/**
+ * The component whose drawn run contains the axial position [mm] (shaft space), or null on
+ * bare shaft past either end. Runs abut but never overlap — the resolve layer trims a body
+ * out from under its liners — so the first match is the only one.
+ */
+fun runoutSpanIdAt(spans: List<RunoutComponentSpan>, mm: Float): String? =
+    spans.firstOrNull { mm >= it.startMm && mm <= it.startMm + it.lengthMm }?.id
+
+/**
+ * Display label for a selection, e.g. "Body 2 · Station 3", "Body 2" for a component-only
+ * selection, or "Nothing selected". The same label the bubble's reading dialog is titled
+ * with, built from the same station-editor rows.
+ */
+internal fun moveSelectionLabel(
+    sel: RunoutMoveSelection?,
+    entries: List<RunoutComponentEntry>,
+): String {
+    if (sel == null) return "Nothing selected"
+    val label = entries.firstOrNull { it.id == sel.componentId }?.label ?: "Component"
+    return sel.stationIndex?.let { "$label · Station ${it + 1}" } ?: label
+}

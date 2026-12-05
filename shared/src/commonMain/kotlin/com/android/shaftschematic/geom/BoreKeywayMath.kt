@@ -1,1 +1,146 @@
-Ly8gZmlsZTogc2hhcmVkL3NyYy9jb21tb25NYWluL2tvdGxpbi9jb20vYW5kcm9pZC9zaGFmdHNjaGVtYXRpYy9nZW9tL0JvcmVLZXl3YXlNYXRoLmt0CnBhY2thZ2UgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2VvbQoKaW1wb3J0IGtvdGxpbi5tYXRoLnJvdW5kVG9JbnQKaW1wb3J0IGtvdGxpbi5tYXRoLnNxcnQKCi8qKgogKiBCb3JlS2V5d2F5TWF0aCDigJQgdGFyZ2V0IGVkZ2UgZGVwdGggZm9yIGEgcm91Z2gga2V5d2F5IGN1dHRlciBpbiBhIGNpcmN1bGFyIGJvcmUuCiAqCiAqIEEga2V5d2F5IGN1dCBpbnRvIHRoZSBpbnNpZGUgc3VyZmFjZSBvZiBhIGJvcmUgaXMgc3BlY2lmaWVkIGJ5IHdpZHRoIGFuZCBieSBkZXB0aCBtZWFzdXJlZAogKiBmcm9tIHRoZSBib3JlIHN1cmZhY2UgQVQgVEhFIE9VVEVSIEVER0VTIG9mIHRoZSBrZXl3YXkgZG93biB0byB0aGUgZmxhdCBib3R0b20uIEJlY2F1c2UgdGhlCiAqIGJvcmUgc3VyZmFjZSBjdXJ2ZXMsIGEgbmFycm93ZXIgcm91Z2hpbmcgY3V0dGVyJ3MgZWRnZXMgc2l0IGNsb3NlciB0byB0aGUga2V5d2F5IGNlbnRlcmxpbmUKICogd2hlcmUgdGhlIHN1cmZhY2UgaXMgbG93ZXIg4oCUIHNvIHdoZW4gYm90aCBjdXR0ZXJzJyBmbGF0IGJvdHRvbXMgcmVhY2ggdGhlIHNhbWUgZmluaXNoZWQKICogcGxhbmUsIHRoZSBuYXJyb3dlciBjdXR0ZXIgYWx3YXlzIG1lYXN1cmVzIGEgU01BTExFUiBlZGdlIGRlcHRoLgogKgogKiBUaGUgd2hvbGUgc29sdmUgcmVkdWNlcyB0byBvbmUgZXhhY3QgZXhwcmVzc2lvbiAodGhlIGJvcmUtcmFkaXVzIHRlcm1zIGNhbmNlbCk6CiAqCiAqICAgICBkZXB0aF9jdXJyZW50ID0gZGVwdGhfZmluYWwgKyDiiJooUsKyIOKIkiAod19maW5hbC8yKcKyKSDiiJIg4oiaKFLCsiDiiJIgKHdfY3VycmVudC8yKcKyKQogKgogKiBFdmVyeXRoaW5nIGhlcmUgaXMgdW5pdC1hZ25vc3RpYyDigJQgdGhlIGdlb21ldHJ5IGhvbGRzIGluIGFueSB1bml0IGFzIGxvbmcgYXMgZXZlcnkgaW5wdXQKICogdXNlcyB0aGUgc2FtZSBvbmUuIFRoaXMgaXMgYSBzaG9wLWZsb29yIG1lYXN1cmluZyBhaWQgZm9yIHRoZSBIVUIgc2lkZSBvZiBhIGNvdXBsaW5nOiBpdAogKiByZWFkcyBub3RoaW5nIGZyb20gdGhlIHNoYWZ0IG1vZGVsIGFuZCBzdG9yZXMgbm90aGluZywgYW5kIGl0IGRlbGliZXJhdGVseSBkb2VzIE5PVCBjaGVjawogKiB3aGV0aGVyIHRoZSBrZXl3YXkgaXMgcGxhdXNpYmxlIGZvciB0aGUgYm9yZSAobWVhc3VyaW5nIGFpZCwgbm90IGEgZGVzaWduIHZhbGlkYXRvcikuCiAqLwoKLyoqIFdoeSBhIHNvbHZlIHByb2R1Y2VkIG5vIGRlcHRoLiBPcmRlciA9IGNoZWNrIG9yZGVyOyB0aGUgZmlyc3QgZmFpbHVyZSB3aW5zLiAqLwplbnVtIGNsYXNzIEJvcmVLZXl3YXlJc3N1ZSB7CiAgICAvKiogT25lIG9yIG1vcmUgb2YgdGhlIGZvdXIgaW5wdXRzIGlzIOKJpCAwLiAqLwogICAgTk9OX1BPU0lUSVZFX0lOUFVULAoKICAgIC8qKiBUaGUgZmluaXNoZWQga2V5d2F5J3MgaGFsZi13aWR0aCByZWFjaGVzIHRoZSBib3JlIHJhZGl1cyDigJQgbm8gYm9yZSBzdXJmYWNlIGF0IGl0cyBlZGdlLiAqLwogICAgRklOQUxfV0lEVEhfRVhDRUVEU19CT1JFLAoKICAgIC8qKgogICAgICogVGhlIGN1dHRlciBpcyB3aWRlciB0aGFuIHRoZSBmaW5pc2hlZCBrZXl3YXkuIEEgcm91Z2hpbmcgY3V0dGVyIGN1dHMgSU5TSURFIHRoZSBmaW5pc2hlZAogICAgICogcHJvZmlsZSwgc28gYSB3aWRlciBvbmUgd291bGQgbGVhdmUgdGhlIGtleXdheSBvdmVyc2l6ZSDigJQgdGhlcmUgaXMgbm8gdGFyZ2V0IGRlcHRoIHRvCiAgICAgKiBtZWFzdXJlLCBiZWNhdXNlIHJlYWNoaW5nIHRoZSBwbGFuZSB3aXRoIGl0IGlzIGFscmVhZHkgdGhlIHdyb25nIGN1dC4gVGhlIGJhcmUgZ2VvbWV0cnkKICAgICAqIGhhcHBpbHkgcmV0dXJucyBhIG51bWJlciBoZXJlLCB3aGljaCBpcyBleGFjdGx5IHdoeSB0aGlzIGNoZWNrIGV4aXN0cyAob24tZGV2aWNlIHJlcG9ydDoKICAgICAqIGEgMiIgY3V0dGVyIHN0aWxsIGNhbGN1bGF0ZWQgYWdhaW5zdCBhIDHCvSIga2V5d2F5IGFmdGVyIHRoZSBqb2Igd2FzIHN3aXRjaGVkKS4KICAgICAqLwogICAgQ1VUVEVSX1dJREVSX1RIQU5fS0VZV0FZLAoKICAgIC8qKgogICAgICogVGhlIGZpbmlzaGVkIHBsYW5lIHNpdHMgYXQgb3IgYWJvdmUgdGhlIGJvcmUgc3VyZmFjZSBhdCB0aGlzIGN1dHRlcidzIGVkZ2VzIOKAlCB0aGUgY3V0dGVyCiAgICAgKiBuZXZlciBicmVha3MgdGhlIHN1cmZhY2UgYXQgaXRzIGVkZ2VzIHdoZW4gaXRzIGJvdHRvbSByZWFjaGVzIHRoZSBwbGFuZSwgc28gdGhlcmUgaXMgbm8KICAgICAqIGVkZ2UgZGVwdGggdG8gbWVhc3VyZS4gSGFwcGVucyB3aGVuIHRoZSBmaW5pc2hlZCBkZXB0aCBpcyBzbWFsbCByZWxhdGl2ZSB0byB0aGUgY3VydmF0dXJlCiAgICAgKiBkaWZmZXJlbmNlIChhIHZlcnkgbmFycm93IGN1dHRlciBpbiBhIHNtYWxsIGJvcmUpLgogICAgICovCiAgICBDVVRURVJfTkVWRVJfQlJFQUtTX1NVUkZBQ0UsCn0KCi8qKgogKiBTbGFjayBvbiB0aGUgY3V0dGVyLXZzLWtleXdheSBjb21wYXJpc29uLCBzbyBhIHdpZHRoIHR5cGVkIHR3byB3YXlzIChgMS41YCBhbmQgYDEgMS8yYCkKICogbmV2ZXIgcmVhZHMgYXMgd2lkZXIgdGhhbiBpdHNlbGYuIEZhciBiZWxvdyBhbnkgcmVhbCBjdXR0ZXIgdG9sZXJhbmNlLgogKi8KcHJpdmF0ZSBjb25zdCB2YWwgV0lEVEhfRVBTID0gMWUtOQoKLyoqIE9uZSBzb2x2ZWQgY3V0dGVyOiBleGFjdGx5IG9uZSBvZiBbZGVwdGhdIC8gW2lzc3VlXSBpcyBub24tbnVsbC4gKi8KZGF0YSBjbGFzcyBCb3JlS2V5d2F5UmVzdWx0KAogICAgdmFsIGRlcHRoOiBEb3VibGU/ID0gbnVsbCwKICAgIHZhbCBpc3N1ZTogQm9yZUtleXdheUlzc3VlPyA9IG51bGwsCikKCi8qKgogKiBIb3cgZmFyIHRoZSBib3JlIHN1cmZhY2UgcmlzZXMgYWJvdmUgdGhlIGJvcmUncyBsb3dlc3QgcG9pbnQgYXQgW2hhbGZXaWR0aF0gb2ZmIHRoZSBrZXl3YXkKICogY2VudGVybGluZS4gQ2FsbGVyIGd1YXJhbnRlZXMgYGhhbGZXaWR0aCA8IHJhZGl1c2AuCiAqLwpmdW4gYm9yZVN1cmZhY2VSaXNlKHJhZGl1czogRG91YmxlLCBoYWxmV2lkdGg6IERvdWJsZSk6IERvdWJsZSA9CiAgICByYWRpdXMgLSBzcXJ0KHJhZGl1cyAqIHJhZGl1cyAtIGhhbGZXaWR0aCAqIGhhbGZXaWR0aCkKCi8qKgogKiBWYWxpZGF0ZSB0aGUgZmluaXNoZWQga2V5d2F5IGFnYWluc3QgdGhlIGJvcmUsIGluZGVwZW5kZW50IG9mIGFueSBjdXR0ZXIg4oCUIG51bGwgd2hlbiB0aGUKICogdGhyZWUgYmFzZSBpbnB1dHMgY2FuIGhvc3QgYSBzb2x2ZS4gU3BsaXQgb3V0IHNvIHRoZSBlbnRyeSBzdXJmYWNlIGNhbiBtYXJrIHRoZSBvZmZlbmRpbmcKICogRklFTEQgcmF0aGVyIHRoYW4gd2FpdGluZyBmb3IgYSBjdXR0ZXIgdG8gYmUgdHlwZWQgYmVmb3JlIGFueXRoaW5nIHJlYWRzIHdyb25nLgogKi8KZnVuIHZhbGlkYXRlQm9yZUtleXdheShib3JlRGlhOiBEb3VibGUsIGZpbmFsV2lkdGg6IERvdWJsZSwgZmluYWxEZXB0aDogRG91YmxlKTogQm9yZUtleXdheUlzc3VlPyB7CiAgICBpZiAoYm9yZURpYSA8PSAwLjAgfHwgZmluYWxXaWR0aCA8PSAwLjAgfHwgZmluYWxEZXB0aCA8PSAwLjApIHsKICAgICAgICByZXR1cm4gQm9yZUtleXdheUlzc3VlLk5PTl9QT1NJVElWRV9JTlBVVAogICAgfQogICAgaWYgKGZpbmFsV2lkdGggLyAyLjAgPj0gYm9yZURpYSAvIDIuMCkgcmV0dXJuIEJvcmVLZXl3YXlJc3N1ZS5GSU5BTF9XSURUSF9FWENFRURTX0JPUkUKICAgIHJldHVybiBudWxsCn0KCi8qKgogKiBUaGUgZGVwdGggdG8gbWVhc3VyZSBhdCB0aGUgT1VURVIgRURHRVMgb2YgYSBbY3V0dGVyV2lkdGhdLXdpZGUgY3V0dGVyIHNvIGl0cyBmbGF0IGJvdHRvbQogKiBsYW5kcyBvbiB0aGUgcGxhbmUgb2YgdGhlIGZpbmlzaGVkIGtleXdheSAoW2ZpbmFsV2lkdGhdIHdpZGUsIFtmaW5hbERlcHRoXSBkZWVwIGF0IGl0cwogKiBlZGdlcykgaW4gYSBib3JlIG9mIFtib3JlRGlhXS4gQWxsIGlucHV0cyBpbiBvbmUgc2hhcmVkIHVuaXQ7IHRoZSByZXN1bHQgaXMgaW4gdGhhdCB1bml0LgogKgogKiBBIGN1dHRlciBlcXVhbCBpbiB3aWR0aCB0byB0aGUgZmluaXNoZWQga2V5d2F5IHJldHVybnMgW2ZpbmFsRGVwdGhdICh0byBGUCB0b2xlcmFuY2Ug4oCUIHRoZQogKiBzcXJ0IHRlcm1zIGFyZSBpZGVudGljYWwgYnV0IHRoZSBpbnRlcm1lZGlhdGUgc3VtIHJlLXJvdW5kcyk7IGEgbmFycm93ZXIgb25lIGFsd2F5cyByZXR1cm5zCiAqIGxlc3MgKOKImihSwrLiiJJ4wrIpIGlzIHN0cmljdGx5IGRlY3JlYXNpbmcgaW4geCkuIEEgV0lERVIgb25lIGlzIHJlamVjdGVkCiAqIChbQm9yZUtleXdheUlzc3VlLkNVVFRFUl9XSURFUl9USEFOX0tFWVdBWV0pIHJhdGhlciB0aGFuIHNvbHZlZDogdGhlIGdlb21ldHJ5IHdvdWxkIGFuc3dlciwKICogYnV0IHRoZSBjdXQgaXQgZGVzY3JpYmVzIGlzIHdyb25nLgogKgogKiBUaGF0IGJvdW5kIGFsc28gcmVtb3ZlcyBhbnkgbmVlZCB0byBjaGVjayB0aGUgY3V0dGVyIGFnYWluc3QgdGhlIGJvcmU6IGEgY3V0dGVyIGNhbiBiZSBubwogKiB3aWRlciB0aGFuIHRoZSBrZXl3YXksIGFuZCB0aGUga2V5d2F5IGlzIGFscmVhZHkgYm91bmRlZCBpbnNpZGUgdGhlIGJvcmUsIHNvIHRoZSByYWRpY2FuZAogKiBmb3IgdGhlIGN1dHRlciB0ZXJtIGlzIHBvc2l0aXZlIGJ5IGNvbnN0cnVjdGlvbi4KICovCmZ1biByb3VnaEN1dHRlclRhcmdldERlcHRoKAogICAgYm9yZURpYTogRG91YmxlLAogICAgZmluYWxXaWR0aDogRG91YmxlLAogICAgZmluYWxEZXB0aDogRG91YmxlLAogICAgY3V0dGVyV2lkdGg6IERvdWJsZSwKKTogQm9yZUtleXdheVJlc3VsdCB7CiAgICBpZiAoY3V0dGVyV2lkdGggPD0gMC4wKSByZXR1cm4gQm9yZUtleXdheVJlc3VsdChpc3N1ZSA9IEJvcmVLZXl3YXlJc3N1ZS5OT05fUE9TSVRJVkVfSU5QVVQpCiAgICB2YWxpZGF0ZUJvcmVLZXl3YXkoYm9yZURpYSwgZmluYWxXaWR0aCwgZmluYWxEZXB0aCk/LmxldCB7IHJldHVybiBCb3JlS2V5d2F5UmVzdWx0KGlzc3VlID0gaXQpIH0KICAgIHZhbCByID0gYm9yZURpYSAvIDIuMAogICAgaWYgKGN1dHRlcldpZHRoID4gZmluYWxXaWR0aCArIFdJRFRIX0VQUykgewogICAgICAgIHJldHVybiBCb3JlS2V5d2F5UmVzdWx0KGlzc3VlID0gQm9yZUtleXdheUlzc3VlLkNVVFRFUl9XSURFUl9USEFOX0tFWVdBWSkKICAgIH0KCiAgICB2YWwgZGVwdGggPSBmaW5hbERlcHRoICsKICAgICAgICBzcXJ0KHIgKiByIC0gKGZpbmFsV2lkdGggLyAyLjApICogKGZpbmFsV2lkdGggLyAyLjApKSAtCiAgICAgICAgc3FydChyICogciAtIChjdXR0ZXJXaWR0aCAvIDIuMCkgKiAoY3V0dGVyV2lkdGggLyAyLjApKQogICAgaWYgKGRlcHRoIDw9IDAuMCkgcmV0dXJuIEJvcmVLZXl3YXlSZXN1bHQoaXNzdWUgPSBCb3JlS2V5d2F5SXNzdWUuQ1VUVEVSX05FVkVSX0JSRUFLU19TVVJGQUNFKQogICAgcmV0dXJuIEJvcmVLZXl3YXlSZXN1bHQoZGVwdGggPSBkZXB0aCkKfQoKLyoqCiAqIFRoZSBuZWFyZXN0IDEvW2Rlbm9taW5hdG9yXSB0byBbdmFsdWVdLCBhcyBhIHJlZHVjZWQtZnJhY3Rpb24gbGFiZWwgZm9yIGNoZWNraW5nIHdpdGggYQogKiBtYWNoaW5pc3QncyBzY2FsZSDigJQgIjM1LzY0IiwgIjEvMiIsICIxIDEzLzY0IiwgIjIiLiBbZGVub21pbmF0b3JdIGlzIHRoZSBzY2FsZSdzIHNuYXAgZ3JpZAogKiAoNjQsIDMyLCAxNiwgLi4uKTsgdGhlIGNhbGxlciBwaWNrcyBpdCwgdGhpcyBmdW5jdGlvbiBvbmx5IHNuYXBzIGFuZCByZWR1Y2VzLiBEaXNwbGF5CiAqIGNvbXBhbmlvbiBvbmx5OiB0aGUgZGVjaW1hbCByZXN1bHQgc3RheXMgdGhlIGF1dGhvcml0YXRpdmUgbWFjaGluaW5nIHZhbHVlIGFuZCB0aGlzIGxhYmVsCiAqIG11c3QgbmV2ZXIgcmVwbGFjZSBpdC4KICoKICogTnVsbCBmb3IgdmFsdWVzIHRoYXQgcm91bmQgdG8gemVybyBvciBiZWxvdyDigJQgYSBzY2FsZSByZWFkaW5nIGJlbG93IGhhbGYgYSBncmlkIHRpY2sgaXMKICogbm9pc2UuCiAqLwpmdW4gbmVhcmVzdEZyYWN0aW9uTGFiZWwodmFsdWU6IERvdWJsZSwgZGVub21pbmF0b3I6IEludCk6IFN0cmluZz8gewogICAgdmFsIHRvdGFsID0gKHZhbHVlICogZGVub21pbmF0b3IpLnJvdW5kVG9JbnQoKQogICAgaWYgKHRvdGFsIDw9IDApIHJldHVybiBudWxsCiAgICB2YWwgd2hvbGUgPSB0b3RhbCAvIGRlbm9taW5hdG9yCiAgICB2YXIgbnVtID0gdG90YWwgJSBkZW5vbWluYXRvcgogICAgaWYgKG51bSA9PSAwKSByZXR1cm4gd2hvbGUudG9TdHJpbmcoKQogICAgdmFyIGRlbiA9IGRlbm9taW5hdG9yCiAgICB2YWwgZyA9IGdjZChudW0sIGRlbikKICAgIG51bSAvPSBnCiAgICBkZW4gLz0gZwogICAgdmFsIGZyYWMgPSAiJG51bS8kZGVuIgogICAgcmV0dXJuIGlmICh3aG9sZSA+IDApICIkd2hvbGUgJGZyYWMiIGVsc2UgZnJhYwp9CgovKiogTmVhcmVzdCA2NHRoIOKAlCB0aGUgZmluZXN0IHNjYWxlIGdyaWQgYW5kIHRoaXMgdG9vbCdzIGRlZmF1bHQuICovCmZ1biBuZWFyZXN0U2l4dHlGb3VydGhMYWJlbCh2YWx1ZTogRG91YmxlKTogU3RyaW5nPyA9IG5lYXJlc3RGcmFjdGlvbkxhYmVsKHZhbHVlLCA2NCkKCnByaXZhdGUgdGFpbHJlYyBmdW4gZ2NkKGE6IEludCwgYjogSW50KTogSW50ID0gaWYgKGIgPT0gMCkgYSBlbHNlIGdjZChiLCBhICUgYikK
+// file: shared/src/commonMain/kotlin/com/android/shaftschematic/geom/BoreKeywayMath.kt
+package com.android.shaftschematic.geom
+
+import kotlin.math.roundToInt
+import kotlin.math.sqrt
+
+/**
+ * BoreKeywayMath — target edge depth for a rough keyway cutter in a circular bore.
+ *
+ * A keyway cut into the inside surface of a bore is specified by width and by depth measured
+ * from the bore surface AT THE OUTER EDGES of the keyway down to the flat bottom. Because the
+ * bore surface curves, a narrower roughing cutter's edges sit closer to the keyway centerline
+ * where the surface is lower — so when both cutters' flat bottoms reach the same finished
+ * plane, the narrower cutter always measures a SMALLER edge depth.
+ *
+ * The whole solve reduces to one exact expression (the bore-radius terms cancel):
+ *
+ *     depth_current = depth_final + √(R² − (w_final/2)²) − √(R² − (w_current/2)²)
+ *
+ * Everything here is unit-agnostic — the geometry holds in any unit as long as every input
+ * uses the same one. This is a shop-floor measuring aid for the HUB side of a coupling: it
+ * reads nothing from the shaft model and stores nothing, and it deliberately does NOT check
+ * whether the keyway is plausible for the bore (measuring aid, not a design validator).
+ */
+
+/** Why a solve produced no depth. Order = check order; the first failure wins. */
+enum class BoreKeywayIssue {
+    /** One or more of the four inputs is ≤ 0. */
+    NON_POSITIVE_INPUT,
+
+    /** The finished keyway's half-width reaches the bore radius — no bore surface at its edge. */
+    FINAL_WIDTH_EXCEEDS_BORE,
+
+    /**
+     * The cutter is wider than the finished keyway. A roughing cutter cuts INSIDE the finished
+     * profile, so a wider one would leave the keyway oversize — there is no target depth to
+     * measure, because reaching the plane with it is already the wrong cut. The bare geometry
+     * happily returns a number here, which is exactly why this check exists (on-device report:
+     * a 2" cutter still calculated against a 1½" keyway after the job was switched).
+     */
+    CUTTER_WIDER_THAN_KEYWAY,
+
+    /**
+     * The finished plane sits at or above the bore surface at this cutter's edges — the cutter
+     * never breaks the surface at its edges when its bottom reaches the plane, so there is no
+     * edge depth to measure. Happens when the finished depth is small relative to the curvature
+     * difference (a very narrow cutter in a small bore).
+     */
+    CUTTER_NEVER_BREAKS_SURFACE,
+}
+
+/**
+ * Slack on the cutter-vs-keyway comparison, so a width typed two ways (`1.5` and `1 1/2`)
+ * never reads as wider than itself. Far below any real cutter tolerance.
+ */
+private const val WIDTH_EPS = 1e-9
+
+/** One solved cutter: exactly one of [depth] / [issue] is non-null. */
+data class BoreKeywayResult(
+    val depth: Double? = null,
+    val issue: BoreKeywayIssue? = null,
+)
+
+/**
+ * How far the bore surface rises above the bore's lowest point at [halfWidth] off the keyway
+ * centerline. Caller guarantees `halfWidth < radius`.
+ */
+fun boreSurfaceRise(radius: Double, halfWidth: Double): Double =
+    radius - sqrt(radius * radius - halfWidth * halfWidth)
+
+/**
+ * Validate the finished keyway against the bore, independent of any cutter — null when the
+ * three base inputs can host a solve. Split out so the entry surface can mark the offending
+ * FIELD rather than waiting for a cutter to be typed before anything reads wrong.
+ */
+fun validateBoreKeyway(boreDia: Double, finalWidth: Double, finalDepth: Double): BoreKeywayIssue? {
+    if (boreDia <= 0.0 || finalWidth <= 0.0 || finalDepth <= 0.0) {
+        return BoreKeywayIssue.NON_POSITIVE_INPUT
+    }
+    if (finalWidth / 2.0 >= boreDia / 2.0) return BoreKeywayIssue.FINAL_WIDTH_EXCEEDS_BORE
+    return null
+}
+
+/**
+ * The depth to measure at the OUTER EDGES of a [cutterWidth]-wide cutter so its flat bottom
+ * lands on the plane of the finished keyway ([finalWidth] wide, [finalDepth] deep at its
+ * edges) in a bore of [boreDia]. All inputs in one shared unit; the result is in that unit.
+ *
+ * A cutter equal in width to the finished keyway returns [finalDepth] (to FP tolerance — the
+ * sqrt terms are identical but the intermediate sum re-rounds); a narrower one always returns
+ * less (√(R²−x²) is strictly decreasing in x). A WIDER one is rejected
+ * ([BoreKeywayIssue.CUTTER_WIDER_THAN_KEYWAY]) rather than solved: the geometry would answer,
+ * but the cut it describes is wrong.
+ *
+ * That bound also removes any need to check the cutter against the bore: a cutter can be no
+ * wider than the keyway, and the keyway is already bounded inside the bore, so the radicand
+ * for the cutter term is positive by construction.
+ */
+fun roughCutterTargetDepth(
+    boreDia: Double,
+    finalWidth: Double,
+    finalDepth: Double,
+    cutterWidth: Double,
+): BoreKeywayResult {
+    if (cutterWidth <= 0.0) return BoreKeywayResult(issue = BoreKeywayIssue.NON_POSITIVE_INPUT)
+    validateBoreKeyway(boreDia, finalWidth, finalDepth)?.let { return BoreKeywayResult(issue = it) }
+    val r = boreDia / 2.0
+    if (cutterWidth > finalWidth + WIDTH_EPS) {
+        return BoreKeywayResult(issue = BoreKeywayIssue.CUTTER_WIDER_THAN_KEYWAY)
+    }
+
+    val depth = finalDepth +
+        sqrt(r * r - (finalWidth / 2.0) * (finalWidth / 2.0)) -
+        sqrt(r * r - (cutterWidth / 2.0) * (cutterWidth / 2.0))
+    if (depth <= 0.0) return BoreKeywayResult(issue = BoreKeywayIssue.CUTTER_NEVER_BREAKS_SURFACE)
+    return BoreKeywayResult(depth = depth)
+}
+
+/**
+ * The nearest 1/[denominator] to [value], as a reduced-fraction label for checking with a
+ * machinist's scale — "35/64", "1/2", "1 13/64", "2". [denominator] is the scale's snap grid
+ * (64, 32, 16, ...); the caller picks it, this function only snaps and reduces. Display
+ * companion only: the decimal result stays the authoritative machining value and this label
+ * must never replace it.
+ *
+ * Null for values that round to zero or below — a scale reading below half a grid tick is
+ * noise.
+ */
+fun nearestFractionLabel(value: Double, denominator: Int): String? {
+    val total = (value * denominator).roundToInt()
+    if (total <= 0) return null
+    val whole = total / denominator
+    var num = total % denominator
+    if (num == 0) return whole.toString()
+    var den = denominator
+    val g = gcd(num, den)
+    num /= g
+    den /= g
+    val frac = "$num/$den"
+    return if (whole > 0) "$whole $frac" else frac
+}
+
+/** Nearest 64th — the finest scale grid and this tool's default. */
+fun nearestSixtyFourthLabel(value: Double): String? = nearestFractionLabel(value, 64)
+
+private tailrec fun gcd(a: Int, b: Int): Int = if (b == 0) a else gcd(b, a % b)

@@ -1,1 +1,9 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS51dGlsCgppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuU2hhZnRTcGVjCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsLmJ1aWxkQm9keVRpdGxlQnlJZCBhcyBidWlsZEJvZHlUaXRsZUJ5SWRTaGFyZWQKCi8qKiBEZXRlcm1pbmlzdGljIGRpc3BsYXkgdGl0bGVzIGZvciBib2RpZXMgKGFmdOKGkmZ3ZCBwaHlzaWNhbCBvcmRlcikuICovCmZ1biBidWlsZEJvZHlUaXRsZUJ5SWQoc3BlYzogU2hhZnRTcGVjKTogTWFwPFN0cmluZywgU3RyaW5nPiB7CiAgICByZXR1cm4gYnVpbGRCb2R5VGl0bGVCeUlkU2hhcmVkKHNwZWMpCn0K
+package com.android.shaftschematic.ui.util
+
+import com.android.shaftschematic.model.ShaftSpec
+import com.android.shaftschematic.util.buildBodyTitleById as buildBodyTitleByIdShared
+
+/** Deterministic display titles for bodies (aft→fwd physical order). */
+fun buildBodyTitleById(spec: ShaftSpec): Map<String, String> {
+    return buildBodyTitleByIdShared(spec)
+}

@@ -1,1 +1,36 @@
-Ly8gZmlsZTogYXBwL3NyYy9tYWluL2phdmEvY29tL2FuZHJvaWQvc2hhZnRzY2hlbWF0aWMvdWkvYWRhcHRpdmUvUmVhZGFibGVXaWR0aC5rdApwYWNrYWdlIGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnVpLmFkYXB0aXZlCgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5maWxsTWF4V2lkdGgKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQud2lkdGhJbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC53cmFwQ29udGVudFdpZHRoCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLkFsaWdubWVudAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LkRwCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuZHAKCi8qKgogKiBUaGUgd2lkZXN0IGEgc2luZ2xlIGNvbHVtbiBvZiByZWFkaW5nIGNvbnRlbnQgKHNldHRpbmdzIHJvd3MsIGhlbHAgY2FyZHMsIHRoZSBTdGFydAogKiBzY3JlZW4ncyBidXR0b25zLCBhIGRvY3VtZW50IGxpc3QpIG1heSBydW4uIFBhc3QgdGhpcyBhIHJvdydzIHRleHQgYW5kIGl0cyB0cmFpbGluZyBjb250cm9sCiAqIGRyaWZ0IHRvbyBmYXIgYXBhcnQgdG8gcmVhZCBhcyBvbmUgbGluZSwgYW5kIGEgZnVsbC13aWR0aCBidXR0b24gb24gYSBsYW5kc2NhcGUgdGFibGV0IHJlYWRzCiAqIGFzIGEgYmFubmVyLgogKi8KdmFsIFJFQURBQkxFX0NPTlRFTlRfTUFYX1dJRFRIOiBEcCA9IDcyMC5kcAoKLyoqCiAqIENhcHMgYSBmdWxsLXdpZHRoIGNvbHVtbiBhdCBbbWF4XSBhbmQgY2VudHJlcyBpdCBpbiB3aGF0ZXZlciB3aWR0aCB0aGUgcGFyZW50IG9mZmVycy4KICoKICogT24gYSBwaG9uZSB0aGlzIGlzIGEgbm8tb3AgKHRoZSB3aW5kb3cgaXMgbmFycm93ZXIgdGhhbiB0aGUgY2FwLCBzbyB0aGUgY29sdW1uIHN0aWxsIGZpbGxzCiAqIGl0KTsgb24gYSB0YWJsZXQgdGhlIGNvbHVtbiBzdG9wcyBncm93aW5nIGF0IFttYXhdIGFuZCBzaXRzIGluIHRoZSBtaWRkbGUuIEFwcGx5IGl0IHRvIHRoZQogKiBvbmUgc2Nyb2xsaW5nIGNvbHVtbiAob3IgYExhenlDb2x1bW5gKSBvZiBhIGxpc3Qgc2NyZWVuLCBuZXZlciB0byBlYWNoIHJvdyDigJQgdGhlIGNhcCBpcyBhCiAqIHByb3BlcnR5IG9mIHRoZSBwYWdlLCBhbmQgcm93cyBrZWVwIHRoZWlyIG93biBgZmlsbE1heFdpZHRoKClgLgogKgogKiBNb2RpZmllciBvcmRlciBpcyBsb2FkLWJlYXJpbmc6IHRoZSBvdXRlciBgZmlsbE1heFdpZHRoYCBjbGFpbXMgdGhlIHBhcmVudCdzIHdpZHRoLAogKiBgd3JhcENvbnRlbnRXaWR0aGAgbGV0cyB0aGUgaW5uZXIgYm94IGJlIG5hcnJvd2VyIGFuZCBjZW50cmVzIGl0LCBhbmQgdGhlIGlubmVyCiAqIGB3aWR0aEluKG1heCkuZmlsbE1heFdpZHRoKClgIGZpbGxzIHVwIHRvIHRoZSBjYXAuCiAqLwpmdW4gTW9kaWZpZXIucmVhZGFibGVXaWR0aChtYXg6IERwID0gUkVBREFCTEVfQ09OVEVOVF9NQVhfV0lEVEgpOiBNb2RpZmllciA9IHRoaXMKICAgIC5maWxsTWF4V2lkdGgoKQogICAgLndyYXBDb250ZW50V2lkdGgoQWxpZ25tZW50LkNlbnRlckhvcml6b250YWxseSkKICAgIC53aWR0aEluKG1heCA9IG1heCkKICAgIC5maWxsTWF4V2lkdGgoKQo=
+// file: app/src/main/java/com/android/shaftschematic/ui/adaptive/ReadableWidth.kt
+package com.android.shaftschematic.ui.adaptive
+
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.widthIn
+import androidx.compose.foundation.layout.wrapContentWidth
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.unit.dp
+
+/**
+ * The widest a single column of reading content (settings rows, help cards, the Start
+ * screen's buttons, a document list) may run. Past this a row's text and its trailing control
+ * drift too far apart to read as one line, and a full-width button on a landscape tablet reads
+ * as a banner.
+ */
+val READABLE_CONTENT_MAX_WIDTH: Dp = 720.dp
+
+/**
+ * Caps a full-width column at [max] and centres it in whatever width the parent offers.
+ *
+ * On a phone this is a no-op (the window is narrower than the cap, so the column still fills
+ * it); on a tablet the column stops growing at [max] and sits in the middle. Apply it to the
+ * one scrolling column (or `LazyColumn`) of a list screen, never to each row — the cap is a
+ * property of the page, and rows keep their own `fillMaxWidth()`.
+ *
+ * Modifier order is load-bearing: the outer `fillMaxWidth` claims the parent's width,
+ * `wrapContentWidth` lets the inner box be narrower and centres it, and the inner
+ * `widthIn(max).fillMaxWidth()` fills up to the cap.
+ */
+fun Modifier.readableWidth(max: Dp = READABLE_CONTENT_MAX_WIDTH): Modifier = this
+    .fillMaxWidth()
+    .wrapContentWidth(Alignment.CenterHorizontally)
+    .widthIn(max = max)
+    .fillMaxWidth()

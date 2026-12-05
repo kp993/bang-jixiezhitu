@@ -1,1 +1,13 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZW9tCgovKioKICogTWVhc3VyZW1lbnQgd2luZG93IHVzZWQgZm9yIFBERiBkaW1lbnNpb25zLgogKiBBbGwgbWVhc3VyZW1lbnQtc3BhY2UgWCB2YWx1ZXMgYXJlIHJlYmFzZWQgc28geD0wIGlzIHRoZSBmaXJzdCBjb3VudGVkIEFGVCBzdXJmYWNlLgogKi8KZGF0YSBjbGFzcyBPYWxXaW5kb3coCiAgICB2YWwgbWVhc3VyZVN0YXJ0TW06IERvdWJsZSwKICAgIHZhbCBtZWFzdXJlRW5kTW06IERvdWJsZQopIHsKICAgIHZhbCBvYWxNbTogRG91YmxlIGdldCgpID0gKG1lYXN1cmVFbmRNbSAtIG1lYXN1cmVTdGFydE1tKS5jb2VyY2VBdExlYXN0KDAuMCkKICAgIGZ1biB0b01lYXN1cmVYKHJhd1g6IERvdWJsZSk6IERvdWJsZSA9IHJhd1ggLSBtZWFzdXJlU3RhcnRNbQp9Cg==
+package com.android.shaftschematic.geom
+
+/**
+ * Measurement window used for PDF dimensions.
+ * All measurement-space X values are rebased so x=0 is the first counted AFT surface.
+ */
+data class OalWindow(
+    val measureStartMm: Double,
+    val measureEndMm: Double
+) {
+    val oalMm: Double get() = (measureEndMm - measureStartMm).coerceAtLeast(0.0)
+    fun toMeasureX(rawX: Double): Double = rawX - measureStartMm
+}

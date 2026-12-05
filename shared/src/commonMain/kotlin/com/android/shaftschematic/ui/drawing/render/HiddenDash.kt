@@ -1,1 +1,9 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5kcmF3aW5nLnJlbmRlcgoKLyoqCiAqIEhpZGRlbi1saW5lIGRhc2ggZm9yIGZhci1zaWRlICgxODDCsC1hcGFydCkga2V5d2F5cywgaW4gcHguIE1pcnJvcmVkIGV4YWN0bHkgaW4gdGhlIFBERgogKiAoYERhc2hQYXRoRWZmZWN0KGZsb2F0QXJyYXlPZihISURERU5fREFTSF9PTiwgSElEREVOX0RBU0hfT0ZGKSwgMGYpYCkgc28gcHJldmlldyBhbmQKICogZXhwb3J0IG1hdGNoLiBLZXB0IG1vZHVsZS1sZXZlbCBzbyBib3RoIHRoZSByZW5kZXJlciBhbmQgdGhlIHNhbWUtbWF0aCBwcmV2aWV3IGFncmVlLgogKi8KY29uc3QgdmFsIEhJRERFTl9EQVNIX09OID0gNmYKY29uc3QgdmFsIEhJRERFTl9EQVNIX09GRiA9IDRmCg==
+package com.android.shaftschematic.ui.drawing.render
+
+/**
+ * Hidden-line dash for far-side (180°-apart) keyways, in px. Mirrored exactly in the PDF
+ * (`DashPathEffect(floatArrayOf(HIDDEN_DASH_ON, HIDDEN_DASH_OFF), 0f)`) so preview and
+ * export match. Kept module-level so both the renderer and the same-math preview agree.
+ */
+const val HIDDEN_DASH_ON = 6f
+const val HIDDEN_DASH_OFF = 4f

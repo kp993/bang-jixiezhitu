@@ -1,1 +1,172 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsCgovKioKICogU3BsaXRzIGRpc3BsYXkgdGV4dCBpbnRvIHBsYWluIHJ1bnMgYW5kIGZyYWN0aW9uIHJ1bnMgc28gYSByZW5kZXJlciBjYW4gU0VUIGEgcmVhbCBidWlsdC11cAogKiBmcmFjdGlvbiDigJQgbnVtZXJhdG9yIG92ZXIgZGVub21pbmF0b3Igd2l0aCBhIGJhciDigJQgaW5zdGVhZCBvZiBwcmludGluZyBhbiBpbmxpbmUgYDMvMTZgLgogKgogKiBUaGlzIGlzIHRoZSBwdXJlIGhhbGYgb2YgdGhlIGZyYWN0aW9uIHR5cG9ncmFwaHkgc3lzdGVtOiBubyBBbmRyb2lkLCBubyBQYWludCwgbm8gQ2FudmFzLgogKiBgdXRpbC9GcmFjdGlvblRleHRSZW5kZXJlci5rdGAgdHVybnMgdGhlc2UgcnVucyBpbnRvIGluazsgYm90aCBkcmF3IGZhbWlsaWVzIChQREYgY29tcG9zZXJzCiAqIGFuZCB0aGUgb24tc2NyZWVuIHNoZWV0IGNhbnZhc2VzKSBnbyB0aHJvdWdoIHRoYXQgb25lIHJlbmRlcmVyLCBzbyBhIGZyYWN0aW9uIGxvb2tzIHRoZSBzYW1lCiAqIGV2ZXJ5d2hlcmUgaXQgcHJpbnRzLgogKgogKiAjIyBXaHkgcGFyc2Ugc3RyaW5ncyBpbnN0ZWFkIG9mIGZvcm1hdHRpbmcgc3RydWN0dXJlZCB2YWx1ZXMKICogTGFiZWxzIGFyZSBhc3NlbWJsZWQgYWxsIG92ZXIgdGhlIGFwcCDigJQgYCJPQUw6IDEyIDUvOFwiImAsIGAiMS80IMOXIDEvOCDDlyAyIDEvMlwiImAsCiAqIGAiMy8xNlwiIGZyb20gQUZUImAg4oCUIGFuZCBtb3N0IG9mIHRoZW0gY29uY2F0ZW5hdGUgYSBmb3JtYXR0ZWQgbGVuZ3RoIGludG8gYSBzZW50ZW5jZS4KICogUGFyc2luZyBhdCB0aGUgZHJhdyBzaXRlIG1lYW5zIGV2ZXJ5IG9uZSBvZiB0aG9zZSBsYWJlbHMgZ2V0cyBidWlsdC11cCBmcmFjdGlvbnMgd2l0aG91dAogKiBpdHMgcHJvZHVjZXIga25vd2luZyBhbnl0aGluZyBhYm91dCB0eXBvZ3JhcGh5LCBhbmQgYSBmcmFjdGlvbiB0aGF0IGFycml2ZXMgZnJvbSBzb21ld2hlcmUKICogdW5leHBlY3RlZCAoYSBqb2Igbm90ZSwgYSB0ZW1wbGF0ZSBuYW1lKSBpcyBzZXQgdGhlIHNhbWUgd2F5IGFzIG9uZSBmcm9tIFtMZW5ndGhGb3JtYXRdLgogKgogKiAjIyBXaGF0IGNvdW50cyBhcyBhIGZyYWN0aW9uCiAqIEEgZGlnaXRzLXNsYXNoLWRpZ2l0cyB0b2tlbiB3aG9zZSBuZWlnaGJvdXJzIGFyZSBub3QgYC5gIGAsYCBgL2Agb3IgYW5vdGhlciBkaWdpdC4gVGhhdAogKiBndWFyZCBpcyB0aGUgd2hvbGUgc2FmZXR5IHN0b3J5OiBgMTIvMjUvMjAyNmAgYW5kIGAxLjUvMmAgc3RheSBwbGFpbiB0ZXh0LCB3aGlsZSBgMy8xNmAsCiAqIGAzOTkvNDAwMGAgYW5kIGAxLzJgIGFyZSBzZXQuIFVuaWNvZGUgdnVsZ2FyIGZyYWN0aW9ucyAoYMK9IOKFnCDihZ4g4oCmYCkgYW5kIHRoZSBmcmFjdGlvbiBzbGFzaAogKiBg4oGEYCBhcmUgcmVjb2duaXNlZCB0b28sIHNvIHRleHQgdGhhdCBhbHJlYWR5IGNhcnJpZXMgdGhlbSByZW5kZXJzIGlkZW50aWNhbGx5IHRvIHRleHQgdGhhdAogKiBzcGVsbHMgdGhlbSBvdXQuCiAqLwpvYmplY3QgRnJhY3Rpb25UZXh0IHsKCiAgICAvKiogT25lIHBpZWNlIG9mIGEgcGFyc2VkIGxhYmVsLiAqLwogICAgc2VhbGVkIGludGVyZmFjZSBSdW4gewogICAgICAgIC8qKiBMaXRlcmFsIHRleHQsIHNldCBpbiB0aGUgYmFzZSBmb250LiAqLwogICAgICAgIGRhdGEgY2xhc3MgUGxhaW4odmFsIHRleHQ6IFN0cmluZykgOiBSdW4KCiAgICAgICAgLyoqIEEgYnVpbHQtdXAgZnJhY3Rpb24uIEJvdGggcGFydHMgYXJlIGRpZ2l0IHN0cmluZ3MsIGtlcHQgdmVyYmF0aW0g4oCUIG5ldmVyIHJlZHVjZWQgaGVyZS4gKi8KICAgICAgICBkYXRhIGNsYXNzIEZyYWModmFsIG51bWVyYXRvcjogU3RyaW5nLCB2YWwgZGVub21pbmF0b3I6IFN0cmluZykgOiBSdW4KCiAgICAgICAgLyoqCiAgICAgICAgICogVGhlIHRpZ2h0ZW5lZCBzcGFjZSBiZXR3ZWVuIGEgd2hvbGUgbnVtYmVyIGFuZCBpdHMgZnJhY3Rpb24gKGAxMiA1LzhgKS4gQSBtaXhlZCBudW1iZXIKICAgICAgICAgKiByZWFkcyBhcyBPTkUgdmFsdWUsIHNvIGEgZnVsbCB3b3JkIHNwYWNlIGluc2lkZSBpdCByZWFkcyBhcyB0d287IHRoaXMgc3RhbmRzIGluIGZvciB0aGUKICAgICAgICAgKiBydW4gb2Ygc3BhY2VzIGJldHdlZW4gdGhlIHdob2xlIG51bWJlcidzIGxhc3QgZGlnaXQgYW5kIHRoZSBmcmFjdGlvbiwgYW5kIG9ubHkgdGhlcmUuCiAgICAgICAgICovCiAgICAgICAgZGF0YSBvYmplY3QgR2FwIDogUnVuCiAgICB9CgogICAgLyoqIFVuaWNvZGUgdnVsZ2FyIGZyYWN0aW9ucywgc28gYMK9YCBzZXRzIGV4YWN0bHkgbGlrZSBgMS8yYC4gKi8KICAgIHByaXZhdGUgdmFsIFZVTEdBUjogTWFwPENoYXIsIFBhaXI8U3RyaW5nLCBTdHJpbmc+PiA9IG1hcE9mKAogICAgICAgICfCvCcgdG8gKCIxIiB0byAiNCIpLCAnwr0nIHRvICgiMSIgdG8gIjIiKSwgJ8K+JyB0byAoIjMiIHRvICI0IiksCiAgICAgICAgJ+KFkCcgdG8gKCIxIiB0byAiNyIpLCAn4oWRJyB0byAoIjEiIHRvICI5IiksICfihZInIHRvICgiMSIgdG8gIjEwIiksCiAgICAgICAgJ+KFkycgdG8gKCIxIiB0byAiMyIpLCAn4oWUJyB0byAoIjIiIHRvICIzIiksCiAgICAgICAgJ+KFlScgdG8gKCIxIiB0byAiNSIpLCAn4oWWJyB0byAoIjIiIHRvICI1IiksICfihZcnIHRvICgiMyIgdG8gIjUiKSwgJ+KFmCcgdG8gKCI0IiB0byAiNSIpLAogICAgICAgICfihZknIHRvICgiMSIgdG8gIjYiKSwgJ+KFmicgdG8gKCI1IiB0byAiNiIpLAogICAgICAgICfihZsnIHRvICgiMSIgdG8gIjgiKSwgJ+KFnCcgdG8gKCIzIiB0byAiOCIpLCAn4oWdJyB0byAoIjUiIHRvICI4IiksICfihZ4nIHRvICgiNyIgdG8gIjgiKSwKICAgICAgICAn4oaJJyB0byAoIjAiIHRvICIzIiksCiAgICApCgogICAgLyoqIFUrMjA0NCBGUkFDVElPTiBTTEFTSCByZWFkcyBhcyBhIGRpdmlkZXIsIHNhbWUgYXMgYC9gLiAqLwogICAgcHJpdmF0ZSBjb25zdCB2YWwgRlJBQ1RJT05fU0xBU0ggPSAn4oGEJwoKICAgIHByaXZhdGUgZnVuIENoYXIuaXNTbGFzaCgpID0gdGhpcyA9PSAnLycgfHwgdGhpcyA9PSBGUkFDVElPTl9TTEFTSAoKICAgIC8qKiBDaGFyYWN0ZXJzIHRoYXQsIGFkamFjZW50IHRvIGEgY2FuZGlkYXRlLCBtZWFuIGl0IGlzIHBhcnQgb2Ygc29tZXRoaW5nIGVsc2UgKGEgZGF0ZSwgYSBkZWNpbWFsKS4gKi8KICAgIHByaXZhdGUgZnVuIENoYXIuYmxvY2tzRnJhY3Rpb24oKSA9IGlzRGlnaXQoKSB8fCB0aGlzID09ICcuJyB8fCB0aGlzID09ICcsJyB8fCBpc1NsYXNoKCkKCiAgICAvKiogVHJ1ZSB3aGVuIFt0ZXh0XSBjb250YWlucyBhdCBsZWFzdCBvbmUgdG9rZW4gdGhpcyBwYXJzZXIgd291bGQgc2V0IGFzIGEgZnJhY3Rpb24uICovCiAgICBmdW4gaGFzRnJhY3Rpb24odGV4dDogU3RyaW5nKTogQm9vbGVhbiA9IHBhcnNlKHRleHQpLmFueSB7IGl0IGlzIFJ1bi5GcmFjIH0KCiAgICAvKioKICAgICAqIFNwbGl0cyBbdGV4dF0gaW50byBydW5zLiBDb25jYXRlbmF0aW5nIHRoZSBwbGFpbiB0ZXh0IG9mIHRoZSByZXN1bHQgKHdpdGggW1J1bi5HYXBdIGFzIGEKICAgICAqIHNpbmdsZSBzcGFjZSBhbmQgYSBmcmFjdGlvbiBhcyBgbi9kYCkgcmVwcm9kdWNlcyBbdGV4dF0gYXBhcnQgZnJvbSBjb2xsYXBzZWQgc3BhY2VzLgogICAgICovCiAgICBmdW4gcGFyc2UodGV4dDogU3RyaW5nKTogTGlzdDxSdW4+IHsKICAgICAgICBpZiAodGV4dC5pc0VtcHR5KCkpIHJldHVybiBlbXB0eUxpc3QoKQoKICAgICAgICB2YWwgb3V0ID0gQXJyYXlMaXN0PFJ1bj4oNCkKICAgICAgICB2YWwgcGxhaW4gPSBTdHJpbmdCdWlsZGVyKCkKCiAgICAgICAgZnVuIGZsdXNoKCkgewogICAgICAgICAgICBpZiAocGxhaW4uaXNOb3RFbXB0eSgpKSB7CiAgICAgICAgICAgICAgICBvdXQgKz0gUnVuLlBsYWluKHBsYWluLnRvU3RyaW5nKCkpCiAgICAgICAgICAgICAgICBwbGFpbi5zZXRMZW5ndGgoMCkKICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICAgICAgdmFyIGkgPSAwCiAgICAgICAgd2hpbGUgKGkgPCB0ZXh0Lmxlbmd0aCkgewogICAgICAgICAgICB2YWwgYyA9IHRleHRbaV0KCiAgICAgICAgICAgIHZhbCB2dWxnYXIgPSBWVUxHQVJbY10KICAgICAgICAgICAgaWYgKHZ1bGdhciAhPSBudWxsKSB7CiAgICAgICAgICAgICAgICBmbHVzaCgpCiAgICAgICAgICAgICAgICBvdXQgKz0gUnVuLkZyYWModnVsZ2FyLmZpcnN0LCB2dWxnYXIuc2Vjb25kKQogICAgICAgICAgICAgICAgaSsrCiAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICB9CgogICAgICAgICAgICB2YWwgZnJhYyA9IGlmIChjLmlzRGlnaXQoKSkgbWF0Y2hGcmFjdGlvbih0ZXh0LCBpKSBlbHNlIG51bGwKICAgICAgICAgICAgaWYgKGZyYWMgIT0gbnVsbCkgewogICAgICAgICAgICAgICAgZmx1c2goKQogICAgICAgICAgICAgICAgb3V0ICs9IGZyYWMucnVuCiAgICAgICAgICAgICAgICBpID0gZnJhYy5lbmQKICAgICAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIHBsYWluLmFwcGVuZChjKQogICAgICAgICAgICBpKysKICAgICAgICB9CiAgICAgICAgZmx1c2goKQoKICAgICAgICByZXR1cm4gdGlnaHRlblNwYWNlcyhvdXQpCiAgICB9CgogICAgLyoqIFJlbmRlcnMgW3J1bnNdIGJhY2sgdG8gYSBmbGF0IHNpbmdsZS1saW5lIHN0cmluZyDigJQgdGhlIGZhbGxiYWNrIHdoZW4gZnJhY3Rpb25zIGFyZSBvZmYuICovCiAgICBmdW4gZmxhdHRlbihydW5zOiBMaXN0PFJ1bj4pOiBTdHJpbmcgPSBidWlsZFN0cmluZyB7CiAgICAgICAgZm9yIChyIGluIHJ1bnMpIHdoZW4gKHIpIHsKICAgICAgICAgICAgaXMgUnVuLlBsYWluIC0+IGFwcGVuZChyLnRleHQpCiAgICAgICAgICAgIGlzIFJ1bi5GcmFjIC0+IGFwcGVuZChyLm51bWVyYXRvcikuYXBwZW5kKCcvJykuYXBwZW5kKHIuZGVub21pbmF0b3IpCiAgICAgICAgICAgIFJ1bi5HYXAgLT4gYXBwZW5kKCcgJykKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBjbGFzcyBNYXRjaCh2YWwgcnVuOiBSdW4uRnJhYywgdmFsIGVuZDogSW50KQoKICAgIC8qKgogICAgICogTWF0Y2hlcyBgZGlnaXRzIC8gZGlnaXRzYCBzdGFydGluZyBhdCBbc3RhcnRdLCBvciBudWxsIHdoZW4gdGhlIG5laWdoYm91cnMgc2F5IHRoaXMgaXMgYQogICAgICogZGF0ZSwgYSBkZWNpbWFsLCBvciBhIGxvbmdlciBwYXRoLWxpa2UgdG9rZW4uCiAgICAgKi8KICAgIHByaXZhdGUgZnVuIG1hdGNoRnJhY3Rpb24odGV4dDogU3RyaW5nLCBzdGFydDogSW50KTogTWF0Y2g/IHsKICAgICAgICBpZiAoc3RhcnQgPiAwICYmIHRleHRbc3RhcnQgLSAxXS5ibG9ja3NGcmFjdGlvbigpKSByZXR1cm4gbnVsbAoKICAgICAgICB2YXIgaiA9IHN0YXJ0CiAgICAgICAgd2hpbGUgKGogPCB0ZXh0Lmxlbmd0aCAmJiB0ZXh0W2pdLmlzRGlnaXQoKSkgaisrCiAgICAgICAgaWYgKGogPj0gdGV4dC5sZW5ndGggfHwgIXRleHRbal0uaXNTbGFzaCgpKSByZXR1cm4gbnVsbAoKICAgICAgICB2YXIgayA9IGogKyAxCiAgICAgICAgd2hpbGUgKGsgPCB0ZXh0Lmxlbmd0aCAmJiB0ZXh0W2tdLmlzRGlnaXQoKSkgaysrCiAgICAgICAgaWYgKGsgPT0gaiArIDEpIHJldHVybiBudWxsICAgICAgICAgICAgICAgICAgICAgICAvLyBzbGFzaCB3aXRoIG5vIGRlbm9taW5hdG9yCiAgICAgICAgaWYgKGsgPCB0ZXh0Lmxlbmd0aCAmJiB0ZXh0W2tdLmJsb2Nrc0ZyYWN0aW9uKCkpIHJldHVybiBudWxsCgogICAgICAgIHZhbCBkZW4gPSB0ZXh0LnN1YnN0cmluZyhqICsgMSwgaykKICAgICAgICBpZiAoZGVuLmFsbCB7IGl0ID09ICcwJyB9KSByZXR1cm4gbnVsbCAgICAgICAgICAgIC8vIG4vMCBpcyBub3QgYSBmcmFjdGlvbiwgaXQgaXMgYSB0eXBvCgogICAgICAgIHJldHVybiBNYXRjaChSdW4uRnJhYyh0ZXh0LnN1YnN0cmluZyhzdGFydCwgaiksIGRlbiksIGspCiAgICB9CgogICAgLyoqCiAgICAgKiBSZXBsYWNlcyB0aGUgd2hvbGUtbnVtYmVyIHNwYWNlIG9mIGEgbWl4ZWQgbnVtYmVyIChgMTIgNS84YCDigJQgYSBkaWdpdCwgc3BhY2VzLCB0aGVuIGEKICAgICAqIGZyYWN0aW9uKSB3aXRoIGEgc2luZ2xlIFtSdW4uR2FwXS4gRXZlcnkgb3RoZXIgc3BhY2UgYmVzaWRlIGEgZnJhY3Rpb24gc3RheXMgYSBwbGFpbiB3b3JkCiAgICAgKiBzcGFjZTogYFJhdGU6IDMvNCIvZnRgLCBgw5cgOS8xNmAsIGAxLzQgw5cgMS84YCBzZXBhcmF0ZSBhIGxhYmVsIG9yIGFuIG9wZXJhdG9yIGZyb20gYSB2YWx1ZSwKICAgICAqIGFuZCB0aGUgdGlnaHRlbmVkIGdhcCB0aGVyZSBwcmludGVkIGFzIG5vIHNwYWNlIGF0IGFsbCDigJQgIlJhdGU6wr4iL2Z0IiAob24tZGV2aWNlIHJlcG9ydCkuCiAgICAgKi8KICAgIHByaXZhdGUgZnVuIHRpZ2h0ZW5TcGFjZXMocnVuczogTGlzdDxSdW4+KTogTGlzdDxSdW4+IHsKICAgICAgICBpZiAocnVucy5ub25lIHsgaXQgaXMgUnVuLkZyYWMgfSkgcmV0dXJuIHJ1bnMKCiAgICAgICAgdmFsIG91dCA9IEFycmF5TGlzdDxSdW4+KHJ1bnMuc2l6ZSArIDEpCiAgICAgICAgZm9yICgoaWR4LCBydW4pIGluIHJ1bnMud2l0aEluZGV4KCkpIHsKICAgICAgICAgICAgaWYgKHJ1biAhaXMgUnVuLlBsYWluKSB7CiAgICAgICAgICAgICAgICBvdXQgKz0gcnVuCiAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICB9CiAgICAgICAgICAgIHZhbCBmcmFjQWZ0ZXIgPSBpZHggKyAxIDwgcnVucy5zaXplICYmIHJ1bnNbaWR4ICsgMV0gaXMgUnVuLkZyYWMKICAgICAgICAgICAgdmFsIGJvZHkgPSBydW4udGV4dC50cmltRW5kKCcgJykKICAgICAgICAgICAgdmFsIHdob2xlTnVtYmVyU3BhY2UgPSBmcmFjQWZ0ZXIgJiYgYm9keS5sZW5ndGggPCBydW4udGV4dC5sZW5ndGggJiYKICAgICAgICAgICAgICAgIGJvZHkubGFzdE9yTnVsbCgpPy5pc0RpZ2l0KCkgPT0gdHJ1ZQogICAgICAgICAgICBpZiAod2hvbGVOdW1iZXJTcGFjZSkgewogICAgICAgICAgICAgICAgb3V0ICs9IFJ1bi5QbGFpbihib2R5KQogICAgICAgICAgICAgICAgb3V0ICs9IFJ1bi5HYXAKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIG91dCArPSBydW4KICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gb3V0CiAgICB9Cn0K
+package com.android.shaftschematic.util
+
+/**
+ * Splits display text into plain runs and fraction runs so a renderer can SET a real built-up
+ * fraction — numerator over denominator with a bar — instead of printing an inline `3/16`.
+ *
+ * This is the pure half of the fraction typography system: no Android, no Paint, no Canvas.
+ * `util/FractionTextRenderer.kt` turns these runs into ink; both draw families (PDF composers
+ * and the on-screen sheet canvases) go through that one renderer, so a fraction looks the same
+ * everywhere it prints.
+ *
+ * ## Why parse strings instead of formatting structured values
+ * Labels are assembled all over the app — `"OAL: 12 5/8\""`, `"1/4 × 1/8 × 2 1/2\""`,
+ * `"3/16\" from AFT"` — and most of them concatenate a formatted length into a sentence.
+ * Parsing at the draw site means every one of those labels gets built-up fractions without
+ * its producer knowing anything about typography, and a fraction that arrives from somewhere
+ * unexpected (a job note, a template name) is set the same way as one from [LengthFormat].
+ *
+ * ## What counts as a fraction
+ * A digits-slash-digits token whose neighbours are not `.` `,` `/` or another digit. That
+ * guard is the whole safety story: `12/25/2026` and `1.5/2` stay plain text, while `3/16`,
+ * `399/4000` and `1/2` are set. Unicode vulgar fractions (`½ ⅜ ⅞ …`) and the fraction slash
+ * `⁄` are recognised too, so text that already carries them renders identically to text that
+ * spells them out.
+ */
+object FractionText {
+
+    /** One piece of a parsed label. */
+    sealed interface Run {
+        /** Literal text, set in the base font. */
+        data class Plain(val text: String) : Run
+
+        /** A built-up fraction. Both parts are digit strings, kept verbatim — never reduced here. */
+        data class Frac(val numerator: String, val denominator: String) : Run
+
+        /**
+         * The tightened space between a whole number and its fraction (`12 5/8`). A mixed number
+         * reads as ONE value, so a full word space inside it reads as two; this stands in for the
+         * run of spaces between the whole number's last digit and the fraction, and only there.
+         */
+        data object Gap : Run
+    }
+
+    /** Unicode vulgar fractions, so `½` sets exactly like `1/2`. */
+    private val VULGAR: Map<Char, Pair<String, String>> = mapOf(
+        '¼' to ("1" to "4"), '½' to ("1" to "2"), '¾' to ("3" to "4"),
+        '⅐' to ("1" to "7"), '⅑' to ("1" to "9"), '⅒' to ("1" to "10"),
+        '⅓' to ("1" to "3"), '⅔' to ("2" to "3"),
+        '⅕' to ("1" to "5"), '⅖' to ("2" to "5"), '⅗' to ("3" to "5"), '⅘' to ("4" to "5"),
+        '⅙' to ("1" to "6"), '⅚' to ("5" to "6"),
+        '⅛' to ("1" to "8"), '⅜' to ("3" to "8"), '⅝' to ("5" to "8"), '⅞' to ("7" to "8"),
+        '↉' to ("0" to "3"),
+    )
+
+    /** U+2044 FRACTION SLASH reads as a divider, same as `/`. */
+    private const val FRACTION_SLASH = '⁄'
+
+    private fun Char.isSlash() = this == '/' || this == FRACTION_SLASH
+
+    /** Characters that, adjacent to a candidate, mean it is part of something else (a date, a decimal). */
+    private fun Char.blocksFraction() = isDigit() || this == '.' || this == ',' || isSlash()
+
+    /** True when [text] contains at least one token this parser would set as a fraction. */
+    fun hasFraction(text: String): Boolean = parse(text).any { it is Run.Frac }
+
+    /**
+     * Splits [text] into runs. Concatenating the plain text of the result (with [Run.Gap] as a
+     * single space and a fraction as `n/d`) reproduces [text] apart from collapsed spaces.
+     */
+    fun parse(text: String): List<Run> {
+        if (text.isEmpty()) return emptyList()
+
+        val out = ArrayList<Run>(4)
+        val plain = StringBuilder()
+
+        fun flush() {
+            if (plain.isNotEmpty()) {
+                out += Run.Plain(plain.toString())
+                plain.setLength(0)
+            }
+        }
+
+        var i = 0
+        while (i < text.length) {
+            val c = text[i]
+
+            val vulgar = VULGAR[c]
+            if (vulgar != null) {
+                flush()
+                out += Run.Frac(vulgar.first, vulgar.second)
+                i++
+                continue
+            }
+
+            val frac = if (c.isDigit()) matchFraction(text, i) else null
+            if (frac != null) {
+                flush()
+                out += frac.run
+                i = frac.end
+                continue
+            }
+
+            plain.append(c)
+            i++
+        }
+        flush()
+
+        return tightenSpaces(out)
+    }
+
+    /** Renders [runs] back to a flat single-line string — the fallback when fractions are off. */
+    fun flatten(runs: List<Run>): String = buildString {
+        for (r in runs) when (r) {
+            is Run.Plain -> append(r.text)
+            is Run.Frac -> append(r.numerator).append('/').append(r.denominator)
+            Run.Gap -> append(' ')
+        }
+    }
+
+    private class Match(val run: Run.Frac, val end: Int)
+
+    /**
+     * Matches `digits / digits` starting at [start], or null when the neighbours say this is a
+     * date, a decimal, or a longer path-like token.
+     */
+    private fun matchFraction(text: String, start: Int): Match? {
+        if (start > 0 && text[start - 1].blocksFraction()) return null
+
+        var j = start
+        while (j < text.length && text[j].isDigit()) j++
+        if (j >= text.length || !text[j].isSlash()) return null
+
+        var k = j + 1
+        while (k < text.length && text[k].isDigit()) k++
+        if (k == j + 1) return null                       // slash with no denominator
+        if (k < text.length && text[k].blocksFraction()) return null
+
+        val den = text.substring(j + 1, k)
+        if (den.all { it == '0' }) return null            // n/0 is not a fraction, it is a typo
+
+        return Match(Run.Frac(text.substring(start, j), den), k)
+    }
+
+    /**
+     * Replaces the whole-number space of a mixed number (`12 5/8` — a digit, spaces, then a
+     * fraction) with a single [Run.Gap]. Every other space beside a fraction stays a plain word
+     * space: `Rate: 3/4"/ft`, `× 9/16`, `1/4 × 1/8` separate a label or an operator from a value,
+     * and the tightened gap there printed as no space at all — "Rate:¾"/ft" (on-device report).
+     */
+    private fun tightenSpaces(runs: List<Run>): List<Run> {
+        if (runs.none { it is Run.Frac }) return runs
+
+        val out = ArrayList<Run>(runs.size + 1)
+        for ((idx, run) in runs.withIndex()) {
+            if (run !is Run.Plain) {
+                out += run
+                continue
+            }
+            val fracAfter = idx + 1 < runs.size && runs[idx + 1] is Run.Frac
+            val body = run.text.trimEnd(' ')
+            val wholeNumberSpace = fracAfter && body.length < run.text.length &&
+                body.lastOrNull()?.isDigit() == true
+            if (wholeNumberSpace) {
+                out += Run.Plain(body)
+                out += Run.Gap
+            } else {
+                out += run
+            }
+        }
+        return out
+    }
+}

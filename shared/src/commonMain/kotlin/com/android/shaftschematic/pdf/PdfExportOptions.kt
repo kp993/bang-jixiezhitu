@@ -1,1 +1,39 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5wZGYKCmVudW0gY2xhc3MgUGRmRXhwb3J0TW9kZSB7CiAgICBTdGFuZGFyZCwKICAgIFRlbXBsYXRlCn0KCmRhdGEgY2xhc3MgUGRmRXhwb3J0T3B0aW9ucygKICAgIHZhbCBtb2RlOiBQZGZFeHBvcnRNb2RlID0gUGRmRXhwb3J0TW9kZS5TdGFuZGFyZCwKICAgIHZhbCBzaG93RGltZW5zaW9uczogQm9vbGVhbiA9IHRydWUsCiAgICB2YWwgc2hvd0xhYmVsczogQm9vbGVhbiA9IHRydWUsCiAgICB2YWwgc2hvd0Zvb3RlcjogQm9vbGVhbiA9IHRydWUsCiAgICAvKioKICAgICAqIEJsYW5rLWRyYWZ0ICh3cml0ZS1pbikgbW9kZTogdGhlIGZ1bGwgZHJhd2luZywgZGltZW5zaW9uIGxpbmVzLCBhbmQgZm9vdGVyIGxheW91dCBhcmUKICAgICAqIGtlcHQsIGJ1dCBldmVyeSBWQUxVRSAoZGltZW5zaW9uIG51bWJlcnMsIMOYIGNhbGxvdXRzLCBmb290ZXIgc3BlY3MsIGpvYiBpbmZvLCBkYXRlKSBpcwogICAgICogcmVwbGFjZWQgYnkgYSB3cml0YWJsZSBibGFuayBzbyB0aGUgc2hlZXQgY2FuIGJlIGZpbGxlZCBpbiBieSBoYW5kIGluIHRoZSBmaWVsZC4KICAgICAqLwogICAgdmFsIGJsYW5rVmFsdWVzOiBCb29sZWFuID0gZmFsc2UsCiAgICAvKioKICAgICAqIE9uIGEgYmxhbmsgZHJhZnQsIHdoZXRoZXIgdGhlIGJlbG93LXNoYWZ0IMOYIGNhbGxvdXQgbGVhZGVycyBwcmludCBhdCBhbGwuCiAgICAgKgogICAgICogdHJ1ZSAg4oaSIGxlYWRlcnMgYW5kIHRoZWlyIHdyaXRlLWluIHJ1bGVzIGFyZSBkcmF3biwgcmVhZHkgdG8gZmlsbCAodGhlIGRlZmF1bHQsIGFuZAogICAgICogICAgICAgICB3aGF0IGJsYW5rIGRyYWZ0cyBoYXZlIGFsd2F5cyBkb25lKS4KICAgICAqIGZhbHNlIOKGkiB0aGUgY2FsbG91dCBwYXNzIGlzIHNraXBwZWQgZW50aXJlbHkg4oCUIGxpbmUsIGFycm93LCBhbmQgcnVsZSDigJQgbGVhdmluZyB0aGUKICAgICAqICAgICAgICAgc2hhZnQgY2xlYXIgdG8gYW5ub3RhdGUgZnJlZWhhbmQuIEEgYmxhbmsgbGVhZGVyIHdpdGggbm90aGluZyB0byB3cml0ZSBvbiBpcwogICAgICogICAgICAgICB3b3JzZSB0aGFuIG5vIGxlYWRlciwgc28gdGhpcyBkcm9wcyB0aGUgd2hvbGUgbWFyayByYXRoZXIgdGhhbiBqdXN0IHRoZSB2YWx1ZS4KICAgICAqCiAgICAgKiBJZ25vcmVkIG91dHNpZGUgYmxhbmsgbW9kZTogYSBwcmludGVkIHNoZWV0IGFsd2F5cyBzaG93cyBpdHMgZGlhbWV0ZXJzIChzdWJqZWN0IHRvIHRoZQogICAgICogcGVyLWNvbXBvbmVudCBgc2hvd0RpYU9uRHJhd2luZ2AgdG9nZ2xlcykuCiAgICAgKi8KICAgIHZhbCBibGFua0RpYUNhbGxvdXRzOiBCb29sZWFuID0gdHJ1ZSwKKSB7CiAgICAvKioKICAgICAqIFdoZXRoZXIgdGhlIGJlbG93LXNoYWZ0IMOYIGNhbGxvdXQgcGFzcyBydW5zIGZvciB0aGlzIHNoZWV0LiBPbmUgcnVsZSwgb25lIHBsYWNlIOKAlCBldmVyeQogICAgICogY2FsbCBzaXRlIHRoYXQgYnVpbGRzIGV4cG9ydCBvcHRpb25zIHBhc3NlcyB0aGUgcmF3IHByZWZlcmVuY2UgYW5kIG5ldmVyIHJlLWRlcml2ZXMKICAgICAqIHRoaXMgaXRzZWxmLgogICAgICovCiAgICB2YWwgc2hvd0RpYUNhbGxvdXRzOiBCb29sZWFuIGdldCgpID0gIWJsYW5rVmFsdWVzIHx8IGJsYW5rRGlhQ2FsbG91dHMKfQo=
+package com.android.shaftschematic.pdf
+
+enum class PdfExportMode {
+    Standard,
+    Template
+}
+
+data class PdfExportOptions(
+    val mode: PdfExportMode = PdfExportMode.Standard,
+    val showDimensions: Boolean = true,
+    val showLabels: Boolean = true,
+    val showFooter: Boolean = true,
+    /**
+     * Blank-draft (write-in) mode: the full drawing, dimension lines, and footer layout are
+     * kept, but every VALUE (dimension numbers, Ø callouts, footer specs, job info, date) is
+     * replaced by a writable blank so the sheet can be filled in by hand in the field.
+     */
+    val blankValues: Boolean = false,
+    /**
+     * On a blank draft, whether the below-shaft Ø callout leaders print at all.
+     *
+     * true  → leaders and their write-in rules are drawn, ready to fill (the default, and
+     *         what blank drafts have always done).
+     * false → the callout pass is skipped entirely — line, arrow, and rule — leaving the
+     *         shaft clear to annotate freehand. A blank leader with nothing to write on is
+     *         worse than no leader, so this drops the whole mark rather than just the value.
+     *
+     * Ignored outside blank mode: a printed sheet always shows its diameters (subject to the
+     * per-component `showDiaOnDrawing` toggles).
+     */
+    val blankDiaCallouts: Boolean = true,
+) {
+    /**
+     * Whether the below-shaft Ø callout pass runs for this sheet. One rule, one place — every
+     * call site that builds export options passes the raw preference and never re-derives
+     * this itself.
+     */
+    val showDiaCallouts: Boolean get() = !blankValues || blankDiaCallouts
+}

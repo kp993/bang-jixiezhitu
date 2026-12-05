@@ -1,1 +1,23 @@
-IyBUb3AtbW9zdCBFZGl0b3JDb25maWcgZmlsZQpyb290ID0gdHJ1ZQoKIyA9PT0gR2xvYmFsIGRlZmF1bHRzID09PQpbKl0KY2hhcnNldCA9IHV0Zi04CmVuZF9vZl9saW5lID0gbGYKaW5zZXJ0X2ZpbmFsX25ld2xpbmUgPSB0cnVlCnRyaW1fdHJhaWxpbmdfd2hpdGVzcGFjZSA9IHRydWUKCiMgPT09IEtvdGxpbiAvIEphdmEgLyBHcmFkbGUgPT09ClsqLntrdCxrdHMsamF2YSxncmFkbGUsZ3JhZGxlLmt0c31dCmluZGVudF9zdHlsZSA9IHNwYWNlCmluZGVudF9zaXplID0gNAoKIyA9PT0gQ29uZmlnIGZpbGVzIChZQU1MLCBKU09OLCBUT01MLCBYTUwpID09PQpbKi57eW1sLHlhbWwsanNvbix0b21sLHhtbH1dCmluZGVudF9zdHlsZSA9IHNwYWNlCmluZGVudF9zaXplID0gMgoKIyA9PT0gTWFya2Rvd24gPT09ClsqLm1kXQp0cmltX3RyYWlsaW5nX3doaXRlc3BhY2UgPSBmYWxzZQo=
+# Top-most EditorConfig file
+root = true
+
+# === Global defaults ===
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+# === Kotlin / Java / Gradle ===
+[*.{kt,kts,java,gradle,gradle.kts}]
+indent_style = space
+indent_size = 4
+
+# === Config files (YAML, JSON, TOML, XML) ===
+[*.{yml,yaml,json,toml,xml}]
+indent_style = space
+indent_size = 2
+
+# === Markdown ===
+[*.md]
+trim_trailing_whitespace = false

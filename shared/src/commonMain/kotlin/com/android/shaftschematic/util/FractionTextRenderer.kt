@@ -1,1 +1,388 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsCgppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2Z4LkNhbnZhcwppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2Z4LmxlZnQKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLmdmeC5QYWludAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2Z4LlBhaW50QWxpZ24KaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLmdmeC5QYWludENhcAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2Z4LlBhaW50U3R5bGUKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLmdmeC5SZWN0CmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZnguc3Ryb2tlQ2FwCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZnguc3Ryb2tlV2lkdGgKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLmdmeC5zdHlsZQppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2Z4LnRleHRBbGlnbgppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2Z4LnRleHRTaXplCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZngudG9wCmltcG9ydCBrb3RsaW4ubWF0aC5tYXgKaW1wb3J0IGtvdGxpbi5jb25jdXJyZW50LlZvbGF0aWxlCgovKioKICogU2V0cyBidWlsdC11cCBmcmFjdGlvbnMgb24gYSBbQ2FudmFzXSDigJQgb25lIHJlbmRlcmVyIGJlaGluZCBldmVyeSBkcmF3biBmcmFjdGlvbiBpbiB0aGUgYXBwLgogKgogKiBCb3RoIGRyYXcgZmFtaWxpZXMgdXNlIGl0OiB0aGUgUERGIGNvbXBvc2VycyBhbmQgdGhlIG9uLXNjcmVlbiBzaGVldCBjYW52YXNlcy4gQSBmcmFjdGlvbiBpcwogKiB0aGVyZWZvcmUgY29uc3RydWN0ZWQgdGhlIHNhbWUgd2F5IG9uIHRoZSBwcmV2aWV3IGFuZCBvbiB0aGUgcGFwZXIsIHRoZSBzYW1lIHJ1bGUgdGhlIHdlYXItcGl0CiAqICJYIiwgdGhlIHJ1bm91dCBidWJibGUgYW5kIHRoZSBzcG9vbmVkIGtleXdheSBib3dsIGFscmVhZHkgZm9sbG93LgogKgogKiAjIyBUaGUgZ2x5cGgKICogW0ZyYWN0aW9uU3R5bGUuU1RBQ0tFRF0gaXMgdGhlIHNob3AtcnVsZXIgZnJhY3Rpb246IG51bWVyYXRvciBvdmVyIGRlbm9taW5hdG9yLAogKiBzZXBhcmF0ZWQgYnkgYSBiYXIgY2VudHJlZCBvbiB0aGUgKm1hdGggYXhpcyog4oCUIGhhbGYgdGhlIGJhc2UgZm9udCdzIGNhcCBoZWlnaHQgYWJvdmUgdGhlCiAqIGJhc2VsaW5lLCB3aGljaCBpcyB3aGVyZSBhIG1pbnVzIHNpZ24gc2l0cy4gW0ZyYWN0aW9uU3R5bGUuRElBR09OQUxdIGlzIHRoZSBjb21wYWN0CiAqIHNoaXBwZWQgY29uc3RydWN0aW9uOiBudW1lcmF0b3IgcmFpc2VkIHRvIGNhcCBoZWlnaHQsIGRlbm9taW5hdG9yIG9uIHRoZSBiYXNlbGluZSwgYSBzbGFudGVkCiAqIHNvbGlkdXMgYmV0d2VlbiB0aGVtLiBbRnJhY3Rpb25TdHlsZS5JTkxJTkVdIGRyYXdzIHBsYWluIGBuL2RgIGFuZCBleGlzdHMgYXMgYW4gZXNjYXBlIGhhdGNoLgogKgogKiAjIyBUaGUgc2l6ZSBjb250cmFjdCB0aGF0IGtlZXBzIGxheW91dCB1bnRvdWNoZWQKICogRGlnaXRzIGFyZSBzZXQgYXQgW0ZyYWN0aW9uVGV4dFN0eWxlLmRpZ2l0U2NhbGVdIG9mIHRoZSBiYXNlIHNpemUgKDAuNjQg4oCUIG5lYXIgYSBoYWxmLCB0aGUKICogcHJvcG9ydGlvbiB0aGUgcmVmZXJlbmNlIHJ1bGVyIGZhY2VzIHVzZSkuIFdpdGggdGhlIGJhciBvbiB0aGUgbWF0aCBheGlzLCB0aGUgcmVzdWx0aW5nIHN0YWNrCiAqIHNwYW5zIHJvdWdobHkgYDAuOcK3U2AgYWJvdmUgdGhlIGJhc2VsaW5lIGFuZCBgMC4xOMK3U2AgYmVsb3cgaXQsIHNvIGl0IGxhbmRzICoqaW5zaWRlIHRoZSBiYXNlCiAqIGZvbnQncyBvd24gYXNjZW50L2Rlc2NlbnQqKi4gTm90aGluZyB0aGF0IGJ1ZGdldHMgdmVydGljYWwgc3BhY2UgZm9yIGEgbGluZSBvZiB0ZXh0IOKAlCB0aGUKICogZGltZW5zaW9uLXJhaWwgcGxhbm5lciwgdGhlIHN0cmlwIHJhaWxzLCB0aGUgZm9vdGVyJ3MgbGluZSBwaXRjaCDigJQgaGFzIHRvIGNoYW5nZSBvciBldmVuIGtub3cuCiAqCiAqIFdpZHRoIGlzIHRoZSBvbmx5IHRoaW5nIHRoYXQgbW92ZXMsIGFuZCBpdCBtb3ZlcyBET1dOOiBgMzk5LzQwMDBgIHNldCBhcyBhIHN0YWNrIGlzIG5hcnJvd2VyCiAqIHRoYW4gdGhlIHNhbWUgY2hhcmFjdGVycyBpbmxpbmUuIENhbGxlcnMgbXVzdCBtZWFzdXJlIHdpdGggW21lYXN1cmVSaWNoVGV4dF0gcmF0aGVyIHRoYW4KICogW1BhaW50Lm1lYXN1cmVUZXh0XSB3aGVyZXZlciB0aGV5IGRyYXcgd2l0aCBbZHJhd1JpY2hUZXh0XSDigJQgbWVhc3VyaW5nIG9uZSB3YXkgYW5kIGRyYXdpbmcgdGhlCiAqIG90aGVyIGlzIHRoZSBidWcgdGhpcyBwYWlyaW5nIGV4aXN0cyB0byBwcmV2ZW50LCBhbmQgaXQgc2hvd3MgdXAgYXMgYSB2YWx1ZSB0aGF0IG5vIGxvbmdlcgogKiBjZW50cmVzIGluIGl0cyBicmVhayBpbiB0aGUgZGltZW5zaW9uIGxpbmUuCiAqCiAqIFRleHQgd2l0aCBubyBmcmFjdGlvbiBpbiBpdCBjb3N0cyBvbmUgc2NhbiBhbmQgdGhlbiBnb2VzIHN0cmFpZ2h0IHRvIFtDYW52YXMuZHJhd1RleHRdLgogKi8KZW51bSBjbGFzcyBGcmFjdGlvblN0eWxlIHsKICAgIC8qKiBOdW1lcmF0b3Igb3ZlciBkZW5vbWluYXRvciB3aXRoIGEgaG9yaXpvbnRhbCBiYXIg4oCUIHRoZSBzaG9wLXJ1bGVyIGZyYWN0aW9uLiAqLwogICAgU1RBQ0tFRCwKCiAgICAvKiogTnVtZXJhdG9yIHJhaXNlZCwgZGVub21pbmF0b3Igb24gdGhlIGJhc2VsaW5lLCBzbGFudGVkIHNvbGlkdXMgYmV0d2Vlbi4gVGhlIHNoaXBwZWQgbG9vay4gKi8KICAgIERJQUdPTkFMLAoKICAgIC8qKiBQbGFpbiBgbi9kYCBpbiB0aGUgYmFzZSBmb250IOKAlCBubyBidWlsdC11cCBmcmFjdGlvbi4gKi8KICAgIElOTElORTsKCiAgICBmdW4gdWlMYWJlbCgpOiBTdHJpbmcgPSB3aGVuICh0aGlzKSB7CiAgICAgICAgU1RBQ0tFRCAtPiAiU3RhY2tlZCIKICAgICAgICBESUFHT05BTCAtPiAiRGlhZ29uYWwiCiAgICAgICAgSU5MSU5FIC0+ICJQbGFpbiIKICAgIH0KCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICAvKioKICAgICAgICAgKiBUaGUgc2hpcHBlZCBjb25zdHJ1Y3Rpb24g4oCUIHRoZSBzaW5nbGUgc291cmNlIGZvciBgUGRmUHJlZnMuZnJhY3Rpb25TdHlsZWAncyBkZWZhdWx0LAogICAgICAgICAqIFtGcmFjdGlvblRleHRTdHlsZS5EZWZhdWx0XSBhbmQgW2Zyb21OYW1lXSdzIGZhbGxiYWNrLCBzbyBhIGZyZXNoIGluc3RhbGwsIGFuCiAgICAgICAgICogdW5yZWFkYWJsZSBzdG9yZWQgdmFsdWUgYW5kIHRoZSByZW5kZXJlcidzIGJhc2VsaW5lIGNhbiBuZXZlciBkaXNhZ3JlZS4KICAgICAgICAgKgogICAgICAgICAqIERpYWdvbmFsIG9uIGFuIG9uLWRldmljZSB2ZXJkaWN0OiBpdCByZWFkcyBiZXR0ZXIgb24gc2NyZWVuIGFuZCBpbiBwcmludCBhdCB0aGUgc2l6ZXMKICAgICAgICAgKiB0aGVzZSBzaGVldHMgYXJlIGFjdHVhbGx5IHJlYWQgYXQuIEl0IGNvc3RzIH4zLjYgcHQgbW9yZSB3aWR0aCB0aGFuIHN0YWNrZWQgYW5kIHNvCiAgICAgICAgICogc2VhdHMgaW5saW5lIHNsaWdodGx5IGxlc3Mgb2Z0ZW4sIHdoaWNoIHRoZSBTbWFsbCBkZWZhdWx0IGFycm93aGVhZCBvZmZzZXRzLgogICAgICAgICAqLwogICAgICAgIHZhbCBEZWZhdWx0OiBGcmFjdGlvblN0eWxlID0gRElBR09OQUwKCiAgICAgICAgLyoqIFRvbGVyYW50IGRlY29kZSBmb3IgYSBwZXJzaXN0ZWQgbmFtZSDigJQgYW4gdW5rbm93biB2YWx1ZSBmYWxscyBiYWNrIHRvIHRoZSBzaGlwcGVkIGxvb2suICovCiAgICAgICAgZnVuIGZyb21OYW1lKHJhdzogU3RyaW5nPyk6IEZyYWN0aW9uU3R5bGUgPQogICAgICAgICAgICBpZiAocmF3LmlzTnVsbE9yQmxhbmsoKSkgRGVmYXVsdCBlbHNlIHJ1bkNhdGNoaW5nIHsgdmFsdWVPZihyYXcpIH0uZ2V0T3JEZWZhdWx0KERlZmF1bHQpCiAgICB9Cn0KCi8qKgogKiBUaGUgc3R5bGUgZXZlcnkgYG1lYXN1cmVSaWNoVGV4dGAgLyBgZHJhd1JpY2hUZXh0YCBjYWxsIHVzZXMgd2hlbiB0aGUgY2FsbGVyIG5hbWVzIG5vbmUg4oCUCiAqIHdoaWNoIGlzIGFsbCBvZiB0aGVtLgogKgogKiBBIHByb2Nlc3Mtd2lkZSBgQFZvbGF0aWxlYCBtaXJyb3Igb2YgdGhlIHBlcnNpc3RlZCBgUGRmUHJlZnMuZnJhY3Rpb25TdHlsZWAsIHRoZSBzYW1lIHNoYXBlIGFzCiAqIGBTZXR0aW5nc1N0b3JlLnBkZlByZWZzYCBhbmQgZm9yIHRoZSBzYW1lIHJlYXNvbjogdGhpcyBpcyBhIHVuaWZvcm0sIGFwcC13aWRlIGRyYXdpbmcgZGVjaXNpb24KICogd2l0aCBubyBwZXItY2FsbCB2YXJpYXRpb24sIGFuZCB0aHJlYWRpbmcgaXQgYnkgaGFuZCB0aHJvdWdoIGV2ZXJ5IGNvbXBvc2VyJ3MgcHJpdmF0ZSBkcmF3CiAqIGZ1bmN0aW9ucyB3b3VsZCBjb3N0IGZhciBtb3JlIHRoYW4gaXQgYnV5cy4KICoKICogKipgU2V0dGluZ3NTdG9yZS51cGRhdGVQZGZQcmVmc2AgaXMgdGhlIG9ubHkgd3JpdGVyLioqIFNldCBpdCBhbnl3aGVyZSBlbHNlIGFuZCB0aGUgU2V0dGluZ3MKICogdG9nZ2xlIGFuZCB0aGUgaW5rIGRpc2FncmVlLgogKi8Kb2JqZWN0IEZyYWN0aW9uVHlwb2dyYXBoeSB7CiAgICBAVm9sYXRpbGUKICAgIHZhciBhY3RpdmU6IEZyYWN0aW9uVGV4dFN0eWxlID0gRnJhY3Rpb25UZXh0U3R5bGUuRGVmYXVsdAogICAgICAgIHByaXZhdGUgc2V0CgogICAgLyoqCiAgICAgKiBBcHBsaWVzIGEgcGVyc2lzdGVkIHN0eWxlIGNob2ljZS4gRWFjaCBzdHlsZSBjYXJyaWVzIGl0cyBPV04gdHVuZWQgc3BhY2luZwogICAgICogKFtGcmFjdGlvblRleHRTdHlsZS5mb3JTdHlsZV0pIOKAlCBjb3B5aW5nIG9uZSBwcmVzZXQncyBudW1iZXJzIG9udG8gYW5vdGhlciBzdHlsZSBpcyB0aGUKICAgICAqIGJ1ZyB0aGlzIGV4aXN0cyB0byBwcmV2ZW50LgogICAgICovCiAgICBmdW4gc2V0U3R5bGUoc3R5bGU6IEZyYWN0aW9uU3R5bGUpIHsKICAgICAgICBhY3RpdmUgPSBGcmFjdGlvblRleHRTdHlsZS5mb3JTdHlsZShzdHlsZSkKICAgIH0KfQoKLyoqCiAqIFByb3BvcnRpb25zIG9mIGEgYnVpbHQtdXAgZnJhY3Rpb24uIEV2ZXJ5IHJhdGlvIGlzIHJlbGF0aXZlIHRvIGEgZm9udCBzaXplLCBuZXZlciBhbiBhYnNvbHV0ZQogKiBwb2ludCB2YWx1ZSwgc28gb25lIHN0eWxlIHNlcnZlcyB0aGUgNyBwdCBkaW1lbnNpb24gbGFiZWwgYW5kIHRoZSAzMCBweCBwcmV2aWV3IGNhcHRpb24gYWxpa2UuCiAqLwpkYXRhIGNsYXNzIEZyYWN0aW9uVGV4dFN0eWxlKAogICAgLyoqCiAgICAgKiBEZWZhdWx0cyB0byBTVEFDS0VEIGJlY2F1c2UgdGhlIHNwYWNpbmcgZmllbGRzIGJlbG93IGNhcnJ5IHRoZSBTVEFDS0VEIG51bWJlcnMg4oCUIGEgYmFyZQogICAgICogYEZyYWN0aW9uVGV4dFN0eWxlKClgIGlzIHRoZSBzdGFja2VkIHByZXNldC4gQnVpbGQgZnJvbSBhIHVzZXIgY2hvaWNlIHdpdGgKICAgICAqIFtGcmFjdGlvblRleHRTdHlsZS5mb3JTdHlsZV0sIG5ldmVyIGJ5IGNvcHlpbmcgYSBzdHlsZSBvbnRvIGFub3RoZXIgcHJlc2V0J3Mgc3BhY2luZy4KICAgICAqLwogICAgdmFsIHN0eWxlOiBGcmFjdGlvblN0eWxlID0gRnJhY3Rpb25TdHlsZS5TVEFDS0VELAogICAgLyoqCiAgICAgKiBOdW1lcmF0b3IvZGVub21pbmF0b3Igc2l6ZSBhcyBhIGZyYWN0aW9uIG9mIHRoZSBiYXNlIHRleHQgc2l6ZS4gTmVhciBhIGhhbGYsIGFzIGFza2VkIOKAlAogICAgICogcHVzaGVkIHVwIHRvIHRoZSBsYXJnZXN0IHZhbHVlIHRoYXQgc3RpbGwga2VlcHMgdGhlIHN0YWNrIGluc2lkZSB0aGUgYmFzZSBmb250J3MgbGluZSBib3gKICAgICAqIChgRnJhY3Rpb25UZXh0UmVuZGVyZXJUZXN0YCksIGJlY2F1c2UgdGhlc2UgZGlnaXRzIGFyZSByZWFkIGF0IDcuNSBwdCBvbiBwYXBlci4KICAgICAqLwogICAgdmFsIGRpZ2l0U2NhbGU6IEZsb2F0ID0gMC42NGYsCiAgICAvKiogQmFyIHRoaWNrbmVzcywgYXMgYSBmcmFjdGlvbiBvZiB0aGUgZnJhY3Rpb24tZGlnaXQgc2l6ZS4gKi8KICAgIHZhbCBiYXJUaGlja25lc3NGcmFjOiBGbG9hdCA9IDAuMDhmLAogICAgLyoqIENsZWFyYW5jZSBiZXR3ZWVuIHRoZSBiYXIgYW5kIGVhY2ggZGlnaXQgcm93LCBhcyBhIGZyYWN0aW9uIG9mIHRoZSBmcmFjdGlvbi1kaWdpdCBzaXplLiAqLwogICAgdmFsIGJhckdhcEZyYWM6IEZsb2F0ID0gMC4xMmYsCiAgICAvKiogSG93IGZhciB0aGUgYmFyIHJ1bnMgcGFzdCB0aGUgd2lkZXIgZGlnaXQgcm93LCBlYWNoIGVuZCwgYXMgYSBmcmFjdGlvbiBvZiB0aGF0IHNpemUuICovCiAgICB2YWwgYmFyT3ZlcmhhbmdGcmFjOiBGbG9hdCA9IDAuMDhmLAogICAgLyoqCiAgICAgKiBTdGFja2VkIG9ubHk6IHNpZGUgYmVhcmluZyBvbiBlYWNoIGVkZ2Ugb2YgdGhlIGZyYWN0aW9uJ3MgYWR2YW5jZSBib3gsIGFzIGEgZnJhY3Rpb24gb2YKICAgICAqIHRoZSBCQVNFIHNpemUuIERpYWdvbmFsIGFwcGxpZXMgbm9uZSDigJQgaXRzIGJveCBvcGVucyBhbmQgY2xvc2VzIG9uIGdseXBoIGluay4KICAgICAqLwogICAgdmFsIHNpZGVCZWFyaW5nRnJhYzogRmxvYXQgPSAwLjA0NWYsCiAgICAvKioKICAgICAqIFRoZSB0aWdodGVuZWQgd2hvbGUtbnVtYmVyIHNwYWNlIChbRnJhY3Rpb25UZXh0LlJ1bi5HYXBdKSwgYXMgYSBmcmFjdGlvbiBvZiB0aGUgQkFTRSBzaXplLgogICAgICogV2VsbCB1bmRlciBhIHdvcmQgc3BhY2UgKH4wLjI1KSBiZWNhdXNlIGEgbWl4ZWQgbnVtYmVyIHJlYWRzIGFzIE9ORSB2YWx1ZTogYDIxIDUvMTZgIGlzIGEKICAgICAqIHNpbmdsZSBkaW1lbnNpb24sIG5vdCB0d28gdGhpbmdzLgogICAgICovCiAgICB2YWwgZ2FwRnJhYzogRmxvYXQgPSAwLjE0ZiwKICAgIC8qKiBEaWFnb25hbCBvbmx5OiBzb2xpZHVzIGhvcml6b250YWwgcnVuIGFzIGEgZnJhY3Rpb24gb2YgdGhlIGJhc2UgY2FwIGhlaWdodC4gKi8KICAgIHZhbCBzbGFzaFJ1bkZyYWM6IEZsb2F0ID0gMC40MmYsCiAgICAvKiogRGlhZ29uYWwgb25seToga2VybmluZyBvbiBlYWNoIHNpZGUgb2YgdGhlIHNvbGlkdXMsIGFzIGEgZnJhY3Rpb24gb2YgdGhlIEJBU0Ugc2l6ZS4gKi8KICAgIHZhbCBzbGFzaEtlcm5GcmFjOiBGbG9hdCA9IDAuMDE1ZiwKKSB7CiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICAvKioKICAgICAgICAgKiBTcGFjaW5nIGlzIHBlci1zdHlsZSwgbm90IHNoYXJlZCwgYmVjYXVzZSB0aGUgdHdvIGNvbnN0cnVjdGlvbnMgcHJlc2VudCBkaWZmZXJlbnQgaW5rCiAgICAgICAgICogYXQgdGhlIGVkZ2VzIG9mIHRoZWlyIGJveCAob24tZGV2aWNlIHJlcG9ydDogb25lIHNwYWNpbmcgcmVhZCB3ZWxsIGRpYWdvbmFsIGFuZAogICAgICAgICAqIHNsaWdodGx5IG9mZiBzdGFja2VkKS4KICAgICAgICAgKgogICAgICAgICAqIC0gKipTdGFja2VkKiogbGVhZHMgd2l0aCB0aGUgQkFSIOKAlCBhIGhvcml6b250YWwgc3Ryb2tlIHJlYWNoaW5nIHRoZSBib3ggZWRnZSBhdAogICAgICAgICAqICAgbWlkLWhlaWdodCwgd2hpY2ggYmluZHMgdG8gYSBwcmVjZWRpbmcgZGlnaXQgdGhlIHdheSBhIGh5cGhlbiB3b3VsZCDigJQgYW5kIGNsb3NlcwogICAgICAgICAqICAgd2l0aCBhIG51bWVyYXRvciByb3cgdGhhdCBhIHRyYWlsaW5nIGAiYCB3aWxsIG90aGVyd2lzZSBhdHRhY2ggaXRzZWxmIHRvLiBJdCBuZWVkcwogICAgICAgICAqICAgdGhlIGxvb3NlciBnYXAgYW5kIHNpZGUgYmVhcmluZyBvbiBib3RoIHNpZGVzLgogICAgICAgICAqIC0gKipEaWFnb25hbCoqIGxlYWRzIHdpdGggdGhlIG51bWVyYXRvcidzIG93biBnbHlwaCBhdCBjYXAgaGVpZ2h0IGFuZCBjbG9zZXMgb24gdGhlCiAgICAgICAgICogICBiYXNlbGluZSwgc28gaXQgcmVhZHMgY29ycmVjdGx5IHdpdGggYSB0aWdodGVyIGdhcCBhbmQgbm8gc2lkZSBiZWFyaW5nIGF0IGFsbCDigJQgYW5kCiAgICAgICAgICogICBiZWluZyB0aGUgd2lkZXIgY29uc3RydWN0aW9uLCBpdCBpcyB0aGUgb25lIHRoYXQgYmVuZWZpdHMgZnJvbSBzcGVuZGluZyBsZXNzIG9uIGFpci4KICAgICAgICAgKi8KICAgICAgICB2YWwgU3RhY2tlZCA9IEZyYWN0aW9uVGV4dFN0eWxlKHN0eWxlID0gRnJhY3Rpb25TdHlsZS5TVEFDS0VEKQoKICAgICAgICB2YWwgRGlhZ29uYWwgPSBGcmFjdGlvblRleHRTdHlsZSgKICAgICAgICAgICAgc3R5bGUgPSBGcmFjdGlvblN0eWxlLkRJQUdPTkFMLAogICAgICAgICAgICBnYXBGcmFjID0gMC4xMGYsCiAgICAgICAgKQoKICAgICAgICB2YWwgUGxhaW4gPSBGcmFjdGlvblRleHRTdHlsZShzdHlsZSA9IEZyYWN0aW9uU3R5bGUuSU5MSU5FKQoKICAgICAgICAvKiogVGhlIHR1bmVkIHByZXNldCBmb3IgW3N0eWxlXSDigJQgdGhlIG9ubHkgd2F5IHRvIGJ1aWxkIG9uZSBmcm9tIGEgcGVyc2lzdGVkIGNob2ljZS4gKi8KICAgICAgICBmdW4gZm9yU3R5bGUoc3R5bGU6IEZyYWN0aW9uU3R5bGUpOiBGcmFjdGlvblRleHRTdHlsZSA9IHdoZW4gKHN0eWxlKSB7CiAgICAgICAgICAgIEZyYWN0aW9uU3R5bGUuU1RBQ0tFRCAtPiBTdGFja2VkCiAgICAgICAgICAgIEZyYWN0aW9uU3R5bGUuRElBR09OQUwgLT4gRGlhZ29uYWwKICAgICAgICAgICAgRnJhY3Rpb25TdHlsZS5JTkxJTkUgLT4gUGxhaW4KICAgICAgICB9CgogICAgICAgIC8qKgogICAgICAgICAqIFRoZSBzaGlwcGVkIHByZXNldCwgb2ZmIHRoZSBvbmUgW0ZyYWN0aW9uU3R5bGUuRGVmYXVsdF0uIFRoaXMgaXMgdGhlIEJBU0VMSU5FLCBub3QgdGhlCiAgICAgICAgICogbGl2ZSBzZXR0aW5nIOKAlCByZWFkIFtGcmFjdGlvblR5cG9ncmFwaHkuYWN0aXZlXSBmb3Igd2hhdCBpcyBhY3R1YWxseSBkcmF3aW5nLCB3aGljaCB0aGUKICAgICAgICAgKiB1c2VyIHBpY2tzIGluIFNldHRpbmdzIOKGkiBEcmF3aW5nIOKGkiAiRnJhY3Rpb25zIi4KICAgICAgICAgKi8KICAgICAgICB2YWwgRGVmYXVsdCA9IGZvclN0eWxlKEZyYWN0aW9uU3R5bGUuRGVmYXVsdCkKICAgIH0KfQoKLyoqIENhcCBoZWlnaHQgb2YgdGhlIGRpZ2l0cyBpbiB0aGlzIHBhaW50OyBmYWxscyBiYWNrIHRvIGEgdHlwaWNhbCByYXRpbyB3aGVuIHVubWVhc3VyYWJsZS4gKi8KcHJpdmF0ZSBmdW4gUGFpbnQuZGlnaXRDYXBIZWlnaHQoc2NyYXRjaDogUmVjdCk6IEZsb2F0IHsKICAgIGdldFRleHRCb3VuZHMoIjAiLCAwLCAxLCBzY3JhdGNoKQogICAgdmFsIG1lYXN1cmVkID0gLXNjcmF0Y2gudG9wLnRvRmxvYXQoKQogICAgcmV0dXJuIGlmIChtZWFzdXJlZCA+IDBmKSBtZWFzdXJlZCBlbHNlIHRleHRTaXplICogMC43MmYKfQoKLyoqIEFkdmFuY2Ugd2lkdGggb2YgW3RleHRdIGFzIFtkcmF3UmljaFRleHRdIHdvdWxkIHNldCBpdCwgZnJhY3Rpb25zIGJ1aWx0IHVwLiAqLwpmdW4gUGFpbnQubWVhc3VyZVJpY2hUZXh0KHRleHQ6IFN0cmluZywgc3R5bGU6IEZyYWN0aW9uVGV4dFN0eWxlID0gRnJhY3Rpb25UeXBvZ3JhcGh5LmFjdGl2ZSk6IEZsb2F0IHsKICAgIGlmIChzdHlsZS5zdHlsZSA9PSBGcmFjdGlvblN0eWxlLklOTElORSkgcmV0dXJuIG1lYXN1cmVUZXh0KHRleHQpCiAgICB2YWwgcnVucyA9IEZyYWN0aW9uVGV4dC5wYXJzZSh0ZXh0KQogICAgaWYgKHJ1bnMubm9uZSB7IGl0IGlzIEZyYWN0aW9uVGV4dC5SdW4uRnJhYyB9KSByZXR1cm4gbWVhc3VyZVRleHQodGV4dCkKICAgIHJldHVybiBGcmFjdGlvblRleHRSZW5kZXJlci5sYXlvdXQodGhpcywgcnVucywgc3R5bGUpLndpZHRoCn0KCi8qKgogKiBEcmF3cyBbdGV4dF0gd2l0aCBpdHMgZnJhY3Rpb25zIGJ1aWx0IHVwLCBob25vdXJpbmcgYHBhaW50LnRleHRBbGlnbmAgZXhhY3RseSBhcwogKiBbQ2FudmFzLmRyYXdUZXh0XSBkb2VzLiBbeV0gaXMgdGhlIGJhc2VsaW5lIG9mIHRoZSBzdXJyb3VuZGluZyB0ZXh0IOKAlCB0aGUgZnJhY3Rpb24gY2VudHJlcwogKiBpdHNlbGYgb24gdGhhdCBsaW5lLCBzbyBhIGNhbGxlciBwYXNzZXMgdGhlIHNhbWUgYmFzZWxpbmUgaXQgYWx3YXlzIGRpZC4KICovCmZ1biBDYW52YXMuZHJhd1JpY2hUZXh0KAogICAgdGV4dDogU3RyaW5nLAogICAgeDogRmxvYXQsCiAgICB5OiBGbG9hdCwKICAgIHBhaW50OiBQYWludCwKICAgIHN0eWxlOiBGcmFjdGlvblRleHRTdHlsZSA9IEZyYWN0aW9uVHlwb2dyYXBoeS5hY3RpdmUsCikgewogICAgaWYgKHN0eWxlLnN0eWxlID09IEZyYWN0aW9uU3R5bGUuSU5MSU5FKSB7CiAgICAgICAgZHJhd1RleHQodGV4dCwgeCwgeSwgcGFpbnQpCiAgICAgICAgcmV0dXJuCiAgICB9CiAgICB2YWwgcnVucyA9IEZyYWN0aW9uVGV4dC5wYXJzZSh0ZXh0KQogICAgaWYgKHJ1bnMubm9uZSB7IGl0IGlzIEZyYWN0aW9uVGV4dC5SdW4uRnJhYyB9KSB7CiAgICAgICAgZHJhd1RleHQodGV4dCwgeCwgeSwgcGFpbnQpCiAgICAgICAgcmV0dXJuCiAgICB9CiAgICBGcmFjdGlvblRleHRSZW5kZXJlci5kcmF3KHRoaXMsIHJ1bnMsIHgsIHksIHBhaW50LCBzdHlsZSkKfQoKLyoqCiAqIE1lYXN1cmVtZW50IGFuZCBpbmsgZm9yIFtGcmFjdGlvblRleHQuUnVuXSBzZXF1ZW5jZXMuIENhbGxlcnMgdXNlIHRoZSBbUGFpbnQubWVhc3VyZVJpY2hUZXh0XSAvCiAqIFtDYW52YXMuZHJhd1JpY2hUZXh0XSBwYWlyOyB0aGlzIG9iamVjdCBpcyB0aGUgc2hhcmVkIGltcGxlbWVudGF0aW9uIGJlaGluZCBib3RoLCBzbyBhIGNoYW5nZSB0bwogKiB0aGUgZ2x5cGggY2FuIG5ldmVyIG1vdmUgdGhlIG1lYXN1cmVkIHdpZHRoIG91dCBmcm9tIHVuZGVyIHRoZSBkcmF3biBvbmUuCiAqLwpvYmplY3QgRnJhY3Rpb25UZXh0UmVuZGVyZXIgewoKICAgIC8qKiBPbmUgbGFpZC1vdXQgcnVuOiB3aGVyZSBpdCBzdGFydHMgaW5zaWRlIHRoZSBsaW5lIGFuZCBob3cgd2lkZSBpdCBpcy4gKi8KICAgIGNsYXNzIFBsYWNlZCh2YWwgcnVuOiBGcmFjdGlvblRleHQuUnVuLCB2YWwgeDogRmxvYXQsIHZhbCB3aWR0aDogRmxvYXQpCgogICAgY2xhc3MgTGF5b3V0KHZhbCB3aWR0aDogRmxvYXQsIHZhbCBwbGFjZWQ6IExpc3Q8UGxhY2VkPikKCiAgICAvKioKICAgICAqIFdpZHRocyBvbmx5IOKAlCBubyBpbmssIG5vIHZlcnRpY2FsIHdvcmsuIEJvdGggdGhlIG1lYXN1cmUgYW5kIHRoZSBkcmF3IHBhdGggY2FsbCB0aGlzLCB3aGljaAogICAgICogaXMgd2hhdCBndWFyYW50ZWVzIHRoZXkgYWdyZWUuCiAgICAgKi8KICAgIGZ1biBsYXlvdXQocGFpbnQ6IFBhaW50LCBydW5zOiBMaXN0PEZyYWN0aW9uVGV4dC5SdW4+LCBzdHlsZTogRnJhY3Rpb25UZXh0U3R5bGUpOiBMYXlvdXQgewogICAgICAgIHZhbCBzY3JhdGNoID0gUmVjdCgpCiAgICAgICAgdmFsIGJhc2UgPSBwYWludC50ZXh0U2l6ZQogICAgICAgIHZhbCBmcmFjU2l6ZSA9IGJhc2UgKiBzdHlsZS5kaWdpdFNjYWxlCiAgICAgICAgdmFsIHNpZGVCZWFyaW5nID0gYmFzZSAqIHN0eWxlLnNpZGVCZWFyaW5nRnJhYwoKICAgICAgICB2YWwgZnJhY1BhaW50ID0gUGFpbnQocGFpbnQpLmFwcGx5IHsgdGV4dFNpemUgPSBmcmFjU2l6ZTsgdGV4dEFsaWduID0gUGFpbnRBbGlnbi5MRUZUIH0KICAgICAgICB2YWwgY2FwQmFzZSA9IHBhaW50LmRpZ2l0Q2FwSGVpZ2h0KHNjcmF0Y2gpCgogICAgICAgIHZhciBjdXJzb3IgPSAwZgogICAgICAgIHZhbCBwbGFjZWQgPSBBcnJheUxpc3Q8UGxhY2VkPihydW5zLnNpemUpCiAgICAgICAgZm9yIChydW4gaW4gcnVucykgewogICAgICAgICAgICB2YWwgdyA9IHdoZW4gKHJ1bikgewogICAgICAgICAgICAgICAgaXMgRnJhY3Rpb25UZXh0LlJ1bi5QbGFpbiAtPiBwYWludC5tZWFzdXJlVGV4dChydW4udGV4dCkKICAgICAgICAgICAgICAgIEZyYWN0aW9uVGV4dC5SdW4uR2FwIC0+IGJhc2UgKiBzdHlsZS5nYXBGcmFjCiAgICAgICAgICAgICAgICBpcyBGcmFjdGlvblRleHQuUnVuLkZyYWMgLT4gd2hlbiAoc3R5bGUuc3R5bGUpIHsKICAgICAgICAgICAgICAgICAgICBGcmFjdGlvblN0eWxlLkRJQUdPTkFMIC0+CiAgICAgICAgICAgICAgICAgICAgICAgIGZyYWNQYWludC5tZWFzdXJlVGV4dChydW4ubnVtZXJhdG9yKSArCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBiYXNlICogc3R5bGUuc2xhc2hLZXJuRnJhYyAqIDJmICsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNhcEJhc2UgKiBzdHlsZS5zbGFzaFJ1bkZyYWMgKwogICAgICAgICAgICAgICAgICAgICAgICAgICAgZnJhY1BhaW50Lm1lYXN1cmVUZXh0KHJ1bi5kZW5vbWluYXRvcikKCiAgICAgICAgICAgICAgICAgICAgZWxzZSAtPiB7CiAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBkaWdpdHMgPSBtYXgoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBmcmFjUGFpbnQubWVhc3VyZVRleHQocnVuLm51bWVyYXRvciksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBmcmFjUGFpbnQubWVhc3VyZVRleHQocnVuLmRlbm9taW5hdG9yKSwKICAgICAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgICAgICBkaWdpdHMgKyBmcmFjU2l6ZSAqIHN0eWxlLmJhck92ZXJoYW5nRnJhYyAqIDJmICsgc2lkZUJlYXJpbmcgKiAyZgogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBwbGFjZWQgKz0gUGxhY2VkKHJ1biwgY3Vyc29yLCB3KQogICAgICAgICAgICBjdXJzb3IgKz0gdwogICAgICAgIH0KICAgICAgICByZXR1cm4gTGF5b3V0KGN1cnNvciwgcGxhY2VkKQogICAgfQoKICAgIC8qKiBEcmF3cyBhIGxhaWQtb3V0IGxpbmUgYXQgW3hdIChwZXIgYHBhaW50LnRleHRBbGlnbmApIG9uIGJhc2VsaW5lIFt5XS4gKi8KICAgIGludGVybmFsIGZ1biBkcmF3KAogICAgICAgIGNhbnZhczogQ2FudmFzLAogICAgICAgIHJ1bnM6IExpc3Q8RnJhY3Rpb25UZXh0LlJ1bj4sCiAgICAgICAgeDogRmxvYXQsCiAgICAgICAgeTogRmxvYXQsCiAgICAgICAgcGFpbnQ6IFBhaW50LAogICAgICAgIHN0eWxlOiBGcmFjdGlvblRleHRTdHlsZSwKICAgICkgewogICAgICAgIHZhbCBsYXlvdXQgPSBsYXlvdXQocGFpbnQsIHJ1bnMsIHN0eWxlKQogICAgICAgIHZhbCBsZWZ0ID0gd2hlbiAocGFpbnQudGV4dEFsaWduKSB7CiAgICAgICAgICAgIFBhaW50QWxpZ24uQ0VOVEVSIC0+IHggLSBsYXlvdXQud2lkdGggLyAyZgogICAgICAgICAgICBQYWludEFsaWduLlJJR0hUIC0+IHggLSBsYXlvdXQud2lkdGgKICAgICAgICAgICAgZWxzZSAtPiB4CiAgICAgICAgfQoKICAgICAgICB2YWwgc2NyYXRjaCA9IFJlY3QoKQogICAgICAgIHZhbCBiYXNlID0gcGFpbnQudGV4dFNpemUKICAgICAgICB2YWwgZnJhY1NpemUgPSBiYXNlICogc3R5bGUuZGlnaXRTY2FsZQogICAgICAgIHZhbCBjYXBCYXNlID0gcGFpbnQuZGlnaXRDYXBIZWlnaHQoc2NyYXRjaCkKCiAgICAgICAgLy8gUGxhaW4gcnVucyBkcmF3IGxlZnQtdG8tcmlnaHQgb2ZmIG91ciBvd24gY3Vyc29yLCBzbyB0aGUgcGFpbnQncyBvd24gYWxpZ25tZW50IGlzCiAgICAgICAgLy8gY29uc3VtZWQgYWJvdmUgYW5kIG11c3Qgbm90IGJlIGFwcGxpZWQgYWdhaW4gcGVyIHJ1bi4KICAgICAgICB2YWwgdGV4dFBhaW50ID0gUGFpbnQocGFpbnQpLmFwcGx5IHsgdGV4dEFsaWduID0gUGFpbnRBbGlnbi5MRUZUIH0KICAgICAgICB2YWwgZnJhY1BhaW50ID0gUGFpbnQodGV4dFBhaW50KS5hcHBseSB7IHRleHRTaXplID0gZnJhY1NpemUgfQogICAgICAgIHZhbCBjYXBGcmFjID0gZnJhY1BhaW50LmRpZ2l0Q2FwSGVpZ2h0KHNjcmF0Y2gpCgogICAgICAgIGZvciAocCBpbiBsYXlvdXQucGxhY2VkKSB7CiAgICAgICAgICAgIHZhbCBydW5YID0gbGVmdCArIHAueAogICAgICAgICAgICB3aGVuICh2YWwgcnVuID0gcC5ydW4pIHsKICAgICAgICAgICAgICAgIGlzIEZyYWN0aW9uVGV4dC5SdW4uUGxhaW4gLT4gY2FudmFzLmRyYXdUZXh0KHJ1bi50ZXh0LCBydW5YLCB5LCB0ZXh0UGFpbnQpCiAgICAgICAgICAgICAgICBGcmFjdGlvblRleHQuUnVuLkdhcCAtPiBVbml0CiAgICAgICAgICAgICAgICBpcyBGcmFjdGlvblRleHQuUnVuLkZyYWMgLT4gd2hlbiAoc3R5bGUuc3R5bGUpIHsKICAgICAgICAgICAgICAgICAgICBGcmFjdGlvblN0eWxlLkRJQUdPTkFMIC0+CiAgICAgICAgICAgICAgICAgICAgICAgIGRyYXdEaWFnb25hbChjYW52YXMsIHJ1biwgcnVuWCwgeSwgdGV4dFBhaW50LCBmcmFjUGFpbnQsIGNhcEJhc2UsIGNhcEZyYWMsIGJhc2UsIHN0eWxlKQoKICAgICAgICAgICAgICAgICAgICBlbHNlIC0+CiAgICAgICAgICAgICAgICAgICAgICAgIGRyYXdTdGFja2VkKGNhbnZhcywgcnVuLCBydW5YLCBwLndpZHRoLCB5LCB0ZXh0UGFpbnQsIGZyYWNQYWludCwgY2FwQmFzZSwgY2FwRnJhYywgZnJhY1NpemUsIGJhc2UsIHN0eWxlKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGRyYXdTdGFja2VkKAogICAgICAgIGNhbnZhczogQ2FudmFzLAogICAgICAgIHJ1bjogRnJhY3Rpb25UZXh0LlJ1bi5GcmFjLAogICAgICAgIHJ1blg6IEZsb2F0LAogICAgICAgIHJ1bldpZHRoOiBGbG9hdCwKICAgICAgICBiYXNlbGluZVk6IEZsb2F0LAogICAgICAgIHRleHRQYWludDogUGFpbnQsCiAgICAgICAgZnJhY1BhaW50OiBQYWludCwKICAgICAgICBjYXBCYXNlOiBGbG9hdCwKICAgICAgICBjYXBGcmFjOiBGbG9hdCwKICAgICAgICBmcmFjU2l6ZTogRmxvYXQsCiAgICAgICAgYmFzZTogRmxvYXQsCiAgICAgICAgc3R5bGU6IEZyYWN0aW9uVGV4dFN0eWxlLAogICAgKSB7CiAgICAgICAgLy8gVGhlIGJhciByaWRlcyB0aGUgbWF0aCBheGlzIOKAlCBoYWxmIHRoZSBCQVNFIGNhcCBoZWlnaHQgYWJvdmUgdGhlIGJhc2VsaW5lIOKAlCBzbyB0aGUKICAgICAgICAvLyBmcmFjdGlvbiByZWFkcyBhcyBjZW50cmVkIG9uIHRoZSBzYW1lIG9wdGljYWwgbGluZSBhcyB0aGUgdGV4dCBiZXNpZGUgaXQuCiAgICAgICAgdmFsIGF4aXNZID0gYmFzZWxpbmVZIC0gY2FwQmFzZSAvIDJmCiAgICAgICAgdmFsIGJhclQgPSBtYXgoMC41ZiwgZnJhY1NpemUgKiBzdHlsZS5iYXJUaGlja25lc3NGcmFjKQogICAgICAgIHZhbCBnYXAgPSBmcmFjU2l6ZSAqIHN0eWxlLmJhckdhcEZyYWMKICAgICAgICB2YWwgc2lkZUJlYXJpbmcgPSBiYXNlICogc3R5bGUuc2lkZUJlYXJpbmdGcmFjCgogICAgICAgIHZhbCBiYXJMZWZ0ID0gcnVuWCArIHNpZGVCZWFyaW5nCiAgICAgICAgdmFsIGJhclJpZ2h0ID0gcnVuWCArIHJ1bldpZHRoIC0gc2lkZUJlYXJpbmcKICAgICAgICB2YWwgYmFyQ3ggPSAoYmFyTGVmdCArIGJhclJpZ2h0KSAvIDJmCgogICAgICAgIHZhbCBudW1XID0gZnJhY1BhaW50Lm1lYXN1cmVUZXh0KHJ1bi5udW1lcmF0b3IpCiAgICAgICAgdmFsIGRlblcgPSBmcmFjUGFpbnQubWVhc3VyZVRleHQocnVuLmRlbm9taW5hdG9yKQoKICAgICAgICAvLyBEaWdpdHMgaGF2ZSBubyBkZXNjZW5kZXIsIHNvIHRoZSBudW1lcmF0b3IncyBiYXNlbGluZSBzaXRzIGRpcmVjdGx5IGFib3ZlIHRoZSBiYXIuCiAgICAgICAgY2FudmFzLmRyYXdUZXh0KHJ1bi5udW1lcmF0b3IsIGJhckN4IC0gbnVtVyAvIDJmLCBheGlzWSAtIGJhclQgLyAyZiAtIGdhcCwgZnJhY1BhaW50KQogICAgICAgIGNhbnZhcy5kcmF3VGV4dChydW4uZGVub21pbmF0b3IsIGJhckN4IC0gZGVuVyAvIDJmLCBheGlzWSArIGJhclQgLyAyZiArIGdhcCArIGNhcEZyYWMsIGZyYWNQYWludCkKCiAgICAgICAgLy8gVGhlIGJhciBjYXJyaWVzIHRoZSB0ZXh0IHBhaW50J3Mgc3R5bGUgc28gYSBrbm9ja291dC9oYWxvIHBhc3Mgc3Ryb2tlcyBpdCB0b28uCiAgICAgICAgdmFsIGJhclBhaW50ID0gUGFpbnQodGV4dFBhaW50KQogICAgICAgIGNhbnZhcy5kcmF3UmVjdChiYXJMZWZ0LCBheGlzWSAtIGJhclQgLyAyZiwgYmFyUmlnaHQsIGF4aXNZICsgYmFyVCAvIDJmLCBiYXJQYWludCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBkcmF3RGlhZ29uYWwoCiAgICAgICAgY2FudmFzOiBDYW52YXMsCiAgICAgICAgcnVuOiBGcmFjdGlvblRleHQuUnVuLkZyYWMsCiAgICAgICAgcnVuWDogRmxvYXQsCiAgICAgICAgYmFzZWxpbmVZOiBGbG9hdCwKICAgICAgICB0ZXh0UGFpbnQ6IFBhaW50LAogICAgICAgIGZyYWNQYWludDogUGFpbnQsCiAgICAgICAgY2FwQmFzZTogRmxvYXQsCiAgICAgICAgY2FwRnJhYzogRmxvYXQsCiAgICAgICAgYmFzZTogRmxvYXQsCiAgICAgICAgc3R5bGU6IEZyYWN0aW9uVGV4dFN0eWxlLAogICAgKSB7CiAgICAgICAgdmFsIGtlcm4gPSBiYXNlICogc3R5bGUuc2xhc2hLZXJuRnJhYwogICAgICAgIHZhbCBudW1XID0gZnJhY1BhaW50Lm1lYXN1cmVUZXh0KHJ1bi5udW1lcmF0b3IpCiAgICAgICAgdmFsIHNsYXNoUnVuID0gY2FwQmFzZSAqIHN0eWxlLnNsYXNoUnVuRnJhYwoKICAgICAgICAvLyBOdW1lcmF0b3IncyBjYXAgYWxpZ25zIHdpdGggdGhlIGJhc2UgY2FwIGxpbmU7IGRlbm9taW5hdG9yIHNpdHMgb24gdGhlIHNoYXJlZCBiYXNlbGluZS4KICAgICAgICBjYW52YXMuZHJhd1RleHQocnVuLm51bWVyYXRvciwgcnVuWCwgYmFzZWxpbmVZIC0gKGNhcEJhc2UgLSBjYXBGcmFjKSwgZnJhY1BhaW50KQoKICAgICAgICB2YWwgc3ggPSBydW5YICsgbnVtVyArIGtlcm4KICAgICAgICB2YWwgc2xhc2hQYWludCA9IFBhaW50KHRleHRQYWludCkuYXBwbHkgewogICAgICAgICAgICB0aGlzLnN0eWxlID0gUGFpbnRTdHlsZS5TVFJPS0UKICAgICAgICAgICAgc3Ryb2tlV2lkdGggPSBtYXgoMC41ZiwgYmFzZSAqIDAuMDU1ZikKICAgICAgICAgICAgc3Ryb2tlQ2FwID0gUGFpbnRDYXAuQlVUVAogICAgICAgIH0KICAgICAgICBjYW52YXMuZHJhd0xpbmUoc3gsIGJhc2VsaW5lWSwgc3ggKyBzbGFzaFJ1biwgYmFzZWxpbmVZIC0gY2FwQmFzZSwgc2xhc2hQYWludCkKCiAgICAgICAgY2FudmFzLmRyYXdUZXh0KHJ1bi5kZW5vbWluYXRvciwgc3ggKyBzbGFzaFJ1biArIGtlcm4sIGJhc2VsaW5lWSwgZnJhY1BhaW50KQogICAgfQp9Cg==
+package com.android.shaftschematic.util
+
+import com.android.shaftschematic.gfx.Canvas
+import com.android.shaftschematic.gfx.left
+import com.android.shaftschematic.gfx.Paint
+import com.android.shaftschematic.gfx.PaintAlign
+import com.android.shaftschematic.gfx.PaintCap
+import com.android.shaftschematic.gfx.PaintStyle
+import com.android.shaftschematic.gfx.Rect
+import com.android.shaftschematic.gfx.strokeCap
+import com.android.shaftschematic.gfx.strokeWidth
+import com.android.shaftschematic.gfx.style
+import com.android.shaftschematic.gfx.textAlign
+import com.android.shaftschematic.gfx.textSize
+import com.android.shaftschematic.gfx.top
+import kotlin.math.max
+import kotlin.concurrent.Volatile
+
+/**
+ * Sets built-up fractions on a [Canvas] — one renderer behind every drawn fraction in the app.
+ *
+ * Both draw families use it: the PDF composers and the on-screen sheet canvases. A fraction is
+ * therefore constructed the same way on the preview and on the paper, the same rule the wear-pit
+ * "X", the runout bubble and the spooned keyway bowl already follow.
+ *
+ * ## The glyph
+ * [FractionStyle.STACKED] is the shop-ruler fraction: numerator over denominator,
+ * separated by a bar centred on the *math axis* — half the base font's cap height above the
+ * baseline, which is where a minus sign sits. [FractionStyle.DIAGONAL] is the compact
+ * shipped construction: numerator raised to cap height, denominator on the baseline, a slanted
+ * solidus between them. [FractionStyle.INLINE] draws plain `n/d` and exists as an escape hatch.
+ *
+ * ## The size contract that keeps layout untouched
+ * Digits are set at [FractionTextStyle.digitScale] of the base size (0.64 — near a half, the
+ * proportion the reference ruler faces use). With the bar on the math axis, the resulting stack
+ * spans roughly `0.9·S` above the baseline and `0.18·S` below it, so it lands **inside the base
+ * font's own ascent/descent**. Nothing that budgets vertical space for a line of text — the
+ * dimension-rail planner, the strip rails, the footer's line pitch — has to change or even know.
+ *
+ * Width is the only thing that moves, and it moves DOWN: `399/4000` set as a stack is narrower
+ * than the same characters inline. Callers must measure with [measureRichText] rather than
+ * [Paint.measureText] wherever they draw with [drawRichText] — measuring one way and drawing the
+ * other is the bug this pairing exists to prevent, and it shows up as a value that no longer
+ * centres in its break in the dimension line.
+ *
+ * Text with no fraction in it costs one scan and then goes straight to [Canvas.drawText].
+ */
+enum class FractionStyle {
+    /** Numerator over denominator with a horizontal bar — the shop-ruler fraction. */
+    STACKED,
+
+    /** Numerator raised, denominator on the baseline, slanted solidus between. The shipped look. */
+    DIAGONAL,
+
+    /** Plain `n/d` in the base font — no built-up fraction. */
+    INLINE;
+
+    fun uiLabel(): String = when (this) {
+        STACKED -> "Stacked"
+        DIAGONAL -> "Diagonal"
+        INLINE -> "Plain"
+    }
+
+    companion object {
+        /**
+         * The shipped construction — the single source for `PdfPrefs.fractionStyle`'s default,
+         * [FractionTextStyle.Default] and [fromName]'s fallback, so a fresh install, an
+         * unreadable stored value and the renderer's baseline can never disagree.
+         *
+         * Diagonal on an on-device verdict: it reads better on screen and in print at the sizes
+         * these sheets are actually read at. It costs ~3.6 pt more width than stacked and so
+         * seats inline slightly less often, which the Small default arrowhead offsets.
+         */
+        val Default: FractionStyle = DIAGONAL
+
+        /** Tolerant decode for a persisted name — an unknown value falls back to the shipped look. */
+        fun fromName(raw: String?): FractionStyle =
+            if (raw.isNullOrBlank()) Default else runCatching { valueOf(raw) }.getOrDefault(Default)
+    }
+}
+
+/**
+ * The style every `measureRichText` / `drawRichText` call uses when the caller names none —
+ * which is all of them.
+ *
+ * A process-wide `@Volatile` mirror of the persisted `PdfPrefs.fractionStyle`, the same shape as
+ * `SettingsStore.pdfPrefs` and for the same reason: this is a uniform, app-wide drawing decision
+ * with no per-call variation, and threading it by hand through every composer's private draw
+ * functions would cost far more than it buys.
+ *
+ * **`SettingsStore.updatePdfPrefs` is the only writer.** Set it anywhere else and the Settings
+ * toggle and the ink disagree.
+ */
+object FractionTypography {
+    @Volatile
+    var active: FractionTextStyle = FractionTextStyle.Default
+        private set
+
+    /**
+     * Applies a persisted style choice. Each style carries its OWN tuned spacing
+     * ([FractionTextStyle.forStyle]) — copying one preset's numbers onto another style is the
+     * bug this exists to prevent.
+     */
+    fun setStyle(style: FractionStyle) {
+        active = FractionTextStyle.forStyle(style)
+    }
+}
+
+/**
+ * Proportions of a built-up fraction. Every ratio is relative to a font size, never an absolute
+ * point value, so one style serves the 7 pt dimension label and the 30 px preview caption alike.
+ */
+data class FractionTextStyle(
+    /**
+     * Defaults to STACKED because the spacing fields below carry the STACKED numbers — a bare
+     * `FractionTextStyle()` is the stacked preset. Build from a user choice with
+     * [FractionTextStyle.forStyle], never by copying a style onto another preset's spacing.
+     */
+    val style: FractionStyle = FractionStyle.STACKED,
+    /**
+     * Numerator/denominator size as a fraction of the base text size. Near a half, as asked —
+     * pushed up to the largest value that still keeps the stack inside the base font's line box
+     * (`FractionTextRendererTest`), because these digits are read at 7.5 pt on paper.
+     */
+    val digitScale: Float = 0.64f,
+    /** Bar thickness, as a fraction of the fraction-digit size. */
+    val barThicknessFrac: Float = 0.08f,
+    /** Clearance between the bar and each digit row, as a fraction of the fraction-digit size. */
+    val barGapFrac: Float = 0.12f,
+    /** How far the bar runs past the wider digit row, each end, as a fraction of that size. */
+    val barOverhangFrac: Float = 0.08f,
+    /**
+     * Stacked only: side bearing on each edge of the fraction's advance box, as a fraction of
+     * the BASE size. Diagonal applies none — its box opens and closes on glyph ink.
+     */
+    val sideBearingFrac: Float = 0.045f,
+    /**
+     * The tightened whole-number space ([FractionText.Run.Gap]), as a fraction of the BASE size.
+     * Well under a word space (~0.25) because a mixed number reads as ONE value: `21 5/16` is a
+     * single dimension, not two things.
+     */
+    val gapFrac: Float = 0.14f,
+    /** Diagonal only: solidus horizontal run as a fraction of the base cap height. */
+    val slashRunFrac: Float = 0.42f,
+    /** Diagonal only: kerning on each side of the solidus, as a fraction of the BASE size. */
+    val slashKernFrac: Float = 0.015f,
+) {
+    companion object {
+        /**
+         * Spacing is per-style, not shared, because the two constructions present different ink
+         * at the edges of their box (on-device report: one spacing read well diagonal and
+         * slightly off stacked).
+         *
+         * - **Stacked** leads with the BAR — a horizontal stroke reaching the box edge at
+         *   mid-height, which binds to a preceding digit the way a hyphen would — and closes
+         *   with a numerator row that a trailing `"` will otherwise attach itself to. It needs
+         *   the looser gap and side bearing on both sides.
+         * - **Diagonal** leads with the numerator's own glyph at cap height and closes on the
+         *   baseline, so it reads correctly with a tighter gap and no side bearing at all — and
+         *   being the wider construction, it is the one that benefits from spending less on air.
+         */
+        val Stacked = FractionTextStyle(style = FractionStyle.STACKED)
+
+        val Diagonal = FractionTextStyle(
+            style = FractionStyle.DIAGONAL,
+            gapFrac = 0.10f,
+        )
+
+        val Plain = FractionTextStyle(style = FractionStyle.INLINE)
+
+        /** The tuned preset for [style] — the only way to build one from a persisted choice. */
+        fun forStyle(style: FractionStyle): FractionTextStyle = when (style) {
+            FractionStyle.STACKED -> Stacked
+            FractionStyle.DIAGONAL -> Diagonal
+            FractionStyle.INLINE -> Plain
+        }
+
+        /**
+         * The shipped preset, off the one [FractionStyle.Default]. This is the BASELINE, not the
+         * live setting — read [FractionTypography.active] for what is actually drawing, which the
+         * user picks in Settings → Drawing → "Fractions".
+         */
+        val Default = forStyle(FractionStyle.Default)
+    }
+}
+
+/** Cap height of the digits in this paint; falls back to a typical ratio when unmeasurable. */
+private fun Paint.digitCapHeight(scratch: Rect): Float {
+    getTextBounds("0", 0, 1, scratch)
+    val measured = -scratch.top.toFloat()
+    return if (measured > 0f) measured else textSize * 0.72f
+}
+
+/** Advance width of [text] as [drawRichText] would set it, fractions built up. */
+fun Paint.measureRichText(text: String, style: FractionTextStyle = FractionTypography.active): Float {
+    if (style.style == FractionStyle.INLINE) return measureText(text)
+    val runs = FractionText.parse(text)
+    if (runs.none { it is FractionText.Run.Frac }) return measureText(text)
+    return FractionTextRenderer.layout(this, runs, style).width
+}
+
+/**
+ * Draws [text] with its fractions built up, honouring `paint.textAlign` exactly as
+ * [Canvas.drawText] does. [y] is the baseline of the surrounding text — the fraction centres
+ * itself on that line, so a caller passes the same baseline it always did.
+ */
+fun Canvas.drawRichText(
+    text: String,
+    x: Float,
+    y: Float,
+    paint: Paint,
+    style: FractionTextStyle = FractionTypography.active,
+) {
+    if (style.style == FractionStyle.INLINE) {
+        drawText(text, x, y, paint)
+        return
+    }
+    val runs = FractionText.parse(text)
+    if (runs.none { it is FractionText.Run.Frac }) {
+        drawText(text, x, y, paint)
+        return
+    }
+    FractionTextRenderer.draw(this, runs, x, y, paint, style)
+}
+
+/**
+ * Measurement and ink for [FractionText.Run] sequences. Callers use the [Paint.measureRichText] /
+ * [Canvas.drawRichText] pair; this object is the shared implementation behind both, so a change to
+ * the glyph can never move the measured width out from under the drawn one.
+ */
+object FractionTextRenderer {
+
+    /** One laid-out run: where it starts inside the line and how wide it is. */
+    class Placed(val run: FractionText.Run, val x: Float, val width: Float)
+
+    class Layout(val width: Float, val placed: List<Placed>)
+
+    /**
+     * Widths only — no ink, no vertical work. Both the measure and the draw path call this, which
+     * is what guarantees they agree.
+     */
+    fun layout(paint: Paint, runs: List<FractionText.Run>, style: FractionTextStyle): Layout {
+        val scratch = Rect()
+        val base = paint.textSize
+        val fracSize = base * style.digitScale
+        val sideBearing = base * style.sideBearingFrac
+
+        val fracPaint = Paint(paint).apply { textSize = fracSize; textAlign = PaintAlign.LEFT }
+        val capBase = paint.digitCapHeight(scratch)
+
+        var cursor = 0f
+        val placed = ArrayList<Placed>(runs.size)
+        for (run in runs) {
+            val w = when (run) {
+                is FractionText.Run.Plain -> paint.measureText(run.text)
+                FractionText.Run.Gap -> base * style.gapFrac
+                is FractionText.Run.Frac -> when (style.style) {
+                    FractionStyle.DIAGONAL ->
+                        fracPaint.measureText(run.numerator) +
+                            base * style.slashKernFrac * 2f +
+                            capBase * style.slashRunFrac +
+                            fracPaint.measureText(run.denominator)
+
+                    else -> {
+                        val digits = max(
+                            fracPaint.measureText(run.numerator),
+                            fracPaint.measureText(run.denominator),
+                        )
+                        digits + fracSize * style.barOverhangFrac * 2f + sideBearing * 2f
+                    }
+                }
+            }
+            placed += Placed(run, cursor, w)
+            cursor += w
+        }
+        return Layout(cursor, placed)
+    }
+
+    /** Draws a laid-out line at [x] (per `paint.textAlign`) on baseline [y]. */
+    internal fun draw(
+        canvas: Canvas,
+        runs: List<FractionText.Run>,
+        x: Float,
+        y: Float,
+        paint: Paint,
+        style: FractionTextStyle,
+    ) {
+        val layout = layout(paint, runs, style)
+        val left = when (paint.textAlign) {
+            PaintAlign.CENTER -> x - layout.width / 2f
+            PaintAlign.RIGHT -> x - layout.width
+            else -> x
+        }
+
+        val scratch = Rect()
+        val base = paint.textSize
+        val fracSize = base * style.digitScale
+        val capBase = paint.digitCapHeight(scratch)
+
+        // Plain runs draw left-to-right off our own cursor, so the paint's own alignment is
+        // consumed above and must not be applied again per run.
+        val textPaint = Paint(paint).apply { textAlign = PaintAlign.LEFT }
+        val fracPaint = Paint(textPaint).apply { textSize = fracSize }
+        val capFrac = fracPaint.digitCapHeight(scratch)
+
+        for (p in layout.placed) {
+            val runX = left + p.x
+            when (val run = p.run) {
+                is FractionText.Run.Plain -> canvas.drawText(run.text, runX, y, textPaint)
+                FractionText.Run.Gap -> Unit
+                is FractionText.Run.Frac -> when (style.style) {
+                    FractionStyle.DIAGONAL ->
+                        drawDiagonal(canvas, run, runX, y, textPaint, fracPaint, capBase, capFrac, base, style)
+
+                    else ->
+                        drawStacked(canvas, run, runX, p.width, y, textPaint, fracPaint, capBase, capFrac, fracSize, base, style)
+                }
+            }
+        }
+    }
+
+    private fun drawStacked(
+        canvas: Canvas,
+        run: FractionText.Run.Frac,
+        runX: Float,
+        runWidth: Float,
+        baselineY: Float,
+        textPaint: Paint,
+        fracPaint: Paint,
+        capBase: Float,
+        capFrac: Float,
+        fracSize: Float,
+        base: Float,
+        style: FractionTextStyle,
+    ) {
+        // The bar rides the math axis — half the BASE cap height above the baseline — so the
+        // fraction reads as centred on the same optical line as the text beside it.
+        val axisY = baselineY - capBase / 2f
+        val barT = max(0.5f, fracSize * style.barThicknessFrac)
+        val gap = fracSize * style.barGapFrac
+        val sideBearing = base * style.sideBearingFrac
+
+        val barLeft = runX + sideBearing
+        val barRight = runX + runWidth - sideBearing
+        val barCx = (barLeft + barRight) / 2f
+
+        val numW = fracPaint.measureText(run.numerator)
+        val denW = fracPaint.measureText(run.denominator)
+
+        // Digits have no descender, so the numerator's baseline sits directly above the bar.
+        canvas.drawText(run.numerator, barCx - numW / 2f, axisY - barT / 2f - gap, fracPaint)
+        canvas.drawText(run.denominator, barCx - denW / 2f, axisY + barT / 2f + gap + capFrac, fracPaint)
+
+        // The bar carries the text paint's style so a knockout/halo pass strokes it too.
+        val barPaint = Paint(textPaint)
+        canvas.drawRect(barLeft, axisY - barT / 2f, barRight, axisY + barT / 2f, barPaint)
+    }
+
+    private fun drawDiagonal(
+        canvas: Canvas,
+        run: FractionText.Run.Frac,
+        runX: Float,
+        baselineY: Float,
+        textPaint: Paint,
+        fracPaint: Paint,
+        capBase: Float,
+        capFrac: Float,
+        base: Float,
+        style: FractionTextStyle,
+    ) {
+        val kern = base * style.slashKernFrac
+        val numW = fracPaint.measureText(run.numerator)
+        val slashRun = capBase * style.slashRunFrac
+
+        // Numerator's cap aligns with the base cap line; denominator sits on the shared baseline.
+        canvas.drawText(run.numerator, runX, baselineY - (capBase - capFrac), fracPaint)
+
+        val sx = runX + numW + kern
+        val slashPaint = Paint(textPaint).apply {
+            this.style = PaintStyle.STROKE
+            strokeWidth = max(0.5f, base * 0.055f)
+            strokeCap = PaintCap.BUTT
+        }
+        canvas.drawLine(sx, baselineY, sx + slashRun, baselineY - capBase, slashPaint)
+
+        canvas.drawText(run.denominator, sx + slashRun + kern, baselineY, fracPaint)
+    }
+}

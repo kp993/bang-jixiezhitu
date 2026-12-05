@@ -1,1 +1,359 @@
-LyogU2hhZnRTY2hlbWF0aWMgVXNlciBNYW51YWwg4oCUIHByaW50IHN0eWxlc2hlZXQgKHJlbmRlcmVkIGJ5IGhlYWRsZXNzIEVkZ2UsIExldHRlciBwb3J0cmFpdCkuCgogICBMYXlvdXQgcnVsZXMgd29ydGgga25vd2luZyBiZWZvcmUgZWRpdGluZzoKICAgLSBFdmVyeSBib3ggaXMgYm9yZGVyLWJveC4gQSBib3ggd2lkZXIgdGhhbiB0aGUgcGFnZSBib3ggKGFuIGltYWdlIGF0IHdpZHRoOjEwMCUgcGx1cyBpdHMKICAgICBib3JkZXIsIGEgbm9uLXdyYXBwaW5nIGxhYmVsKSBtYWtlcyBDaHJvbWl1bSBzaHJpbmsgdGhlIFdIT0xFIGRvY3VtZW50IHRvIGZpdCwgd2hpY2ggYnJlYWtzCiAgICAgdGhlIGZ1bGwtYmxlZWQgY292ZXIgYW5kIHRoZSAxMC41cHQgYm9keSBzaXplLgogICAtIENocm9taXVtIGhhcyBubyBwYWdlIGZsb2F0cywgc28gYnVpbGQucHkgcGxhY2VzIGZpZ3VyZXM6IHdoZW4gYSBmaWd1cmUncyB3cml0dGVuIHBsYWNlIHdvdWxkCiAgICAgbGVhdmUgYSBob2xlIGF0IGEgcGFnZSBmb290LCBpdCBtb3ZlcyB3aXRoaW4gaXRzIHNlY3Rpb24gKHNlZSBwbGFjZV9maWd1cmVzIGluIGJ1aWxkLnB5KS4KICAgICBDU1MgZmxvYXRzIGFyZSBkZWxpYmVyYXRlbHkgbm90IHVzZWQ6IGEgZmxvYXQgcHVzaGVkIHRvIHRoZSBuZXh0IHBhZ2UgbWFrZXMgQ2hyb21pdW0gZHJvcAogICAgIHRoZSBicmVhay1hdm9pZCBydWxlcyAoaGVhZGluZ3MsIHNob3J0IHBhcmFncmFwaHMpIG9uIHRoZSBwYWdlIGl0IGxlZnQuIEFuIGFubm90YXRlZAogICAgIGZpZ3VyZSdzIGxlZ2VuZCBpcyBmb2xkZWQgaW50byB0aGUgZmlndXJlIGJ5IGJ1aWxkLnB5LCBzbyB0aGUgdHdvIGFsd2F5cyB0cmF2ZWwgdG9nZXRoZXIuCiAgIC0gUnVubmluZyBmb290ZXJzIGNvbWUgZnJvbSBvbmUgbmFtZWQgcGFnZSBwZXIgY2hhcHRlciwgZ2VuZXJhdGVkIGJ5IGJ1aWxkLnB5LgogICAtIExpbmUgaGVpZ2h0cyBhcmUgd2hvbGUgQ1NTIHBpeGVscyAoMS85NiBpbikuIENocm9taXVtIHNuYXBzIGxpbmUgYm94ZXMgdG8gcGl4ZWxzLCBzbyBhCiAgICAgZnJhY3Rpb25hbCBsaW5lIGhlaWdodCAoOS4zcHQgw5cgMS40ID0gMTcuMzZweCkgcHJpbnRzIGFzIHVuZXZlbiBsZWFkaW5nLCAxNy8xNy8xOCBweC4KKi8KCjpyb290IHsKICAtLWluazogIzFiMWYyNDsKICAtLWJvZHk6ICMyNjJjMzM7CiAgLS1tdXRlZDogIzVhNjQ3MDsKICAtLXJ1bGU6ICNjOWQxZGE7CiAgLS1uYXZ5OiAjMTYzYTVmOwogIC0tbmF2eS1pbms6ICMxZDQxNjY7CiAgLS1uYXZ5LXNvZnQ6ICNlOGVlZjU7CiAgLS1waWxsOiAjZWVmMmY3OwogIC0tYnJhc3M6ICNhODc2MWY7CiAgLS1icmFzcy1zb2Z0OiAjZjdlZmRmOwogIC0tZ3JlZW46ICMyZjZiM2E7CiAgLS1ncmVlbi1zb2Z0OiAjZTlmM2ViOwogIC0tcmVkOiAjOWIyYzJjOwogIC0tcmVkLXNvZnQ6ICNmOGU5ZTk7CiAgLS1zaG9wOiAjNDQ1MDVjOwogIC0taGVhZDogIkJhaG5zY2hyaWZ0IiwgIlNlZ29lIFVJIiwgc2Fucy1zZXJpZjsKICAtLXRleHQ6ICJTZWdvZSBVSSIsICJTZWdvZSBVSSBTeW1ib2wiLCBzYW5zLXNlcmlmOwp9CgoqLCAqOjpiZWZvcmUsICo6OmFmdGVyIHsgYm94LXNpemluZzogYm9yZGVyLWJveDsgfQoKQHBhZ2UgewogIHNpemU6IExldHRlcjsKICBtYXJnaW46IDAuOGluIDAuOGluIDAuODVpbiAwLjhpbjsKICBAYm90dG9tLWxlZnQgewogICAgY29udGVudDogIlNoYWZ0U2NoZW1hdGljIFVzZXIgTWFudWFsIjsKICAgIGZvbnQ6IDcuNXB0ICJTZWdvZSBVSSIsIHNhbnMtc2VyaWY7CiAgICBsZXR0ZXItc3BhY2luZzogMC4wMmVtOwogICAgY29sb3I6ICM3YTg1OTA7CiAgICB2ZXJ0aWNhbC1hbGlnbjogbWlkZGxlOwogIH0KICBAYm90dG9tLXJpZ2h0IHsKICAgIGNvbnRlbnQ6IGNvdW50ZXIocGFnZSk7CiAgICBmb250OiA2MDAgOXB0ICJCYWhuc2NocmlmdCIsICJTZWdvZSBVSSIsIHNhbnMtc2VyaWY7CiAgICBjb2xvcjogIzE2M2E1ZjsKICAgIHZlcnRpY2FsLWFsaWduOiBtaWRkbGU7CiAgfQp9CkBwYWdlIDpmaXJzdCB7CiAgbWFyZ2luOiAwOwogIEBib3R0b20tbGVmdCB7IGNvbnRlbnQ6IG5vbmU7IH0KICBAYm90dG9tLXJpZ2h0IHsgY29udGVudDogbm9uZTsgfQp9CkBwYWdlIGZyb250IHsKICBAYm90dG9tLWxlZnQgeyBjb250ZW50OiAiU2hhZnRTY2hlbWF0aWMgVXNlciBNYW51YWwgIFwwMEI3ICBDb250ZW50cyI7IH0KfQoKaHRtbCB7IGJhY2tncm91bmQ6ICNmZmY7IH0KaW1nLCB0YWJsZSwgcHJlIHsgbWF4LXdpZHRoOiAxMDAlOyB9CmJvZHkgewogIG1hcmdpbjogMDsKICBjb2xvcjogdmFyKC0tYm9keSk7CiAgZm9udDogMTAuNXB0LzEuNSB2YXIoLS10ZXh0KTsKICAtd2Via2l0LXByaW50LWNvbG9yLWFkanVzdDogZXhhY3Q7CiAgcHJpbnQtY29sb3ItYWRqdXN0OiBleGFjdDsKICBoeXBoZW5zOiBhdXRvOwogIGh5cGhlbmF0ZS1saW1pdC1jaGFyczogOCA0IDM7CiAgdGV4dC1yZW5kZXJpbmc6IG9wdGltaXplTGVnaWJpbGl0eTsKICBmb250LWtlcm5pbmc6IG5vcm1hbDsKfQoKLyog4pSA4pSAIENvdmVyIOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgCAqLwouY292ZXIgewogIHBvc2l0aW9uOiByZWxhdGl2ZTsKICBoZWlnaHQ6IDExaW47CiAgd2lkdGg6IDguNWluOwogIG92ZXJmbG93OiBoaWRkZW47CiAgYnJlYWstYWZ0ZXI6IHBhZ2U7CiAgYmFja2dyb3VuZDogdmFyKC0tbmF2eSk7CiAgY29sb3I6ICNmZmY7Cn0KLmNvdmVyIC50aXRsZXMgeyBwb3NpdGlvbjogYWJzb2x1dGU7IGxlZnQ6IDAuOWluOyByaWdodDogMC45aW47IHRvcDogMS40NWluOyB9Ci5jb3ZlciAua2lja2VyIHsKICBmb250OiA2MDAgMTBwdCB2YXIoLS1oZWFkKTsKICBsZXR0ZXItc3BhY2luZzogMC4yNGVtOwogIHRleHQtdHJhbnNmb3JtOiB1cHBlcmNhc2U7CiAgY29sb3I6ICNkOWI1NmE7Cn0KLmNvdmVyIGgxIHsKICBmb250OiA2MDAgNTBwdC8xLjAyIHZhcigtLWhlYWQpOwogIG1hcmdpbjogMC4xNmluIDAgMC4xNmluOwogIGxldHRlci1zcGFjaW5nOiAtMC4wMWVtOwp9Ci5jb3ZlciAuc3VidGl0bGUgeyBmb250OiAzMDAgMTZwdC8xLjQgIlNlZ29lIFVJIiwgc2Fucy1zZXJpZjsgY29sb3I6ICNkYmU1ZWY7IG1hcmdpbjogMDsgfQouY292ZXIgLnJ1bGUgeyBwb3NpdGlvbjogYWJzb2x1dGU7IGxlZnQ6IDAuOWluOyB3aWR0aDogMS4xaW47IHRvcDogMy45aW47IGhlaWdodDogNHB4OyBiYWNrZ3JvdW5kOiB2YXIoLS1icmFzcyk7IH0KLmNvdmVyIC5iYW5kIHsKICBwb3NpdGlvbjogYWJzb2x1dGU7CiAgbGVmdDogMDsgcmlnaHQ6IDA7IHRvcDogNC42aW47CiAgaGVpZ2h0OiAzLjNpbjsKICBiYWNrZ3JvdW5kOiAjZmZmOwogIGJvcmRlci10b3A6IDVweCBzb2xpZCB2YXIoLS1icmFzcyk7CiAgZGlzcGxheTogZmxleDsKICBhbGlnbi1pdGVtczogY2VudGVyOwogIGp1c3RpZnktY29udGVudDogY2VudGVyOwp9Ci5jb3ZlciAuYmFuZCBpbWcgeyB3aWR0aDogNy4zaW47IH0KLmNvdmVyIC5mb290IHsKICBwb3NpdGlvbjogYWJzb2x1dGU7IGxlZnQ6IDAuOWluOyByaWdodDogMC45aW47IGJvdHRvbTogMC44NWluOwogIGRpc3BsYXk6IGZsZXg7IGp1c3RpZnktY29udGVudDogc3BhY2UtYmV0d2VlbjsgYWxpZ24taXRlbXM6IGZsZXgtZW5kOwogIHBhZGRpbmctdG9wOiAwLjE0aW47IGJvcmRlci10b3A6IDFweCBzb2xpZCByZ2JhKDI1NSwgMjU1LCAyNTUsIDAuMjIpOwogIGZvbnQ6IDkuNXB0LzEuNTUgIlNlZ29lIFVJIiwgc2Fucy1zZXJpZjsgY29sb3I6ICNjNGQyZTA7Cn0KLmNvdmVyIC5mb290IHN0cm9uZyB7IGNvbG9yOiAjZmZmOyBmb250LXdlaWdodDogNjAwOyB9CgovKiDilIDilIAgRnJvbnQgbWF0dGVyIChjb250ZW50cykg4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSAICovCi5mcm9udCB7IHBhZ2U6IGZyb250OyBicmVhay1hZnRlcjogcGFnZTsgfQouZnJvbnQgaDEgewogIGZvbnQ6IDYwMCAyNHB0IHZhcigtLWhlYWQpOyBjb2xvcjogdmFyKC0tbmF2eSk7CiAgbWFyZ2luOiAwIDAgMC4yMmluOyBwYWRkaW5nLWJvdHRvbTogMC4wOGluOyBib3JkZXItYm90dG9tOiAzcHggc29saWQgdmFyKC0tYnJhc3MpOwp9Ci50b2MgeyBsaXN0LXN0eWxlOiBub25lOyBtYXJnaW46IDA7IHBhZGRpbmc6IDA7IGRpc3BsYXk6IGJsb2NrOyB9Ci50b2MgPiBsaSB7IG1hcmdpbjogMCAwIDAuMWluOyBicmVhay1pbnNpZGU6IGF2b2lkOyB9Ci50b2MgYSB7IGNvbG9yOiBpbmhlcml0OyB0ZXh0LWRlY29yYXRpb246IG5vbmU7IH0KLnRvYyAucm93IHsgZGlzcGxheTogZmxleDsgYWxpZ24taXRlbXM6IGJhc2VsaW5lOyBnYXA6IDAuMDhpbjsgfQoudG9jIC5yb3cgLnQgeyBmbGV4OiAwIDEgYXV0bzsgfQoudG9jIC5yb3cgLmRvdHMgewogIGZsZXg6IDEgMSBhdXRvOyBtaW4td2lkdGg6IDAuM2luOyBhbGlnbi1zZWxmOiBiYXNlbGluZTsgaGVpZ2h0OiAwOwogIGJvcmRlci1ib3R0b206IDEuMnB4IGRvdHRlZCAjYTNhZGI4OyB0cmFuc2Zvcm06IHRyYW5zbGF0ZVkoLTAuMDRpbik7Cn0KLnRvYyAucm93IC5wIHsgZmxleDogMCAwIGF1dG87IG1pbi13aWR0aDogMC4zaW47IHRleHQtYWxpZ246IHJpZ2h0OyBmb250LXZhcmlhbnQtbnVtZXJpYzogdGFidWxhci1udW1zOyB9Ci50b2MgPiBsaSA+IGEgPiAucm93IHsgZm9udDogNjAwIDEycHQgdmFyKC0taGVhZCk7IGNvbG9yOiB2YXIoLS1uYXZ5KTsgfQoudG9jID4gbGkgPiBhID4gLnJvdyAubnVtIHsgY29sb3I6IHZhcigtLWJyYXNzKTsgZGlzcGxheTogaW5saW5lLWJsb2NrOyB3aWR0aDogMC4zaW47IH0KLnRvYyAuYXVkIHsKICBkaXNwbGF5OiBpbmxpbmUtYmxvY2s7IHZlcnRpY2FsLWFsaWduOiAwLjE1ZW07CiAgZm9udDogNjAwIDYuNXB0ICJTZWdvZSBVSSIsIHNhbnMtc2VyaWY7IGxldHRlci1zcGFjaW5nOiAwLjA4ZW07IHRleHQtdHJhbnNmb3JtOiB1cHBlcmNhc2U7CiAgY29sb3I6IHZhcigtLW11dGVkKTsgYm9yZGVyOiAxcHggc29saWQgdmFyKC0tcnVsZSk7IGJvcmRlci1yYWRpdXM6IDNweDsgcGFkZGluZzogMCA0cHggMC41cHg7IG1hcmdpbi1sZWZ0OiAwLjA4aW47Cn0KLnRvYyB1bCB7IGxpc3Qtc3R5bGU6IG5vbmU7IG1hcmdpbjogMC4wMmluIDAgMCAwLjNpbjsgcGFkZGluZzogMDsgZGlzcGxheTogYmxvY2s7IH0KLnRvYyB1bCBsaSB7IGZvbnQtc2l6ZTogOS4zcHQ7IGxpbmUtaGVpZ2h0OiAxN3B4OyBjb2xvcjogIzM5NDI0YzsgbWFyZ2luOiAwOyB9Ci50b2MgdWwgbGkgLnAgeyBjb2xvcjogIzM5NDI0YzsgfQoKLmhvd3RvIHsKICBtYXJnaW4tdG9wOiAwLjI4aW47IHBhZGRpbmc6IDAuMTRpbiAwLjJpbiAwLjEyaW47IGJhY2tncm91bmQ6IHZhcigtLW5hdnktc29mdCk7CiAgYm9yZGVyLWxlZnQ6IDRweCBzb2xpZCB2YXIoLS1uYXZ5KTsgYm9yZGVyLXJhZGl1czogMCA0cHggNHB4IDA7CiAgZm9udC1zaXplOiA5LjVwdDsgYnJlYWstaW5zaWRlOiBhdm9pZDsKfQouaG93dG8gaDIgewogIGZvbnQ6IDYwMCAxMXB0IHZhcigtLWhlYWQpOyBjb2xvcjogdmFyKC0tbmF2eSk7IG1hcmdpbjogMCAwIDAuMDZpbjsgcGFkZGluZzogMDsgYm9yZGVyOiBub25lOwp9Ci5ob3d0byBwIHsgbWFyZ2luOiAwLjA1aW4gMDsgfQoKLyog4pSA4pSAIENoYXB0ZXJzIOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgCAqLwouY2hhcHRlciB7IGJyZWFrLWJlZm9yZTogcGFnZTsgZGlzcGxheTogZmxvdy1yb290OyB9Ci8qIEJlbHQgYW5kIGJyYWNlcyBmb3IgdGhlIHNocmluay10by1maXQgdHJhcDogbm90aGluZyBpbnNpZGUgdGhlIHBhZ2UgYm94IG1heSB3aWRlbiB0aGUgZG9jdW1lbnQuICovCi5jaGFwdGVyLCAuZnJvbnQgeyBvdmVyZmxvdy14OiBjbGlwOyB9Ci5jaGFwdGVyID4gLmNoYXB0ZXItbnVtIHsKICBkaXNwbGF5OiBibG9jazsKICBmb250OiA2MDAgMTBwdCB2YXIoLS1oZWFkKTsgbGV0dGVyLXNwYWNpbmc6IDAuMjJlbTsgdGV4dC10cmFuc2Zvcm06IHVwcGVyY2FzZTsKICBjb2xvcjogdmFyKC0tYnJhc3MpOyBtYXJnaW46IDAuM2luIDAgMC4wNmluOwp9Ci5jaGFwdGVyID4gaDEgewogIGZvbnQ6IDYwMCAyOHB0LzEuMSB2YXIoLS1oZWFkKTsKICBjb2xvcjogdmFyKC0tbmF2eSk7CiAgbWFyZ2luOiAwIDAgMC4xMmluOwp9Ci5jaGFwdGVyID4gaDE6OmFmdGVyIHsKICBjb250ZW50OiAiIjsgZGlzcGxheTogYmxvY2s7IHdpZHRoOiAwLjlpbjsgaGVpZ2h0OiAzcHg7IGJhY2tncm91bmQ6IHZhcigtLWJyYXNzKTsgbWFyZ2luLXRvcDogMC4xNGluOwp9Ci5jaGFwdGVyIC5hdWRpZW5jZS10YWcgewogIGRpc3BsYXk6IGlubGluZS1ibG9jazsgZm9udDogNjAwIDcuNXB0ICJTZWdvZSBVSSIsIHNhbnMtc2VyaWY7IGxldHRlci1zcGFjaW5nOiAwLjFlbTsKICB0ZXh0LXRyYW5zZm9ybTogdXBwZXJjYXNlOyBjb2xvcjogI2ZmZjsgYmFja2dyb3VuZDogdmFyKC0tbmF2eSk7IGJvcmRlci1yYWRpdXM6IDNweDsKICBwYWRkaW5nOiAxcHggN3B4OyBtYXJnaW4tYm90dG9tOiAwLjA2aW47Cn0KLmNoYXB0ZXJbZGF0YS1hdWRpZW5jZT0ic2hvcCJdIC5hdWRpZW5jZS10YWcgeyBiYWNrZ3JvdW5kOiB2YXIoLS1zaG9wKTsgfQouY2hhcHRlcltkYXRhLWF1ZGllbmNlPSJib3RoIl0gLmF1ZGllbmNlLXRhZyB7IGJhY2tncm91bmQ6IHZhcigtLWJyYXNzKTsgfQoubGVkZSB7CiAgZm9udC1zaXplOiAxMnB0OyBsaW5lLWhlaWdodDogMS41OyBjb2xvcjogIzM5NDI0YzsgbWFyZ2luOiAwLjA4aW4gMCAwLjNpbjsKICBtYXgtd2lkdGg6IDYuMmluOyBoeXBoZW5zOiBtYW51YWw7Cn0KCmgxLCBoMiwgaDMsIGg0IHsgaHlwaGVuczogbWFudWFsOyB9CmgyLm5ld3BhZ2UgeyBicmVhay1iZWZvcmU6IHBhZ2U7IH0KaDIgewogIGZvbnQ6IDYwMCAxNXB0LzI0cHggdmFyKC0taGVhZCk7IGNvbG9yOiB2YXIoLS1uYXZ5KTsKICBtYXJnaW46IDAuM2luIDAgMC4wOWluOyBwYWRkaW5nLWJvdHRvbTogMC4wNDVpbjsgYm9yZGVyLWJvdHRvbTogMXB4IHNvbGlkIHZhcigtLXJ1bGUpOwogIGJyZWFrLWFmdGVyOiBhdm9pZDsKfQpoMyB7CiAgZm9udDogNjAwIDExLjVwdC8xOXB4IHZhcigtLXRleHQpOyBjb2xvcjogIzFmMmQzYjsgbWFyZ2luOiAwLjJpbiAwIDAuMDVpbjsgYnJlYWstYWZ0ZXI6IGF2b2lkOwp9CmgyICsgaDMgeyBtYXJnaW4tdG9wOiAwLjEyaW47IH0KaDQgeyBmb250OiA2MDAgMTAuNXB0IHZhcigtLXRleHQpOyBtYXJnaW46IDAuMTRpbiAwIDAuMDNpbjsgYnJlYWstYWZ0ZXI6IGF2b2lkOyB9CnAgeyBtYXJnaW46IDAuMDY1aW4gMDsgb3JwaGFuczogMzsgd2lkb3dzOiAzOyB9Ci5rZWVwIHsgYnJlYWstaW5zaWRlOiBhdm9pZDsgfQovKiBBIGhlYWRpbmcgbmV2ZXIgbGVhdmVzIHdpdGggb25seSB0aGUgZmlyc3QgaXRlbSBvZiBpdHMgbGlzdCB1bmRlciBpdC4gKi8KOmlzKGgzLCBoNCkgKyA6aXModWwsIG9sKSA+IGxpOmZpcnN0LWNoaWxkOm5vdCg6bGFzdC1jaGlsZCkgeyBicmVhay1hZnRlcjogYXZvaWQ7IH0KdWwsIG9sIHsgbWFyZ2luOiAwLjA2aW4gMCAwLjA5aW47IHBhZGRpbmctbGVmdDogMC4yNmluOyB9CmxpIHsgbWFyZ2luOiAwLjAzaW4gMDsgb3JwaGFuczogMzsgd2lkb3dzOiAzOyB9CnVsID4gbGk6Om1hcmtlciB7IGNvbG9yOiB2YXIoLS1uYXZ5KTsgfQpzdHJvbmcgeyBmb250LXdlaWdodDogNjAwOyBjb2xvcjogdmFyKC0taW5rKTsgfQoKLyogQW4gaW50cm9kdWNpbmcgc2VudGVuY2Ugc3RheXMgd2l0aCB0aGUgbGlzdCwgdGFibGUgb3Igc3RlcHMgaXQgaW50cm9kdWNlcy4gKi8KcDpoYXMoKyB1bCksIHA6aGFzKCsgb2wpLCBwOmhhcygrIHRhYmxlKSwgcDpoYXMoKyBkbCkgeyBicmVhay1hZnRlcjogYXZvaWQ7IH0KCi8qIEludGVybmFsIGNyb3NzLXJlZmVyZW5jZXM6IGluay1jb2xvcmVkLCBubyB1bmRlcmxpbmUgaW4gcHJpbnQ7IGJ1aWxkLnB5IGFkZHMgdGhlIHBhZ2UuICovCmEgeyBjb2xvcjogdmFyKC0tbmF2eS1pbmspOyB0ZXh0LWRlY29yYXRpb246IG5vbmU7IH0KLnByZWYgewogIGNvbG9yOiB2YXIoLS1tdXRlZCk7IGZvbnQtc2l6ZTogMC44NmVtOyBmb250LXdlaWdodDogNDAwOyB3aGl0ZS1zcGFjZTogbm93cmFwOwogIGZvbnQtdmFyaWFudC1udW1lcmljOiB0YWJ1bGFyLW51bXM7Cn0KCi8qIE9uLXNjcmVlbiBsYWJlbHMuIEZhaW50IHRpbnQgc28gYSBkZW5zZSBwYXJhZ3JhcGggb2YgdGhlbSBzdGlsbCByZWFkcyBhcyB0ZXh0LiAqLwoudWkgewogIGZvbnQtd2VpZ2h0OiA2MDA7IGNvbG9yOiB2YXIoLS1uYXZ5LWluayk7IGJhY2tncm91bmQ6IHZhcigtLXBpbGwpOwogIGJvcmRlci1yYWRpdXM6IDJweDsgcGFkZGluZzogMCAycHg7Cn0KLnBhdGggeyBmb250LXdlaWdodDogNjAwOyBjb2xvcjogdmFyKC0tbmF2eS1pbmspOyB9CgovKiBOdW1iZXJlZCBwcm9jZWR1cmVzICovCm9sLnN0ZXBzIHsgbGlzdC1zdHlsZTogbm9uZTsgY291bnRlci1yZXNldDogc3RlcDsgcGFkZGluZy1sZWZ0OiAwOyBtYXJnaW46IDAuMDlpbiAwIDAuMTJpbjsgfQpvbC5zdGVwcyA+IGxpIHsKICBjb3VudGVyLWluY3JlbWVudDogc3RlcDsgcGFkZGluZy1sZWZ0OiAwLjM0aW47IG1hcmdpbjogMC4wNjVpbiAwOyBicmVhay1pbnNpZGU6IGF2b2lkOwp9Cm9sLnN0ZXBzID4gbGk6OmJlZm9yZSB7CiAgY29udGVudDogY291bnRlcihzdGVwKTsgZmxvYXQ6IGxlZnQ7IG1hcmdpbjogMC4wMTVpbiAwIDAgLTAuMzRpbjsgLyogaGFuZ3MgaW4gdGhlIGluZGVudCAqLwogIHdpZHRoOiAwLjIxaW47IGhlaWdodDogMC4yMWluOyBib3JkZXItcmFkaXVzOiA1MCU7IGJhY2tncm91bmQ6IHZhcigtLW5hdnkpOyBjb2xvcjogI2ZmZjsKICBmb250OiA2MDAgOHB0LzAuMjFpbiB2YXIoLS1oZWFkKTsgdGV4dC1hbGlnbjogY2VudGVyOwp9Ci8qIEEgc2hvcnQgcHJvY2VkdXJlIGlzIHJlYWQgaW4gb25lIGdsYW5jZTogbmV2ZXIgc3BsaXQgaXQuICovCm9sLnN0ZXBzOm5vdCg6aGFzKD4gbGk6bnRoLWNoaWxkKDQpKSkgeyBicmVhay1pbnNpZGU6IGF2b2lkOyB9CgovKiBDYWxsb3V0cyAqLwphc2lkZSB7CiAgbWFyZ2luOiAwLjEzaW4gMDsgcGFkZGluZzogMC4wNzVpbiAwLjE1aW4gMC4wODVpbiAwLjE2aW47IGJvcmRlci1yYWRpdXM6IDAgNHB4IDRweCAwOwogIGJyZWFrLWluc2lkZTogYXZvaWQ7IGZvbnQtc2l6ZTogOS44cHQ7IGxpbmUtaGVpZ2h0OiAxOXB4Owp9CmFzaWRlIHAgeyBtYXJnaW46IDAuMDNpbiAwOyB9CmFzaWRlOjpiZWZvcmUgewogIGRpc3BsYXk6IGJsb2NrOyBtYXJnaW4tYm90dG9tOiAwLjAxNWluOwogIGZvbnQ6IDYwMCA3cHQgIlNlZ29lIFVJIiwgc2Fucy1zZXJpZjsgbGV0dGVyLXNwYWNpbmc6IDAuMTJlbTsgdGV4dC10cmFuc2Zvcm06IHVwcGVyY2FzZTsKfQphc2lkZS50aXAgIHsgYmFja2dyb3VuZDogdmFyKC0tZ3JlZW4tc29mdCk7IGJvcmRlci1sZWZ0OiA0cHggc29saWQgdmFyKC0tZ3JlZW4pOyB9CmFzaWRlLnRpcDo6YmVmb3JlICB7IGNvbnRlbnQ6ICJUaXAiOyBjb2xvcjogdmFyKC0tZ3JlZW4pOyB9CmFzaWRlLm5vdGUgeyBiYWNrZ3JvdW5kOiB2YXIoLS1uYXZ5LXNvZnQpOyBib3JkZXItbGVmdDogNHB4IHNvbGlkIHZhcigtLW5hdnkpOyB9CmFzaWRlLm5vdGU6OmJlZm9yZSB7IGNvbnRlbnQ6ICJOb3RlIjsgY29sb3I6IHZhcigtLW5hdnkpOyB9CmFzaWRlLndhcm4geyBiYWNrZ3JvdW5kOiB2YXIoLS1yZWQtc29mdCk7IGJvcmRlci1sZWZ0OiA0cHggc29saWQgdmFyKC0tcmVkKTsgfQphc2lkZS53YXJuOjpiZWZvcmUgeyBjb250ZW50OiAiQ2F1dGlvbiI7IGNvbG9yOiB2YXIoLS1yZWQpOyB9CmFzaWRlLnNob3AgeyBiYWNrZ3JvdW5kOiB2YXIoLS1icmFzcy1zb2Z0KTsgYm9yZGVyLWxlZnQ6IDRweCBzb2xpZCB2YXIoLS1icmFzcyk7IH0KYXNpZGUuc2hvcDo6YmVmb3JlIHsgY29udGVudDogIlNob3AiOyBjb2xvcjogdmFyKC0tYnJhc3MpOyB9CgovKiBSZWZlcmVuY2UgdGFibGVzICovCnRhYmxlLnJlZiB7CiAgd2lkdGg6IDEwMCU7IGJvcmRlci1jb2xsYXBzZTogY29sbGFwc2U7IG1hcmdpbjogMC4xaW4gMCAwLjE2aW47IGZvbnQtc2l6ZTogOS4zcHQ7IGxpbmUtaGVpZ2h0OiAxN3B4OwogIGJvcmRlci1ib3R0b206IDEuNXB4IHNvbGlkIHZhcigtLW5hdnkpOwp9CnRhYmxlLnJlZiB0aGVhZCB0aCB7CiAgdGV4dC1hbGlnbjogbGVmdDsgdmVydGljYWwtYWxpZ246IGJvdHRvbTsgZm9udDogNjAwIDguNXB0IHZhcigtLXRleHQpOyBsZXR0ZXItc3BhY2luZzogMC4wMmVtOwogIGNvbG9yOiAjZmZmOyBiYWNrZ3JvdW5kOiB2YXIoLS1uYXZ5KTsgcGFkZGluZzogMC4wNWluIDAuMDhpbjsKICBoeXBoZW5zOiBtYW51YWw7Cn0KdGFibGUucmVmIHRoZWFkIHsgZGlzcGxheTogdGFibGUtaGVhZGVyLWdyb3VwOyB9CnRhYmxlLnJlZiB0ZCB7CiAgb3ZlcmZsb3ctd3JhcDogYnJlYWstd29yZDsgcGFkZGluZzogMC4wNTVpbiAwLjA4aW47IGJvcmRlci1ib3R0b206IDFweCBzb2xpZCB2YXIoLS1ydWxlKTsKICB2ZXJ0aWNhbC1hbGlnbjogdG9wOwp9CnRhYmxlLnJlZiB0Ym9keSB0cjpsYXN0LWNoaWxkIHRkIHsgYm9yZGVyLWJvdHRvbTogbm9uZTsgfQp0YWJsZS5yZWYgdGJvZHkgdHI6bnRoLWNoaWxkKGV2ZW4pIHRkIHsgYmFja2dyb3VuZDogI2Y2ZjhmYTsgfQp0YWJsZS5yZWYgdHIgeyBicmVhay1pbnNpZGU6IGF2b2lkOyB9CnRhYmxlLnJlZiB0ZDpmaXJzdC1jaGlsZCB7IGZvbnQtd2VpZ2h0OiA2MDA7IGNvbG9yOiAjMWYyZDNiOyBoeXBoZW5zOiBtYW51YWw7IH0KdGFibGUucmVmIHRkOmZpcnN0LWNoaWxkIC51aSB7IGJhY2tncm91bmQ6IG5vbmU7IHBhZGRpbmc6IDA7IH0KdGFibGUucmVmIHRkIC51aSB7IHdoaXRlLXNwYWNlOiBub3JtYWw7IH0KLyogTmV2ZXIgbGVhdmUgYSBoZWFkZXIgYW5kIG9uZSByb3cgYXQgYSBwYWdlIGZvb3QsIG9yIG9uZSByb3cgYWxvbmUgb3ZlciBhIHJlcGVhdGVkIGhlYWRlci4gKi8KdGFibGUucmVmIHRib2R5IHRyOmZpcnN0LWNoaWxkIHsgYnJlYWstYmVmb3JlOiBhdm9pZDsgfQp0YWJsZS5yZWYgdGJvZHkgdHIuc2hvcnQ6Zmlyc3QtY2hpbGQ6bm90KDpsYXN0LWNoaWxkKSB7IGJyZWFrLWFmdGVyOiBhdm9pZDsgfQp0YWJsZS5yZWYgdGJvZHkgdHI6bGFzdC1jaGlsZCB7IGJyZWFrLWJlZm9yZTogYXZvaWQ7IH0KdGFibGUucmVmIHRkOmZpcnN0LWNoaWxkIHsgbWluLXdpZHRoOiAxLjA1aW47IH0KLyogU2hvcnQgdGFibGVzIG1vdmUgd2hvbGUgKGJ1aWxkLnB5IG1hcmtzIHRoZW0pLiAqLwp0YWJsZS5yZWYud2hvbGUgeyBicmVhay1pbnNpZGU6IGF2b2lkOyB9CgovKiBHbG9zc2FyeSBhbmQgZGVmaW5pdGlvbiBsaXN0cyAqLwpkbC50ZXJtcyB7IG1hcmdpbjogMC4xaW4gMDsgfQpkbC50ZXJtcyBkdCB7IGZvbnQtd2VpZ2h0OiA2MDA7IGNvbG9yOiB2YXIoLS1uYXZ5KTsgbWFyZ2luLXRvcDogMC4xaW47IGJyZWFrLWFmdGVyOiBhdm9pZDsgaHlwaGVuczogbWFudWFsOyB9CmRsLnRlcm1zIGRkIHsgbWFyZ2luOiAwLjAyaW4gMCAwIDAuMjJpbjsgb3JwaGFuczogMzsgd2lkb3dzOiAzOyB9CgpkbC50ZXJtcyBkdCArIGRkIHsgYnJlYWstYmVmb3JlOiBhdm9pZDsgfQovKiBUaGUgZ2xvc3NhcnkgaXMgc2V0IGluIHR3byBjb2x1bW5zOiBzaG9ydCBlbnRyaWVzLCBzY2FubmVkIHJhdGhlciB0aGFuIHJlYWQuICovCmRsLmdsb3NzYXJ5IHsgY29sdW1uczogMjsgY29sdW1uLWdhcDogMC4zMmluOyBjb2x1bW4tZmlsbDogYmFsYW5jZTsgZm9udC1zaXplOiA5LjZwdDsgbGluZS1oZWlnaHQ6IDE4cHg7IG1hcmdpbi10b3A6IDAuMDZpbjsgfQpkbC5nbG9zc2FyeSBkdCB7IG1hcmdpbi10b3A6IDAuMDlpbjsgYnJlYWstaW5zaWRlOiBhdm9pZDsgfQpkbC5nbG9zc2FyeSBkdDpmaXJzdC1jaGlsZCB7IG1hcmdpbi10b3A6IDA7IH0KZGwuZ2xvc3NhcnkgZGQgeyBtYXJnaW4tbGVmdDogMC4xNGluOyB9CgovKiBGaWd1cmVzICovCmJvZHkgeyBjb3VudGVyLXJlc2V0OiBmaWc7IH0KZmlndXJlIHsgbWFyZ2luOiAwLjE0aW4gMCAwLjE2aW47IGJyZWFrLWluc2lkZTogYXZvaWQ7IHRleHQtYWxpZ246IGNlbnRlcjsgY291bnRlci1pbmNyZW1lbnQ6IGZpZzsgfQpmaWd1cmUgaW1nIHsKICBkaXNwbGF5OiBibG9jazsgbWFyZ2luOiAwIGF1dG87CiAgbWF4LXdpZHRoOiAxMDAlOyBib3JkZXI6IDFweCBzb2xpZCB2YXIoLS1ydWxlKTsgYm9yZGVyLXJhZGl1czogMnB4OyBiYWNrZ3JvdW5kOiAjZmZmOwp9CmZpZ2NhcHRpb24gewogIGZvbnQtc2l6ZTogOC44cHQ7IGxpbmUtaGVpZ2h0OiAxNnB4OyBjb2xvcjogdmFyKC0tbXV0ZWQpOyBtYXJnaW4tdG9wOiAwLjA2aW47IHRleHQtYWxpZ246IGxlZnQ7CiAgaHlwaGVuczogbWFudWFsOwp9CmZpZ2NhcHRpb246OmJlZm9yZSB7IGNvbnRlbnQ6ICJGaWd1cmUgIiBjb3VudGVyKGZpZykgIi5cMjAwMiI7IGZvbnQtd2VpZ2h0OiA2MDA7IGNvbG9yOiAjMzk0MjRjOyB9CgovKiBGdWxsIHNoZWV0cywgc3RyaXBzIGFuZCBjbG9zZS11cHMuIGJ1aWxkLnB5IG1vdmVzIGEgZmlndXJlIHdpdGhpbiBpdHMgc2VjdGlvbiB3aGVuIGl0cwogICB3cml0dGVuIHBsYWNlIHdvdWxkIGxlYXZlIGEgaG9sZSBhdCBhIHBhZ2UgZm9vdCAoc2VlIHBsYWNlX2ZpZ3VyZXMpLiAqLwpmaWd1cmUud2lkZSBpbWcsIGZpZ3VyZS5zdHJpcCBpbWcgeyB3aWR0aDogMTAwJTsgfQovKiBBIGZ1bGwgc2hlZXQgZHJhd24gb24gYSBwb3J0cmFpdCBwYWdlICh0aGUgdW5kZXJjdXQgZHJhd2luZyk6ICJ3aWRlIiBzbyBidWlsZC5weSBwbGFjZXMgaXQgYXMgYQogICBmdWxsIHNoZWV0LCAicG9ydHJhaXQiIHNvIGl0IGlzIGhlaWdodC1jYXBwZWQgaW5zdGVhZCBvZiBzdHJldGNoZWQgdG8gdGhlIGZ1bGwgdGV4dCB3aWR0aC4gKi8KZmlndXJlLndpZGUucG9ydHJhaXQgaW1nIHsgd2lkdGg6IGF1dG87IG1heC1oZWlnaHQ6IDUuOGluOyB9CmZpZ3VyZS5kZXRhaWwgaW1nIHsgbWF4LWhlaWdodDogMS45NWluOyB9CmZpZ3VyZS5kZXRhaWwgZmlnY2FwdGlvbiB7IHRleHQtYWxpZ246IGNlbnRlcjsgbWF4LXdpZHRoOiA1LjJpbjsgbWFyZ2luLWxlZnQ6IGF1dG87IG1hcmdpbi1yaWdodDogYXV0bzsgfQovKiBBIHBhaXIgb2YgY2xvc2UtdXBzIHNpZGUgYnkgc2lkZTogYnVpbGQucHkgd3JhcHMgdGhlIHBhaXIgaW4gb25lIC5maWdyb3csIHBsYWNlZCBhcyBvbmUgdW5pdC4gKi8KLmZpZ3JvdyB7CiAgZGlzcGxheTogZmxleDsganVzdGlmeS1jb250ZW50OiBjZW50ZXI7IGFsaWduLWl0ZW1zOiBmbGV4LXN0YXJ0OwogIGdhcDogMC4zNWluOyBtYXJnaW46IDAuMTRpbiAwIDAuMTZpbjsgYnJlYWstaW5zaWRlOiBhdm9pZDsKfQouZmlncm93IGZpZ3VyZS5oYWxmIHsgZmxleDogMCAxIDQ4JTsgbWFyZ2luOiAwOyB9CmZpZ3VyZS5oYWxmIGltZyB7IG1heC1oZWlnaHQ6IDEuOTVpbjsgfQoKLyogQW5ub3RhdGVkIGZpZ3VyZXM6IG51bWJlcmVkIG1hcmtlcnMgb3ZlciBhbiBpbWFnZSAocG9zaXRpb25zIGluICUgb2YgdGhlIGltYWdlIGJveCkuIGJ1aWxkLnB5CiAgIG1vdmVzIHRoZSBsZWdlbmQgdGhhdCBmb2xsb3dzIHRoZSBmaWd1cmUgaW5zaWRlIGl0LCBzbyBmaWd1cmUsIGNhcHRpb24gYW5kIGxlZ2VuZCBtb3ZlIGFuZAogICBicmVhayBhcyBvbmUgdW5pdC4gKi8KZmlndXJlIG9sLmxlZ2VuZCB7IHRleHQtYWxpZ246IGxlZnQ7IG1hcmdpbi10b3A6IDAuMWluOyBtYXJnaW4tYm90dG9tOiAwOyB9Ci5hbm5vdGF0ZWQgeyBwb3NpdGlvbjogcmVsYXRpdmU7IGRpc3BsYXk6IGJsb2NrOyB9Ci5hbm5vdGF0ZWQgaW1nIHsgZGlzcGxheTogYmxvY2s7IHdpZHRoOiAxMDAlOyB9Ci5hbm5vdGF0ZWQgLm1hcmsgewogIHBvc2l0aW9uOiBhYnNvbHV0ZTsgdHJhbnNmb3JtOiB0cmFuc2xhdGUoLTUwJSwgLTUwJSk7CiAgYm94LXNpemluZzogY29udGVudC1ib3g7IHdpZHRoOiAwLjE5aW47IGhlaWdodDogMC4xOWluOyBib3JkZXItcmFkaXVzOiA1MCU7CiAgYmFja2dyb3VuZDogdmFyKC0tYnJhc3MpOyBjb2xvcjogI2ZmZjsgYm9yZGVyOiAxLjVweCBzb2xpZCAjZmZmOyBib3gtc2hhZG93OiAwIDAgMCAwLjc1cHggdmFyKC0tYnJhc3MpOwogIGZvbnQ6IDYwMCA3LjVwdC8wLjE5aW4gdmFyKC0taGVhZCk7IHRleHQtYWxpZ246IGNlbnRlcjsKfQpvbC5sZWdlbmQgewogIGxpc3Qtc3R5bGU6IG5vbmU7IGNvdW50ZXItcmVzZXQ6IGxnOyBwYWRkaW5nOiAwOyBtYXJnaW46IDAuMDRpbiAwIDAuMTZpbjsKICBjb2x1bW5zOiAyOyBjb2x1bW4tZ2FwOiAwLjNpbjsgZm9udC1zaXplOiA5LjJwdDsgbGluZS1oZWlnaHQ6IDE3cHg7IGJyZWFrLWluc2lkZTogYXZvaWQ7Cn0Kb2wubGVnZW5kID4gbGkgeyBjb3VudGVyLWluY3JlbWVudDogbGc7IHBvc2l0aW9uOiByZWxhdGl2ZTsgcGFkZGluZy1sZWZ0OiAwLjI4aW47IG1pbi1oZWlnaHQ6IDAuMmluOyBtYXJnaW46IDAgMCAwLjA0aW47IGJyZWFrLWluc2lkZTogYXZvaWQ7IH0Kb2wubGVnZW5kID4gbGk6OmJlZm9yZSB7CiAgY29udGVudDogY291bnRlcihsZyk7IHBvc2l0aW9uOiBhYnNvbHV0ZTsgbGVmdDogMDsgdG9wOiAwOwogIHdpZHRoOiAwLjE4aW47IGhlaWdodDogMC4xOGluOyBib3JkZXItcmFkaXVzOiA1MCU7IGJhY2tncm91bmQ6IHZhcigtLWJyYXNzKTsgY29sb3I6ICNmZmY7CiAgZm9udDogNjAwIDdwdC8wLjE4aW4gdmFyKC0taGVhZCk7IHRleHQtYWxpZ246IGNlbnRlcjsKfQpvbC5sZWdlbmQuc2luZ2xlIHsgY29sdW1uczogMTsgfQoKLyogQSBjaGFwdGVyIHRoYXQgd291bGQgZW5kIG9uIGEgcnVudCBwYWdlIChhIGZldyBsaW5lcyBhbG9uZSBvbiBpdHMgbGFzdCBwYWdlKSBpcyBzZXQgYSBsaXR0bGUKICAgY2xvc2VyIGJ5IGJ1aWxkLnB5LiBUaGUgZGlmZmVyZW5jZSBpcyBiZWxvdyB3aGF0IGEgcmVhZGVyIG5vdGljZXMuICovCi5jaGFwdGVyLnNudWcgeyBsaW5lLWhlaWdodDogMjBweDsgfQouY2hhcHRlci5zbnVnIHAgeyBtYXJnaW46IDAuMDVpbiAwOyB9Ci5jaGFwdGVyLnNudWcgaDIgeyBtYXJnaW4tdG9wOiAwLjI1aW47IH0KLmNoYXB0ZXIuc251ZyBoMyB7IG1hcmdpbi10b3A6IDAuMTZpbjsgfQouY2hhcHRlci5zbnVnIGZpZ3VyZSB7IG1hcmdpbjogMC4xaW4gMCAwLjEyaW47IH0KLmNoYXB0ZXIuc251ZyBhc2lkZSwgLmNoYXB0ZXIuc251ZyB0YWJsZS5yZWYgeyBtYXJnaW4tdG9wOiAwLjA5aW47IG1hcmdpbi1ib3R0b206IDAuMTFpbjsgfQo=
+/* ShaftSchematic User Manual — print stylesheet (rendered by headless Edge, Letter portrait).
+
+   Layout rules worth knowing before editing:
+   - Every box is border-box. A box wider than the page box (an image at width:100% plus its
+     border, a non-wrapping label) makes Chromium shrink the WHOLE document to fit, which breaks
+     the full-bleed cover and the 10.5pt body size.
+   - Chromium has no page floats, so build.py places figures: when a figure's written place would
+     leave a hole at a page foot, it moves within its section (see place_figures in build.py).
+     CSS floats are deliberately not used: a float pushed to the next page makes Chromium drop
+     the break-avoid rules (headings, short paragraphs) on the page it left. An annotated
+     figure's legend is folded into the figure by build.py, so the two always travel together.
+   - Running footers come from one named page per chapter, generated by build.py.
+   - Line heights are whole CSS pixels (1/96 in). Chromium snaps line boxes to pixels, so a
+     fractional line height (9.3pt × 1.4 = 17.36px) prints as uneven leading, 17/17/18 px.
+*/
+
+:root {
+  --ink: #1b1f24;
+  --body: #262c33;
+  --muted: #5a6470;
+  --rule: #c9d1da;
+  --navy: #163a5f;
+  --navy-ink: #1d4166;
+  --navy-soft: #e8eef5;
+  --pill: #eef2f7;
+  --brass: #a8761f;
+  --brass-soft: #f7efdf;
+  --green: #2f6b3a;
+  --green-soft: #e9f3eb;
+  --red: #9b2c2c;
+  --red-soft: #f8e9e9;
+  --shop: #44505c;
+  --head: "Bahnschrift", "Segoe UI", sans-serif;
+  --text: "Segoe UI", "Segoe UI Symbol", sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+@page {
+  size: Letter;
+  margin: 0.8in 0.8in 0.85in 0.8in;
+  @bottom-left {
+    content: "ShaftSchematic User Manual";
+    font: 7.5pt "Segoe UI", sans-serif;
+    letter-spacing: 0.02em;
+    color: #7a8590;
+    vertical-align: middle;
+  }
+  @bottom-right {
+    content: counter(page);
+    font: 600 9pt "Bahnschrift", "Segoe UI", sans-serif;
+    color: #163a5f;
+    vertical-align: middle;
+  }
+}
+@page :first {
+  margin: 0;
+  @bottom-left { content: none; }
+  @bottom-right { content: none; }
+}
+@page front {
+  @bottom-left { content: "ShaftSchematic User Manual  \00B7  Contents"; }
+}
+
+html { background: #fff; }
+img, table, pre { max-width: 100%; }
+body {
+  margin: 0;
+  color: var(--body);
+  font: 10.5pt/1.5 var(--text);
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+  hyphens: auto;
+  hyphenate-limit-chars: 8 4 3;
+  text-rendering: optimizeLegibility;
+  font-kerning: normal;
+}
+
+/* ── Cover ───────────────────────────────────────────────────────────── */
+.cover {
+  position: relative;
+  height: 11in;
+  width: 8.5in;
+  overflow: hidden;
+  break-after: page;
+  background: var(--navy);
+  color: #fff;
+}
+.cover .titles { position: absolute; left: 0.9in; right: 0.9in; top: 1.45in; }
+.cover .kicker {
+  font: 600 10pt var(--head);
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: #d9b56a;
+}
+.cover h1 {
+  font: 600 50pt/1.02 var(--head);
+  margin: 0.16in 0 0.16in;
+  letter-spacing: -0.01em;
+}
+.cover .subtitle { font: 300 16pt/1.4 "Segoe UI", sans-serif; color: #dbe5ef; margin: 0; }
+.cover .rule { position: absolute; left: 0.9in; width: 1.1in; top: 3.9in; height: 4px; background: var(--brass); }
+.cover .band {
+  position: absolute;
+  left: 0; right: 0; top: 4.6in;
+  height: 3.3in;
+  background: #fff;
+  border-top: 5px solid var(--brass);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.cover .band img { width: 7.3in; }
+.cover .foot {
+  position: absolute; left: 0.9in; right: 0.9in; bottom: 0.85in;
+  display: flex; justify-content: space-between; align-items: flex-end;
+  padding-top: 0.14in; border-top: 1px solid rgba(255, 255, 255, 0.22);
+  font: 9.5pt/1.55 "Segoe UI", sans-serif; color: #c4d2e0;
+}
+.cover .foot strong { color: #fff; font-weight: 600; }
+
+/* ── Front matter (contents) ─────────────────────────────────────────── */
+.front { page: front; break-after: page; }
+.front h1 {
+  font: 600 24pt var(--head); color: var(--navy);
+  margin: 0 0 0.22in; padding-bottom: 0.08in; border-bottom: 3px solid var(--brass);
+}
+.toc { list-style: none; margin: 0; padding: 0; display: block; }
+.toc > li { margin: 0 0 0.1in; break-inside: avoid; }
+.toc a { color: inherit; text-decoration: none; }
+.toc .row { display: flex; align-items: baseline; gap: 0.08in; }
+.toc .row .t { flex: 0 1 auto; }
+.toc .row .dots {
+  flex: 1 1 auto; min-width: 0.3in; align-self: baseline; height: 0;
+  border-bottom: 1.2px dotted #a3adb8; transform: translateY(-0.04in);
+}
+.toc .row .p { flex: 0 0 auto; min-width: 0.3in; text-align: right; font-variant-numeric: tabular-nums; }
+.toc > li > a > .row { font: 600 12pt var(--head); color: var(--navy); }
+.toc > li > a > .row .num { color: var(--brass); display: inline-block; width: 0.3in; }
+.toc .aud {
+  display: inline-block; vertical-align: 0.15em;
+  font: 600 6.5pt "Segoe UI", sans-serif; letter-spacing: 0.08em; text-transform: uppercase;
+  color: var(--muted); border: 1px solid var(--rule); border-radius: 3px; padding: 0 4px 0.5px; margin-left: 0.08in;
+}
+.toc ul { list-style: none; margin: 0.02in 0 0 0.3in; padding: 0; display: block; }
+.toc ul li { font-size: 9.3pt; line-height: 17px; color: #39424c; margin: 0; }
+.toc ul li .p { color: #39424c; }
+
+.howto {
+  margin-top: 0.28in; padding: 0.14in 0.2in 0.12in; background: var(--navy-soft);
+  border-left: 4px solid var(--navy); border-radius: 0 4px 4px 0;
+  font-size: 9.5pt; break-inside: avoid;
+}
+.howto h2 {
+  font: 600 11pt var(--head); color: var(--navy); margin: 0 0 0.06in; padding: 0; border: none;
+}
+.howto p { margin: 0.05in 0; }
+
+/* ── Chapters ───────────────────────────────────────────────────────── */
+.chapter { break-before: page; display: flow-root; }
+/* Belt and braces for the shrink-to-fit trap: nothing inside the page box may widen the document. */
+.chapter, .front { overflow-x: clip; }
+.chapter > .chapter-num {
+  display: block;
+  font: 600 10pt var(--head); letter-spacing: 0.22em; text-transform: uppercase;
+  color: var(--brass); margin: 0.3in 0 0.06in;
+}
+.chapter > h1 {
+  font: 600 28pt/1.1 var(--head);
+  color: var(--navy);
+  margin: 0 0 0.12in;
+}
+.chapter > h1::after {
+  content: ""; display: block; width: 0.9in; height: 3px; background: var(--brass); margin-top: 0.14in;
+}
+.chapter .audience-tag {
+  display: inline-block; font: 600 7.5pt "Segoe UI", sans-serif; letter-spacing: 0.1em;
+  text-transform: uppercase; color: #fff; background: var(--navy); border-radius: 3px;
+  padding: 1px 7px; margin-bottom: 0.06in;
+}
+.chapter[data-audience="shop"] .audience-tag { background: var(--shop); }
+.chapter[data-audience="both"] .audience-tag { background: var(--brass); }
+.lede {
+  font-size: 12pt; line-height: 1.5; color: #39424c; margin: 0.08in 0 0.3in;
+  max-width: 6.2in; hyphens: manual;
+}
+
+h1, h2, h3, h4 { hyphens: manual; }
+h2.newpage { break-before: page; }
+h2 {
+  font: 600 15pt/24px var(--head); color: var(--navy);
+  margin: 0.3in 0 0.09in; padding-bottom: 0.045in; border-bottom: 1px solid var(--rule);
+  break-after: avoid;
+}
+h3 {
+  font: 600 11.5pt/19px var(--text); color: #1f2d3b; margin: 0.2in 0 0.05in; break-after: avoid;
+}
+h2 + h3 { margin-top: 0.12in; }
+h4 { font: 600 10.5pt var(--text); margin: 0.14in 0 0.03in; break-after: avoid; }
+p { margin: 0.065in 0; orphans: 3; widows: 3; }
+.keep { break-inside: avoid; }
+/* A heading never leaves with only the first item of its list under it. */
+:is(h3, h4) + :is(ul, ol) > li:first-child:not(:last-child) { break-after: avoid; }
+ul, ol { margin: 0.06in 0 0.09in; padding-left: 0.26in; }
+li { margin: 0.03in 0; orphans: 3; widows: 3; }
+ul > li::marker { color: var(--navy); }
+strong { font-weight: 600; color: var(--ink); }
+
+/* An introducing sentence stays with the list, table or steps it introduces. */
+p:has(+ ul), p:has(+ ol), p:has(+ table), p:has(+ dl) { break-after: avoid; }
+
+/* Internal cross-references: ink-colored, no underline in print; build.py adds the page. */
+a { color: var(--navy-ink); text-decoration: none; }
+.pref {
+  color: var(--muted); font-size: 0.86em; font-weight: 400; white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+/* On-screen labels. Faint tint so a dense paragraph of them still reads as text. */
+.ui {
+  font-weight: 600; color: var(--navy-ink); background: var(--pill);
+  border-radius: 2px; padding: 0 2px;
+}
+.path { font-weight: 600; color: var(--navy-ink); }
+
+/* Numbered procedures */
+ol.steps { list-style: none; counter-reset: step; padding-left: 0; margin: 0.09in 0 0.12in; }
+ol.steps > li {
+  counter-increment: step; padding-left: 0.34in; margin: 0.065in 0; break-inside: avoid;
+}
+ol.steps > li::before {
+  content: counter(step); float: left; margin: 0.015in 0 0 -0.34in; /* hangs in the indent */
+  width: 0.21in; height: 0.21in; border-radius: 50%; background: var(--navy); color: #fff;
+  font: 600 8pt/0.21in var(--head); text-align: center;
+}
+/* A short procedure is read in one glance: never split it. */
+ol.steps:not(:has(> li:nth-child(4))) { break-inside: avoid; }
+
+/* Callouts */
+aside {
+  margin: 0.13in 0; padding: 0.075in 0.15in 0.085in 0.16in; border-radius: 0 4px 4px 0;
+  break-inside: avoid; font-size: 9.8pt; line-height: 19px;
+}
+aside p { margin: 0.03in 0; }
+aside::before {
+  display: block; margin-bottom: 0.015in;
+  font: 600 7pt "Segoe UI", sans-serif; letter-spacing: 0.12em; text-transform: uppercase;
+}
+aside.tip  { background: var(--green-soft); border-left: 4px solid var(--green); }
+aside.tip::before  { content: "Tip"; color: var(--green); }
+aside.note { background: var(--navy-soft); border-left: 4px solid var(--navy); }
+aside.note::before { content: "Note"; color: var(--navy); }
+aside.warn { background: var(--red-soft); border-left: 4px solid var(--red); }
+aside.warn::before { content: "Caution"; color: var(--red); }
+aside.shop { background: var(--brass-soft); border-left: 4px solid var(--brass); }
+aside.shop::before { content: "Shop"; color: var(--brass); }
+
+/* Reference tables */
+table.ref {
+  width: 100%; border-collapse: collapse; margin: 0.1in 0 0.16in; font-size: 9.3pt; line-height: 17px;
+  border-bottom: 1.5px solid var(--navy);
+}
+table.ref thead th {
+  text-align: left; vertical-align: bottom; font: 600 8.5pt var(--text); letter-spacing: 0.02em;
+  color: #fff; background: var(--navy); padding: 0.05in 0.08in;
+  hyphens: manual;
+}
+table.ref thead { display: table-header-group; }
+table.ref td {
+  overflow-wrap: break-word; padding: 0.055in 0.08in; border-bottom: 1px solid var(--rule);
+  vertical-align: top;
+}
+table.ref tbody tr:last-child td { border-bottom: none; }
+table.ref tbody tr:nth-child(even) td { background: #f6f8fa; }
+table.ref tr { break-inside: avoid; }
+table.ref td:first-child { font-weight: 600; color: #1f2d3b; hyphens: manual; }
+table.ref td:first-child .ui { background: none; padding: 0; }
+table.ref td .ui { white-space: normal; }
+/* Never leave a header and one row at a page foot, or one row alone over a repeated header. */
+table.ref tbody tr:first-child { break-before: avoid; }
+table.ref tbody tr.short:first-child:not(:last-child) { break-after: avoid; }
+table.ref tbody tr:last-child { break-before: avoid; }
+table.ref td:first-child { min-width: 1.05in; }
+/* Short tables move whole (build.py marks them). */
+table.ref.whole { break-inside: avoid; }
+
+/* Glossary and definition lists */
+dl.terms { margin: 0.1in 0; }
+dl.terms dt { font-weight: 600; color: var(--navy); margin-top: 0.1in; break-after: avoid; hyphens: manual; }
+dl.terms dd { margin: 0.02in 0 0 0.22in; orphans: 3; widows: 3; }
+
+dl.terms dt + dd { break-before: avoid; }
+/* The glossary is set in two columns: short entries, scanned rather than read. */
+dl.glossary { columns: 2; column-gap: 0.32in; column-fill: balance; font-size: 9.6pt; line-height: 18px; margin-top: 0.06in; }
+dl.glossary dt { margin-top: 0.09in; break-inside: avoid; }
+dl.glossary dt:first-child { margin-top: 0; }
+dl.glossary dd { margin-left: 0.14in; }
+
+/* Figures */
+body { counter-reset: fig; }
+figure { margin: 0.14in 0 0.16in; break-inside: avoid; text-align: center; counter-increment: fig; }
+figure img {
+  display: block; margin: 0 auto;
+  max-width: 100%; border: 1px solid var(--rule); border-radius: 2px; background: #fff;
+}
+figcaption {
+  font-size: 8.8pt; line-height: 16px; color: var(--muted); margin-top: 0.06in; text-align: left;
+  hyphens: manual;
+}
+figcaption::before { content: "Figure " counter(fig) ".\2002"; font-weight: 600; color: #39424c; }
+
+/* Full sheets, strips and close-ups. build.py moves a figure within its section when its
+   written place would leave a hole at a page foot (see place_figures). */
+figure.wide img, figure.strip img { width: 100%; }
+/* A full sheet drawn on a portrait page (the undercut drawing): "wide" so build.py places it as a
+   full sheet, "portrait" so it is height-capped instead of stretched to the full text width. */
+figure.wide.portrait img { width: auto; max-height: 5.8in; }
+figure.detail img { max-height: 1.95in; }
+figure.detail figcaption { text-align: center; max-width: 5.2in; margin-left: auto; margin-right: auto; }
+/* A pair of close-ups side by side: build.py wraps the pair in one .figrow, placed as one unit. */
+.figrow {
+  display: flex; justify-content: center; align-items: flex-start;
+  gap: 0.35in; margin: 0.14in 0 0.16in; break-inside: avoid;
+}
+.figrow figure.half { flex: 0 1 48%; margin: 0; }
+figure.half img { max-height: 1.95in; }
+
+/* Annotated figures: numbered markers over an image (positions in % of the image box). build.py
+   moves the legend that follows the figure inside it, so figure, caption and legend move and
+   break as one unit. */
+figure ol.legend { text-align: left; margin-top: 0.1in; margin-bottom: 0; }
+.annotated { position: relative; display: block; }
+.annotated img { display: block; width: 100%; }
+.annotated .mark {
+  position: absolute; transform: translate(-50%, -50%);
+  box-sizing: content-box; width: 0.19in; height: 0.19in; border-radius: 50%;
+  background: var(--brass); color: #fff; border: 1.5px solid #fff; box-shadow: 0 0 0 0.75px var(--brass);
+  font: 600 7.5pt/0.19in var(--head); text-align: center;
+}
+ol.legend {
+  list-style: none; counter-reset: lg; padding: 0; margin: 0.04in 0 0.16in;
+  columns: 2; column-gap: 0.3in; font-size: 9.2pt; line-height: 17px; break-inside: avoid;
+}
+ol.legend > li { counter-increment: lg; position: relative; padding-left: 0.28in; min-height: 0.2in; margin: 0 0 0.04in; break-inside: avoid; }
+ol.legend > li::before {
+  content: counter(lg); position: absolute; left: 0; top: 0;
+  width: 0.18in; height: 0.18in; border-radius: 50%; background: var(--brass); color: #fff;
+  font: 600 7pt/0.18in var(--head); text-align: center;
+}
+ol.legend.single { columns: 1; }
+
+/* A chapter that would end on a runt page (a few lines alone on its last page) is set a little
+   closer by build.py. The difference is below what a reader notices. */
+.chapter.snug { line-height: 20px; }
+.chapter.snug p { margin: 0.05in 0; }
+.chapter.snug h2 { margin-top: 0.25in; }
+.chapter.snug h3 { margin-top: 0.16in; }
+.chapter.snug figure { margin: 0.1in 0 0.12in; }
+.chapter.snug aside, .chapter.snug table.ref { margin-top: 0.09in; margin-bottom: 0.11in; }

@@ -1,1 +1,40 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS50aGVtZQoKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MuQ29sb3IKCi8qKgogKiBGaXhlZCBpbmsgY29sb3JzIGZvciB0aGUgcGFwZXItc2hlZXQgY2FudmFzZXMgKHRoZSB1bmRlcmN1dCAvIHdlYXIgLyBydW5vdXQgZHJhd2luZwogKiBzdXJmYWNlcywgd2hpY2ggZHJhdyBvbiBhIGZvcmNlZC13aGl0ZSBzaGVldCBpbiBldmVyeSBhcHAgdGhlbWUpLgogKgogKiBTaGVldCBpbmsgbXVzdCBuZXZlciBjb21lIGZyb20gdGhlIHRoZW1lOiBkYXJrIHRoZW1lJ3MgbmVhci13aGl0ZSBgb25TdXJmYWNlYCB3b3VsZCBwcmludAogKiBpbnZpc2libGUgaW5rIG9uIHRoZSB3aGl0ZSBzaGVldCwgYW5kIGhpZ2ggY29udHJhc3QgaXMgYSBVSS1jaHJvbWUgY29uY2VybiDigJQgdGhlIHNoZWV0IGlzCiAqIGFscmVhZHkgbWF4aW11bS1jb250cmFzdCBwYXBlci4gVGhlIHZhbHVlcyBwaW4gdGhlIGFwcCdzIGhpc3RvcmljYWwgbGlnaHQtdGhlbWUgcmVuZGVyaW5nCiAqIHNvIGVuYWJsaW5nIGRhcmsgb3IgaGlnaC1jb250cmFzdCB0aGVtZXMgY2hhbmdlcyBub3RoaW5nIG9uIHRoZSBzaGVldHMuCiAqCiAqIFRoZSB0YXAgYW5kIHNlbGVjdGlvbiBhZmZvcmRhbmNlcyBkcmF3biBPVkVSIHRoZSBzaGVldCB0YWtlIFtTZWxlY3Rpb25dIHRvbzogdGhleSBzaXQgb24gdGhlCiAqIHNhbWUgd2hpdGUgcGFwZXIsIGFuZCBhIHRoZW1lIGFjY2VudCBjaG9zZW4gZm9yIGl0cyBvd24gc2NoZW1lJ3Mgc3VyZmFjZXMgcmVhZCB3ZWFrbHkgdGhlcmUKICogKG9uLWRldmljZSByZXBvcnQ6IEhpZ2ggY29udHJhc3QncyBhbWJlciBvbiB0aGUgd2hpdGUgd2VhciBvdmVydmlldykuIEVycm9yIG1hcmtzIG9uIGEgZHJhZnQKICogc3RheSB0aGVtZS1kcml2ZW4uCiAqLwpvYmplY3QgU2hlZXRJbmsgewogICAgLyoqIFByb2ZpbGUgb3V0bGluZXMsIGRpbWVuc2lvbiByYWlscywgYW5kIHNoZWV0IHRleHQuICovCiAgICB2YWwgT3V0bGluZSA9IENvbG9yLkJsYWNrCgogICAgLyoqIFRoZSBzaGVldCBpdHNlbGYg4oCUIHRoZSBrbm9ja291dCBiZWhpbmQgYSB2YWx1ZSBzbyBubyBsaW5lIHN0cmlrZXMgdGhyb3VnaCBpdC4gKi8KICAgIHZhbCBQYXBlciA9IENvbG9yLldoaXRlCgogICAgLyoqIExpbmVyIHRpbnQgb24gd2Vhci9ydW5vdXQgc2hlZXRzIOKAlCB0aGUgaGlzdG9yaWNhbCBsaWdodC10aGVtZSB0ZXJ0aWFyeSAoYnJvbnplLW1hdXZlKS4gKi8KICAgIHZhbCBMaW5lclRpbnQgPSBDb2xvcigweEZGN0Q1MjYwKQoKICAgIC8qKiBXZWFyIG1hcmtzICh0aW50cywgaGF0Y2hlcywgcGl0IFgncykg4oCUIHRoZSBoaXN0b3JpY2FsIGxpZ2h0LXRoZW1lIGVycm9yIHJlZC4gKi8KICAgIHZhbCBXZWFyUmVkID0gQ29sb3IoMHhGRkIzMjYxRSkKCiAgICAvKioKICAgICAqIFRhcCB0aW50cywgc2VsZWN0aW9uIGhpZ2hsaWdodHMgYW5kIGNvdW50IGJhZGdlcyBvbiBhIHNoZWV0IOKAlCB0aGUgaGlzdG9yaWNhbCBsaWdodC10aGVtZQogICAgICogcHJpbWFyeSwgc28gdGhlIGRlZmF1bHQgTGlnaHQgdGhlbWUgZHJhd3MgZXhhY3RseSB3aGF0IGl0IGFsd2F5cyBkaWQuCiAgICAgKi8KICAgIHZhbCBTZWxlY3Rpb24gPSBDb2xvcigweEZGNjY1MEE0KQoKICAgIC8qKiBUZXh0IG9uIGEgW1NlbGVjdGlvbl0tZmlsbGVkIGJhZGdlLiAqLwogICAgdmFsIE9uU2VsZWN0aW9uID0gQ29sb3IuV2hpdGUKfQo=
+package com.android.shaftschematic.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+/**
+ * Fixed ink colors for the paper-sheet canvases (the undercut / wear / runout drawing
+ * surfaces, which draw on a forced-white sheet in every app theme).
+ *
+ * Sheet ink must never come from the theme: dark theme's near-white `onSurface` would print
+ * invisible ink on the white sheet, and high contrast is a UI-chrome concern — the sheet is
+ * already maximum-contrast paper. The values pin the app's historical light-theme rendering
+ * so enabling dark or high-contrast themes changes nothing on the sheets.
+ *
+ * The tap and selection affordances drawn OVER the sheet take [Selection] too: they sit on the
+ * same white paper, and a theme accent chosen for its own scheme's surfaces read weakly there
+ * (on-device report: High contrast's amber on the white wear overview). Error marks on a draft
+ * stay theme-driven.
+ */
+object SheetInk {
+    /** Profile outlines, dimension rails, and sheet text. */
+    val Outline = Color.Black
+
+    /** The sheet itself — the knockout behind a value so no line strikes through it. */
+    val Paper = Color.White
+
+    /** Liner tint on wear/runout sheets — the historical light-theme tertiary (bronze-mauve). */
+    val LinerTint = Color(0xFF7D5260)
+
+    /** Wear marks (tints, hatches, pit X's) — the historical light-theme error red. */
+    val WearRed = Color(0xFFB3261E)
+
+    /**
+     * Tap tints, selection highlights and count badges on a sheet — the historical light-theme
+     * primary, so the default Light theme draws exactly what it always did.
+     */
+    val Selection = Color(0xFF6650A4)
+
+    /** Text on a [Selection]-filled badge. */
+    val OnSelection = Color.White
+}

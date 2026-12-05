@@ -1,1 +1,220 @@
-Ly8gZmlsZTogc2hhcmVkL3NyYy9jb21tb25NYWluL2tvdGxpbi9jb20vYW5kcm9pZC9zaGFmdHNjaGVtYXRpYy9nZW9tL1dlYXJEaWFDYWxsb3V0TGF5b3V0Lmt0CnBhY2thZ2UgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2VvbQppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudXRpbC5EdWFsTGFiZWwKCmltcG9ydCBrb3RsaW4ubWF0aC5tYXgKaW1wb3J0IGtvdGxpbi5tYXRoLm1pbgoKLyoqCiAqIFdlYXJEaWFDYWxsb3V0TGF5b3V0IOKAlCBzaGFyZWQgcGxhY2VtZW50IGVuZ2luZSBmb3IgbWVhc3VyZWQtZGlhbWV0ZXIgdmFsdWUgY2FsbG91dHMgb24KICogdGhlIHdlYXIgZG9jdW1lbnQgKHRoZSBoYW5kIHNrZXRjaCdzIGZhbiBvZiBkaWFtZXRlciB2YWx1ZXMgdW5kZXIgYSB3b3JuIHNlY3Rpb24sIGVhY2gKICogd2l0aCBhIGxlYWRlciBwb2ludGluZyBhdCBpdHMgbWVhc3VyZWQgc3BvdCkuCiAqCiAqIFVzZWQgYnkgQk9USCBkcmF3IHNpdGVzIHNvIHRoZSB0d28gcmVuZGVyaW5ncyBhcmUgaWRlbnRpY2FsIGJ5IGNvbnN0cnVjdGlvbiAodGhlIHNhbWUKICogcnVsZSBhcyBgUnVub3V0QnViYmxlTGF5b3V0YCk6IHRoZSB3ZWFyIFBERiAoYFdlYXJQZGZDb21wb3NlcmAg4oCUIGxpbmVyIHJlYWRpbmdzIG9uIHRoZQogKiBkZXRhaWwgc3RyaXBzLCBib2R5L3RhcGVyIHJlYWRpbmdzIHVuZGVyIHRoZSBtYWluIHByb2ZpbGUpIGFuZCB0aGUgZGV0YWlsLW92ZXJsYXkgY2FudmFzCiAqIChgQ29tcG9uZW50V2VhckRldGFpbE92ZXJsYXlgKS4gQWxsIGNvb3JkaW5hdGVzIGFyZSBhYnN0cmFjdCBvdXRwdXQgdW5pdHMgKHB0IC8gcHgpOwogKiBjYWxsZXJzIG1hcCBtbSDihpIgb3V0cHV0IHggYmVmb3JlIHBsYW5uaW5nLgogKgogKiBUaGlzIGlzIGBSdW5vdXRCdWJibGVMYXlvdXRgJ3Mgc2NhbGVkLWRvd24gc2libGluZywgc2l6ZWQgdG8gKipsYWJlbCB3aWR0aHMqKiBpbnN0ZWFkIG9mCiAqIGZpeGVkLXJhZGl1cyBjaXJjbGVzOgogKiAxLiBMYWJlbHMgaGFuZyBiZWxvdyB0aGUgc2hhZnQgaW4gb25lIHJvdyB3aGVuIHRoZXkgZml0LCBlbHNlIHR3byBhbHRlcm5hdGluZyByb3dzCiAqICAgIChyb3cgMCBuZWFyZXN0IHRoZSBzaGFmdCkg4oCUIHRoZSBoYW5kIHNrZXRjaCdzIHN0YWdnZXIuIExhYmVsIHgtb3JkZXIgQUxXQVlTIGVxdWFscwogKiAgICBzdGF0aW9uIHgtb3JkZXIuCiAqIDIuIFNwYWNpbmcgaW52YXJpYW50cyBiZXR3ZWVuIHgtYWRqYWNlbnQgbGFiZWxzIChjZW50cmUtdG8tY2VudHJlIGhvcml6b250YWwpOgogKiAgICAgIC0gc2FtZSByb3cgICAgICDihpIg4omlIGAod+G1oiArIHfisbwpLzIgKyBtaW5HYXBgICAobGFiZWxzIG5ldmVyIHRvdWNoKQogKiAgICAgIC0gZGlmZmVyZW50IHJvdyDihpIg4omlIGBtYXgod+G1oiwgd+KxvCkvMiArIG1pbkdhcGAgKGEgdmVydGljYWwgbGVhZGVyIGRyb3AgYXQgb25lIGxhYmVsJ3MKICogICAgICAgIHggY2xlYXJzIHRoZSBvdGhlciByb3cncyBsYWJlbCBib3g7IGFsc28g4omlIGhhbGYgb2YgYW55IHNhbWUtcm93IHBhaXIgdHdvIGFwYXJ0LAogKiAgICAgICAgc28gYWRqYWNlbnQtcGFpciBjb25zdHJhaW50cyBhcmUgc3VmZmljaWVudCBmb3IgYWxsIHBhaXJzKQogKiAzLiBMYWJlbCB4IHBvc2l0aW9ucyBtaW5pbWlzZSDOoyhsYWJlbFgg4oiSIHN0YXRpb25YKcKyIHVuZGVyIHRob3NlIGNvbnN0cmFpbnRzCiAqICAgIChwb29sLWFkamFjZW50LXZpb2xhdG9ycywgdGhlIHNhbWUgc29sdmVyIHRoZSBydW5vdXQgYnViYmxlcyB1c2UpLCBzbyBsYWJlbHMgc2l0CiAqICAgIGRpcmVjdGx5IHVuZGVyIHRoZWlyIHN0YXRpb25zIHdoZW5ldmVyIHRoZXJlIGlzIHJvb20uCiAqIDQuIExlYWRlcnM6IGEgdmVydGljYWwgc3R1YiBmcm9tIHRoZSBzdXJmYWNlIGRvd24gdG8gYSBjb21tb24gZGVwYXJ0dXJlIGxpbmUsIHRoZW4gYQogKiAgICBzdHJhaWdodCBkaWFnb25hbCB0byB0aGUgbGFiZWwuIFJvdy0xIGxlYWRlcnMgZG9nbGVnIOKAlCBkaWFnb25hbCB0byBhbiBlbGJvdyBqdXN0IGFib3ZlCiAqICAgIHRoZSByb3ctMCBiYW5kIGF0IHRoZSBsYWJlbCdzIG93biB4LCB0aGVuIGEgdmVydGljYWwgZHJvcCB0aHJvdWdoIHRoZSByb3ctMCBiYW5kCiAqICAgICh3aGljaCBpbnZhcmlhbnQgMiBrZWVwcyBjbGVhciBvZiBldmVyeSByb3ctMCBsYWJlbCkuIEFsbCBkaWFnb25hbHMgcnVuIGJldHdlZW4gdGhlCiAqICAgIHNhbWUgdHdvIGhvcml6b250YWwgbGluZXMgd2l0aCBtYXRjaGluZyBsZWZ0LXRvLXJpZ2h0IG9yZGVyIGF0IGJvdGggZW5kcywgc28gbGVhZGVycwogKiAgICBjYW4gbmV2ZXIgcHJvcGVybHkgY3Jvc3Mg4oCUIHRoZSBydW5vdXQgZG9nbGVnIGFyZ3VtZW50LCBvbmUgcm93IHNoYWxsb3dlci4KICogNS4gRGVnZW5lcmF0ZSBmYWxsYmFjazogd2hlbiBldmVuIHR3byByb3dzIGNhbid0IGZpdCB0aGUgYmFuZCB3aWR0aCwgc3BhY2luZyBjb21wcmVzc2VzCiAqICAgIHVuaWZvcm1seSBhbmQgdGhlIHBsYW4gZmxhZ3MgaXRzZWxmIChbRGlhQ2FsbG91dFBsYW4uY29tcHJlc3NlZF0pOyB0aGUgY2xlYXJhbmNlCiAqICAgIGd1YXJhbnRlZXMgYXJlIHZvaWQgaW4gdGhhdCBjYXNlIG9ubHkuCiAqLwoKLyoqCiAqIE9uZSBtZWFzdXJlZC1kaWFtZXRlciBzdGF0aW9uOiBzdGFibGUga2V5LCBvdXRwdXQtc3BhY2UgeCwgYW5kIGl0cyBwcmludGVkIGxhYmVsLgogKgogKiBbbGFiZWxdIGNhcnJpZXMgYSBkdWFsIHZhbHVlJ3MgdHdvIHRlcm1zIGFwYXJ0IHNvIGEgc3RhY2tlZCBsYXlvdXQgY2FuIHNldCB0aGVtIG9uIHR3byBsaW5lczsKICogW2xhYmVsV2lkdGhdIGlzIGFsd2F5cyBtZWFzdXJlZCBieSB0aGUgY2FsbGVyIGluIHdoaWNoZXZlciBmb3JtIGl0IHdpbGwgRFJBVyAodGhlIG1lYXN1cmUvZHJhdwogKiBwYWlyaW5nIHJ1bGUsIGB1dGlsL0R1YWxMYWJlbFJlbmRlcmVyLmt0YCksIHNvIHRoaXMgZW5naW5lIG5lZWRzIHRvIGtub3cgbm90aGluZyBhYm91dCBpdC4KICovCmRhdGEgY2xhc3MgRGlhQ2FsbG91dFN0YXRpb24oCiAgICB2YWwga2V5OiBTdHJpbmcsCiAgICB2YWwgc3RhdGlvblg6IEZsb2F0LAogICAgdmFsIGxhYmVsOiBEdWFsTGFiZWwsCiAgICB2YWwgbGFiZWxXaWR0aDogRmxvYXQsCikKCi8qKiBBIGZ1bGx5IHBsYWNlZCBjYWxsb3V0OiBsYWJlbCBjZW50cmUvcm93L3RvcCBwbHVzIGl0cyBsZWFkZXIgcG9seWxpbmUgKDLigJM0IHZlcnRpY2VzKS4gKi8KZGF0YSBjbGFzcyBQbGFjZWREaWFDYWxsb3V0KAogICAgdmFsIGtleTogU3RyaW5nLAogICAgdmFsIHN0YXRpb25YOiBGbG9hdCwKICAgIHZhbCBsYWJlbEN4OiBGbG9hdCwKICAgIHZhbCByb3c6IEludCwKICAgIHZhbCBsYWJlbFRvcFk6IEZsb2F0LAogICAgdmFsIGxhYmVsOiBEdWFsTGFiZWwsCiAgICB2YWwgbGFiZWxXaWR0aDogRmxvYXQsCiAgICB2YWwgbGVhZGVyOiBMaXN0PExlYWRlclZlcnRleD4sCikKCi8qKgogKiBQaGFzZSAxIOKAlCBob3Jpem9udGFsIHNvbHZlIChyb3dzICsgbGFiZWwgeCkuIFB1cmVseSBob3Jpem9udGFsIHNvIGNhbGxlcnMgY2FuIHJlc2VydmUKICogdmVydGljYWwgYmFuZCBoZWlnaHQgZnJvbSBbcm93Q291bnRdIEJFRk9SRSBmaXhpbmcgdGhlIHNoYWZ0L3N0cmlwIHZlcnRpY2FsIGxheW91dCwgdGhlbgogKiBjYWxsIFtmaW5pc2hdIG9uY2UgdGhlIHJvdy0wIHRvcCB5IGlzIGtub3duLiBNaXJyb3JzIGBSdW5vdXRCdWJibGVQbGFuYCdzIHR3by1waGFzZSBzaGFwZS4KICovCmNsYXNzIERpYUNhbGxvdXRQbGFuIGludGVybmFsIGNvbnN0cnVjdG9yKAogICAgLyoqIFN0YXRpb25zIHNvcnRlZCBieSBzdGF0aW9uWCDigJQgcGFyYWxsZWwgdG8gW2xhYmVsQ3hdIGFuZCBbcm93c10uICovCiAgICB2YWwgc3RhdGlvbnM6IExpc3Q8RGlhQ2FsbG91dFN0YXRpb24+LAogICAgdmFsIGxhYmVsQ3g6IEZsb2F0QXJyYXksCiAgICB2YWwgcm93czogSW50QXJyYXksCiAgICAvKiogVHJ1ZSB3aGVuIHR3byByb3dzIGNvdWxkbid0IGZpdCB0aGUgYmFuZCB3aWR0aCBhbmQgc3BhY2luZyB3YXMgY29tcHJlc3NlZCB0byBmaXQuICovCiAgICB2YWwgY29tcHJlc3NlZDogQm9vbGVhbiwKKSB7CiAgICAvKiogTnVtYmVyIG9mIGxhYmVsIHJvd3MgdXNlZDogMCAobm8gc3RhdGlvbnMpLCAxLCBvciAyLiAqLwogICAgdmFsIHJvd0NvdW50OiBJbnQgPSAocm93cy5tYXhPck51bGwoKSA/OiAtMSkgKyAxCgogICAgLyoqIEhlaWdodCBvZiB0aGUgbGFiZWwgcm93cyBhbG9uZSAobm8gbGVhZGVyIHJlZ2lvbik6IHJvd3Mgw5cgdGV4dCBoZWlnaHQgKyBpbnRlci1yb3cgZ2Fwcy4gKi8KICAgIGZ1biBsYWJlbHNIZWlnaHRQdChsYWJlbFRleHRIZWlnaHQ6IEZsb2F0LCByb3dHYXA6IEZsb2F0KTogRmxvYXQgPQogICAgICAgIGlmIChyb3dDb3VudCA9PSAwKSAwZiBlbHNlIHJvd0NvdW50ICogbGFiZWxUZXh0SGVpZ2h0ICsgKHJvd0NvdW50IC0gMSkgKiByb3dHYXAKCiAgICAvKiogVG90YWwgYmFuZCBoZWlnaHQgYmVsb3cgdGhlIHN1cmZhY2U6IGxlYWRlciBkcm9wIHJlZ2lvbiArIHRoZSBsYWJlbCByb3dzLiAqLwogICAgZnVuIGJhbmRIZWlnaHRQdChsYWJlbFRleHRIZWlnaHQ6IEZsb2F0LCByb3dHYXA6IEZsb2F0LCBsZWFkZXJMZW46IEZsb2F0KTogRmxvYXQgPQogICAgICAgIGlmIChyb3dDb3VudCA9PSAwKSAwZiBlbHNlIGxlYWRlckxlbiArIGxhYmVsc0hlaWdodFB0KGxhYmVsVGV4dEhlaWdodCwgcm93R2FwKQoKICAgIC8qKgogICAgICogUGhhc2UgMiDigJQgZml4IHZlcnRpY2FsIHBvc2l0aW9ucyBhbmQgcm91dGUgbGVhZGVycy4KICAgICAqCiAgICAgKiBAcGFyYW0gcm93MFRvcCAgICAgICBUb3AgeSBvZiB0aGUgcm93LTAgbGFiZWwgYmFuZC4KICAgICAqIEBwYXJhbSBsYWJlbFRleHRIZWlnaHQgT25lIGxhYmVsIHJvdydzIHRleHQgaGVpZ2h0IChyb3cgcGl0Y2ggYWRkcyBbcm93R2FwXSkuCiAgICAgKiBAcGFyYW0gcm93R2FwICAgICAgICBWZXJ0aWNhbCBnYXAgYmV0d2VlbiB0aGUgdHdvIGxhYmVsIHJvd3MuCiAgICAgKiBAcGFyYW0gc3VyZmFjZVlBdCAgICBEcmF3biBib3R0b20tc3VyZmFjZSB5IGF0IGEgc3RhdGlvbiAoYnkgc29ydGVkLXN0YXRpb24gaW5kZXgpIOKAlAogICAgICogICAgICAgICAgICAgICAgICAgICAgbGVhZGVycyBvcmlnaW5hdGUganVzdCBiZWxvdyBpdC4KICAgICAqIEBwYXJhbSBsZWFkZXJTdGFydEdhcCBDbGVhciBnYXAgYmV0d2VlbiB0aGUgc3VyZmFjZSBhbmQgdGhlIGxlYWRlcidzIGZpcnN0IHZlcnRleC4KICAgICAqLwogICAgZnVuIGZpbmlzaCgKICAgICAgICByb3cwVG9wOiBGbG9hdCwKICAgICAgICBsYWJlbFRleHRIZWlnaHQ6IEZsb2F0LAogICAgICAgIHJvd0dhcDogRmxvYXQsCiAgICAgICAgc3VyZmFjZVlBdDogKEludCkgLT4gRmxvYXQsCiAgICAgICAgbGVhZGVyU3RhcnRHYXA6IEZsb2F0ID0gMWYsCiAgICApOiBMaXN0PFBsYWNlZERpYUNhbGxvdXQ+IHsKICAgICAgICB2YWwgbiA9IHN0YXRpb25zLnNpemUKICAgICAgICBpZiAobiA9PSAwKSByZXR1cm4gZW1wdHlMaXN0KCkKICAgICAgICB2YWwgc3VyZmFjZVkgPSBGbG9hdEFycmF5KG4pIHsgc3VyZmFjZVlBdChpdCkgfQogICAgICAgIC8vIEVsYm93IGxpbmUganVzdCBhYm92ZSB0aGUgcm93LTAgbGFiZWwgdG9wczsgdGhlIGNvbW1vbiBkZXBhcnR1cmUgbGluZSBzaXRzIGF0IHRoZQogICAgICAgIC8vIGRlZXBlc3Qgc3VyZmFjZSAob3IgaXMgcHVsbGVkIHVwIHRvIHRoZSBlbGJvdyB3aGVuIHRoZSBiYW5kIGlzIHNxdWVlemVkKS4KICAgICAgICB2YWwgZWxib3dZID0gcm93MFRvcCAtIDJmCiAgICAgICAgdmFsIGRlcGFydFkgPSBtaW4oc3VyZmFjZVkubWF4KCkgKyBsZWFkZXJTdGFydEdhcCwgZWxib3dZKQogICAgICAgIGZ1biByb3dUb3AocjogSW50KSA9IHJvdzBUb3AgKyByICogKGxhYmVsVGV4dEhlaWdodCArIHJvd0dhcCkKCiAgICAgICAgcmV0dXJuIExpc3QobikgeyBpIC0+CiAgICAgICAgICAgIHZhbCBzID0gc3RhdGlvbnNbaV0KICAgICAgICAgICAgdmFsIHN0YXJ0WSA9IG1pbihzdXJmYWNlWVtpXSArIGxlYWRlclN0YXJ0R2FwLCBkZXBhcnRZKQogICAgICAgICAgICB2YWwgbGVhZGVyID0gYnVpbGRMaXN0IHsKICAgICAgICAgICAgICAgIGFkZChMZWFkZXJWZXJ0ZXgocy5zdGF0aW9uWCwgc3RhcnRZKSkKICAgICAgICAgICAgICAgIGlmIChkZXBhcnRZID4gc3RhcnRZICsgMC4wMWYpIGFkZChMZWFkZXJWZXJ0ZXgocy5zdGF0aW9uWCwgZGVwYXJ0WSkpCiAgICAgICAgICAgICAgICBpZiAocm93c1tpXSA9PSAwKSB7CiAgICAgICAgICAgICAgICAgICAgYWRkKExlYWRlclZlcnRleChsYWJlbEN4W2ldLCByb3dUb3AoMCkgLSAxZikpCiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIGFkZChMZWFkZXJWZXJ0ZXgobGFiZWxDeFtpXSwgZWxib3dZKSkKICAgICAgICAgICAgICAgICAgICBhZGQoTGVhZGVyVmVydGV4KGxhYmVsQ3hbaV0sIHJvd1RvcCgxKSAtIDFmKSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBQbGFjZWREaWFDYWxsb3V0KAogICAgICAgICAgICAgICAga2V5ID0gcy5rZXksCiAgICAgICAgICAgICAgICBzdGF0aW9uWCA9IHMuc3RhdGlvblgsCiAgICAgICAgICAgICAgICBsYWJlbEN4ID0gbGFiZWxDeFtpXSwKICAgICAgICAgICAgICAgIHJvdyA9IHJvd3NbaV0sCiAgICAgICAgICAgICAgICBsYWJlbFRvcFkgPSByb3dUb3Aocm93c1tpXSksCiAgICAgICAgICAgICAgICBsYWJlbCA9IHMubGFiZWwsCiAgICAgICAgICAgICAgICBsYWJlbFdpZHRoID0gcy5sYWJlbFdpZHRoLAogICAgICAgICAgICAgICAgbGVhZGVyID0gbGVhZGVyLAogICAgICAgICAgICApCiAgICAgICAgfQogICAgfQp9CgovKioKICogU29sdmUgcm93cyBhbmQgbGFiZWwgeCBwb3NpdGlvbnMgZm9yIGFsbCBzdGF0aW9ucyAoc2VlIHRoZSBmaWxlIEtEb2MgZm9yIHRoZSBydWxlcykuCiAqIFtjb250ZW50TGVmdF0vW2NvbnRlbnRSaWdodF0gYm91bmQgdGhlIGxhYmVsIGJveGVzOyBbbWluR2FwXSBpcyB0aGUgbWluaW11bSBjbGVhcgogKiBob3Jpem9udGFsIGRpc3RhbmNlIGtlcHQgYmV0d2VlbiBsYWJlbCBlZGdlcyAoYW5kIGJldHdlZW4gYSBsZWFkZXIgZHJvcCBhbmQgYSBmb3JlaWduCiAqIGxhYmVsIGVkZ2UpLgogKi8KZnVuIHBsYW5EaWFDYWxsb3V0cygKICAgIHN0YXRpb25zOiBMaXN0PERpYUNhbGxvdXRTdGF0aW9uPiwKICAgIGNvbnRlbnRMZWZ0OiBGbG9hdCwKICAgIGNvbnRlbnRSaWdodDogRmxvYXQsCiAgICBtaW5HYXA6IEZsb2F0LAopOiBEaWFDYWxsb3V0UGxhbiB7CiAgICB2YWwgc29ydGVkID0gc3RhdGlvbnMuc29ydGVkQnkgeyBpdC5zdGF0aW9uWCB9CiAgICB2YWwgbiA9IHNvcnRlZC5zaXplCiAgICBpZiAobiA9PSAwKSByZXR1cm4gRGlhQ2FsbG91dFBsYW4oc29ydGVkLCBGbG9hdEFycmF5KDApLCBJbnRBcnJheSgwKSwgY29tcHJlc3NlZCA9IGZhbHNlKQoKICAgIHZhbCB3ID0gRmxvYXRBcnJheShuKSB7IHNvcnRlZFtpdF0ubGFiZWxXaWR0aCB9CiAgICB2YWwgZGVzaXJlZCA9IEZsb2F0QXJyYXkobikgeyBzb3J0ZWRbaXRdLnN0YXRpb25YIH0KCiAgICBmdW4gZ2Fwc0Zvcihyb3dzOiBJbnRBcnJheSkgPSBGbG9hdEFycmF5KG1heChuIC0gMSwgMCkpIHsgaSAtPgogICAgICAgIGlmIChyb3dzW2kgKyAxXSA9PSByb3dzW2ldKSAod1tpXSArIHdbaSArIDFdKSAqIDAuNWYgKyBtaW5HYXAKICAgICAgICBlbHNlIG1heCh3W2ldLCB3W2kgKyAxXSkgKiAwLjVmICsgbWluR2FwCiAgICB9CgogICAgLy8gQm91bmRzIGNoZWNrIGluIHUtc3BhY2UgKHVfaSA9IHhfaSDiiJIgZ19pIHdpdGggZyB0aGUgY3VtdWxhdGl2ZSBnYXAgY2hhaW4pOiBmZWFzaWJsZSBpZmYKICAgIC8vIHRoZSB0aWdodGVzdCBsb3dlciBib3VuZCDiiaQgdGhlIHRpZ2h0ZXN0IHVwcGVyIGJvdW5kLiBMYWJlbCBoYWxmLXdpZHRocyB2YXJ5LCBzbyBldmVyeQogICAgLy8gaW5kZXggY29udHJpYnV0ZXMgYSBjYW5kaWRhdGUgYm91bmQgKHVubGlrZSB0aGUgZml4ZWQtcmFkaXVzIHJ1bm91dCBjYXNlKS4KICAgIGZ1biBmZWFzaWJsZShnYXBzOiBGbG9hdEFycmF5KTogQm9vbGVhbiB7CiAgICAgICAgdmFyIGcgPSAwZgogICAgICAgIHZhciBsbyA9IEZsb2F0Lk5FR0FUSVZFX0lORklOSVRZCiAgICAgICAgdmFyIGhpID0gRmxvYXQuUE9TSVRJVkVfSU5GSU5JVFkKICAgICAgICBmb3IgKGkgaW4gMCB1bnRpbCBuKSB7CiAgICAgICAgICAgIGlmIChpID4gMCkgZyArPSBnYXBzW2kgLSAxXQogICAgICAgICAgICBsbyA9IG1heChsbywgY29udGVudExlZnQgKyB3W2ldICogMC41ZiAtIGcpCiAgICAgICAgICAgIGhpID0gbWluKGhpLCBjb250ZW50UmlnaHQgLSB3W2ldICogMC41ZiAtIGcpCiAgICAgICAgfQogICAgICAgIHJldHVybiBsbyA8PSBoaQogICAgfQoKICAgIHZhbCBzaW5nbGVSb3dzID0gSW50QXJyYXkobikKICAgIHZhciByb3dzID0gc2luZ2xlUm93cwogICAgdmFyIGdhcHMgPSBnYXBzRm9yKHNpbmdsZVJvd3MpCiAgICB2YXIgY29tcHJlc3NlZCA9IGZhbHNlCiAgICBpZiAobiA+IDEgJiYgIWZlYXNpYmxlKGdhcHMpKSB7CiAgICAgICAgcm93cyA9IEludEFycmF5KG4pIHsgaXQgJSAyIH0KICAgICAgICBnYXBzID0gZ2Fwc0Zvcihyb3dzKQogICAgICAgIGlmICghZmVhc2libGUoZ2FwcykpIHsKICAgICAgICAgICAgLy8gRGVnZW5lcmF0ZTogY29tcHJlc3MgdGhlIGdhcCBjaGFpbiB1bmlmb3JtbHkgdW50aWwgdGhlIGNoYWluIGl0c2VsZiBmaXRzIHRoZQogICAgICAgICAgICAvLyB3aWR0aCBiZXR3ZWVuIHRoZSB0d28gZWRnZSBsYWJlbHMnIGhhbGYtd2lkdGhzLiBDbGVhcmFuY2UgZ3VhcmFudGVlcyBhcmUgdm9pZC4KICAgICAgICAgICAgY29tcHJlc3NlZCA9IHRydWUKICAgICAgICAgICAgdmFsIGNoYWluID0gZ2Fwcy5zdW0oKQogICAgICAgICAgICB2YWwgcm9vbSA9IChjb250ZW50UmlnaHQgLSBjb250ZW50TGVmdCkgLSAod1swXSArIHdbbiAtIDFdKSAqIDAuNWYKICAgICAgICAgICAgaWYgKGNoYWluID4gMGYgJiYgcm9vbSA+IDBmICYmIGNoYWluID4gcm9vbSkgewogICAgICAgICAgICAgICAgdmFsIGYgPSByb29tIC8gY2hhaW4KICAgICAgICAgICAgICAgIGZvciAoaSBpbiBnYXBzLmluZGljZXMpIGdhcHNbaV0gKj0gZgogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIC8vIExlYXN0LXNxdWFyZXMgeCBmaXQgdW5kZXIgdGhlIGdhcCBjaGFpbiArIGJvdW5kcyAoc2FtZSBQQVZBIHN1YnN0aXR1dGlvbiBhcwogICAgLy8gUnVub3V0QnViYmxlTGF5b3V0LnNvbHZlQnViYmxlWCwgd2l0aCBwZXItaW5kZXggYm91bmRzIGZvbGRlZCB0byB0d28gY29uc3RhbnRzKS4KICAgIHZhbCBnID0gRmxvYXRBcnJheShuKQogICAgZm9yIChpIGluIDEgdW50aWwgbikgZ1tpXSA9IGdbaSAtIDFdICsgZ2Fwc1tpIC0gMV0KICAgIHZhbCB1ID0gaXNvdG9uaWNOb25EZWNyZWFzaW5nKERvdWJsZUFycmF5KG4pIHsgKGRlc2lyZWRbaXRdIC0gZ1tpdF0pLnRvRG91YmxlKCkgfSkKICAgIHZhciBsbyA9IERvdWJsZS5ORUdBVElWRV9JTkZJTklUWQogICAgdmFyIGhpID0gRG91YmxlLlBPU0lUSVZFX0lORklOSVRZCiAgICBmb3IgKGkgaW4gMCB1bnRpbCBuKSB7CiAgICAgICAgbG8gPSBtYXgobG8sIChjb250ZW50TGVmdCArIHdbaV0gKiAwLjVmIC0gZ1tpXSkudG9Eb3VibGUoKSkKICAgICAgICBoaSA9IG1pbihoaSwgKGNvbnRlbnRSaWdodCAtIHdbaV0gKiAwLjVmIC0gZ1tpXSkudG9Eb3VibGUoKSkKICAgIH0KICAgIGhpID0gbWF4KGhpLCBsbykKICAgIHZhbCB4ID0gRmxvYXRBcnJheShuKSB7IGkgLT4gKCh1W2ldLmNvZXJjZUluKGxvLCBoaSkpICsgZ1tpXSkudG9GbG9hdCgpIH0KCiAgICByZXR1cm4gRGlhQ2FsbG91dFBsYW4oc29ydGVkLCB4LCByb3dzLCBjb21wcmVzc2VkKQp9Cg==
+// file: shared/src/commonMain/kotlin/com/android/shaftschematic/geom/WearDiaCalloutLayout.kt
+package com.android.shaftschematic.geom
+import com.android.shaftschematic.util.DualLabel
+
+import kotlin.math.max
+import kotlin.math.min
+
+/**
+ * WearDiaCalloutLayout — shared placement engine for measured-diameter value callouts on
+ * the wear document (the hand sketch's fan of diameter values under a worn section, each
+ * with a leader pointing at its measured spot).
+ *
+ * Used by BOTH draw sites so the two renderings are identical by construction (the same
+ * rule as `RunoutBubbleLayout`): the wear PDF (`WearPdfComposer` — liner readings on the
+ * detail strips, body/taper readings under the main profile) and the detail-overlay canvas
+ * (`ComponentWearDetailOverlay`). All coordinates are abstract output units (pt / px);
+ * callers map mm → output x before planning.
+ *
+ * This is `RunoutBubbleLayout`'s scaled-down sibling, sized to **label widths** instead of
+ * fixed-radius circles:
+ * 1. Labels hang below the shaft in one row when they fit, else two alternating rows
+ *    (row 0 nearest the shaft) — the hand sketch's stagger. Label x-order ALWAYS equals
+ *    station x-order.
+ * 2. Spacing invariants between x-adjacent labels (centre-to-centre horizontal):
+ *      - same row      → ≥ `(wᵢ + wⱼ)/2 + minGap`  (labels never touch)
+ *      - different row → ≥ `max(wᵢ, wⱼ)/2 + minGap` (a vertical leader drop at one label's
+ *        x clears the other row's label box; also ≥ half of any same-row pair two apart,
+ *        so adjacent-pair constraints are sufficient for all pairs)
+ * 3. Label x positions minimise Σ(labelX − stationX)² under those constraints
+ *    (pool-adjacent-violators, the same solver the runout bubbles use), so labels sit
+ *    directly under their stations whenever there is room.
+ * 4. Leaders: a vertical stub from the surface down to a common departure line, then a
+ *    straight diagonal to the label. Row-1 leaders dogleg — diagonal to an elbow just above
+ *    the row-0 band at the label's own x, then a vertical drop through the row-0 band
+ *    (which invariant 2 keeps clear of every row-0 label). All diagonals run between the
+ *    same two horizontal lines with matching left-to-right order at both ends, so leaders
+ *    can never properly cross — the runout dogleg argument, one row shallower.
+ * 5. Degenerate fallback: when even two rows can't fit the band width, spacing compresses
+ *    uniformly and the plan flags itself ([DiaCalloutPlan.compressed]); the clearance
+ *    guarantees are void in that case only.
+ */
+
+/**
+ * One measured-diameter station: stable key, output-space x, and its printed label.
+ *
+ * [label] carries a dual value's two terms apart so a stacked layout can set them on two lines;
+ * [labelWidth] is always measured by the caller in whichever form it will DRAW (the measure/draw
+ * pairing rule, `util/DualLabelRenderer.kt`), so this engine needs to know nothing about it.
+ */
+data class DiaCalloutStation(
+    val key: String,
+    val stationX: Float,
+    val label: DualLabel,
+    val labelWidth: Float,
+)
+
+/** A fully placed callout: label centre/row/top plus its leader polyline (2–4 vertices). */
+data class PlacedDiaCallout(
+    val key: String,
+    val stationX: Float,
+    val labelCx: Float,
+    val row: Int,
+    val labelTopY: Float,
+    val label: DualLabel,
+    val labelWidth: Float,
+    val leader: List<LeaderVertex>,
+)
+
+/**
+ * Phase 1 — horizontal solve (rows + label x). Purely horizontal so callers can reserve
+ * vertical band height from [rowCount] BEFORE fixing the shaft/strip vertical layout, then
+ * call [finish] once the row-0 top y is known. Mirrors `RunoutBubblePlan`'s two-phase shape.
+ */
+class DiaCalloutPlan internal constructor(
+    /** Stations sorted by stationX — parallel to [labelCx] and [rows]. */
+    val stations: List<DiaCalloutStation>,
+    val labelCx: FloatArray,
+    val rows: IntArray,
+    /** True when two rows couldn't fit the band width and spacing was compressed to fit. */
+    val compressed: Boolean,
+) {
+    /** Number of label rows used: 0 (no stations), 1, or 2. */
+    val rowCount: Int = (rows.maxOrNull() ?: -1) + 1
+
+    /** Height of the label rows alone (no leader region): rows × text height + inter-row gaps. */
+    fun labelsHeightPt(labelTextHeight: Float, rowGap: Float): Float =
+        if (rowCount == 0) 0f else rowCount * labelTextHeight + (rowCount - 1) * rowGap
+
+    /** Total band height below the surface: leader drop region + the label rows. */
+    fun bandHeightPt(labelTextHeight: Float, rowGap: Float, leaderLen: Float): Float =
+        if (rowCount == 0) 0f else leaderLen + labelsHeightPt(labelTextHeight, rowGap)
+
+    /**
+     * Phase 2 — fix vertical positions and route leaders.
+     *
+     * @param row0Top       Top y of the row-0 label band.
+     * @param labelTextHeight One label row's text height (row pitch adds [rowGap]).
+     * @param rowGap        Vertical gap between the two label rows.
+     * @param surfaceYAt    Drawn bottom-surface y at a station (by sorted-station index) —
+     *                      leaders originate just below it.
+     * @param leaderStartGap Clear gap between the surface and the leader's first vertex.
+     */
+    fun finish(
+        row0Top: Float,
+        labelTextHeight: Float,
+        rowGap: Float,
+        surfaceYAt: (Int) -> Float,
+        leaderStartGap: Float = 1f,
+    ): List<PlacedDiaCallout> {
+        val n = stations.size
+        if (n == 0) return emptyList()
+        val surfaceY = FloatArray(n) { surfaceYAt(it) }
+        // Elbow line just above the row-0 label tops; the common departure line sits at the
+        // deepest surface (or is pulled up to the elbow when the band is squeezed).
+        val elbowY = row0Top - 2f
+        val departY = min(surfaceY.max() + leaderStartGap, elbowY)
+        fun rowTop(r: Int) = row0Top + r * (labelTextHeight + rowGap)
+
+        return List(n) { i ->
+            val s = stations[i]
+            val startY = min(surfaceY[i] + leaderStartGap, departY)
+            val leader = buildList {
+                add(LeaderVertex(s.stationX, startY))
+                if (departY > startY + 0.01f) add(LeaderVertex(s.stationX, departY))
+                if (rows[i] == 0) {
+                    add(LeaderVertex(labelCx[i], rowTop(0) - 1f))
+                } else {
+                    add(LeaderVertex(labelCx[i], elbowY))
+                    add(LeaderVertex(labelCx[i], rowTop(1) - 1f))
+                }
+            }
+            PlacedDiaCallout(
+                key = s.key,
+                stationX = s.stationX,
+                labelCx = labelCx[i],
+                row = rows[i],
+                labelTopY = rowTop(rows[i]),
+                label = s.label,
+                labelWidth = s.labelWidth,
+                leader = leader,
+            )
+        }
+    }
+}
+
+/**
+ * Solve rows and label x positions for all stations (see the file KDoc for the rules).
+ * [contentLeft]/[contentRight] bound the label boxes; [minGap] is the minimum clear
+ * horizontal distance kept between label edges (and between a leader drop and a foreign
+ * label edge).
+ */
+fun planDiaCallouts(
+    stations: List<DiaCalloutStation>,
+    contentLeft: Float,
+    contentRight: Float,
+    minGap: Float,
+): DiaCalloutPlan {
+    val sorted = stations.sortedBy { it.stationX }
+    val n = sorted.size
+    if (n == 0) return DiaCalloutPlan(sorted, FloatArray(0), IntArray(0), compressed = false)
+
+    val w = FloatArray(n) { sorted[it].labelWidth }
+    val desired = FloatArray(n) { sorted[it].stationX }
+
+    fun gapsFor(rows: IntArray) = FloatArray(max(n - 1, 0)) { i ->
+        if (rows[i + 1] == rows[i]) (w[i] + w[i + 1]) * 0.5f + minGap
+        else max(w[i], w[i + 1]) * 0.5f + minGap
+    }
+
+    // Bounds check in u-space (u_i = x_i − g_i with g the cumulative gap chain): feasible iff
+    // the tightest lower bound ≤ the tightest upper bound. Label half-widths vary, so every
+    // index contributes a candidate bound (unlike the fixed-radius runout case).
+    fun feasible(gaps: FloatArray): Boolean {
+        var g = 0f
+        var lo = Float.NEGATIVE_INFINITY
+        var hi = Float.POSITIVE_INFINITY
+        for (i in 0 until n) {
+            if (i > 0) g += gaps[i - 1]
+            lo = max(lo, contentLeft + w[i] * 0.5f - g)
+            hi = min(hi, contentRight - w[i] * 0.5f - g)
+        }
+        return lo <= hi
+    }
+
+    val singleRows = IntArray(n)
+    var rows = singleRows
+    var gaps = gapsFor(singleRows)
+    var compressed = false
+    if (n > 1 && !feasible(gaps)) {
+        rows = IntArray(n) { it % 2 }
+        gaps = gapsFor(rows)
+        if (!feasible(gaps)) {
+            // Degenerate: compress the gap chain uniformly until the chain itself fits the
+            // width between the two edge labels' half-widths. Clearance guarantees are void.
+            compressed = true
+            val chain = gaps.sum()
+            val room = (contentRight - contentLeft) - (w[0] + w[n - 1]) * 0.5f
+            if (chain > 0f && room > 0f && chain > room) {
+                val f = room / chain
+                for (i in gaps.indices) gaps[i] *= f
+            }
+        }
+    }
+
+    // Least-squares x fit under the gap chain + bounds (same PAVA substitution as
+    // RunoutBubbleLayout.solveBubbleX, with per-index bounds folded to two constants).
+    val g = FloatArray(n)
+    for (i in 1 until n) g[i] = g[i - 1] + gaps[i - 1]
+    val u = isotonicNonDecreasing(DoubleArray(n) { (desired[it] - g[it]).toDouble() })
+    var lo = Double.NEGATIVE_INFINITY
+    var hi = Double.POSITIVE_INFINITY
+    for (i in 0 until n) {
+        lo = max(lo, (contentLeft + w[i] * 0.5f - g[i]).toDouble())
+        hi = min(hi, (contentRight - w[i] * 0.5f - g[i]).toDouble())
+    }
+    hi = max(hi, lo)
+    val x = FloatArray(n) { i -> ((u[i].coerceIn(lo, hi)) + g[i]).toFloat() }
+
+    return DiaCalloutPlan(sorted, x, rows, compressed)
+}

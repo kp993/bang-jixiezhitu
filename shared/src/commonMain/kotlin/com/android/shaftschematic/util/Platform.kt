@@ -1,1 +1,51 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsCgovKioKICogVGhlIGZldyBwbGF0Zm9ybSBjYWxscyB0aGUgY29tbW9uIGNvcmUgbmVlZHMuIEVhY2ggaXMgZGVsaWJlcmF0ZWx5IG5hcnJvdywgYW5kIGVhY2ggQW5kcm9pZAogKiBgYWN0dWFsYCBpcyB0aGUgZXhhY3QgSlZNIGV4cHJlc3Npb24gaXRzIGNhbGxlcnMgdXNlZCBiZWZvcmUgdGhleSBiZWNhbWUgY29tbW9uIGNvZGUg4oCUIGEKICogcHJpbnRlZCBkaW1lbnNpb24sIGEgY29tcG9uZW50IGlkIG9yIGEgZHJhd24gYW5nbGUgbXVzdCBjb21lIG91dCBiaXQtZm9yLWJpdCB0aGUgc2FtZSBvbiBBbmRyb2lkLgogKgogKiBEbyBub3QgcmVwbGFjZSBvbmUgb2YgdGhlc2Ugd2l0aCBhIGhhbmQtd3JpdHRlbiBjb21tb24gaW1wbGVtZW50YXRpb246IGBTdHJpbmcuZm9ybWF0YCdzCiAqIEhBTEZfVVAgcm91bmRpbmcgb2YgdGhlIGV4YWN0IGJpbmFyeSB2YWx1ZSwgYE1hdGgucm91bmRgJ3MgTmFOLXRvLTAsIGFuZCB0aGUgcGxhdGZvcm0ncyBvd24KICogYHRvUmFkaWFuc2AgYXNzb2NpYXRpb24gYXJlIHdoYXQgZXZlcnkgc3RvcmVkIHNoZWV0IHdhcyBwcmludGVkIHdpdGguCiAqLwoKLyoqIEEgcmFuZG9tIFJGQyA0MTIyIFVVSUQgaW4gaXRzIGNhbm9uaWNhbCBsb3dlcmNhc2UgMzYtY2hhcmFjdGVyIGZvcm0g4oCUIGEgbmV3IGNvbXBvbmVudCBpZC4gKi8KZXhwZWN0IGZ1biByYW5kb21VdWlkU3RyaW5nKCk6IFN0cmluZwoKLyoqCiAqIFt2YWx1ZV0gZml4ZWQtcG9pbnQgd2l0aCBbZGVjaW1hbHNdIHBsYWNlcyBpbiB0aGUgVVMgbG9jYWxlIOKAlCBgU3RyaW5nLmZvcm1hdChMb2NhbGUuVVMsCiAqICIlLjxkZWNpbWFscz5mIiwgdmFsdWUpYCBvbiBBbmRyb2lkLgogKi8KZXhwZWN0IGZ1biBmb3JtYXRGaXhlZFVzKHZhbHVlOiBEb3VibGUsIGRlY2ltYWxzOiBJbnQpOiBTdHJpbmcKCi8qKiBUaGUgW0Zsb2F0XSBvdmVybG9hZCBvZiBbZm9ybWF0Rml4ZWRVc10sIGtlZXBpbmcgdGhlIGFyZ3VtZW50J3MgYm94ZWQgdHlwZSBhcyB0aGUgSlZNIHNlZXMgaXQuICovCmV4cGVjdCBmdW4gZm9ybWF0Rml4ZWRVcyh2YWx1ZTogRmxvYXQsIGRlY2ltYWxzOiBJbnQpOiBTdHJpbmcKCi8qKiBgTWF0aC5yb3VuZChmbG9hdClgOiBoYWxmIHVwLCBOYU4g4oaSIDAsIGluZmluaXRpZXMgY2xhbXBlZCB0byB0aGUgW0ludF0gcmFuZ2UuICovCmV4cGVjdCBmdW4gbWF0aFJvdW5kKHg6IEZsb2F0KTogSW50CgovKiogYE1hdGgucm91bmQoZG91YmxlKWA6IGhhbGYgdXAsIE5hTiDihpIgMCwgaW5maW5pdGllcyBjbGFtcGVkIHRvIHRoZSBbTG9uZ10gcmFuZ2UuICovCmV4cGVjdCBmdW4gbWF0aFJvdW5kKHg6IERvdWJsZSk6IExvbmcKCi8qKiBgTWF0aC50b1JhZGlhbnNgIOKAlCB0aGUgcGxhdGZvcm0ncyBvd24gYXJpdGhtZXRpYywgc28gZHJhd24gZ2VvbWV0cnkga2VlcHMgaXRzIGxhc3QgYml0LiAqLwpleHBlY3QgZnVuIG1hdGhUb1JhZGlhbnMoYW5nZGVnOiBEb3VibGUpOiBEb3VibGUKCi8qKiBgTWF0aC50b0RlZ3JlZXNgIOKAlCB0aGUgcGxhdGZvcm0ncyBvd24gYXJpdGhtZXRpYywgc28gZHJhd24gZ2VvbWV0cnkga2VlcHMgaXRzIGxhc3QgYml0LiAqLwpleHBlY3QgZnVuIG1hdGhUb0RlZ3JlZXMoYW5ncmFkOiBEb3VibGUpOiBEb3VibGUKCi8qKiBXYWxsLWNsb2NrIG1pbGxpc2Vjb25kcyBzaW5jZSB0aGUgZXBvY2gg4oCUIGBTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKWAgb24gQW5kcm9pZC4gKi8KZXhwZWN0IGZ1biBjdXJyZW50VGltZU1pbGxpcygpOiBMb25nCgovKioKICogW3ZhbHVlXSBmaXhlZC1wb2ludCB3aXRoIFtkZWNpbWFsc10gcGxhY2VzIGluIHRoZSBkZXZpY2UncyBkZWZhdWx0IGxvY2FsZSDigJQKICogYCIlLjxkZWNpbWFscz5mIi5mb3JtYXQodmFsdWUpYCBvbiBBbmRyb2lkLiBGb3IgZGlhZ25vc3RpYyB0ZXh0IG9ubHk7IGEgcHJpbnRlZCB2YWx1ZSB0YWtlcwogKiBbZm9ybWF0Rml4ZWRVc10uCiAqLwpleHBlY3QgZnVuIGZvcm1hdEZpeGVkRGVmYXVsdExvY2FsZSh2YWx1ZTogRG91YmxlLCBkZWNpbWFsczogSW50KTogU3RyaW5nCgovKiogVGhlIFtGbG9hdF0gb3ZlcmxvYWQgb2YgW2Zvcm1hdEZpeGVkRGVmYXVsdExvY2FsZV0sIGtlZXBpbmcgdGhlIGFyZ3VtZW50J3MgYm94ZWQgdHlwZS4gKi8KZXhwZWN0IGZ1biBmb3JtYXRGaXhlZERlZmF1bHRMb2NhbGUodmFsdWU6IEZsb2F0LCBkZWNpbWFsczogSW50KTogU3RyaW5nCgovKiogQSBzb3J0ZWQsIGRlLWR1cGxpY2F0ZWQgbXV0YWJsZSBzZXQgaG9sZGluZyBbYV0gYW5kIFtiXSDigJQgYHNvcnRlZFNldE9mKGEsIGIpYCBvbiBBbmRyb2lkLiAqLwpleHBlY3QgZnVuIHNvcnRlZEZsb2F0U2V0T2YoYTogRmxvYXQsIGI6IEZsb2F0KTogTXV0YWJsZVNldDxGbG9hdD4K
+package com.android.shaftschematic.util
+
+/**
+ * The few platform calls the common core needs. Each is deliberately narrow, and each Android
+ * `actual` is the exact JVM expression its callers used before they became common code — a
+ * printed dimension, a component id or a drawn angle must come out bit-for-bit the same on Android.
+ *
+ * Do not replace one of these with a hand-written common implementation: `String.format`'s
+ * HALF_UP rounding of the exact binary value, `Math.round`'s NaN-to-0, and the platform's own
+ * `toRadians` association are what every stored sheet was printed with.
+ */
+
+/** A random RFC 4122 UUID in its canonical lowercase 36-character form — a new component id. */
+expect fun randomUuidString(): String
+
+/**
+ * [value] fixed-point with [decimals] places in the US locale — `String.format(Locale.US,
+ * "%.<decimals>f", value)` on Android.
+ */
+expect fun formatFixedUs(value: Double, decimals: Int): String
+
+/** The [Float] overload of [formatFixedUs], keeping the argument's boxed type as the JVM sees it. */
+expect fun formatFixedUs(value: Float, decimals: Int): String
+
+/** `Math.round(float)`: half up, NaN → 0, infinities clamped to the [Int] range. */
+expect fun mathRound(x: Float): Int
+
+/** `Math.round(double)`: half up, NaN → 0, infinities clamped to the [Long] range. */
+expect fun mathRound(x: Double): Long
+
+/** `Math.toRadians` — the platform's own arithmetic, so drawn geometry keeps its last bit. */
+expect fun mathToRadians(angdeg: Double): Double
+
+/** `Math.toDegrees` — the platform's own arithmetic, so drawn geometry keeps its last bit. */
+expect fun mathToDegrees(angrad: Double): Double
+
+/** Wall-clock milliseconds since the epoch — `System.currentTimeMillis()` on Android. */
+expect fun currentTimeMillis(): Long
+
+/**
+ * [value] fixed-point with [decimals] places in the device's default locale —
+ * `"%.<decimals>f".format(value)` on Android. For diagnostic text only; a printed value takes
+ * [formatFixedUs].
+ */
+expect fun formatFixedDefaultLocale(value: Double, decimals: Int): String
+
+/** The [Float] overload of [formatFixedDefaultLocale], keeping the argument's boxed type. */
+expect fun formatFixedDefaultLocale(value: Float, decimals: Int): String
+
+/** A sorted, de-duplicated mutable set holding [a] and [b] — `sortedSetOf(a, b)` on Android. */
+expect fun sortedFloatSetOf(a: Float, b: Float): MutableSet<Float>

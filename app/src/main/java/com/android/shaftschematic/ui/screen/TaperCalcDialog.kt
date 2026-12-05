@@ -1,1 +1,369 @@
-Ly8gZmlsZTogYXBwL3NyYy9tYWluL2phdmEvY29tL2FuZHJvaWQvc2hhZnRzY2hlbWF0aWMvdWkvc2NyZWVuL1RhcGVyQ2FsY0RpYWxvZy5rdApwYWNrYWdlIGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnVpLnNjcmVlbgoKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQXJyYW5nZW1lbnQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQ29sdW1uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LlJvdwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5maWxsTWF4V2lkdGgKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5yZW1lbWJlclNjcm9sbFN0YXRlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24udGV4dC5LZXlib2FyZEFjdGlvbnMKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi50ZXh0LktleWJvYXJkT3B0aW9ucwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnZlcnRpY2FsU2Nyb2xsCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsLmljb25zLkljb25zCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsLmljb25zLmZpbGxlZC5DaGVjawppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuQnV0dG9uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5JY29uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5JY29uQnV0dG9uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5Mb2NhbFRleHRTdHlsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuTWF0ZXJpYWxUaGVtZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuT3V0bGluZWRUZXh0RmllbGQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLk91dGxpbmVkVGV4dEZpZWxkRGVmYXVsdHMKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlRleHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlRleHRCdXR0b24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuZ2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5tdXRhYmxlU3RhdGVPZgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnNhdmVhYmxlLmxpc3RTYXZlcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnNhdmVhYmxlLnJlbWVtYmVyU2F2ZWFibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5zZXRWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5wbGF0Zm9ybS50ZXN0VGFnCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnNlbWFudGljcy5zZW1hbnRpY3MKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuc2VtYW50aWNzLnN0YXRlRGVzY3JpcHRpb24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5Bbm5vdGF0ZWRTdHJpbmcKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5mb250LkZvbnRTdHlsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS50ZXh0LmlucHV0LkltZUFjdGlvbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS50ZXh0LmlucHV0LktleWJvYXJkVHlwZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS50ZXh0LmlucHV0Lk9mZnNldE1hcHBpbmcKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5pbnB1dC5UcmFuc2Zvcm1lZFRleHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5pbnB1dC5WaXN1YWxUcmFuc2Zvcm1hdGlvbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS50ZXh0LnN0eWxlLlRleHRPdmVyZmxvdwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LmRwCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbC5TaGFmdFNwZWMKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnVpLmlucHV0LlRhcGVyQ2FsY1ZhbHVlcwppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudWkuaW5wdXQudG9BcHBseVZhbHVlcwppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudXRpbC5UYXBlckNhbGNFbnRyaWVzCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsLlRhcGVyUmF0ZUVudHJ5CmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsLlRhcGVyQ2FsY0ZpZWxkCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsLlRhcGVyQ2FsY0ZpZWxkU3RhdGUKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnV0aWwuVW5pdFN5c3RlbQppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudXRpbC5wcmVzZW50VGFwZXJDYWxjCgovKioKICogVGFwZXJDYWxjRGlhbG9nIOKAlCBzdGFuZGFsb25lIHRhcGVyIHNvbHZlcjogZW50ZXIgYW55IHRocmVlIG9mIEwuRS5ULiAvIFMuRS5ULiAvIGxlbmd0aCAvCiAqIHJhdGUsIHRhcCBDYWxjdWxhdGUsIGFuZCByZWFkIHRoZSBmb3VydGggSU4gaXRzIG93biBmaWVsZC4KICoKICogU2FtZSB0b29sIHBvc3R1cmUgYXMgW0JvcmVLZXl3YXlDYWxjRGlhbG9nXSBhbmQgW1VuaXRDb252ZXJ0ZXJEaWFsb2ddIHdoaWxlIGl0IGNhbGN1bGF0ZXM6IGl0CiAqIHN0b3JlcyBub3RoaW5nIChmaWVsZHMgc3RhcnQgYmxhbmsgZXZlcnkgb3BlbiksIG1hcmtzIG5vdGhpbmcgZGlydHksIGFuZCBwcmludHMgb24gbm8gc2hlZXQuIFRoZQogKiBvbmUgd2F5IGl0IHJlYWNoZXMgdGhlIGRvY3VtZW50IGlzIEFwcGx5LCB3aGljaCB0YWtlcyB0aGUgcGxhY2Ugb2YgQ2FsY3VsYXRlIG9uY2UgYSB0YXBlciBpcwogKiBzb2x2ZWQgYW5kIGFza3Mgd2hlcmUgdGhlIHZhbHVlcyBnbyAoW1RhcGVyQ2FsY0FwcGx5RGlhbG9nXSkgYmVmb3JlIGFueXRoaW5nIGlzIHdyaXR0ZW4uIEl0IHN0YXlzCiAqIGluIHRoYXQgc2xvdCBmb3IgdGhlIHNhbWUgcmVhc29uIENhbGN1bGF0ZSBkb2VzOiBhYm92ZSB0aGUga2V5Ym9hcmQuIEEgZG91YmxlIHRhcCBvbiBDYWxjdWxhdGUKICogY2FuIG9ubHkgb3BlbiB0aGF0IHF1ZXN0aW9uLgogKgogKiBCdXR0b24tZHJpdmVuLCBieSBvbi1kZXZpY2UgcmVxdWVzdDogYSB2YWx1ZSBhcHBlYXJpbmcgYXQgdGhlIGJvdHRvbSB3aGlsZSB0eXBpbmcgcmVhZCBhcwogKiB0aGUgY2FsY3VsYXRvciBhbnN3ZXJpbmcgYSBxdWVzdGlvbiB0aGF0IGhhZCBub3QgYmVlbiBhc2tlZCB5ZXQuIENhbGN1bGF0ZSBpcyB0aGUgb25lCiAqIHRyaWdnZXIuIFRoZSBkZXJpdmVkIHZhbHVlIHNob3dzIGFzIGFuIGl0YWxpYyB2YWx1ZSBpbnNpZGUgdGhlIEVNUFRZLCBoaWdobGlnaHRlZCBmaWVsZCDigJQKICogZHJhd24sIG5ldmVyIHN0b3JlZCBhcyB0ZXh0LCBzbyB0aGUgZmllbGQgc3RpbGwgaG9sZHMgb25seSB3aGF0IHRoZSB1c2VyIHR5cGVkIChnb2xkZW4gcnVsZSkKICogYW5kIHR5cGluZyBvdmVyIGl0IG5lZWRzIG5vIGNsZWFyaW5nLiBUaGUg4pyTIGJlc2lkZSBpdCBLRUVQUyB0aGUgdmFsdWUgYXMgYW4gaW5wdXQsIGFuCiAqIGV4cGxpY2l0IGFjdCB0aGF0IGxldHMgb25lIGFuc3dlciBmZWVkIHRoZSBuZXh0IHF1ZXN0aW9uIChmaW5kIHRoZSByYXRlLCBrZWVwIGl0LCBjbGVhciB0aGUKICogbGVuZ3RoLCBmaW5kIHRoZSBsZW5ndGggZm9yIGEgbmV3IHNtYWxsIGVuZCkuCiAqCiAqIEEgY2FsY3VsYXRlZCBzdGF0ZSBpcyBhIHNuYXBzaG90IG9mIHRoZSBlbnRyaWVzIGl0IHdhcyBjb21wdXRlZCBmcm9tOiB0aGUgbW9tZW50IGFueSBlbnRyeQogKiBvciB0aGUgdW5pdCBjaGFuZ2VzLCB0aGUgc25hcHNob3Qgbm8gbG9uZ2VyIG1hdGNoZXMgYW5kIHRoZSBwcmV2aWV3LCB0aGUgcmVkIG91dGxpbmVzIGFuZCB0aGUKICogbWVzc2FnZSBhbGwgZHJvcCDigJQgYSBudW1iZXIgdGhhdCBubyBsb25nZXIgZm9sbG93cyBmcm9tIHRoZSBmaWVsZHMgaXMgbmV2ZXIgbGVmdCBvbiBzY3JlZW4uCiAqIFRoZSBkaXNwbGF5IHJ1bGVzIHRoZW1zZWx2ZXMgYXJlIHB1cmUgKGB1dGlsL1RhcGVyQ2FsY1ByZXNlbnRhdGlvbi5rdGApIGFuZCB0ZXN0ZWQgdGhlcmUsCiAqIGJlY2F1c2UgdGhpcyBkaWFsb2cgY2Fubm90IGJlIGhvc3RlZCB1bmRlciB0aGUgUm9ib2xlY3RyaWMgaGFybmVzcy4KICoKICogVGhlIGBpbiB8IG1tYCBjaGlwcyBsYWJlbCB0aGUgRU5UUlkgdW5pdCBhbmQgYXJlIHVuaXQtcmVpbnRlcnByZXRpbmcsIG5vdCBjb252ZXJ0aW5nOiB0eXBlZAogKiBudW1iZXJzIGFyZSBzaW1wbHkgcmVhZCBpbiB0aGUgc2VsZWN0ZWQgdW5pdCAoZGVmYXVsdGVkIGZyb20gdGhlIGRvY3VtZW50KS4gVGhlIHJhdGUgaXRzZWxmCiAqIGlzIGRpbWVuc2lvbmxlc3MsIHNvIGl0IG1lYW5zIHRoZSBzYW1lIHRoaW5nIHVuZGVyIGVpdGhlciBjaGlwOyBvbmx5IHRoZSBpbmNoZXMtcGVyLWZvb3QKICogbGluZSB1bmRlciBpdCwgd2hpY2ggaXMgaW5jaC1kcmF3aW5nIHNob3Agbm90YXRpb24sIGlzIHVuaXQtc3BlY2lmaWMuCiAqCiAqIFB1cmUgc29sdmUgYW5kIGZvcm1hdHRpbmcgaW4gYHV0aWwvVGFwZXJDYWxjTWF0aC5rdGA7IHRoZSByYXRlIGNvbnZlbnRpb24gYW5kIHRoZSAzJQogKiBjb21tb24tcmF0ZSB0b2xlcmFuY2Ugc3RheSBpbiBgdXRpbC9UYXBlclJhdGVBdXRvLmt0YC4KICovCkBDb21wb3NhYmxlCmludGVybmFsIGZ1biBUYXBlckNhbGNEaWFsb2coCiAgICBkZWZhdWx0VW5pdDogVW5pdFN5c3RlbSwKICAgIC8qKiBUaGUgZHJhd2luZyBBcHBseSB3cml0ZXMgdG87IHJlYWQgb25seSBmb3IgdGhlIHF1ZXN0aW9uIEFwcGx5IGFza3MuICovCiAgICBzcGVjOiBTaGFmdFNwZWMsCiAgICBzZWxlY3RlZENvbXBvbmVudElkOiBTdHJpbmc/LAogICAgLyoqIE5hbWVzIHRoYXQgZHJhd2luZyBvbmNlIHRoZSBkb2N1bWVudCBoYXMgdHdvOyBgbnVsbGAgd2hpbGUgaXQgaGFzIG9uZS4gKi8KICAgIGRyYXdpbmdMYWJlbDogU3RyaW5nPywKICAgIG9uQXBwbHk6IChUYXBlckNhbGNDaG9pY2UsIFRhcGVyQ2FsY1ZhbHVlcykgLT4gVW5pdCwKICAgIG9uRGlzbWlzczogKCkgLT4gVW5pdCwKKSB7CiAgICAvLyAiUmF0ZSBhcyIgb3BlbnMgb24gdGhlIHByaW50IHNldHRpbmcgKGBQZGZQcmVmcy50YXBlclJhdGVQZXJGb290YCksIGxpa2UgdGhlIHRhcGVyIGNhcmQuCiAgICB2YWwgaW5pdGlhbFJhdGVFbnRyeSA9IGlmIChMb2NhbFRhcGVyUmF0ZVBlckZvb3QuY3VycmVudCkgVGFwZXJSYXRlRW50cnkuUEVSX0ZPT1QgZWxzZSBUYXBlclJhdGVFbnRyeS5SQVRJTwogICAgdmFyIGVudHJpZXMgYnkgcmVtZW1iZXJTYXZlYWJsZShzdGF0ZVNhdmVyID0gVGFwZXJDYWxjRW50cmllc05vbk51bGxTYXZlcikgewogICAgICAgIG11dGFibGVTdGF0ZU9mKFRhcGVyQ2FsY0VudHJpZXModW5pdCA9IGRlZmF1bHRVbml0LCByYXRlRW50cnkgPSBpbml0aWFsUmF0ZUVudHJ5KSkKICAgIH0KICAgIC8vIFRoZSBlbnRyaWVzIENhbGN1bGF0ZSB3YXMgbGFzdCB0YXBwZWQgb24uIEVxdWFsaXR5IHdpdGggdGhlIGxpdmUgZW50cmllcyBpcyB3aGF0ICJoYXMKICAgIC8vIGJlZW4gY2FsY3VsYXRlZCIgbWVhbnMsIHNvIGFuIGVkaXQgaW52YWxpZGF0ZXMgdGhlIHJlc3VsdCB3aXRob3V0IGFueSBjbGVhcmluZyBjb2RlLgogICAgdmFyIGNhbGN1bGF0ZWRGb3IgYnkgcmVtZW1iZXJTYXZlYWJsZShzdGF0ZVNhdmVyID0gVGFwZXJDYWxjRW50cmllc1NhdmVyKSB7CiAgICAgICAgbXV0YWJsZVN0YXRlT2Y8VGFwZXJDYWxjRW50cmllcz8+KG51bGwpCiAgICB9CiAgICB2YWwgY2FsY3VsYXRlZCA9IGNhbGN1bGF0ZWRGb3IgPT0gZW50cmllcwogICAgdmFsIHNob3duID0gcHJlc2VudFRhcGVyQ2FsYyhlbnRyaWVzLCBjYWxjdWxhdGVkKQogICAgdmFsIGNhbGN1bGF0ZSA9IHsgY2FsY3VsYXRlZEZvciA9IGVudHJpZXMgfQogICAgdmFyIGFwcGx5T3BlbiBieSByZW1lbWJlclNhdmVhYmxlIHsgbXV0YWJsZVN0YXRlT2YoZmFsc2UpIH0KICAgIHZhbCBhcHBsaWNhYmxlID0gc2hvd24uYXBwbGljYWJsZQoKICAgIEltZVJlc2l6aW5nQWxlcnREaWFsb2coCiAgICAgICAgb25EaXNtaXNzUmVxdWVzdCA9IG9uRGlzbWlzcywKICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLnRlc3RUYWcoInRhcGVyX2NhbGNfZGlhbG9nIiksCiAgICAgICAgdGl0bGUgPSB7IFRleHQoIlRhcGVyIGNhbGN1bGF0b3IiKSB9LAogICAgICAgIHRleHQgPSB7CiAgICAgICAgICAgIENvbHVtbigKICAgICAgICAgICAgICAgIE1vZGlmaWVyLnZlcnRpY2FsU2Nyb2xsKHJlbWVtYmVyU2Nyb2xsU3RhdGUoKSksCiAgICAgICAgICAgICAgICB2ZXJ0aWNhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnkoOC5kcCksCiAgICAgICAgICAgICkgewogICAgICAgICAgICAgICAgVGV4dCgKICAgICAgICAgICAgICAgICAgICAiRW50ZXIgYW55IHRocmVlIG9mIHRoZSBmb3VyIHZhbHVlcyBhbmQgdGFwIENhbGN1bGF0ZTsgdGhlIGZvdXJ0aCBhcHBlYXJzICIgKwogICAgICAgICAgICAgICAgICAgICAgICAiaW4gaXRzIGZpZWxkLiBFbnRlciBhbGwgZm91ciB0byBjaGVjayB0aGVtIGFnYWluc3QgZWFjaCBvdGhlci4gQXBwbHkgIiArCiAgICAgICAgICAgICAgICAgICAgICAgICJ0aGVuIHB1dHMgdGhlIGFuc3dlciBvbiBhIHRhcGVyIG9uIHRoZSBzaGFmdC4iLAogICAgICAgICAgICAgICAgICAgIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmJvZHlTbWFsbCwKICAgICAgICAgICAgICAgICAgICBjb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUub25TdXJmYWNlVmFyaWFudCwKICAgICAgICAgICAgICAgICkKCiAgICAgICAgICAgICAgICBVbml0Q2hpcFJvdyh1bml0ID0gZW50cmllcy51bml0LCBvblNlbGVjdCA9IHsgZW50cmllcyA9IGVudHJpZXMuY29weSh1bml0ID0gaXQpIH0pCiAgICAgICAgICAgICAgICBpZiAoZW50cmllcy51bml0ID09IFVuaXRTeXN0ZW0uSU5DSEVTKSB7CiAgICAgICAgICAgICAgICAgICAgVGFwZXJSYXRlRW50cnlDaGlwcygKICAgICAgICAgICAgICAgICAgICAgICAgZW50cnkgPSBlbnRyaWVzLmVmZmVjdGl2ZVJhdGVFbnRyeSwKICAgICAgICAgICAgICAgICAgICAgICAgb25TZWxlY3QgPSB7IGVudHJpZXMgPSBlbnRyaWVzLmNvcHkocmF0ZUVudHJ5ID0gaXQpIH0sCiAgICAgICAgICAgICAgICAgICAgICAgIHRhZ1ByZWZpeCA9ICJ0YXBlcl9jYWxjIiwKICAgICAgICAgICAgICAgICAgICAgICAgbGFiZWxBYm92ZSA9IHRydWUsCiAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgIFRhcGVyRW50cnlGaWVsZCgKICAgICAgICAgICAgICAgICAgICBmaWVsZCA9IFRhcGVyQ2FsY0ZpZWxkLkxBUkdFX0RJQSwKICAgICAgICAgICAgICAgICAgICBsYWJlbCA9ICJMYXJnZSBlbmQgw5ggKEwuRS5ULikiLAogICAgICAgICAgICAgICAgICAgIGVudHJpZXMgPSBlbnRyaWVzLAogICAgICAgICAgICAgICAgICAgIHN0YXRlID0gc2hvd24uZmllbGQoVGFwZXJDYWxjRmllbGQuTEFSR0VfRElBKSwKICAgICAgICAgICAgICAgICAgICBvbkNoYW5nZSA9IHsgZW50cmllcyA9IGVudHJpZXMud2l0aChUYXBlckNhbGNGaWVsZC5MQVJHRV9ESUEsIGl0KSB9LAogICAgICAgICAgICAgICAgICAgIG9uQ2FsY3VsYXRlID0gY2FsY3VsYXRlLAogICAgICAgICAgICAgICAgICAgIHRhZyA9ICJ0YXBlcl9jYWxjX2xldCIsCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICBUYXBlckVudHJ5RmllbGQoCiAgICAgICAgICAgICAgICAgICAgZmllbGQgPSBUYXBlckNhbGNGaWVsZC5TTUFMTF9ESUEsCiAgICAgICAgICAgICAgICAgICAgbGFiZWwgPSAiU21hbGwgZW5kIMOYIChTLkUuVC4pIiwKICAgICAgICAgICAgICAgICAgICBlbnRyaWVzID0gZW50cmllcywKICAgICAgICAgICAgICAgICAgICBzdGF0ZSA9IHNob3duLmZpZWxkKFRhcGVyQ2FsY0ZpZWxkLlNNQUxMX0RJQSksCiAgICAgICAgICAgICAgICAgICAgb25DaGFuZ2UgPSB7IGVudHJpZXMgPSBlbnRyaWVzLndpdGgoVGFwZXJDYWxjRmllbGQuU01BTExfRElBLCBpdCkgfSwKICAgICAgICAgICAgICAgICAgICBvbkNhbGN1bGF0ZSA9IGNhbGN1bGF0ZSwKICAgICAgICAgICAgICAgICAgICB0YWcgPSAidGFwZXJfY2FsY19zZXQiLAogICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgUm93KGhvcml6b250YWxBcnJhbmdlbWVudCA9IEFycmFuZ2VtZW50LnNwYWNlZEJ5KDguZHApKSB7CiAgICAgICAgICAgICAgICAgICAgQ29sdW1uKE1vZGlmaWVyLndlaWdodCgxZikpIHsKICAgICAgICAgICAgICAgICAgICAgICAgVGFwZXJFbnRyeUZpZWxkKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgZmllbGQgPSBUYXBlckNhbGNGaWVsZC5MRU5HVEgsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBsYWJlbCA9ICJMZW5ndGgiLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgZW50cmllcyA9IGVudHJpZXMsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBzdGF0ZSA9IHNob3duLmZpZWxkKFRhcGVyQ2FsY0ZpZWxkLkxFTkdUSCksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBvbkNoYW5nZSA9IHsgZW50cmllcyA9IGVudHJpZXMud2l0aChUYXBlckNhbGNGaWVsZC5MRU5HVEgsIGl0KSB9LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgb25DYWxjdWxhdGUgPSBjYWxjdWxhdGUsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB0YWcgPSAidGFwZXJfY2FsY19sZW4iLAogICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIENvbHVtbihNb2RpZmllci53ZWlnaHQoMWYpKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIFRhcGVyRW50cnlGaWVsZCgKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGZpZWxkID0gVGFwZXJDYWxjRmllbGQuUkFURSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGxhYmVsID0gdGFwZXJDYWxjUmF0ZUZpZWxkTGFiZWwoZW50cmllcy5lZmZlY3RpdmVSYXRlRW50cnkpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgZW50cmllcyA9IGVudHJpZXMsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBzdGF0ZSA9IHNob3duLmZpZWxkKFRhcGVyQ2FsY0ZpZWxkLlJBVEUpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgb25DaGFuZ2UgPSB7IGVudHJpZXMgPSBlbnRyaWVzLndpdGgoVGFwZXJDYWxjRmllbGQuUkFURSwgaXQpIH0sCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBvbkNhbGN1bGF0ZSA9IGNhbGN1bGF0ZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRhZyA9ICJ0YXBlcl9jYWxjX3JhdGUiLAogICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgIHNob3duLm1lc3NhZ2U/LmxldCB7IG1zZyAtPgogICAgICAgICAgICAgICAgICAgIFRleHQoCiAgICAgICAgICAgICAgICAgICAgICAgIG1zZywKICAgICAgICAgICAgICAgICAgICAgICAgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkuYm9keVNtYWxsLAogICAgICAgICAgICAgICAgICAgICAgICBjb2xvciA9IGlmIChzaG93bi5tZXNzYWdlSXNFcnJvcikgTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5lcnJvcgogICAgICAgICAgICAgICAgICAgICAgICBlbHNlIE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUub25TdXJmYWNlVmFyaWFudCwKICAgICAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci50ZXN0VGFnKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgaWYgKHNob3duLm1lc3NhZ2VJc0Vycm9yKSAidGFwZXJfY2FsY19pc3N1ZSIgZWxzZSAidGFwZXJfY2FsY19yZXN1bHQiLAogICAgICAgICAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0sCiAgICAgICAgZGlzbWlzc0J1dHRvbiA9IHsKICAgICAgICAgICAgVGV4dEJ1dHRvbigKICAgICAgICAgICAgICAgIG9uQ2xpY2sgPSB7CiAgICAgICAgICAgICAgICAgICAgZW50cmllcyA9IFRhcGVyQ2FsY0VudHJpZXModW5pdCA9IGVudHJpZXMudW5pdCwgcmF0ZUVudHJ5ID0gZW50cmllcy5yYXRlRW50cnkpCiAgICAgICAgICAgICAgICAgICAgY2FsY3VsYXRlZEZvciA9IG51bGwKICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLnRlc3RUYWcoInRhcGVyX2NhbGNfY2xlYXIiKSwKICAgICAgICAgICAgKSB7IFRleHQoIkNsZWFyIikgfQogICAgICAgIH0sCiAgICAgICAgLy8gQ2FsY3VsYXRlIHJpZGVzIHRoZSBidXR0b24gcm93LCBmaWxsZWQgc28gaXQgcmVhZHMgYXMgdGhlIHByaW1hcnkgYWN0aW9uOiBhCiAgICAgICAgLy8gZnVsbC13aWR0aCBidXR0b24gdW5kZXIgdGhlIGZpZWxkcyBzY3JvbGxlZCBiZWhpbmQgdGhlIGtleWJvYXJkIHdoaWxlIGEgdmFsdWUgd2FzCiAgICAgICAgLy8gYmVpbmcgdHlwZWQgKG9uLWRldmljZSByZXBvcnQpLiBUaGUgcm93IHN0YXlzIG9uIHNjcmVlbiBhYm92ZSB0aGUgSU1FLgogICAgICAgIGNvbmZpcm1CdXR0b24gPSB7CiAgICAgICAgICAgIFJvdyhob3Jpem9udGFsQXJyYW5nZW1lbnQgPSBBcnJhbmdlbWVudC5zcGFjZWRCeSg4LmRwKSkgewogICAgICAgICAgICAgICAgVGV4dEJ1dHRvbihvbkNsaWNrID0gb25EaXNtaXNzLCBtb2RpZmllciA9IE1vZGlmaWVyLnRlc3RUYWcoInRhcGVyX2NhbGNfY2xvc2UiKSkgewogICAgICAgICAgICAgICAgICAgIFRleHQoIkNsb3NlIikKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGlmIChhcHBsaWNhYmxlICE9IG51bGwpIHsKICAgICAgICAgICAgICAgICAgICBCdXR0b24oCiAgICAgICAgICAgICAgICAgICAgICAgIG9uQ2xpY2sgPSB7IGFwcGx5T3BlbiA9IHRydWUgfSwKICAgICAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci50ZXN0VGFnKCJ0YXBlcl9jYWxjX2FwcGx5IiksCiAgICAgICAgICAgICAgICAgICAgKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIFRleHQoIkFwcGx54oCmIikKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIEJ1dHRvbihvbkNsaWNrID0gY2FsY3VsYXRlLCBtb2RpZmllciA9IE1vZGlmaWVyLnRlc3RUYWcoInRhcGVyX2NhbGNfY2FsY3VsYXRlIikpIHsKICAgICAgICAgICAgICAgICAgICAgICAgVGV4dCgiQ2FsY3VsYXRlIikKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9LAogICAgKQoKICAgIC8vIENvbXBvc2VkIGFmdGVyIHRoZSBjYWxjdWxhdG9yLCBzbyBpdHMgd2luZG93IHN0YWNrcyBvbiB0b3Agd2hlbiBhIHJvdGF0aW9uIHJlc3RvcmVzIGJvdGguCiAgICBpZiAoYXBwbHlPcGVuICYmIGFwcGxpY2FibGUgIT0gbnVsbCkgewogICAgICAgIHZhbCB2YWx1ZXMgPSBhcHBsaWNhYmxlLnRvQXBwbHlWYWx1ZXMoZW50cmllcykKICAgICAgICBUYXBlckNhbGNBcHBseURpYWxvZygKICAgICAgICAgICAgc3BlYyA9IHNwZWMsCiAgICAgICAgICAgIHZhbHVlcyA9IHZhbHVlcywKICAgICAgICAgICAgZW50cnlVbml0ID0gZW50cmllcy51bml0LAogICAgICAgICAgICBkb2N1bWVudFVuaXQgPSBkZWZhdWx0VW5pdCwKICAgICAgICAgICAgc2VsZWN0ZWRDb21wb25lbnRJZCA9IHNlbGVjdGVkQ29tcG9uZW50SWQsCiAgICAgICAgICAgIGRyYXdpbmdMYWJlbCA9IGRyYXdpbmdMYWJlbCwKICAgICAgICAgICAgb25Db25maXJtID0geyBjaG9pY2UgLT4gb25BcHBseShjaG9pY2UsIHZhbHVlcykgfSwKICAgICAgICAgICAgb25CYWNrID0geyBhcHBseU9wZW4gPSBmYWxzZSB9LAogICAgICAgICkKICAgIH0KfQoKLyoqCiAqIE9uZSBlbnRyeSBmaWVsZC4gQSBkZXJpdmVkIHZhbHVlIGlzIHNob3duIElOIHRoZSBib3gsIGluIHRoZSB2YWx1ZSBzbG90LCBpdGFsaWMgYW5kIGluIHRoZQogKiBwcmltYXJ5IGNvbG91ciwgb24gYSBoaWdobGlnaHRlZCBjb250YWluZXIg4oCUIHRoZSBoaWdobGlnaHQgaXMgd2hhdCBzYXlzICJnZW5lcmF0ZWQiLCBzbyB0aGUKICogbGFiZWwgbmV2ZXIgY2hhbmdlcy4gVHdvIG9uLWRldmljZSBmYWlsdXJlcyBydWxlIG91dCB0aGUgYWx0ZXJuYXRpdmVzOiBhICLigJQgY2FsY3VsYXRlZCIKICogbGFiZWwgd3JhcHBlZCBvdmVyIHRoZSB3aG9sZSBoYWxmLXdpZHRoIGJveCwgYW5kIGEgcGxhY2Vob2xkZXIsIHdoaWNoIE1hdGVyaWFsIDMgaGlkZXMgd2hpbGUKICogYW4gdW5mb2N1c2VkIGZpZWxkIGNhcnJpZXMgYSBsYWJlbCwgc28gdGhlIGFuc3dlciBuZXZlciBhcHBlYXJlZCAob24tZGV2aWNlIHJlcG9ydCkuCiAqCiAqIFRoZSBmaWVsZCdzIGB2YWx1ZWAgc3RheXMgZXhhY3RseSB3aGF0IHRoZSB1c2VyIHR5cGVkIChlbXB0eSB3aGlsZSBhIHZhbHVlIGlzIGRlcml2ZWQg4oCUCiAqIGdvbGRlbiBydWxlKTsgW0Rlcml2ZWRWYWx1ZVRyYW5zZm9ybWF0aW9uXSBvbmx5IGNoYW5nZXMgd2hhdCBpcyBEUkFXTiwgYW5kIG9ubHkgd2hpbGUgdGhlCiAqIHRleHQgaXMgZW1wdHksIHNvIHRoZSBmaXJzdCBrZXlzdHJva2UgcmV0dXJucyB0aGUgZmllbGQgdG8gcGxhaW4gZW50cnkuIFRoZSB0cmFuc2Zvcm1lZCB0ZXh0CiAqIGlzIGFsc28gd2hhdCB0aGUgZGVjb3JhdGlvbiBib3ggcmVhZHMgZm9yIGl0cyBmbG9hdCBzdGF0ZSwgd2hpY2gga2VlcHMgdGhlIGxhYmVsIGZsb2F0ZWQuCiAqIFRoZSDinJMgdHJhaWxpbmcgdGhlIHZhbHVlIGNvcGllcyBpdCBpbnRvIHRoZSBmaWVsZCBhcyB0eXBlZCB0ZXh0OyBmcm9tIHRoZW4gb24gaXQgaXMgdGhlCiAqIHVzZXIncyBudW1iZXIuCiAqLwpAQ29tcG9zYWJsZQpwcml2YXRlIGZ1biBUYXBlckVudHJ5RmllbGQoCiAgICBmaWVsZDogVGFwZXJDYWxjRmllbGQsCiAgICBsYWJlbDogU3RyaW5nLAogICAgZW50cmllczogVGFwZXJDYWxjRW50cmllcywKICAgIHN0YXRlOiBUYXBlckNhbGNGaWVsZFN0YXRlLAogICAgb25DaGFuZ2U6IChTdHJpbmcpIC0+IFVuaXQsCiAgICBvbkNhbGN1bGF0ZTogKCkgLT4gVW5pdCwKICAgIHRhZzogU3RyaW5nLAopIHsKICAgIHZhbCBkZXJpdmVkID0gc3RhdGUuZGVyaXZlZFRleHQKICAgIHZhbCBpc1JhdGUgPSBmaWVsZCA9PSBUYXBlckNhbGNGaWVsZC5SQVRFCiAgICB2YWwgdGV4dCA9IGVudHJpZXMudGV4dChmaWVsZCkKICAgIHZhbCBzaG93c0Rlcml2ZWQgPSBkZXJpdmVkICE9IG51bGwgJiYgdGV4dC5pc0VtcHR5KCkKICAgIHZhbCBoaWdobGlnaHQgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLnByaW1hcnlDb250YWluZXIKICAgIHZhbCBjb2xvcnMgPSBpZiAoc2hvd3NEZXJpdmVkKSB7CiAgICAgICAgT3V0bGluZWRUZXh0RmllbGREZWZhdWx0cy5jb2xvcnMoCiAgICAgICAgICAgIHVuZm9jdXNlZENvbnRhaW5lckNvbG9yID0gaGlnaGxpZ2h0LAogICAgICAgICAgICBmb2N1c2VkQ29udGFpbmVyQ29sb3IgPSBoaWdobGlnaHQsCiAgICAgICAgICAgIHVuZm9jdXNlZEJvcmRlckNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5wcmltYXJ5LAogICAgICAgICkKICAgIH0gZWxzZSB7CiAgICAgICAgT3V0bGluZWRUZXh0RmllbGREZWZhdWx0cy5jb2xvcnMoKQogICAgfQogICAgT3V0bGluZWRUZXh0RmllbGQoCiAgICAgICAgdmFsdWUgPSB0ZXh0LAogICAgICAgIG9uVmFsdWVDaGFuZ2UgPSBvbkNoYW5nZSwKICAgICAgICAvLyBPbmUgbGluZTogYSBsYWJlbCB3cmFwcGluZyBpbnNpZGUgdGhlIGhhbGYtd2lkdGggYm94ZXMgb3ZlcmxhcHMgdGhlIG91dGxpbmUuCiAgICAgICAgbGFiZWwgPSB7IFRleHQobGFiZWwsIG1heExpbmVzID0gMSwgb3ZlcmZsb3cgPSBUZXh0T3ZlcmZsb3cuRWxsaXBzaXMpIH0sCiAgICAgICAgaXNFcnJvciA9IHN0YXRlLmlzRXJyb3IsCiAgICAgICAgLy8gVGhlIHJhdGUgaXMgZGltZW5zaW9ubGVzczogYSByYXRpbyBpcyB0aGUgc2FtZSBudW1iZXIgb24gZWl0aGVyIGRyYXdpbmcuCiAgICAgICAgc3VmZml4ID0gaWYgKGlzUmF0ZSkgbnVsbCBlbHNlIHsKICAgICAgICAgICAgeyBUZXh0KGlmIChlbnRyaWVzLnVuaXQgPT0gVW5pdFN5c3RlbS5JTkNIRVMpICJpbiIgZWxzZSAibW0iKSB9CiAgICAgICAgfSwKICAgICAgICBwbGFjZWhvbGRlciA9IGlmIChpc1JhdGUpIHsKICAgICAgICAgICAgeyBUZXh0KGlmIChlbnRyaWVzLmVmZmVjdGl2ZVJhdGVFbnRyeSA9PSBUYXBlclJhdGVFbnRyeS5QRVJfRk9PVCkgImUuZy4gMyAzLzQiIGVsc2UgImUuZy4gMToxMiIpIH0KICAgICAgICB9IGVsc2UgbnVsbCwKICAgICAgICB0cmFpbGluZ0ljb24gPSBpZiAoZGVyaXZlZCA9PSBudWxsKSBudWxsIGVsc2UgewogICAgICAgICAgICB7CiAgICAgICAgICAgICAgICBJY29uQnV0dG9uKAogICAgICAgICAgICAgICAgICAgIG9uQ2xpY2sgPSB7IG9uQ2hhbmdlKGRlcml2ZWQpIH0sCiAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci50ZXN0VGFnKCIke3RhZ31fa2VlcCIpLAogICAgICAgICAgICAgICAgKSB7CiAgICAgICAgICAgICAgICAgICAgSWNvbihJY29ucy5GaWxsZWQuQ2hlY2ssIGNvbnRlbnREZXNjcmlwdGlvbiA9ICJLZWVwIGNhbGN1bGF0ZWQgdmFsdWUgYXMgYW4gaW5wdXQiKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfSwKICAgICAgICBzdXBwb3J0aW5nVGV4dCA9IHN0YXRlLnN1cHBvcnRpbmdUZXh0Py5sZXQgeyB7IFRleHQoaXQpIH0gfSwKICAgICAgICBzaW5nbGVMaW5lID0gdHJ1ZSwKICAgICAgICB0ZXh0U3R5bGUgPSBpZiAoc2hvd3NEZXJpdmVkKSB7CiAgICAgICAgICAgIExvY2FsVGV4dFN0eWxlLmN1cnJlbnQuY29weSgKICAgICAgICAgICAgICAgIGZvbnRTdHlsZSA9IEZvbnRTdHlsZS5JdGFsaWMsCiAgICAgICAgICAgICAgICBjb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUucHJpbWFyeSwKICAgICAgICAgICAgKQogICAgICAgIH0gZWxzZSBMb2NhbFRleHRTdHlsZS5jdXJyZW50LAogICAgICAgIHZpc3VhbFRyYW5zZm9ybWF0aW9uID0gaWYgKHNob3dzRGVyaXZlZCkgewogICAgICAgICAgICBEZXJpdmVkVmFsdWVUcmFuc2Zvcm1hdGlvbihkZXJpdmVkKQogICAgICAgIH0gZWxzZSBWaXN1YWxUcmFuc2Zvcm1hdGlvbi5Ob25lLAogICAgICAgIGNvbG9ycyA9IGNvbG9ycywKICAgICAgICAvLyBUZXh0IGtleWJvYXJkLCBub3QgZGVjaW1hbDogZnJhY3Rpb24gZW50cnkgKCIxOS8zMiIsICIxIDEvMiIpIGFuZCByYXRpb3MgKCIxOjEyIikKICAgICAgICAvLyBuZWVkICcvJywgJzonIGFuZCBzcGFjZS4gRG9uZSBvbiB0aGUga2V5Ym9hcmQgaXMgdGhlIHNhbWUgYXMgdGFwcGluZyBDYWxjdWxhdGUuCiAgICAgICAga2V5Ym9hcmRPcHRpb25zID0gS2V5Ym9hcmRPcHRpb25zKGtleWJvYXJkVHlwZSA9IEtleWJvYXJkVHlwZS5UZXh0LCBpbWVBY3Rpb24gPSBJbWVBY3Rpb24uRG9uZSksCiAgICAgICAga2V5Ym9hcmRBY3Rpb25zID0gS2V5Ym9hcmRBY3Rpb25zKG9uRG9uZSA9IHsgb25DYWxjdWxhdGUoKSB9KSwKICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyCiAgICAgICAgICAgIC5maWxsTWF4V2lkdGgoKQogICAgICAgICAgICAudGVzdFRhZyh0YWcpCiAgICAgICAgICAgIC5zZW1hbnRpY3MgeyBpZiAoc2hvd3NEZXJpdmVkKSBzdGF0ZURlc2NyaXB0aW9uID0gImNhbGN1bGF0ZWQiIH0sCiAgICApCn0KCi8qKgogKiBEcmF3cyBbZGVyaXZlZF0gaW4gcGxhY2Ugb2YgYW4gRU1QVFkgZmllbGQuIFRoZSBjdXJzb3Igc2l0cyBhZnRlciBpdDsgdGhlIG9yaWdpbmFsIHRleHQKICogb2Zmc2V0IGlzIGFsd2F5cyAwLCBzbyBub3RoaW5nIHR5cGVkIG9yIHNlbGVjdGVkIGNhbiBtYXAgaW50byB0aGUgZGlzcGxheWVkIGFuc3dlci4KICovCnByaXZhdGUgY2xhc3MgRGVyaXZlZFZhbHVlVHJhbnNmb3JtYXRpb24ocHJpdmF0ZSB2YWwgZGVyaXZlZDogU3RyaW5nKSA6IFZpc3VhbFRyYW5zZm9ybWF0aW9uIHsKICAgIG92ZXJyaWRlIGZ1biBmaWx0ZXIodGV4dDogQW5ub3RhdGVkU3RyaW5nKTogVHJhbnNmb3JtZWRUZXh0ID0KICAgICAgICBUcmFuc2Zvcm1lZFRleHQoCiAgICAgICAgICAgIEFubm90YXRlZFN0cmluZyhkZXJpdmVkKSwKICAgICAgICAgICAgb2JqZWN0IDogT2Zmc2V0TWFwcGluZyB7CiAgICAgICAgICAgICAgICBvdmVycmlkZSBmdW4gb3JpZ2luYWxUb1RyYW5zZm9ybWVkKG9mZnNldDogSW50KTogSW50ID0gZGVyaXZlZC5sZW5ndGgKICAgICAgICAgICAgICAgIG92ZXJyaWRlIGZ1biB0cmFuc2Zvcm1lZFRvT3JpZ2luYWwob2Zmc2V0OiBJbnQpOiBJbnQgPSAwCiAgICAgICAgICAgIH0sCiAgICAgICAgKQoKICAgIG92ZXJyaWRlIGZ1biBlcXVhbHMob3RoZXI6IEFueT8pOiBCb29sZWFuID0KICAgICAgICBvdGhlciBpcyBEZXJpdmVkVmFsdWVUcmFuc2Zvcm1hdGlvbiAmJiBvdGhlci5kZXJpdmVkID09IGRlcml2ZWQKCiAgICBvdmVycmlkZSBmdW4gaGFzaENvZGUoKTogSW50ID0gZGVyaXZlZC5oYXNoQ29kZSgpCn0KCnByaXZhdGUgZnVuIGVudHJpZXNGcm9tU2F2ZWQobDogTGlzdDxTdHJpbmc/Pik6IFRhcGVyQ2FsY0VudHJpZXM/IHsKICAgIGlmIChsLnNpemUgPCA1IHx8IGxbMF0gPT0gbnVsbCkgcmV0dXJuIG51bGwKICAgIHJldHVybiBUYXBlckNhbGNFbnRyaWVzKAogICAgICAgIGxhcmdlRGlhID0gbFswXSA/OiAiIiwgc21hbGxEaWEgPSBsWzFdID86ICIiLCBsZW5ndGggPSBsWzJdID86ICIiLCByYXRlID0gbFszXSA/OiAiIiwKICAgICAgICB1bml0ID0gcnVuQ2F0Y2hpbmcgeyBVbml0U3lzdGVtLnZhbHVlT2YobFs0XSA/OiAiIikgfS5nZXRPckRlZmF1bHQoVW5pdFN5c3RlbS5JTkNIRVMpLAogICAgICAgIHJhdGVFbnRyeSA9IHJ1bkNhdGNoaW5nIHsgVGFwZXJSYXRlRW50cnkudmFsdWVPZihsLmdldE9yTnVsbCg1KSA/OiAiIikgfS5nZXRPckRlZmF1bHQoVGFwZXJSYXRlRW50cnkuUkFUSU8pLAogICAgKQp9Cgpwcml2YXRlIGZ1biBlbnRyaWVzVG9TYXZlZChlOiBUYXBlckNhbGNFbnRyaWVzPyk6IExpc3Q8U3RyaW5nPz4gPQogICAgaWYgKGUgPT0gbnVsbCkgbGlzdE9mKG51bGwpIGVsc2UgbGlzdE9mKGUubGFyZ2VEaWEsIGUuc21hbGxEaWEsIGUubGVuZ3RoLCBlLnJhdGUsIGUudW5pdC5uYW1lLCBlLnJhdGVFbnRyeS5uYW1lKQoKLyoqIFN1cnZpdmVzIHJvdGF0aW9uOiBzaXggc3RyaW5ncywgdGhlIHVuaXQgYW5kIHRoZSByYXRlIG5vdGF0aW9uIGJ5IG5hbWU7IHRoZSBzbmFwc2hvdCBtYXkgYmUgYWJzZW50LiAqLwpwcml2YXRlIHZhbCBUYXBlckNhbGNFbnRyaWVzU2F2ZXIgPSBsaXN0U2F2ZXI8VGFwZXJDYWxjRW50cmllcz8sIFN0cmluZz8+KAogICAgc2F2ZSA9IHsgZW50cmllc1RvU2F2ZWQoaXQpIH0sCiAgICByZXN0b3JlID0geyBlbnRyaWVzRnJvbVNhdmVkKGl0KSB9LAopCgpwcml2YXRlIHZhbCBUYXBlckNhbGNFbnRyaWVzTm9uTnVsbFNhdmVyID0gbGlzdFNhdmVyPFRhcGVyQ2FsY0VudHJpZXMsIFN0cmluZz8+KAogICAgc2F2ZSA9IHsgZW50cmllc1RvU2F2ZWQoaXQpIH0sCiAgICByZXN0b3JlID0geyBlbnRyaWVzRnJvbVNhdmVkKGl0KSA/OiBUYXBlckNhbGNFbnRyaWVzKCkgfSwKKQo=
+// file: app/src/main/java/com/android/shaftschematic/ui/screen/TaperCalcDialog.kt
+package com.android.shaftschematic.ui.screen
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.text.KeyboardActions
+import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Check
+import androidx.compose.material3.Button
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.LocalTextStyle
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.OutlinedTextFieldDefaults
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.saveable.listSaver
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.semantics.stateDescription
+import androidx.compose.ui.text.AnnotatedString
+import androidx.compose.ui.text.font.FontStyle
+import androidx.compose.ui.text.input.ImeAction
+import androidx.compose.ui.text.input.KeyboardType
+import androidx.compose.ui.text.input.OffsetMapping
+import androidx.compose.ui.text.input.TransformedText
+import androidx.compose.ui.text.input.VisualTransformation
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.dp
+import com.android.shaftschematic.model.ShaftSpec
+import com.android.shaftschematic.ui.input.TaperCalcValues
+import com.android.shaftschematic.ui.input.toApplyValues
+import com.android.shaftschematic.util.TaperCalcEntries
+import com.android.shaftschematic.util.TaperRateEntry
+import com.android.shaftschematic.util.TaperCalcField
+import com.android.shaftschematic.util.TaperCalcFieldState
+import com.android.shaftschematic.util.UnitSystem
+import com.android.shaftschematic.util.presentTaperCalc
+
+/**
+ * TaperCalcDialog — standalone taper solver: enter any three of L.E.T. / S.E.T. / length /
+ * rate, tap Calculate, and read the fourth IN its own field.
+ *
+ * Same tool posture as [BoreKeywayCalcDialog] and [UnitConverterDialog] while it calculates: it
+ * stores nothing (fields start blank every open), marks nothing dirty, and prints on no sheet. The
+ * one way it reaches the document is Apply, which takes the place of Calculate once a taper is
+ * solved and asks where the values go ([TaperCalcApplyDialog]) before anything is written. It stays
+ * in that slot for the same reason Calculate does: above the keyboard. A double tap on Calculate
+ * can only open that question.
+ *
+ * Button-driven, by on-device request: a value appearing at the bottom while typing read as
+ * the calculator answering a question that had not been asked yet. Calculate is the one
+ * trigger. The derived value shows as an italic value inside the EMPTY, highlighted field —
+ * drawn, never stored as text, so the field still holds only what the user typed (golden rule)
+ * and typing over it needs no clearing. The ✓ beside it KEEPS the value as an input, an
+ * explicit act that lets one answer feed the next question (find the rate, keep it, clear the
+ * length, find the length for a new small end).
+ *
+ * A calculated state is a snapshot of the entries it was computed from: the moment any entry
+ * or the unit changes, the snapshot no longer matches and the preview, the red outlines and the
+ * message all drop — a number that no longer follows from the fields is never left on screen.
+ * The display rules themselves are pure (`util/TaperCalcPresentation.kt`) and tested there,
+ * because this dialog cannot be hosted under the Robolectric harness.
+ *
+ * The `in | mm` chips label the ENTRY unit and are unit-reinterpreting, not converting: typed
+ * numbers are simply read in the selected unit (defaulted from the document). The rate itself
+ * is dimensionless, so it means the same thing under either chip; only the inches-per-foot
+ * line under it, which is inch-drawing shop notation, is unit-specific.
+ *
+ * Pure solve and formatting in `util/TaperCalcMath.kt`; the rate convention and the 3%
+ * common-rate tolerance stay in `util/TaperRateAuto.kt`.
+ */
+@Composable
+internal fun TaperCalcDialog(
+    defaultUnit: UnitSystem,
+    /** The drawing Apply writes to; read only for the question Apply asks. */
+    spec: ShaftSpec,
+    selectedComponentId: String?,
+    /** Names that drawing once the document has two; `null` while it has one. */
+    drawingLabel: String?,
+    onApply: (TaperCalcChoice, TaperCalcValues) -> Unit,
+    onDismiss: () -> Unit,
+) {
+    // "Rate as" opens on the print setting (`PdfPrefs.taperRatePerFoot`), like the taper card.
+    val initialRateEntry = if (LocalTaperRatePerFoot.current) TaperRateEntry.PER_FOOT else TaperRateEntry.RATIO
+    var entries by rememberSaveable(stateSaver = TaperCalcEntriesNonNullSaver) {
+        mutableStateOf(TaperCalcEntries(unit = defaultUnit, rateEntry = initialRateEntry))
+    }
+    // The entries Calculate was last tapped on. Equality with the live entries is what "has
+    // been calculated" means, so an edit invalidates the result without any clearing code.
+    var calculatedFor by rememberSaveable(stateSaver = TaperCalcEntriesSaver) {
+        mutableStateOf<TaperCalcEntries?>(null)
+    }
+    val calculated = calculatedFor == entries
+    val shown = presentTaperCalc(entries, calculated)
+    val calculate = { calculatedFor = entries }
+    var applyOpen by rememberSaveable { mutableStateOf(false) }
+    val applicable = shown.applicable
+
+    ImeResizingAlertDialog(
+        onDismissRequest = onDismiss,
+        modifier = Modifier.testTag("taper_calc_dialog"),
+        title = { Text("Taper calculator") },
+        text = {
+            Column(
+                Modifier.verticalScroll(rememberScrollState()),
+                verticalArrangement = Arrangement.spacedBy(8.dp),
+            ) {
+                Text(
+                    "Enter any three of the four values and tap Calculate; the fourth appears " +
+                        "in its field. Enter all four to check them against each other. Apply " +
+                        "then puts the answer on a taper on the shaft.",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+
+                UnitChipRow(unit = entries.unit, onSelect = { entries = entries.copy(unit = it) })
+                if (entries.unit == UnitSystem.INCHES) {
+                    TaperRateEntryChips(
+                        entry = entries.effectiveRateEntry,
+                        onSelect = { entries = entries.copy(rateEntry = it) },
+                        tagPrefix = "taper_calc",
+                        labelAbove = true,
+                    )
+                }
+
+                TaperEntryField(
+                    field = TaperCalcField.LARGE_DIA,
+                    label = "Large end Ø (L.E.T.)",
+                    entries = entries,
+                    state = shown.field(TaperCalcField.LARGE_DIA),
+                    onChange = { entries = entries.with(TaperCalcField.LARGE_DIA, it) },
+                    onCalculate = calculate,
+                    tag = "taper_calc_let",
+                )
+                TaperEntryField(
+                    field = TaperCalcField.SMALL_DIA,
+                    label = "Small end Ø (S.E.T.)",
+                    entries = entries,
+                    state = shown.field(TaperCalcField.SMALL_DIA),
+                    onChange = { entries = entries.with(TaperCalcField.SMALL_DIA, it) },
+                    onCalculate = calculate,
+                    tag = "taper_calc_set",
+                )
+                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    Column(Modifier.weight(1f)) {
+                        TaperEntryField(
+                            field = TaperCalcField.LENGTH,
+                            label = "Length",
+                            entries = entries,
+                            state = shown.field(TaperCalcField.LENGTH),
+                            onChange = { entries = entries.with(TaperCalcField.LENGTH, it) },
+                            onCalculate = calculate,
+                            tag = "taper_calc_len",
+                        )
+                    }
+                    Column(Modifier.weight(1f)) {
+                        TaperEntryField(
+                            field = TaperCalcField.RATE,
+                            label = taperCalcRateFieldLabel(entries.effectiveRateEntry),
+                            entries = entries,
+                            state = shown.field(TaperCalcField.RATE),
+                            onChange = { entries = entries.with(TaperCalcField.RATE, it) },
+                            onCalculate = calculate,
+                            tag = "taper_calc_rate",
+                        )
+                    }
+                }
+
+                shown.message?.let { msg ->
+                    Text(
+                        msg,
+                        style = MaterialTheme.typography.bodySmall,
+                        color = if (shown.messageIsError) MaterialTheme.colorScheme.error
+                        else MaterialTheme.colorScheme.onSurfaceVariant,
+                        modifier = Modifier.testTag(
+                            if (shown.messageIsError) "taper_calc_issue" else "taper_calc_result",
+                        ),
+                    )
+                }
+            }
+        },
+        dismissButton = {
+            TextButton(
+                onClick = {
+                    entries = TaperCalcEntries(unit = entries.unit, rateEntry = entries.rateEntry)
+                    calculatedFor = null
+                },
+                modifier = Modifier.testTag("taper_calc_clear"),
+            ) { Text("Clear") }
+        },
+        // Calculate rides the button row, filled so it reads as the primary action: a
+        // full-width button under the fields scrolled behind the keyboard while a value was
+        // being typed (on-device report). The row stays on screen above the IME.
+        confirmButton = {
+            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                TextButton(onClick = onDismiss, modifier = Modifier.testTag("taper_calc_close")) {
+                    Text("Close")
+                }
+                if (applicable != null) {
+                    Button(
+                        onClick = { applyOpen = true },
+                        modifier = Modifier.testTag("taper_calc_apply"),
+                    ) {
+                        Text("Apply…")
+                    }
+                } else {
+                    Button(onClick = calculate, modifier = Modifier.testTag("taper_calc_calculate")) {
+                        Text("Calculate")
+                    }
+                }
+            }
+        },
+    )
+
+    // Composed after the calculator, so its window stacks on top when a rotation restores both.
+    if (applyOpen && applicable != null) {
+        val values = applicable.toApplyValues(entries)
+        TaperCalcApplyDialog(
+            spec = spec,
+            values = values,
+            entryUnit = entries.unit,
+            documentUnit = defaultUnit,
+            selectedComponentId = selectedComponentId,
+            drawingLabel = drawingLabel,
+            onConfirm = { choice -> onApply(choice, values) },
+            onBack = { applyOpen = false },
+        )
+    }
+}
+
+/**
+ * One entry field. A derived value is shown IN the box, in the value slot, italic and in the
+ * primary colour, on a highlighted container — the highlight is what says "generated", so the
+ * label never changes. Two on-device failures rule out the alternatives: a "— calculated"
+ * label wrapped over the whole half-width box, and a placeholder, which Material 3 hides while
+ * an unfocused field carries a label, so the answer never appeared (on-device report).
+ *
+ * The field's `value` stays exactly what the user typed (empty while a value is derived —
+ * golden rule); [DerivedValueTransformation] only changes what is DRAWN, and only while the
+ * text is empty, so the first keystroke returns the field to plain entry. The transformed text
+ * is also what the decoration box reads for its float state, which keeps the label floated.
+ * The ✓ trailing the value copies it into the field as typed text; from then on it is the
+ * user's number.
+ */
+@Composable
+private fun TaperEntryField(
+    field: TaperCalcField,
+    label: String,
+    entries: TaperCalcEntries,
+    state: TaperCalcFieldState,
+    onChange: (String) -> Unit,
+    onCalculate: () -> Unit,
+    tag: String,
+) {
+    val derived = state.derivedText
+    val isRate = field == TaperCalcField.RATE
+    val text = entries.text(field)
+    val showsDerived = derived != null && text.isEmpty()
+    val highlight = MaterialTheme.colorScheme.primaryContainer
+    val colors = if (showsDerived) {
+        OutlinedTextFieldDefaults.colors(
+            unfocusedContainerColor = highlight,
+            focusedContainerColor = highlight,
+            unfocusedBorderColor = MaterialTheme.colorScheme.primary,
+        )
+    } else {
+        OutlinedTextFieldDefaults.colors()
+    }
+    OutlinedTextField(
+        value = text,
+        onValueChange = onChange,
+        // One line: a label wrapping inside the half-width boxes overlaps the outline.
+        label = { Text(label, maxLines = 1, overflow = TextOverflow.Ellipsis) },
+        isError = state.isError,
+        // The rate is dimensionless: a ratio is the same number on either drawing.
+        suffix = if (isRate) null else {
+            { Text(if (entries.unit == UnitSystem.INCHES) "in" else "mm") }
+        },
+        placeholder = if (isRate) {
+            { Text(if (entries.effectiveRateEntry == TaperRateEntry.PER_FOOT) "e.g. 3 3/4" else "e.g. 1:12") }
+        } else null,
+        trailingIcon = if (derived == null) null else {
+            {
+                IconButton(
+                    onClick = { onChange(derived) },
+                    modifier = Modifier.testTag("${tag}_keep"),
+                ) {
+                    Icon(Icons.Filled.Check, contentDescription = "Keep calculated value as an input")
+                }
+            }
+        },
+        supportingText = state.supportingText?.let { { Text(it) } },
+        singleLine = true,
+        textStyle = if (showsDerived) {
+            LocalTextStyle.current.copy(
+                fontStyle = FontStyle.Italic,
+                color = MaterialTheme.colorScheme.primary,
+            )
+        } else LocalTextStyle.current,
+        visualTransformation = if (showsDerived) {
+            DerivedValueTransformation(derived)
+        } else VisualTransformation.None,
+        colors = colors,
+        // Text keyboard, not decimal: fraction entry ("19/32", "1 1/2") and ratios ("1:12")
+        // need '/', ':' and space. Done on the keyboard is the same as tapping Calculate.
+        keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Text, imeAction = ImeAction.Done),
+        keyboardActions = KeyboardActions(onDone = { onCalculate() }),
+        modifier = Modifier
+            .fillMaxWidth()
+            .testTag(tag)
+            .semantics { if (showsDerived) stateDescription = "calculated" },
+    )
+}
+
+/**
+ * Draws [derived] in place of an EMPTY field. The cursor sits after it; the original text
+ * offset is always 0, so nothing typed or selected can map into the displayed answer.
+ */
+private class DerivedValueTransformation(private val derived: String) : VisualTransformation {
+    override fun filter(text: AnnotatedString): TransformedText =
+        TransformedText(
+            AnnotatedString(derived),
+            object : OffsetMapping {
+                override fun originalToTransformed(offset: Int): Int = derived.length
+                override fun transformedToOriginal(offset: Int): Int = 0
+            },
+        )
+
+    override fun equals(other: Any?): Boolean =
+        other is DerivedValueTransformation && other.derived == derived
+
+    override fun hashCode(): Int = derived.hashCode()
+}
+
+private fun entriesFromSaved(l: List<String?>): TaperCalcEntries? {
+    if (l.size < 5 || l[0] == null) return null
+    return TaperCalcEntries(
+        largeDia = l[0] ?: "", smallDia = l[1] ?: "", length = l[2] ?: "", rate = l[3] ?: "",
+        unit = runCatching { UnitSystem.valueOf(l[4] ?: "") }.getOrDefault(UnitSystem.INCHES),
+        rateEntry = runCatching { TaperRateEntry.valueOf(l.getOrNull(5) ?: "") }.getOrDefault(TaperRateEntry.RATIO),
+    )
+}
+
+private fun entriesToSaved(e: TaperCalcEntries?): List<String?> =
+    if (e == null) listOf(null) else listOf(e.largeDia, e.smallDia, e.length, e.rate, e.unit.name, e.rateEntry.name)
+
+/** Survives rotation: six strings, the unit and the rate notation by name; the snapshot may be absent. */
+private val TaperCalcEntriesSaver = listSaver<TaperCalcEntries?, String?>(
+    save = { entriesToSaved(it) },
+    restore = { entriesFromSaved(it) },
+)
+
+private val TaperCalcEntriesNonNullSaver = listSaver<TaperCalcEntries, String?>(
+    save = { entriesToSaved(it) },
+    restore = { entriesFromSaved(it) ?: TaperCalcEntries() },
+)

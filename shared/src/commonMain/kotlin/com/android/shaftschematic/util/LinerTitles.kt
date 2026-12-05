@@ -1,1 +1,89 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsCgppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuTGluZXIKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLlNoYWZ0U3BlYwppbXBvcnQga290bGluLm1hdGgubWF4Cgpwcml2YXRlIGVudW0gY2xhc3MgTGluZXJSZWdpb24geyBBRlQsIE1JRCwgRldEIH0KCi8qKgogKiBCdWlsZHMgZGV0ZXJtaW5pc3RpYyBkaXNwbGF5IHRpdGxlcyBmb3IgbGluZXIgY29tcG9uZW50IGNhcmRzIC8gYW5ub3RhdGlvbnMuCiAqCiAqIFJ1bGVzOgogKiAtIElmIGEgbGluZXIgaGFzIGEgbm9uLWJsYW5rIGN1c3RvbSBsYWJlbCwgdGhhdCBsYWJlbCB3aW5zLgogKiAtIE90aGVyd2lzZSwgdXNlIGEgZGVmYXVsdCBuYW1lIGNvbXB1dGVkIGZyb20gdGhlIGxpbmVyJ3MgcG9zaXRpb24gb24gdGhlIHNoYWZ0LgogKiAtIE9yZGVyaW5nIGlzIHN0YWJsZTogc29ydCBieSBzdGFydE1tIChBRlTihpJGV0QpLCB0aWUtYnJlYWsgYnkgc3RhYmxlIGlkLgogKi8KZnVuIGJ1aWxkTGluZXJUaXRsZUJ5SWQoc3BlYzogU2hhZnRTcGVjKTogTWFwPFN0cmluZywgU3RyaW5nPiB7CiAgICB2YWwgbGluZXJzID0gc3BlYy5saW5lcnMKICAgIGlmIChsaW5lcnMuaXNFbXB0eSgpKSByZXR1cm4gZW1wdHlNYXAoKQoKICAgIGZ1biBjdXN0b21MYWJlbE9yTnVsbChsbjogTGluZXIpOiBTdHJpbmc/ID0gbG4ubGFiZWw/LnRyaW0oKT8udGFrZUlmIHsgaXQuaXNOb3RFbXB0eSgpIH0KCiAgICB2YWwgc29ydGVkID0gbGluZXJzLnNvcnRlZFdpdGgoY29tcGFyZUJ5PExpbmVyPih7IGl0LnN0YXJ0RnJvbUFmdE1tIH0sIHsgaXQuaWQgfSkpCgogICAgdmFsIGRlbm9tID0gbWF4KHNwZWMub3ZlcmFsbExlbmd0aE1tLCAxZikKICAgIGZ1biByZWdpb25PZihsbjogTGluZXIpOiBMaW5lclJlZ2lvbiB7CiAgICAgICAgdmFsIGNlbnRlck1tID0gbG4uc3RhcnRGcm9tQWZ0TW0gKyAobG4ubGVuZ3RoTW0gLyAyZikKICAgICAgICB2YWwgcmF0aW8gPSBjZW50ZXJNbSAvIGRlbm9tCiAgICAgICAgcmV0dXJuIHdoZW4gewogICAgICAgICAgICByYXRpbyA8IDAuMzNmIC0+IExpbmVyUmVnaW9uLkFGVAogICAgICAgICAgICByYXRpbyA8PSAwLjY2ZiAtPiBMaW5lclJlZ2lvbi5NSUQKICAgICAgICAgICAgZWxzZSAtPiBMaW5lclJlZ2lvbi5GV0QKICAgICAgICB9CiAgICB9CgogICAgZnVuIHByZWZpeChyOiBMaW5lclJlZ2lvbik6IFN0cmluZyA9IHdoZW4gKHIpIHsKICAgICAgICBMaW5lclJlZ2lvbi5BRlQgLT4gIkFGVCIKICAgICAgICBMaW5lclJlZ2lvbi5NSUQgLT4gIk1JRCIKICAgICAgICBMaW5lclJlZ2lvbi5GV0QgLT4gIkZXRCIKICAgIH0KCiAgICAvLyBTcGVjaWFsIGNhc2U6IGlmIHRoZXJlIGFyZSBleGFjdGx5IHR3byBsaW5lcnMsIHRyZWF0IHRoZW0gYXMgQUZUIGFuZCBGV0QKICAgIC8vIChubyBNSUQgbmFtaW5nIHVubGVzcyB0aGVyZSBhcmUgMysgbGluZXJzKS4KICAgIHZhbCByZWdpb25CeUlkOiBNYXA8U3RyaW5nLCBMaW5lclJlZ2lvbj4gPSBpZiAoc29ydGVkLnNpemUgPT0gMikgewogICAgICAgIG1hcE9mKAogICAgICAgICAgICBzb3J0ZWRbMF0uaWQgdG8gTGluZXJSZWdpb24uQUZULAogICAgICAgICAgICBzb3J0ZWRbMV0uaWQgdG8gTGluZXJSZWdpb24uRldELAogICAgICAgICkKICAgIH0gZWxzZSB7CiAgICAgICAgc29ydGVkLmFzc29jaWF0ZSB7IGl0LmlkIHRvIHJlZ2lvbk9mKGl0KSB9CiAgICB9CiAgICB2YWwgY291bnRCeVJlZ2lvbjogTWFwPExpbmVyUmVnaW9uLCBJbnQ+ID0gcmVnaW9uQnlJZC52YWx1ZXMKICAgICAgICAuZ3JvdXBpbmdCeSB7IGl0IH0KICAgICAgICAuZWFjaENvdW50KCkKCiAgICAvLyBOdW1iZXJpbmcgd2l0aGluIGVhY2ggcmVnaW9uIChkZXRlcm1pbmlzdGljOiBzYW1lIHNvcnQgYXMgZ2xvYmFsKS4KICAgIHZhbCBuQnlJZDogTWFwPFN0cmluZywgSW50PiA9IGJ1aWxkTWFwIHsKICAgICAgICBMaW5lclJlZ2lvbi5lbnRyaWVzLmZvckVhY2ggeyByZWdpb24gLT4KICAgICAgICAgICAgdmFyIG4gPSAwCiAgICAgICAgICAgIHNvcnRlZC5mb3JFYWNoIHsgbG4gLT4KICAgICAgICAgICAgICAgIGlmIChyZWdpb25CeUlkW2xuLmlkXSA9PSByZWdpb24pIHsKICAgICAgICAgICAgICAgICAgICBuICs9IDEKICAgICAgICAgICAgICAgICAgICBwdXQobG4uaWQsIG4pCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgLy8gU2luZ2xlLWxpbmVyIGNhc2U6IHBvc2l0aW9uYWwsIG5vIG51bWJlcmluZy4KICAgIGlmIChzb3J0ZWQuc2l6ZSA9PSAxKSB7CiAgICAgICAgdmFsIGxuID0gc29ydGVkLmZpcnN0KCkKICAgICAgICB2YWwgcmVnaW9uID0gcmVnaW9uQnlJZFtsbi5pZF0gPzogcmVnaW9uT2YobG4pCiAgICAgICAgcmV0dXJuIG1hcE9mKGxuLmlkIHRvIChjdXN0b21MYWJlbE9yTnVsbChsbikgPzogIiR7cHJlZml4KHJlZ2lvbil9IExpbmVyIikpCiAgICB9CgogICAgcmV0dXJuIHNvcnRlZC5hc3NvY2lhdGUgeyBsbiAtPgogICAgICAgIHZhbCBjdXN0b20gPSBjdXN0b21MYWJlbE9yTnVsbChsbikKICAgICAgICB2YWwgcmVnaW9uID0gcmVnaW9uQnlJZFtsbi5pZF0gPzogcmVnaW9uT2YobG4pCiAgICAgICAgdmFsIGNvdW50ID0gY291bnRCeVJlZ2lvbltyZWdpb25dID86IDAKICAgICAgICB2YWwgZGVmYXVsdFRpdGxlID0gaWYgKGNvdW50IDw9IDEpIHsKICAgICAgICAgICAgIiR7cHJlZml4KHJlZ2lvbil9IExpbmVyIgogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHZhbCBuID0gbkJ5SWRbbG4uaWRdID86IDAKICAgICAgICAgICAgIiR7cHJlZml4KHJlZ2lvbil9IExpbmVyICMkbiIKICAgICAgICB9CgogICAgICAgIGxuLmlkIHRvIChjdXN0b20gPzogZGVmYXVsdFRpdGxlKQogICAgfQp9Cg==
+package com.android.shaftschematic.util
+
+import com.android.shaftschematic.model.Liner
+import com.android.shaftschematic.model.ShaftSpec
+import kotlin.math.max
+
+private enum class LinerRegion { AFT, MID, FWD }
+
+/**
+ * Builds deterministic display titles for liner component cards / annotations.
+ *
+ * Rules:
+ * - If a liner has a non-blank custom label, that label wins.
+ * - Otherwise, use a default name computed from the liner's position on the shaft.
+ * - Ordering is stable: sort by startMm (AFT→FWD), tie-break by stable id.
+ */
+fun buildLinerTitleById(spec: ShaftSpec): Map<String, String> {
+    val liners = spec.liners
+    if (liners.isEmpty()) return emptyMap()
+
+    fun customLabelOrNull(ln: Liner): String? = ln.label?.trim()?.takeIf { it.isNotEmpty() }
+
+    val sorted = liners.sortedWith(compareBy<Liner>({ it.startFromAftMm }, { it.id }))
+
+    val denom = max(spec.overallLengthMm, 1f)
+    fun regionOf(ln: Liner): LinerRegion {
+        val centerMm = ln.startFromAftMm + (ln.lengthMm / 2f)
+        val ratio = centerMm / denom
+        return when {
+            ratio < 0.33f -> LinerRegion.AFT
+            ratio <= 0.66f -> LinerRegion.MID
+            else -> LinerRegion.FWD
+        }
+    }
+
+    fun prefix(r: LinerRegion): String = when (r) {
+        LinerRegion.AFT -> "AFT"
+        LinerRegion.MID -> "MID"
+        LinerRegion.FWD -> "FWD"
+    }
+
+    // Special case: if there are exactly two liners, treat them as AFT and FWD
+    // (no MID naming unless there are 3+ liners).
+    val regionById: Map<String, LinerRegion> = if (sorted.size == 2) {
+        mapOf(
+            sorted[0].id to LinerRegion.AFT,
+            sorted[1].id to LinerRegion.FWD,
+        )
+    } else {
+        sorted.associate { it.id to regionOf(it) }
+    }
+    val countByRegion: Map<LinerRegion, Int> = regionById.values
+        .groupingBy { it }
+        .eachCount()
+
+    // Numbering within each region (deterministic: same sort as global).
+    val nById: Map<String, Int> = buildMap {
+        LinerRegion.entries.forEach { region ->
+            var n = 0
+            sorted.forEach { ln ->
+                if (regionById[ln.id] == region) {
+                    n += 1
+                    put(ln.id, n)
+                }
+            }
+        }
+    }
+
+    // Single-liner case: positional, no numbering.
+    if (sorted.size == 1) {
+        val ln = sorted.first()
+        val region = regionById[ln.id] ?: regionOf(ln)
+        return mapOf(ln.id to (customLabelOrNull(ln) ?: "${prefix(region)} Liner"))
+    }
+
+    return sorted.associate { ln ->
+        val custom = customLabelOrNull(ln)
+        val region = regionById[ln.id] ?: regionOf(ln)
+        val count = countByRegion[region] ?: 0
+        val defaultTitle = if (count <= 1) {
+            "${prefix(region)} Liner"
+        } else {
+            val n = nById[ln.id] ?: 0
+            "${prefix(region)} Liner #$n"
+        }
+
+        ln.id to (custom ?: defaultTitle)
+    }
+}

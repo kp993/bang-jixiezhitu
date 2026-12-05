@@ -1,1 +1,103 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZW9tCgovKioKICogV2hldGhlciBhIGN1dCdzIG1lYXN1cmVkIMOYIGNhbiBiZSB3cml0dGVuIElOU0lERSB0aGUgc2hhZnQgb24gdGhlIHByaW50ZWQgdW5kZXJjdXQgc2hlZXQKICogKGBQZGZQcmVmcy51bmRlcmN1dERpYUluc2lkZWAg4oCUIG9uLWRldmljZSByZXF1ZXN0LCBmcm9tIGEgc2hvcCBoYW5kIHNrZXRjaCksIGFuZAogKiB3aGVyZS4gVGhlIHZhbHVlIGlzIGEgdmVydGljYWwgRElNRU5TSU9OOiBhIHRoaW4gbGluZSBmcm9tIHRoZSBjdXQncyB0b3AgZmxvb3IgdG8gaXRzIGJvdHRvbQogKiBmbG9vciBhdCB0aGUgbWlkZGxlIG9mIGEgZnJlZSBwaWVjZSBvZiB0aGF0IGZsb29yLCBhbiBhcnJvd2hlYWQgb24gZWFjaCBmbG9vciBsaW5lLCBhbmQgdGhlCiAqIHZhbHVlIHJvdGF0ZWQgOTDCsCBpbiBhIGJyZWFrIGF0IHRoZSBjZW50cmVsaW5lLiBBIGN1dCBpdCBkb2VzIG5vdCBmaXQga2VlcHMgaXRzIGJlbG93LXNoYWZ0CiAqIGxlYWRlciBjYWxsb3V0LgogKgogKiBFdmVyeXRoaW5nIGhlcmUgaXMgaW4gc2hlZXQgUE9JTlRTIG9uIHRoZSBzdHJpcCdzIG93biBheGVzOiBob3Jpem9udGFsIGV4dGVudHMgY29tZSBvZmYgdGhlCiAqIHN0cmlwJ3MgeCBtYXAsIHZlcnRpY2FsIG9uZXMgb2ZmIGl0cyBkcmF3biAoZXhhZ2dlcmF0ZWQpIGZsb29yLiBPbmNlIHJvdGF0ZWQsIHRoZSB0ZXh0J3MKICogSEVJR0hUIGlzIGl0cyBob3Jpem9udGFsIGV4dGVudCBhbmQgaXRzIFdJRFRIIGl0cyB2ZXJ0aWNhbCBvbmUuIFRleHQgaXMgbmV2ZXIgc2hydW5rIHRvIGZpdC4KICoKICogUHVyZSDigJQgbm8gQW5kcm9pZCDigJQgc28gdGhlIGZpdCBydWxlIGlzIHVuaXQtdGVzdGVkIG9uIGl0cyBvd247IHRoZSBjb21wb3NlciBvbmx5IG1lYXN1cmVzIHRoZQogKiB0ZXh0IGFuZCBkcmF3cy4KICovCgovKiogQ2xlYXIgcGFwZXIgYmV0d2VlbiB0aGUgcm90YXRlZCB2YWx1ZSBhbmQgZWFjaCBmYWNlIG9mIGl0cyBwaWVjZSwgcG9pbnRzLiAqLwpjb25zdCB2YWwgVU5ERVJDVVRfSU5TSURFX0RJQV9TSURFX1BBRF9QVCA9IDJmCgovKiogVGhlIGJyZWFrIGluIHRoZSBkaW1lbnNpb24gbGluZTogZ2FwIGJldHdlZW4gZWFjaCBlbmQgb2YgdGhlIHZhbHVlIGFuZCBpdHMgbGluZSBzdHViLCBwb2ludHMuICovCmNvbnN0IHZhbCBVTkRFUkNVVF9JTlNJREVfRElBX1RFWFRfUEFEX1BUID0gM2YKCi8qKiBUaGUgbGVhc3QgbGluZSBlYWNoIHN0dWIga2VlcHMgcGFzdCBpdHMgYXJyb3doZWFkIHRvd2FyZCB0aGUgdmFsdWUsIHBvaW50cy4gKi8KY29uc3QgdmFsIFVOREVSQ1VUX0lOU0lERV9ESUFfTUlOX1NUVUJfUFQgPSAyZgoKLyoqCiAqIFdoZXRoZXIgdGhlIHJvdGF0ZWQgdmFsdWUgZml0cyBBQ1JPU1MgYSBmcmVlIHBpZWNlIG9mIHRoZSBjdXQncyBmbG9vciBbcGllY2VXaWR0aFB0XSB3aWRlOiBpdHMKICogdGV4dCBoZWlnaHQgcGx1cyBbc2lkZVBhZFB0XSBlYWNoIHNpZGUuCiAqLwpmdW4gdW5kZXJjdXRJbnNpZGVEaWFGaXRzV2lkdGgoCiAgICBwaWVjZVdpZHRoUHQ6IEZsb2F0LAogICAgdGV4dEhlaWdodFB0OiBGbG9hdCwKICAgIHNpZGVQYWRQdDogRmxvYXQgPSBVTkRFUkNVVF9JTlNJREVfRElBX1NJREVfUEFEX1BULAopOiBCb29sZWFuID0gdGV4dEhlaWdodFB0ICsgMmYgKiBzaWRlUGFkUHQgPD0gcGllY2VXaWR0aFB0CgovKioKICogVGhlIGxlYXN0IGRyYXduIGZsb29yIGhlaWdodCAodG9wIGZsb29yIHRvIGJvdHRvbSBmbG9vcikgYSB2YWx1ZSBbdGV4dFdpZHRoUHRdIGxvbmcgbmVlZHM6IHRoZQogKiB2YWx1ZSwgaXRzIGJyZWFrIHBhZCBlYWNoIGVuZCwgYW4gYXJyb3doZWFkIG9mIFthcnJvd1NpemVQdF0gb24gZWFjaCBmbG9vciBsaW5lLCBhbmQgYSBzdHViIG9mCiAqIGF0IGxlYXN0IFttaW5TdHViUHRdIGJldHdlZW4gZWFjaCBoZWFkIGFuZCB0aGUgYnJlYWsuCiAqLwpmdW4gdW5kZXJjdXRJbnNpZGVEaWFOZWVkSGVpZ2h0UHQoCiAgICB0ZXh0V2lkdGhQdDogRmxvYXQsCiAgICBhcnJvd1NpemVQdDogRmxvYXQsCiAgICB0ZXh0UGFkUHQ6IEZsb2F0ID0gVU5ERVJDVVRfSU5TSURFX0RJQV9URVhUX1BBRF9QVCwKICAgIG1pblN0dWJQdDogRmxvYXQgPSBVTkRFUkNVVF9JTlNJREVfRElBX01JTl9TVFVCX1BULAopOiBGbG9hdCA9IHRleHRXaWR0aFB0ICsgMmYgKiB0ZXh0UGFkUHQgKyAyZiAqIGFycm93U2l6ZVB0ICsgMmYgKiBtaW5TdHViUHQKCi8qKiBXaGV0aGVyIHRoZSByb3RhdGVkIHZhbHVlIGZpdHMgVVAgYSBmbG9vciBbZmxvb3JIZWlnaHRQdF0gdGFsbCAoW3VuZGVyY3V0SW5zaWRlRGlhTmVlZEhlaWdodFB0XSkuICovCmZ1biB1bmRlcmN1dEluc2lkZURpYUZpdHNIZWlnaHQoCiAgICBmbG9vckhlaWdodFB0OiBGbG9hdCwKICAgIHRleHRXaWR0aFB0OiBGbG9hdCwKICAgIGFycm93U2l6ZVB0OiBGbG9hdCwKICAgIHRleHRQYWRQdDogRmxvYXQgPSBVTkRFUkNVVF9JTlNJREVfRElBX1RFWFRfUEFEX1BULAogICAgbWluU3R1YlB0OiBGbG9hdCA9IFVOREVSQ1VUX0lOU0lERV9ESUFfTUlOX1NUVUJfUFQsCik6IEJvb2xlYW4gPSB1bmRlcmN1dEluc2lkZURpYU5lZWRIZWlnaHRQdCh0ZXh0V2lkdGhQdCwgYXJyb3dTaXplUHQsIHRleHRQYWRQdCwgbWluU3R1YlB0KSA8PSBmbG9vckhlaWdodFB0CgovKiogQm90aCB0ZXN0czogdGhlIHZhbHVlIGZpdHMgYWNyb3NzIHRoZSBwaWVjZSBBTkQgdXAgdGhlIGZsb29yLiAqLwpmdW4gdW5kZXJjdXRJbnNpZGVEaWFGaXRzKAogICAgcGllY2VXaWR0aFB0OiBGbG9hdCwKICAgIGZsb29ySGVpZ2h0UHQ6IEZsb2F0LAogICAgdGV4dFdpZHRoUHQ6IEZsb2F0LAogICAgdGV4dEhlaWdodFB0OiBGbG9hdCwKICAgIGFycm93U2l6ZVB0OiBGbG9hdCwKICAgIHNpZGVQYWRQdDogRmxvYXQgPSBVTkRFUkNVVF9JTlNJREVfRElBX1NJREVfUEFEX1BULAogICAgdGV4dFBhZFB0OiBGbG9hdCA9IFVOREVSQ1VUX0lOU0lERV9ESUFfVEVYVF9QQURfUFQsCiAgICBtaW5TdHViUHQ6IEZsb2F0ID0gVU5ERVJDVVRfSU5TSURFX0RJQV9NSU5fU1RVQl9QVCwKKTogQm9vbGVhbiA9IHVuZGVyY3V0SW5zaWRlRGlhRml0c1dpZHRoKHBpZWNlV2lkdGhQdCwgdGV4dEhlaWdodFB0LCBzaWRlUGFkUHQpICYmCiAgICB1bmRlcmN1dEluc2lkZURpYUZpdHNIZWlnaHQoZmxvb3JIZWlnaHRQdCwgdGV4dFdpZHRoUHQsIGFycm93U2l6ZVB0LCB0ZXh0UGFkUHQsIG1pblN0dWJQdCkKCi8qKgogKiBUaGUgeCBjZW50cmUgdGhlIHZhbHVlIHNpdHMgYXQgYW1vbmcgW3BpZWNlc1B0XSDigJQgdGhlIGZyZWUgcGllY2VzIG9mIG9uZSBjdXQncyBvd24gZmxvb3IgYXMKICogYChzdGFydFB0LCBlbmRQdClgLCBmcm9tIGB1bmRlcmN1dEZsb29yUGllY2VzYCBtYXBwZWQgdGhyb3VnaCB0aGUgc3RyaXAncyB4IG1hcDogdGhlIFdJREVTVCBwaWVjZSwKICogd2hlbiB0aGUgdmFsdWUgZml0cyB0aGVyZSAoW3VuZGVyY3V0SW5zaWRlRGlhRml0c10pOyBudWxsIHdoZW4gaXQgZG9lcyBub3QgKG9yIHRoZXJlIGlzIG5vCiAqIHBpZWNlKSwgYW5kIHRoZSBjdXQga2VlcHMgaXRzIGxlYWRlciBjYWxsb3V0LgogKi8KZnVuIHVuZGVyY3V0SW5zaWRlRGlhQ2VudHJlWFB0KAogICAgcGllY2VzUHQ6IExpc3Q8UGFpcjxGbG9hdCwgRmxvYXQ+PiwKICAgIGZsb29ySGVpZ2h0UHQ6IEZsb2F0LAogICAgdGV4dFdpZHRoUHQ6IEZsb2F0LAogICAgdGV4dEhlaWdodFB0OiBGbG9hdCwKICAgIGFycm93U2l6ZVB0OiBGbG9hdCwKICAgIHNpZGVQYWRQdDogRmxvYXQgPSBVTkRFUkNVVF9JTlNJREVfRElBX1NJREVfUEFEX1BULAogICAgdGV4dFBhZFB0OiBGbG9hdCA9IFVOREVSQ1VUX0lOU0lERV9ESUFfVEVYVF9QQURfUFQsCiAgICBtaW5TdHViUHQ6IEZsb2F0ID0gVU5ERVJDVVRfSU5TSURFX0RJQV9NSU5fU1RVQl9QVCwKKTogRmxvYXQ/IHsKICAgIHZhbCB3aWRlc3QgPSBwaWVjZXNQdC5tYXhCeU9yTnVsbCB7IChhLCBiKSAtPiBiIC0gYSB9ID86IHJldHVybiBudWxsCiAgICB2YWwgKGEsIGIpID0gd2lkZXN0CiAgICByZXR1cm4gaWYgKHVuZGVyY3V0SW5zaWRlRGlhRml0cyhiIC0gYSwgZmxvb3JIZWlnaHRQdCwgdGV4dFdpZHRoUHQsIHRleHRIZWlnaHRQdCwgYXJyb3dTaXplUHQsIHNpZGVQYWRQdCwgdGV4dFBhZFB0LCBtaW5TdHViUHQpKSB7CiAgICAgICAgKGEgKyBiKSAqIDAuNWYKICAgIH0gZWxzZSB7CiAgICAgICAgbnVsbAogICAgfQp9CgovKioKICogVGhlIGRyYXduIGZsb29yIGhlaWdodCBvZiBhIGN1dCB3aG9zZSBkcmF3biBmbG9vciBpcyBbZmxvb3JEaWFNbV0sIG9uIGEgc3RyaXAgd2hvc2Ugc2hhZnQgaXMKICogW2N5bEhlaWdodFB0XSB0YWxsIGF0IGl0cyBsYXJnZXN0IHN1cmZhY2Ugw5ggW3N0cmlwTWF4RGlhTW1dIOKAlCB0aGUgc3RyaXAncyByYWRpdXMgbWFwCiAqIChgclN0cmlwYCksIGJvdGggZmxvb3IgbGluZXMuCiAqLwpmdW4gdW5kZXJjdXRJbnNpZGVEaWFGbG9vckhlaWdodFB0KGN5bEhlaWdodFB0OiBGbG9hdCwgZmxvb3JEaWFNbTogRmxvYXQsIHN0cmlwTWF4RGlhTW06IEZsb2F0KTogRmxvYXQgPQogICAgaWYgKHN0cmlwTWF4RGlhTW0gPD0gMGYpIDBmIGVsc2UgKGN5bEhlaWdodFB0ICogKGZsb29yRGlhTW0gLyBzdHJpcE1heERpYU1tKSkuY29lcmNlSW4oMGYsIGN5bEhlaWdodFB0LmNvZXJjZUF0TGVhc3QoMGYpKQo=
+package com.android.shaftschematic.geom
+
+/**
+ * Whether a cut's measured Ø can be written INSIDE the shaft on the printed undercut sheet
+ * (`PdfPrefs.undercutDiaInside` — on-device request, from a shop hand sketch), and
+ * where. The value is a vertical DIMENSION: a thin line from the cut's top floor to its bottom
+ * floor at the middle of a free piece of that floor, an arrowhead on each floor line, and the
+ * value rotated 90° in a break at the centreline. A cut it does not fit keeps its below-shaft
+ * leader callout.
+ *
+ * Everything here is in sheet POINTS on the strip's own axes: horizontal extents come off the
+ * strip's x map, vertical ones off its drawn (exaggerated) floor. Once rotated, the text's
+ * HEIGHT is its horizontal extent and its WIDTH its vertical one. Text is never shrunk to fit.
+ *
+ * Pure — no Android — so the fit rule is unit-tested on its own; the composer only measures the
+ * text and draws.
+ */
+
+/** Clear paper between the rotated value and each face of its piece, points. */
+const val UNDERCUT_INSIDE_DIA_SIDE_PAD_PT = 2f
+
+/** The break in the dimension line: gap between each end of the value and its line stub, points. */
+const val UNDERCUT_INSIDE_DIA_TEXT_PAD_PT = 3f
+
+/** The least line each stub keeps past its arrowhead toward the value, points. */
+const val UNDERCUT_INSIDE_DIA_MIN_STUB_PT = 2f
+
+/**
+ * Whether the rotated value fits ACROSS a free piece of the cut's floor [pieceWidthPt] wide: its
+ * text height plus [sidePadPt] each side.
+ */
+fun undercutInsideDiaFitsWidth(
+    pieceWidthPt: Float,
+    textHeightPt: Float,
+    sidePadPt: Float = UNDERCUT_INSIDE_DIA_SIDE_PAD_PT,
+): Boolean = textHeightPt + 2f * sidePadPt <= pieceWidthPt
+
+/**
+ * The least drawn floor height (top floor to bottom floor) a value [textWidthPt] long needs: the
+ * value, its break pad each end, an arrowhead of [arrowSizePt] on each floor line, and a stub of
+ * at least [minStubPt] between each head and the break.
+ */
+fun undercutInsideDiaNeedHeightPt(
+    textWidthPt: Float,
+    arrowSizePt: Float,
+    textPadPt: Float = UNDERCUT_INSIDE_DIA_TEXT_PAD_PT,
+    minStubPt: Float = UNDERCUT_INSIDE_DIA_MIN_STUB_PT,
+): Float = textWidthPt + 2f * textPadPt + 2f * arrowSizePt + 2f * minStubPt
+
+/** Whether the rotated value fits UP a floor [floorHeightPt] tall ([undercutInsideDiaNeedHeightPt]). */
+fun undercutInsideDiaFitsHeight(
+    floorHeightPt: Float,
+    textWidthPt: Float,
+    arrowSizePt: Float,
+    textPadPt: Float = UNDERCUT_INSIDE_DIA_TEXT_PAD_PT,
+    minStubPt: Float = UNDERCUT_INSIDE_DIA_MIN_STUB_PT,
+): Boolean = undercutInsideDiaNeedHeightPt(textWidthPt, arrowSizePt, textPadPt, minStubPt) <= floorHeightPt
+
+/** Both tests: the value fits across the piece AND up the floor. */
+fun undercutInsideDiaFits(
+    pieceWidthPt: Float,
+    floorHeightPt: Float,
+    textWidthPt: Float,
+    textHeightPt: Float,
+    arrowSizePt: Float,
+    sidePadPt: Float = UNDERCUT_INSIDE_DIA_SIDE_PAD_PT,
+    textPadPt: Float = UNDERCUT_INSIDE_DIA_TEXT_PAD_PT,
+    minStubPt: Float = UNDERCUT_INSIDE_DIA_MIN_STUB_PT,
+): Boolean = undercutInsideDiaFitsWidth(pieceWidthPt, textHeightPt, sidePadPt) &&
+    undercutInsideDiaFitsHeight(floorHeightPt, textWidthPt, arrowSizePt, textPadPt, minStubPt)
+
+/**
+ * The x centre the value sits at among [piecesPt] — the free pieces of one cut's own floor as
+ * `(startPt, endPt)`, from `undercutFloorPieces` mapped through the strip's x map: the WIDEST piece,
+ * when the value fits there ([undercutInsideDiaFits]); null when it does not (or there is no
+ * piece), and the cut keeps its leader callout.
+ */
+fun undercutInsideDiaCentreXPt(
+    piecesPt: List<Pair<Float, Float>>,
+    floorHeightPt: Float,
+    textWidthPt: Float,
+    textHeightPt: Float,
+    arrowSizePt: Float,
+    sidePadPt: Float = UNDERCUT_INSIDE_DIA_SIDE_PAD_PT,
+    textPadPt: Float = UNDERCUT_INSIDE_DIA_TEXT_PAD_PT,
+    minStubPt: Float = UNDERCUT_INSIDE_DIA_MIN_STUB_PT,
+): Float? {
+    val widest = piecesPt.maxByOrNull { (a, b) -> b - a } ?: return null
+    val (a, b) = widest
+    return if (undercutInsideDiaFits(b - a, floorHeightPt, textWidthPt, textHeightPt, arrowSizePt, sidePadPt, textPadPt, minStubPt)) {
+        (a + b) * 0.5f
+    } else {
+        null
+    }
+}
+
+/**
+ * The drawn floor height of a cut whose drawn floor is [floorDiaMm], on a strip whose shaft is
+ * [cylHeightPt] tall at its largest surface Ø [stripMaxDiaMm] — the strip's radius map
+ * (`rStrip`), both floor lines.
+ */
+fun undercutInsideDiaFloorHeightPt(cylHeightPt: Float, floorDiaMm: Float, stripMaxDiaMm: Float): Float =
+    if (stripMaxDiaMm <= 0f) 0f else (cylHeightPt * (floorDiaMm / stripMaxDiaMm)).coerceIn(0f, cylHeightPt.coerceAtLeast(0f))

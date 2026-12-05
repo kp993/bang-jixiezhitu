@@ -1,1 +1,208 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5zY3JlZW4KCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkFycmFuZ2VtZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkNvbHVtbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5maWxsTWF4V2lkdGgKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkFsZXJ0RGlhbG9nCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5NYXRlcmlhbFRoZW1lCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5PdXRsaW5lZFRleHRGaWVsZAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuVGV4dAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuVGV4dEJ1dHRvbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5nZXRWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLm11dGFibGVTdGF0ZU9mCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUucmVtZW1iZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5zZXRWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5wbGF0Zm9ybS50ZXN0VGFnCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnRleHQuVGV4dFJhbmdlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnRleHQuaW5wdXQuVGV4dEZpZWxkVmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZG9jLm1hdGVQb3NpdGlvbgppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZG9jLnN0cmlwU2hhZnREb2NFeHRlbnNpb24KaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLmlvLkludGVybmFsU3RvcmFnZQppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuU2hhZnRQb3NpdGlvbgppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudXRpbC5Eb2N1bWVudE5hbWluZwppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudWkuaW5wdXQubmFtZUtleWJvYXJkCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5pbnB1dC5yYWlzZUtub3duQ29kZXMKCi8qKgogKiBUaGUgbmFtZSBhIG1hdGUgaXMgb2ZmZXJlZCB1bmRlcjogdGhlIHNvdXJjZSdzIHByb2plY3QgaW5mb3JtYXRpb24gcmUtcnVuIHRocm91Z2ggdGhlCiAqIGRvY3VtZW50IG5hbWVyIHdpdGggdGhlIE9QUE9TSVRFIHNpZGUgYXMgaXRzIHN1ZmZpeCwgc28gdGhlIHR3aW4gb2YgIkotMSAtIEFjbWUgLSBQT1JUIgogKiBwcm9wb3NlcyAiSi0xIC0gQWNtZSAtIFNUQkQiIHdpdGggbm90aGluZyB0eXBlZC4gQSBkb2N1bWVudCB3aXRoIG5vIHByb2plY3QgaW5mb3JtYXRpb24gdG8KICogYnVpbGQgZnJvbSBmYWxscyBiYWNrIHRvIGl0cyBvd24gbmFtZSDigJQgdGhlIHN1ZmZpeCBhbG9uZSBpcyBuZXZlciBhIGZpbGVuYW1lCiAqIChgRG9jdW1lbnROYW1pbmcuc3VnZ2VzdGVkQmFzZU5hbWVgKSwgYW5kIHR3byBmaWxlcyBtYXkgbm90IHNoYXJlIGEgbmFtZSwgc28gdGhlIHJlc3VsdCBpcwogKiBhbHdheXMgbnVtYmVyZWQgY2xlYXIgb2YgW2V4aXN0aW5nQmFzZU5hbWVzXS4KICoKICogW21hdGVQb3NpdGlvbl0gaXMgdGhlIEFMUkVBRFktZmxpcHBlZCBzaWRlLCBzbyB0aGUgc2VlZCBhbmQgdGhlIGRpYWxvZydzIHNpZGUgZHJvcGRvd24KICogY2Fubm90IGRpc2FncmVlIGFib3V0IHdoaWNoIHNoYWZ0IHRoaXMgY29weSBpcy4KICovCmludGVybmFsIGZ1biBtYXRlTmFtZVNlZWQoCiAgICBzb3VyY2VCYXNlTmFtZTogU3RyaW5nLAogICAgam9iTnVtYmVyOiBTdHJpbmcsCiAgICBjdXN0b21lcjogU3RyaW5nLAogICAgdmVzc2VsOiBTdHJpbmcsCiAgICBtYXRlUG9zaXRpb246IFNoYWZ0UG9zaXRpb24sCiAgICBleGlzdGluZ0Jhc2VOYW1lczogQ29sbGVjdGlvbjxTdHJpbmc+LAopOiBTdHJpbmcgewogICAgdmFsIHNlZWQgPSBEb2N1bWVudE5hbWluZy5zdWdnZXN0ZWRCYXNlTmFtZSgKICAgICAgICBqb2JOdW1iZXIgPSBqb2JOdW1iZXIsCiAgICAgICAgY3VzdG9tZXIgPSBjdXN0b21lciwKICAgICAgICB2ZXNzZWwgPSB2ZXNzZWwsCiAgICAgICAgc3VmZml4ID0gbWF0ZVBvc2l0aW9uLnByaW50YWJsZUxhYmVsT3JOdWxsKCksCiAgICApID86ICIkc291cmNlQmFzZU5hbWUgKG1hdGUpIgogICAgcmV0dXJuIERvY3VtZW50TmFtaW5nLnVuaXF1ZUJhc2VOYW1lKGV4aXN0aW5nQmFzZU5hbWVzLCBzZWVkKQp9CgovKioKICogVGhlIGAuc2hhZnRgIGZpbGVuYW1lIFt0eXBlZF0gd291bGQgYmUgc2F2ZWQgYXMsIG9yIG51bGwgd2hlbiB0aGUgbWF0ZSBtYXkgbm90IGJlIGNyZWF0ZWQ6CiAqIGEgbmFtZSB0aGF0IG5vcm1hbGl6ZXMgdG8gbm90aGluZywgb3Igb25lIGFscmVhZHkgdGFrZW4gaW4gW2V4aXN0aW5nQmFzZU5hbWVzXS4KICoKICogTnVsbCBpcyB3aGF0IGRpc2FibGVzIENyZWF0ZS4gVGhlIG5hbWUgZ29lcyB0aHJvdWdoIHRoZSBzYXZlIHBhdGgncyBvd24KICogW0ludGVybmFsU3RvcmFnZS5ub3JtYWxpemVTaGFmdERvY05hbWVdLCBzbyB3aGF0IHRoZSBidXR0b24gYWxsb3dzIGlzIGV4YWN0bHkgd2hhdCBjYW4gYmUKICogd3JpdHRlbjsgdGhlIGNvbGxpc2lvbiBjaGVjayBpcyBjYXNlLWluc2Vuc2l0aXZlIGJlY2F1c2UgdGhlIHN0b3JlIGlzIOKAlCBhIGR1cGxpY2F0ZSBtdXN0CiAqIG5ldmVyIG92ZXJ3cml0ZSB0aGUgZG9jdW1lbnQgaXQgd2FzIGNvcGllZCBmcm9tLgogKi8KaW50ZXJuYWwgZnVuIG1hdGVGaWxlTmFtZU9yTnVsbCh0eXBlZDogU3RyaW5nLCBleGlzdGluZ0Jhc2VOYW1lczogQ29sbGVjdGlvbjxTdHJpbmc+KTogU3RyaW5nPyB7CiAgICB2YWwgZmlsZU5hbWUgPSBJbnRlcm5hbFN0b3JhZ2Uubm9ybWFsaXplU2hhZnREb2NOYW1lKHR5cGVkKSA/OiByZXR1cm4gbnVsbAogICAgdmFsIGJhc2UgPSBzdHJpcFNoYWZ0RG9jRXh0ZW5zaW9uKGZpbGVOYW1lKQogICAgaWYgKGV4aXN0aW5nQmFzZU5hbWVzLmFueSB7IGl0LmVxdWFscyhiYXNlLCBpZ25vcmVDYXNlID0gdHJ1ZSkgfSkgcmV0dXJuIG51bGwKICAgIHJldHVybiBmaWxlTmFtZQp9CgovKioKICogIkR1cGxpY2F0ZSBmb3IgbWF0ZSIg4oCUIG5hbWVzIHRoZSBjb3B5IGFuZCBhZGp1c3RzIGl0cyBpZGVudGl0eSBiZWZvcmUgaXQgaXMgY3JlYXRlZC4KICoKICogU2hhcmVkIGJ5IHRoZSBPcGVuIHNjcmVlbidzIHJvdyBtZW51IGFuZCB0aGUgZWRpdG9yJ3Mgb3ZlcmZsb3cgbWVudSwgc28gYSBtYXRlIGlzIG5hbWVkIHRoZQogKiBzYW1lIHdheSB3aGljaGV2ZXIgc3VyZmFjZSBzdGFydHMgaXQuIFRoZSBkaWFsb2cgb3ducyBvbmx5IGl0cyBkcmFmdCBmaWVsZHM7IHRoZSBjYWxsZXIgb3ducwogKiB0aGUgZG9jdW1lbnQgaXQgZHVwbGljYXRlcyBhbmQgdGhlIHdyaXRlLgogKgogKiBFdmVyeSBmaWVsZCBpcyBzZWVkZWQgZnJvbSB0aGUgc291cmNlLCBzaW5jZSBhIG1hdGUgZGlmZmVycyBmcm9tIGl0cyB0d2luIGluIHZlcnkgbGl0dGxlOgogKiB0aGUgc2hhZnQgc2lkZSBmbGlwcyAoW21hdGVQb3NpdGlvbl0pIGFuZCB0aGUgbmFtZSBmb2xsb3dzIGl0LCB3aGljaCBpcyB1c3VhbGx5IHRoZSB3aG9sZQogKiBlZGl0LiBDcmVhdGUgaXMgcmVmdXNlZCB3aGVuIHRoZSBuYW1lIHdvdWxkIG5vdCBtYWtlIGEgZmlsZSwgb3Igd291bGQgbGFuZCBvbiBvbmUgdGhhdAogKiBhbHJlYWR5IGV4aXN0cyDigJQgYSBkdXBsaWNhdGUgbXVzdCBuZXZlciBvdmVyd3JpdGUgdGhlIGRvY3VtZW50IGl0IHdhcyBjb3BpZWQgZnJvbS4KICovCkBDb21wb3NhYmxlCmludGVybmFsIGZ1biBEdXBsaWNhdGVGb3JNYXRlRGlhbG9nKAogICAgLyoqIEJhc2UgbmFtZSAobm8gZXh0ZW5zaW9uKSBvZiB0aGUgZG9jdW1lbnQgYmVpbmcgZHVwbGljYXRlZCDigJQgdGhlIG5hbWUtc2VlZCBmYWxsYmFjay4gKi8KICAgIHNvdXJjZUJhc2VOYW1lOiBTdHJpbmcsCiAgICBqb2JOdW1iZXI6IFN0cmluZywKICAgIGN1c3RvbWVyOiBTdHJpbmcsCiAgICB2ZXNzZWw6IFN0cmluZywKICAgIHBvc2l0aW9uOiBTaGFmdFBvc2l0aW9uLAogICAgLyoqIEJhc2UgbmFtZXMgKG5vIGV4dGVuc2lvbikgYWxyZWFkeSBpbiB0aGUgZG9jdW1lbnQgc3RvcmU7IGRyaXZlcyB0aGUgdW5pcXVlbmVzcyBjaGVjay4gKi8KICAgIGV4aXN0aW5nQmFzZU5hbWVzOiBDb2xsZWN0aW9uPFN0cmluZz4sCiAgICBvbkRpc21pc3M6ICgpIC0+IFVuaXQsCiAgICAvKioKICAgICAqIENyZWF0ZSB0aGUgbWF0ZS4gW2ZpbGVOYW1lXSBpcyB0aGUgbm9ybWFsaXplZCBgLnNoYWZ0YCBmaWxlbmFtZSB0aGUgZGlhbG9nIHZhbGlkYXRlZDsKICAgICAqIHRoZSByZW1haW5pbmcgYXJndW1lbnRzIGFyZSB0aGUgaWRlbnRpdHkgdGhlIGNvcHkgdGFrZXMuCiAgICAgKi8KICAgIG9uQ3JlYXRlOiAoCiAgICAgICAgZmlsZU5hbWU6IFN0cmluZywKICAgICAgICBqb2JOdW1iZXI6IFN0cmluZywKICAgICAgICBjdXN0b21lcjogU3RyaW5nLAogICAgICAgIHZlc3NlbDogU3RyaW5nLAogICAgICAgIHBvc2l0aW9uOiBTaGFmdFBvc2l0aW9uLAogICAgKSAtPiBVbml0LAopIHsKICAgIHZhbCBzZWVkZWRQb3NpdGlvbiA9IHJlbWVtYmVyKHBvc2l0aW9uKSB7IG1hdGVQb3NpdGlvbihwb3NpdGlvbikgfQoKICAgIHZhciBqb2IgYnkgcmVtZW1iZXIgeyBtdXRhYmxlU3RhdGVPZihUZXh0RmllbGRWYWx1ZShqb2JOdW1iZXIpKSB9CiAgICB2YXIgY3VzdCBieSByZW1lbWJlciB7IG11dGFibGVTdGF0ZU9mKFRleHRGaWVsZFZhbHVlKGN1c3RvbWVyKSkgfQogICAgdmFyIHZlcyBieSByZW1lbWJlciB7IG11dGFibGVTdGF0ZU9mKFRleHRGaWVsZFZhbHVlKHZlc3NlbCkpIH0KICAgIHZhciBzaWRlIGJ5IHJlbWVtYmVyIHsgbXV0YWJsZVN0YXRlT2Yoc2VlZGVkUG9zaXRpb24pIH0KCiAgICAvLyBTZWVkZWQgb25jZSwgdGhlbiB0aGUgdXNlcidzIHRvIGVkaXQ6IHJlLWRlcml2aW5nIGl0IHVuZGVyIGEgbGF0ZXIgc2lkZSBvciBqb2IgY2hhbmdlCiAgICAvLyB3b3VsZCBvdmVyd3JpdGUgYSBuYW1lIHRoZXkgaGFkIGFscmVhZHkgdHlwZWQuCiAgICB2YXIgbmFtZSBieSByZW1lbWJlciB7CiAgICAgICAgdmFsIHNlZWQgPSBtYXRlTmFtZVNlZWQoCiAgICAgICAgICAgIHNvdXJjZUJhc2VOYW1lID0gc291cmNlQmFzZU5hbWUsCiAgICAgICAgICAgIGpvYk51bWJlciA9IGpvYk51bWJlciwKICAgICAgICAgICAgY3VzdG9tZXIgPSBjdXN0b21lciwKICAgICAgICAgICAgdmVzc2VsID0gdmVzc2VsLAogICAgICAgICAgICBtYXRlUG9zaXRpb24gPSBzZWVkZWRQb3NpdGlvbiwKICAgICAgICAgICAgZXhpc3RpbmdCYXNlTmFtZXMgPSBleGlzdGluZ0Jhc2VOYW1lcywKICAgICAgICApCiAgICAgICAgbXV0YWJsZVN0YXRlT2YoVGV4dEZpZWxkVmFsdWUoc2VlZCwgVGV4dFJhbmdlKHNlZWQubGVuZ3RoKSkpCiAgICB9CgogICAgLy8gV2hhdCBDcmVhdGUgc3RvcmVzOiBhIGNvZGUgdHlwZWQgbGFzdCAoImJjIikgaXMgcmFpc2VkIGFzIHdlbGwuCiAgICB2YWwgZmlsZU5hbWUgPSBtYXRlRmlsZU5hbWVPck51bGwocmFpc2VLbm93bkNvZGVzKG5hbWUudGV4dCwgZmluaXNoZWQgPSB0cnVlKSwgZXhpc3RpbmdCYXNlTmFtZXMpCiAgICB2YWwgYmxhbmtOYW1lID0gSW50ZXJuYWxTdG9yYWdlLm5vcm1hbGl6ZVNoYWZ0RG9jTmFtZShuYW1lLnRleHQpID09IG51bGwKCiAgICBBbGVydERpYWxvZygKICAgICAgICBvbkRpc21pc3NSZXF1ZXN0ID0gb25EaXNtaXNzLAogICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIudGVzdFRhZygibWF0ZV9kaWFsb2ciKSwKICAgICAgICB0aXRsZSA9IHsgVGV4dCgiRHVwbGljYXRlIGZvciBtYXRlIikgfSwKICAgICAgICB0ZXh0ID0gewogICAgICAgICAgICBDb2x1bW4odmVydGljYWxBcnJhbmdlbWVudCA9IEFycmFuZ2VtZW50LnNwYWNlZEJ5KDEyLmRwKSkgewogICAgICAgICAgICAgICAgT3V0bGluZWRUZXh0RmllbGQoCiAgICAgICAgICAgICAgICAgICAgdmFsdWUgPSBuYW1lLAogICAgICAgICAgICAgICAgICAgIG9uVmFsdWVDaGFuZ2UgPSB7IG5hbWUgPSByYWlzZUtub3duQ29kZXMoaXQpIH0sCiAgICAgICAgICAgICAgICAgICAgbGFiZWwgPSB7IFRleHQoIk5hbWUiKSB9LAogICAgICAgICAgICAgICAgICAgIGtleWJvYXJkT3B0aW9ucyA9IG5hbWVLZXlib2FyZCgpLAogICAgICAgICAgICAgICAgICAgIHNpbmdsZUxpbmUgPSB0cnVlLAogICAgICAgICAgICAgICAgICAgIGlzRXJyb3IgPSBmaWxlTmFtZSA9PSBudWxsLAogICAgICAgICAgICAgICAgICAgIHN1cHBvcnRpbmdUZXh0ID0gewogICAgICAgICAgICAgICAgICAgICAgICB3aGVuIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGJsYW5rTmFtZSAtPiBUZXh0KCJFbnRlciBhIG5hbWUuIikKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGZpbGVOYW1lID09IG51bGwgLT4gVGV4dCgiQSBkcmF3aW5nIHdpdGggdGhhdCBuYW1lIGFscmVhZHkgZXhpc3RzLiIpCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIuZmlsbE1heFdpZHRoKCkudGVzdFRhZygibWF0ZV9uYW1lIiksCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICBPdXRsaW5lZFRleHRGaWVsZCgKICAgICAgICAgICAgICAgICAgICB2YWx1ZSA9IGpvYiwKICAgICAgICAgICAgICAgICAgICBvblZhbHVlQ2hhbmdlID0geyBqb2IgPSByYWlzZUtub3duQ29kZXMoaXQpIH0sCiAgICAgICAgICAgICAgICAgICAgbGFiZWwgPSB7IFRleHQoIkpvYiBOdW1iZXIiKSB9LAogICAgICAgICAgICAgICAgICAgIGtleWJvYXJkT3B0aW9ucyA9IG5hbWVLZXlib2FyZCgpLAogICAgICAgICAgICAgICAgICAgIHNpbmdsZUxpbmUgPSB0cnVlLAogICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIuZmlsbE1heFdpZHRoKCkudGVzdFRhZygibWF0ZV9qb2JfbnVtYmVyIiksCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICBPdXRsaW5lZFRleHRGaWVsZCgKICAgICAgICAgICAgICAgICAgICB2YWx1ZSA9IGN1c3QsCiAgICAgICAgICAgICAgICAgICAgb25WYWx1ZUNoYW5nZSA9IHsgY3VzdCA9IHJhaXNlS25vd25Db2RlcyhpdCkgfSwKICAgICAgICAgICAgICAgICAgICBsYWJlbCA9IHsgVGV4dCgiQ3VzdG9tZXIiKSB9LAogICAgICAgICAgICAgICAgICAgIGtleWJvYXJkT3B0aW9ucyA9IG5hbWVLZXlib2FyZCgpLAogICAgICAgICAgICAgICAgICAgIHNpbmdsZUxpbmUgPSB0cnVlLAogICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIuZmlsbE1heFdpZHRoKCkudGVzdFRhZygibWF0ZV9jdXN0b21lciIpLAogICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgT3V0bGluZWRUZXh0RmllbGQoCiAgICAgICAgICAgICAgICAgICAgdmFsdWUgPSB2ZXMsCiAgICAgICAgICAgICAgICAgICAgb25WYWx1ZUNoYW5nZSA9IHsgdmVzID0gcmFpc2VLbm93bkNvZGVzKGl0KSB9LAogICAgICAgICAgICAgICAgICAgIGxhYmVsID0geyBUZXh0KCJWZXNzZWwiKSB9LAogICAgICAgICAgICAgICAgICAgIGtleWJvYXJkT3B0aW9ucyA9IG5hbWVLZXlib2FyZCgpLAogICAgICAgICAgICAgICAgICAgIHNpbmdsZUxpbmUgPSB0cnVlLAogICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIuZmlsbE1heFdpZHRoKCkudGVzdFRhZygibWF0ZV92ZXNzZWwiKSwKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIFNoYWZ0UG9zaXRpb25Ecm9wZG93bigKICAgICAgICAgICAgICAgICAgICBzZWxlY3RlZCA9IHNpZGUsCiAgICAgICAgICAgICAgICAgICAgb25TZWxlY3RlZCA9IHsgc2lkZSA9IGl0IH0sCiAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5maWxsTWF4V2lkdGgoKSwKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIFRleHQoCiAgICAgICAgICAgICAgICAgICAgIlRoZSBjb3B5IGtlZXBzIHRoZSBzaGFmdCdzIGdlb21ldHJ5IGFuZCBkcmF3aW5nIHNldHRpbmdzLiBSdW5vdXQsIHdlYXIgIiArCiAgICAgICAgICAgICAgICAgICAgICAgICJhbmQgdW5kZXJjdXQgbWVhc3VyZW1lbnRzIHN0YXkgd2l0aCB0aGUgc2hhZnQgdGhleSB3ZXJlIHRha2VuIG9uLiIsCiAgICAgICAgICAgICAgICAgICAgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkuYm9keVNtYWxsLAogICAgICAgICAgICAgICAgICAgIGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2VWYXJpYW50LAogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CiAgICAgICAgfSwKICAgICAgICBjb25maXJtQnV0dG9uID0gewogICAgICAgICAgICBUZXh0QnV0dG9uKAogICAgICAgICAgICAgICAgb25DbGljayA9IHsKICAgICAgICAgICAgICAgICAgICBvbkNyZWF0ZSgKICAgICAgICAgICAgICAgICAgICAgICAgZmlsZU5hbWUgPzogcmV0dXJuQFRleHRCdXR0b24sCiAgICAgICAgICAgICAgICAgICAgICAgIHJhaXNlS25vd25Db2Rlcyhqb2IudGV4dCwgZmluaXNoZWQgPSB0cnVlKSwKICAgICAgICAgICAgICAgICAgICAgICAgcmFpc2VLbm93bkNvZGVzKGN1c3QudGV4dCwgZmluaXNoZWQgPSB0cnVlKSwKICAgICAgICAgICAgICAgICAgICAgICAgcmFpc2VLbm93bkNvZGVzKHZlcy50ZXh0LCBmaW5pc2hlZCA9IHRydWUpLAogICAgICAgICAgICAgICAgICAgICAgICBzaWRlLAogICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICBlbmFibGVkID0gZmlsZU5hbWUgIT0gbnVsbCwKICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIudGVzdFRhZygibWF0ZV9jcmVhdGUiKSwKICAgICAgICAgICAgKSB7IFRleHQoIkNyZWF0ZSIpIH0KICAgICAgICB9LAogICAgICAgIGRpc21pc3NCdXR0b24gPSB7IFRleHRCdXR0b24ob25DbGljayA9IG9uRGlzbWlzcykgeyBUZXh0KCJDYW5jZWwiKSB9IH0sCiAgICApCn0K
+package com.android.shaftschematic.ui.screen
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.text.TextRange
+import androidx.compose.ui.text.input.TextFieldValue
+import androidx.compose.ui.unit.dp
+import com.android.shaftschematic.doc.matePosition
+import com.android.shaftschematic.doc.stripShaftDocExtension
+import com.android.shaftschematic.io.InternalStorage
+import com.android.shaftschematic.model.ShaftPosition
+import com.android.shaftschematic.util.DocumentNaming
+import com.android.shaftschematic.ui.input.nameKeyboard
+import com.android.shaftschematic.ui.input.raiseKnownCodes
+
+/**
+ * The name a mate is offered under: the source's project information re-run through the
+ * document namer with the OPPOSITE side as its suffix, so the twin of "J-1 - Acme - PORT"
+ * proposes "J-1 - Acme - STBD" with nothing typed. A document with no project information to
+ * build from falls back to its own name — the suffix alone is never a filename
+ * (`DocumentNaming.suggestedBaseName`), and two files may not share a name, so the result is
+ * always numbered clear of [existingBaseNames].
+ *
+ * [matePosition] is the ALREADY-flipped side, so the seed and the dialog's side dropdown
+ * cannot disagree about which shaft this copy is.
+ */
+internal fun mateNameSeed(
+    sourceBaseName: String,
+    jobNumber: String,
+    customer: String,
+    vessel: String,
+    matePosition: ShaftPosition,
+    existingBaseNames: Collection<String>,
+): String {
+    val seed = DocumentNaming.suggestedBaseName(
+        jobNumber = jobNumber,
+        customer = customer,
+        vessel = vessel,
+        suffix = matePosition.printableLabelOrNull(),
+    ) ?: "$sourceBaseName (mate)"
+    return DocumentNaming.uniqueBaseName(existingBaseNames, seed)
+}
+
+/**
+ * The `.shaft` filename [typed] would be saved as, or null when the mate may not be created:
+ * a name that normalizes to nothing, or one already taken in [existingBaseNames].
+ *
+ * Null is what disables Create. The name goes through the save path's own
+ * [InternalStorage.normalizeShaftDocName], so what the button allows is exactly what can be
+ * written; the collision check is case-insensitive because the store is — a duplicate must
+ * never overwrite the document it was copied from.
+ */
+internal fun mateFileNameOrNull(typed: String, existingBaseNames: Collection<String>): String? {
+    val fileName = InternalStorage.normalizeShaftDocName(typed) ?: return null
+    val base = stripShaftDocExtension(fileName)
+    if (existingBaseNames.any { it.equals(base, ignoreCase = true) }) return null
+    return fileName
+}
+
+/**
+ * "Duplicate for mate" — names the copy and adjusts its identity before it is created.
+ *
+ * Shared by the Open screen's row menu and the editor's overflow menu, so a mate is named the
+ * same way whichever surface starts it. The dialog owns only its draft fields; the caller owns
+ * the document it duplicates and the write.
+ *
+ * Every field is seeded from the source, since a mate differs from its twin in very little:
+ * the shaft side flips ([matePosition]) and the name follows it, which is usually the whole
+ * edit. Create is refused when the name would not make a file, or would land on one that
+ * already exists — a duplicate must never overwrite the document it was copied from.
+ */
+@Composable
+internal fun DuplicateForMateDialog(
+    /** Base name (no extension) of the document being duplicated — the name-seed fallback. */
+    sourceBaseName: String,
+    jobNumber: String,
+    customer: String,
+    vessel: String,
+    position: ShaftPosition,
+    /** Base names (no extension) already in the document store; drives the uniqueness check. */
+    existingBaseNames: Collection<String>,
+    onDismiss: () -> Unit,
+    /**
+     * Create the mate. [fileName] is the normalized `.shaft` filename the dialog validated;
+     * the remaining arguments are the identity the copy takes.
+     */
+    onCreate: (
+        fileName: String,
+        jobNumber: String,
+        customer: String,
+        vessel: String,
+        position: ShaftPosition,
+    ) -> Unit,
+) {
+    val seededPosition = remember(position) { matePosition(position) }
+
+    var job by remember { mutableStateOf(TextFieldValue(jobNumber)) }
+    var cust by remember { mutableStateOf(TextFieldValue(customer)) }
+    var ves by remember { mutableStateOf(TextFieldValue(vessel)) }
+    var side by remember { mutableStateOf(seededPosition) }
+
+    // Seeded once, then the user's to edit: re-deriving it under a later side or job change
+    // would overwrite a name they had already typed.
+    var name by remember {
+        val seed = mateNameSeed(
+            sourceBaseName = sourceBaseName,
+            jobNumber = jobNumber,
+            customer = customer,
+            vessel = vessel,
+            matePosition = seededPosition,
+            existingBaseNames = existingBaseNames,
+        )
+        mutableStateOf(TextFieldValue(seed, TextRange(seed.length)))
+    }
+
+    // What Create stores: a code typed last ("bc") is raised as well.
+    val fileName = mateFileNameOrNull(raiseKnownCodes(name.text, finished = true), existingBaseNames)
+    val blankName = InternalStorage.normalizeShaftDocName(name.text) == null
+
+    AlertDialog(
+        onDismissRequest = onDismiss,
+        modifier = Modifier.testTag("mate_dialog"),
+        title = { Text("Duplicate for mate") },
+        text = {
+            Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                OutlinedTextField(
+                    value = name,
+                    onValueChange = { name = raiseKnownCodes(it) },
+                    label = { Text("Name") },
+                    keyboardOptions = nameKeyboard(),
+                    singleLine = true,
+                    isError = fileName == null,
+                    supportingText = {
+                        when {
+                            blankName -> Text("Enter a name.")
+                            fileName == null -> Text("A drawing with that name already exists.")
+                        }
+                    },
+                    modifier = Modifier.fillMaxWidth().testTag("mate_name"),
+                )
+                OutlinedTextField(
+                    value = job,
+                    onValueChange = { job = raiseKnownCodes(it) },
+                    label = { Text("Job Number") },
+                    keyboardOptions = nameKeyboard(),
+                    singleLine = true,
+                    modifier = Modifier.fillMaxWidth().testTag("mate_job_number"),
+                )
+                OutlinedTextField(
+                    value = cust,
+                    onValueChange = { cust = raiseKnownCodes(it) },
+                    label = { Text("Customer") },
+                    keyboardOptions = nameKeyboard(),
+                    singleLine = true,
+                    modifier = Modifier.fillMaxWidth().testTag("mate_customer"),
+                )
+                OutlinedTextField(
+                    value = ves,
+                    onValueChange = { ves = raiseKnownCodes(it) },
+                    label = { Text("Vessel") },
+                    keyboardOptions = nameKeyboard(),
+                    singleLine = true,
+                    modifier = Modifier.fillMaxWidth().testTag("mate_vessel"),
+                )
+                ShaftPositionDropdown(
+                    selected = side,
+                    onSelected = { side = it },
+                    modifier = Modifier.fillMaxWidth(),
+                )
+                Text(
+                    "The copy keeps the shaft's geometry and drawing settings. Runout, wear " +
+                        "and undercut measurements stay with the shaft they were taken on.",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
+        },
+        confirmButton = {
+            TextButton(
+                onClick = {
+                    onCreate(
+                        fileName ?: return@TextButton,
+                        raiseKnownCodes(job.text, finished = true),
+                        raiseKnownCodes(cust.text, finished = true),
+                        raiseKnownCodes(ves.text, finished = true),
+                        side,
+                    )
+                },
+                enabled = fileName != null,
+                modifier = Modifier.testTag("mate_create"),
+            ) { Text("Create") }
+        },
+        dismissButton = { TextButton(onClick = onDismiss) { Text("Cancel") } },
+    )
+}

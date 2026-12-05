@@ -1,1 +1,218 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5zY3JlZW4KCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uQm9yZGVyU3Ryb2tlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkFycmFuZ2VtZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LlJvdwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5maWxsTWF4V2lkdGgKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuaGVpZ2h0SW4KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkZpbHRlckNoaXAKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkZpbHRlckNoaXBEZWZhdWx0cwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuTWF0ZXJpYWxUaGVtZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuVGV4dAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuQWxpZ25tZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLkNvbG9yCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuRHAKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuQm9sdEhvbGVDbG9ja2luZwppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuQm9sdEhvbGVTdHlsZQppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuU2hhZnRTcGVjCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbC5TbG90QXV0aG9yZWRSZWZlcmVuY2UKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnVpLm9yZGVyLkNvbXBvbmVudEtpbmQKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnVpLnJlc29sdmVkLlJlc29sdmVkQ291cGxlckJvbHRTbG90CmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS51dGlsLnBvc2l0aXZlRGlhRXJyb3JNbQppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudWkudXRpbC5wb3NpdGl2ZUxlbmd0aEVycm9yTW0KaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnV0aWwuaXNVbml0bGVzc051bWJlclRleHQKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnV0aWwudG9NbU9yTnVsbAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudXRpbC5Vbml0U3lzdGVtCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS50aGVtZS5zdHJvbmdDaGlwQ29udGFpbmVyCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS50aGVtZS5zdHJvbmdDaGlwTGFiZWwKCi8vIOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgAovLyBDb3VwbGVyQm9sdFNsb3RQYWdlckNhcmQg4oCUIHRoZSBgUmVzb2x2ZWRDb3VwbGVyQm9sdFNsb3RgIGFybSBvZiBbQ29tcG9uZW50UGFnZXJDYXJkXQovLyDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIAKCi8qKgogKiBDYXJvdXNlbCBlZGl0b3IgY2FyZCBmb3IgYSBjb3VwbGVyIGJvbHQgc2xvdCDigJQgYSByZWZlcmVuY2Utb25seSByYWRpYWwgY3V0b3V0LCBzbyBub3RoaW5nCiAqIGhlcmUgcmVhY2hlcyBPQUwsIGJvZHkgc3BsaXR0aW5nLCBvciBjb2xsaXNpb24uCiAqCiAqIEhvbGUgc3R5bGUgKFNlYW0gfCBDcm9zcy1kcmlsbGVkKSwgTWVhc3VyZSBGcm9tLCBob2xlIMOYLCBjb3VudCwgc3BhY2luZyAob25seSBhYm92ZSBvbmUKICogaG9sZSkgYW5kIHRoZSB0aHJvdWdoL2JsaW5kIHBhaXIgYXJlIG1pcnJvcmVkIGluIGBBZGRDb3VwbGVyQm9sdFNsb3REaWFsb2dgIGJ5IHRoZQogKiBhZGQtZGlhbG9nLXBhcml0eSBpbnZhcmlhbnQ7ICJTaG93IGRpbWVuc2lvbiByYWlsIiBpcyB0aGUgZG9jdW1lbnRlZCBjYXJkLW9ubHkgY2FydmUtb3V0LgogKgogKiBbZjFdIGlzIHN1cHBsaWVkIGJ5IFtDb21wb25lbnRQYWdlckNhcmRdIGJlY2F1c2UgZXZlcnkgY2FyZCdzIGRlYnVnIGxpbmUgdXNlcyBpdC4KICovCkBDb21wb3NhYmxlCmludGVybmFsIGZ1biBDb3VwbGVyQm9sdFNsb3RQYWdlckNhcmQoCiAgICBjb21wb25lbnQ6IFJlc29sdmVkQ291cGxlckJvbHRTbG90LAogICAgZXhwbGljaXRJbmRleDogSW50PywKICAgIHNwZWM6IFNoYWZ0U3BlYywKICAgIHVuaXQ6IFVuaXRTeXN0ZW0sCiAgICBvdXRlclBhZGRpbmdIb3Jpem9udGFsOiBEcCwKICAgIHNob3dDb21wb25lbnREZWJ1Z0xhYmVsczogQm9vbGVhbiwKICAgIGYxOiAoRmxvYXQpIC0+IFN0cmluZywKICAgIG9uVXBkYXRlQ291cGxlckJvbHRTbG90OiAoaW5kZXg6IEludCwgc3RhcnRNbTogRmxvYXQsIGhvbGVEaWFNbTogRmxvYXQsIGNvdW50OiBJbnQsIHNwYWNpbmdNbTogRmxvYXQsIHRocm91Z2g6IEJvb2xlYW4sIGRlcHRoTW06IEZsb2F0KSAtPiBVbml0LAogICAgb25VcGRhdGVDb3VwbGVyQm9sdFNsb3RSZWZlcmVuY2U6IChJbnQsIFNsb3RBdXRob3JlZFJlZmVyZW5jZSkgLT4gVW5pdCwKICAgIG9uVXBkYXRlQ291cGxlckJvbHRTbG90U3R5bGU6IChJbnQsIEJvbHRIb2xlU3R5bGUpIC0+IFVuaXQsCiAgICBvblVwZGF0ZUNvdXBsZXJCb2x0U2xvdENsb2NraW5nOiAoSW50LCBCb2x0SG9sZUNsb2NraW5nKSAtPiBVbml0LAogICAgb25VcGRhdGVDb3VwbGVyQm9sdFNsb3RTaG93UmFpbDogKEludCwgQm9vbGVhbikgLT4gVW5pdCwKICAgIG9uUmVtb3ZlQ291cGxlckJvbHRTbG90OiAoU3RyaW5nKSAtPiBVbml0LAopIHsKICAgIHZhbCBpZHggPSBleHBsaWNpdEluZGV4ID86IHJldHVybgogICAgdmFsIGNzICA9IHNwZWMuY291cGxlckJvbHRTbG90cy5nZXRPck51bGwoaWR4KSA/OiByZXR1cm4KICAgIHZhbCBpc0Z3ZFJlZiA9IGNzLmF1dGhvcmVkUmVmZXJlbmNlID09IFNsb3RBdXRob3JlZFJlZmVyZW5jZS5GV0QKICAgIHZhbCBpc0Nyb3NzID0gY3MuaG9sZVN0eWxlID09IEJvbHRIb2xlU3R5bGUuQ1JPU1MKICAgIC8vIFJvdyBzcGFuIGZyb20gYWZ0LW1vc3QgKGk9MCkgdG8gZndkLW1vc3QgY2VudGVyLgogICAgdmFsIHJvd1NwYW5NbSA9IChjcy5jb3VudCAtIDEpLmNvZXJjZUF0TGVhc3QoMCkgKiBjcy5zcGFjaW5nTW0KICAgIC8vIERpc3BsYXllZCBhdXRob3JlZCBzdGFydDogZGlzdGFuY2UgZnJvbSB0aGUgcmVmZXJlbmNlIGZhY2UgdG8gdGhlIG5lYXJlc3QgY3V0b3V0LgogICAgdmFsIGF1dGhvcmVkU3RhcnRNbSA9IGlmIChpc0Z3ZFJlZikgewogICAgICAgIHNwZWMub3ZlcmFsbExlbmd0aE1tIC0gKGNzLnN0YXJ0RnJvbUFmdE1tICsgcm93U3Bhbk1tKQogICAgfSBlbHNlIHsKICAgICAgICBjcy5zdGFydEZyb21BZnRNbQogICAgfQogICAgLy8gUmVjb21wdXRlIHRoZSBhZnQtbW9zdCBwaHlzaWNhbCBzdGFydCBmcm9tIGFuIGF1dGhvcmVkIHZhbHVlLgogICAgZnVuIHBoeXNGcm9tQXV0aG9yZWQoYXV0aG9yZWRNbTogRmxvYXQsIGNvdW50OiBJbnQsIHNwYWNpbmdNbTogRmxvYXQpOiBGbG9hdCB7CiAgICAgICAgdmFsIHNwYW4gPSAoY291bnQgLSAxKS5jb2VyY2VBdExlYXN0KDApICogc3BhY2luZ01tCiAgICAgICAgcmV0dXJuIGlmIChpc0Z3ZFJlZikgc3BlYy5vdmVyYWxsTGVuZ3RoTW0gLSBhdXRob3JlZE1tIC0gc3BhbiBlbHNlIGF1dGhvcmVkTW0KICAgIH0KICAgIC8vIEEgRldELW1lYXN1cmVkIHJvdyB0aGF0IHdvdWxkIHJlYWNoIHBhc3QgdGhlIEFGVCBmYWNlIGlzIHJlZnVzZWQgYnkgdGhlIGZpZWxkcyB0aGF0IG1vdmUKICAgIC8vIGl0IChwb3NpdGlvbiwgY291bnQsIHNwYWNpbmcpIHJhdGhlciB0aGFuIHN0b3JlZCBjbGFtcGVkIG9udG8gdGhlIGZhY2Ug4oCUIGEgY2xhbXAgd291bGQKICAgIC8vIHNob3cgdGhlIHVzZXIgYSBkaWZmZXJlbnQgcG9zaXRpb24gZnJvbSB0aGUgb25lIHR5cGVkLiBQYXN0IHRoZSBGV0QgZW5kIHN0YXlzIGxlZ2FsOiBhCiAgICAvLyByb3cgYXQgdGhlIHZlcnkgZW5kIG9mIHRoZSBzaGFmdCBpcyBvcmRpbmFyeSBhdXRob3JpbmcuCiAgICBmdW4gcGFzdEFmdEVycm9yKGF1dGhvcmVkTW06IEZsb2F0LCBjb3VudDogSW50LCBzcGFjaW5nTW06IEZsb2F0KTogU3RyaW5nPyA9CiAgICAgICAgaWYgKHNwZWMub3ZlcmFsbExlbmd0aE1tID4gMGYgJiYgcGh5c0Zyb21BdXRob3JlZChhdXRob3JlZE1tLCBjb3VudCwgc3BhY2luZ01tKSA8IC0xZS0zZikKICAgICAgICAgICAgQk9MVF9ST1dfUEFTVF9BRlRfTVNHIGVsc2UgbnVsbAoKICAgIHZhbCBzZWxlY3RlZENvbG9ycyA9IEZpbHRlckNoaXBEZWZhdWx0cy5maWx0ZXJDaGlwQ29sb3JzKAogICAgICAgIHNlbGVjdGVkQ29udGFpbmVyQ29sb3IgPSBzdHJvbmdDaGlwQ29udGFpbmVyKCksIHNlbGVjdGVkTGFiZWxDb2xvciA9IHN0cm9uZ0NoaXBMYWJlbCgpLAogICAgICAgIGNvbnRhaW5lckNvbG9yID0gQ29sb3IuVHJhbnNwYXJlbnQsIGxhYmVsQ29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm9uU3VyZmFjZQogICAgKQoKICAgIENvbXBvbmVudENhcmQoCiAgICAgICAgdGl0bGUgPSBjcy5sYWJlbCA/OiBpZiAoaXNDcm9zcykgIkNvdXBsZXIgQm9sdCBIb2xlIiBlbHNlICJDb3VwbGVyIEJvbHQgU2xvdCIsCiAgICAgICAgZGVidWdUZXh0ID0gaWYgKHNob3dDb21wb25lbnREZWJ1Z0xhYmVscykgImlkPSR7Y3MuaWR9IOKAoiBzdGFydE1tPSR7ZjEoY3Muc3RhcnRGcm9tQWZ0TW0pfSDigKIgY291bnQ9JHtjcy5jb3VudH0iIGVsc2UgbnVsbCwKICAgICAgICBjb21wb25lbnRJZCA9IGNzLmlkLCBjb21wb25lbnRLaW5kID0gQ29tcG9uZW50S2luZC5DT1VQTEVSX0JPTFRfU0xPVCwKICAgICAgICBvdXRlclBhZGRpbmdIb3Jpem9udGFsID0gb3V0ZXJQYWRkaW5nSG9yaXpvbnRhbCwKICAgICAgICBvblJlbW92ZSA9IHsgb25SZW1vdmVDb3VwbGVyQm9sdFNsb3QoY3MuaWQpIH0KICAgICkgewogICAgICAgIC8vIEhvbGUgc3R5bGUgdG9nZ2xlIOKAlCBzZWFtIGN1dG91dCAobXVmZiBjb3VwbGVyKSB2cyBjcm9zcy1kcmlsbGVkIHRocm91Z2ggdGhlIHNoYWZ0LgogICAgICAgIENoaXBGbG93Um93KE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpKSB7CiAgICAgICAgICAgIFRleHQoIkhvbGU6Iiwgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkuYm9keU1lZGl1bSwgY29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm9uU3VyZmFjZVZhcmlhbnQpCiAgICAgICAgICAgIEZpbHRlckNoaXAoc2VsZWN0ZWQgPSAhaXNDcm9zcywgb25DbGljayA9IHsgb25VcGRhdGVDb3VwbGVyQm9sdFNsb3RTdHlsZShpZHgsIEJvbHRIb2xlU3R5bGUuU0VBTSkgfSwKICAgICAgICAgICAgICAgIGxhYmVsID0geyBDaGlwTGFiZWwoIlNlYW0iKSB9LCBjb2xvcnMgPSBzZWxlY3RlZENvbG9ycywKICAgICAgICAgICAgICAgIGJvcmRlciA9IGlmICghaXNDcm9zcykgQm9yZGVyU3Ryb2tlKDEuZHAsIHN0cm9uZ0NoaXBDb250YWluZXIoKSkgZWxzZSBudWxsKQogICAgICAgICAgICBGaWx0ZXJDaGlwKHNlbGVjdGVkID0gaXNDcm9zcywgb25DbGljayA9IHsgb25VcGRhdGVDb3VwbGVyQm9sdFNsb3RTdHlsZShpZHgsIEJvbHRIb2xlU3R5bGUuQ1JPU1MpIH0sCiAgICAgICAgICAgICAgICBsYWJlbCA9IHsgQ2hpcExhYmVsKCJDcm9zcy1kcmlsbGVkIikgfSwgY29sb3JzID0gc2VsZWN0ZWRDb2xvcnMsCiAgICAgICAgICAgICAgICBib3JkZXIgPSBpZiAoaXNDcm9zcykgQm9yZGVyU3Ryb2tlKDEuZHAsIHN0cm9uZ0NoaXBDb250YWluZXIoKSkgZWxzZSBudWxsKQogICAgICAgIH0KICAgICAgICBpZiAoaXNDcm9zcykgewogICAgICAgICAgICAvLyBDbG9ja2luZyByZWxhdGl2ZSB0byB0aGUga2V5d2F5IOKAlCA5MMKwIGRyYXdzIHRoZSBib3JlIGhpZGRlbiwgaW4gbGluZSBkcmF3cyB0aGUgY2lyY2xlLgogICAgICAgICAgICB2YWwgaXM5MCA9IGNzLmNsb2NraW5nID09IEJvbHRIb2xlQ2xvY2tpbmcuREVHXzkwCiAgICAgICAgICAgIENoaXBGbG93Um93KE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpKSB7CiAgICAgICAgICAgICAgICBUZXh0KCJGcm9tIGtleXdheToiLCBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5ib2R5TWVkaXVtLCBjb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUub25TdXJmYWNlVmFyaWFudCkKICAgICAgICAgICAgICAgIEZpbHRlckNoaXAoc2VsZWN0ZWQgPSBpczkwLCBvbkNsaWNrID0geyBvblVwZGF0ZUNvdXBsZXJCb2x0U2xvdENsb2NraW5nKGlkeCwgQm9sdEhvbGVDbG9ja2luZy5ERUdfOTApIH0sCiAgICAgICAgICAgICAgICAgICAgbGFiZWwgPSB7IENoaXBMYWJlbCgiOTDCsCIpIH0sIGNvbG9ycyA9IHNlbGVjdGVkQ29sb3JzLAogICAgICAgICAgICAgICAgICAgIGJvcmRlciA9IGlmIChpczkwKSBCb3JkZXJTdHJva2UoMS5kcCwgc3Ryb25nQ2hpcENvbnRhaW5lcigpKSBlbHNlIG51bGwpCiAgICAgICAgICAgICAgICBGaWx0ZXJDaGlwKHNlbGVjdGVkID0gIWlzOTAsIG9uQ2xpY2sgPSB7IG9uVXBkYXRlQ291cGxlckJvbHRTbG90Q2xvY2tpbmcoaWR4LCBCb2x0SG9sZUNsb2NraW5nLklOX0xJTkUpIH0sCiAgICAgICAgICAgICAgICAgICAgbGFiZWwgPSB7IENoaXBMYWJlbCgiSW4gbGluZSIpIH0sIGNvbG9ycyA9IHNlbGVjdGVkQ29sb3JzLAogICAgICAgICAgICAgICAgICAgIGJvcmRlciA9IGlmICghaXM5MCkgQm9yZGVyU3Ryb2tlKDEuZHAsIHN0cm9uZ0NoaXBDb250YWluZXIoKSkgZWxzZSBudWxsKQogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgICAgICAvLyBBRlQgLyBGV0QgcmVmZXJlbmNlIHRvZ2dsZQogICAgICAgIENoaXBGbG93Um93KE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpKSB7CiAgICAgICAgICAgIFRleHQoIk1lYXN1cmUgRnJvbToiLCBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5ib2R5TWVkaXVtLCBjb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUub25TdXJmYWNlVmFyaWFudCkKICAgICAgICAgICAgRmlsdGVyQ2hpcChzZWxlY3RlZCA9ICFpc0Z3ZFJlZiwgb25DbGljayA9IHsgb25VcGRhdGVDb3VwbGVyQm9sdFNsb3RSZWZlcmVuY2UoaWR4LCBTbG90QXV0aG9yZWRSZWZlcmVuY2UuQUZUKSB9LAogICAgICAgICAgICAgICAgbGFiZWwgPSB7IENoaXBMYWJlbCgiQUZUIikgfSwgY29sb3JzID0gc2VsZWN0ZWRDb2xvcnMsCiAgICAgICAgICAgICAgICBib3JkZXIgPSBpZiAoIWlzRndkUmVmKSBCb3JkZXJTdHJva2UoMS5kcCwgc3Ryb25nQ2hpcENvbnRhaW5lcigpKSBlbHNlIG51bGwpCiAgICAgICAgICAgIEZpbHRlckNoaXAoc2VsZWN0ZWQgPSBpc0Z3ZFJlZiwgb25DbGljayA9IHsgb25VcGRhdGVDb3VwbGVyQm9sdFNsb3RSZWZlcmVuY2UoaWR4LCBTbG90QXV0aG9yZWRSZWZlcmVuY2UuRldEKSB9LAogICAgICAgICAgICAgICAgbGFiZWwgPSB7IENoaXBMYWJlbCgiRldEIikgfSwgY29sb3JzID0gc2VsZWN0ZWRDb2xvcnMsCiAgICAgICAgICAgICAgICBib3JkZXIgPSBpZiAoaXNGd2RSZWYpIEJvcmRlclN0cm9rZSgxLmRwLCBzdHJvbmdDaGlwQ29udGFpbmVyKCkpIGVsc2UgbnVsbCkKICAgICAgICB9CgogICAgICAgIEZpZWxkUGFpcigKICAgICAgICAgICAgZmlyc3QgPSB7CiAgICAgICAgICAgICAgICBDb21taXROdW0oCiAgICAgICAgICAgICAgICAgICAgbGFiZWwgPSBzbG90U3RhcnRGaWVsZExhYmVsKGlzRndkID0gaXNGd2RSZWYsIGlzQ3Jvc3MgPSBpc0Nyb3NzLCB1bml0ID0gdW5pdCksCiAgICAgICAgICAgICAgICAgICAgaW5pdGlhbERpc3BsYXkgPSBkaXNwKGF1dGhvcmVkU3RhcnRNbSwgdW5pdCksCiAgICAgICAgICAgICAgICAgICAgdmFsaWRhdG9yID0geyByYXcgLT4KICAgICAgICAgICAgICAgICAgICAgICAgdG9NbU9yTnVsbChyYXcsIHVuaXQpPy5sZXQgeyBwYXN0QWZ0RXJyb3IoaXQsIGNzLmNvdW50LCBjcy5zcGFjaW5nTW0pIH0KICAgICAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgKSB7IHMgLT4KICAgICAgICAgICAgICAgICAgICB2YWwgYXV0aG9yZWRNbSA9IHRvTW1Pck51bGwocywgdW5pdCkgPzogcmV0dXJuQENvbW1pdE51bQogICAgICAgICAgICAgICAgICAgIG9uVXBkYXRlQ291cGxlckJvbHRTbG90KGlkeCwgcGh5c0Zyb21BdXRob3JlZChhdXRob3JlZE1tLCBjcy5jb3VudCwgY3Muc3BhY2luZ01tKSwgY3MuaG9sZURpYU1tLCBjcy5jb3VudCwgY3Muc3BhY2luZ01tLCBjcy50aHJvdWdoLCBjcy5kZXB0aE1tKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9LAogICAgICAgICAgICBzZWNvbmQgPSB7CiAgICAgICAgICAgICAgICBDb21taXROdW0oCiAgICAgICAgICAgICAgICAgICAgIkhvbGUgw5ggKCR7YWJicih1bml0KX0pIiwgZGlzcChjcy5ob2xlRGlhTW0sIHVuaXQpLAogICAgICAgICAgICAgICAgICAgIHZhbGlkYXRvciA9IHsgcmF3IC0+IHBvc2l0aXZlRGlhRXJyb3JNbSh0b01tT3JOdWxsKHJhdywgdW5pdCkpIH0sCiAgICAgICAgICAgICAgICApIHsgcyAtPgogICAgICAgICAgICAgICAgICAgIHRvTW1Pck51bGwocywgdW5pdCk/LmxldCB7IG9uVXBkYXRlQ291cGxlckJvbHRTbG90KGlkeCwgY3Muc3RhcnRGcm9tQWZ0TW0sIGl0LCBjcy5jb3VudCwgY3Muc3BhY2luZ01tLCBjcy50aHJvdWdoLCBjcy5kZXB0aE1tKSB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0sCiAgICAgICAgKQogICAgICAgIC8vIEFueSBudW1iZXIgcGFzc2VzIHRoZSBwYXJzZSBnYXRlIHNvIHRoZSB2YWxpZGF0b3IgY2FuIHNheSB3aGF0IGEgY291bnQgbXVzdCBiZTogYDBgLAogICAgICAgIC8vIGAyLjVgIGFuZCBgMS8yYCBhcmUgcmVmdXNlZCBhbmQgbmFtZWQsIG5ldmVyIGNvZXJjZWQgdG8gMSBvciBkcm9wcGVkLgogICAgICAgIENvbW1pdE51bSgKICAgICAgICAgICAgIkNvdW50IiwgY3MuY291bnQudG9TdHJpbmcoKSwgcGFyc2VWYWxpZCA9IDo6aXNVbml0bGVzc051bWJlclRleHQsCiAgICAgICAgICAgIC8vIEEgd2hvbGUgbnVtYmVyOiBubyAiLyIga2V5LCB0aGUgQWRkIGRpYWxvZydzIENvdW50IGZpZWxkJ3MgcG9zdHVyZS4KICAgICAgICAgICAgZnJhY3Rpb25LZXkgPSBmYWxzZSwKICAgICAgICAgICAgdmFsaWRhdG9yID0geyByYXcgLT4KICAgICAgICAgICAgICAgIGJvbHRTbG90Q291bnRFcnJvcihyYXcpCiAgICAgICAgICAgICAgICAgICAgPzogYm9sdFNsb3RDb3VudE9yTnVsbChyYXcpPy5sZXQgeyBwYXN0QWZ0RXJyb3IoYXV0aG9yZWRTdGFydE1tLCBpdCwgY3Muc3BhY2luZ01tKSB9CiAgICAgICAgICAgIH0sCiAgICAgICAgKSB7IHMgLT4KICAgICAgICAgICAgdmFsIG5ld0NvdW50ID0gYm9sdFNsb3RDb3VudE9yTnVsbChzKSA/OiByZXR1cm5AQ29tbWl0TnVtCiAgICAgICAgICAgIC8vIEtlZXAgdGhlIGF1dGhvcmVkIChyZWZlcmVuY2VkKSBlbmQgZml4ZWQgYXMgY291bnQgY2hhbmdlcy4KICAgICAgICAgICAgdmFsIG5ld1BoeXMgPSBwaHlzRnJvbUF1dGhvcmVkKGF1dGhvcmVkU3RhcnRNbSwgbmV3Q291bnQsIGNzLnNwYWNpbmdNbSkKICAgICAgICAgICAgb25VcGRhdGVDb3VwbGVyQm9sdFNsb3QoaWR4LCBuZXdQaHlzLCBjcy5ob2xlRGlhTW0sIG5ld0NvdW50LCBjcy5zcGFjaW5nTW0sIGNzLnRocm91Z2gsIGNzLmRlcHRoTW0pCiAgICAgICAgfQogICAgICAgIGlmIChjcy5jb3VudCA+IDEpIHsKICAgICAgICAgICAgLy8gQSBtdWx0aS1ob2xlIHJvdyBuZWVkcyBhIHBpdGNoOiA+IDAsIHRoZSBBZGQgZGlhbG9nJ3Mgb3duIGdhdGUuCiAgICAgICAgICAgIENvbW1pdE51bSgKICAgICAgICAgICAgICAgICJTcGFjaW5nICgke2FiYnIodW5pdCl9KSIsIGRpc3AoY3Muc3BhY2luZ01tLCB1bml0KSwKICAgICAgICAgICAgICAgIHZhbGlkYXRvciA9IHsgcmF3IC0+CiAgICAgICAgICAgICAgICAgICAgdmFsIG1tID0gdG9NbU9yTnVsbChyYXcsIHVuaXQpCiAgICAgICAgICAgICAgICAgICAgcG9zaXRpdmVMZW5ndGhFcnJvck1tKG1tKSA/OiBtbT8ubGV0IHsgcGFzdEFmdEVycm9yKGF1dGhvcmVkU3RhcnRNbSwgY3MuY291bnQsIGl0KSB9CiAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICApIHsgcyAtPgogICAgICAgICAgICAgICAgdmFsIG5ld1NwYWNpbmcgPSB0b01tT3JOdWxsKHMsIHVuaXQpID86IHJldHVybkBDb21taXROdW0KICAgICAgICAgICAgICAgIHZhbCBuZXdQaHlzID0gcGh5c0Zyb21BdXRob3JlZChhdXRob3JlZFN0YXJ0TW0sIGNzLmNvdW50LCBuZXdTcGFjaW5nKQogICAgICAgICAgICAgICAgb25VcGRhdGVDb3VwbGVyQm9sdFNsb3QoaWR4LCBuZXdQaHlzLCBjcy5ob2xlRGlhTW0sIGNzLmNvdW50LCBuZXdTcGFjaW5nLCBjcy50aHJvdWdoLCBjcy5kZXB0aE1tKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIFJvdygKICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5maWxsTWF4V2lkdGgoKS5oZWlnaHRJbihtaW4gPSA0OC5kcCksCiAgICAgICAgICAgIHZlcnRpY2FsQWxpZ25tZW50ID0gQWxpZ25tZW50LkNlbnRlclZlcnRpY2FsbHkKICAgICAgICApIHsKICAgICAgICAgICAgVGV4dCgiVGhyb3VnaCBob2xlIiwgbW9kaWZpZXIgPSBNb2RpZmllci53ZWlnaHQoMWYpKQogICAgICAgICAgICBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5Td2l0Y2goCiAgICAgICAgICAgICAgICBjaGVja2VkID0gY3MudGhyb3VnaCwKICAgICAgICAgICAgICAgIG9uQ2hlY2tlZENoYW5nZSA9IHsgY2hlY2tlZCAtPgogICAgICAgICAgICAgICAgICAgIG9uVXBkYXRlQ291cGxlckJvbHRTbG90KGlkeCwgY3Muc3RhcnRGcm9tQWZ0TW0sIGNzLmhvbGVEaWFNbSwgY3MuY291bnQsIGNzLnNwYWNpbmdNbSwgY2hlY2tlZCwgY3MuZGVwdGhNbSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgKQogICAgICAgIH0KICAgICAgICBpZiAoIWNzLnRocm91Z2gpIHsKICAgICAgICAgICAgLy8gQSBibGluZCBob2xlIG5lZWRzIGEgZGVwdGg6ID4gMCwgdGhlIEFkZCBkaWFsb2cncyBvd24gZ2F0ZS4KICAgICAgICAgICAgQ29tbWl0TnVtKAogICAgICAgICAgICAgICAgIkRlcHRoICgke2FiYnIodW5pdCl9KSIsIGRpc3AoY3MuZGVwdGhNbSwgdW5pdCksCiAgICAgICAgICAgICAgICB2YWxpZGF0b3IgPSB7IHJhdyAtPiBwb3NpdGl2ZUxlbmd0aEVycm9yTW0odG9NbU9yTnVsbChyYXcsIHVuaXQpKSB9LAogICAgICAgICAgICApIHsgcyAtPgogICAgICAgICAgICAgICAgdG9NbU9yTnVsbChzLCB1bml0KT8ubGV0IHsgb25VcGRhdGVDb3VwbGVyQm9sdFNsb3QoaWR4LCBjcy5zdGFydEZyb21BZnRNbSwgY3MuaG9sZURpYU1tLCBjcy5jb3VudCwgY3Muc3BhY2luZ01tLCBjcy50aHJvdWdoLCBpdCkgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIFJvdygKICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5maWxsTWF4V2lkdGgoKS5oZWlnaHRJbihtaW4gPSA0OC5kcCksCiAgICAgICAgICAgIHZlcnRpY2FsQWxpZ25tZW50ID0gQWxpZ25tZW50LkNlbnRlclZlcnRpY2FsbHkKICAgICAgICApIHsKICAgICAgICAgICAgVGV4dCgiU2hvdyBkaW1lbnNpb24gcmFpbCIsIG1vZGlmaWVyID0gTW9kaWZpZXIud2VpZ2h0KDFmKSkKICAgICAgICAgICAgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuU3dpdGNoKAogICAgICAgICAgICAgICAgY2hlY2tlZCA9IGNzLnNob3dEaW1lbnNpb25SYWlsLAogICAgICAgICAgICAgICAgb25DaGVja2VkQ2hhbmdlID0geyBvblVwZGF0ZUNvdXBsZXJCb2x0U2xvdFNob3dSYWlsKGlkeCwgaXQpIH0KICAgICAgICAgICAgKQogICAgICAgIH0KICAgIH0KfQo=
+package com.android.shaftschematic.ui.screen
+
+import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.material3.FilterChip
+import androidx.compose.material3.FilterChipDefaults
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.unit.dp
+import com.android.shaftschematic.model.BoltHoleClocking
+import com.android.shaftschematic.model.BoltHoleStyle
+import com.android.shaftschematic.model.ShaftSpec
+import com.android.shaftschematic.model.SlotAuthoredReference
+import com.android.shaftschematic.ui.order.ComponentKind
+import com.android.shaftschematic.ui.resolved.ResolvedCouplerBoltSlot
+import com.android.shaftschematic.ui.util.positiveDiaErrorMm
+import com.android.shaftschematic.ui.util.positiveLengthErrorMm
+import com.android.shaftschematic.util.isUnitlessNumberText
+import com.android.shaftschematic.util.toMmOrNull
+import com.android.shaftschematic.util.UnitSystem
+import com.android.shaftschematic.ui.theme.strongChipContainer
+import com.android.shaftschematic.ui.theme.strongChipLabel
+
+// ─────────────────────────────────────────────────────────────────────────────
+// CouplerBoltSlotPagerCard — the `ResolvedCouplerBoltSlot` arm of [ComponentPagerCard]
+// ─────────────────────────────────────────────────────────────────────────────
+
+/**
+ * Carousel editor card for a coupler bolt slot — a reference-only radial cutout, so nothing
+ * here reaches OAL, body splitting, or collision.
+ *
+ * Hole style (Seam | Cross-drilled), Measure From, hole Ø, count, spacing (only above one
+ * hole) and the through/blind pair are mirrored in `AddCouplerBoltSlotDialog` by the
+ * add-dialog-parity invariant; "Show dimension rail" is the documented card-only carve-out.
+ *
+ * [f1] is supplied by [ComponentPagerCard] because every card's debug line uses it.
+ */
+@Composable
+internal fun CouplerBoltSlotPagerCard(
+    component: ResolvedCouplerBoltSlot,
+    explicitIndex: Int?,
+    spec: ShaftSpec,
+    unit: UnitSystem,
+    outerPaddingHorizontal: Dp,
+    showComponentDebugLabels: Boolean,
+    f1: (Float) -> String,
+    onUpdateCouplerBoltSlot: (index: Int, startMm: Float, holeDiaMm: Float, count: Int, spacingMm: Float, through: Boolean, depthMm: Float) -> Unit,
+    onUpdateCouplerBoltSlotReference: (Int, SlotAuthoredReference) -> Unit,
+    onUpdateCouplerBoltSlotStyle: (Int, BoltHoleStyle) -> Unit,
+    onUpdateCouplerBoltSlotClocking: (Int, BoltHoleClocking) -> Unit,
+    onUpdateCouplerBoltSlotShowRail: (Int, Boolean) -> Unit,
+    onRemoveCouplerBoltSlot: (String) -> Unit,
+) {
+    val idx = explicitIndex ?: return
+    val cs  = spec.couplerBoltSlots.getOrNull(idx) ?: return
+    val isFwdRef = cs.authoredReference == SlotAuthoredReference.FWD
+    val isCross = cs.holeStyle == BoltHoleStyle.CROSS
+    // Row span from aft-most (i=0) to fwd-most center.
+    val rowSpanMm = (cs.count - 1).coerceAtLeast(0) * cs.spacingMm
+    // Displayed authored start: distance from the reference face to the nearest cutout.
+    val authoredStartMm = if (isFwdRef) {
+        spec.overallLengthMm - (cs.startFromAftMm + rowSpanMm)
+    } else {
+        cs.startFromAftMm
+    }
+    // Recompute the aft-most physical start from an authored value.
+    fun physFromAuthored(authoredMm: Float, count: Int, spacingMm: Float): Float {
+        val span = (count - 1).coerceAtLeast(0) * spacingMm
+        return if (isFwdRef) spec.overallLengthMm - authoredMm - span else authoredMm
+    }
+    // A FWD-measured row that would reach past the AFT face is refused by the fields that move
+    // it (position, count, spacing) rather than stored clamped onto the face — a clamp would
+    // show the user a different position from the one typed. Past the FWD end stays legal: a
+    // row at the very end of the shaft is ordinary authoring.
+    fun pastAftError(authoredMm: Float, count: Int, spacingMm: Float): String? =
+        if (spec.overallLengthMm > 0f && physFromAuthored(authoredMm, count, spacingMm) < -1e-3f)
+            BOLT_ROW_PAST_AFT_MSG else null
+
+    val selectedColors = FilterChipDefaults.filterChipColors(
+        selectedContainerColor = strongChipContainer(), selectedLabelColor = strongChipLabel(),
+        containerColor = Color.Transparent, labelColor = MaterialTheme.colorScheme.onSurface
+    )
+
+    ComponentCard(
+        title = cs.label ?: if (isCross) "Coupler Bolt Hole" else "Coupler Bolt Slot",
+        debugText = if (showComponentDebugLabels) "id=${cs.id} • startMm=${f1(cs.startFromAftMm)} • count=${cs.count}" else null,
+        componentId = cs.id, componentKind = ComponentKind.COUPLER_BOLT_SLOT,
+        outerPaddingHorizontal = outerPaddingHorizontal,
+        onRemove = { onRemoveCouplerBoltSlot(cs.id) }
+    ) {
+        // Hole style toggle — seam cutout (muff coupler) vs cross-drilled through the shaft.
+        ChipFlowRow(Modifier.fillMaxWidth()) {
+            Text("Hole:", style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            FilterChip(selected = !isCross, onClick = { onUpdateCouplerBoltSlotStyle(idx, BoltHoleStyle.SEAM) },
+                label = { ChipLabel("Seam") }, colors = selectedColors,
+                border = if (!isCross) BorderStroke(1.dp, strongChipContainer()) else null)
+            FilterChip(selected = isCross, onClick = { onUpdateCouplerBoltSlotStyle(idx, BoltHoleStyle.CROSS) },
+                label = { ChipLabel("Cross-drilled") }, colors = selectedColors,
+                border = if (isCross) BorderStroke(1.dp, strongChipContainer()) else null)
+        }
+        if (isCross) {
+            // Clocking relative to the keyway — 90° draws the bore hidden, in line draws the circle.
+            val is90 = cs.clocking == BoltHoleClocking.DEG_90
+            ChipFlowRow(Modifier.fillMaxWidth()) {
+                Text("From keyway:", style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                FilterChip(selected = is90, onClick = { onUpdateCouplerBoltSlotClocking(idx, BoltHoleClocking.DEG_90) },
+                    label = { ChipLabel("90°") }, colors = selectedColors,
+                    border = if (is90) BorderStroke(1.dp, strongChipContainer()) else null)
+                FilterChip(selected = !is90, onClick = { onUpdateCouplerBoltSlotClocking(idx, BoltHoleClocking.IN_LINE) },
+                    label = { ChipLabel("In line") }, colors = selectedColors,
+                    border = if (!is90) BorderStroke(1.dp, strongChipContainer()) else null)
+            }
+        }
+
+        // AFT / FWD reference toggle
+        ChipFlowRow(Modifier.fillMaxWidth()) {
+            Text("Measure From:", style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            FilterChip(selected = !isFwdRef, onClick = { onUpdateCouplerBoltSlotReference(idx, SlotAuthoredReference.AFT) },
+                label = { ChipLabel("AFT") }, colors = selectedColors,
+                border = if (!isFwdRef) BorderStroke(1.dp, strongChipContainer()) else null)
+            FilterChip(selected = isFwdRef, onClick = { onUpdateCouplerBoltSlotReference(idx, SlotAuthoredReference.FWD) },
+                label = { ChipLabel("FWD") }, colors = selectedColors,
+                border = if (isFwdRef) BorderStroke(1.dp, strongChipContainer()) else null)
+        }
+
+        FieldPair(
+            first = {
+                CommitNum(
+                    label = slotStartFieldLabel(isFwd = isFwdRef, isCross = isCross, unit = unit),
+                    initialDisplay = disp(authoredStartMm, unit),
+                    validator = { raw ->
+                        toMmOrNull(raw, unit)?.let { pastAftError(it, cs.count, cs.spacingMm) }
+                    },
+                ) { s ->
+                    val authoredMm = toMmOrNull(s, unit) ?: return@CommitNum
+                    onUpdateCouplerBoltSlot(idx, physFromAuthored(authoredMm, cs.count, cs.spacingMm), cs.holeDiaMm, cs.count, cs.spacingMm, cs.through, cs.depthMm)
+                }
+            },
+            second = {
+                CommitNum(
+                    "Hole Ø (${abbr(unit)})", disp(cs.holeDiaMm, unit),
+                    validator = { raw -> positiveDiaErrorMm(toMmOrNull(raw, unit)) },
+                ) { s ->
+                    toMmOrNull(s, unit)?.let { onUpdateCouplerBoltSlot(idx, cs.startFromAftMm, it, cs.count, cs.spacingMm, cs.through, cs.depthMm) }
+                }
+            },
+        )
+        // Any number passes the parse gate so the validator can say what a count must be: `0`,
+        // `2.5` and `1/2` are refused and named, never coerced to 1 or dropped.
+        CommitNum(
+            "Count", cs.count.toString(), parseValid = ::isUnitlessNumberText,
+            // A whole number: no "/" key, the Add dialog's Count field's posture.
+            fractionKey = false,
+            validator = { raw ->
+                boltSlotCountError(raw)
+                    ?: boltSlotCountOrNull(raw)?.let { pastAftError(authoredStartMm, it, cs.spacingMm) }
+            },
+        ) { s ->
+            val newCount = boltSlotCountOrNull(s) ?: return@CommitNum
+            // Keep the authored (referenced) end fixed as count changes.
+            val newPhys = physFromAuthored(authoredStartMm, newCount, cs.spacingMm)
+            onUpdateCouplerBoltSlot(idx, newPhys, cs.holeDiaMm, newCount, cs.spacingMm, cs.through, cs.depthMm)
+        }
+        if (cs.count > 1) {
+            // A multi-hole row needs a pitch: > 0, the Add dialog's own gate.
+            CommitNum(
+                "Spacing (${abbr(unit)})", disp(cs.spacingMm, unit),
+                validator = { raw ->
+                    val mm = toMmOrNull(raw, unit)
+                    positiveLengthErrorMm(mm) ?: mm?.let { pastAftError(authoredStartMm, cs.count, it) }
+                },
+            ) { s ->
+                val newSpacing = toMmOrNull(s, unit) ?: return@CommitNum
+                val newPhys = physFromAuthored(authoredStartMm, cs.count, newSpacing)
+                onUpdateCouplerBoltSlot(idx, newPhys, cs.holeDiaMm, cs.count, newSpacing, cs.through, cs.depthMm)
+            }
+        }
+        Row(
+            modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp),
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            Text("Through hole", modifier = Modifier.weight(1f))
+            androidx.compose.material3.Switch(
+                checked = cs.through,
+                onCheckedChange = { checked ->
+                    onUpdateCouplerBoltSlot(idx, cs.startFromAftMm, cs.holeDiaMm, cs.count, cs.spacingMm, checked, cs.depthMm)
+                }
+            )
+        }
+        if (!cs.through) {
+            // A blind hole needs a depth: > 0, the Add dialog's own gate.
+            CommitNum(
+                "Depth (${abbr(unit)})", disp(cs.depthMm, unit),
+                validator = { raw -> positiveLengthErrorMm(toMmOrNull(raw, unit)) },
+            ) { s ->
+                toMmOrNull(s, unit)?.let { onUpdateCouplerBoltSlot(idx, cs.startFromAftMm, cs.holeDiaMm, cs.count, cs.spacingMm, cs.through, it) }
+            }
+        }
+        Row(
+            modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp),
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            Text("Show dimension rail", modifier = Modifier.weight(1f))
+            androidx.compose.material3.Switch(
+                checked = cs.showDimensionRail,
+                onCheckedChange = { onUpdateCouplerBoltSlotShowRail(idx, it) }
+            )
+        }
+    }
+}

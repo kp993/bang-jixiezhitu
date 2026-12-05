@@ -1,1 +1,19 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsCgovKioKICogVVMgTGV0dGVyIGxhbmRzY2FwZSwgaW4gUERGIHBvaW50cyDigJQgdGhlIGRlZmF1bHQgcGFnZSBldmVyeSBkb2N1bWVudCBwcmludHMgb24KICogKFtQZGZQYWdlT3JpZW50YXRpb24uTEFORFNDQVBFXSdzIHNpemUpLgogKi8KY29uc3QgdmFsIFBERl9QQUdFX1dJRFRIX1BUID0gNzkyCmNvbnN0IHZhbCBQREZfUEFHRV9IRUlHSFRfUFQgPSA2MTIKCi8qKgogKiBUaGUgVVMgTGV0dGVyIHBhZ2UgYSBkb2N1bWVudCBpcyBjb21wb3NlZCBvbiwgaW4gUERGIHBvaW50cy4gW0xBTkRTQ0FQRV0gaXMgdGhlIGRlZmF1bHQgZm9yCiAqIGV2ZXJ5IGRvY3VtZW50OyB0aGUgdW5kZXJjdXQgZHJhd2luZyBjaG9vc2VzIFtQT1JUUkFJVF0gd2hlbiBpdCBzdGFja3MgdGhyZWUgb3IgbW9yZSBzZWN0aW9ucwogKiAoYHJlc29sdmVVbmRlcmN1dFBhZ2VPcmllbnRhdGlvbmApLiBUaGUgY29tcG9zZXJzIHJlYWQgdGhlIHNpemUgb2ZmIGBwYWdlLmluZm9gLCBzbyB0aGUgc2hhcGUKICogaXMgZGVjaWRlZCBvbmNlLCBieSB3aG9ldmVyIHN0YXJ0cyB0aGUgcGFnZS4KICovCmVudW0gY2xhc3MgUGRmUGFnZU9yaWVudGF0aW9uKHZhbCB3aWR0aFB0OiBJbnQsIHZhbCBoZWlnaHRQdDogSW50KSB7CiAgICBMQU5EU0NBUEUoUERGX1BBR0VfV0lEVEhfUFQsIFBERl9QQUdFX0hFSUdIVF9QVCksCiAgICBQT1JUUkFJVChQREZfUEFHRV9IRUlHSFRfUFQsIFBERl9QQUdFX1dJRFRIX1BUKSwKfQo=
+package com.android.shaftschematic.util
+
+/**
+ * US Letter landscape, in PDF points — the default page every document prints on
+ * ([PdfPageOrientation.LANDSCAPE]'s size).
+ */
+const val PDF_PAGE_WIDTH_PT = 792
+const val PDF_PAGE_HEIGHT_PT = 612
+
+/**
+ * The US Letter page a document is composed on, in PDF points. [LANDSCAPE] is the default for
+ * every document; the undercut drawing chooses [PORTRAIT] when it stacks three or more sections
+ * (`resolveUndercutPageOrientation`). The composers read the size off `page.info`, so the shape
+ * is decided once, by whoever starts the page.
+ */
+enum class PdfPageOrientation(val widthPt: Int, val heightPt: Int) {
+    LANDSCAPE(PDF_PAGE_WIDTH_PT, PDF_PAGE_HEIGHT_PT),
+    PORTRAIT(PDF_PAGE_HEIGHT_PT, PDF_PAGE_WIDTH_PT),
+}

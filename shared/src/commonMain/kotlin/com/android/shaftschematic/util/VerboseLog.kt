@@ -1,1 +1,102 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsCgppbXBvcnQga290bGluLmNvbmN1cnJlbnQuVm9sYXRpbGUKCi8qKgogKiBWZXJib3NlTG9nCiAqCiAqIFB1cnBvc2U6CiAqIC0gUHJvdmlkZSBvcHQtaW4sIERldmVsb3Blci1PcHRpb25zLWdhdGVkIGxvZ2dpbmcuCiAqIC0gQXZvaWQgZXhwZW5zaXZlIHN0cmluZyBidWlsZGluZyB1bmxlc3MgdGhlIHJlbGV2YW50IGNhdGVnb3J5IGlzIGVuYWJsZWQuCiAqCiAqIEdhdGU6CiAqIC0gTG9nZ2luZyBpcyBlbmFibGVkIG9ubHkgd2hlbiBCT1RIOgogKiAgIDEpIERldmVsb3BlciBPcHRpb25zIGFyZSBlbmFibGVkLCBhbmQKICogICAyKSBNYXN0ZXIgdmVyYm9zZSBsb2dnaW5nIGlzIGVuYWJsZWQuCiAqCiAqIENhdGVnb3JpZXM6CiAqIC0gRmluZS1ncmFpbmVkIHN3aXRjaGVzIHRvIGF2b2lkIG5vaXN5IGxvZ3MuCiAqCiAqIFNpbms6CiAqIC0gQW4gZW5hYmxlZCBsaW5lIGdvZXMgdG8gdGhlIHBsYXRmb3JtIGxvZyB0aHJvdWdoIFt2ZXJib3NlTG9nRF0gLyBbdmVyYm9zZUxvZ0ldIC8KICogICBbdmVyYm9zZUxvZ1ddIC8gW3ZlcmJvc2VMb2dFXSDigJQgYGFuZHJvaWQudXRpbC5Mb2dgIG9uIEFuZHJvaWQuCiAqLwpvYmplY3QgVmVyYm9zZUxvZyB7CgogICAgZW51bSBjbGFzcyBDYXRlZ29yeSB7CiAgICAgICAgUkVOREVSLAogICAgICAgIE9BTCwKICAgICAgICBQREYsCiAgICAgICAgSU8sCiAgICB9CgogICAgQFZvbGF0aWxlIHByaXZhdGUgdmFyIGRldk9wdGlvbnNFbmFibGVkOiBCb29sZWFuID0gZmFsc2UKICAgIEBWb2xhdGlsZSBwcml2YXRlIHZhciB2ZXJib3NlRW5hYmxlZDogQm9vbGVhbiA9IGZhbHNlCgogICAgQFZvbGF0aWxlIHByaXZhdGUgdmFyIHJlbmRlckVuYWJsZWQ6IEJvb2xlYW4gPSBmYWxzZQogICAgQFZvbGF0aWxlIHByaXZhdGUgdmFyIG9hbEVuYWJsZWQ6IEJvb2xlYW4gPSBmYWxzZQogICAgQFZvbGF0aWxlIHByaXZhdGUgdmFyIHBkZkVuYWJsZWQ6IEJvb2xlYW4gPSBmYWxzZQogICAgQFZvbGF0aWxlIHByaXZhdGUgdmFyIGlvRW5hYmxlZDogQm9vbGVhbiA9IGZhbHNlCgogICAgZnVuIGNvbmZpZ3VyZSgKICAgICAgICBkZXZPcHRpb25zRW5hYmxlZDogQm9vbGVhbiwKICAgICAgICB2ZXJib3NlRW5hYmxlZDogQm9vbGVhbiwKICAgICAgICByZW5kZXJFbmFibGVkOiBCb29sZWFuLAogICAgICAgIG9hbEVuYWJsZWQ6IEJvb2xlYW4sCiAgICAgICAgcGRmRW5hYmxlZDogQm9vbGVhbiwKICAgICAgICBpb0VuYWJsZWQ6IEJvb2xlYW4sCiAgICApIHsKICAgICAgICB0aGlzLmRldk9wdGlvbnNFbmFibGVkID0gZGV2T3B0aW9uc0VuYWJsZWQKICAgICAgICB0aGlzLnZlcmJvc2VFbmFibGVkID0gdmVyYm9zZUVuYWJsZWQKICAgICAgICB0aGlzLnJlbmRlckVuYWJsZWQgPSByZW5kZXJFbmFibGVkCiAgICAgICAgdGhpcy5vYWxFbmFibGVkID0gb2FsRW5hYmxlZAogICAgICAgIHRoaXMucGRmRW5hYmxlZCA9IHBkZkVuYWJsZWQKICAgICAgICB0aGlzLmlvRW5hYmxlZCA9IGlvRW5hYmxlZAogICAgfQoKICAgIGZ1biBpc0VuYWJsZWQoY2F0ZWdvcnk6IENhdGVnb3J5KTogQm9vbGVhbiB7CiAgICAgICAgaWYgKCFkZXZPcHRpb25zRW5hYmxlZCB8fCAhdmVyYm9zZUVuYWJsZWQpIHJldHVybiBmYWxzZQogICAgICAgIHJldHVybiB3aGVuIChjYXRlZ29yeSkgewogICAgICAgICAgICBDYXRlZ29yeS5SRU5ERVIgLT4gcmVuZGVyRW5hYmxlZAogICAgICAgICAgICBDYXRlZ29yeS5PQUwgLT4gb2FsRW5hYmxlZAogICAgICAgICAgICBDYXRlZ29yeS5QREYgLT4gcGRmRW5hYmxlZAogICAgICAgICAgICBDYXRlZ29yeS5JTyAtPiBpb0VuYWJsZWQKICAgICAgICB9CiAgICB9CgogICAgaW5saW5lIGZ1biBkKGNhdGVnb3J5OiBDYXRlZ29yeSwgdGFnOiBTdHJpbmcsIGNyb3NzaW5saW5lIG1zZzogKCkgLT4gU3RyaW5nKSB7CiAgICAgICAgaWYgKCFpc0VuYWJsZWQoY2F0ZWdvcnkpKSByZXR1cm4KICAgICAgICB2ZXJib3NlTG9nRCh0YWcsIG1zZygpKQogICAgfQoKICAgIGlubGluZSBmdW4gaShjYXRlZ29yeTogQ2F0ZWdvcnksIHRhZzogU3RyaW5nLCBjcm9zc2lubGluZSBtc2c6ICgpIC0+IFN0cmluZykgewogICAgICAgIGlmICghaXNFbmFibGVkKGNhdGVnb3J5KSkgcmV0dXJuCiAgICAgICAgdmVyYm9zZUxvZ0kodGFnLCBtc2coKSkKICAgIH0KCiAgICBpbmxpbmUgZnVuIHcoY2F0ZWdvcnk6IENhdGVnb3J5LCB0YWc6IFN0cmluZywgY3Jvc3NpbmxpbmUgbXNnOiAoKSAtPiBTdHJpbmcpIHsKICAgICAgICBpZiAoIWlzRW5hYmxlZChjYXRlZ29yeSkpIHJldHVybgogICAgICAgIHZlcmJvc2VMb2dXKHRhZywgbXNnKCkpCiAgICB9CgogICAgaW5saW5lIGZ1biBlKGNhdGVnb3J5OiBDYXRlZ29yeSwgdGFnOiBTdHJpbmcsIGNyb3NzaW5saW5lIG1zZzogKCkgLT4gU3RyaW5nKSB7CiAgICAgICAgaWYgKCFpc0VuYWJsZWQoY2F0ZWdvcnkpKSByZXR1cm4KICAgICAgICB2ZXJib3NlTG9nRSh0YWcsIG1zZygpKQogICAgfQp9CgovKiogRGVidWctbGV2ZWwgcGxhdGZvcm0gbG9nIGxpbmUg4oCUIGBMb2cuZCh0YWcsIG1zZylgIG9uIEFuZHJvaWQuICovCkBQdWJsaXNoZWRBcGkKaW50ZXJuYWwgZXhwZWN0IGZ1biB2ZXJib3NlTG9nRCh0YWc6IFN0cmluZywgbXNnOiBTdHJpbmcpCgovKiogSW5mby1sZXZlbCBwbGF0Zm9ybSBsb2cgbGluZSDigJQgYExvZy5pKHRhZywgbXNnKWAgb24gQW5kcm9pZC4gKi8KQFB1Ymxpc2hlZEFwaQppbnRlcm5hbCBleHBlY3QgZnVuIHZlcmJvc2VMb2dJKHRhZzogU3RyaW5nLCBtc2c6IFN0cmluZykKCi8qKiBXYXJuaW5nLWxldmVsIHBsYXRmb3JtIGxvZyBsaW5lIOKAlCBgTG9nLncodGFnLCBtc2cpYCBvbiBBbmRyb2lkLiAqLwpAUHVibGlzaGVkQXBpCmludGVybmFsIGV4cGVjdCBmdW4gdmVyYm9zZUxvZ1codGFnOiBTdHJpbmcsIG1zZzogU3RyaW5nKQoKLyoqIEVycm9yLWxldmVsIHBsYXRmb3JtIGxvZyBsaW5lIOKAlCBgTG9nLmUodGFnLCBtc2cpYCBvbiBBbmRyb2lkLiAqLwpAUHVibGlzaGVkQXBpCmludGVybmFsIGV4cGVjdCBmdW4gdmVyYm9zZUxvZ0UodGFnOiBTdHJpbmcsIG1zZzogU3RyaW5nKQo=
+package com.android.shaftschematic.util
+
+import kotlin.concurrent.Volatile
+
+/**
+ * VerboseLog
+ *
+ * Purpose:
+ * - Provide opt-in, Developer-Options-gated logging.
+ * - Avoid expensive string building unless the relevant category is enabled.
+ *
+ * Gate:
+ * - Logging is enabled only when BOTH:
+ *   1) Developer Options are enabled, and
+ *   2) Master verbose logging is enabled.
+ *
+ * Categories:
+ * - Fine-grained switches to avoid noisy logs.
+ *
+ * Sink:
+ * - An enabled line goes to the platform log through [verboseLogD] / [verboseLogI] /
+ *   [verboseLogW] / [verboseLogE] — `android.util.Log` on Android.
+ */
+object VerboseLog {
+
+    enum class Category {
+        RENDER,
+        OAL,
+        PDF,
+        IO,
+    }
+
+    @Volatile private var devOptionsEnabled: Boolean = false
+    @Volatile private var verboseEnabled: Boolean = false
+
+    @Volatile private var renderEnabled: Boolean = false
+    @Volatile private var oalEnabled: Boolean = false
+    @Volatile private var pdfEnabled: Boolean = false
+    @Volatile private var ioEnabled: Boolean = false
+
+    fun configure(
+        devOptionsEnabled: Boolean,
+        verboseEnabled: Boolean,
+        renderEnabled: Boolean,
+        oalEnabled: Boolean,
+        pdfEnabled: Boolean,
+        ioEnabled: Boolean,
+    ) {
+        this.devOptionsEnabled = devOptionsEnabled
+        this.verboseEnabled = verboseEnabled
+        this.renderEnabled = renderEnabled
+        this.oalEnabled = oalEnabled
+        this.pdfEnabled = pdfEnabled
+        this.ioEnabled = ioEnabled
+    }
+
+    fun isEnabled(category: Category): Boolean {
+        if (!devOptionsEnabled || !verboseEnabled) return false
+        return when (category) {
+            Category.RENDER -> renderEnabled
+            Category.OAL -> oalEnabled
+            Category.PDF -> pdfEnabled
+            Category.IO -> ioEnabled
+        }
+    }
+
+    inline fun d(category: Category, tag: String, crossinline msg: () -> String) {
+        if (!isEnabled(category)) return
+        verboseLogD(tag, msg())
+    }
+
+    inline fun i(category: Category, tag: String, crossinline msg: () -> String) {
+        if (!isEnabled(category)) return
+        verboseLogI(tag, msg())
+    }
+
+    inline fun w(category: Category, tag: String, crossinline msg: () -> String) {
+        if (!isEnabled(category)) return
+        verboseLogW(tag, msg())
+    }
+
+    inline fun e(category: Category, tag: String, crossinline msg: () -> String) {
+        if (!isEnabled(category)) return
+        verboseLogE(tag, msg())
+    }
+}
+
+/** Debug-level platform log line — `Log.d(tag, msg)` on Android. */
+@PublishedApi
+internal expect fun verboseLogD(tag: String, msg: String)
+
+/** Info-level platform log line — `Log.i(tag, msg)` on Android. */
+@PublishedApi
+internal expect fun verboseLogI(tag: String, msg: String)
+
+/** Warning-level platform log line — `Log.w(tag, msg)` on Android. */
+@PublishedApi
+internal expect fun verboseLogW(tag: String, msg: String)
+
+/** Error-level platform log line — `Log.e(tag, msg)` on Android. */
+@PublishedApi
+internal expect fun verboseLogE(tag: String, msg: String)

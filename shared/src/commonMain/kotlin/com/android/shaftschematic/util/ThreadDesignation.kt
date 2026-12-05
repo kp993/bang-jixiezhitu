@@ -1,1 +1,82 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsCgovKioKICogUGFyc2VyL2Zvcm1hdHRlciBmb3IgSVNPIG1ldHJpYyB0aHJlYWQgZGVzaWduYXRpb25zIChlLmcuIGBNMjDDlzIuNWApLgogKgogKiBBIG1ldHJpYyB0aHJlYWQgaXMgc2VsZi1kZWNsYXJpbmcgb24gYSBkcmF3aW5nOiBgTTIww5cyLjVgIG5hbWVzIGJvdGggdGhlIG1ham9yCiAqIGRpYW1ldGVyICgyMCBtbSkgYW5kIHRoZSBwaXRjaCAoMi41IG1tL3R1cm4pLiBPbmNlIGNvbnZlcnRlZCB0byBkZWNpbWFsIGluY2hlcyB0aGUKICogZGVzaWduYXRpb24gc3RvcHMgbWVhbmluZyBhbnl0aGluZywgc28gbWV0cmljIHRocmVhZHMga2VlcCB0aGVpciBuYXRpdmUgdW5pdHMg4oCUIHRoaXMKICogdHlwZSBpcyB0aGUgcm91bmQtdHJpcCBiZXR3ZWVuIHRoZSBwcmludGVkIGRlc2lnbmF0aW9uIGFuZCB0aGUgY2Fub25pY2FsICoqbW0qKiBmaWVsZHMKICogKFtUaHJlYWRzLm1ham9yRGlhTW1dLCBbVGhyZWFkcy5waXRjaE1tXSkuCiAqCiAqIFB1cmU6IG5vIEFuZHJvaWQsIG5vIGZvcm1hdHRpbmctcHJlZmVyZW5jZSBzdGF0ZS4gVmFsdWVzIGFyZSBzdG9yZWQgdmVyYmF0aW0gKGdvbGRlbgogKiBydWxlKTsgdGhpcyBvbmx5IHJlc2hhcGVzIHRoZW0gZm9yIGVudHJ5L2Rpc3BsYXkuCiAqLwpkYXRhIGNsYXNzIFRocmVhZERlc2lnbmF0aW9uKAogICAgLyoqIE1ham9yIChub21pbmFsKSBkaWFtZXRlciBpbiBtbS4gKi8KICAgIHZhbCBtYWpvckRpYU1tOiBGbG9hdCwKICAgIC8qKiBQaXRjaCBpbiBtbS90dXJuLCBvciBudWxsIGZvciBhIGNvYXJzZSBkZXNpZ25hdGlvbiB3aXRoIHRoZSBwaXRjaCBvbWl0dGVkIChgTTIwYCkuICovCiAgICB2YWwgcGl0Y2hNbTogRmxvYXQ/LAopIHsKICAgIC8qKiBSZW5kZXJzIHRoZSBjYW5vbmljYWwgYE08ZGlhPsOXPHBpdGNoPmAgZm9ybSwgdHJhaWxpbmcgemVyb3MgdHJpbW1lZC4gKi8KICAgIGZ1biBmb3JtYXQoKTogU3RyaW5nID0gVGhyZWFkRGVzaWduYXRpb24uZm9ybWF0KG1ham9yRGlhTW0sIHBpdGNoTW0pCgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgLyoqIE11bHRpcGxpY2F0aW9uIHNpZ25zIGFjY2VwdGVkIGJldHdlZW4gZGlhbWV0ZXIgYW5kIHBpdGNoOiBgw5dgLCBgeGAsIGBYYCwgYCpgLiAqLwogICAgICAgIHByaXZhdGUgdmFsIFNFUEFSQVRPUlMgPSBjaGFyQXJyYXlPZignw5cnLCAneCcsICdYJywgJyonKQoKICAgICAgICAvKioKICAgICAgICAgKiBUaGUgZXJyb3IgbGluZSBhIGRlc2lnbmF0aW9uIGZpZWxkIHNob3dzIHdoaWxlIGl0cyB0ZXh0IGRvZXMgbm90IHBhcnNlIOKAlCB0aGUgY2FyZCBhbmQKICAgICAgICAgKiBgQWRkVGhyZWFkRGlhbG9nYCBib3RoLCBzbyB0aGUgdHdvIHN1cmZhY2VzIGV4cGxhaW4gYSByZWZ1c2VkIGRlc2lnbmF0aW9uIHRoZSBzYW1lIHdheS4KICAgICAgICAgKi8KICAgICAgICBjb25zdCB2YWwgSU5WQUxJRF9NRVNTQUdFID0gIk5vdCBhIG1ldHJpYyBkZXNpZ25hdGlvbiDigJQgZS5nLiBNMjDDlzIuNSIKCiAgICAgICAgLyoqCiAgICAgICAgICogUGFyc2VzIGBNMjDDlzIuNWAsIGBNMjB4Mi41YCwgYE0yMGAgKGNvYXJzZSwgcGl0Y2ggb21pdHRlZCksIHRvbGVyYXRpbmcgc3Vycm91bmRpbmcKICAgICAgICAgKiB3aGl0ZXNwYWNlIGFuZCBlaXRoZXIgc2VwYXJhdG9yIGdseXBoLCBhbmQgYSBkZWNpbWFsIGNvbW1hIGluIGVpdGhlciBudW1iZXIKICAgICAgICAgKiAoYE0yMHgyLDVgIOKAlCBob3cgRElOL0lTTyBwcmludHMgd3JpdGUgdGhlIHBpdGNoKS4gUmV0dXJucyBudWxsIHdoZW4gdGhlIHRleHQgaXMgbm90IGEKICAgICAgICAgKiBtZXRyaWMgZGVzaWduYXRpb24gKGVtcHR5LCBtaXNzaW5nIGBNYCwgbm9uLW51bWVyaWMpIHNvIGNhbGxlcnMgY2FuIGZhbGwgYmFjayB0byBpbXBlcmlhbC4KICAgICAgICAgKi8KICAgICAgICBmdW4gcGFyc2UocmF3OiBTdHJpbmc/KTogVGhyZWFkRGVzaWduYXRpb24/IHsKICAgICAgICAgICAgdmFsIHQgPSByYXc/LnRyaW0oKSA/OiByZXR1cm4gbnVsbAogICAgICAgICAgICBpZiAodC5sZW5ndGggPCAyKSByZXR1cm4gbnVsbAogICAgICAgICAgICBpZiAodFswXSAhPSAnTScgJiYgdFswXSAhPSAnbScpIHJldHVybiBudWxsCiAgICAgICAgICAgIHZhbCBib2R5ID0gdC5zdWJzdHJpbmcoMSkudHJpbSgpCgogICAgICAgICAgICB2YWwgc2VwSW5kZXggPSBib2R5LmluZGV4T2ZBbnkoU0VQQVJBVE9SUykKICAgICAgICAgICAgdmFsIGRpYVRleHQ6IFN0cmluZwogICAgICAgICAgICB2YWwgcGl0Y2hUZXh0OiBTdHJpbmc/CiAgICAgICAgICAgIGlmIChzZXBJbmRleCA8IDApIHsKICAgICAgICAgICAgICAgIGRpYVRleHQgPSBib2R5CiAgICAgICAgICAgICAgICBwaXRjaFRleHQgPSBudWxsCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBkaWFUZXh0ID0gYm9keS5zdWJzdHJpbmcoMCwgc2VwSW5kZXgpLnRyaW0oKQogICAgICAgICAgICAgICAgcGl0Y2hUZXh0ID0gYm9keS5zdWJzdHJpbmcoc2VwSW5kZXggKyAxKS50cmltKCkuaWZFbXB0eSB7IG51bGwgfQogICAgICAgICAgICB9CgogICAgICAgICAgICB2YWwgZGlhID0gZGVzaWduYXRpb25OdW1iZXIoZGlhVGV4dCkgPzogcmV0dXJuIG51bGwKICAgICAgICAgICAgaWYgKGRpYSA8PSAwZikgcmV0dXJuIG51bGwKICAgICAgICAgICAgdmFsIHBpdGNoID0gcGl0Y2hUZXh0Py5sZXQgeyBkZXNpZ25hdGlvbk51bWJlcihpdCkgfQogICAgICAgICAgICBpZiAocGl0Y2hUZXh0ICE9IG51bGwgJiYgKHBpdGNoID09IG51bGwgfHwgcGl0Y2ggPD0gMGYpKSByZXR1cm4gbnVsbAogICAgICAgICAgICByZXR1cm4gVGhyZWFkRGVzaWduYXRpb24oZGlhLCBwaXRjaCkKICAgICAgICB9CgogICAgICAgIC8qKiBBIGRlc2lnbmF0aW9uJ3MgbnVtYmVyOiBhIGRlY2ltYWwgd2l0aCBhIGAuYCBvciBhIHNpbmdsZSBkZWNpbWFsIGNvbW1hIChgMiw1YCkuICovCiAgICAgICAgcHJpdmF0ZSBmdW4gZGVzaWduYXRpb25OdW1iZXIodGV4dDogU3RyaW5nKTogRmxvYXQ/IHsKICAgICAgICAgICAgdmFsIHQgPSBpZiAodGV4dC5jb3VudCB7IGl0ID09ICcsJyB9ID09IDEgJiYgIXRleHQuY29udGFpbnMoJy4nKSkgdGV4dC5yZXBsYWNlKCcsJywgJy4nKSBlbHNlIHRleHQKICAgICAgICAgICAgcmV0dXJuIHQudG9GbG9hdE9yTnVsbCgpCiAgICAgICAgfQoKICAgICAgICAvKiogYE08ZGlhPsOXPHBpdGNoPmAgd2l0aCB0cmFpbGluZyB6ZXJvcyB0cmltbWVkOyBwaXRjaCB0ZXJtIGRyb3BwZWQgd2hlbiBudWxsLiAqLwogICAgICAgIGZ1biBmb3JtYXQobWFqb3JEaWFNbTogRmxvYXQsIHBpdGNoTW06IEZsb2F0Pyk6IFN0cmluZyB7CiAgICAgICAgICAgIHZhbCBkaWEgPSB0cmltKG1ham9yRGlhTW0pCiAgICAgICAgICAgIHZhbCBwaXRjaCA9IHBpdGNoTW0/LmxldCB7IHRyaW0oaXQpIH0KICAgICAgICAgICAgcmV0dXJuIGlmIChwaXRjaCA9PSBudWxsKSAiTSRkaWEiIGVsc2UgIk0kZGlhw5ckcGl0Y2giCiAgICAgICAgfQoKICAgICAgICBwcml2YXRlIGZ1biB0cmltKHZhbHVlOiBGbG9hdCk6IFN0cmluZyB7CiAgICAgICAgICAgIHZhbCBzID0gZm9ybWF0Rml4ZWRVcyh2YWx1ZSwgMykKICAgICAgICAgICAgcmV0dXJuIHMudHJpbUVuZCgnMCcpLnRyaW1FbmQoJy4nKQogICAgICAgIH0KICAgIH0KfQo=
+package com.android.shaftschematic.util
+
+/**
+ * Parser/formatter for ISO metric thread designations (e.g. `M20×2.5`).
+ *
+ * A metric thread is self-declaring on a drawing: `M20×2.5` names both the major
+ * diameter (20 mm) and the pitch (2.5 mm/turn). Once converted to decimal inches the
+ * designation stops meaning anything, so metric threads keep their native units — this
+ * type is the round-trip between the printed designation and the canonical **mm** fields
+ * ([Threads.majorDiaMm], [Threads.pitchMm]).
+ *
+ * Pure: no Android, no formatting-preference state. Values are stored verbatim (golden
+ * rule); this only reshapes them for entry/display.
+ */
+data class ThreadDesignation(
+    /** Major (nominal) diameter in mm. */
+    val majorDiaMm: Float,
+    /** Pitch in mm/turn, or null for a coarse designation with the pitch omitted (`M20`). */
+    val pitchMm: Float?,
+) {
+    /** Renders the canonical `M<dia>×<pitch>` form, trailing zeros trimmed. */
+    fun format(): String = ThreadDesignation.format(majorDiaMm, pitchMm)
+
+    companion object {
+        /** Multiplication signs accepted between diameter and pitch: `×`, `x`, `X`, `*`. */
+        private val SEPARATORS = charArrayOf('×', 'x', 'X', '*')
+
+        /**
+         * The error line a designation field shows while its text does not parse — the card and
+         * `AddThreadDialog` both, so the two surfaces explain a refused designation the same way.
+         */
+        const val INVALID_MESSAGE = "Not a metric designation — e.g. M20×2.5"
+
+        /**
+         * Parses `M20×2.5`, `M20x2.5`, `M20` (coarse, pitch omitted), tolerating surrounding
+         * whitespace and either separator glyph, and a decimal comma in either number
+         * (`M20x2,5` — how DIN/ISO prints write the pitch). Returns null when the text is not a
+         * metric designation (empty, missing `M`, non-numeric) so callers can fall back to imperial.
+         */
+        fun parse(raw: String?): ThreadDesignation? {
+            val t = raw?.trim() ?: return null
+            if (t.length < 2) return null
+            if (t[0] != 'M' && t[0] != 'm') return null
+            val body = t.substring(1).trim()
+
+            val sepIndex = body.indexOfAny(SEPARATORS)
+            val diaText: String
+            val pitchText: String?
+            if (sepIndex < 0) {
+                diaText = body
+                pitchText = null
+            } else {
+                diaText = body.substring(0, sepIndex).trim()
+                pitchText = body.substring(sepIndex + 1).trim().ifEmpty { null }
+            }
+
+            val dia = designationNumber(diaText) ?: return null
+            if (dia <= 0f) return null
+            val pitch = pitchText?.let { designationNumber(it) }
+            if (pitchText != null && (pitch == null || pitch <= 0f)) return null
+            return ThreadDesignation(dia, pitch)
+        }
+
+        /** A designation's number: a decimal with a `.` or a single decimal comma (`2,5`). */
+        private fun designationNumber(text: String): Float? {
+            val t = if (text.count { it == ',' } == 1 && !text.contains('.')) text.replace(',', '.') else text
+            return t.toFloatOrNull()
+        }
+
+        /** `M<dia>×<pitch>` with trailing zeros trimmed; pitch term dropped when null. */
+        fun format(majorDiaMm: Float, pitchMm: Float?): String {
+            val dia = trim(majorDiaMm)
+            val pitch = pitchMm?.let { trim(it) }
+            return if (pitch == null) "M$dia" else "M$dia×$pitch"
+        }
+
+        private fun trim(value: Float): String {
+            val s = formatFixedUs(value, 3)
+            return s.trimEnd('0').trimEnd('.')
+        }
+    }
+}

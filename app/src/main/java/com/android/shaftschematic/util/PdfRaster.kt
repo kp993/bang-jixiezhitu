@@ -1,1 +1,83 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQml0bWFwCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLkNvbG9yCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLnBkZi5QZGZEb2N1bWVudAppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5wZGYuUGRmUmVuZGVyZXIKaW1wb3J0IGFuZHJvaWQub3MuUGFyY2VsRmlsZURlc2NyaXB0b3IKaW1wb3J0IGphdmEuaW8uRmlsZQoKLyoqCiAqIFBkZlJhc3RlciDigJQgdGhlIE9ORSBjb21wb3Nl4oaScmFzdGVyIHBhdGggYmVoaW5kIGV2ZXJ5IGluLWFwcCBQREYgcHJldmlldyAoc2NoZW1hdGljLAogKiBydW5vdXQsIHdlYXIsIHVuZGVyY3V0LCBjb25zb2xpZGF0ZWQgb3V0cHV0KSwgdGhlIHNpYmxpbmcgb2YgdGhlIG9uZSBoYXJkZW5lZCBTQUYgd3JpdGUKICogcGF0aCBpbiBbUGRmU2FmRXhwb3J0Lmt0XVt3cml0ZVNoYWZ0UGRmVG9VcmldIGFuZCB0aGUgc2FtZSBgY29tcG9zZVBhZ2VgIHNoYXBlLgogKgogKiBFdmVyeSBwcmV2aWV3IHNob3dzIHRoZSBSRUFMIGNvbXBvc2VkIFBERiByYXN0ZXJpemVkIOKAlCB0aGVyZSBpcyBubyBzZXBhcmF0ZSBvbi1zY3JlZW4KICogZHJhdyBwYXRoIHRvIGtlZXAgaW4gc3luYyB3aXRoIHRoZSBjb21wb3NlcnMuCiAqLwoKLyoqCiAqIFByZXZpZXcgcmFzdGVyIHJlc29sdXRpb24gbXVsdGlwbGllciBvdmVyIHRoZSBQREYncyBwb2ludCBzaXplIOKAlCAyw5cgc28gZGltZW5zaW9uIHRleHQKICogc3RheXMgbGVnaWJsZSBvbiBoaWdoLWRlbnNpdHkgZGlzcGxheXMuCiAqLwpjb25zdCB2YWwgUERGX1BSRVZJRVdfUkVOREVSX1NDQUxFID0gMgoKLyoqCiAqIENvbXBvc2Ugb25lIFVTIExldHRlciBwYWdlIHZpYSBbY29tcG9zZVBhZ2VdIOKAlCBbb3JpZW50YXRpb25dJ3Mgc2l6ZSwgbGFuZHNjYXBlIGJ5IGRlZmF1bHQg4oCUCiAqIHJhc3Rlcml6ZSBpdCB0byBhIFtCaXRtYXBdIGF0IFtyZW5kZXJTY2FsZV0sIGFuZCBkcm9wIHRoZSB0ZW1wIGZpbGUuCiAqCiAqIE11c3QgYmUgY2FsbGVkIG9mZiB0aGUgbWFpbiB0aHJlYWQgKHVzZSBgRGlzcGF0Y2hlcnMuSU9gKS4gUmV0dXJucyBudWxsIG9uIGFueSBmYWlsdXJlIOKAlAogKiBjb21wb3NlLCB3cml0ZSwgb3IgcmVuZGVyIOKAlCBzbyB0aGUgY2FsbGVyIGNhbiBzaG93IGFuIGVycm9yIG1lc3NhZ2UgaW5zdGVhZCBvZiBjcmFzaGluZy4KICogVGhlIHRlbXAgZmlsZSBpcyBjcmVhdGVkIHdpdGggYGNyZWF0ZVRlbXBGaWxlYCBzbyBjb25jdXJyZW50IHByZXZpZXcgcmVuZGVycyBuZXZlcgogKiBjb2xsaWRlIG9uIG9uZSBwYXRoLgogKgogKiBbcmVuZGVyU2NhbGVdIGRlZmF1bHRzIHRvIFtQREZfUFJFVklFV19SRU5ERVJfU0NBTEVdLiBBIHByZXZpZXcgdGhhdCBpcyBiZWluZyB0dW5lZCBsaXZlCiAqIHBhc3NlcyAxIGZvciBpdHMgZHJhZyBmcmFtZXMg4oCUIGEgcXVhcnRlciBvZiB0aGUgcGl4ZWxzIGtlZXBzIHRoZSBwYWdlIHJlc2hhcGluZyB1bmRlciB0aGUKICogZmluZ2VyIOKAlCBhbmQgdGhlIHBhc3MgYWZ0ZXIgdGhlIHJlbGVhc2UgZ29lcyBiYWNrIHRvIHRoZSBkZWZhdWx0IHNoYXJwIHJhc3Rlci4KICovCmZ1biByZW5kZXJQZGZQYWdlQml0bWFwKAogICAgY29udGV4dDogQ29udGV4dCwKICAgIHJlbmRlclNjYWxlOiBJbnQgPSBQREZfUFJFVklFV19SRU5ERVJfU0NBTEUsCiAgICBvcmllbnRhdGlvbjogUGRmUGFnZU9yaWVudGF0aW9uID0gUGRmUGFnZU9yaWVudGF0aW9uLkxBTkRTQ0FQRSwKICAgIGNvbXBvc2VQYWdlOiAoUGRmRG9jdW1lbnQuUGFnZSkgLT4gVW5pdCwKKTogQml0bWFwPyA9IHJ1bkNhdGNoaW5nIHsKICAgIHZhbCByYXN0ZXJTY2FsZSA9IHJlbmRlclNjYWxlLmNvZXJjZUF0TGVhc3QoMSkKICAgIC8vIFN0ZXAgMSDigJMgY29tcG9zZSB0aGUgcGFnZSBpbnRvIGEgdGVtcCBQREYgaW4gdGhlIGNhY2hlIGRpci4KICAgIHZhbCB0ZW1wRmlsZSA9IEZpbGUuY3JlYXRlVGVtcEZpbGUoInBkZl9wcmV2aWV3XyIsICIucGRmIiwgY29udGV4dC5jYWNoZURpcikKICAgIHZhbCBkb2MgPSBQZGZEb2N1bWVudCgpCiAgICB0cnkgewogICAgICAgIHZhbCBwYWdlSW5mbyA9IFBkZkRvY3VtZW50LlBhZ2VJbmZvLkJ1aWxkZXIoCiAgICAgICAgICAgIG9yaWVudGF0aW9uLndpZHRoUHQsIG9yaWVudGF0aW9uLmhlaWdodFB0LCAxLAogICAgICAgICkuY3JlYXRlKCkKICAgICAgICB2YWwgcGFnZSA9IGRvYy5zdGFydFBhZ2UocGFnZUluZm8pCiAgICAgICAgY29tcG9zZVBhZ2UocGFnZSkKICAgICAgICBkb2MuZmluaXNoUGFnZShwYWdlKQogICAgICAgIHRlbXBGaWxlLm91dHB1dFN0cmVhbSgpLmJ1ZmZlcmVkKCkudXNlIHsgZG9jLndyaXRlVG8oaXQpIH0KICAgIH0gZmluYWxseSB7CiAgICAgICAgZG9jLmNsb3NlKCkKICAgIH0KCiAgICAvLyBTdGVwIDIg4oCTIHJhc3Rlcml6ZSBwYWdlIDAgdmlhIFBkZlJlbmRlcmVyIG9udG8gYSB3aGl0ZS1iYWNrZWQgQVJHQiBiaXRtYXAuCiAgICB2YWwgcGZkID0gUGFyY2VsRmlsZURlc2NyaXB0b3Iub3Blbih0ZW1wRmlsZSwgUGFyY2VsRmlsZURlc2NyaXB0b3IuTU9ERV9SRUFEX09OTFkpCiAgICB2YWwgcmVuZGVyZXIgPSBQZGZSZW5kZXJlcihwZmQpCiAgICB0cnkgewogICAgICAgIHZhbCBwZGZQYWdlID0gcmVuZGVyZXIub3BlblBhZ2UoMCkKICAgICAgICB0cnkgewogICAgICAgICAgICB2YWwgYm1wID0gQml0bWFwLmNyZWF0ZUJpdG1hcCgKICAgICAgICAgICAgICAgIHBkZlBhZ2Uud2lkdGggKiByYXN0ZXJTY2FsZSwKICAgICAgICAgICAgICAgIHBkZlBhZ2UuaGVpZ2h0ICogcmFzdGVyU2NhbGUsCiAgICAgICAgICAgICAgICBCaXRtYXAuQ29uZmlnLkFSR0JfODg4OCwKICAgICAgICAgICAgKQogICAgICAgICAgICBibXAuZXJhc2VDb2xvcihDb2xvci5XSElURSkKICAgICAgICAgICAgcGRmUGFnZS5yZW5kZXIoYm1wLCBudWxsLCBudWxsLCBQZGZSZW5kZXJlci5QYWdlLlJFTkRFUl9NT0RFX0ZPUl9ESVNQTEFZKQogICAgICAgICAgICBibXAKICAgICAgICB9IGZpbmFsbHkgewogICAgICAgICAgICBwZGZQYWdlLmNsb3NlKCkKICAgICAgICB9CiAgICB9IGZpbmFsbHkgewogICAgICAgIHJlbmRlcmVyLmNsb3NlKCkKICAgICAgICBwZmQuY2xvc2UoKQogICAgICAgIHRlbXBGaWxlLmRlbGV0ZSgpCiAgICB9Cn0uZ2V0T3JOdWxsKCkK
+package com.android.shaftschematic.util
+
+import android.content.Context
+import android.graphics.Bitmap
+import android.graphics.Color
+import android.graphics.pdf.PdfDocument
+import android.graphics.pdf.PdfRenderer
+import android.os.ParcelFileDescriptor
+import java.io.File
+
+/**
+ * PdfRaster — the ONE compose→raster path behind every in-app PDF preview (schematic,
+ * runout, wear, undercut, consolidated output), the sibling of the one hardened SAF write
+ * path in [PdfSafExport.kt][writeShaftPdfToUri] and the same `composePage` shape.
+ *
+ * Every preview shows the REAL composed PDF rasterized — there is no separate on-screen
+ * draw path to keep in sync with the composers.
+ */
+
+/**
+ * Preview raster resolution multiplier over the PDF's point size — 2× so dimension text
+ * stays legible on high-density displays.
+ */
+const val PDF_PREVIEW_RENDER_SCALE = 2
+
+/**
+ * Compose one US Letter page via [composePage] — [orientation]'s size, landscape by default —
+ * rasterize it to a [Bitmap] at [renderScale], and drop the temp file.
+ *
+ * Must be called off the main thread (use `Dispatchers.IO`). Returns null on any failure —
+ * compose, write, or render — so the caller can show an error message instead of crashing.
+ * The temp file is created with `createTempFile` so concurrent preview renders never
+ * collide on one path.
+ *
+ * [renderScale] defaults to [PDF_PREVIEW_RENDER_SCALE]. A preview that is being tuned live
+ * passes 1 for its drag frames — a quarter of the pixels keeps the page reshaping under the
+ * finger — and the pass after the release goes back to the default sharp raster.
+ */
+fun renderPdfPageBitmap(
+    context: Context,
+    renderScale: Int = PDF_PREVIEW_RENDER_SCALE,
+    orientation: PdfPageOrientation = PdfPageOrientation.LANDSCAPE,
+    composePage: (PdfDocument.Page) -> Unit,
+): Bitmap? = runCatching {
+    val rasterScale = renderScale.coerceAtLeast(1)
+    // Step 1 – compose the page into a temp PDF in the cache dir.
+    val tempFile = File.createTempFile("pdf_preview_", ".pdf", context.cacheDir)
+    val doc = PdfDocument()
+    try {
+        val pageInfo = PdfDocument.PageInfo.Builder(
+            orientation.widthPt, orientation.heightPt, 1,
+        ).create()
+        val page = doc.startPage(pageInfo)
+        composePage(page)
+        doc.finishPage(page)
+        tempFile.outputStream().buffered().use { doc.writeTo(it) }
+    } finally {
+        doc.close()
+    }
+
+    // Step 2 – rasterize page 0 via PdfRenderer onto a white-backed ARGB bitmap.
+    val pfd = ParcelFileDescriptor.open(tempFile, ParcelFileDescriptor.MODE_READ_ONLY)
+    val renderer = PdfRenderer(pfd)
+    try {
+        val pdfPage = renderer.openPage(0)
+        try {
+            val bmp = Bitmap.createBitmap(
+                pdfPage.width * rasterScale,
+                pdfPage.height * rasterScale,
+                Bitmap.Config.ARGB_8888,
+            )
+            bmp.eraseColor(Color.WHITE)
+            pdfPage.render(bmp, null, null, PdfRenderer.Page.RENDER_MODE_FOR_DISPLAY)
+            bmp
+        } finally {
+            pdfPage.close()
+        }
+    } finally {
+        renderer.close()
+        pfd.close()
+        tempFile.delete()
+    }
+}.getOrNull()

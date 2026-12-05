@@ -1,1 +1,13 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZngKCi8qKgogKiBSdW5zIFtibG9ja10gb24gYSBbd2lkdGhdIMOXIFtoZWlnaHRdIGZ1bGwtY29sb3VyIGNhbnZhcyB3aG9zZSBwaXhlbHMgbm9ib2R5IHJlYWRzIOKAlCBhIGRyeSBwYXNzCiAqIHRoYXQgb25seSBtZWFzdXJlcyDigJQgYW5kIHJlbGVhc2VzIHRoZSBiYWNraW5nIHN0b3JlIGFmdGVyd2FyZHMsIHdoYXRldmVyIFtibG9ja10gZG9lcy4KICovCmV4cGVjdCBmdW4gPFI+IHdpdGhBcmdiU2NyYXRjaENhbnZhcyh3aWR0aDogSW50LCBoZWlnaHQ6IEludCwgYmxvY2s6IChDYW52YXMpIC0+IFIpOiBSCgovKioKICogQSBbd2lkdGhdIMOXIFtoZWlnaHRdIGFscGhhLW9ubHkgY2FudmFzIHdob3NlIHBpeGVscyBub2JvZHkgcmVhZHMsIGZvciBkcnkgcGFzc2VzIHRoYXQgb25seQogKiBtZWFzdXJlLiBJdHMgYmFja2luZyBzdG9yZSBpcyBsZWZ0IHRvIHRoZSBnYXJiYWdlIGNvbGxlY3Rvci4KICovCmV4cGVjdCBmdW4gYWxwaGFTY3JhdGNoQ2FudmFzKHdpZHRoOiBJbnQsIGhlaWdodDogSW50KTogQ2FudmFzCg==
+package com.android.shaftschematic.gfx
+
+/**
+ * Runs [block] on a [width] × [height] full-colour canvas whose pixels nobody reads — a dry pass
+ * that only measures — and releases the backing store afterwards, whatever [block] does.
+ */
+expect fun <R> withArgbScratchCanvas(width: Int, height: Int, block: (Canvas) -> R): R
+
+/**
+ * A [width] × [height] alpha-only canvas whose pixels nobody reads, for dry passes that only
+ * measure. Its backing store is left to the garbage collector.
+ */
+expect fun alphaScratchCanvas(width: Int, height: Int): Canvas

@@ -1,1 +1,303 @@
-Ly8gZmlsZTogYXBwL3NyYy9tYWluL2phdmEvY29tL2FuZHJvaWQvc2hhZnRzY2hlbWF0aWMvdWkvc2NyZWVuL01hbnVhbFJvdXRlLmt0CnBhY2thZ2UgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudWkuc2NyZWVuCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkFjdGl2aXR5Tm90Rm91bmRFeGNlcHRpb24KaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuSW50ZW50CmltcG9ydCBhbmRyb2lkLm5ldC5VcmkKaW1wb3J0IGFuZHJvaWQub3MuQnVuZGxlCmltcG9ydCBhbmRyb2lkLnByaW50LlByaW50QXR0cmlidXRlcwppbXBvcnQgYW5kcm9pZC5wcmludC5QcmludE1hbmFnZXIKaW1wb3J0IGFuZHJvaWQud2Via2l0LldlYlJlc291cmNlUmVxdWVzdAppbXBvcnQgYW5kcm9pZC53ZWJraXQuV2ViVmlldwppbXBvcnQgYW5kcm9pZC53ZWJraXQuV2ViVmlld0NsaWVudAppbXBvcnQgYW5kcm9pZHguYWN0aXZpdHkuY29tcG9zZS5CYWNrSGFuZGxlcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Db2x1bW4KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuUm93CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmZpbGxNYXhTaXplCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmZpbGxNYXhXaWR0aAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5wYWRkaW5nCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24udGV4dC5LZXlib2FyZEFjdGlvbnMKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi50ZXh0LktleWJvYXJkT3B0aW9ucwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbC5pY29ucy5JY29ucwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbC5pY29ucy5hdXRvbWlycm9yZWQuZmlsbGVkLkFycm93QmFjawppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbC5pY29ucy5hdXRvbWlycm9yZWQuZmlsbGVkLkxpc3QKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwuaWNvbnMuZmlsbGVkLkNsb3NlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsLmljb25zLmZpbGxlZC5LZXlib2FyZEFycm93RG93bgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbC5pY29ucy5maWxsZWQuS2V5Ym9hcmRBcnJvd1VwCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsLmljb25zLmZpbGxlZC5QcmludAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbC5pY29ucy5maWxsZWQuU2VhcmNoCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5FeHBlcmltZW50YWxNYXRlcmlhbDNBcGkKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkljb24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkljb25CdXR0b24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLk91dGxpbmVkVGV4dEZpZWxkCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5TY2FmZm9sZAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuVGV4dAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuVG9wQXBwQmFyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9zYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkxhdW5jaGVkRWZmZWN0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuZ2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5tdXRhYmxlU3RhdGVPZgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnJlbWVtYmVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuc2F2ZWFibGUuU2F2ZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5zYXZlYWJsZS5yZW1lbWJlclNhdmVhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuc2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuQWxpZ25tZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmZvY3VzLkZvY3VzUmVxdWVzdGVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmZvY3VzLmZvY3VzUmVxdWVzdGVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnBsYXRmb3JtLkxvY2FsQ29udGV4dAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5wbGF0Zm9ybS50ZXN0VGFnCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnRleHQuaW5wdXQuSW1lQWN0aW9uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuZHAKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudmlld2ludGVyb3AuQW5kcm9pZFZpZXcKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnV0aWwuQXBwTG9nCgovKiogVGhlIGJ1bmRsZWQgbWFudWFsJ3MgcGFnZS4gYGRvY3MvbWFudWFsL2J1aWxkLnB5IC0td2ViYCB3cml0ZXMgZXZlcnl0aGluZyB1bmRlciBgbWFudWFsL2AuICovCmNvbnN0IHZhbCBNQU5VQUxfQVNTRVRfVVJMID0gImZpbGU6Ly8vYW5kcm9pZF9hc3NldC9tYW51YWwvaW5kZXguaHRtbCIKCi8qKiBJZCBvZiB0aGUgY29udGVudHMgc2VjdGlvbiBvbiB0aGUgYnVuZGxlZCBwYWdlIOKAlCB0aGUgdG9vbGJhcidzIENvbnRlbnRzIGJ1dHRvbiB0YXJnZXQuICovCmNvbnN0IHZhbCBNQU5VQUxfQ09OVEVOVFNfQU5DSE9SID0gImNvbnRlbnRzIgoKLyoqIFRlc3QgdGFnIGZvciB0aGUgZmluZC1pbi1tYW51YWwgZmllbGQuICovCmNvbnN0IHZhbCBNQU5VQUxfRklORF9UQUcgPSAibWFudWFsX2ZpbmQiCgpwcml2YXRlIGNvbnN0IHZhbCBNQU5VQUxfVElUTEUgPSAiU2hhZnRTY2hlbWF0aWMgVXNlciBNYW51YWwiCnByaXZhdGUgY29uc3QgdmFsIFRBRyA9ICJNYW51YWwiCgovKiogVGhlIGJ1bmRsZWQgcGFnZSwgb3BlbmVkIGF0IHNlY3Rpb24gW2FuY2hvcl0gd2hlbiBvbmUgaXMgZ2l2ZW4uICovCmludGVybmFsIGZ1biBtYW51YWxVcmwoYW5jaG9yOiBTdHJpbmc/KTogU3RyaW5nID0KICAgIGlmIChhbmNob3IuaXNOdWxsT3JCbGFuaygpKSBNQU5VQUxfQVNTRVRfVVJMIGVsc2UgIiRNQU5VQUxfQVNTRVRfVVJMIyRhbmNob3IiCgovKiogVHJ1ZSBmb3IgYSBVUkwgdGhlIGJ1bmRsZWQgbWFudWFsIHNlcnZlczsgYW55dGhpbmcgZWxzZSBpcyBoYW5kZWQgdG8gYW5vdGhlciBhcHAuICovCmludGVybmFsIGZ1biBpc01hbnVhbFVybCh1cmw6IFN0cmluZyk6IEJvb2xlYW4gPSB1cmwuc3RhcnRzV2l0aCgiZmlsZTovLy9hbmRyb2lkX2Fzc2V0L21hbnVhbC8iKQoKLyoqICIzIG9mIDEyIiAvICJObyBtYXRjaGVzIiB1bmRlciB0aGUgZmluZCBmaWVsZDsgYmxhbmsgd2hpbGUgdGhlcmUgaXMgbm90aGluZyB0byByZXBvcnQuICovCmludGVybmFsIGZ1biBtYW51YWxGaW5kU3VtbWFyeShxdWVyeTogU3RyaW5nLCBhY3RpdmVPcmRpbmFsOiBJbnQsIGNvdW50OiBJbnQpOiBTdHJpbmcgPSB3aGVuIHsKICAgIHF1ZXJ5LmlzQmxhbmsoKSAtPiAiIgogICAgY291bnQgPT0gMCAtPiAiTm8gbWF0Y2hlcyIKICAgIGVsc2UgLT4gIiR7YWN0aXZlT3JkaW5hbCArIDF9IG9mICRjb3VudCIKfQoKLyoqCiAqIEhvbGRzIHRoZSBsaXZlIFdlYlZpZXcgc28gdGhlIHNhdmVyIGNhbiBjYXB0dXJlIGl0cyBoaXN0b3J5IG9uIGEgY29uZmlndXJhdGlvbiBjaGFuZ2UgKGEKICogdGFibGV0IHJvdGF0aW9uIHJlY3JlYXRlcyB0aGUgdmlldykgYW5kIHRoZSBuZXcgdmlldyBjYW4gcmVzdG9yZSBpdCBpbnN0ZWFkIG9mIHJlbG9hZGluZyBhdAogKiB0aGUgcm91dGUncyBzdGFydCBhbmNob3IuCiAqLwpwcml2YXRlIGNsYXNzIE1hbnVhbFBhZ2VIb2xkZXIodmFyIHJlc3RvcmVkOiBCdW5kbGU/ID0gbnVsbCkgewogICAgdmFyIHdlYlZpZXc6IFdlYlZpZXc/ID0gbnVsbAp9Cgpwcml2YXRlIHZhbCBNYW51YWxQYWdlU2F2ZXIgPSBTYXZlcjxNYW51YWxQYWdlSG9sZGVyLCBCdW5kbGU+KAogICAgc2F2ZSA9IHsgaG9sZGVyIC0+IEJ1bmRsZSgpLmFsc28geyBiIC0+IGhvbGRlci53ZWJWaWV3Py5zYXZlU3RhdGUoYikgfSB9LAogICAgcmVzdG9yZSA9IHsgYiAtPiBNYW51YWxQYWdlSG9sZGVyKHJlc3RvcmVkID0gYikgfSwKKQoKLyoqCiAqIE1hbnVhbFJvdXRlIOKAlCB0aGUgVXNlciBNYW51YWwsIGJ1bmRsZWQgd2l0aCB0aGUgYXBwIGFzIG9uZSByZWZsb3dpbmcgd2ViIHBhZ2UgYW5kIHNob3duIGluIGEKICogV2ViVmlldy4gUmVhY2hlZCBmcm9tIEhlbHA6IHRoZSAiVXNlciBtYW51YWwiIGNhcmQgYXQgdGhlIHRvcCBvZiB0aGUgbGlzdCwgYSB0b3BpYydzICJSZWFkCiAqIG1vcmUgaW4gdGhlIG1hbnVhbCIgbGluaywgYW5kICJTZWFyY2ggdGhlIHVzZXIgbWFudWFsIiB1bmRlciBhIHNlYXJjaC4KICoKICogVGhlIHBhZ2UgaXMgYGFzc2V0cy9tYW51YWwvYCwgd3JpdHRlbiBieSBgZG9jcy9tYW51YWwvYnVpbGQucHkgLS13ZWJgIGZyb20gdGhlIHNhbWUgY2hhcHRlcnMKICogYXMgdGhlIHByaW50ZWQgUERGOyBgTWFudWFsQXNzZXRzVGVzdGAgZmFpbHMgd2hlbiB0aGUgY2hhcHRlcnMgY2hhbmdlZCBhbmQgdGhlIHBhZ2Ugd2FzIG5vdAogKiByZWJ1aWx0LCBhbmQgd2hlbiBhIEhlbHAgdG9waWMgbGlua3MgdG8gYSBzZWN0aW9uIHRoZSBwYWdlIG5vIGxvbmdlciBoYXMuIE5vdGhpbmcgbG9hZHMgZnJvbQogKiBvdXRzaWRlIHRoZSBhc3NldCBmb2xkZXIsIHNvIHRoZSBtYW51YWwgd29ya3Mgd2l0aCBubyBjb25uZWN0aW9uIOKAlCB0aGUgc2hvcCBmbG9vcidzIG5vcm1hbAogKiBzdGF0ZS4gSmF2YVNjcmlwdCBzdGF5cyBvZmY6IHRoZSBwYWdlIG5lZWRzIG5vbmUsIGFuZCBmaW5kLWluLXBhZ2UgaXMgdGhlIFdlYlZpZXcncyBvd24uCiAqCiAqIFtpbml0aWFsQW5jaG9yXSBvcGVucyB0aGUgcGFnZSBhdCB0aGF0IHNlY3Rpb247IFtpbml0aWFsRmluZF0gb3BlbnMgdGhlIGZpbmQgYmFyIG9uIHRoYXQKICogcXVlcnkuIEJhY2sgY2xvc2VzIHRoZSBmaW5kIGJhciBmaXJzdCwgdGhlbiBzdGVwcyBiYWNrIHRocm91Z2ggdGhlIHBhZ2UncyBvd24gaGlzdG9yeSAoYQogKiBjcm9zcy1yZWZlcmVuY2UganVtcCBpcyBhIGhpc3RvcnkgZW50cnkpLCB0aGVuIGxlYXZlcy4KICoKICogVGhlIHBhZ2Ugc3RheXMgbGlnaHQgaW4gYSBkYXJrIGFwcCB0aGVtZSwgbGlrZSB0aGUgd2hpdGUgc2hlZXQgY2FudmFzZXM6IGl0IHNob3dzIHRoZQogKiBwcmludGVkIHNoZWV0cywgd2hvc2UgaW5rIGlzIGRyYXduIGZvciB3aGl0ZSBwYXBlci4KICovCkBPcHRJbihFeHBlcmltZW50YWxNYXRlcmlhbDNBcGk6OmNsYXNzKQpAQ29tcG9zYWJsZQpmdW4gTWFudWFsUm91dGUoCiAgICBvbkJhY2s6ICgpIC0+IFVuaXQsCiAgICBpbml0aWFsQW5jaG9yOiBTdHJpbmc/ID0gbnVsbCwKICAgIGluaXRpYWxGaW5kOiBTdHJpbmc/ID0gbnVsbCwKKSB7CiAgICB2YWwgY29udGV4dCA9IExvY2FsQ29udGV4dC5jdXJyZW50CiAgICB2YWwgaG9sZGVyID0gcmVtZW1iZXJTYXZlYWJsZShzYXZlciA9IE1hbnVhbFBhZ2VTYXZlcikgeyBNYW51YWxQYWdlSG9sZGVyKCkgfQogICAgdmFyIGNhbkdvQmFjayBieSByZW1lbWJlciB7IG11dGFibGVTdGF0ZU9mKGZhbHNlKSB9CiAgICB2YXIgcGFnZUxvYWRlZCBieSByZW1lbWJlciB7IG11dGFibGVTdGF0ZU9mKGZhbHNlKSB9CiAgICB2YXIgZmluZE9wZW4gYnkgcmVtZW1iZXJTYXZlYWJsZSB7IG11dGFibGVTdGF0ZU9mKCFpbml0aWFsRmluZC5pc051bGxPckJsYW5rKCkpIH0KICAgIHZhciBmaW5kUXVlcnkgYnkgcmVtZW1iZXJTYXZlYWJsZSB7IG11dGFibGVTdGF0ZU9mKGluaXRpYWxGaW5kLm9yRW1wdHkoKSkgfQogICAgdmFyIGFjdGl2ZU1hdGNoIGJ5IHJlbWVtYmVyIHsgbXV0YWJsZVN0YXRlT2YoMCkgfQogICAgdmFyIG1hdGNoQ291bnQgYnkgcmVtZW1iZXIgeyBtdXRhYmxlU3RhdGVPZigwKSB9CiAgICB2YWwgZmluZEZvY3VzID0gcmVtZW1iZXIgeyBGb2N1c1JlcXVlc3RlcigpIH0KCiAgICBmdW4gY2xvc2VGaW5kKCkgewogICAgICAgIGZpbmRPcGVuID0gZmFsc2UKICAgICAgICBob2xkZXIud2ViVmlldz8uY2xlYXJNYXRjaGVzKCkKICAgIH0KCiAgICBCYWNrSGFuZGxlcihlbmFibGVkID0gZmluZE9wZW4gfHwgY2FuR29CYWNrKSB7CiAgICAgICAgaWYgKGZpbmRPcGVuKSBjbG9zZUZpbmQoKSBlbHNlIGhvbGRlci53ZWJWaWV3Py5nb0JhY2soKQogICAgfQoKICAgIC8vIEZpbmQgcnVucyBvbmNlIHRoZSBwYWdlIGhhcyBsb2FkZWQsIGFuZCBhZ2FpbiBvbiBldmVyeSBlZGl0IG9mIHRoZSBxdWVyeS4KICAgIExhdW5jaGVkRWZmZWN0KGZpbmRPcGVuLCBmaW5kUXVlcnksIHBhZ2VMb2FkZWQpIHsKICAgICAgICB2YWwgdmlldyA9IGhvbGRlci53ZWJWaWV3ID86IHJldHVybkBMYXVuY2hlZEVmZmVjdAogICAgICAgIGlmICghcGFnZUxvYWRlZCB8fCAhZmluZE9wZW4pIHJldHVybkBMYXVuY2hlZEVmZmVjdAogICAgICAgIGlmIChmaW5kUXVlcnkuaXNCbGFuaygpKSB7CiAgICAgICAgICAgIHZpZXcuY2xlYXJNYXRjaGVzKCkKICAgICAgICAgICAgbWF0Y2hDb3VudCA9IDAKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICB2aWV3LmZpbmRBbGxBc3luYyhmaW5kUXVlcnkpCiAgICAgICAgfQogICAgfQogICAgTGF1bmNoZWRFZmZlY3QoZmluZE9wZW4pIHsKICAgICAgICBpZiAoZmluZE9wZW4pIHJ1bkNhdGNoaW5nIHsgZmluZEZvY3VzLnJlcXVlc3RGb2N1cygpIH0KICAgIH0KCiAgICBTY2FmZm9sZCgKICAgICAgICB0b3BCYXIgPSB7CiAgICAgICAgICAgIFRvcEFwcEJhcigKICAgICAgICAgICAgICAgIHRpdGxlID0geyBUZXh0KCJVc2VyIE1hbnVhbCIpIH0sCiAgICAgICAgICAgICAgICBuYXZpZ2F0aW9uSWNvbiA9IHsKICAgICAgICAgICAgICAgICAgICBJY29uQnV0dG9uKG9uQ2xpY2sgPSBvbkJhY2spIHsKICAgICAgICAgICAgICAgICAgICAgICAgSWNvbihJY29ucy5BdXRvTWlycm9yZWQuRmlsbGVkLkFycm93QmFjaywgY29udGVudERlc2NyaXB0aW9uID0gIkJhY2siKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICBhY3Rpb25zID0gewogICAgICAgICAgICAgICAgICAgIEljb25CdXR0b24ob25DbGljayA9IHsgaG9sZGVyLndlYlZpZXc/LmxvYWRVcmwobWFudWFsVXJsKE1BTlVBTF9DT05URU5UU19BTkNIT1IpKSB9KSB7CiAgICAgICAgICAgICAgICAgICAgICAgIEljb24oSWNvbnMuQXV0b01pcnJvcmVkLkZpbGxlZC5MaXN0LCBjb250ZW50RGVzY3JpcHRpb24gPSAiQ29udGVudHMiKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBJY29uQnV0dG9uKG9uQ2xpY2sgPSB7IGlmIChmaW5kT3BlbikgY2xvc2VGaW5kKCkgZWxzZSBmaW5kT3BlbiA9IHRydWUgfSkgewogICAgICAgICAgICAgICAgICAgICAgICBJY29uKEljb25zLkZpbGxlZC5TZWFyY2gsIGNvbnRlbnREZXNjcmlwdGlvbiA9ICJGaW5kIGluIG1hbnVhbCIpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIEljb25CdXR0b24ob25DbGljayA9IHsgaG9sZGVyLndlYlZpZXc/LmxldCB7IHByaW50TWFudWFsKGNvbnRleHQsIGl0KSB9IH0pIHsKICAgICAgICAgICAgICAgICAgICAgICAgSWNvbihJY29ucy5GaWxsZWQuUHJpbnQsIGNvbnRlbnREZXNjcmlwdGlvbiA9ICJQcmludCBtYW51YWwiKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICkKICAgICAgICB9LAogICAgKSB7IHBhZCAtPgogICAgICAgIENvbHVtbigKICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllcgogICAgICAgICAgICAgICAgLmZpbGxNYXhTaXplKCkKICAgICAgICAgICAgICAgIC5wYWRkaW5nKHBhZCksCiAgICAgICAgKSB7CiAgICAgICAgICAgIGlmIChmaW5kT3BlbikgewogICAgICAgICAgICAgICAgUm93KAogICAgICAgICAgICAgICAgICAgIHZlcnRpY2FsQWxpZ25tZW50ID0gQWxpZ25tZW50LkNlbnRlclZlcnRpY2FsbHksCiAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllcgogICAgICAgICAgICAgICAgICAgICAgICAuZmlsbE1heFdpZHRoKCkKICAgICAgICAgICAgICAgICAgICAgICAgLnBhZGRpbmcoc3RhcnQgPSAxNi5kcCwgZW5kID0gNC5kcCwgdG9wID0gNC5kcCwgYm90dG9tID0gNC5kcCksCiAgICAgICAgICAgICAgICApIHsKICAgICAgICAgICAgICAgICAgICBPdXRsaW5lZFRleHRGaWVsZCgKICAgICAgICAgICAgICAgICAgICAgICAgdmFsdWUgPSBmaW5kUXVlcnksCiAgICAgICAgICAgICAgICAgICAgICAgIG9uVmFsdWVDaGFuZ2UgPSB7IGZpbmRRdWVyeSA9IGl0IH0sCiAgICAgICAgICAgICAgICAgICAgICAgIHNpbmdsZUxpbmUgPSB0cnVlLAogICAgICAgICAgICAgICAgICAgICAgICBsYWJlbCA9IHsgVGV4dCgiRmluZCBpbiBtYW51YWwiKSB9LAogICAgICAgICAgICAgICAgICAgICAgICBzdXBwb3J0aW5nVGV4dCA9IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIFRleHQobWFudWFsRmluZFN1bW1hcnkoZmluZFF1ZXJ5LCBhY3RpdmVNYXRjaCwgbWF0Y2hDb3VudCkpCiAgICAgICAgICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICAgICAgICAgIGtleWJvYXJkT3B0aW9ucyA9IEtleWJvYXJkT3B0aW9ucyhpbWVBY3Rpb24gPSBJbWVBY3Rpb24uU2VhcmNoKSwKICAgICAgICAgICAgICAgICAgICAgICAga2V5Ym9hcmRBY3Rpb25zID0gS2V5Ym9hcmRBY3Rpb25zKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgb25TZWFyY2ggPSB7IGhvbGRlci53ZWJWaWV3Py5maW5kTmV4dCh0cnVlKSB9LAogICAgICAgICAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAud2VpZ2h0KDFmKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgLmZvY3VzUmVxdWVzdGVyKGZpbmRGb2N1cykKICAgICAgICAgICAgICAgICAgICAgICAgICAgIC50ZXN0VGFnKE1BTlVBTF9GSU5EX1RBRyksCiAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgIEljb25CdXR0b24oCiAgICAgICAgICAgICAgICAgICAgICAgIG9uQ2xpY2sgPSB7IGhvbGRlci53ZWJWaWV3Py5maW5kTmV4dChmYWxzZSkgfSwKICAgICAgICAgICAgICAgICAgICAgICAgZW5hYmxlZCA9IG1hdGNoQ291bnQgPiAwLAogICAgICAgICAgICAgICAgICAgICkgewogICAgICAgICAgICAgICAgICAgICAgICBJY29uKEljb25zLkZpbGxlZC5LZXlib2FyZEFycm93VXAsIGNvbnRlbnREZXNjcmlwdGlvbiA9ICJQcmV2aW91cyBtYXRjaCIpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIEljb25CdXR0b24oCiAgICAgICAgICAgICAgICAgICAgICAgIG9uQ2xpY2sgPSB7IGhvbGRlci53ZWJWaWV3Py5maW5kTmV4dCh0cnVlKSB9LAogICAgICAgICAgICAgICAgICAgICAgICBlbmFibGVkID0gbWF0Y2hDb3VudCA+IDAsCiAgICAgICAgICAgICAgICAgICAgKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIEljb24oSWNvbnMuRmlsbGVkLktleWJvYXJkQXJyb3dEb3duLCBjb250ZW50RGVzY3JpcHRpb24gPSAiTmV4dCBtYXRjaCIpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIEljb25CdXR0b24ob25DbGljayA9IHsgY2xvc2VGaW5kKCkgfSkgewogICAgICAgICAgICAgICAgICAgICAgICBJY29uKEljb25zLkZpbGxlZC5DbG9zZSwgY29udGVudERlc2NyaXB0aW9uID0gIkNsb3NlIGZpbmQiKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQoKICAgICAgICAgICAgQW5kcm9pZFZpZXcoCiAgICAgICAgICAgICAgICBmYWN0b3J5ID0geyBjdHggLT4KICAgICAgICAgICAgICAgICAgICBXZWJWaWV3KGN0eCkuYXBwbHkgewogICAgICAgICAgICAgICAgICAgICAgICBzZXR0aW5ncy5qYXZhU2NyaXB0RW5hYmxlZCA9IGZhbHNlCiAgICAgICAgICAgICAgICAgICAgICAgIC8vIEFzc2V0cyBsb2FkIHJlZ2FyZGxlc3M7IHRoaXMgb25seSBjbG9zZXMgZmlsZTovLyBhY2Nlc3MgZWxzZXdoZXJlLgogICAgICAgICAgICAgICAgICAgICAgICBzZXR0aW5ncy5hbGxvd0ZpbGVBY2Nlc3MgPSBmYWxzZQogICAgICAgICAgICAgICAgICAgICAgICBzZXR0aW5ncy5hbGxvd0NvbnRlbnRBY2Nlc3MgPSBmYWxzZQogICAgICAgICAgICAgICAgICAgICAgICBzZXR0aW5ncy5zZXRTdXBwb3J0Wm9vbSh0cnVlKQogICAgICAgICAgICAgICAgICAgICAgICBzZXR0aW5ncy5idWlsdEluWm9vbUNvbnRyb2xzID0gdHJ1ZQogICAgICAgICAgICAgICAgICAgICAgICBzZXR0aW5ncy5kaXNwbGF5Wm9vbUNvbnRyb2xzID0gZmFsc2UKICAgICAgICAgICAgICAgICAgICAgICAgd2ViVmlld0NsaWVudCA9IG9iamVjdCA6IFdlYlZpZXdDbGllbnQoKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBvdmVycmlkZSBmdW4gc2hvdWxkT3ZlcnJpZGVVcmxMb2FkaW5nKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZpZXc6IFdlYlZpZXcsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgcmVxdWVzdDogV2ViUmVzb3VyY2VSZXF1ZXN0LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgKTogQm9vbGVhbiB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgaWYgKGlzTWFudWFsVXJsKHJlcXVlc3QudXJsLnRvU3RyaW5nKCkpKSByZXR1cm4gZmFsc2UKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBvcGVuT3V0c2lkZShjdHgsIHJlcXVlc3QudXJsKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHJldHVybiB0cnVlCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIGRvVXBkYXRlVmlzaXRlZEhpc3RvcnkodmlldzogV2ViVmlldywgdXJsOiBTdHJpbmc/LCBpc1JlbG9hZDogQm9vbGVhbikgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNhbkdvQmFjayA9IHZpZXcuY2FuR29CYWNrKCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBvdmVycmlkZSBmdW4gb25QYWdlRmluaXNoZWQodmlldzogV2ViVmlldywgdXJsOiBTdHJpbmc/KSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgcGFnZUxvYWRlZCA9IHRydWUKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBjYW5Hb0JhY2sgPSB2aWV3LmNhbkdvQmFjaygpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgc2V0RmluZExpc3RlbmVyIHsgb3JkaW5hbCwgY291bnQsIF8gLT4KICAgICAgICAgICAgICAgICAgICAgICAgICAgIGFjdGl2ZU1hdGNoID0gb3JkaW5hbAogICAgICAgICAgICAgICAgICAgICAgICAgICAgbWF0Y2hDb3VudCA9IGNvdW50CiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgdmFsIHJlc3RvcmVkID0gaG9sZGVyLnJlc3RvcmVkCiAgICAgICAgICAgICAgICAgICAgICAgIGlmIChyZXN0b3JlZCAhPSBudWxsICYmIHJlc3RvcmVTdGF0ZShyZXN0b3JlZCkgIT0gbnVsbCkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgaG9sZGVyLnJlc3RvcmVkID0gbnVsbAogICAgICAgICAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgbG9hZFVybChtYW51YWxVcmwoaW5pdGlhbEFuY2hvcikpCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgaG9sZGVyLndlYlZpZXcgPSB0aGlzCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfSwKICAgICAgICAgICAgICAgIG9uUmVsZWFzZSA9IHsgdmlldyAtPgogICAgICAgICAgICAgICAgICAgIGlmIChob2xkZXIud2ViVmlldyA9PT0gdmlldykgaG9sZGVyLndlYlZpZXcgPSBudWxsCiAgICAgICAgICAgICAgICAgICAgdmlldy5kZXN0cm95KCkKICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyCiAgICAgICAgICAgICAgICAgICAgLmZpbGxNYXhXaWR0aCgpCiAgICAgICAgICAgICAgICAgICAgLndlaWdodCgxZiksCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICB9Cn0KCi8qKgogKiBQcmludHMgdGhlIG1hbnVhbCB0aHJvdWdoIHRoZSBBbmRyb2lkIHByaW50IGZyYW1ld29yaywgbGFpZCBvdXQgYnkgdGhlIHByaW50IHN0eWxlc2hlZXQKICogKExldHRlciBwYWdlcywgdGhlIGZ1bGwtYmxlZWQgY292ZXIsIHJ1bm5pbmcgZm9vdGVycykgcmF0aGVyIHRoYW4gdGhlIHBob25lIGxheW91dC4KICovCnByaXZhdGUgZnVuIHByaW50TWFudWFsKGNvbnRleHQ6IENvbnRleHQsIHdlYlZpZXc6IFdlYlZpZXcpIHsKICAgIHRyeSB7CiAgICAgICAgdmFsIHByaW50TWFuYWdlciA9IGNvbnRleHQuZ2V0U3lzdGVtU2VydmljZShDb250ZXh0LlBSSU5UX1NFUlZJQ0UpIGFzIFByaW50TWFuYWdlcgogICAgICAgIHByaW50TWFuYWdlci5wcmludCgKICAgICAgICAgICAgTUFOVUFMX1RJVExFLAogICAgICAgICAgICB3ZWJWaWV3LmNyZWF0ZVByaW50RG9jdW1lbnRBZGFwdGVyKE1BTlVBTF9USVRMRSksCiAgICAgICAgICAgIFByaW50QXR0cmlidXRlcy5CdWlsZGVyKCkuc2V0TWVkaWFTaXplKFByaW50QXR0cmlidXRlcy5NZWRpYVNpemUuTkFfTEVUVEVSKS5idWlsZCgpLAogICAgICAgICkKICAgIH0gY2F0Y2ggKGU6IEV4Y2VwdGlvbikgewogICAgICAgIEFwcExvZy5lKFRBRywgInByaW50IGZhaWxlZCIsIGUpCiAgICB9Cn0KCi8qKiBBIGxpbmsgdGhhdCBsZWF2ZXMgdGhlIG1hbnVhbCBvcGVucyBpbiB3aGF0ZXZlciBhcHAgaGFuZGxlcyBpdDsgbm9uZSBpcyBhIG5vLW9wLiAqLwpwcml2YXRlIGZ1biBvcGVuT3V0c2lkZShjb250ZXh0OiBDb250ZXh0LCB1cmk6IFVyaSkgewogICAgdHJ5IHsKICAgICAgICBjb250ZXh0LnN0YXJ0QWN0aXZpdHkoSW50ZW50KEludGVudC5BQ1RJT05fVklFVywgdXJpKS5hZGRGbGFncyhJbnRlbnQuRkxBR19BQ1RJVklUWV9ORVdfVEFTSykpCiAgICB9IGNhdGNoIChlOiBBY3Rpdml0eU5vdEZvdW5kRXhjZXB0aW9uKSB7CiAgICAgICAgQXBwTG9nLncoVEFHLCAibm8gYXBwIGZvciBhbiBvdXRzaWRlIGxpbmsiKQogICAgfQp9Cg==
+// file: app/src/main/java/com/android/shaftschematic/ui/screen/ManualRoute.kt
+package com.android.shaftschematic.ui.screen
+
+import android.content.ActivityNotFoundException
+import android.content.Context
+import android.content.Intent
+import android.net.Uri
+import android.os.Bundle
+import android.print.PrintAttributes
+import android.print.PrintManager
+import android.webkit.WebResourceRequest
+import android.webkit.WebView
+import android.webkit.WebViewClient
+import androidx.activity.compose.BackHandler
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.text.KeyboardActions
+import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.ArrowBack
+import androidx.compose.material.icons.automirrored.filled.List
+import androidx.compose.material.icons.filled.Close
+import androidx.compose.material.icons.filled.KeyboardArrowDown
+import androidx.compose.material.icons.filled.KeyboardArrowUp
+import androidx.compose.material.icons.filled.Print
+import androidx.compose.material.icons.filled.Search
+import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Scaffold
+import androidx.compose.material3.Text
+import androidx.compose.material3.TopAppBar
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.Saver
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.focus.FocusRequester
+import androidx.compose.ui.focus.focusRequester
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.text.input.ImeAction
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.viewinterop.AndroidView
+import com.android.shaftschematic.util.AppLog
+
+/** The bundled manual's page. `docs/manual/build.py --web` writes everything under `manual/`. */
+const val MANUAL_ASSET_URL = "file:///android_asset/manual/index.html"
+
+/** Id of the contents section on the bundled page — the toolbar's Contents button target. */
+const val MANUAL_CONTENTS_ANCHOR = "contents"
+
+/** Test tag for the find-in-manual field. */
+const val MANUAL_FIND_TAG = "manual_find"
+
+private const val MANUAL_TITLE = "ShaftSchematic User Manual"
+private const val TAG = "Manual"
+
+/** The bundled page, opened at section [anchor] when one is given. */
+internal fun manualUrl(anchor: String?): String =
+    if (anchor.isNullOrBlank()) MANUAL_ASSET_URL else "$MANUAL_ASSET_URL#$anchor"
+
+/** True for a URL the bundled manual serves; anything else is handed to another app. */
+internal fun isManualUrl(url: String): Boolean = url.startsWith("file:///android_asset/manual/")
+
+/** "3 of 12" / "No matches" under the find field; blank while there is nothing to report. */
+internal fun manualFindSummary(query: String, activeOrdinal: Int, count: Int): String = when {
+    query.isBlank() -> ""
+    count == 0 -> "No matches"
+    else -> "${activeOrdinal + 1} of $count"
+}
+
+/**
+ * Holds the live WebView so the saver can capture its history on a configuration change (a
+ * tablet rotation recreates the view) and the new view can restore it instead of reloading at
+ * the route's start anchor.
+ */
+private class ManualPageHolder(var restored: Bundle? = null) {
+    var webView: WebView? = null
+}
+
+private val ManualPageSaver = Saver<ManualPageHolder, Bundle>(
+    save = { holder -> Bundle().also { b -> holder.webView?.saveState(b) } },
+    restore = { b -> ManualPageHolder(restored = b) },
+)
+
+/**
+ * ManualRoute — the User Manual, bundled with the app as one reflowing web page and shown in a
+ * WebView. Reached from Help: the "User manual" card at the top of the list, a topic's "Read
+ * more in the manual" link, and "Search the user manual" under a search.
+ *
+ * The page is `assets/manual/`, written by `docs/manual/build.py --web` from the same chapters
+ * as the printed PDF; `ManualAssetsTest` fails when the chapters changed and the page was not
+ * rebuilt, and when a Help topic links to a section the page no longer has. Nothing loads from
+ * outside the asset folder, so the manual works with no connection — the shop floor's normal
+ * state. JavaScript stays off: the page needs none, and find-in-page is the WebView's own.
+ *
+ * [initialAnchor] opens the page at that section; [initialFind] opens the find bar on that
+ * query. Back closes the find bar first, then steps back through the page's own history (a
+ * cross-reference jump is a history entry), then leaves.
+ *
+ * The page stays light in a dark app theme, like the white sheet canvases: it shows the
+ * printed sheets, whose ink is drawn for white paper.
+ */
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+fun ManualRoute(
+    onBack: () -> Unit,
+    initialAnchor: String? = null,
+    initialFind: String? = null,
+) {
+    val context = LocalContext.current
+    val holder = rememberSaveable(saver = ManualPageSaver) { ManualPageHolder() }
+    var canGoBack by remember { mutableStateOf(false) }
+    var pageLoaded by remember { mutableStateOf(false) }
+    var findOpen by rememberSaveable { mutableStateOf(!initialFind.isNullOrBlank()) }
+    var findQuery by rememberSaveable { mutableStateOf(initialFind.orEmpty()) }
+    var activeMatch by remember { mutableStateOf(0) }
+    var matchCount by remember { mutableStateOf(0) }
+    val findFocus = remember { FocusRequester() }
+
+    fun closeFind() {
+        findOpen = false
+        holder.webView?.clearMatches()
+    }
+
+    BackHandler(enabled = findOpen || canGoBack) {
+        if (findOpen) closeFind() else holder.webView?.goBack()
+    }
+
+    // Find runs once the page has loaded, and again on every edit of the query.
+    LaunchedEffect(findOpen, findQuery, pageLoaded) {
+        val view = holder.webView ?: return@LaunchedEffect
+        if (!pageLoaded || !findOpen) return@LaunchedEffect
+        if (findQuery.isBlank()) {
+            view.clearMatches()
+            matchCount = 0
+        } else {
+            view.findAllAsync(findQuery)
+        }
+    }
+    LaunchedEffect(findOpen) {
+        if (findOpen) runCatching { findFocus.requestFocus() }
+    }
+
+    Scaffold(
+        topBar = {
+            TopAppBar(
+                title = { Text("User Manual") },
+                navigationIcon = {
+                    IconButton(onClick = onBack) {
+                        Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "Back")
+                    }
+                },
+                actions = {
+                    IconButton(onClick = { holder.webView?.loadUrl(manualUrl(MANUAL_CONTENTS_ANCHOR)) }) {
+                        Icon(Icons.AutoMirrored.Filled.List, contentDescription = "Contents")
+                    }
+                    IconButton(onClick = { if (findOpen) closeFind() else findOpen = true }) {
+                        Icon(Icons.Filled.Search, contentDescription = "Find in manual")
+                    }
+                    IconButton(onClick = { holder.webView?.let { printManual(context, it) } }) {
+                        Icon(Icons.Filled.Print, contentDescription = "Print manual")
+                    }
+                },
+            )
+        },
+    ) { pad ->
+        Column(
+            modifier = Modifier
+                .fillMaxSize()
+                .padding(pad),
+        ) {
+            if (findOpen) {
+                Row(
+                    verticalAlignment = Alignment.CenterVertically,
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(start = 16.dp, end = 4.dp, top = 4.dp, bottom = 4.dp),
+                ) {
+                    OutlinedTextField(
+                        value = findQuery,
+                        onValueChange = { findQuery = it },
+                        singleLine = true,
+                        label = { Text("Find in manual") },
+                        supportingText = {
+                            Text(manualFindSummary(findQuery, activeMatch, matchCount))
+                        },
+                        keyboardOptions = KeyboardOptions(imeAction = ImeAction.Search),
+                        keyboardActions = KeyboardActions(
+                            onSearch = { holder.webView?.findNext(true) },
+                        ),
+                        modifier = Modifier
+                            .weight(1f)
+                            .focusRequester(findFocus)
+                            .testTag(MANUAL_FIND_TAG),
+                    )
+                    IconButton(
+                        onClick = { holder.webView?.findNext(false) },
+                        enabled = matchCount > 0,
+                    ) {
+                        Icon(Icons.Filled.KeyboardArrowUp, contentDescription = "Previous match")
+                    }
+                    IconButton(
+                        onClick = { holder.webView?.findNext(true) },
+                        enabled = matchCount > 0,
+                    ) {
+                        Icon(Icons.Filled.KeyboardArrowDown, contentDescription = "Next match")
+                    }
+                    IconButton(onClick = { closeFind() }) {
+                        Icon(Icons.Filled.Close, contentDescription = "Close find")
+                    }
+                }
+            }
+
+            AndroidView(
+                factory = { ctx ->
+                    WebView(ctx).apply {
+                        settings.javaScriptEnabled = false
+                        // Assets load regardless; this only closes file:// access elsewhere.
+                        settings.allowFileAccess = false
+                        settings.allowContentAccess = false
+                        settings.setSupportZoom(true)
+                        settings.builtInZoomControls = true
+                        settings.displayZoomControls = false
+                        webViewClient = object : WebViewClient() {
+                            override fun shouldOverrideUrlLoading(
+                                view: WebView,
+                                request: WebResourceRequest,
+                            ): Boolean {
+                                if (isManualUrl(request.url.toString())) return false
+                                openOutside(ctx, request.url)
+                                return true
+                            }
+
+                            override fun doUpdateVisitedHistory(view: WebView, url: String?, isReload: Boolean) {
+                                canGoBack = view.canGoBack()
+                            }
+
+                            override fun onPageFinished(view: WebView, url: String?) {
+                                pageLoaded = true
+                                canGoBack = view.canGoBack()
+                            }
+                        }
+                        setFindListener { ordinal, count, _ ->
+                            activeMatch = ordinal
+                            matchCount = count
+                        }
+                        val restored = holder.restored
+                        if (restored != null && restoreState(restored) != null) {
+                            holder.restored = null
+                        } else {
+                            loadUrl(manualUrl(initialAnchor))
+                        }
+                        holder.webView = this
+                    }
+                },
+                onRelease = { view ->
+                    if (holder.webView === view) holder.webView = null
+                    view.destroy()
+                },
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .weight(1f),
+            )
+        }
+    }
+}
+
+/**
+ * Prints the manual through the Android print framework, laid out by the print stylesheet
+ * (Letter pages, the full-bleed cover, running footers) rather than the phone layout.
+ */
+private fun printManual(context: Context, webView: WebView) {
+    try {
+        val printManager = context.getSystemService(Context.PRINT_SERVICE) as PrintManager
+        printManager.print(
+            MANUAL_TITLE,
+            webView.createPrintDocumentAdapter(MANUAL_TITLE),
+            PrintAttributes.Builder().setMediaSize(PrintAttributes.MediaSize.NA_LETTER).build(),
+        )
+    } catch (e: Exception) {
+        AppLog.e(TAG, "print failed", e)
+    }
+}
+
+/** A link that leaves the manual opens in whatever app handles it; none is a no-op. */
+private fun openOutside(context: Context, uri: Uri) {
+    try {
+        context.startActivity(Intent(Intent.ACTION_VIEW, uri).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
+    } catch (e: ActivityNotFoundException) {
+        AppLog.w(TAG, "no app for an outside link")
+    }
+}

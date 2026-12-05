@@ -1,1 +1,151 @@
-Ly8gZmlsZTogc2hhcmVkL3NyYy9jb21tb25NYWluL2tvdGxpbi9jb20vYW5kcm9pZC9zaGFmdHNjaGVtYXRpYy9nZW9tL1RocmVhZEhhdGNoTWF0aC5rdApwYWNrYWdlIGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLmdlb20KCmltcG9ydCBrb3RsaW4ubWF0aC5taW4KCi8qCiAqIFRocmVhZC1oYXRjaCBnZW9tZXRyeSDigJQgdGhlIE9ORSBzdHJva2Ugc2xhbnQgYW5kIHNwYWNpbmcgYmVoaW5kIGV2ZXJ5IHRocmVhZCBoYXRjaCwgY2FudmFzCiAqIGFuZCBQREYgYWxpa2UgKGBTaGFmdFJlbmRlcmVyLmRyYXdUaHJlYWRIYXRjaGAsIGBwZGYvU2ltcGxlU2hhZnRQcm9maWxlLmRyYXdUaHJlYWRIYXRjaGAsIGFuZAogKiBib3RoIHRocmVhZC1lbmQgc3R1YiBoYXRjaGVzKS4KICoKICogQSB0aHJlYWQgc2VlbiBmcm9tIHRoZSBzaWRlIHNob3dzIGl0cyBjcmVzdHMgYXMgc3RlZXAgbGluZXMgbGVhbmluZyBhIGxpdHRsZSBvZmYgdGhlCiAqIHZlcnRpY2FsOyBhIDQ1wrAgaGF0Y2ggaXMgdGhlIGRyYWZ0aW5nIGdseXBoIGZvciBjdXQgbWF0ZXJpYWwgYW5kIHJlYWQgYXMgYSBzZWN0aW9uIGN1dAogKiByYXRoZXIgdGhhbiBhIHRocmVhZCAob24tZGV2aWNlIHJlcXVlc3QpLiBUaGUgbGVhbiBjb21lcyBmcm9tIHRoZSB0aHJlYWQncyBPV04gZ2VvbWV0cnk6IGEKICogY3Jlc3QgZHJpZnRzIGhhbGYgYSBwaXRjaCBheGlhbGx5IHdoaWxlIGl0IGNyb3NzZXMgdGhlIHdob2xlIG1ham9yIGRpYW1ldGVyLCBzbyBpdHMgdHJ1ZQogKiBydW4vcmlzZSBpcyBgKHBpdGNoIC8gMikgLyBtYWpvckRpYWAuIFRydWUgZ2VvbWV0cnkgaXMgbmVhcmx5IHZlcnRpY2FsIG9uIHNoYWZ0IHRocmVhZHMKICogKDg3wrDigJM4OS41wrApLCBzbyBhIHVzZXItc2V0IHNsYW50IGZhY3RvciAoW1RIUkVBRF9TTEFOVF9NSU5dLi5bVEhSRUFEX1NMQU5UX01BWF0sIFNldHRpbmdzIOKGkgogKiBEcmF3aW5nIOKGkiAiVGhyZWFkIHNsYW50IiDigJQgYFBkZlByZWZzLnRocmVhZFNsYW50YCkgbXVsdGlwbGllcyBpdAogKiBpbnRvIGEgcmVhZGFibGUgbGVhbiAob24tZGV2aWNlIHJlcXVlc3Q6IGJhc2UgdGhlIGFuZ2xlIG9uIHRoZSBhY3R1YWwgcGl0Y2gsIHdpdGggYSBzbGlkZXIpLgogKgogKiBUaGUgc3BhY2luZyBmb2xsb3dzIHRoZSBzYW1lIHBvc3R1cmU6IHRoZSB0aHJlYWQncyB0cnVlIGNyZXN0IHNwYWNpbmcgYXQgdGhlIGRyYXdpbmcncyBPV04KICogZGlhbWV0cmFsIHNjYWxlIChgYmFuZEggw5cgcGl0Y2ggLyBtYWpvckRpYWAsIFt0aHJlYWRIYXRjaFRydWVTcGFjaW5nXSksIHRoaW5uZWQgYnkgYSB1c2VyLXNldAogKiBkZW5zaXR5IChbVEhSRUFEX0RFTlNJVFlfTUlOXS4uW1RIUkVBRF9ERU5TSVRZX01BWF0sICJUaHJlYWQgZGVuc2l0eSIgYmVzaWRlIHRoZSBzbGFudCDigJQKICogYFBkZlByZWZzLnRocmVhZERlbnNpdHlgOyBvbi1kZXZpY2UgcmVxdWVzdDogdGhlIGFuZ2xlIGdvdCBhIHNsaWRlciwgc28gc2hvdWxkIHRoZSBkZW5zaXR5KS4KICoKICogQm90aCBhcmUgRElNRU5TSU9OTEVTUyBhbmQgdGFrZW4gZnJvbSB0aGUgbW9kZWwgYW5kIHRoZSBkcmF3biB0aHJlYWQgaGVpZ2h0LCBuZXZlciBmcm9tIGEKICogc2l0ZSdzIGF4aWFsIHNjYWxlLCBzbyBvbmUgdGhyZWFkIHN0YW5kcyBhdCB0aGUgc2FtZSBhbmdsZSBhbmQgc3BhY2luZyBvbiBldmVyeSBzaGVldCBhbmQgb24KICogdGhlIHByZXZpZXcgd2hhdGV2ZXIgaXRzIGF4aWFsIGNvbXByZXNzaW9uLgogKi8KCi8qKiBTbGFudCBmYWN0b3IgYXQgdHJ1ZSB0aHJlYWQgZ2VvbWV0cnkg4oCUIHRoZSBzbGlkZXIncyBsb3cgZW5kLiAqLwpjb25zdCB2YWwgVEhSRUFEX1NMQU5UX01JTiA9IDFmCgovKiogSGlnaGVzdCBzbGFudCBmYWN0b3IgdGhlIHNsaWRlciBvZmZlcnMuICovCmNvbnN0IHZhbCBUSFJFQURfU0xBTlRfTUFYID0gMTBmCgovKiogU2xpZGVyIHN0ZXAgZm9yIHRoZSBzbGFudCBmYWN0b3IuICovCmNvbnN0IHZhbCBUSFJFQURfU0xBTlRfU1RFUCA9IDAuNWYKCi8qKgogKiBTaGlwcGVkIHNsYW50IGZhY3Rvci4gQXQgM8OXIGEgNCBUUEkgdGhyZWFkIG9uIGEgNC414oCzIGRpYW1ldGVyIHN0YW5kcyBhdCDiiYggODUuMsKwIHRvIHRoZSBheGlzIOKAlAogKiB0aGUgYW5nbGUgcGlja2VkIG9uLWRldmljZSBmcm9tIGEgZml4ZWQtc2xhbnQgcHJldmlldyBiZWZvcmUgdGhlIGxlYW4gd2FzIHRpZWQgdG8gdGhlIHBpdGNoLgogKi8KY29uc3QgdmFsIFRIUkVBRF9TTEFOVF9ERUZBVUxUID0gM2YKCi8qKiBTcGFyc2VzdCBkZW5zaXR5IHRoZSBzbGlkZXIgb2ZmZXJzOiAxNSUgb2YgdGhlIHRocmVhZCdzIHRydWUgY3Jlc3RzLiAqLwpjb25zdCB2YWwgVEhSRUFEX0RFTlNJVFlfTUlOID0gMC4xNWYKCi8qKiBFdmVyeSBjcmVzdCBhdCB0cnVlIHBpdGNoIOKAlCB0aGUgc2xpZGVyJ3MgaGlnaCBlbmQuICovCmNvbnN0IHZhbCBUSFJFQURfREVOU0lUWV9NQVggPSAxZgoKLyoqIFNsaWRlciBzdGVwIGZvciB0aGUgZGVuc2l0eSAoNSUpLiAqLwpjb25zdCB2YWwgVEhSRUFEX0RFTlNJVFlfU1RFUCA9IDAuMDVmCgovKioKICogU2hpcHBlZCBkZW5zaXR5OiBldmVyeSBvdGhlciBjcmVzdC4gQXQgNTAlIGEgNCBUUEkgdGhyZWFkIG9uIGEgNC414oCzIGRpYW1ldGVyIGF0IHRoZSBkZWZhdWx0CiAqIHNoZWV0IGhlaWdodCAoOOKAsyDihpIgMeKAsywgc28gdGhlIHRocmVhZCBkcmF3cyDiiYggNDAuNSBwdCB0YWxsKSBzcGFjZXMgaXRzIHN0cm9rZXMg4omIIDQuNSBwdCBhcGFydCDigJQKICogY2xvc2UgdG8gdGhlIGZpeGVkIDQgcHQgbmVhcmx5IGV2ZXJ5IGhhdGNoIHByaW50ZWQgYXQgYmVmb3JlIGRlbnNpdHkgd2FzIGEgc2V0dGluZy4KICovCmNvbnN0IHZhbCBUSFJFQURfREVOU0lUWV9ERUZBVUxUID0gMC41ZgoKLyoqCiAqIFBpdGNoIGEgdGhyZWFkIHdpdGggbm8gc3RvcmVkIHBpdGNoIGlzIGhhdGNoZWQgYXQgKOKJiCAxMCBUUEkpIOKAlCBib3RoIGl0cyBzdHJva2Ugc3BhY2luZwogKiAoW3RocmVhZEhhdGNoU3BhY2luZ10pIGFuZCBpdHMgbGVhbiAoW3RocmVhZEhhdGNoTGVhbl0pLgogKi8KY29uc3QgdmFsIFRIUkVBRF9IQVRDSF9GQUxMQkFDS19QSVRDSF9NTSA9IDIuNWYKCi8qKiBDYXAgb24gdGhlIGxlYW46IHRhbiAzMMKwLCBzbyBhIHN0cm9rZSBuZXZlciBsaWVzIGZsYXR0ZXIgdGhhbiA2MMKwIHRvIHRoZSBzaGFmdCBheGlzLiAqLwpjb25zdCB2YWwgVEhSRUFEX0hBVENIX01BWF9MRUFOID0gMC41NzczNTAyNmYKCi8qKgogKiBSZWZlcmVuY2UgdGhyZWFkICg0IFRQSSBvbiBhIDQuNeKAsyBtYWpvciBkaWFtZXRlcikgZm9yIGEgaGF0Y2ggd2hvc2UgdGhyZWFkIGNhcnJpZXMgbm8KICogZGlhbWV0ZXIsIG9yIGEgc3R1YiB3aXRoIG5vIHRocmVhZCB0byByZWFkIOKAlCBbdGhyZWFkSGF0Y2hSZWZlcmVuY2VMZWFuXSwKICogW3RocmVhZEhhdGNoUmVmZXJlbmNlU3BhY2luZ10uCiAqLwpjb25zdCB2YWwgVEhSRUFEX0hBVENIX1JFRkVSRU5DRV9QSVRDSF9NTSA9IDI1LjRmIC8gNGYKY29uc3QgdmFsIFRIUkVBRF9IQVRDSF9SRUZFUkVOQ0VfRElBX01NID0gNC41ZiAqIDI1LjRmCgovKioKICogSGF0Y2ggc3Ryb2tlIHNwYWNpbmcgYm91bmRzLCBpbiB0aGUgZHJhdyBzaXRlJ3Mgb3duIHVuaXRzIChwdCBvciBweCkuIFN0cm9rZXMgYXJlIOKJiCAwLjcgdW5pdHMKICogd2lkZSwgc28gdGhlIDMtdW5pdCBmbG9vciBrZWVwcyDiiaUgfjIgdW5pdHMgb2YgZGF5bGlnaHQgYmV0d2VlbiB0aGVtOyBhbnkgdGlnaHRlciBhbmQgdGhlIGhhdGNoCiAqIHByaW50cyBhcyBhIGdyZXkgdG9uZSBpbnN0ZWFkIG9mIGxpbmVzLgogKi8KY29uc3QgdmFsIFRIUkVBRF9IQVRDSF9TUEFDSU5HX01JTiA9IDNmCmNvbnN0IHZhbCBUSFJFQURfSEFUQ0hfU1BBQ0lOR19NQVggPSAxOGYKCi8qKiBBIHN0b3JlZCBzbGFudCBmYWN0b3IgbWFkZSBzYWZlIHRvIGRyYXcgd2l0aDogbm9uLWZpbml0ZSDihpIgZGVmYXVsdCwgdGhlbiBjbGFtcGVkIHRvIHJhbmdlLiAqLwpmdW4gc2FuaXRpemVUaHJlYWRTbGFudChzbGFudDogRmxvYXQpOiBGbG9hdCA9CiAgICBpZiAoIXNsYW50LmlzRmluaXRlKCkpIFRIUkVBRF9TTEFOVF9ERUZBVUxUIGVsc2Ugc2xhbnQuY29lcmNlSW4oVEhSRUFEX1NMQU5UX01JTiwgVEhSRUFEX1NMQU5UX01BWCkKCi8qKiBBIHN0b3JlZCBkZW5zaXR5IG1hZGUgc2FmZSB0byBkcmF3IHdpdGg6IG5vbi1maW5pdGUg4oaSIGRlZmF1bHQsIHRoZW4gY2xhbXBlZCB0byByYW5nZS4gKi8KZnVuIHNhbml0aXplVGhyZWFkRGVuc2l0eShkZW5zaXR5OiBGbG9hdCk6IEZsb2F0ID0KICAgIGlmICghZGVuc2l0eS5pc0Zpbml0ZSgpKSBUSFJFQURfREVOU0lUWV9ERUZBVUxUCiAgICBlbHNlIGRlbnNpdHkuY29lcmNlSW4oVEhSRUFEX0RFTlNJVFlfTUlOLCBUSFJFQURfREVOU0lUWV9NQVgpCgovKioKICogUnVuL3Jpc2Ugb2Ygb25lIGhhdGNoIHN0cm9rZSBmb3IgYSB0aHJlYWQgb2YgW3BpdGNoTW1dIG9uIFttYWpvckRpYU1tXSwgYXQgc2xhbnQgZmFjdG9yCiAqIFtzbGFudF06IGBzbGFudCDDlyAocGl0Y2ggLyAyKSAvIG1ham9yRGlhYCwgY2FwcGVkIGF0IFtUSFJFQURfSEFUQ0hfTUFYX0xFQU5dIHNvIGEgc21hbGwgY29hcnNlCiAqIHRocmVhZCBhdCBhIGhpZ2ggZmFjdG9yIG5ldmVyIGZhbGxzIGJhY2sgdG93YXJkIHRoZSA0NcKwIHNlY3Rpb24tY3V0IGdseXBoLgogKgogKiBBIHBpdGNoIOKJpCAwIChsZWdhY3kgc2F2ZXMpIGxlYW5zIGF0IFtUSFJFQURfSEFUQ0hfRkFMTEJBQ0tfUElUQ0hfTU1dOyBhIGRpYW1ldGVyIOKJpCAwIGhhcyBubwogKiB0cnVlIGxlYW4sIHNvIGl0IHRha2VzIHRoZSByZWZlcmVuY2UgdGhyZWFkJ3MgbGVhbiAoW3RocmVhZEhhdGNoUmVmZXJlbmNlTGVhbl0pIGF0IFtzbGFudF0uCiAqLwpmdW4gdGhyZWFkSGF0Y2hMZWFuKHBpdGNoTW06IEZsb2F0LCBtYWpvckRpYU1tOiBGbG9hdCwgc2xhbnQ6IEZsb2F0KTogRmxvYXQgewogICAgaWYgKCEobWFqb3JEaWFNbSA+IDBmKSkgcmV0dXJuIHRocmVhZEhhdGNoUmVmZXJlbmNlTGVhbihzbGFudCkKICAgIHZhbCBwaXRjaCA9IGlmIChwaXRjaE1tID4gMGYpIHBpdGNoTW0gZWxzZSBUSFJFQURfSEFUQ0hfRkFMTEJBQ0tfUElUQ0hfTU0KICAgIHJldHVybiBtaW4oVEhSRUFEX0hBVENIX01BWF9MRUFOLCBzYW5pdGl6ZVRocmVhZFNsYW50KHNsYW50KSAqIChwaXRjaCAvIDJmKSAvIG1ham9yRGlhTW0pCn0KCi8qKiBUaGUgcmVmZXJlbmNlIHRocmVhZCdzIGxlYW4gKFtUSFJFQURfSEFUQ0hfUkVGRVJFTkNFX1BJVENIX01NXSBvbiBbVEhSRUFEX0hBVENIX1JFRkVSRU5DRV9ESUFfTU1dKS4gKi8KZnVuIHRocmVhZEhhdGNoUmVmZXJlbmNlTGVhbihzbGFudDogRmxvYXQpOiBGbG9hdCA9CiAgICB0aHJlYWRIYXRjaExlYW4oVEhSRUFEX0hBVENIX1JFRkVSRU5DRV9QSVRDSF9NTSwgVEhSRUFEX0hBVENIX1JFRkVSRU5DRV9ESUFfTU0sIHNsYW50KQoKLyoqIEF4aWFsIGRyaWZ0IG9mIG9uZSBoYXRjaCBzdHJva2UgYWNyb3NzIGEgYmFuZCBbYmFuZEhdIHRhbGwgYXQgW2xlYW5dIOKAlCB0aGUgc3Ryb2tlJ3MgcnVuIGZvciBpdHMgcmlzZS4gKi8KZnVuIHRocmVhZEhhdGNoUnVuKGJhbmRIOiBGbG9hdCwgbGVhbjogRmxvYXQpOiBGbG9hdCA9IGJhbmRIICogbGVhbgoKLyoqCiAqIFRoZSB0aHJlYWQncyB0cnVlIGNyZXN0IHNwYWNpbmcsIHVuY2xhbXBlZCwgaW4gdGhlIHVuaXRzIFtiYW5kSF0gaXMgZHJhd24gaW46IG9uZSBwaXRjaCBhdCB0aGUKICogZHJhd2luZydzIE9XTiBkaWFtZXRyYWwgc2NhbGUsIGBiYW5kSCDDlyBwaXRjaCAvIG1ham9yRGlhYCwgW2JhbmRIXSBiZWluZyB0aGUgdGhyZWFkJ3MgZHJhd24KICogaGVpZ2h0LCB0b3AgdG8gYm90dG9tLiBUYWtpbmcgdGhlIHNjYWxlIGZyb20gdGhlIGRyYXduIGhlaWdodCByYXRoZXIgdGhhbiBmcm9tIGEgc2l0ZSdzCiAqIHB0LXBlci1tbSBtYWtlcyBpdCB0aGUgc2FtZSBvbiBldmVyeSBzaGVldCBhbmQgY2FudmFzIGZvciB0aGUgc2FtZSB0aHJlYWQgYXQgdGhlIHNhbWUgaGVpZ2h0LgogKgogKiBTYW1lIGZhbGxiYWNrcyBhcyBbdGhyZWFkSGF0Y2hMZWFuXTogYSBwaXRjaCDiiaQgMCBzcGFjZXMgYXQgW1RIUkVBRF9IQVRDSF9GQUxMQkFDS19QSVRDSF9NTV0sCiAqIGEgZGlhbWV0ZXIg4omkIDAgdGFrZXMgdGhlIHJlZmVyZW5jZSB0aHJlYWQncyBwaXRjaCBvdmVyIGl0cyBkaWFtZXRlci4KICovCmZ1biB0aHJlYWRIYXRjaFRydWVTcGFjaW5nKGJhbmRIOiBGbG9hdCwgcGl0Y2hNbTogRmxvYXQsIG1ham9yRGlhTW06IEZsb2F0KTogRmxvYXQgewogICAgaWYgKCEobWFqb3JEaWFNbSA+IDBmKSkgewogICAgICAgIHJldHVybiBiYW5kSCAqIFRIUkVBRF9IQVRDSF9SRUZFUkVOQ0VfUElUQ0hfTU0gLyBUSFJFQURfSEFUQ0hfUkVGRVJFTkNFX0RJQV9NTQogICAgfQogICAgdmFsIHBpdGNoID0gaWYgKHBpdGNoTW0gPiAwZikgcGl0Y2hNbSBlbHNlIFRIUkVBRF9IQVRDSF9GQUxMQkFDS19QSVRDSF9NTQogICAgcmV0dXJuIGJhbmRIICogcGl0Y2ggLyBtYWpvckRpYU1tCn0KCi8qKgogKiBTdHJva2Ugc3BhY2luZyBmb3IgYSB0aHJlYWQgb2YgW3BpdGNoTW1dIG9uIFttYWpvckRpYU1tXSBkcmF3biBbYmFuZEhdIHRhbGwsIGF0IFtkZW5zaXR5XSDigJQKICogdGhlIE9ORSByZWNpcGUgZXZlcnkgdGhyZWFkIGhhdGNoIHNwYWNlcyBpdHMgc3Ryb2tlcyBieToKICogYHRocmVhZEhhdGNoVHJ1ZVNwYWNpbmcgLyBkZW5zaXR5YCwgY2xhbXBlZCB0bwogKiBbVEhSRUFEX0hBVENIX1NQQUNJTkdfTUlOXS4uW1RIUkVBRF9IQVRDSF9TUEFDSU5HX01BWF0gaW4gdGhlIGRyYXcgc2l0ZSdzIG93biB1bml0cy4KICoKICogW2RlbnNpdHldIGlzIHRoZSBmcmFjdGlvbiBvZiB0aGUgdGhyZWFkJ3MgdHJ1ZSBjcmVzdHMgZHJhd246IDEgKDEwMCUpIGRyYXdzIGV2ZXJ5IGNyZXN0IGF0CiAqIHRydWUgcGl0Y2gsIDAuNSBldmVyeSBvdGhlciBvbmUuIFRydWUgZGVuc2l0eSBvbmx5IHNob3dzIGFzIHNlcGFyYXRlIGxpbmVzIG9uIENPQVJTRSB0aHJlYWRzOgogKiBhIDQgVFBJIHRocmVhZCBvbiA0LjXigLMgYXQgdGhlIGRlZmF1bHQgc2hlZXQgaGVpZ2h0IGhhcyBpdHMgY3Jlc3RzIG9ubHkg4omIIDIuMjUgcHQgYXBhcnQsIHNvIGF0CiAqIDEwMCUgZXZlbiBpdCBzaXRzIG9uIHRoZSBmbG9vciwgYW5kIGEgZmluZSB0aHJlYWQgc2l0cyBvbiB0aGUgMy11bml0IGZsb29yIHdoYXRldmVyIHRoZQogKiBzZXR0aW5nLiBBdCB0aGUgc2hpcHBlZCBbVEhSRUFEX0RFTlNJVFlfREVGQVVMVF0gdGhhdCA0IFRQSSB0aHJlYWQgc3BhY2VzIOKJiCA0LjUgcHQuCiAqLwpmdW4gdGhyZWFkSGF0Y2hTcGFjaW5nKGJhbmRIOiBGbG9hdCwgcGl0Y2hNbTogRmxvYXQsIG1ham9yRGlhTW06IEZsb2F0LCBkZW5zaXR5OiBGbG9hdCk6IEZsb2F0ID0KICAgICh0aHJlYWRIYXRjaFRydWVTcGFjaW5nKGJhbmRILCBwaXRjaE1tLCBtYWpvckRpYU1tKSAvIHNhbml0aXplVGhyZWFkRGVuc2l0eShkZW5zaXR5KSkKICAgICAgICAuY29lcmNlSW4oVEhSRUFEX0hBVENIX1NQQUNJTkdfTUlOLCBUSFJFQURfSEFUQ0hfU1BBQ0lOR19NQVgpCgovKiogVGhlIHJlZmVyZW5jZSB0aHJlYWQncyBzcGFjaW5nIGF0IFtiYW5kSF0gYW5kIFtkZW5zaXR5XSDigJQgZm9yIGEgc3R1YiB3aXRoIG5vIHRocmVhZCB0byByZWFkLiAqLwpmdW4gdGhyZWFkSGF0Y2hSZWZlcmVuY2VTcGFjaW5nKGJhbmRIOiBGbG9hdCwgZGVuc2l0eTogRmxvYXQpOiBGbG9hdCA9CiAgICB0aHJlYWRIYXRjaFNwYWNpbmcoYmFuZEgsIFRIUkVBRF9IQVRDSF9SRUZFUkVOQ0VfUElUQ0hfTU0sIFRIUkVBRF9IQVRDSF9SRUZFUkVOQ0VfRElBX01NLCBkZW5zaXR5KQo=
+// file: shared/src/commonMain/kotlin/com/android/shaftschematic/geom/ThreadHatchMath.kt
+package com.android.shaftschematic.geom
+
+import kotlin.math.min
+
+/*
+ * Thread-hatch geometry — the ONE stroke slant and spacing behind every thread hatch, canvas
+ * and PDF alike (`ShaftRenderer.drawThreadHatch`, `pdf/SimpleShaftProfile.drawThreadHatch`, and
+ * both thread-end stub hatches).
+ *
+ * A thread seen from the side shows its crests as steep lines leaning a little off the
+ * vertical; a 45° hatch is the drafting glyph for cut material and read as a section cut
+ * rather than a thread (on-device request). The lean comes from the thread's OWN geometry: a
+ * crest drifts half a pitch axially while it crosses the whole major diameter, so its true
+ * run/rise is `(pitch / 2) / majorDia`. True geometry is nearly vertical on shaft threads
+ * (87°–89.5°), so a user-set slant factor ([THREAD_SLANT_MIN]..[THREAD_SLANT_MAX], Settings →
+ * Drawing → "Thread slant" — `PdfPrefs.threadSlant`) multiplies it
+ * into a readable lean (on-device request: base the angle on the actual pitch, with a slider).
+ *
+ * The spacing follows the same posture: the thread's true crest spacing at the drawing's OWN
+ * diametral scale (`bandH × pitch / majorDia`, [threadHatchTrueSpacing]), thinned by a user-set
+ * density ([THREAD_DENSITY_MIN]..[THREAD_DENSITY_MAX], "Thread density" beside the slant —
+ * `PdfPrefs.threadDensity`; on-device request: the angle got a slider, so should the density).
+ *
+ * Both are DIMENSIONLESS and taken from the model and the drawn thread height, never from a
+ * site's axial scale, so one thread stands at the same angle and spacing on every sheet and on
+ * the preview whatever its axial compression.
+ */
+
+/** Slant factor at true thread geometry — the slider's low end. */
+const val THREAD_SLANT_MIN = 1f
+
+/** Highest slant factor the slider offers. */
+const val THREAD_SLANT_MAX = 10f
+
+/** Slider step for the slant factor. */
+const val THREAD_SLANT_STEP = 0.5f
+
+/**
+ * Shipped slant factor. At 3× a 4 TPI thread on a 4.5″ diameter stands at ≈ 85.2° to the axis —
+ * the angle picked on-device from a fixed-slant preview before the lean was tied to the pitch.
+ */
+const val THREAD_SLANT_DEFAULT = 3f
+
+/** Sparsest density the slider offers: 15% of the thread's true crests. */
+const val THREAD_DENSITY_MIN = 0.15f
+
+/** Every crest at true pitch — the slider's high end. */
+const val THREAD_DENSITY_MAX = 1f
+
+/** Slider step for the density (5%). */
+const val THREAD_DENSITY_STEP = 0.05f
+
+/**
+ * Shipped density: every other crest. At 50% a 4 TPI thread on a 4.5″ diameter at the default
+ * sheet height (8″ → 1″, so the thread draws ≈ 40.5 pt tall) spaces its strokes ≈ 4.5 pt apart —
+ * close to the fixed 4 pt nearly every hatch printed at before density was a setting.
+ */
+const val THREAD_DENSITY_DEFAULT = 0.5f
+
+/**
+ * Pitch a thread with no stored pitch is hatched at (≈ 10 TPI) — both its stroke spacing
+ * ([threadHatchSpacing]) and its lean ([threadHatchLean]).
+ */
+const val THREAD_HATCH_FALLBACK_PITCH_MM = 2.5f
+
+/** Cap on the lean: tan 30°, so a stroke never lies flatter than 60° to the shaft axis. */
+const val THREAD_HATCH_MAX_LEAN = 0.57735026f
+
+/**
+ * Reference thread (4 TPI on a 4.5″ major diameter) for a hatch whose thread carries no
+ * diameter, or a stub with no thread to read — [threadHatchReferenceLean],
+ * [threadHatchReferenceSpacing].
+ */
+const val THREAD_HATCH_REFERENCE_PITCH_MM = 25.4f / 4f
+const val THREAD_HATCH_REFERENCE_DIA_MM = 4.5f * 25.4f
+
+/**
+ * Hatch stroke spacing bounds, in the draw site's own units (pt or px). Strokes are ≈ 0.7 units
+ * wide, so the 3-unit floor keeps ≥ ~2 units of daylight between them; any tighter and the hatch
+ * prints as a grey tone instead of lines.
+ */
+const val THREAD_HATCH_SPACING_MIN = 3f
+const val THREAD_HATCH_SPACING_MAX = 18f
+
+/** A stored slant factor made safe to draw with: non-finite → default, then clamped to range. */
+fun sanitizeThreadSlant(slant: Float): Float =
+    if (!slant.isFinite()) THREAD_SLANT_DEFAULT else slant.coerceIn(THREAD_SLANT_MIN, THREAD_SLANT_MAX)
+
+/** A stored density made safe to draw with: non-finite → default, then clamped to range. */
+fun sanitizeThreadDensity(density: Float): Float =
+    if (!density.isFinite()) THREAD_DENSITY_DEFAULT
+    else density.coerceIn(THREAD_DENSITY_MIN, THREAD_DENSITY_MAX)
+
+/**
+ * Run/rise of one hatch stroke for a thread of [pitchMm] on [majorDiaMm], at slant factor
+ * [slant]: `slant × (pitch / 2) / majorDia`, capped at [THREAD_HATCH_MAX_LEAN] so a small coarse
+ * thread at a high factor never falls back toward the 45° section-cut glyph.
+ *
+ * A pitch ≤ 0 (legacy saves) leans at [THREAD_HATCH_FALLBACK_PITCH_MM]; a diameter ≤ 0 has no
+ * true lean, so it takes the reference thread's lean ([threadHatchReferenceLean]) at [slant].
+ */
+fun threadHatchLean(pitchMm: Float, majorDiaMm: Float, slant: Float): Float {
+    if (!(majorDiaMm > 0f)) return threadHatchReferenceLean(slant)
+    val pitch = if (pitchMm > 0f) pitchMm else THREAD_HATCH_FALLBACK_PITCH_MM
+    return min(THREAD_HATCH_MAX_LEAN, sanitizeThreadSlant(slant) * (pitch / 2f) / majorDiaMm)
+}
+
+/** The reference thread's lean ([THREAD_HATCH_REFERENCE_PITCH_MM] on [THREAD_HATCH_REFERENCE_DIA_MM]). */
+fun threadHatchReferenceLean(slant: Float): Float =
+    threadHatchLean(THREAD_HATCH_REFERENCE_PITCH_MM, THREAD_HATCH_REFERENCE_DIA_MM, slant)
+
+/** Axial drift of one hatch stroke across a band [bandH] tall at [lean] — the stroke's run for its rise. */
+fun threadHatchRun(bandH: Float, lean: Float): Float = bandH * lean
+
+/**
+ * The thread's true crest spacing, unclamped, in the units [bandH] is drawn in: one pitch at the
+ * drawing's OWN diametral scale, `bandH × pitch / majorDia`, [bandH] being the thread's drawn
+ * height, top to bottom. Taking the scale from the drawn height rather than from a site's
+ * pt-per-mm makes it the same on every sheet and canvas for the same thread at the same height.
+ *
+ * Same fallbacks as [threadHatchLean]: a pitch ≤ 0 spaces at [THREAD_HATCH_FALLBACK_PITCH_MM],
+ * a diameter ≤ 0 takes the reference thread's pitch over its diameter.
+ */
+fun threadHatchTrueSpacing(bandH: Float, pitchMm: Float, majorDiaMm: Float): Float {
+    if (!(majorDiaMm > 0f)) {
+        return bandH * THREAD_HATCH_REFERENCE_PITCH_MM / THREAD_HATCH_REFERENCE_DIA_MM
+    }
+    val pitch = if (pitchMm > 0f) pitchMm else THREAD_HATCH_FALLBACK_PITCH_MM
+    return bandH * pitch / majorDiaMm
+}
+
+/**
+ * Stroke spacing for a thread of [pitchMm] on [majorDiaMm] drawn [bandH] tall, at [density] —
+ * the ONE recipe every thread hatch spaces its strokes by:
+ * `threadHatchTrueSpacing / density`, clamped to
+ * [THREAD_HATCH_SPACING_MIN]..[THREAD_HATCH_SPACING_MAX] in the draw site's own units.
+ *
+ * [density] is the fraction of the thread's true crests drawn: 1 (100%) draws every crest at
+ * true pitch, 0.5 every other one. True density only shows as separate lines on COARSE threads:
+ * a 4 TPI thread on 4.5″ at the default sheet height has its crests only ≈ 2.25 pt apart, so at
+ * 100% even it sits on the floor, and a fine thread sits on the 3-unit floor whatever the
+ * setting. At the shipped [THREAD_DENSITY_DEFAULT] that 4 TPI thread spaces ≈ 4.5 pt.
+ */
+fun threadHatchSpacing(bandH: Float, pitchMm: Float, majorDiaMm: Float, density: Float): Float =
+    (threadHatchTrueSpacing(bandH, pitchMm, majorDiaMm) / sanitizeThreadDensity(density))
+        .coerceIn(THREAD_HATCH_SPACING_MIN, THREAD_HATCH_SPACING_MAX)
+
+/** The reference thread's spacing at [bandH] and [density] — for a stub with no thread to read. */
+fun threadHatchReferenceSpacing(bandH: Float, density: Float): Float =
+    threadHatchSpacing(bandH, THREAD_HATCH_REFERENCE_PITCH_MM, THREAD_HATCH_REFERENCE_DIA_MM, density)

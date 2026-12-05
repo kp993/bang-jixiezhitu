@@ -1,1 +1,50 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZW9tCgppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuVW5kZXJjdXQKCi8qKgogKiBPbmUgc2VjdGlvbidzIGN1dHMgaW4gbnVtYmVyaW5nIG9yZGVyLiBbc2VjdGlvbkluZGV4XSBpcyB0aGUgc2VjdGlvbidzIHBvc2l0aW9uIGluIHRoZSBsaXN0CiAqIGhhbmRlZCB0byBbdW5kZXJjdXRTZWN0aW9uc10sIG9yIG51bGwgZm9yIHRoZSBjdXRzIG5vIHNlY3Rpb24gaG9sZHMgKGEgemVyby1sZW5ndGggY3V0LCBvciBvbmUKICogdGhhdCBmZWxsIG9mZiBhIHNob3J0ZW5lZCBzaGFmdCksIHdoaWNoIGFyZSBjb3VudGVkIGFzIGEgZ3JvdXAgb2YgdGhlaXIgb3duLgogKi8KZGF0YSBjbGFzcyBVbmRlcmN1dE51bWJlcmVkU2VjdGlvbih2YWwgc2VjdGlvbkluZGV4OiBJbnQ/LCB2YWwgY3V0czogTGlzdDxVbmRlcmN1dD4pIHsKICAgIC8qKiBFYWNoIGN1dCdzIDEtYmFzZWQgbnVtYmVyIHdpdGhpbiB0aGlzIHNlY3Rpb24uICovCiAgICB2YWwgbnVtYmVyczogTWFwPFN0cmluZywgSW50PiBnZXQoKSA9IGN1dHMud2l0aEluZGV4KCkuYXNzb2NpYXRlIHsgaXQudmFsdWUuaWQgdG8gaXQuaW5kZXggKyAxIH0KfQoKLyoqCiAqIFRoZSBjdXRzIG9mIE9ORSBzZWN0aW9uIOKAlCBbc2VjdGlvbklkc10sIGEgc3RyaXAncyBtZW1iZXIgaWRzIOKAlCBpbiBudW1iZXJpbmcgb3JkZXI6ICoqQUZUIOKGkiBGV0QKICogYnkgc3RvcmVkIHN0YXJ0KiosIHRpZXMgaW4gW3NlY3Rpb25JZHNdIG9yZGVyLiBJZHMgdGhlIHJlY29yZCBubyBsb25nZXIgaG9sZHMgZHJvcCBvdXQuCiAqCiAqIFRoZSBkZXRhaWwgcGFnZSBidWlsZHMgaXRzIGNhcmQgcGFnZXMgZnJvbSBleGFjdGx5IHRoaXMgbGlzdCAoYGJ1aWxkVW5kZXJjdXRQYWdlSWRzYCksIHNvIGEKICogY3V0J3MgbnVtYmVyIGhlcmUgaXMgaXRzIGNhcmQncyAiQ3V0IE4gb2YgTSIgcG9zaXRpb24sIHRoZSBOIGl0cyBlZGdlLXRvLWVkZ2UgY2hpcHMgYW5kIG92ZXJsYXAKICogbWVzc2FnZXMgbmFtZSwgYW5kIHRoZSBudW1iZXIgZHJhd24gaW5zaWRlIGl0IG9uIHRoZSBkZXRhaWwgY2FudmFzLgogKi8KZnVuIHVuZGVyY3V0U2VjdGlvbkN1dHModW5kZXJjdXRzOiBMaXN0PFVuZGVyY3V0Piwgc2VjdGlvbklkczogTGlzdDxTdHJpbmc+KTogTGlzdDxVbmRlcmN1dD4gPQogICAgc2VjdGlvbklkcy5kaXN0aW5jdCgpCiAgICAgICAgLm1hcE5vdE51bGwgeyBpZCAtPiB1bmRlcmN1dHMuZmlyc3RPck51bGwgeyBpdC5pZCA9PSBpZCB9IH0KICAgICAgICAuc29ydGVkQnkgeyBpdC5zdGFydEZyb21BZnRNbSB9CgovKioKICogVGhlIE9ORSBjdXQgbnVtYmVyaW5nIGV2ZXJ5IGF1dGhvcmluZyBzdXJmYWNlIHNob3dzOiAqKmNvdW50ZWQgd2l0aGluIGVhY2ggc2VjdGlvbioqLCAxLWJhc2VkLAogKiByZXN0YXJ0aW5nIGF0IDEgaW4gZXZlcnkgc2VjdGlvbiAob24tZGV2aWNlIHJ1bGluZzogIndlJ3JlIGp1c3QgY291bnRpbmcgY3V0cyBpbiBlYWNoIHBhcnRpY3VsYXIKICogc2VjdGlvbiBmb3IgcmVmZXJlbmNlLCBzbyB0aGUgbnVtYmVycyBuZWVkIHRvIG1hdGNoIHdpdGhpbiB2aWV3IikuIEEgc2VjdGlvbiBpcyBhIHN0cmlwIHRoZQogKiBkZXRhaWwgcGFnZSBvcGVucyDigJQgYSBsaW5lciwgb3IgYSBiYXJlLXNoYWZ0IGNsdXN0ZXIg4oCUIGhhbmRlZCBpbiBhcyBbc2VjdGlvbnNdLCBlYWNoIGl0cyBtZW1iZXIKICogaWRzLCBpbiB0aGUgb3JkZXIgdGhlIHNlY3Rpb25zIHNob3VsZCBsaXN0LgogKgogKiBFdmVyeSByZWNvcmRlZCBjdXQgaXMgbnVtYmVyZWQ6IG9uZSBubyBzZWN0aW9uIGhvbGRzIGlzIGNvdW50ZWQgaW4gYSB0cmFpbGluZyBncm91cAogKiAoYHNlY3Rpb25JbmRleCA9IG51bGxgKSwgQUZUIOKGkiBGV0QsIHNvIGEgbGlzdCByb3cgbmV2ZXIgZ29lcyB1bm51bWJlcmVkLiBBbiBpbnB1dCBhaWQgb25seTogbm8KICogc2hlZXQgcHJpbnRzIGl0LiBEaXNwbGF5IG9ubHkg4oCUIHRoZSByZWNvcmQga2VlcHMgaXRzIG93biBvcmRlciAoVW5kbyByZXN0b3JlcyBieSBpbmRleCksIGFuZCBpZHMKICogc3RheSB0aGUgb25seSByZWZlcmVuY2UgYmV0d2VlbiBjdXRzLgogKi8KZnVuIHVuZGVyY3V0U2VjdGlvbnMoCiAgICB1bmRlcmN1dHM6IExpc3Q8VW5kZXJjdXQ+LAogICAgc2VjdGlvbnM6IExpc3Q8TGlzdDxTdHJpbmc+PiwKKTogTGlzdDxVbmRlcmN1dE51bWJlcmVkU2VjdGlvbj4gewogICAgdmFsIGdyb3VwZWQgPSBzZWN0aW9ucy5tYXBJbmRleGVkIHsgaSwgaWRzIC0+CiAgICAgICAgVW5kZXJjdXROdW1iZXJlZFNlY3Rpb24oaSwgdW5kZXJjdXRTZWN0aW9uQ3V0cyh1bmRlcmN1dHMsIGlkcykpCiAgICB9CiAgICB2YWwgaGVsZCA9IGdyb3VwZWQuZmxhdE1hcCB7IHMgLT4gcy5jdXRzLm1hcCB7IGl0LmlkIH0gfS50b1NldCgpCiAgICB2YWwgbG9vc2UgPSB1bmRlcmN1dHMuZmlsdGVyIHsgaXQuaWQgIWluIGhlbGQgfS5zb3J0ZWRCeSB7IGl0LnN0YXJ0RnJvbUFmdE1tIH0KICAgIHJldHVybiBncm91cGVkICsgaWYgKGxvb3NlLmlzRW1wdHkoKSkgZW1wdHlMaXN0KCkgZWxzZSBsaXN0T2YoVW5kZXJjdXROdW1iZXJlZFNlY3Rpb24obnVsbCwgbG9vc2UpKQp9Cg==
+package com.android.shaftschematic.geom
+
+import com.android.shaftschematic.model.Undercut
+
+/**
+ * One section's cuts in numbering order. [sectionIndex] is the section's position in the list
+ * handed to [undercutSections], or null for the cuts no section holds (a zero-length cut, or one
+ * that fell off a shortened shaft), which are counted as a group of their own.
+ */
+data class UndercutNumberedSection(val sectionIndex: Int?, val cuts: List<Undercut>) {
+    /** Each cut's 1-based number within this section. */
+    val numbers: Map<String, Int> get() = cuts.withIndex().associate { it.value.id to it.index + 1 }
+}
+
+/**
+ * The cuts of ONE section — [sectionIds], a strip's member ids — in numbering order: **AFT → FWD
+ * by stored start**, ties in [sectionIds] order. Ids the record no longer holds drop out.
+ *
+ * The detail page builds its card pages from exactly this list (`buildUndercutPageIds`), so a
+ * cut's number here is its card's "Cut N of M" position, the N its edge-to-edge chips and overlap
+ * messages name, and the number drawn inside it on the detail canvas.
+ */
+fun undercutSectionCuts(undercuts: List<Undercut>, sectionIds: List<String>): List<Undercut> =
+    sectionIds.distinct()
+        .mapNotNull { id -> undercuts.firstOrNull { it.id == id } }
+        .sortedBy { it.startFromAftMm }
+
+/**
+ * The ONE cut numbering every authoring surface shows: **counted within each section**, 1-based,
+ * restarting at 1 in every section (on-device ruling: "we're just counting cuts in each particular
+ * section for reference, so the numbers need to match within view"). A section is a strip the
+ * detail page opens — a liner, or a bare-shaft cluster — handed in as [sections], each its member
+ * ids, in the order the sections should list.
+ *
+ * Every recorded cut is numbered: one no section holds is counted in a trailing group
+ * (`sectionIndex = null`), AFT → FWD, so a list row never goes unnumbered. An input aid only: no
+ * sheet prints it. Display only — the record keeps its own order (Undo restores by index), and ids
+ * stay the only reference between cuts.
+ */
+fun undercutSections(
+    undercuts: List<Undercut>,
+    sections: List<List<String>>,
+): List<UndercutNumberedSection> {
+    val grouped = sections.mapIndexed { i, ids ->
+        UndercutNumberedSection(i, undercutSectionCuts(undercuts, ids))
+    }
+    val held = grouped.flatMap { s -> s.cuts.map { it.id } }.toSet()
+    val loose = undercuts.filter { it.id !in held }.sortedBy { it.startFromAftMm }
+    return grouped + if (loose.isEmpty()) emptyList() else listOf(UndercutNumberedSection(null, loose))
+}

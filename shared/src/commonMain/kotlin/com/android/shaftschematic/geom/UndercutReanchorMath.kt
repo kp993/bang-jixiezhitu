@@ -1,1 +1,166 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZW9tCgppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuU2hhZnRTcGVjCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbC5VbmRlcmN1dAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuVW5kZXJjdXRSZWNvcmQKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLlVuZGVyY3V0UmVmZXJlbmNlCmltcG9ydCBrb3RsaW4ubWF0aC5hYnMKCi8qKgogKiBVbmRlcmN1dFJlYW5jaG9yTWF0aCDigJQgYW4gdW5kZXJjdXQgYWx3YXlzIGtlZXBzIGl0cyByZWZlcmVuY2UgcG9zaXRpb24gKG9uLWRldmljZSBydWxpbmcpLgogKgogKiBBIGN1dCBpcyB0eXBlZCBhcyBhIERpc3RhbmNlIGZyb20gdGhlIGRhdHVtIGl0cyBbVW5kZXJjdXQuYXV0aG9yZWRSZWZlcmVuY2VdIG5hbWVzIOKAlCBhIFMuRS5ULiwKICogYW4gZWRnZSBvZiBpdHMgcmVmZXJlbmNlIGxpbmVyLCBvciBhIHNob3VsZGVyIG9mIHRoZSBjdXQgaXQgaXMgbmVzdGVkIGluIOKAlCBhbmQgc3RvcmVkIGFzIGEKICogc2hhZnQtc3BhY2UgW1VuZGVyY3V0LnN0YXJ0RnJvbUFmdE1tXS4gV2hlbiBhbiBlZGl0IHRvIHRoZSBPUklHSU5BTCBzaGFmdCBtb3ZlcyB0aGF0IGRhdHVtIChhbgogKiBPQUwgY2hhbmdlIHJlLWFuY2hvcmluZyB0aGUgRldEIHRhcGVyLCBhIGxpbmVyIG1vdmVkIG9yIHJlc2l6ZWQsIGFuIGVuZCB0YXBlciBsZW5ndGhlbmVkKSwgdGhlCiAqIGNhbm9uaWNhbCBzdGFydCBpcyByZS1kZXJpdmVkIHNvIHRoZSBEaXN0YW5jZSByZWFkIGFnYWluc3QgdGhlIG1vdmVkIGRhdHVtIGlzIHRoZSBudW1iZXIgdGhhdAogKiB3YXMgdHlwZWQuIFtVbmRlcmN1dC5sZW5ndGhNbV0sIHRoZSDDmCBhbmQgdGhlIHN0b3JlZCByZWZlcmVuY2UgbmV2ZXIgY2hhbmdlOyBhIGN1dCB3aG9zZSBkYXR1bQogKiBkaWQgbm90IG1vdmUgaXMgcmV0dXJuZWQgYXMgdGhlIHNhbWUgaW5zdGFuY2UsIHNvIGZsb2F0IG5vaXNlIG5ldmVyIHJld3JpdGVzIGEgc3RvcmVkIHN0YXJ0LgogKgogKiBFdmVyeSBjb252ZXJzaW9uIGdvZXMgdGhyb3VnaCB0aGUgY2FyZCdzIG93biBwYWlyLCBbY2Fub25pY2FsVG9VbmRlcmN1dFN0YXJ0TW1dICh0aGUgRGlzdGFuY2UKICogYWdhaW5zdCB0aGUgZGF0dW1zIEJFRk9SRSB0aGUgZWRpdCkgYW5kIFt1bmRlcmN1dFN0YXJ0VG9DYW5vbmljYWxNbV0gKHRoZSBzdGFydCB0aGF0IGdpdmVzIHRoYXQKICogRGlzdGFuY2UgYWdhaW5zdCB0aGUgZGF0dW1zIEFGVEVSIGl0KSwgc28gYSBGV0QtZmxhdm91cmVkIHJlZmVyZW5jZSBwaW5zIHRoZSBjdXQncyBGV0QgZW5kCiAqIGV4YWN0bHkgYXMgdGhlIGNhcmQgZG9lcy4gTm90aGluZyBpcyBjbGFtcGVkIG9yIHZhbGlkYXRlZDogYSBjdXQgY2FycmllZCBvZmYgdGhlIHNoYWZ0IGlzIHRoZQogKiByZW5kZXIgbGF5ZXIncyBzdGFsZS1zcGFuIGNhc2UuCiAqCiAqIFdoYXQgYSByZS1hbmNob3IgbGVhdmVzIGFsb25lOgogKiAtIGEgYExJTkVSXypgIGN1dCB3aG9zZSByZWZlcmVuY2UgbGluZXIgaXMgbWlzc2luZyBiZWZvcmUgb3IgYWZ0ZXIgdGhlIGVkaXQ7CiAqIC0gYSBgUEFSRU5UXypgIGN1dCB3aG9zZSBwYXJlbnQgY3V0IGlzIG1pc3NpbmcsIG9yIHdob3NlIHBhcmVudCBjaGFpbiBsb29wcyBiYWNrIG9uIGl0c2VsZjsKICogLSBhIGN1dCB3aG9zZSBkYXR1bSBtb3ZlZCBieSBubyBtb3JlIHRoYW4gW1VOREVSQ1VUX1JFQU5DSE9SX0VQU19NTV0uCiAqCiAqIFRoZSBzdG9yZWQgcmVmZXJlbmNlIGlzIHdoYXQgaXMgZm9sbG93ZWQsIG5ldmVyIHRoZSBjYXJkJ3MgZGlzcGxheSBmYWxsYmFja3MKICogKGBlZmZlY3RpdmVVbmRlcmN1dFJlZmVyZW5jZWApOiBhIGJ1cmllZCBsaW5lciBlZGdlIG9yIGEgcGFyZW50IHRoYXQgbm8gbG9uZ2VyIGNvbnRhaW5zIHRoZSBjdXQKICogY2hhbmdlcyB3aGljaCBkYXR1bSB0aGUgY2FyZCBTSE9XUywgbm90IHRoZSBvbmUgdGhlIERpc3RhbmNlIHdhcyB0eXBlZCBhZ2FpbnN0LgogKi8KCi8qKiBBIGRhdHVtIHRoYXQgbW92ZWQgYnkgbm8gbW9yZSB0aGFuIHRoaXMgKG1tKSBoYXMgbm90IG1vdmVkLiAqLwpjb25zdCB2YWwgVU5ERVJDVVRfUkVBTkNIT1JfRVBTX01NID0gMWUtM2YKCi8qKgogKiBUaGUgZGF0dW1zIGFuIHVuZGVyY3V0IERpc3RhbmNlIGNhbiBiZSByZWFkIGFnYWluc3Qgb24gb25lIGRyYXdpbmc6IHRoZSB0d28gUy5FLlQuIHN0YXRpb25zCiAqIChbdW5kZXJjdXRTZXRQb3NpdGlvbnNdKSBhbmQgZXZlcnkgc3RvcmVkIGxpbmVyJ3Mgc2hhZnQtc3BhY2Ugc3Bhbi4KICovCmRhdGEgY2xhc3MgVW5kZXJjdXREYXR1bXMoCiAgICB2YWwgYWZ0U2V0WE1tOiBGbG9hdCwKICAgIHZhbCBmd2RTZXRYTW06IEZsb2F0LAogICAgdmFsIGxpbmVyczogTGlzdDxVbmRlcmN1dExpbmVyU3Bhbj4sCikKCi8qKiBUaGUgZGF0dW1zIG9mIFtzcGVjXSDigJQgdGhlIFMuRS5ULiBzdGF0aW9ucyB0aGUgdW5kZXJjdXQgc2hlZXQgdXNlcyBhbmQgZXZlcnkgbGluZXIncyBzcGFuLiAqLwpmdW4gdW5kZXJjdXREYXR1bXNPZihzcGVjOiBTaGFmdFNwZWMpOiBVbmRlcmN1dERhdHVtcyB7CiAgICB2YWwgKGFmdFNldCwgZndkU2V0KSA9IHVuZGVyY3V0U2V0UG9zaXRpb25zKHNwZWMpCiAgICByZXR1cm4gVW5kZXJjdXREYXR1bXMoCiAgICAgICAgYWZ0U2V0WE1tID0gYWZ0U2V0LAogICAgICAgIGZ3ZFNldFhNbSA9IGZ3ZFNldCwKICAgICAgICBsaW5lcnMgPSBzcGVjLmxpbmVycy5tYXAgeyBVbmRlcmN1dExpbmVyU3BhbihpdC5pZCwgaXQuc3RhcnRGcm9tQWZ0TW0sIGl0LnN0YXJ0RnJvbUFmdE1tICsgaXQubGVuZ3RoTW0pIH0sCiAgICApCn0KCi8qKgogKiBbdW5kZXJjdXRzXSByZS1hbmNob3JlZCBmcm9tIHRoZSBkYXR1bXMgW2JlZm9yZV0gYW4gZWRpdCB0byB0aGUgZGF0dW1zIFthZnRlcl0gaXQuIFBhcmVudHMgYXJlCiAqIHJlLWFuY2hvcmVkIGJlZm9yZSB0aGVpciBjaGlsZHJlbiwgYW5kIGEgYFBBUkVOVF8qYCBjdXQgZm9sbG93cyBpdHMgcGFyZW50J3MgTkVXIHNwYW4uIFJldHVybnMKICogdGhlIHNhbWUgbGlzdCBpbnN0YW5jZSB3aGVuIG5vIGN1dCBtb3ZlZC4KICovCmZ1biByZWFuY2hvclVuZGVyY3V0cygKICAgIHVuZGVyY3V0czogTGlzdDxVbmRlcmN1dD4sCiAgICBiZWZvcmU6IFVuZGVyY3V0RGF0dW1zLAogICAgYWZ0ZXI6IFVuZGVyY3V0RGF0dW1zLAopOiBMaXN0PFVuZGVyY3V0PiB7CiAgICBpZiAodW5kZXJjdXRzLmlzRW1wdHkoKSkgcmV0dXJuIHVuZGVyY3V0cwogICAgdmFsIGJ5SWQgPSBIYXNoTWFwPFN0cmluZywgVW5kZXJjdXQ+KCkKICAgIHVuZGVyY3V0cy5mb3JFYWNoIHsgdSAtPiBieUlkLmdldE9yUHV0KHUuaWQpIHsgdSB9IH0KICAgIHZhbCBkb25lID0gSGFzaE1hcDxTdHJpbmcsIFVuZGVyY3V0PigpCiAgICB2YWwgdmlzaXRpbmcgPSBIYXNoU2V0PFN0cmluZz4oKQoKICAgIGZ1biByZXNvbHZlKHU6IFVuZGVyY3V0KTogVW5kZXJjdXQgewogICAgICAgIGRvbmVbdS5pZF0/LmxldCB7IGlmIChieUlkW3UuaWRdID09PSB1KSByZXR1cm4gaXQgfQogICAgICAgIC8vIEEgcGFyZW50IGNoYWluIHRoYXQgY29tZXMgYmFjayB0byBhIGN1dCBhbHJlYWR5IGJlaW5nIHJlc29sdmVkIGhhcyBubyBkYXR1bSB0byBmb2xsb3cuCiAgICAgICAgaWYgKCF2aXNpdGluZy5hZGQodS5pZCkpIHJldHVybiB1CiAgICAgICAgdmFsIG91dCA9IHJlYW5jaG9yT25lKHUsIGJlZm9yZSwgYWZ0ZXIsIGJ5SWQsIDo6cmVzb2x2ZSkKICAgICAgICB2aXNpdGluZy5yZW1vdmUodS5pZCkKICAgICAgICBpZiAoYnlJZFt1LmlkXSA9PT0gdSkgZG9uZVt1LmlkXSA9IG91dAogICAgICAgIHJldHVybiBvdXQKICAgIH0KCiAgICB2YXIgY2hhbmdlZCA9IGZhbHNlCiAgICB2YWwgb3V0ID0gdW5kZXJjdXRzLm1hcCB7IHUgLT4gcmVzb2x2ZSh1KS5hbHNvIHsgaWYgKGl0ICE9PSB1KSBjaGFuZ2VkID0gdHJ1ZSB9IH0KICAgIHJldHVybiBpZiAoY2hhbmdlZCkgb3V0IGVsc2UgdW5kZXJjdXRzCn0KCi8qKiBbcmVjb3JkXSB3aXRoIGl0cyBjdXRzIHJlLWFuY2hvcmVkIGZyb20gW2JlZm9yZV0gdG8gW2FmdGVyXTsgdGhlIHNhbWUgaW5zdGFuY2Ugd2hlbiBub25lIG1vdmVkLiAqLwpmdW4gVW5kZXJjdXRSZWNvcmQucmVhbmNob3JlZEZvcihiZWZvcmU6IFNoYWZ0U3BlYywgYWZ0ZXI6IFNoYWZ0U3BlYyk6IFVuZGVyY3V0UmVjb3JkIHsKICAgIGlmICh1bmRlcmN1dHMuaXNFbXB0eSgpIHx8IGJlZm9yZSA9PSBhZnRlcikgcmV0dXJuIHRoaXMKICAgIHZhbCBtb3ZlZCA9IHJlYW5jaG9yVW5kZXJjdXRzKHVuZGVyY3V0cywgdW5kZXJjdXREYXR1bXNPZihiZWZvcmUpLCB1bmRlcmN1dERhdHVtc09mKGFmdGVyKSkKICAgIHJldHVybiBpZiAobW92ZWQgPT09IHVuZGVyY3V0cykgdGhpcyBlbHNlIGNvcHkodW5kZXJjdXRzID0gbW92ZWQpCn0KCnByaXZhdGUgZnVuIHJlYW5jaG9yT25lKAogICAgdTogVW5kZXJjdXQsCiAgICBiZWZvcmU6IFVuZGVyY3V0RGF0dW1zLAogICAgYWZ0ZXI6IFVuZGVyY3V0RGF0dW1zLAogICAgYnlJZDogTWFwPFN0cmluZywgVW5kZXJjdXQ+LAogICAgcmVzb2x2ZTogKFVuZGVyY3V0KSAtPiBVbmRlcmN1dCwKKTogVW5kZXJjdXQgewogICAgdmFsIHJlZiA9IHUuYXV0aG9yZWRSZWZlcmVuY2UKICAgIHZhciBsaW5lckJlZm9yZTogVW5kZXJjdXRMaW5lclNwYW4/ID0gbnVsbAogICAgdmFyIGxpbmVyQWZ0ZXI6IFVuZGVyY3V0TGluZXJTcGFuPyA9IG51bGwKICAgIHZhciBwYXJlbnRCZWZvcmU6IFVuZGVyY3V0PyA9IG51bGwKICAgIHZhciBwYXJlbnRBZnRlcjogVW5kZXJjdXQ/ID0gbnVsbAogICAgdmFsIGRhdHVtQmVmb3JlOiBGbG9hdAogICAgdmFsIGRhdHVtQWZ0ZXI6IEZsb2F0CiAgICB3aGVuIChyZWYpIHsKICAgICAgICBVbmRlcmN1dFJlZmVyZW5jZS5BRlRfU0VUIC0+IHsKICAgICAgICAgICAgZGF0dW1CZWZvcmUgPSBiZWZvcmUuYWZ0U2V0WE1tCiAgICAgICAgICAgIGRhdHVtQWZ0ZXIgPSBhZnRlci5hZnRTZXRYTW0KICAgICAgICB9CiAgICAgICAgVW5kZXJjdXRSZWZlcmVuY2UuRldEX1NFVCAtPiB7CiAgICAgICAgICAgIGRhdHVtQmVmb3JlID0gYmVmb3JlLmZ3ZFNldFhNbQogICAgICAgICAgICBkYXR1bUFmdGVyID0gYWZ0ZXIuZndkU2V0WE1tCiAgICAgICAgfQogICAgICAgIFVuZGVyY3V0UmVmZXJlbmNlLkxJTkVSX0FGVCwgVW5kZXJjdXRSZWZlcmVuY2UuTElORVJfRldEIC0+IHsKICAgICAgICAgICAgdmFsIGxiID0gYmVmb3JlLmxpbmVycy5maXJzdE9yTnVsbCB7IGl0LmlkID09IHUucmVmZXJlbmNlTGluZXJJZCB9ID86IHJldHVybiB1CiAgICAgICAgICAgIHZhbCBsYSA9IGFmdGVyLmxpbmVycy5maXJzdE9yTnVsbCB7IGl0LmlkID09IHUucmVmZXJlbmNlTGluZXJJZCB9ID86IHJldHVybiB1CiAgICAgICAgICAgIGxpbmVyQmVmb3JlID0gbGIKICAgICAgICAgICAgbGluZXJBZnRlciA9IGxhCiAgICAgICAgICAgIHZhbCBhZnRFZGdlID0gcmVmID09IFVuZGVyY3V0UmVmZXJlbmNlLkxJTkVSX0FGVAogICAgICAgICAgICBkYXR1bUJlZm9yZSA9IGlmIChhZnRFZGdlKSBsYi5zdGFydE1tIGVsc2UgbGIuZW5kTW0KICAgICAgICAgICAgZGF0dW1BZnRlciA9IGlmIChhZnRFZGdlKSBsYS5zdGFydE1tIGVsc2UgbGEuZW5kTW0KICAgICAgICB9CiAgICAgICAgVW5kZXJjdXRSZWZlcmVuY2UuUEFSRU5UX0FGVCwgVW5kZXJjdXRSZWZlcmVuY2UuUEFSRU5UX0ZXRCAtPiB7CiAgICAgICAgICAgIHZhbCBwYXJlbnRJZCA9IHUucmVmZXJlbmNlQ3V0SWQKICAgICAgICAgICAgaWYgKHBhcmVudElkLmlzRW1wdHkoKSB8fCBwYXJlbnRJZCA9PSB1LmlkKSByZXR1cm4gdQogICAgICAgICAgICB2YWwgcGIgPSBieUlkW3BhcmVudElkXSA/OiByZXR1cm4gdQogICAgICAgICAgICB2YWwgcGEgPSByZXNvbHZlKHBiKQogICAgICAgICAgICBwYXJlbnRCZWZvcmUgPSBwYgogICAgICAgICAgICBwYXJlbnRBZnRlciA9IHBhCiAgICAgICAgICAgIHZhbCBhZnRTaG91bGRlciA9IHJlZiA9PSBVbmRlcmN1dFJlZmVyZW5jZS5QQVJFTlRfQUZUCiAgICAgICAgICAgIGRhdHVtQmVmb3JlID0gaWYgKGFmdFNob3VsZGVyKSBwYi5zdGFydEZyb21BZnRNbSBlbHNlIHBiLnN0YXJ0RnJvbUFmdE1tICsgcGIubGVuZ3RoTW0KICAgICAgICAgICAgZGF0dW1BZnRlciA9IGlmIChhZnRTaG91bGRlcikgcGEuc3RhcnRGcm9tQWZ0TW0gZWxzZSBwYS5zdGFydEZyb21BZnRNbSArIHBhLmxlbmd0aE1tCiAgICAgICAgfQogICAgfQogICAgaWYgKGFicyhkYXR1bUFmdGVyIC0gZGF0dW1CZWZvcmUpIDw9IFVOREVSQ1VUX1JFQU5DSE9SX0VQU19NTSkgcmV0dXJuIHUKCiAgICB2YWwgZGlzdGFuY2VNbSA9IGNhbm9uaWNhbFRvVW5kZXJjdXRTdGFydE1tKAogICAgICAgIHJlZmVyZW5jZSA9IHJlZiwKICAgICAgICBjYW5vbmljYWxTdGFydE1tID0gdS5zdGFydEZyb21BZnRNbSwKICAgICAgICBsZW5ndGhNbSA9IHUubGVuZ3RoTW0sCiAgICAgICAgYWZ0U2V0WE1tID0gYmVmb3JlLmFmdFNldFhNbSwKICAgICAgICBmd2RTZXRYTW0gPSBiZWZvcmUuZndkU2V0WE1tLAogICAgICAgIGxpbmVyU3RhcnRNbSA9IGxpbmVyQmVmb3JlPy5zdGFydE1tID86IDBmLAogICAgICAgIGxpbmVyRW5kTW0gPSBsaW5lckJlZm9yZT8uZW5kTW0gPzogMGYsCiAgICAgICAgcGFyZW50U3RhcnRNbSA9IHBhcmVudEJlZm9yZT8uc3RhcnRGcm9tQWZ0TW0gPzogMGYsCiAgICAgICAgcGFyZW50RW5kTW0gPSBwYXJlbnRCZWZvcmU/LmxldCB7IGl0LnN0YXJ0RnJvbUFmdE1tICsgaXQubGVuZ3RoTW0gfSA/OiAwZiwKICAgICkKICAgIHZhbCBuZXdTdGFydCA9IHVuZGVyY3V0U3RhcnRUb0Nhbm9uaWNhbE1tKAogICAgICAgIHJlZmVyZW5jZSA9IHJlZiwKICAgICAgICBlbnRlcmVkTW0gPSBkaXN0YW5jZU1tLAogICAgICAgIGxlbmd0aE1tID0gdS5sZW5ndGhNbSwKICAgICAgICBhZnRTZXRYTW0gPSBhZnRlci5hZnRTZXRYTW0sCiAgICAgICAgZndkU2V0WE1tID0gYWZ0ZXIuZndkU2V0WE1tLAogICAgICAgIGxpbmVyU3RhcnRNbSA9IGxpbmVyQWZ0ZXI/LnN0YXJ0TW0gPzogMGYsCiAgICAgICAgbGluZXJFbmRNbSA9IGxpbmVyQWZ0ZXI/LmVuZE1tID86IDBmLAogICAgICAgIHBhcmVudFN0YXJ0TW0gPSBwYXJlbnRBZnRlcj8uc3RhcnRGcm9tQWZ0TW0gPzogMGYsCiAgICAgICAgcGFyZW50RW5kTW0gPSBwYXJlbnRBZnRlcj8ubGV0IHsgaXQuc3RhcnRGcm9tQWZ0TW0gKyBpdC5sZW5ndGhNbSB9ID86IDBmLAogICAgKQogICAgcmV0dXJuIGlmIChuZXdTdGFydCA9PSB1LnN0YXJ0RnJvbUFmdE1tKSB1IGVsc2UgdS5jb3B5KHN0YXJ0RnJvbUFmdE1tID0gbmV3U3RhcnQpCn0K
+package com.android.shaftschematic.geom
+
+import com.android.shaftschematic.model.ShaftSpec
+import com.android.shaftschematic.model.Undercut
+import com.android.shaftschematic.model.UndercutRecord
+import com.android.shaftschematic.model.UndercutReference
+import kotlin.math.abs
+
+/**
+ * UndercutReanchorMath — an undercut always keeps its reference position (on-device ruling).
+ *
+ * A cut is typed as a Distance from the datum its [Undercut.authoredReference] names — a S.E.T.,
+ * an edge of its reference liner, or a shoulder of the cut it is nested in — and stored as a
+ * shaft-space [Undercut.startFromAftMm]. When an edit to the ORIGINAL shaft moves that datum (an
+ * OAL change re-anchoring the FWD taper, a liner moved or resized, an end taper lengthened), the
+ * canonical start is re-derived so the Distance read against the moved datum is the number that
+ * was typed. [Undercut.lengthMm], the Ø and the stored reference never change; a cut whose datum
+ * did not move is returned as the same instance, so float noise never rewrites a stored start.
+ *
+ * Every conversion goes through the card's own pair, [canonicalToUndercutStartMm] (the Distance
+ * against the datums BEFORE the edit) and [undercutStartToCanonicalMm] (the start that gives that
+ * Distance against the datums AFTER it), so a FWD-flavoured reference pins the cut's FWD end
+ * exactly as the card does. Nothing is clamped or validated: a cut carried off the shaft is the
+ * render layer's stale-span case.
+ *
+ * What a re-anchor leaves alone:
+ * - a `LINER_*` cut whose reference liner is missing before or after the edit;
+ * - a `PARENT_*` cut whose parent cut is missing, or whose parent chain loops back on itself;
+ * - a cut whose datum moved by no more than [UNDERCUT_REANCHOR_EPS_MM].
+ *
+ * The stored reference is what is followed, never the card's display fallbacks
+ * (`effectiveUndercutReference`): a buried liner edge or a parent that no longer contains the cut
+ * changes which datum the card SHOWS, not the one the Distance was typed against.
+ */
+
+/** A datum that moved by no more than this (mm) has not moved. */
+const val UNDERCUT_REANCHOR_EPS_MM = 1e-3f
+
+/**
+ * The datums an undercut Distance can be read against on one drawing: the two S.E.T. stations
+ * ([undercutSetPositions]) and every stored liner's shaft-space span.
+ */
+data class UndercutDatums(
+    val aftSetXMm: Float,
+    val fwdSetXMm: Float,
+    val liners: List<UndercutLinerSpan>,
+)
+
+/** The datums of [spec] — the S.E.T. stations the undercut sheet uses and every liner's span. */
+fun undercutDatumsOf(spec: ShaftSpec): UndercutDatums {
+    val (aftSet, fwdSet) = undercutSetPositions(spec)
+    return UndercutDatums(
+        aftSetXMm = aftSet,
+        fwdSetXMm = fwdSet,
+        liners = spec.liners.map { UndercutLinerSpan(it.id, it.startFromAftMm, it.startFromAftMm + it.lengthMm) },
+    )
+}
+
+/**
+ * [undercuts] re-anchored from the datums [before] an edit to the datums [after] it. Parents are
+ * re-anchored before their children, and a `PARENT_*` cut follows its parent's NEW span. Returns
+ * the same list instance when no cut moved.
+ */
+fun reanchorUndercuts(
+    undercuts: List<Undercut>,
+    before: UndercutDatums,
+    after: UndercutDatums,
+): List<Undercut> {
+    if (undercuts.isEmpty()) return undercuts
+    val byId = HashMap<String, Undercut>()
+    undercuts.forEach { u -> byId.getOrPut(u.id) { u } }
+    val done = HashMap<String, Undercut>()
+    val visiting = HashSet<String>()
+
+    fun resolve(u: Undercut): Undercut {
+        done[u.id]?.let { if (byId[u.id] === u) return it }
+        // A parent chain that comes back to a cut already being resolved has no datum to follow.
+        if (!visiting.add(u.id)) return u
+        val out = reanchorOne(u, before, after, byId, ::resolve)
+        visiting.remove(u.id)
+        if (byId[u.id] === u) done[u.id] = out
+        return out
+    }
+
+    var changed = false
+    val out = undercuts.map { u -> resolve(u).also { if (it !== u) changed = true } }
+    return if (changed) out else undercuts
+}
+
+/** [record] with its cuts re-anchored from [before] to [after]; the same instance when none moved. */
+fun UndercutRecord.reanchoredFor(before: ShaftSpec, after: ShaftSpec): UndercutRecord {
+    if (undercuts.isEmpty() || before == after) return this
+    val moved = reanchorUndercuts(undercuts, undercutDatumsOf(before), undercutDatumsOf(after))
+    return if (moved === undercuts) this else copy(undercuts = moved)
+}
+
+private fun reanchorOne(
+    u: Undercut,
+    before: UndercutDatums,
+    after: UndercutDatums,
+    byId: Map<String, Undercut>,
+    resolve: (Undercut) -> Undercut,
+): Undercut {
+    val ref = u.authoredReference
+    var linerBefore: UndercutLinerSpan? = null
+    var linerAfter: UndercutLinerSpan? = null
+    var parentBefore: Undercut? = null
+    var parentAfter: Undercut? = null
+    val datumBefore: Float
+    val datumAfter: Float
+    when (ref) {
+        UndercutReference.AFT_SET -> {
+            datumBefore = before.aftSetXMm
+            datumAfter = after.aftSetXMm
+        }
+        UndercutReference.FWD_SET -> {
+            datumBefore = before.fwdSetXMm
+            datumAfter = after.fwdSetXMm
+        }
+        UndercutReference.LINER_AFT, UndercutReference.LINER_FWD -> {
+            val lb = before.liners.firstOrNull { it.id == u.referenceLinerId } ?: return u
+            val la = after.liners.firstOrNull { it.id == u.referenceLinerId } ?: return u
+            linerBefore = lb
+            linerAfter = la
+            val aftEdge = ref == UndercutReference.LINER_AFT
+            datumBefore = if (aftEdge) lb.startMm else lb.endMm
+            datumAfter = if (aftEdge) la.startMm else la.endMm
+        }
+        UndercutReference.PARENT_AFT, UndercutReference.PARENT_FWD -> {
+            val parentId = u.referenceCutId
+            if (parentId.isEmpty() || parentId == u.id) return u
+            val pb = byId[parentId] ?: return u
+            val pa = resolve(pb)
+            parentBefore = pb
+            parentAfter = pa
+            val aftShoulder = ref == UndercutReference.PARENT_AFT
+            datumBefore = if (aftShoulder) pb.startFromAftMm else pb.startFromAftMm + pb.lengthMm
+            datumAfter = if (aftShoulder) pa.startFromAftMm else pa.startFromAftMm + pa.lengthMm
+        }
+    }
+    if (abs(datumAfter - datumBefore) <= UNDERCUT_REANCHOR_EPS_MM) return u
+
+    val distanceMm = canonicalToUndercutStartMm(
+        reference = ref,
+        canonicalStartMm = u.startFromAftMm,
+        lengthMm = u.lengthMm,
+        aftSetXMm = before.aftSetXMm,
+        fwdSetXMm = before.fwdSetXMm,
+        linerStartMm = linerBefore?.startMm ?: 0f,
+        linerEndMm = linerBefore?.endMm ?: 0f,
+        parentStartMm = parentBefore?.startFromAftMm ?: 0f,
+        parentEndMm = parentBefore?.let { it.startFromAftMm + it.lengthMm } ?: 0f,
+    )
+    val newStart = undercutStartToCanonicalMm(
+        reference = ref,
+        enteredMm = distanceMm,
+        lengthMm = u.lengthMm,
+        aftSetXMm = after.aftSetXMm,
+        fwdSetXMm = after.fwdSetXMm,
+        linerStartMm = linerAfter?.startMm ?: 0f,
+        linerEndMm = linerAfter?.endMm ?: 0f,
+        parentStartMm = parentAfter?.startFromAftMm ?: 0f,
+        parentEndMm = parentAfter?.let { it.startFromAftMm + it.lengthMm } ?: 0f,
+    )
+    return if (newStart == u.startFromAftMm) u else u.copy(startFromAftMm = newStart)
+}

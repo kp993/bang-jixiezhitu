@@ -1,1 +1,26 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZngKCi8qKgogKiBBIGZsb2F0IHJlY3RhbmdsZS4gT24gQW5kcm9pZCB0aGlzIElTIGBhbmRyb2lkLmdyYXBoaWNzLlJlY3RGYDsgaXRzIGVkZ2VzIGFyZSBKYXZhIGZpZWxkcyB0aGVyZSwKICogd2hpY2ggYW4gYGV4cGVjdGAgY2xhc3MgY2Fubm90IGRlY2xhcmUsIHNvIHRoZSBkcmF3aW5nIGNvZGUgcmVhZHMgdGhlbSB0aHJvdWdoIHRoZSBbbGVmdF0gLwogKiBbdG9wXSAvIFtyaWdodF0gLyBbYm90dG9tXSBleHRlbnNpb25zLCB3aG9zZSBBbmRyb2lkIGBhY3R1YWxgcyByZWFkIHRoZSBmaWVsZHMuCiAqLwpleHBlY3Qgb3BlbiBjbGFzcyBSZWN0RiB7CiAgICBjb25zdHJ1Y3RvcihsZWZ0OiBGbG9hdCwgdG9wOiBGbG9hdCwgcmlnaHQ6IEZsb2F0LCBib3R0b206IEZsb2F0KQoKICAgIGZ1biB3aWR0aCgpOiBGbG9hdAogICAgZnVuIGhlaWdodCgpOiBGbG9hdAp9CgpleHBlY3QgdmFsIFJlY3RGLmxlZnQ6IEZsb2F0CmV4cGVjdCB2YWwgUmVjdEYudG9wOiBGbG9hdApleHBlY3QgdmFsIFJlY3RGLnJpZ2h0OiBGbG9hdApleHBlY3QgdmFsIFJlY3RGLmJvdHRvbTogRmxvYXQKCi8qKiBBbiBpbnRlZ2VyIHJlY3RhbmdsZSDigJQgdGhlIG91dC1wYXJhbWV0ZXIgb2YgW1BhaW50LmdldFRleHRCb3VuZHNdLiBgYW5kcm9pZC5ncmFwaGljcy5SZWN0YCBvbiBBbmRyb2lkLiAqLwpleHBlY3QgY2xhc3MgUmVjdCB7CiAgICBjb25zdHJ1Y3RvcigpCn0KCmV4cGVjdCB2YWwgUmVjdC50b3A6IEludApleHBlY3QgdmFsIFJlY3QuYm90dG9tOiBJbnQK
+package com.android.shaftschematic.gfx
+
+/**
+ * A float rectangle. On Android this IS `android.graphics.RectF`; its edges are Java fields there,
+ * which an `expect` class cannot declare, so the drawing code reads them through the [left] /
+ * [top] / [right] / [bottom] extensions, whose Android `actual`s read the fields.
+ */
+expect open class RectF {
+    constructor(left: Float, top: Float, right: Float, bottom: Float)
+
+    fun width(): Float
+    fun height(): Float
+}
+
+expect val RectF.left: Float
+expect val RectF.top: Float
+expect val RectF.right: Float
+expect val RectF.bottom: Float
+
+/** An integer rectangle — the out-parameter of [Paint.getTextBounds]. `android.graphics.Rect` on Android. */
+expect class Rect {
+    constructor()
+}
+
+expect val Rect.top: Int
+expect val Rect.bottom: Int

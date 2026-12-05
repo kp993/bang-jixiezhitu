@@ -1,1 +1,63 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsCgovKioKICogUmVzb2x2ZXMgdGhlIGRpc3BsYXkgdW5pdCBmb3IgYSB2YWx1ZSwgZ2l2ZW4gdGhlIGRvY3VtZW50J3MgdW5pdCwgYW55IHBlci1jb21wb25lbnQKICogb3ZlcnJpZGVzLCBhbmQgdGhlIHNoZWV0LXdpZGUgZHVhbCBmbGFnLgogKgogKiBUaGlzIGlzIGEgKipkaXNwbGF5IGF4aXMgb25seSoqIOKAlCBjYW5vbmljYWwgZ2VvbWV0cnkgc3RheXMgaW4gbWlsbGltZXRlcnMgZXZlcnl3aGVyZQogKiAoZ29sZGVuIHJ1bGUpLiBJdCB0aHJlYWRzIGEgZG9jdW1lbnQncyB1bml0IGRlY2lzaW9ucyB0byB0aGUgc21hbGwgc2V0IG9mIGZvcm1hdHRpbmcKICogc2l0ZXMgdGhhdCBoYXZlIGEgY29tcG9uZW50IGluIGhhbmQ7IHNpdGVzIHdpdGhvdXQgb25lIChPQUwgcmFpbCwgYmFyZSBzaGFmdCkgdXNlCiAqIFtkb2N1bWVudFVuaXRdIGRpcmVjdGx5LgogKgogKiBQdXJlOiBubyBBbmRyb2lkLCBubyBgcGRmYCBkZXBlbmRlbmN5LiBUaGUgZHVhbCAqcmVuZGVyaW5nKiAoYDxwcmltYXJ5PiBbPHNlY29uZGFyeT5dYCkKICogbGl2ZXMgaW4gYHBkZi9Vbml0Rm9ybWF0Lmt0YCAoYCpEdWFsYCkgYW5kIG9uLXNjcmVlbiBlZGdlIGhlbHBlcnM7IHRoaXMgdHlwZSBvbmx5IGNhcnJpZXMKICogdGhlIFtkdWFsXSBmbGFnIGFuZCBhbnN3ZXJzICJ3aGljaCB1bml0IGZvciB0aGlzIGNvbXBvbmVudD8iLgogKgogKiBAcHJvcGVydHkgZG9jdW1lbnRVbml0IFRoZSBkb2N1bWVudCdzIHVuaXQgKHRoZSBleGlzdGluZyBgcHJlZmVycmVkVW5pdGApLCB1c2VkIGFzIHRoZQogKiAgIGRlZmF1bHQgZm9yIGFueSBjb21wb25lbnQgd2l0aG91dCBhbiBvdmVycmlkZSBhbmQgZm9yIHVuLWtleWVkIGRpbWVuc2lvbnMuCiAqIEBwcm9wZXJ0eSBvdmVycmlkZXMgUGVyLWNvbXBvbmVudCBkaXNwbGF5LXVuaXQgb3ZlcnJpZGVzLCBrZXllZCBieSAqKnJlc29sdmVkIGNvbXBvbmVudCBpZCoqLgogKiAgIEFuIGlkIHRoYXQgbm8gbG9uZ2VyIHJlc29sdmVzIGlzIGhhcm1sZXNzIOKAlCBbdW5pdEZvcl0ganVzdCBmYWxscyBiYWNrIHRvIFtkb2N1bWVudFVuaXRdLgogKiBAcHJvcGVydHkgZHVhbCBXaGVuIHRydWUsIGRpbWVuc2lvbnMgcHJpbnQgYm90aCB1bml0cyBpbmxpbmU7IHNlZSBgcGRmL1VuaXRGb3JtYXQua3RgLgogKi8KLyoqCiAqIE92ZXJyaWRlIGtleSBmb3IgW2NvbXBvbmVudElkXSdzIGtleXdheSDigJQgYSBzdWItZmVhdHVyZSB3aXRoIGEgdW5pdCBvZiBpdHMgb3duLgogKgogKiBEZXJpdmVkIGlkcyBhcmUgc3VmZml4ZWQgd2l0aCBgI2AgaW4gdGhpcyBjb2RlYmFzZSAoYSBzcGxpdCBib2R5J3MgcnVucyBhcmUgYDxpZD4jMmApLCBhbmQgdGhpcwogKiBmb2xsb3dzIHRoYXQgY29udmVudGlvbi4gQSBrZXl3YXktYmVhcmluZyBib2R5IGlzIG5ldmVyIGZyYWdtZW50ZWQsIHNvIGEga2V5d2F5IGtleSBpcyBhbHdheXMKICogYnVpbHQgZnJvbSBhIGJhc2UgaWQgYW5kIHRoZSB0d28gc3VmZml4IHNwYWNlcyBjYW5ub3QgY29sbGlkZS4KICoKICogU3RvcmluZyBpdCBpbiB0aGUgc2FtZSBgdW5pdF9vdmVycmlkZXNgIG1hcCBpcyB3aGF0IGtlZXBzIHRoaXMgYWRkaXRpdmU6IG5vIG5ldyBlbnZlbG9wZSBmaWVsZCwKICogbm8gY29kZWMgY2hhbmdlLCBhbmQgYSBrZXkgd2hvc2UgY29tcG9uZW50IGlzIGdvbmUgaXMgaW5lcnQgKG5ldmVyIHBydW5lZCDigJQgdGhlIHJlbmRlci1sYXllcgogKiBvcnBoYW4gcG9zdHVyZSBldmVyeSByZWZlcmVuY2UgZmVhdHVyZSB0YWtlcykuCiAqLwpmdW4ga2V5d2F5VW5pdEtleShjb21wb25lbnRJZDogU3RyaW5nKTogU3RyaW5nID0gIiRjb21wb25lbnRJZCNrdyIKCmRhdGEgY2xhc3MgRGlzcGxheVVuaXRzKAogICAgdmFsIGRvY3VtZW50VW5pdDogVW5pdFN5c3RlbSwKICAgIHZhbCBvdmVycmlkZXM6IE1hcDxTdHJpbmcsIFVuaXRTeXN0ZW0+ID0gZW1wdHlNYXAoKSwKICAgIHZhbCBkdWFsOiBCb29sZWFuID0gZmFsc2UsCikgewogICAgLyoqIFRoZSBlZmZlY3RpdmUgZGlzcGxheSB1bml0IGZvciBbY29tcG9uZW50SWRdIOKAlCBpdHMgb3ZlcnJpZGUsIGVsc2UgW2RvY3VtZW50VW5pdF0uICovCiAgICBmdW4gdW5pdEZvcihjb21wb25lbnRJZDogU3RyaW5nPyk6IFVuaXRTeXN0ZW0gPQogICAgICAgIGNvbXBvbmVudElkPy5sZXQgeyBvdmVycmlkZXNbaXRdIH0gPzogZG9jdW1lbnRVbml0CgogICAgLyoqCiAgICAgKiBUaGUgdW5pdCBhIGNvbXBvbmVudCdzIEtFWVdBWSBpcyBhdXRob3JlZCBhbmQgcHJpbnRlZCBpbi4KICAgICAqCiAgICAgKiBGYWxscyBiYWNrIHRocm91Z2ggdGhlIHdob2xlIGNoYWluIOKAlCB0aGUga2V5d2F5J3Mgb3duIG92ZXJyaWRlLCBlbHNlIHRoZSBjb21wb25lbnQncywgZWxzZQogICAgICogdGhlIGRvY3VtZW50IHVuaXQg4oCUIHNvIGEga2V5d2F5IHdpdGggbm8gY2hvaWNlIG9mIGl0cyBvd24gYmVoYXZlcyBleGFjdGx5IGFzIGl0IGFsd2F5cyBkaWQuCiAgICAgKgogICAgICogQSBrZXl3YXkgaXMgbm90IGEgY29tcG9uZW50LCBidXQgaXQgaXMgdGhlIG90aGVyIGZlYXR1cmUgKHdpdGggdGhyZWFkcykgdGhhdCBhcnJpdmVzIG1ldHJpYwogICAgICogb24gYW4gb3RoZXJ3aXNlIGltcGVyaWFsIHNoYWZ0OiBFdXJvcGVhbiBzdG9jayBjb21lcyBpbiB3aG9sZSBtaWxsaW1ldHJlcywgYW5kIHJlLXR5cGluZyBhCiAgICAgKiAyMCB4IDEyIG1tIGtleXdheSBhcyAwLjc4NzQgeCAwLjQ3MjQgaW4gaXMgYm90aCB0ZWRpb3VzIGFuZCBhIHJvdW5kaW5nIGhhemFyZC4gU28gaXQgZ2V0cyBpdHMKICAgICAqIG93biBvdmVycmlkZSB1bmRlciBhIGRlcml2ZWQga2V5LCBhbmQgdW5saWtlIHRoZSBjb21wb25lbnQgY2hpcCBpdCBnb3Zlcm5zIEVOVFJZIGFzIHdlbGwgYXMKICAgICAqIHByaW50IOKAlCB0aGUgc2FtZSBwb3N0dXJlIGFzIGEgbWV0cmljIHRocmVhZCdzIGRlc2lnbmF0aW9uLgogICAgICovCiAgICBmdW4ga2V5d2F5VW5pdEZvcihjb21wb25lbnRJZDogU3RyaW5nPyk6IFVuaXRTeXN0ZW0gPQogICAgICAgIGNvbXBvbmVudElkPy5sZXQgeyBvdmVycmlkZXNba2V5d2F5VW5pdEtleShpdCldIH0gPzogdW5pdEZvcihjb21wb25lbnRJZCkKCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICAvKiogQSByZXNvbHZlciB3aXRoIG5vIG92ZXJyaWRlcyBhbmQgbm8gZHVhbCDigJQgcmVwcm9kdWNlcyBzaW5nbGUtdW5pdCBiZWhhdmlvciBleGFjdGx5LiAqLwogICAgICAgIGZ1biBzaW5nbGUodW5pdDogVW5pdFN5c3RlbSk6IERpc3BsYXlVbml0cyA9IERpc3BsYXlVbml0cyh1bml0KQogICAgfQp9Cg==
+package com.android.shaftschematic.util
+
+/**
+ * Resolves the display unit for a value, given the document's unit, any per-component
+ * overrides, and the sheet-wide dual flag.
+ *
+ * This is a **display axis only** — canonical geometry stays in millimeters everywhere
+ * (golden rule). It threads a document's unit decisions to the small set of formatting
+ * sites that have a component in hand; sites without one (OAL rail, bare shaft) use
+ * [documentUnit] directly.
+ *
+ * Pure: no Android, no `pdf` dependency. The dual *rendering* (`<primary> [<secondary>]`)
+ * lives in `pdf/UnitFormat.kt` (`*Dual`) and on-screen edge helpers; this type only carries
+ * the [dual] flag and answers "which unit for this component?".
+ *
+ * @property documentUnit The document's unit (the existing `preferredUnit`), used as the
+ *   default for any component without an override and for un-keyed dimensions.
+ * @property overrides Per-component display-unit overrides, keyed by **resolved component id**.
+ *   An id that no longer resolves is harmless — [unitFor] just falls back to [documentUnit].
+ * @property dual When true, dimensions print both units inline; see `pdf/UnitFormat.kt`.
+ */
+/**
+ * Override key for [componentId]'s keyway — a sub-feature with a unit of its own.
+ *
+ * Derived ids are suffixed with `#` in this codebase (a split body's runs are `<id>#2`), and this
+ * follows that convention. A keyway-bearing body is never fragmented, so a keyway key is always
+ * built from a base id and the two suffix spaces cannot collide.
+ *
+ * Storing it in the same `unit_overrides` map is what keeps this additive: no new envelope field,
+ * no codec change, and a key whose component is gone is inert (never pruned — the render-layer
+ * orphan posture every reference feature takes).
+ */
+fun keywayUnitKey(componentId: String): String = "$componentId#kw"
+
+data class DisplayUnits(
+    val documentUnit: UnitSystem,
+    val overrides: Map<String, UnitSystem> = emptyMap(),
+    val dual: Boolean = false,
+) {
+    /** The effective display unit for [componentId] — its override, else [documentUnit]. */
+    fun unitFor(componentId: String?): UnitSystem =
+        componentId?.let { overrides[it] } ?: documentUnit
+
+    /**
+     * The unit a component's KEYWAY is authored and printed in.
+     *
+     * Falls back through the whole chain — the keyway's own override, else the component's, else
+     * the document unit — so a keyway with no choice of its own behaves exactly as it always did.
+     *
+     * A keyway is not a component, but it is the other feature (with threads) that arrives metric
+     * on an otherwise imperial shaft: European stock comes in whole millimetres, and re-typing a
+     * 20 x 12 mm keyway as 0.7874 x 0.4724 in is both tedious and a rounding hazard. So it gets its
+     * own override under a derived key, and unlike the component chip it governs ENTRY as well as
+     * print — the same posture as a metric thread's designation.
+     */
+    fun keywayUnitFor(componentId: String?): UnitSystem =
+        componentId?.let { overrides[keywayUnitKey(it)] } ?: unitFor(componentId)
+
+    companion object {
+        /** A resolver with no overrides and no dual — reproduces single-unit behavior exactly. */
+        fun single(unit: UnitSystem): DisplayUnits = DisplayUnits(unit)
+    }
+}

@@ -1,1 +1,131 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbAoKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5TZXJpYWxpemFibGUKCi8qKgogKiBBIHBlci1zZWN0aW9uIGRpYW1ldGVyIGZvciBPTkUgYXV0by1ib2R5IHNwYW4g4oCUIHRoZSBiYXJlLXNoYWZ0IHN0b2NrIGJldHdlZW4gZXhwbGljaXQKICogY29tcG9uZW50cyBkb2VzIG5vdCBoYXZlIHRvIGJlIGEgc2luZ2xlIGRpYW1ldGVyLCBzbyBhbiBpbmRpdmlkdWFsIGF1dG8gc2VjdGlvbiBjYW4gY2FycnkKICogaXRzIG93biDDmCB3aXRob3V0IGJlaW5nIHByb21vdGVkIHRvIGFuIGV4cGxpY2l0IFtCb2R5XS4KICoKICogIyMgQ29vcmRpbmF0ZSBydWxlCiAqIEtleWVkIGluICoqc2hhZnQtc3BhY2UqKiBieSBbYW5jaG9yTW1dLCB0aGUgW1VuZGVyY3V0XS9bV29yblNlY3Rpb25dIHBvc3R1cmUgcmF0aGVyIHRoYW4gYQogKiBjb21wb25lbnQgaWQ6IGF1dG8gc3BhbnMgaGF2ZSBubyBzdG9yZWQgcm93IGFuZCB0aGVpciBpZHMgYXJlIHBvc2l0aW9uLWRlcml2ZWQKICogKGBhdXRvX2JvZHlfPHN0YXJ0Pl88ZW5kPmApLCBzbyB0aGV5IHJlZ2VuZXJhdGUgb24gZXZlcnkgZWRpdC4gQW4gYXV0byBzcGFuIHdob3NlIGV4dGVudAogKiBjb250YWlucyB0aGUgYW5jaG9yIOKAlCB0aGUgaGFsZi1vcGVuIGludGVydmFsIGBbc3RhcnRNbSwgZW5kTW0pYCDigJQgZHJhd3MgYXQgW2RpYU1tXS4KICoKICogIyMgRG9ybWFuY3kgYW5kIHBydW5pbmcKICogQW4gb3ZlcnJpZGUgd2hvc2UgYW5jaG9yIGxhbmRzIGluc2lkZSBhIGNvbXBvbmVudCBpcyAqKmRvcm1hbnQqKjogbm90IGFwcGxpZWQsIGJ1dCBrZXB0IGluCiAqIHRoZSBsaXN0LiBBIHJlc2l6ZSB0aGF0IHN0cmFuZHMgYW4gYW5jaG9yIChhIGxpbmVyIGxlbmd0aGVuZWQgb3ZlciBpdCwgYW4gT0FMIGNoYW5nZSkgbGVhdmVzCiAqIGl0IGRvcm1hbnQsIGFuZCBpdCBhcHBsaWVzIGFnYWluIHdoZW4gdGhlIGdlb21ldHJ5IGdpdmVzIHRoZSBzcGFuIGJhY2sg4oCUIGEgdHlwZWQgdmFsdWUKICogc3Vydml2ZXMgYSBzbGlwcGVkIG5laWdoYm91ciBsZW5ndGguIChBbiBleHBsaWNpdCBib2R5IG5ldmVyIGFic29yYnMgdGhlIGF1dG8gZ2FwIGJlc2lkZSBpdCwKICogc28gYSBnYXAncyBhbmNob3JzIHN0YXkgbGl2ZSBmb3IgYXMgbG9uZyBhcyB0aGUgZ2FwIGV4aXN0cy4pIE5vdGhpbmcgaXMgcHJ1bmVkIGF0IGRlY29kZS4KICoKICogQSBjb21wb25lbnQgKiphZGQgb3IgcmVtb3ZlKiogaXMgZGlmZmVyZW50OiBhbiBvdmVycmlkZSBkaWVzIHdpdGggaXRzIHNlY3Rpb24uIFdoZW4gdGhlCiAqIGVkaXQgbWVyZ2VzIHRoZSBzZWN0aW9uIGludG8gaXRzIEFGVCBuZWlnaGJvdXIgKHRoZSBjb21wb25lbnQgQUZUIG9mIGl0IHdhcyByZW1vdmVkKSwgY292ZXJzCiAqIHRoZSBhbmNob3Igd2l0aCB0aGUgbmV3IGNvbXBvbmVudCwgb3IgbGVhdmVzIG5vIGF1dG8gc3BhbiBhdCB0aGUgYW5jaG9yLCB0aGUgb3ZlcnJpZGUgaXMKICogZHJvcHBlZCDigJQgdGhlIHNlY3Rpb24gdGhhdCAiZ290IGRlbGV0ZWQiIHRha2VzIHRoZSBzaGFmdCdzIMOYIHdoZW4gaXQgY29tZXMgYmFjaywgcmF0aGVyIHRoYW4KICogcmVzdXJyZWN0aW5nIGEgdmFsdWUgZnJvbSBiZWZvcmUgdGhlIGRlbGV0ZSAob24tZGV2aWNlIHJ1bGluZykuIEFuIG92ZXJyaWRlIGFscmVhZHkgZG9ybWFudAogKiBiZWZvcmUgdGhlIGFkZC9yZW1vdmUgaXMgZHJvcHBlZCBieSBpdCB0b28uIFVuZG8gcmVzdG9yZXMgdGhlIGRyb3BwZWQgb3ZlcnJpZGUgd2l0aCB0aGUKICogcmVzdCBvZiB0aGUgZG9jdW1lbnQuIFRoZSBydWxlIGxpdmVzIGluIGB3aXRoQXV0b0RpYU92ZXJyaWRlc1N1cnZpdmluZ2AKICogKGB1aS9yZXNvbHZlZC9BdXRvRGlhT3ZlcnJpZGVQcnVuZS5rdGApLCBhcHBsaWVkIGJ5IHRoZSBWaWV3TW9kZWwncyBhZGQvcmVtb3ZlIG11dGF0b3JzIG9ubHkuCiAqCiAqICMjIE1lcmdlIHJ1bGUKICogV2hlbiBzZXZlcmFsIGFuY2hvcnMgZmFsbCBpbnNpZGUgb25lIHNwYW4gdGhlICoqYWZ0LW1vc3Qgd2lucyoqIGFuZCB0aGUgcmVzdCBzdGF5IGRvcm1hbnQKICogKGhhbmQtZWRpdGVkIG9yIGxlZ2FjeSBkYXRhOyB0aGUgYWRkL3JlbW92ZSBzZWFtIGxlYXZlcyBhdCBtb3N0IHRoZSBhZnQgc2VjdGlvbidzIGFuY2hvcgogKiBhZnRlciBhIG1lcmdlKS4gQWZ0IGlzIGF1dGhvcmVkIGZpcnN0LCBzbyBhIGpvaW5lZCBydW4gdGFrZXMgdGhlIMOYIG9mIHRoZSBtb3JlIGFmdHdhcmQKICogc2VjdGlvbi4KICoKICogW2RpYU1tXSBpcyBhIHVzZXItdHlwZWQgdmFsdWUgc3RvcmVkICoqdmVyYmF0aW0qKiAoZ29sZGVuIHJ1bGU6IGF1dGhvcmVkIHZhbHVlcyBhcmUgbmV2ZXIKICogcm91bmRlZCwgc25hcHBlZCwgb3IgZGVyaXZlZCkuIFthbmNob3JNbV0gaXMgc3lzdGVtLXBsYWNlZCDigJQgdGhlIG1pZHBvaW50IG9mIHRoZSBzcGFuIHRoZQogKiB2YWx1ZSB3YXMgY29tbWl0dGVkIG9uIOKAlCBhbmQgY2FycmllcyBubyBhdXRob3JlZCBtZWFuaW5nLgogKgogKiBEcmF3LW9ubHk6IGFuIG92ZXJyaWRlIGNoYW5nZXMgYSBzcGFuJ3MgZHJhd24gZGlhbWV0ZXIgYW5kIG5vdGhpbmcgZWxzZS4gQXV0by1zcGFuCiAqIHBvc2l0aW9uaW5nLCBPQUwvY292ZXJhZ2UsIGFuZCBjb2xsaXNpb24gYXJlIHVudG91Y2hlZC4KICoKICogVW5pdHM6IG1tLgogKi8KQFNlcmlhbGl6YWJsZQpkYXRhIGNsYXNzIEF1dG9EaWFPdmVycmlkZSgKICAgIC8qKiBTaGFmdC1zcGFjZSBtbSBmcm9tIHRoZSBBRlQgZmFjZTsgdGhlIHNwYW4gY29udGFpbmluZyBpdCB0YWtlcyBbZGlhTW1dLiAqLwogICAgdmFsIGFuY2hvck1tOiBGbG9hdCA9IDBmLAogICAgLyoqIFRoZSBzZWN0aW9uJ3MgZGlhbWV0ZXIsIGNhbm9uaWNhbCBtbSwgc3RvcmVkIHZlcmJhdGltLiAqLwogICAgdmFsIGRpYU1tOiBGbG9hdCA9IDBmLAopCgovKioKICogVGhlIHNlY3Rpb24gZGlhbWV0ZXIgdGhhdCBhcHBsaWVzIHRvIHRoZSBhdXRvIHNwYW4gYFtzdGFydE1tLCBlbmRNbSlgLCBvciBudWxsIHdoZW4gbm8KICogb3ZlcnJpZGUgYW5jaG9ycyBpbnNpZGUgaXQgKGNhbGxlciBmYWxscyBiYWNrIHRvIHRoZSBnbG9iYWwgYmFyZS1zaGFmdCDDmCwgdGhlbiB0byBuZWlnaGJvcgogKiBkZXJpdmF0aW9uKS4KICoKICogQWZ0LW1vc3QgYW5jaG9yIHdpbnM7IGV2ZXJ5IG90aGVyIGFuY2hvciBpbiB0aGUgc3BhbiBzdGF5cyBkb3JtYW50LiBPdmVycmlkZXMgd2l0aCBhCiAqIG5vbi1wb3NpdGl2ZSBbQXV0b0RpYU92ZXJyaWRlLmRpYU1tXSBhcmUgaWdub3JlZCDigJQgYSBjbGVhcmVkIHNlY3Rpb24gaXMgYSByZW1vdmFsLCBzbyBzdWNoIGEKICogdmFsdWUgb25seSByZWFjaGVzIGhlcmUgZnJvbSBhIGhhbmQtZWRpdGVkIGRvY3VtZW50LgogKi8KZnVuIExpc3Q8QXV0b0RpYU92ZXJyaWRlPi5hdXRvU2VjdGlvbkRpYU1tRm9yKHN0YXJ0TW06IEZsb2F0LCBlbmRNbTogRmxvYXQpOiBGbG9hdD8gPQogICAgYXNTZXF1ZW5jZSgpCiAgICAgICAgLmZpbHRlciB7IGl0LmRpYU1tID4gMGYgJiYgaXQuYW5jaG9yTW0gPj0gc3RhcnRNbSAmJiBpdC5hbmNob3JNbSA8IGVuZE1tIH0KICAgICAgICAubWluQnlPck51bGwgeyBpdC5hbmNob3JNbSB9CiAgICAgICAgPy5kaWFNbQoKLyoqIFdoZXRoZXIgYW55IG92ZXJyaWRlIGFuY2hvcnMgaW5zaWRlIHRoZSBhdXRvIHNwYW4gYFtzdGFydE1tLCBlbmRNbSlgLiAqLwpmdW4gTGlzdDxBdXRvRGlhT3ZlcnJpZGU+Lmhhc0F1dG9TZWN0aW9uRGlhKHN0YXJ0TW06IEZsb2F0LCBlbmRNbTogRmxvYXQpOiBCb29sZWFuID0KICAgIGF1dG9TZWN0aW9uRGlhTW1Gb3Ioc3RhcnRNbSwgZW5kTW0pICE9IG51bGwKCi8qKgogKiBSZXR1cm5zIGEgY29weSBjYXJyeWluZyBbdmFsdWVNbV0gYXMgdGhlIGRpYW1ldGVyIG9mIHRoZSBhdXRvIHNwYW4KICogYFtzcGFuU3RhcnRNbSwgc3BhbkVuZE1tKWAuCiAqCiAqIFVwc2VydDogZXZlcnkgb3ZlcnJpZGUgYW5jaG9yZWQgaW5zaWRlIHRoZSBzcGFuIGlzIGRyb3BwZWQsIHRoZW4gW3ZhbHVlTW1dIGlzIHN0b3JlZAogKiAqKnZlcmJhdGltKiogKGdvbGRlbiBydWxlIOKAlCBuZXZlciByb3VuZGVkIG9yIHNuYXBwZWQpIGFnYWluc3QgYSBmcmVzaCBhbmNob3IgYXQgdGhlIHNwYW4KICogbWlkcG9pbnQuIFt2YWx1ZU1tXSDiiaQgMCBpcyBhIGNsZWFyOiByZW1vdmFsIG9ubHksIHNvIHRoZSBzZWN0aW9uIGZhbGxzIGJhY2sgdG8KICogW1NoYWZ0U3BlYy5hdXRvQm9keURpYU1tXSBhbmQgdGhlbiB0byBuZWlnaGJvciBkZXJpdmF0aW9uLgogKgogKiBPdmVycmlkZXMgYW5jaG9yZWQgb3V0c2lkZSB0aGUgc3BhbiDigJQgaW5jbHVkaW5nIGRvcm1hbnQgb25lcyB1bmRlciBhIGNvbXBvbmVudCDigJQgYXJlIGxlZnQKICogYWxvbmUuIFJldHVybnMgYHRoaXNgIHdoZW4gbm90aGluZyBtb3Zlcywgc28gYSBuby1vcCBzZXQgbmV2ZXIgZW1pdHMgbmV3IHN0YXRlIG9yIG1hcmtzIHRoZQogKiBkb2N1bWVudCBkaXJ0eS4KICovCmZ1biBTaGFmdFNwZWMud2l0aEF1dG9TZWN0aW9uRGlhKAogICAgc3BhblN0YXJ0TW06IEZsb2F0LAogICAgc3BhbkVuZE1tOiBGbG9hdCwKICAgIHZhbHVlTW06IEZsb2F0Cik6IFNoYWZ0U3BlYyB7CiAgICB2YWwga2VwdCA9IGF1dG9EaWFPdmVycmlkZXMuZmlsdGVyTm90IHsgaXQuYW5jaG9yTW0gPj0gc3BhblN0YXJ0TW0gJiYgaXQuYW5jaG9yTW0gPCBzcGFuRW5kTW0gfQogICAgdmFsIG5leHQgPQogICAgICAgIGlmICh2YWx1ZU1tID4gMGYpIGtlcHQgKyBBdXRvRGlhT3ZlcnJpZGUoCiAgICAgICAgICAgIGFuY2hvck1tID0gKHNwYW5TdGFydE1tICsgc3BhbkVuZE1tKSAvIDJmLAogICAgICAgICAgICBkaWFNbSA9IHZhbHVlTW0KICAgICAgICApCiAgICAgICAgZWxzZSBrZXB0CiAgICByZXR1cm4gaWYgKG5leHQgPT0gYXV0b0RpYU92ZXJyaWRlcykgdGhpcyBlbHNlIGNvcHkoYXV0b0RpYU92ZXJyaWRlcyA9IG5leHQpCn0KCi8qKgogKiBSZXR1cm5zIGEgY29weSBjYXJyeWluZyBbdmFsdWVNbV0gYXMgdGhlIGJhcmUtc2hhZnQgw5ggb2YgRVZFUlkgYXV0byBzZWN0aW9uIHRvZ2V0aGVyIOKAlCB0aGUKICogYXV0by1ib2R5IGNhcmQncyAiQWxsIGF1dG8gc2VjdGlvbnMiIGNob2ljZS4KICoKICogW3ZhbHVlTW1dIGlzIHN0b3JlZCAqKnZlcmJhdGltKiogaW4gW1NoYWZ0U3BlYy5hdXRvQm9keURpYU1tXSAoZ29sZGVuIHJ1bGUpIGFuZCBldmVyeQogKiBbU2hhZnRTcGVjLmF1dG9EaWFPdmVycmlkZXNdIGVudHJ5IGlzIGNsZWFyZWQsIGRvcm1hbnQgb25lcyBpbmNsdWRlZDogImV2ZXJ5IHNlY3Rpb24KICogdG9nZXRoZXIiIG1lYW5zIG5vIHNlY3Rpb24ga2VlcHMgYSB2YWx1ZSBvZiBpdHMgb3duLiBbdmFsdWVNbV0g4omkIDAgaXMgaWdub3JlZC4gUmV0dXJucwogKiBgdGhpc2Agd2hlbiBub3RoaW5nIGNoYW5nZXMsIHNvIGEgbm8tb3Agc2V0IG5ldmVyIGVtaXRzIG5ldyBzdGF0ZSBvciBtYXJrcyB0aGUgZG9jdW1lbnQKICogZGlydHkuCiAqLwpmdW4gU2hhZnRTcGVjLndpdGhBdXRvQm9keURpYSh2YWx1ZU1tOiBGbG9hdCk6IFNoYWZ0U3BlYyB7CiAgICBpZiAodmFsdWVNbSA8PSAwZikgcmV0dXJuIHRoaXMKICAgIGlmIChhdXRvQm9keURpYU1tID09IHZhbHVlTW0gJiYgYXV0b0RpYU92ZXJyaWRlcy5pc0VtcHR5KCkpIHJldHVybiB0aGlzCiAgICByZXR1cm4gY29weShhdXRvQm9keURpYU1tID0gdmFsdWVNbSwgYXV0b0RpYU92ZXJyaWRlcyA9IGVtcHR5TGlzdCgpKQp9CgovKioKICogUmV0dXJucyBhIGNvcHkgY2FycnlpbmcgW3ZhbHVlTW1dIGFzIHRoZSBTSEFGVC1XSURFIGJhcmUtc2hhZnQgw5ggYW5kIG5vdGhpbmcgZWxzZSDigJQgdGhlCiAqICJTaGFmdCBkaWFtZXRlciIgZmllbGQgb24gdGhlIGVkaXRvcidzIHN0YXJ0IGNhcmQuCiAqCiAqIFVubGlrZSBbd2l0aEF1dG9Cb2R5RGlhXSB0aGlzIGtlZXBzIGV2ZXJ5IFtTaGFmdFNwZWMuYXV0b0RpYU92ZXJyaWRlc10gZW50cnk6IGEgc2VjdGlvbiB0aGUKICogdXNlciBnYXZlIGl0cyBvd24gZGlhbWV0ZXIgb24gaXRzIGNhcmQgc3RheXMgYXMgdHlwZWQsIGFuZCBvbmx5IHRoZSBzZWN0aW9ucyB3aXRob3V0IG9uZQogKiBmb2xsb3cgdGhlIG5ldyB2YWx1ZS4gW3ZhbHVlTW1dID4gMCBpcyBzdG9yZWQgKip2ZXJiYXRpbSoqIChnb2xkZW4gcnVsZSk7IFt2YWx1ZU1tXSDiiaQgMCBpcyBhCiAqIGNsZWFyLCByZXR1cm5pbmcgdGhlIHNoYWZ0IHRvIHRoZSBkZXJpdmVkIMOYICgwKS4gUmV0dXJucyBgdGhpc2Agd2hlbiBub3RoaW5nIGNoYW5nZXMsIHNvIGEKICogbm8tb3Agc2V0IG5ldmVyIGVtaXRzIG5ldyBzdGF0ZSBvciBtYXJrcyB0aGUgZG9jdW1lbnQgZGlydHkuCiAqLwpmdW4gU2hhZnRTcGVjLndpdGhTaGFmdFdpZGVBdXRvQm9keURpYSh2YWx1ZU1tOiBGbG9hdCk6IFNoYWZ0U3BlYyB7CiAgICB2YWwgbmV4dCA9IGlmICh2YWx1ZU1tID4gMGYpIHZhbHVlTW0gZWxzZSAwZgogICAgcmV0dXJuIGlmIChhdXRvQm9keURpYU1tID09IG5leHQpIHRoaXMgZWxzZSBjb3B5KGF1dG9Cb2R5RGlhTW0gPSBuZXh0KQp9Cg==
+package com.android.shaftschematic.model
+
+import kotlinx.serialization.Serializable
+
+/**
+ * A per-section diameter for ONE auto-body span — the bare-shaft stock between explicit
+ * components does not have to be a single diameter, so an individual auto section can carry
+ * its own Ø without being promoted to an explicit [Body].
+ *
+ * ## Coordinate rule
+ * Keyed in **shaft-space** by [anchorMm], the [Undercut]/[WornSection] posture rather than a
+ * component id: auto spans have no stored row and their ids are position-derived
+ * (`auto_body_<start>_<end>`), so they regenerate on every edit. An auto span whose extent
+ * contains the anchor — the half-open interval `[startMm, endMm)` — draws at [diaMm].
+ *
+ * ## Dormancy and pruning
+ * An override whose anchor lands inside a component is **dormant**: not applied, but kept in
+ * the list. A resize that strands an anchor (a liner lengthened over it, an OAL change) leaves
+ * it dormant, and it applies again when the geometry gives the span back — a typed value
+ * survives a slipped neighbour length. (An explicit body never absorbs the auto gap beside it,
+ * so a gap's anchors stay live for as long as the gap exists.) Nothing is pruned at decode.
+ *
+ * A component **add or remove** is different: an override dies with its section. When the
+ * edit merges the section into its AFT neighbour (the component AFT of it was removed), covers
+ * the anchor with the new component, or leaves no auto span at the anchor, the override is
+ * dropped — the section that "got deleted" takes the shaft's Ø when it comes back, rather than
+ * resurrecting a value from before the delete (on-device ruling). An override already dormant
+ * before the add/remove is dropped by it too. Undo restores the dropped override with the
+ * rest of the document. The rule lives in `withAutoDiaOverridesSurviving`
+ * (`ui/resolved/AutoDiaOverridePrune.kt`), applied by the ViewModel's add/remove mutators only.
+ *
+ * ## Merge rule
+ * When several anchors fall inside one span the **aft-most wins** and the rest stay dormant
+ * (hand-edited or legacy data; the add/remove seam leaves at most the aft section's anchor
+ * after a merge). Aft is authored first, so a joined run takes the Ø of the more aftward
+ * section.
+ *
+ * [diaMm] is a user-typed value stored **verbatim** (golden rule: authored values are never
+ * rounded, snapped, or derived). [anchorMm] is system-placed — the midpoint of the span the
+ * value was committed on — and carries no authored meaning.
+ *
+ * Draw-only: an override changes a span's drawn diameter and nothing else. Auto-span
+ * positioning, OAL/coverage, and collision are untouched.
+ *
+ * Units: mm.
+ */
+@Serializable
+data class AutoDiaOverride(
+    /** Shaft-space mm from the AFT face; the span containing it takes [diaMm]. */
+    val anchorMm: Float = 0f,
+    /** The section's diameter, canonical mm, stored verbatim. */
+    val diaMm: Float = 0f,
+)
+
+/**
+ * The section diameter that applies to the auto span `[startMm, endMm)`, or null when no
+ * override anchors inside it (caller falls back to the global bare-shaft Ø, then to neighbor
+ * derivation).
+ *
+ * Aft-most anchor wins; every other anchor in the span stays dormant. Overrides with a
+ * non-positive [AutoDiaOverride.diaMm] are ignored — a cleared section is a removal, so such a
+ * value only reaches here from a hand-edited document.
+ */
+fun List<AutoDiaOverride>.autoSectionDiaMmFor(startMm: Float, endMm: Float): Float? =
+    asSequence()
+        .filter { it.diaMm > 0f && it.anchorMm >= startMm && it.anchorMm < endMm }
+        .minByOrNull { it.anchorMm }
+        ?.diaMm
+
+/** Whether any override anchors inside the auto span `[startMm, endMm)`. */
+fun List<AutoDiaOverride>.hasAutoSectionDia(startMm: Float, endMm: Float): Boolean =
+    autoSectionDiaMmFor(startMm, endMm) != null
+
+/**
+ * Returns a copy carrying [valueMm] as the diameter of the auto span
+ * `[spanStartMm, spanEndMm)`.
+ *
+ * Upsert: every override anchored inside the span is dropped, then [valueMm] is stored
+ * **verbatim** (golden rule — never rounded or snapped) against a fresh anchor at the span
+ * midpoint. [valueMm] ≤ 0 is a clear: removal only, so the section falls back to
+ * [ShaftSpec.autoBodyDiaMm] and then to neighbor derivation.
+ *
+ * Overrides anchored outside the span — including dormant ones under a component — are left
+ * alone. Returns `this` when nothing moves, so a no-op set never emits new state or marks the
+ * document dirty.
+ */
+fun ShaftSpec.withAutoSectionDia(
+    spanStartMm: Float,
+    spanEndMm: Float,
+    valueMm: Float
+): ShaftSpec {
+    val kept = autoDiaOverrides.filterNot { it.anchorMm >= spanStartMm && it.anchorMm < spanEndMm }
+    val next =
+        if (valueMm > 0f) kept + AutoDiaOverride(
+            anchorMm = (spanStartMm + spanEndMm) / 2f,
+            diaMm = valueMm
+        )
+        else kept
+    return if (next == autoDiaOverrides) this else copy(autoDiaOverrides = next)
+}
+
+/**
+ * Returns a copy carrying [valueMm] as the bare-shaft Ø of EVERY auto section together — the
+ * auto-body card's "All auto sections" choice.
+ *
+ * [valueMm] is stored **verbatim** in [ShaftSpec.autoBodyDiaMm] (golden rule) and every
+ * [ShaftSpec.autoDiaOverrides] entry is cleared, dormant ones included: "every section
+ * together" means no section keeps a value of its own. [valueMm] ≤ 0 is ignored. Returns
+ * `this` when nothing changes, so a no-op set never emits new state or marks the document
+ * dirty.
+ */
+fun ShaftSpec.withAutoBodyDia(valueMm: Float): ShaftSpec {
+    if (valueMm <= 0f) return this
+    if (autoBodyDiaMm == valueMm && autoDiaOverrides.isEmpty()) return this
+    return copy(autoBodyDiaMm = valueMm, autoDiaOverrides = emptyList())
+}
+
+/**
+ * Returns a copy carrying [valueMm] as the SHAFT-WIDE bare-shaft Ø and nothing else — the
+ * "Shaft diameter" field on the editor's start card.
+ *
+ * Unlike [withAutoBodyDia] this keeps every [ShaftSpec.autoDiaOverrides] entry: a section the
+ * user gave its own diameter on its card stays as typed, and only the sections without one
+ * follow the new value. [valueMm] > 0 is stored **verbatim** (golden rule); [valueMm] ≤ 0 is a
+ * clear, returning the shaft to the derived Ø (0). Returns `this` when nothing changes, so a
+ * no-op set never emits new state or marks the document dirty.
+ */
+fun ShaftSpec.withShaftWideAutoBodyDia(valueMm: Float): ShaftSpec {
+    val next = if (valueMm > 0f) valueMm else 0f
+    return if (autoBodyDiaMm == next) this else copy(autoBodyDiaMm = next)
+}

@@ -1,1 +1,2 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbApjb25zdCB2YWwgTU1fUEVSX0lOID0gMjUuNAo=
+package com.android.shaftschematic.model
+const val MM_PER_IN = 25.4

@@ -1,1 +1,38 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsCgovKioKICogQWNoaWV2ZW1lbnRzIGFyZSBwdXJlbHkgVUkvZW5nYWdlbWVudCBzdGF0ZS4KICogVGhleSBtdXN0IG5vdCBhZmZlY3QgZ2VvbWV0cnkgb3IgdW5pdHMgKG1tLW9ubHkgbW9kZWwgcmVtYWlucyBjYW5vbmljYWwpLgogKi8Kb2JqZWN0IEFjaGlldmVtZW50cyB7CgogICAgb2JqZWN0IElkIHsKICAgICAgICBjb25zdCB2YWwgRklSU1RfU0FWRSA9ICJmaXJzdF9zYXZlIgogICAgICAgIGNvbnN0IHZhbCBGSVJTVF9QREYgPSAiZmlyc3RfcGRmIgogICAgICAgIGNvbnN0IHZhbCBERVZPUFNfVU5MT0NLRUQgPSAiZGV2b3BzX3VubG9ja2VkIgogICAgfQoKICAgIGRhdGEgY2xhc3MgRGVmaW5pdGlvbigKICAgICAgICB2YWwgaWQ6IFN0cmluZywKICAgICAgICB2YWwgdGl0bGU6IFN0cmluZywKICAgICAgICB2YWwgZGVzY3JpcHRpb246IFN0cmluZywKICAgICkKCiAgICB2YWwgYWxsOiBMaXN0PERlZmluaXRpb24+ID0gbGlzdE9mKAogICAgICAgIERlZmluaXRpb24oCiAgICAgICAgICAgIGlkID0gSWQuRklSU1RfU0FWRSwKICAgICAgICAgICAgdGl0bGUgPSAiRmlyc3QgU2F2ZSIsCiAgICAgICAgICAgIGRlc2NyaXB0aW9uID0gIlNhdmUgYSBkcmF3aW5nIHRvIHRoZSBhcHDigJlzIHN0b3JhZ2UuIiwKICAgICAgICApLAogICAgICAgIERlZmluaXRpb24oCiAgICAgICAgICAgIGlkID0gSWQuRklSU1RfUERGLAogICAgICAgICAgICB0aXRsZSA9ICJGaXJzdCBQREYiLAogICAgICAgICAgICBkZXNjcmlwdGlvbiA9ICJFeHBvcnQgYSBkcmF3aW5nIGFzIGEgUERGLiIsCiAgICAgICAgKSwKICAgICAgICBEZWZpbml0aW9uKAogICAgICAgICAgICBpZCA9IElkLkRFVk9QU19VTkxPQ0tFRCwKICAgICAgICAgICAgdGl0bGUgPSAiRGV2T3BzIFVubG9ja2VkIiwKICAgICAgICAgICAgZGVzY3JpcHRpb24gPSAiVW5sb2NrIERldmVsb3BlciBvcHRpb25zLiIsCiAgICAgICAgKSwKICAgICkKfQo=
+package com.android.shaftschematic.util
+
+/**
+ * Achievements are purely UI/engagement state.
+ * They must not affect geometry or units (mm-only model remains canonical).
+ */
+object Achievements {
+
+    object Id {
+        const val FIRST_SAVE = "first_save"
+        const val FIRST_PDF = "first_pdf"
+        const val DEVOPS_UNLOCKED = "devops_unlocked"
+    }
+
+    data class Definition(
+        val id: String,
+        val title: String,
+        val description: String,
+    )
+
+    val all: List<Definition> = listOf(
+        Definition(
+            id = Id.FIRST_SAVE,
+            title = "First Save",
+            description = "Save a drawing to the app’s storage.",
+        ),
+        Definition(
+            id = Id.FIRST_PDF,
+            title = "First PDF",
+            description = "Export a drawing as a PDF.",
+        ),
+        Definition(
+            id = Id.DEVOPS_UNLOCKED,
+            title = "DevOps Unlocked",
+            description = "Unlock Developer options.",
+        ),
+    )
+}

@@ -1,1 +1,168 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbAoKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5TZXJpYWxpemFibGUKCi8qKgogKiBBIGJsZW5kZWQgZmFjZSBvbiBPTkUgYXV0by1ib2R5IHNwYW4g4oCUIHRoZSBiYXJlIHNoYWZ0IGJldHdlZW4gZXhwbGljaXQgY29tcG9uZW50cyBjYW4gc3RlcAogKiB0byBpdHMgbmVpZ2hib3VyIHRocm91Z2ggYSBtYWNoaW5lZCBjdXJ2ZSB3aXRob3V0IGJlaW5nIHByb21vdGVkIHRvIGFuIGV4cGxpY2l0IFtCb2R5XS4KICoKICogIyMgV2h5IHRoaXMgZXhpc3RzIHJhdGhlciB0aGFuICJwcm9tb3RlIGl0IGZpcnN0IgogKiBQcm9tb3RpbmcgcGlucyBhIHNwYW4ncyBzdGFydCBhbmQgbGVuZ3RoLiBBIHNhdmVkIGxheW91dCB3aG9zZSBsaW5lciBwb3NpdGlvbnMsIGNvdXBsaW5nCiAqIGxlbmd0aCBvciBvdmVyYWxsIGxlbmd0aCBsYXRlciBtb3ZlIHRoZW4gZ3Jvd3MgYSBmcmVzaCBhdXRvIGdhcCBiZXNpZGUgdGhlIHByb21vdGVkIGJvZHksCiAqIGFuZCB0aGUgYmxlbmQgdGhhdCB3YXMgYXV0aG9yZWQgYWdhaW5zdCB0aGUgb2xkIGJvdW5kYXJ5IGRlc2NyaWJlcyBhIGZhY2UgdGhhdCBoYXMgc2hpZnRlZAogKiAob24tZGV2aWNlOiBhIHRlbXBsYXRlIHdpdGggc2VhbCBhcmVhcyB3aGVyZSB0aGUgbGluZXJzIGFuZCB0aGUgc2hhZnQgYm90aCBjaGFuZ2UpLiBBbiBhdXRvCiAqIHNwYW4gcmUtZGVyaXZlcyBpdHMgZXh0ZW50IGZyb20gd2hhdGV2ZXIgc3Vycm91bmRzIGl0LCBzbyBhIGJsZW5kIGFuY2hvcmVkIHRvIHRoZSBTUEFOCiAqIHN1cnZpdmVzIHRoZSBlZGl0IHRoYXQgcHJvbW90aW9uIHdvdWxkIG5vdC4KICoKICogIyMgQ29vcmRpbmF0ZSBydWxlCiAqIEtleWVkIGluICoqc2hhZnQtc3BhY2UqKiBieSBbYW5jaG9yTW1dLCB0aGUgW0F1dG9EaWFPdmVycmlkZV0gcG9zdHVyZTogYXV0byBzcGFucyBoYXZlIG5vCiAqIHN0b3JlZCByb3cgYW5kIHRoZWlyIGlkcyBhcmUgcG9zaXRpb24tZGVyaXZlZCAoYGF1dG9fYm9keV88c3RhcnQ+XzxlbmQ+YCksIHNvIHRoZXkKICogcmVnZW5lcmF0ZSBvbiBldmVyeSBlZGl0LiBBbiBhdXRvIHNwYW4gd2hvc2UgZXh0ZW50IGNvbnRhaW5zIHRoZSBhbmNob3Ig4oCUIHRoZSBoYWxmLW9wZW4KICogaW50ZXJ2YWwgYFtzdGFydE1tLCBlbmRNbSlgIOKAlCBibGVuZHMgdGhlIGZhY2UgbmFtZWQgYnkgW2VuZF0uCiAqCiAqICMjIERvcm1hbmN5IOKAlCBub3RoaW5nIGlzIGV2ZXIgcHJ1bmVkCiAqIEEgYmxlbmQgd2hvc2UgYW5jaG9yIGxhbmRzIGluc2lkZSBhIGNvbXBvbmVudCBpcyAqKmRvcm1hbnQqKjogbm90IGRyYXduLCBidXQga2VwdC4gKEFuCiAqIGV4cGxpY2l0IGJvZHkgbmV2ZXIgYWJzb3JicyB0aGUgYXV0byBnYXAgYmVzaWRlIGl0LCBzbyBhIGdhcCdzIGFuY2hvcnMgc3RheSBsaXZlIGZvciBhcwogKiBsb25nIGFzIHRoZSBnYXAgZXhpc3RzLikgTm8gb3JwaGFucyBieSBjb25zdHJ1Y3Rpb24gYW5kCiAqIG5vdGhpbmcgcHJ1bmVkIGF0IGRlY29kZSDigJQgdGhlIHJ1bGUgc2hhcmVkIHdpdGggcnVub3V0IHJlYWRpbmdzLCB3ZWFyIHBpdHMgYW5kCiAqIFtBdXRvRGlhT3ZlcnJpZGVdLiBBIGRvcm1hbnQgYmxlbmQgcmVzdXJyZWN0cyB1bmNoYW5nZWQgd2hlbiBpdHMgc3BhbiByZWFwcGVhcnMuCiAqCiAqICMjIE1lcmdlIHJ1bGUKICogV2hlbiBzZXZlcmFsIGFuY2hvcnMgZm9yIHRoZSBTQU1FIFtlbmRdIGZhbGwgaW5zaWRlIG9uZSBzcGFuIHRoZSAqKmFmdC1tb3N0IHdpbnMqKiBhbmQgdGhlCiAqIHJlc3Qgc3RheSBkb3JtYW50LCBtYXRjaGluZyBbQXV0b0RpYU92ZXJyaWRlXTogYWZ0IGlzIGF1dGhvcmVkIGZpcnN0LiBUaGUgdHdvIGVuZHMgYXJlCiAqIGluZGVwZW5kZW50LCBzbyBvbmUgc3BhbiBjYW4gY2FycnkgYm90aCBhbiBhZnQgYW5kIGEgZndkIGJsZW5kLgogKgogKiBbbGVuZ3RoTW1dIGlzIHVzZXItdHlwZWQgYW5kIHN0b3JlZCAqKnZlcmJhdGltKiogKGdvbGRlbiBydWxlKTsgdGhlIGRyYXcgc2l0ZXMgY2xhbXAgaXQuCiAqIFthbmNob3JNbV0gaXMgc3lzdGVtLXBsYWNlZCDigJQgdGhlIG1pZHBvaW50IG9mIHRoZSBzcGFuIHRoZSB2YWx1ZSB3YXMgY29tbWl0dGVkIG9uIOKAlCBhbmQKICogY2FycmllcyBubyBhdXRob3JlZCBtZWFuaW5nLgogKgogKiBEcmF3LW9ubHk6IGl0IGNoYW5nZXMgYSBzcGFuJ3MgZHJhd24gc2lsaG91ZXR0ZSBhbmQgbm90aGluZyBlbHNlLiBBdXRvLXNwYW4gcG9zaXRpb25pbmcsCiAqIE9BTC9jb3ZlcmFnZSwgcmVzb2x2ZSwgYW5kIGNvbGxpc2lvbiBhcmUgdW50b3VjaGVkLgogKgogKiBVbml0czogbW0uCiAqLwpAU2VyaWFsaXphYmxlCmRhdGEgY2xhc3MgQXV0b0JsZW5kKAogICAgLyoqIFNoYWZ0LXNwYWNlIG1tIGZyb20gdGhlIEFGVCBmYWNlOyB0aGUgc3BhbiBjb250YWluaW5nIGl0IGJsZW5kcyBbZW5kXS4gKi8KICAgIHZhbCBhbmNob3JNbTogRmxvYXQgPSAwZiwKICAgIC8qKiBXaGljaCBmYWNlIG9mIHRoYXQgc3BhbiBjdXJ2ZXMgaW50byBpdHMgbmVpZ2hib3VyLiAqLwogICAgdmFsIGVuZDogTGluZXJBdXRob3JlZFJlZmVyZW5jZSA9IExpbmVyQXV0aG9yZWRSZWZlcmVuY2UuQUZULAogICAgLyoqIEF4aWFsIGxlbmd0aCBvZiB0aGUgY3VydmUsIGNhbm9uaWNhbCBtbSwgc3RvcmVkIHZlcmJhdGltLiAqLwogICAgdmFsIGxlbmd0aE1tOiBGbG9hdCA9IDBmLAogICAgLyoqIEhvdyB0aGUgY3VydmUgZWFzZXM7IGRyYXdpbmctb25seSwgbGlrZSBbbGVuZ3RoTW1dLiAqLwogICAgdmFsIHByb2ZpbGU6IEJsZW5kUHJvZmlsZSA9IEJsZW5kUHJvZmlsZS5PR0VFLAogICAgLyoqCiAgICAgKiBXaGV0aGVyIHRoaXMgZmFjZSBjYXJyaWVzIGEgc2VhbCBhcmVhIOKAlCByYWRpdXMgY3V0cyBtZWFzdXJlZCBmcm9tIHRoZSBmYWNlLCBpbiB0aGUgc2FtZQogICAgICogcGxhY2Ugd2hldGhlciBbbGVuZ3RoTW1dIGlzIDAgKGEgc3F1YXJlIGZhY2UpIG9yIG5vdC4gSW5kZXBlbmRlbnQgb2YgW2xlbmd0aE1tXTogYSBzZWFsCiAgICAgKiBhcmVhIGlzIGEgc2VjdGlvbiBwcm9wZXJ0eSwgbm90IHBhcnQgb2YgdGhlIGJsZW5kLgogICAgICovCiAgICB2YWwgc2VhbDogQm9vbGVhbiA9IGZhbHNlLAogICAgLyoqCiAgICAgKiBBeGlhbCBsZW5ndGggb2YgdGhlIHNlYWwgYXJlYSAodGhlIGdyb292ZWQgc3BhbiwgbWVhc3VyZWQgZnJvbSB0aGUgZmFjZSksIGNhbm9uaWNhbCBtbSwKICAgICAqIHN0b3JlZCB2ZXJiYXRpbS4gYDBgID0gZm9sbG93IFtsZW5ndGhNbV0sIHdoaWNoIGlzIHdoYXQgZXZlcnkgYW5jaG9yIHNhdmVkIGJlZm9yZSB0aGUKICAgICAqIGZpZWxkIGV4aXN0ZWQgY2Fycmllcy4KICAgICAqLwogICAgdmFsIHNlYWxMZW5NbTogRmxvYXQgPSAwZiwKICAgIC8qKgogICAgICogV2hlcmUgdGhlIGN1cnZlIGxlYXZlcyBmcm9tIHdoZW4gYSBMSU5FUiBidXR0cyB0aGlzIGZhY2U6IGBmYWxzZWAgKHRoZSBkZWZhdWx0LCBhbmQgZXZlcnkKICAgICAqIGFuY2hvciBzYXZlZCBiZWZvcmUgdGhlIGZpZWxkKSB0aGUgZGVyaXZlZCBoYWxmLXdheSBzZWF0LCBgdHJ1ZWAgdGhlIGxpbmVyJ3MgZnVsbCBPRCDigJQgdGhlCiAgICAgKiBbQm9keS5ibGVuZEFmdFRvTGluZXJPZF0gcnVsZS4gRHJhd2luZy1vbmx5LCBsaWtlIFtsZW5ndGhNbV0uCiAgICAgKi8KICAgIHZhbCB0b0xpbmVyT2Q6IEJvb2xlYW4gPSBmYWxzZSwKICAgIC8qKgogICAgICogVGhlIGZhY2UncyBibGVuZCBlbnRyeTogYG51bGxgICh0aGUgZGVmYXVsdCwgYW5kIGV2ZXJ5IGFuY2hvciBzYXZlZCBiZWZvcmUgdGhlIGZpZWxkKSBpcwogICAgICogTGVuZ3RoIG1vZGUsIFtsZW5ndGhNbV0gdGhlIGN1cnZlJ3MgYXhpYWwgbGVuZ3RoOyBhIHZhbHVlIGlzIEFuZ2xlIG1vZGUg4oCUIGEgc3RyYWlnaHQgY29uZSBhdAogICAgICogdGhpcyBtYW55IGRlZ3JlZXMgZnJvbSB0aGUgc2hhZnQgYXhpcyB3aG9zZSBsZW5ndGggZGVyaXZlcyBmcm9tIHRoZSBkaWFtZXRlciBzdGVwLCB0aGUKICAgICAqIFtCb2R5LmJsZW5kQWZ0QW5nbGVEZWddIHJ1bGUuIFN0b3JlZCB2ZXJiYXRpbTsgW2xlbmd0aE1tXSBzdGF5cyBhcyB0eXBlZCBmb3IgYSBzd2l0Y2ggYmFjay4KICAgICAqLwogICAgdmFsIGFuZ2xlRGVnOiBGbG9hdD8gPSBudWxsLAogICAgLyoqIEFuZ2xlIG1vZGUncyBvcHRpb25hbCBjb3JuZXIgcmFkaXVzLCBjYW5vbmljYWwgbW0sIHN0b3JlZCB2ZXJiYXRpbSDigJQgW0JvZHkuYmxlbmRBZnRSYWRpdXNNbV0uICovCiAgICB2YWwgcmFkaXVzTW06IEZsb2F0ID0gMGYsCikKCi8qKgogKiBUaGUgYmxlbmQgdGhhdCBhcHBsaWVzIHRvIGZhY2UgW2VuZF0gb2YgdGhlIGF1dG8gc3BhbiBgW3N0YXJ0TW0sIGVuZE1tKWAsIG9yIG51bGwgd2hlbiBub25lCiAqIGFuY2hvcnMgaW5zaWRlIGl0LiBBZnQtbW9zdCBhbmNob3Igd2luczsgdGhlIHJlc3Qgc3RheSBkb3JtYW50LiBBbiBhbmNob3Igd2l0aCBhCiAqIG5vbi1wb3NpdGl2ZSBbQXV0b0JsZW5kLmxlbmd0aE1tXSBjb3VudHMgb25seSB3aGVuIGl0IGNhcnJpZXMgYSBzZWFsIChhIHNlYWwgYXJlYSBvbiBhIHNxdWFyZQogKiBmYWNlKTsgb25lIHdpdGggbmVpdGhlciBpcyBpZ25vcmVkIOKAlCBhIGNsZWFyZWQgZmFjZSBpcyBhIHJlbW92YWwsIHNvIHN1Y2ggYSB2YWx1ZSBvbmx5CiAqIHJlYWNoZXMgaGVyZSBmcm9tIGEgaGFuZC1lZGl0ZWQgZG9jdW1lbnQuCiAqLwpmdW4gTGlzdDxBdXRvQmxlbmQ+LmF1dG9CbGVuZEZvcigKICAgIHN0YXJ0TW06IEZsb2F0LAogICAgZW5kTW06IEZsb2F0LAogICAgZW5kOiBMaW5lckF1dGhvcmVkUmVmZXJlbmNlLAopOiBBdXRvQmxlbmQ/ID0KICAgIGFzU2VxdWVuY2UoKQogICAgICAgIC5maWx0ZXIgewogICAgICAgICAgICBpdC5lbmQgPT0gZW5kICYmIChpdC5sZW5ndGhNbSA+IDBmIHx8IGl0LnNlYWwpICYmCiAgICAgICAgICAgICAgICBpdC5hbmNob3JNbSA+PSBzdGFydE1tICYmIGl0LmFuY2hvck1tIDwgZW5kTW0KICAgICAgICB9CiAgICAgICAgLm1pbkJ5T3JOdWxsIHsgaXQuYW5jaG9yTW0gfQoKLyoqCiAqIFJldHVybnMgYSBjb3B5IGNhcnJ5aW5nIFtsZW5ndGhNbV0sIFtwcm9maWxlXSwgdGhlIHNlYWwgcGFpciAoW3NlYWxdLCBbc2VhbExlbk1tXSkgYW5kIHRoZQogKiBsaW5lciB0YXJnZXQgKFt0b0xpbmVyT2RdKSBvbiBmYWNlIFtlbmRdIG9mIHRoZSBhdXRvIHNwYW4gYFtzcGFuU3RhcnRNbSwgc3BhbkVuZE1tKWAuCiAqCiAqIFVwc2VydDogZXZlcnkgYmxlbmQgZm9yIHRoYXQgZmFjZSBhbmNob3JlZCBpbnNpZGUgdGhlIHNwYW4gaXMgZHJvcHBlZCwgdGhlbiB0aGUgdmFsdWUgaXMKICogc3RvcmVkICoqdmVyYmF0aW0qKiBhZ2FpbnN0IGEgZnJlc2ggYW5jaG9yIGF0IHRoZSBzcGFuIG1pZHBvaW50LiBbbGVuZ3RoTW1dIOKJpCAwIHdpdGgKICogW3NlYWxdID0gZmFsc2UgaXMgYSBjbGVhcjsgYSBzZWFsIG9uIGEgc3F1YXJlIGZhY2Ugc3RvcmVzIGFuIGFuY2hvciB3aXRoIGBsZW5ndGhNbSA9IDBgLgogKiBUaGUgb3RoZXIgZmFjZSwgYW5kIGFuY2hvcnMgb3V0c2lkZSB0aGUgc3BhbiDigJQgaW5jbHVkaW5nIGRvcm1hbnQgb25lcyDigJQgYXJlIGxlZnQgYWxvbmUsIHNvCiAqIHRoZXkgcmVzdXJyZWN0IHVuY2hhbmdlZCBpZiB0aGVpciBzcGFuIHJlYXBwZWFycy4gVGhlIGZhY2UncyBBbmdsZS1tb2RlIGVudHJ5CiAqIChbQXV0b0JsZW5kLmFuZ2xlRGVnXSwgW0F1dG9CbGVuZC5yYWRpdXNNbV0pIHJpZGVzIHRocm91Z2ggZnJvbSB0aGUgYW5jaG9yIGl0IHJlcGxhY2VzIOKAlCBpdCBpcwogKiBzZXQgb25seSBieSBbd2l0aEF1dG9CbGVuZEFuZ2xlXSDigJQgc28gYSBsZW5ndGgsIHNlYWwgb3IgbGluZXItdGFyZ2V0IGVkaXQgbmV2ZXIgZHJvcHMgYSB0eXBlZAogKiBhbmdsZS4gUmV0dXJucyBgdGhpc2Agd2hlbiBub3RoaW5nIG1vdmVzLCBzbyBhIG5vLW9wIHNldCBuZXZlciBlbWl0cyBuZXcgc3RhdGUgb3IgbWFya3MgdGhlCiAqIGRvY3VtZW50IGRpcnR5LgogKi8KZnVuIFNoYWZ0U3BlYy53aXRoQXV0b0JsZW5kKAogICAgc3BhblN0YXJ0TW06IEZsb2F0LAogICAgc3BhbkVuZE1tOiBGbG9hdCwKICAgIGVuZDogTGluZXJBdXRob3JlZFJlZmVyZW5jZSwKICAgIGxlbmd0aE1tOiBGbG9hdCwKICAgIHByb2ZpbGU6IEJsZW5kUHJvZmlsZSA9IEJsZW5kUHJvZmlsZS5PR0VFLAogICAgc2VhbDogQm9vbGVhbiA9IGZhbHNlLAogICAgc2VhbExlbk1tOiBGbG9hdCA9IDBmLAogICAgdG9MaW5lck9kOiBCb29sZWFuID0gZmFsc2UsCik6IFNoYWZ0U3BlYyB7CiAgICB2YWwgY3VycmVudCA9IGF1dG9CbGVuZHMuYXV0b0JsZW5kRm9yKHNwYW5TdGFydE1tLCBzcGFuRW5kTW0sIGVuZCkKICAgIHZhbCBrZXB0ID0gYXV0b0JsZW5kcy5maWx0ZXJOb3QgewogICAgICAgIGl0LmVuZCA9PSBlbmQgJiYgaXQuYW5jaG9yTW0gPj0gc3BhblN0YXJ0TW0gJiYgaXQuYW5jaG9yTW0gPCBzcGFuRW5kTW0KICAgIH0KICAgIHZhbCBuZXh0ID0KICAgICAgICBpZiAobGVuZ3RoTW0gPiAwZiB8fCBzZWFsKSBrZXB0ICsgQXV0b0JsZW5kKAogICAgICAgICAgICBhbmNob3JNbSA9IChzcGFuU3RhcnRNbSArIHNwYW5FbmRNbSkgLyAyZiwKICAgICAgICAgICAgZW5kID0gZW5kLAogICAgICAgICAgICBsZW5ndGhNbSA9IGxlbmd0aE1tLmNvZXJjZUF0TGVhc3QoMGYpLAogICAgICAgICAgICBwcm9maWxlID0gcHJvZmlsZSwKICAgICAgICAgICAgc2VhbCA9IHNlYWwsCiAgICAgICAgICAgIHNlYWxMZW5NbSA9IHNlYWxMZW5NbS5jb2VyY2VBdExlYXN0KDBmKSwKICAgICAgICAgICAgdG9MaW5lck9kID0gdG9MaW5lck9kLAogICAgICAgICAgICBhbmdsZURlZyA9IGN1cnJlbnQ/LmFuZ2xlRGVnLAogICAgICAgICAgICByYWRpdXNNbSA9IGN1cnJlbnQ/LnJhZGl1c01tID86IDBmLAogICAgICAgICkKICAgICAgICBlbHNlIGtlcHQKICAgIHJldHVybiBpZiAobmV4dCA9PSBhdXRvQmxlbmRzKSB0aGlzIGVsc2UgY29weShhdXRvQmxlbmRzID0gbmV4dCkKfQoKLyoqCiAqIFJldHVybnMgYSBjb3B5IHdob3NlIGZhY2UgW2VuZF0gb2YgdGhlIGF1dG8gc3BhbiBgW3NwYW5TdGFydE1tLCBzcGFuRW5kTW0pYCB0YWtlcyB0aGUKICogQW5nbGUtbW9kZSBlbnRyeSBbYW5nbGVEZWddIChgbnVsbGAgPSBiYWNrIHRvIExlbmd0aCBtb2RlKSBhbmQgY29ybmVyIHJhZGl1cyBbcmFkaXVzTW1dLCBib3RoCiAqIHN0b3JlZCAqKnZlcmJhdGltKiouIEV2ZXJ5IG90aGVyIGZpZWxkIG9mIHRoYXQgZmFjZSdzIGFuY2hvciDigJQgaXRzIHR5cGVkIGxlbmd0aCwgc2VhbCBwYWlyLAogKiBsaW5lciB0YXJnZXQgYW5kIHByb2ZpbGUg4oCUIGlzIGtlcHQuCiAqCiAqIEFjdHMgb25seSBvbiB0aGUgZmFjZSdzIGxpdmUgYW5jaG9yIChbYXV0b0JsZW5kRm9yXSk6IHRoZSBlbnRyeSBpcyBlZGl0ZWQgd2hpbGUgdGhlIGZhY2UgaXMKICogYmxlbmRlZCwgc28gdGhlIGFuY2hvciBleGlzdHM7IHdpdGggbm9uZSB0aGVyZSBpcyBub3RoaW5nIHRvIHNldCBhbmQgYHRoaXNgIGNvbWVzIGJhY2ssIGFzIGl0CiAqIGRvZXMgd2hlbiBub3RoaW5nIG1vdmVzLgogKi8KZnVuIFNoYWZ0U3BlYy53aXRoQXV0b0JsZW5kQW5nbGUoCiAgICBzcGFuU3RhcnRNbTogRmxvYXQsCiAgICBzcGFuRW5kTW06IEZsb2F0LAogICAgZW5kOiBMaW5lckF1dGhvcmVkUmVmZXJlbmNlLAogICAgYW5nbGVEZWc6IEZsb2F0PywKICAgIHJhZGl1c01tOiBGbG9hdCwKKTogU2hhZnRTcGVjIHsKICAgIHZhbCBjdXJyZW50ID0gYXV0b0JsZW5kcy5hdXRvQmxlbmRGb3Ioc3BhblN0YXJ0TW0sIHNwYW5FbmRNbSwgZW5kKSA/OiByZXR1cm4gdGhpcwogICAgdmFsIHVwZGF0ZWQgPSBjdXJyZW50LmNvcHkoYW5nbGVEZWcgPSBhbmdsZURlZywgcmFkaXVzTW0gPSByYWRpdXNNbS5jb2VyY2VBdExlYXN0KDBmKSkKICAgIGlmICh1cGRhdGVkID09IGN1cnJlbnQpIHJldHVybiB0aGlzCiAgICB2YWwgaSA9IGF1dG9CbGVuZHMuaW5kZXhPZihjdXJyZW50KQogICAgcmV0dXJuIGNvcHkoYXV0b0JsZW5kcyA9IGF1dG9CbGVuZHMudG9NdXRhYmxlTGlzdCgpLmFsc28geyBpdFtpXSA9IHVwZGF0ZWQgfSkKfQo=
+package com.android.shaftschematic.model
+
+import kotlinx.serialization.Serializable
+
+/**
+ * A blended face on ONE auto-body span — the bare shaft between explicit components can step
+ * to its neighbour through a machined curve without being promoted to an explicit [Body].
+ *
+ * ## Why this exists rather than "promote it first"
+ * Promoting pins a span's start and length. A saved layout whose liner positions, coupling
+ * length or overall length later move then grows a fresh auto gap beside the promoted body,
+ * and the blend that was authored against the old boundary describes a face that has shifted
+ * (on-device: a template with seal areas where the liners and the shaft both change). An auto
+ * span re-derives its extent from whatever surrounds it, so a blend anchored to the SPAN
+ * survives the edit that promotion would not.
+ *
+ * ## Coordinate rule
+ * Keyed in **shaft-space** by [anchorMm], the [AutoDiaOverride] posture: auto spans have no
+ * stored row and their ids are position-derived (`auto_body_<start>_<end>`), so they
+ * regenerate on every edit. An auto span whose extent contains the anchor — the half-open
+ * interval `[startMm, endMm)` — blends the face named by [end].
+ *
+ * ## Dormancy — nothing is ever pruned
+ * A blend whose anchor lands inside a component is **dormant**: not drawn, but kept. (An
+ * explicit body never absorbs the auto gap beside it, so a gap's anchors stay live for as
+ * long as the gap exists.) No orphans by construction and
+ * nothing pruned at decode — the rule shared with runout readings, wear pits and
+ * [AutoDiaOverride]. A dormant blend resurrects unchanged when its span reappears.
+ *
+ * ## Merge rule
+ * When several anchors for the SAME [end] fall inside one span the **aft-most wins** and the
+ * rest stay dormant, matching [AutoDiaOverride]: aft is authored first. The two ends are
+ * independent, so one span can carry both an aft and a fwd blend.
+ *
+ * [lengthMm] is user-typed and stored **verbatim** (golden rule); the draw sites clamp it.
+ * [anchorMm] is system-placed — the midpoint of the span the value was committed on — and
+ * carries no authored meaning.
+ *
+ * Draw-only: it changes a span's drawn silhouette and nothing else. Auto-span positioning,
+ * OAL/coverage, resolve, and collision are untouched.
+ *
+ * Units: mm.
+ */
+@Serializable
+data class AutoBlend(
+    /** Shaft-space mm from the AFT face; the span containing it blends [end]. */
+    val anchorMm: Float = 0f,
+    /** Which face of that span curves into its neighbour. */
+    val end: LinerAuthoredReference = LinerAuthoredReference.AFT,
+    /** Axial length of the curve, canonical mm, stored verbatim. */
+    val lengthMm: Float = 0f,
+    /** How the curve eases; drawing-only, like [lengthMm]. */
+    val profile: BlendProfile = BlendProfile.OGEE,
+    /**
+     * Whether this face carries a seal area — radius cuts measured from the face, in the same
+     * place whether [lengthMm] is 0 (a square face) or not. Independent of [lengthMm]: a seal
+     * area is a section property, not part of the blend.
+     */
+    val seal: Boolean = false,
+    /**
+     * Axial length of the seal area (the grooved span, measured from the face), canonical mm,
+     * stored verbatim. `0` = follow [lengthMm], which is what every anchor saved before the
+     * field existed carries.
+     */
+    val sealLenMm: Float = 0f,
+    /**
+     * Where the curve leaves from when a LINER butts this face: `false` (the default, and every
+     * anchor saved before the field) the derived half-way seat, `true` the liner's full OD — the
+     * [Body.blendAftToLinerOd] rule. Drawing-only, like [lengthMm].
+     */
+    val toLinerOd: Boolean = false,
+    /**
+     * The face's blend entry: `null` (the default, and every anchor saved before the field) is
+     * Length mode, [lengthMm] the curve's axial length; a value is Angle mode — a straight cone at
+     * this many degrees from the shaft axis whose length derives from the diameter step, the
+     * [Body.blendAftAngleDeg] rule. Stored verbatim; [lengthMm] stays as typed for a switch back.
+     */
+    val angleDeg: Float? = null,
+    /** Angle mode's optional corner radius, canonical mm, stored verbatim — [Body.blendAftRadiusMm]. */
+    val radiusMm: Float = 0f,
+)
+
+/**
+ * The blend that applies to face [end] of the auto span `[startMm, endMm)`, or null when none
+ * anchors inside it. Aft-most anchor wins; the rest stay dormant. An anchor with a
+ * non-positive [AutoBlend.lengthMm] counts only when it carries a seal (a seal area on a square
+ * face); one with neither is ignored — a cleared face is a removal, so such a value only
+ * reaches here from a hand-edited document.
+ */
+fun List<AutoBlend>.autoBlendFor(
+    startMm: Float,
+    endMm: Float,
+    end: LinerAuthoredReference,
+): AutoBlend? =
+    asSequence()
+        .filter {
+            it.end == end && (it.lengthMm > 0f || it.seal) &&
+                it.anchorMm >= startMm && it.anchorMm < endMm
+        }
+        .minByOrNull { it.anchorMm }
+
+/**
+ * Returns a copy carrying [lengthMm], [profile], the seal pair ([seal], [sealLenMm]) and the
+ * liner target ([toLinerOd]) on face [end] of the auto span `[spanStartMm, spanEndMm)`.
+ *
+ * Upsert: every blend for that face anchored inside the span is dropped, then the value is
+ * stored **verbatim** against a fresh anchor at the span midpoint. [lengthMm] ≤ 0 with
+ * [seal] = false is a clear; a seal on a square face stores an anchor with `lengthMm = 0`.
+ * The other face, and anchors outside the span — including dormant ones — are left alone, so
+ * they resurrect unchanged if their span reappears. The face's Angle-mode entry
+ * ([AutoBlend.angleDeg], [AutoBlend.radiusMm]) rides through from the anchor it replaces — it is
+ * set only by [withAutoBlendAngle] — so a length, seal or liner-target edit never drops a typed
+ * angle. Returns `this` when nothing moves, so a no-op set never emits new state or marks the
+ * document dirty.
+ */
+fun ShaftSpec.withAutoBlend(
+    spanStartMm: Float,
+    spanEndMm: Float,
+    end: LinerAuthoredReference,
+    lengthMm: Float,
+    profile: BlendProfile = BlendProfile.OGEE,
+    seal: Boolean = false,
+    sealLenMm: Float = 0f,
+    toLinerOd: Boolean = false,
+): ShaftSpec {
+    val current = autoBlends.autoBlendFor(spanStartMm, spanEndMm, end)
+    val kept = autoBlends.filterNot {
+        it.end == end && it.anchorMm >= spanStartMm && it.anchorMm < spanEndMm
+    }
+    val next =
+        if (lengthMm > 0f || seal) kept + AutoBlend(
+            anchorMm = (spanStartMm + spanEndMm) / 2f,
+            end = end,
+            lengthMm = lengthMm.coerceAtLeast(0f),
+            profile = profile,
+            seal = seal,
+            sealLenMm = sealLenMm.coerceAtLeast(0f),
+            toLinerOd = toLinerOd,
+            angleDeg = current?.angleDeg,
+            radiusMm = current?.radiusMm ?: 0f,
+        )
+        else kept
+    return if (next == autoBlends) this else copy(autoBlends = next)
+}
+
+/**
+ * Returns a copy whose face [end] of the auto span `[spanStartMm, spanEndMm)` takes the
+ * Angle-mode entry [angleDeg] (`null` = back to Length mode) and corner radius [radiusMm], both
+ * stored **verbatim**. Every other field of that face's anchor — its typed length, seal pair,
+ * liner target and profile — is kept.
+ *
+ * Acts only on the face's live anchor ([autoBlendFor]): the entry is edited while the face is
+ * blended, so the anchor exists; with none there is nothing to set and `this` comes back, as it
+ * does when nothing moves.
+ */
+fun ShaftSpec.withAutoBlendAngle(
+    spanStartMm: Float,
+    spanEndMm: Float,
+    end: LinerAuthoredReference,
+    angleDeg: Float?,
+    radiusMm: Float,
+): ShaftSpec {
+    val current = autoBlends.autoBlendFor(spanStartMm, spanEndMm, end) ?: return this
+    val updated = current.copy(angleDeg = angleDeg, radiusMm = radiusMm.coerceAtLeast(0f))
+    if (updated == current) return this
+    val i = autoBlends.indexOf(current)
+    return copy(autoBlends = autoBlends.toMutableList().also { it[i] = updated })
+}

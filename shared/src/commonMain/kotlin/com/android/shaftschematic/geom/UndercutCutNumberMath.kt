@@ -1,1 +1,153 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZW9tCgppbXBvcnQga290bGluLm1hdGgubWF4CgovKioKICogV2hlcmUgb25lIGN1dCdzIG51bWJlciBkcmF3cyBvbiB0aGUgdW5kZXJjdXQgZGV0YWlsIGNhbnZhcyDigJQgYW4gYXV0aG9yaW5nIGFpZCB0aGF0IG1hdGNoZXMgdGhlCiAqIGRyYXdpbmcgdG8gdGhlIGNhcmRzIGFuZCB0aGUgVW5kZXJjdXQgdGFiJ3MgbGlzdC4gQ3V0IG51bWJlcnMgcHJpbnQgb24gbm8gc2hlZXQgYW5kIGRyYXcgb24gbm8KICogb3ZlcnZpZXcgKG9uLWRldmljZSBydWxpbmcpOyB0aGUgZGV0YWlsIGNhbnZhcyBpcyB0aGlzIHBsYWNlbWVudCdzIG9ubHkgZHJhdyBzaXRlLgogKgogKiBbeE1tXSBpcyB0aGUgbGFiZWwncyBob3Jpem9udGFsIENFTlRSRSBpbiBzaGFmdCBzcGFjZS4gW2Jhc2VsaW5lRGlhTW1dIGlzIHRoZSBiYXNlbGluZSdzCiAqIGRpc3RhbmNlIEJFTE9XIHRoZSBjZW50cmVsaW5lLCBpbiB0aGUgZHJhdyBzaXRlJ3Mgb3duIMOY4oaScmFkaXVzIG1hcDogdGhlIGJhc2VsaW5lIGlzIGFsd2F5cwogKiBgY3kgKyByUHgoYmFzZWxpbmVEaWFNbSlgLiBBbiBbaW5zaWRlXSBsYWJlbCBpcyBjZW50cmVkIFZFUlRJQ0FMTFkgb24gdGhlIGNlbnRyZWxpbmUg4oCUIGl0cwogKiBiYXNlbGluZSBoYWxmIGEgZ2x5cGggYmVsb3cgaXQg4oCUIGNsZWFyIG9mIHRoZSDDmCBjYWxsb3V0IGxlYWRlcnMgbGVhdmluZyB0aGUgZmxvb3IgbGluZXMuIEFuCiAqIG91dHNpZGUgbGFiZWwgKGBpbnNpZGUgPSBmYWxzZWApIHNpdHMgQkVMT1cgdGhlIHNoYWZ0LCBpdHMgZ2x5cGggdG9wIGEgcGFkIHVuZGVyIHRoZSBvdXRlcgogKiBzdXJmYWNlLCBzbyBpdCBzdGF5cyBjbGVhciBvZiB0aGUgZGltZW5zaW9uIHJhaWwncyB3aXRuZXNzIGxpbmVzIGFib3ZlIHRoZSBzaGFmdCAob24tZGV2aWNlCiAqIHJlcG9ydCk7IHRoZSBkcmF3IHNpdGUgbGF5cyBhIHNoZWV0LXdoaXRlIGhhbG8gYmVoaW5kIGl0LCBzaW5jZSBhIMOYIGNhbGxvdXQgbGVhZGVyIG1heSBjcm9zcwogKiB0aGF0IGJhbmQuIFRoZSBkcmF3IHNpdGUgYnVpbGRzIHRoZSBiYXNlbGluZSBmcm9tIHRoZXNlIGZpZWxkcyBhbG9uZTsgZXZlcnkgZGVjaXNpb24gaXMgaGVyZS4KICoKICogQW4gW2lkXSBtYXkgcmVwZWF0OiBhIHBhcmVudCBjdXQgc3BsaXQgaW50byBzZXBhcmF0ZSB2aXNpYmxlIHBpZWNlcyBieSBpdHMgbmVzdGVkIGN1dHMgY2FycmllcwogKiBvbmUgcGxhY2VtZW50IHBlciBwaWVjZSB0aGF0IGZpdHMgYSBsYWJlbCwgc28gZHJhdyBzaXRlcyBkcmF3IGV2ZXJ5IHBsYWNlbWVudCBhcyBnaXZlbiBhbmQgbmV2ZXIKICogZGUtZHVwbGljYXRlIGJ5IGlkLgogKi8KZGF0YSBjbGFzcyBVbmRlcmN1dEN1dE51bWJlclBsYWNlbWVudCgKICAgIHZhbCBpZDogU3RyaW5nLAogICAgdmFsIGxhYmVsOiBTdHJpbmcsCiAgICB2YWwgeE1tOiBGbG9hdCwKICAgIHZhbCBiYXNlbGluZURpYU1tOiBGbG9hdCwKICAgIHZhbCBpbnNpZGU6IEJvb2xlYW4sCikKCi8qKgogKiBQbGFjZXMgZWFjaCBjdXQncyBudW1iZXIg4oCUIHRoZSBPTkUgY3V0IG51bWJlcmluZywgY291bnRlZCB3aXRoaW4gdGhlIHNlY3Rpb24KICogKFt1bmRlcmN1dFNlY3Rpb25zXSksIGhhbmRlZCBpbiBhcwogKiBbbnVtYmVyc10g4oCUIG9uIHRoZSBub3RjaGVzIHRoZSBkZXRhaWwgY2FudmFzIGFscmVhZHkgYnVpbHQgKGBidWlsZFVuZGVyY3V0Tm90Y2hlc2ApLCBzbyBlYWNoCiAqIG51bWJlciBzaXRzIGluIHRoZSBzYW1lIHBsYWNlIHJlbGF0aXZlIHRvIGl0cyBjdXQgd2hhdGV2ZXIgdGhlIHN0cmlwJ3Mgc2NhbGUuCiAqCiAqIC0gKipJbnNpZGUqKiBieSBkZWZhdWx0LCB2ZXJ0aWNhbGx5IG9uIHRoZSBzaGFmdCBjZW50cmVsaW5lICh0aGUgc2VjdGlvbiBjb3JlIHJ1bnMgZmxvb3IgdG8KICogICBmbG9vciB0aHJvdWdoIGl0LCBzbyB0aGUgY2VudHJlbGluZSBhbHdheXMgaGFzIHJvb20pIGFuZCBob3Jpem9udGFsbHkgY2VudHJlZCBvbiBhbiBVTkNVVAogKiAgIHN0cmV0Y2ggb2YgdGhlIGN1dCdzIG93biBmbG9vci4gQSBwbGFpbiBjdXQgaGFzIG9uZSBzdHJldGNoLCBpdHMgd2hvbGUgc3BhbiwgYW5kIG9uZSBsYWJlbC4KICogICBBIHBhcmVudCdzIGZsb29yIGlzIHNwbGl0IGludG8gcGllY2VzIGJ5IHRoZSBjdXRzIG5lc3RlZCBpbnNpZGUgaXQgKGEgY2hpbGQncyB2b2lkIGFuZCBjb3JlCiAqICAgcGFpbnQgb3ZlciB0aGUgcGFyZW50J3MgY29yZSB0aGVyZSk6IGV2ZXJ5IHBpZWNlIOKAlCB0aGUgZ2FwcyBiZXR3ZWVuIGl0cyBlbmRzIGFuZCBpdHMKICogICBjaGlsZHJlbiwgYW5kIGJldHdlZW4gY29uc2VjdXRpdmUgY2hpbGRyZW4g4oCUIHdpZGUgZW5vdWdoIGZvciB0aGUgbGFiZWwgcGx1cyBhIFtwYWRNbV0gZWFjaAogKiAgIHNpZGUgY2FycmllcyB0aGUgcGFyZW50J3MgbnVtYmVyLCBzbyB0aGUgcmVhZGVyIHNlZXMgdGhlIHBpZWNlcyBhcmUgT05FIHNlY3Rpb24gKG9uLWRldmljZQogKiAgIHJlcXVlc3QpOyBhIHBpZWNlIHRvbyBuYXJyb3cgZ2V0cyBub25lLiBBIGNoaWxkJ3MgbnVtYmVyIHNpdHMgaW5zaWRlIHRoZSBjaGlsZCwgbmV2ZXIgb24gdG9wCiAqICAgb2YgaXRzIHBhcmVudCdzLgogKiAtICoqT3V0c2lkZSoqIHdoZW4gbm8gc3RyZXRjaCBmaXRzIOKAlCB3aWR0aCBhbG9uZSBkZWNpZGVzOiBPTkUgbGFiZWwgY2VudHJlZCBvbiB0aGUgY3V0LCBCRUxPVwogKiAgIHRoZSBzaGFmdCwgaXRzIGdseXBoIHRvcCBhIHBhZCB1bmRlciB0aGUgbG93ZXN0IG91dGVyIHN1cmZhY2Ugb3ZlciBpdHMgdG9wLWxldmVsIGN1dCBvbiB0aGUKICogICBib3R0b20gc2lkZS4gT3V0c2lkZSBsYWJlbHMgdGhhdCB3b3VsZCBvdmVybGFwIGFyZSBzcHJlYWQgYXBhcnQgYnkgdGhlIGxlYXN0IHRvdGFsIG1vdmVtZW50CiAqICAgdGhhdCBjbGVhcnMgdGhlbSwga2VlcGluZyB0aGVpciBBRlTihpJGV0Qgb3JkZXIuCiAqCiAqIEhvcml6b250YWwgcXVhbnRpdGllcyAoW2dseXBoV2lkdGhNbV0sIFtwYWRNbV0pIGFyZSBheGlhbCBzaGFmdCBtbTsgdmVydGljYWwgb25lcwogKiAoW2dseXBoSGVpZ2h0TW1dLCBbcGFkRGlhTW1dKSBhcmUgaW4gdGhlIGRyYXcgc2l0ZSdzIMOYIHVuaXRzIOKAlCBhIHZhbHVlIGBkYCB3aG9zZSBgclB4KGQpYCBpcwogKiB0aGF0IGhlaWdodCDigJQgYmVjYXVzZSBhIHNoZWV0J3MgdHdvIHNjYWxlcyBkaWZmZXIuIEEgbm90Y2ggd2l0aCBubyBlbnRyeSBpbiBbbnVtYmVyc10gKGEgZHJhZnQKICogbm90IHlldCBpbiB0aGUgcmVjb3JkKSBvciBubyBsZW5ndGggZ2V0cyBubyBsYWJlbC4KICovCmZ1biB1bmRlcmN1dEN1dE51bWJlclBsYWNlbWVudHMoCiAgICBub3RjaGVzOiBMaXN0PFVuZGVyY3V0Tm90Y2g+LAogICAgbnVtYmVyczogTWFwPFN0cmluZywgSW50PiwKICAgIGdseXBoV2lkdGhNbTogKFN0cmluZykgLT4gRmxvYXQsCiAgICBnbHlwaEhlaWdodE1tOiBGbG9hdCwKICAgIHBhZE1tOiBGbG9hdCwKICAgIHBhZERpYU1tOiBGbG9hdCA9IHBhZE1tLAopOiBMaXN0PFVuZGVyY3V0Q3V0TnVtYmVyUGxhY2VtZW50PiB7CiAgICB2YWwgZXBzID0gVU5ERVJDVVRfU1BBTl9FUFNfTU0KICAgIHZhbCBsaXZlID0gbm90Y2hlcy5maWx0ZXIgeyBudW1iZXJzW2l0LmlkXSAhPSBudWxsICYmIGl0LmVuZE1tIC0gaXQuc3RhcnRNbSA+IGVwcyB9CiAgICBpZiAobGl2ZS5pc0VtcHR5KCkpIHJldHVybiBlbXB0eUxpc3QoKQogICAgdmFsIHNwYW5PZiA9IGxpdmUuYXNzb2NpYXRlIHsgaXQuaWQgdG8gVW5kZXJjdXRTcGFuTW0oaXQuaWQsIGl0LnN0YXJ0TW0sIGl0LmVuZE1tKSB9CgogICAgdmFsIHBsYWNlZCA9IGxpdmUuZmxhdE1hcCB7IG4gLT4KICAgICAgICB2YWwgbGFiZWwgPSBudW1iZXJzLmdldFZhbHVlKG4uaWQpLnRvU3RyaW5nKCkKICAgICAgICB2YWwgc3BhbiA9IHNwYW5PZi5nZXRWYWx1ZShuLmlkKQogICAgICAgIHZhbCBpbm5lciA9IGxpdmUuZmlsdGVyIHsgbSAtPiBtLmlkICE9IG4uaWQgJiYgdW5kZXJjdXRTcGFuQ29udGFpbnMoc3Bhbiwgc3Bhbk9mLmdldFZhbHVlKG0uaWQpKSB9CiAgICAgICAgdmFsIG5lZWRXID0gZ2x5cGhXaWR0aE1tKGxhYmVsKSArIDJmICogcGFkTW0KICAgICAgICB2YWwgcGllY2VzID0gZnJlZVN0cmV0Y2hlcyhuLnN0YXJ0TW0sIG4uZW5kTW0sIGlubmVyLm1hcCB7IGl0LnN0YXJ0TW0gdG8gaXQuZW5kTW0gfSkKICAgICAgICAgICAgLmZpbHRlciB7IChhLCBiKSAtPiBiIC0gYSA+PSBuZWVkVyB9CiAgICAgICAgaWYgKHBpZWNlcy5pc05vdEVtcHR5KCkpIHsKICAgICAgICAgICAgcGllY2VzLm1hcCB7IChhLCBiKSAtPgogICAgICAgICAgICAgICAgVW5kZXJjdXRDdXROdW1iZXJQbGFjZW1lbnQobi5pZCwgbGFiZWwsIChhICsgYikgLyAyZiwgZ2x5cGhIZWlnaHRNbSAvIDJmLCBpbnNpZGUgPSB0cnVlKQogICAgICAgICAgICB9CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgLy8gVGhlIG91dGVybW9zdCBzdXJmYWNlIG92ZXIgdGhlIGN1dCdzIHRvcC1sZXZlbCBhbmNlc3RvciDigJQgdGhlIGxvd2VzdCBvbiB0aGUgYm90dG9tCiAgICAgICAgICAgIC8vIHNpZGU6IGEgbmVzdGVkIGN1dCdzIG93biBzdXJmYWNlIHBvaW50cyBzaXQgb24gaXRzIHBhcmVudCdzIGZsb29yLCBub3Qgb24gdGhlCiAgICAgICAgICAgIC8vIHNoYWZ0J3Mgb3V0c2lkZS4KICAgICAgICAgICAgdmFsIHJvb3QgPSBsaXZlCiAgICAgICAgICAgICAgICAuZmlsdGVyIHsgbSAtPiBtLmlkICE9IG4uaWQgJiYgdW5kZXJjdXRTcGFuQ29udGFpbnMoc3Bhbk9mLmdldFZhbHVlKG0uaWQpLCBzcGFuKSB9CiAgICAgICAgICAgICAgICAubWF4QnlPck51bGwgeyBpdC5lbmRNbSAtIGl0LnN0YXJ0TW0gfSA/OiBuCiAgICAgICAgICAgIHZhbCBzdXJmYWNlRGlhID0gcm9vdC5wcm9maWxlcy5mbGF0TWFwIHsgaXQuc3VyZmFjZSB9Lm1heE9mT3JOdWxsIHsgaXQuZGlhTW0gfSA/OiBuLmZsb29yRGlhTW0KICAgICAgICAgICAgbGlzdE9mKAogICAgICAgICAgICAgICAgVW5kZXJjdXRDdXROdW1iZXJQbGFjZW1lbnQoCiAgICAgICAgICAgICAgICAgICAgbi5pZCwgbGFiZWwsIChuLnN0YXJ0TW0gKyBuLmVuZE1tKSAvIDJmLAogICAgICAgICAgICAgICAgICAgIGJhc2VsaW5lRGlhTW0gPSBzdXJmYWNlRGlhICsgcGFkRGlhTW0gKyBnbHlwaEhlaWdodE1tLAogICAgICAgICAgICAgICAgICAgIGluc2lkZSA9IGZhbHNlLAogICAgICAgICAgICAgICAgKSwKICAgICAgICAgICAgKQogICAgICAgIH0KICAgIH0KCiAgICAvLyBTcHJlYWQgdGhlIG91dHNpZGUgcm93OiBpc290b25pYyBmaXQgKHBvb2wgYWRqYWNlbnQgdmlvbGF0b3JzKSBvZiB0aGUgd2FudGVkIGNlbnRyZXMKICAgIC8vIHNoaWZ0ZWQgYnkgdGhlIGN1bXVsYXRpdmUgbWluaW11bSBzcGFjaW5nIOKAlCB0aGUgc21hbGxlc3Qgc3F1YXJlZCBtb3ZlbWVudCB0aGF0IGxlYXZlcwogICAgLy8gZXZlcnkgbmVpZ2hib3VyIHBhaXIgYXQgbGVhc3QgaGFsZi13aWR0aCArIGhhbGYtd2lkdGggKyBhIHBhZCBhcGFydCwgb3JkZXIga2VwdC4KICAgIHZhbCBvdXRzaWRlID0gcGxhY2VkLndpdGhJbmRleCgpLmZpbHRlciB7ICFpdC52YWx1ZS5pbnNpZGUgfS5zb3J0ZWRCeSB7IGl0LnZhbHVlLnhNbSB9CiAgICBpZiAob3V0c2lkZS5zaXplIDwgMikgcmV0dXJuIHBsYWNlZAogICAgdmFsIHdpZHRocyA9IG91dHNpZGUubWFwIHsgZ2x5cGhXaWR0aE1tKGl0LnZhbHVlLmxhYmVsKSB9CiAgICB2YWwgb2Zmc2V0cyA9IEZsb2F0QXJyYXkob3V0c2lkZS5zaXplKQogICAgZm9yIChpIGluIDEgdW50aWwgb3V0c2lkZS5zaXplKSB7CiAgICAgICAgb2Zmc2V0c1tpXSA9IG9mZnNldHNbaSAtIDFdICsgKHdpZHRoc1tpIC0gMV0gKyB3aWR0aHNbaV0pIC8gMmYgKyBwYWRNbQogICAgfQogICAgdmFsIGZpdHRlZCA9IGlzb3RvbmljRml0KEZsb2F0QXJyYXkob3V0c2lkZS5zaXplKSB7IG91dHNpZGVbaXRdLnZhbHVlLnhNbSAtIG9mZnNldHNbaXRdIH0pCiAgICB2YWwgcmVzdWx0ID0gcGxhY2VkLnRvTXV0YWJsZUxpc3QoKQogICAgb3V0c2lkZS5mb3JFYWNoSW5kZXhlZCB7IGssIGl2IC0+IHJlc3VsdFtpdi5pbmRleF0gPSBpdi52YWx1ZS5jb3B5KHhNbSA9IGZpdHRlZFtrXSArIG9mZnNldHNba10pIH0KICAgIHJldHVybiByZXN1bHQKfQoKLyoqCiAqIFRoZSBzdHJldGNoZXMgb2YgYFtzdGFydE1tLCBlbmRNbV1gIG5vdCBjb3ZlcmVkIGJ5IFtibG9ja2VkXSwgQUZUIOKGkiBGV0QsIGVhY2ggb2YgcG9zaXRpdmUKICogbGVuZ3RoLiBXaXRoIG5vdGhpbmcgYmxvY2tlZCBpdCBpcyB0aGUgd2hvbGUgc3Bhbi4KICovCnByaXZhdGUgZnVuIGZyZWVTdHJldGNoZXMoCiAgICBzdGFydE1tOiBGbG9hdCwKICAgIGVuZE1tOiBGbG9hdCwKICAgIGJsb2NrZWQ6IExpc3Q8UGFpcjxGbG9hdCwgRmxvYXQ+PiwKKTogTGlzdDxQYWlyPEZsb2F0LCBGbG9hdD4+IHsKICAgIHZhbCBlcHMgPSBVTkRFUkNVVF9TUEFOX0VQU19NTQogICAgdmFsIG91dCA9IG11dGFibGVMaXN0T2Y8UGFpcjxGbG9hdCwgRmxvYXQ+PigpCiAgICB2YXIgY3Vyc29yID0gc3RhcnRNbQogICAgYmxvY2tlZC5zb3J0ZWRCeSB7IGl0LmZpcnN0IH0uZm9yRWFjaCB7IChhLCBiKSAtPgogICAgICAgIGlmIChhIC0gY3Vyc29yID4gZXBzKSBvdXQgKz0gY3Vyc29yIHRvIGEKICAgICAgICBjdXJzb3IgPSBtYXgoY3Vyc29yLCBiKQogICAgfQogICAgaWYgKGVuZE1tIC0gY3Vyc29yID4gZXBzKSBvdXQgKz0gY3Vyc29yIHRvIGVuZE1tCiAgICByZXR1cm4gb3V0Cn0KCi8qKiBMZWFzdC1zcXVhcmVzIG5vbi1kZWNyZWFzaW5nIGZpdCBvZiBbdmFsdWVzXSAocG9vbCBhZGphY2VudCB2aW9sYXRvcnMpLiAqLwpwcml2YXRlIGZ1biBpc290b25pY0ZpdCh2YWx1ZXM6IEZsb2F0QXJyYXkpOiBGbG9hdEFycmF5IHsKICAgIHZhbCBtZWFucyA9IEFycmF5TGlzdDxGbG9hdD4oKQogICAgdmFsIGNvdW50cyA9IEFycmF5TGlzdDxJbnQ+KCkKICAgIHZhbHVlcy5mb3JFYWNoIHsgdiAtPgogICAgICAgIG1lYW5zLmFkZCh2KTsgY291bnRzLmFkZCgxKQogICAgICAgIHdoaWxlIChtZWFucy5zaXplID49IDIgJiYgbWVhbnNbbWVhbnMuc2l6ZSAtIDJdID4gbWVhbnNbbWVhbnMuc2l6ZSAtIDFdKSB7CiAgICAgICAgICAgIHZhbCBuMiA9IGNvdW50cy5yZW1vdmVBdChjb3VudHMuc2l6ZSAtIDEpCiAgICAgICAgICAgIHZhbCBtMiA9IG1lYW5zLnJlbW92ZUF0KG1lYW5zLnNpemUgLSAxKQogICAgICAgICAgICB2YWwgbjEgPSBjb3VudHNbY291bnRzLnNpemUgLSAxXQogICAgICAgICAgICB2YWwgbTEgPSBtZWFuc1ttZWFucy5zaXplIC0gMV0KICAgICAgICAgICAgbWVhbnNbbWVhbnMuc2l6ZSAtIDFdID0gKG0xICogbjEgKyBtMiAqIG4yKSAvIChuMSArIG4yKQogICAgICAgICAgICBjb3VudHNbY291bnRzLnNpemUgLSAxXSA9IG4xICsgbjIKICAgICAgICB9CiAgICB9CiAgICB2YWwgb3V0ID0gRmxvYXRBcnJheSh2YWx1ZXMuc2l6ZSkKICAgIHZhciBpID0gMAogICAgbWVhbnMuZm9yRWFjaEluZGV4ZWQgeyBiLCBtIC0+IHJlcGVhdChjb3VudHNbYl0pIHsgb3V0W2krK10gPSBtIH0gfQogICAgcmV0dXJuIG91dAp9Cg==
+package com.android.shaftschematic.geom
+
+import kotlin.math.max
+
+/**
+ * Where one cut's number draws on the undercut detail canvas — an authoring aid that matches the
+ * drawing to the cards and the Undercut tab's list. Cut numbers print on no sheet and draw on no
+ * overview (on-device ruling); the detail canvas is this placement's only draw site.
+ *
+ * [xMm] is the label's horizontal CENTRE in shaft space. [baselineDiaMm] is the baseline's
+ * distance BELOW the centreline, in the draw site's own Ø→radius map: the baseline is always
+ * `cy + rPx(baselineDiaMm)`. An [inside] label is centred VERTICALLY on the centreline — its
+ * baseline half a glyph below it — clear of the Ø callout leaders leaving the floor lines. An
+ * outside label (`inside = false`) sits BELOW the shaft, its glyph top a pad under the outer
+ * surface, so it stays clear of the dimension rail's witness lines above the shaft (on-device
+ * report); the draw site lays a sheet-white halo behind it, since a Ø callout leader may cross
+ * that band. The draw site builds the baseline from these fields alone; every decision is here.
+ *
+ * An [id] may repeat: a parent cut split into separate visible pieces by its nested cuts carries
+ * one placement per piece that fits a label, so draw sites draw every placement as given and never
+ * de-duplicate by id.
+ */
+data class UndercutCutNumberPlacement(
+    val id: String,
+    val label: String,
+    val xMm: Float,
+    val baselineDiaMm: Float,
+    val inside: Boolean,
+)
+
+/**
+ * Places each cut's number — the ONE cut numbering, counted within the section
+ * ([undercutSections]), handed in as
+ * [numbers] — on the notches the detail canvas already built (`buildUndercutNotches`), so each
+ * number sits in the same place relative to its cut whatever the strip's scale.
+ *
+ * - **Inside** by default, vertically on the shaft centreline (the section core runs floor to
+ *   floor through it, so the centreline always has room) and horizontally centred on an UNCUT
+ *   stretch of the cut's own floor. A plain cut has one stretch, its whole span, and one label.
+ *   A parent's floor is split into pieces by the cuts nested inside it (a child's void and core
+ *   paint over the parent's core there): every piece — the gaps between its ends and its
+ *   children, and between consecutive children — wide enough for the label plus a [padMm] each
+ *   side carries the parent's number, so the reader sees the pieces are ONE section (on-device
+ *   request); a piece too narrow gets none. A child's number sits inside the child, never on top
+ *   of its parent's.
+ * - **Outside** when no stretch fits — width alone decides: ONE label centred on the cut, BELOW
+ *   the shaft, its glyph top a pad under the lowest outer surface over its top-level cut on the
+ *   bottom side. Outside labels that would overlap are spread apart by the least total movement
+ *   that clears them, keeping their AFT→FWD order.
+ *
+ * Horizontal quantities ([glyphWidthMm], [padMm]) are axial shaft mm; vertical ones
+ * ([glyphHeightMm], [padDiaMm]) are in the draw site's Ø units — a value `d` whose `rPx(d)` is
+ * that height — because a sheet's two scales differ. A notch with no entry in [numbers] (a draft
+ * not yet in the record) or no length gets no label.
+ */
+fun undercutCutNumberPlacements(
+    notches: List<UndercutNotch>,
+    numbers: Map<String, Int>,
+    glyphWidthMm: (String) -> Float,
+    glyphHeightMm: Float,
+    padMm: Float,
+    padDiaMm: Float = padMm,
+): List<UndercutCutNumberPlacement> {
+    val eps = UNDERCUT_SPAN_EPS_MM
+    val live = notches.filter { numbers[it.id] != null && it.endMm - it.startMm > eps }
+    if (live.isEmpty()) return emptyList()
+    val spanOf = live.associate { it.id to UndercutSpanMm(it.id, it.startMm, it.endMm) }
+
+    val placed = live.flatMap { n ->
+        val label = numbers.getValue(n.id).toString()
+        val span = spanOf.getValue(n.id)
+        val inner = live.filter { m -> m.id != n.id && undercutSpanContains(span, spanOf.getValue(m.id)) }
+        val needW = glyphWidthMm(label) + 2f * padMm
+        val pieces = freeStretches(n.startMm, n.endMm, inner.map { it.startMm to it.endMm })
+            .filter { (a, b) -> b - a >= needW }
+        if (pieces.isNotEmpty()) {
+            pieces.map { (a, b) ->
+                UndercutCutNumberPlacement(n.id, label, (a + b) / 2f, glyphHeightMm / 2f, inside = true)
+            }
+        } else {
+            // The outermost surface over the cut's top-level ancestor — the lowest on the bottom
+            // side: a nested cut's own surface points sit on its parent's floor, not on the
+            // shaft's outside.
+            val root = live
+                .filter { m -> m.id != n.id && undercutSpanContains(spanOf.getValue(m.id), span) }
+                .maxByOrNull { it.endMm - it.startMm } ?: n
+            val surfaceDia = root.profiles.flatMap { it.surface }.maxOfOrNull { it.diaMm } ?: n.floorDiaMm
+            listOf(
+                UndercutCutNumberPlacement(
+                    n.id, label, (n.startMm + n.endMm) / 2f,
+                    baselineDiaMm = surfaceDia + padDiaMm + glyphHeightMm,
+                    inside = false,
+                ),
+            )
+        }
+    }
+
+    // Spread the outside row: isotonic fit (pool adjacent violators) of the wanted centres
+    // shifted by the cumulative minimum spacing — the smallest squared movement that leaves
+    // every neighbour pair at least half-width + half-width + a pad apart, order kept.
+    val outside = placed.withIndex().filter { !it.value.inside }.sortedBy { it.value.xMm }
+    if (outside.size < 2) return placed
+    val widths = outside.map { glyphWidthMm(it.value.label) }
+    val offsets = FloatArray(outside.size)
+    for (i in 1 until outside.size) {
+        offsets[i] = offsets[i - 1] + (widths[i - 1] + widths[i]) / 2f + padMm
+    }
+    val fitted = isotonicFit(FloatArray(outside.size) { outside[it].value.xMm - offsets[it] })
+    val result = placed.toMutableList()
+    outside.forEachIndexed { k, iv -> result[iv.index] = iv.value.copy(xMm = fitted[k] + offsets[k]) }
+    return result
+}
+
+/**
+ * The stretches of `[startMm, endMm]` not covered by [blocked], AFT → FWD, each of positive
+ * length. With nothing blocked it is the whole span.
+ */
+private fun freeStretches(
+    startMm: Float,
+    endMm: Float,
+    blocked: List<Pair<Float, Float>>,
+): List<Pair<Float, Float>> {
+    val eps = UNDERCUT_SPAN_EPS_MM
+    val out = mutableListOf<Pair<Float, Float>>()
+    var cursor = startMm
+    blocked.sortedBy { it.first }.forEach { (a, b) ->
+        if (a - cursor > eps) out += cursor to a
+        cursor = max(cursor, b)
+    }
+    if (endMm - cursor > eps) out += cursor to endMm
+    return out
+}
+
+/** Least-squares non-decreasing fit of [values] (pool adjacent violators). */
+private fun isotonicFit(values: FloatArray): FloatArray {
+    val means = ArrayList<Float>()
+    val counts = ArrayList<Int>()
+    values.forEach { v ->
+        means.add(v); counts.add(1)
+        while (means.size >= 2 && means[means.size - 2] > means[means.size - 1]) {
+            val n2 = counts.removeAt(counts.size - 1)
+            val m2 = means.removeAt(means.size - 1)
+            val n1 = counts[counts.size - 1]
+            val m1 = means[means.size - 1]
+            means[means.size - 1] = (m1 * n1 + m2 * n2) / (n1 + n2)
+            counts[counts.size - 1] = n1 + n2
+        }
+    }
+    val out = FloatArray(values.size)
+    var i = 0
+    means.forEachIndexed { b, m -> repeat(counts[b]) { out[i++] = m } }
+    return out
+}

@@ -1,1 +1,150 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZW9tCgppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuU2hhZnRTcGVjCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbC5UYXBlcgppbXBvcnQga290bGluLm1hdGguYWJzCgpwcml2YXRlIGNvbnN0IHZhbCBFUFNfTU0gPSAxZS0zCgovLyBUb2xlcmFuY2UgZm9yIG1hdGNoaW5nIHRhcGVyIGVuZHBvaW50cyB0byBzaGFmdCBlbmRzIC8gdGhyZWFkIHNob3VsZGVycy4KLy8gU2hhcmVkIHdpdGggU2hhZnRQZGZDb21wb3NlciB2aWEgYGludGVybmFsYCB2aXNpYmlsaXR5IOKAlCBvbmx5IG9uZSBkZWZpbml0aW9uIGV4aXN0cy4KY29uc3QgdmFsIEVORF9FUFNfTU0gPSAwLjUKCnByaXZhdGUgZnVuIGZpbmRBZnRFbmRUaHJlYWQoc3BlYzogU2hhZnRTcGVjKTogY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuVGhyZWFkcz8gewogICAgLy8gQ29vcmRpbmF0ZS1hbmNob3JlZCBzZWxlY3Rpb24gb25seTogYW4gQUZUIGVuZC1hdHRhY2hlZCB0aHJlYWQgbXVzdCBzdGFydCBhdCB4PTAgKHdpdGhpbiBlcHNpbG9uKS4KICAgIC8vIFRoaXMgYXZvaWRzIGFueSBsaXN0LW9yZGVyIGRlcGVuZGVuY2Ugb3IgImZpcnN0IGFkamFjZW50IiBoZXVyaXN0aWNzLgogICAgdmFsIGNhbmRpZGF0ZXMgPSBzcGVjLnRocmVhZHMuYXNTZXF1ZW5jZSgpLmZpbHRlciB7IHRoIC0+CiAgICAgICAgYWJzKHRoLnN0YXJ0RnJvbUFmdE1tLnRvRG91YmxlKCkgLSAwLjApIDw9IEVQU19NTQogICAgfQoKICAgIHJldHVybiBjYW5kaWRhdGVzCiAgICAgICAgLnNvcnRlZFdpdGgoCiAgICAgICAgICAgIGNvbXBhcmVCeTxjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbC5UaHJlYWRzPiB7IGl0LnN0YXJ0RnJvbUFmdE1tLnRvRG91YmxlKCkgfQogICAgICAgICAgICAgICAgLnRoZW5CeURlc2NlbmRpbmcgeyAoaXQuc3RhcnRGcm9tQWZ0TW0gKyBpdC5sZW5ndGhNbSkudG9Eb3VibGUoKSB9CiAgICAgICAgKQogICAgICAgIC5maXJzdE9yTnVsbCgpCn0KCnByaXZhdGUgZnVuIGZpbmRGd2RFbmRUaHJlYWQoc3BlYzogU2hhZnRTcGVjLCBvdmVyYWxsTGVuZ3RoTW06IERvdWJsZSk6IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLlRocmVhZHM/IHsKICAgIC8vIENvb3JkaW5hdGUtYW5jaG9yZWQgc2VsZWN0aW9uIG9ubHk6IGEgRldEIGVuZC1hdHRhY2hlZCB0aHJlYWQgbXVzdCBlbmQgYXQgeD1vdmVyYWxsTGVuZ3RoICh3aXRoaW4gZXBzaWxvbikuCiAgICAvLyBUaGlzIGF2b2lkcyBhbnkgbGlzdC1vcmRlciBkZXBlbmRlbmNlIG9yICJsYXN0IGFkamFjZW50IiBoZXVyaXN0aWNzLgogICAgdmFsIGNhbmRpZGF0ZXMgPSBzcGVjLnRocmVhZHMuYXNTZXF1ZW5jZSgpLmZpbHRlciB7IHRoIC0+CiAgICAgICAgdmFsIGVuZCA9ICh0aC5zdGFydEZyb21BZnRNbSArIHRoLmxlbmd0aE1tKS50b0RvdWJsZSgpCiAgICAgICAgYWJzKGVuZCAtIG92ZXJhbGxMZW5ndGhNbSkgPD0gRVBTX01NCiAgICB9CgogICAgcmV0dXJuIGNhbmRpZGF0ZXMKICAgICAgICAuc29ydGVkV2l0aCgKICAgICAgICAgICAgY29tcGFyZUJ5RGVzY2VuZGluZzxjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbC5UaHJlYWRzPiB7IChpdC5zdGFydEZyb21BZnRNbSArIGl0Lmxlbmd0aE1tKS50b0RvdWJsZSgpIH0KICAgICAgICAgICAgICAgIC50aGVuQnkgeyBpdC5zdGFydEZyb21BZnRNbS50b0RvdWJsZSgpIH0KICAgICAgICApCiAgICAgICAgLmZpcnN0T3JOdWxsKCkKfQoKLy8gVGhlIE9BTCB3aW5kb3cgYWx3YXlzIHNwYW5zIHRoZSBmdWxsIHVzZXIgaW5wdXQuIEV4Y2x1ZGluZyBhIHRocmVhZCBmcm9tIE9BTCBjaGFuZ2VzIGhvdyB0aGUKLy8gT0FMIGJyYWNrZXQgaXMgZHJhd24gKFNFVC10by1TRVQgdnMgc2hhZnQtZW5kLXRvLXNoYWZ0LWVuZCkgYnV0IG5ldmVyIG11dGF0ZXMgdGhlIG51bWJlci4KZnVuIGNvbXB1dGVPYWxXaW5kb3coc3BlYzogU2hhZnRTcGVjKTogT2FsV2luZG93IHsKICAgIHZhbCBvYWxSYXcgPSBzcGVjLm92ZXJhbGxMZW5ndGhNbS50b0RvdWJsZSgpLmNvZXJjZUF0TGVhc3QoMC4wKQogICAgcmV0dXJuIE9hbFdpbmRvdyhtZWFzdXJlU3RhcnRNbSA9IDAuMCwgbWVhc3VyZUVuZE1tID0gb2FsUmF3KQp9CgovKioKICogUmV0dXJucyB0aGUgQUZULWVuZCB0YXBlcjogYSB0YXBlciB3aG9zZSBBRlQgZmFjZSBpcyBhbmNob3JlZCB0byB4PTAgb3IgdG8gdGhlCiAqIHNob3VsZGVyIG9mIHRoZSBBRlQgZW5kIHRocmVhZCAod2hpY2hldmVyIGFwcGxpZXMpLgogKi8KcHJpdmF0ZSBmdW4gZmluZEFmdEVuZFRhcGVyRm9yU0VUKHNwZWM6IFNoYWZ0U3BlYyk6IFRhcGVyPyB7CiAgICB2YWwgYWZ0VGhyZWFkID0gZmluZEFmdEVuZFRocmVhZChzcGVjKQogICAgdmFsIGFuY2hvcnMgPSBidWlsZExpc3QgewogICAgICAgIGFkZCgwLjApCiAgICAgICAgaWYgKGFmdFRocmVhZCAhPSBudWxsKSBhZGQoKGFmdFRocmVhZC5zdGFydEZyb21BZnRNbSArIGFmdFRocmVhZC5sZW5ndGhNbSkudG9Eb3VibGUoKSkKICAgIH0KICAgIHJldHVybiBzcGVjLnRhcGVycwogICAgICAgIC5hc1NlcXVlbmNlKCkKICAgICAgICAuZmlsdGVyIHsgdHAgLT4gdHAubGVuZ3RoTW0gPiBFUFNfTU0gJiYgYW5jaG9ycy5hbnkgeyBhIC0+IGFicyh0cC5zdGFydEZyb21BZnRNbS50b0RvdWJsZSgpIC0gYSkgPD0gRU5EX0VQU19NTSB9IH0KICAgICAgICAubWluQnlPck51bGwgeyBpdC5zdGFydEZyb21BZnRNbSB9Cn0KCi8qKgogKiBSZXR1cm5zIHRoZSBGV0QtZW5kIHRhcGVyOiBhIHRhcGVyIHdob3NlIEZXRCBmYWNlIGlzIGFuY2hvcmVkIHRvIHg9T0FMIG9yIHRvIHRoZQogKiBzaG91bGRlciBvZiB0aGUgRldEIGVuZCB0aHJlYWQgKHdoaWNoZXZlciBhcHBsaWVzKS4KICovCnByaXZhdGUgZnVuIGZpbmRGd2RFbmRUYXBlckZvclNFVChzcGVjOiBTaGFmdFNwZWMpOiBUYXBlcj8gewogICAgdmFsIGZ3ZFggPSBzcGVjLm92ZXJhbGxMZW5ndGhNbS50b0RvdWJsZSgpCiAgICB2YWwgZndkVGhyZWFkID0gZmluZEZ3ZEVuZFRocmVhZChzcGVjLCBvdmVyYWxsTGVuZ3RoTW0gPSBmd2RYKQogICAgdmFsIGFuY2hvcnMgPSBidWlsZExpc3QgewogICAgICAgIGFkZChmd2RYKQogICAgICAgIGlmIChmd2RUaHJlYWQgIT0gbnVsbCkgYWRkKGZ3ZFRocmVhZC5zdGFydEZyb21BZnRNbS50b0RvdWJsZSgpKQogICAgfQogICAgcmV0dXJuIHNwZWMudGFwZXJzCiAgICAgICAgLmFzU2VxdWVuY2UoKQogICAgICAgIC5maWx0ZXIgeyB0cCAtPgogICAgICAgICAgICB2YWwgZW5kWCA9ICh0cC5zdGFydEZyb21BZnRNbSArIHRwLmxlbmd0aE1tKS50b0RvdWJsZSgpCiAgICAgICAgICAgIHRwLmxlbmd0aE1tID4gRVBTX01NICYmIGFuY2hvcnMuYW55IHsgYSAtPiBhYnMoZW5kWCAtIGEpIDw9IEVORF9FUFNfTU0gfQogICAgICAgIH0KICAgICAgICAubWF4QnlPck51bGwgeyBpdC5zdGFydEZyb21BZnRNbSArIGl0Lmxlbmd0aE1tIH0KfQoKLyoqCiAqIFRoZSBpbmJvYXJkIGVuZCBvZiB0aGUgdGFwZXIgZWFjaCBlbmQncyBTLkUuVC4gc2l0cyBvbiwgaW4gbWVhc3VyZW1lbnQgc3BhY2Ug4oCUIHRoZSBlbmQgb2YgdGhlCiAqIHRhcGVyIGZhY2luZyB0aGUgbWlkZGxlIG9mIHRoZSBzaGFmdCDigJQgb3IgdGhhdCBlbmQncyBTLkUuVC4gd2hlcmUgaXQgaGFzIG5vIGVuZCB0YXBlci4gVGhlCiAqIHVuZGVyY3V0IHNoZWV0J3MgIkRyYXcgdG8gdGhlIHNoYWZ0IGVuZCIgcmVhY2ggbWVhc3VyZXMgdG8gdGhlc2UsIHNvIGEgc3RyaXAgY2xvc2UgdG8gYW4gZW5kCiAqIHRhcGVyIGRyYXdzIHRocm91Z2ggaXQgdG8gdGhlIHNoYWZ0IGVuZCB3aGF0ZXZlciB0aGUgdGFwZXIncyBsZW5ndGguCiAqLwpmdW4gZW5kVGFwZXJJbmJvYXJkUG9zaXRpb25zSW5NZWFzdXJlU3BhY2Uod2luOiBPYWxXaW5kb3csIHNwZWM6IFNoYWZ0U3BlYyk6IFNldFBvc2l0aW9ucyB7CiAgICB2YWwgc2V0cyA9IGNvbXB1dGVTZXRQb3NpdGlvbnNJbk1lYXN1cmVTcGFjZSh3aW4sIHNwZWMpCiAgICB2YWwgYWZ0ID0gZmluZEFmdEVuZFRhcGVyRm9yU0VUKHNwZWMpPy5sZXQgeyB3aW4udG9NZWFzdXJlWCgoaXQuc3RhcnRGcm9tQWZ0TW0gKyBpdC5sZW5ndGhNbSkudG9Eb3VibGUoKSkgfQogICAgdmFsIGZ3ZCA9IGZpbmRGd2RFbmRUYXBlckZvclNFVChzcGVjKT8ubGV0IHsgd2luLnRvTWVhc3VyZVgoaXQuc3RhcnRGcm9tQWZ0TW0udG9Eb3VibGUoKSkgfQogICAgcmV0dXJuIFNldFBvc2l0aW9ucyhhZnRTRVR4TW0gPSBhZnQgPzogc2V0cy5hZnRTRVR4TW0sIGZ3ZFNFVHhNbSA9IGZ3ZCA/OiBzZXRzLmZ3ZFNFVHhNbSkKfQoKLyoqCiAqIENvbXB1dGVzIEFGVC9GV0QgU0VUIHBvc2l0aW9ucyBpbiBtZWFzdXJlbWVudCBzcGFjZSBmcm9tIGFjdHVhbCB0YXBlciBnZW9tZXRyeS4KICoKICogTWVhc3VyZW1lbnRzIG9uIHRoZSBQREYgZHJhd2luZyBhbHdheXMgb3JpZ2luYXRlIGZyb20gdGhlIFNFVCAoc21hbGwgZW5kIG9mIHRhcGVyKSwKICogcmVnYXJkbGVzcyBvZiB3aGV0aGVyIGVuZCB0aHJlYWRzIGFyZSBpbmNsdWRlZCBvciBleGNsdWRlZCBmcm9tIE9BTC4gSWYgbm8gdGFwZXIKICogZXhpc3RzIGF0IGEgZ2l2ZW4gZW5kLCB0aGUgbWVhc3VyZW1lbnQgYm91bmRhcnkgZGVmYXVsdHMgdG8gdGhlIHdpbmRvdyBlZGdlICgwIG9yIG9hbE1tKS4KICoKICogVGhlIHJldHVybmVkIHBvc2l0aW9ucyBtYXkgYmUgbmVnYXRpdmUgb3IgZXhjZWVkIFtPYWxXaW5kb3cub2FsTW1dIHdoZW4gYW4gZXhjbHVkZWQKICogdGhyZWFkIHNoYXJlcyB0aGUgc2FtZSBwaHlzaWNhbCBvcmlnaW4gYXMgdGhlIHRhcGVyIChlLmcuIHRocmVhZHMgb24gdGhlIHRhcGVyIHN1cmZhY2UpLgogKi8KZnVuIGNvbXB1dGVTZXRQb3NpdGlvbnNJbk1lYXN1cmVTcGFjZSh3aW46IE9hbFdpbmRvdywgc3BlYzogU2hhZnRTcGVjKTogU2V0UG9zaXRpb25zIHsKICAgIHZhbCBhZnRUYXBlciA9IGZpbmRBZnRFbmRUYXBlckZvclNFVChzcGVjKQogICAgdmFsIGZ3ZFRhcGVyID0gZmluZEZ3ZEVuZFRhcGVyRm9yU0VUKHNwZWMpCgogICAgdmFsIGFmdFNFVCA9IGlmIChhZnRUYXBlciAhPSBudWxsKSB7CiAgICAgICAgd2luLnRvTWVhc3VyZVgoYWZ0VGFwZXIuc3RhcnRGcm9tQWZ0TW0udG9Eb3VibGUoKSkKICAgIH0gZWxzZSB7CiAgICAgICAgMC4wCiAgICB9CgogICAgdmFsIGZ3ZFNFVCA9IGlmIChmd2RUYXBlciAhPSBudWxsKSB7CiAgICAgICAgd2luLnRvTWVhc3VyZVgoKGZ3ZFRhcGVyLnN0YXJ0RnJvbUFmdE1tICsgZndkVGFwZXIubGVuZ3RoTW0pLnRvRG91YmxlKCkpCiAgICB9IGVsc2UgewogICAgICAgIHdpbi5vYWxNbQogICAgfQoKICAgIHJldHVybiBTZXRQb3NpdGlvbnMoYWZ0U0VUeE1tID0gYWZ0U0VULCBmd2RTRVR4TW0gPSBmd2RTRVQpCn0KCi8qKgogKiBXaGVyZSB0aGUgT0FMIGRpbWVuc2lvbidzIGFycm93cyBsYW5kLCBpbiBtZWFzdXJlbWVudCBzcGFjZTogYChhZnQsIGZ3ZClgLgogKgogKiBUaGUgT0FMIGxhYmVsIGlzIGFsd2F5cyB0aGUgdHlwZWQgbGVuZ3RoLCBzbyB0aGUgYXJyb3dzIGJyYWNrZXQgd2hhdCB0aGF0IG51bWJlciBtZWFzdXJlcy4gQW4KICogZW5kIHRocmVhZCBJTkNMVURFRCBpbiB0aGUgT0FMIChgIWV4Y2x1ZGVGcm9tT0FMYCkgaXMgcGFydCBvZiBpdDogdGhhdCBlbmQncyBhcnJvdyBzaXRzIG9uIHRoZQogKiBzaGFmdCBmYWNlIOKAlCAwIGZvciBhIHRocmVhZCBzdGFydGluZyBhdCAwLCB0aGUgT0FMIGZvciBvbmUgZW5kaW5nIHRoZXJlLCB3aXRoaW4gW0VORF9FUFNfTU1dLgogKiBBbnkgb3RoZXIgZW5kIChhbiBleGNsdWRlZCB0aHJlYWQsIG9yIG5vIHRocmVhZCkgcHV0cyB0aGUgYXJyb3cgb24gdGhhdCBlbmQncyBTLkUuVC4gKFtzZXRzXSksCiAqIHdoaWNoIGFuIGV4Y2x1ZGVkIHRocmVhZCBsZWF2ZXMgYXQgdGhlIHRhcGVyIGZhY2UuIFRoZSBzY2hlbWF0aWMgYW5kIHRoZSBjbGFzc2ljIHJ1bm91dCBzaGVldAogKiBib3RoIGRyYXcgdGhlaXIgT0FMIHJhaWwgZnJvbSB0aGlzOyB0aGUgY29uc29saWRhdGVkIHNoZWV0J3MgUy5FLlQuLXRvLVMuRS5ULiByYWlsIGRvZXMgbm90LgogKi8KZnVuIG9hbFJhaWxFbmRzTW0oc3BlYzogU2hhZnRTcGVjLCBzZXRzOiBTZXRQb3NpdGlvbnMsIHdpbjogT2FsV2luZG93ID0gY29tcHV0ZU9hbFdpbmRvdyhzcGVjKSk6IFBhaXI8RG91YmxlLCBEb3VibGU+IHsKICAgIHZhbCBvYWwgPSBzcGVjLm92ZXJhbGxMZW5ndGhNbS50b0RvdWJsZSgpCiAgICB2YWwgaW5jbHVkZWRBZnQgPSBzcGVjLnRocmVhZHMuYW55IHsgdCAtPgogICAgICAgICF0LmV4Y2x1ZGVGcm9tT0FMICYmIGFicyh0LnN0YXJ0RnJvbUFmdE1tLnRvRG91YmxlKCkpIDw9IEVORF9FUFNfTU0KICAgIH0KICAgIHZhbCBpbmNsdWRlZEZ3ZCA9IHNwZWMudGhyZWFkcy5hbnkgeyB0IC0+CiAgICAgICAgIXQuZXhjbHVkZUZyb21PQUwgJiYgYWJzKCh0LnN0YXJ0RnJvbUFmdE1tICsgdC5sZW5ndGhNbSkudG9Eb3VibGUoKSAtIG9hbCkgPD0gRU5EX0VQU19NTQogICAgfQogICAgdmFsIGFmdCA9IGlmIChpbmNsdWRlZEFmdCkgMC4wIGVsc2Ugc2V0cy5hZnRTRVR4TW0KICAgIHZhbCBmd2QgPSBpZiAoaW5jbHVkZWRGd2QpIHdpbi5vYWxNbSBlbHNlIHNldHMuZndkU0VUeE1tCiAgICByZXR1cm4gYWZ0IHRvIGZ3ZAp9Cg==
+package com.android.shaftschematic.geom
+
+import com.android.shaftschematic.model.ShaftSpec
+import com.android.shaftschematic.model.Taper
+import kotlin.math.abs
+
+private const val EPS_MM = 1e-3
+
+// Tolerance for matching taper endpoints to shaft ends / thread shoulders.
+// Shared with ShaftPdfComposer via `internal` visibility — only one definition exists.
+const val END_EPS_MM = 0.5
+
+private fun findAftEndThread(spec: ShaftSpec): com.android.shaftschematic.model.Threads? {
+    // Coordinate-anchored selection only: an AFT end-attached thread must start at x=0 (within epsilon).
+    // This avoids any list-order dependence or "first adjacent" heuristics.
+    val candidates = spec.threads.asSequence().filter { th ->
+        abs(th.startFromAftMm.toDouble() - 0.0) <= EPS_MM
+    }
+
+    return candidates
+        .sortedWith(
+            compareBy<com.android.shaftschematic.model.Threads> { it.startFromAftMm.toDouble() }
+                .thenByDescending { (it.startFromAftMm + it.lengthMm).toDouble() }
+        )
+        .firstOrNull()
+}
+
+private fun findFwdEndThread(spec: ShaftSpec, overallLengthMm: Double): com.android.shaftschematic.model.Threads? {
+    // Coordinate-anchored selection only: a FWD end-attached thread must end at x=overallLength (within epsilon).
+    // This avoids any list-order dependence or "last adjacent" heuristics.
+    val candidates = spec.threads.asSequence().filter { th ->
+        val end = (th.startFromAftMm + th.lengthMm).toDouble()
+        abs(end - overallLengthMm) <= EPS_MM
+    }
+
+    return candidates
+        .sortedWith(
+            compareByDescending<com.android.shaftschematic.model.Threads> { (it.startFromAftMm + it.lengthMm).toDouble() }
+                .thenBy { it.startFromAftMm.toDouble() }
+        )
+        .firstOrNull()
+}
+
+// The OAL window always spans the full user input. Excluding a thread from OAL changes how the
+// OAL bracket is drawn (SET-to-SET vs shaft-end-to-shaft-end) but never mutates the number.
+fun computeOalWindow(spec: ShaftSpec): OalWindow {
+    val oalRaw = spec.overallLengthMm.toDouble().coerceAtLeast(0.0)
+    return OalWindow(measureStartMm = 0.0, measureEndMm = oalRaw)
+}
+
+/**
+ * Returns the AFT-end taper: a taper whose AFT face is anchored to x=0 or to the
+ * shoulder of the AFT end thread (whichever applies).
+ */
+private fun findAftEndTaperForSET(spec: ShaftSpec): Taper? {
+    val aftThread = findAftEndThread(spec)
+    val anchors = buildList {
+        add(0.0)
+        if (aftThread != null) add((aftThread.startFromAftMm + aftThread.lengthMm).toDouble())
+    }
+    return spec.tapers
+        .asSequence()
+        .filter { tp -> tp.lengthMm > EPS_MM && anchors.any { a -> abs(tp.startFromAftMm.toDouble() - a) <= END_EPS_MM } }
+        .minByOrNull { it.startFromAftMm }
+}
+
+/**
+ * Returns the FWD-end taper: a taper whose FWD face is anchored to x=OAL or to the
+ * shoulder of the FWD end thread (whichever applies).
+ */
+private fun findFwdEndTaperForSET(spec: ShaftSpec): Taper? {
+    val fwdX = spec.overallLengthMm.toDouble()
+    val fwdThread = findFwdEndThread(spec, overallLengthMm = fwdX)
+    val anchors = buildList {
+        add(fwdX)
+        if (fwdThread != null) add(fwdThread.startFromAftMm.toDouble())
+    }
+    return spec.tapers
+        .asSequence()
+        .filter { tp ->
+            val endX = (tp.startFromAftMm + tp.lengthMm).toDouble()
+            tp.lengthMm > EPS_MM && anchors.any { a -> abs(endX - a) <= END_EPS_MM }
+        }
+        .maxByOrNull { it.startFromAftMm + it.lengthMm }
+}
+
+/**
+ * The inboard end of the taper each end's S.E.T. sits on, in measurement space — the end of the
+ * taper facing the middle of the shaft — or that end's S.E.T. where it has no end taper. The
+ * undercut sheet's "Draw to the shaft end" reach measures to these, so a strip close to an end
+ * taper draws through it to the shaft end whatever the taper's length.
+ */
+fun endTaperInboardPositionsInMeasureSpace(win: OalWindow, spec: ShaftSpec): SetPositions {
+    val sets = computeSetPositionsInMeasureSpace(win, spec)
+    val aft = findAftEndTaperForSET(spec)?.let { win.toMeasureX((it.startFromAftMm + it.lengthMm).toDouble()) }
+    val fwd = findFwdEndTaperForSET(spec)?.let { win.toMeasureX(it.startFromAftMm.toDouble()) }
+    return SetPositions(aftSETxMm = aft ?: sets.aftSETxMm, fwdSETxMm = fwd ?: sets.fwdSETxMm)
+}
+
+/**
+ * Computes AFT/FWD SET positions in measurement space from actual taper geometry.
+ *
+ * Measurements on the PDF drawing always originate from the SET (small end of taper),
+ * regardless of whether end threads are included or excluded from OAL. If no taper
+ * exists at a given end, the measurement boundary defaults to the window edge (0 or oalMm).
+ *
+ * The returned positions may be negative or exceed [OalWindow.oalMm] when an excluded
+ * thread shares the same physical origin as the taper (e.g. threads on the taper surface).
+ */
+fun computeSetPositionsInMeasureSpace(win: OalWindow, spec: ShaftSpec): SetPositions {
+    val aftTaper = findAftEndTaperForSET(spec)
+    val fwdTaper = findFwdEndTaperForSET(spec)
+
+    val aftSET = if (aftTaper != null) {
+        win.toMeasureX(aftTaper.startFromAftMm.toDouble())
+    } else {
+        0.0
+    }
+
+    val fwdSET = if (fwdTaper != null) {
+        win.toMeasureX((fwdTaper.startFromAftMm + fwdTaper.lengthMm).toDouble())
+    } else {
+        win.oalMm
+    }
+
+    return SetPositions(aftSETxMm = aftSET, fwdSETxMm = fwdSET)
+}
+
+/**
+ * Where the OAL dimension's arrows land, in measurement space: `(aft, fwd)`.
+ *
+ * The OAL label is always the typed length, so the arrows bracket what that number measures. An
+ * end thread INCLUDED in the OAL (`!excludeFromOAL`) is part of it: that end's arrow sits on the
+ * shaft face — 0 for a thread starting at 0, the OAL for one ending there, within [END_EPS_MM].
+ * Any other end (an excluded thread, or no thread) puts the arrow on that end's S.E.T. ([sets]),
+ * which an excluded thread leaves at the taper face. The schematic and the classic runout sheet
+ * both draw their OAL rail from this; the consolidated sheet's S.E.T.-to-S.E.T. rail does not.
+ */
+fun oalRailEndsMm(spec: ShaftSpec, sets: SetPositions, win: OalWindow = computeOalWindow(spec)): Pair<Double, Double> {
+    val oal = spec.overallLengthMm.toDouble()
+    val includedAft = spec.threads.any { t ->
+        !t.excludeFromOAL && abs(t.startFromAftMm.toDouble()) <= END_EPS_MM
+    }
+    val includedFwd = spec.threads.any { t ->
+        !t.excludeFromOAL && abs((t.startFromAftMm + t.lengthMm).toDouble() - oal) <= END_EPS_MM
+    }
+    val aft = if (includedAft) 0.0 else sets.aftSETxMm
+    val fwd = if (includedFwd) win.oalMm else sets.fwdSETxMm
+    return aft to fwd
+}

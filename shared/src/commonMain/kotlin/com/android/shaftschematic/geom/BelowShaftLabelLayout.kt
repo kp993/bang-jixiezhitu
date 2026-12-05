@@ -1,1 +1,173 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZW9tCgppbXBvcnQga290bGluLm1hdGguYWJzCgovKioKICogQmVsb3dTaGFmdExhYmVsTGF5b3V0IOKAlCBPTkUgY29sbGlzaW9uIHNwYWNlIGZvciBldmVyeXRoaW5nIHRoZSBzY2hlbWF0aWMgcHJpbnRzIEJFTE9XIHRoZSBzaGFmdC4KICoKICogVHdvIGluZGVwZW5kZW50IHBhc3NlcyBoYW5nIHRleHQgdW5kZXIgdGhlIGRyYXdpbmc6IHRoZSDDmCBjYWxsb3V0cyAobGVhZGVyICsgdmFsdWUsIHRpZXJlZCBieQogKiBbRGlhbWV0ZXJDYWxsb3V0TGF5b3V0XSkgYW5kIHRoZSBjb21wb25lbnQtbmFtZSBsYWJlbHMuIEJvdGggYW5jaG9yIG9uIGEgY29tcG9uZW50J3MgQ0VOVEVSLCBzbwogKiBhIGNvbXBvbmVudCB0aGF0IHNob3dzIGEgbmFtZSBhbmQgYSDDmCBhaW1zIGJvdGggc3RyaW5ncyBhdCB0aGUgc2FtZSB4IOKAlCB0aGV5IHByaW50ZWQgb3ZlciBlYWNoCiAqIG90aGVyIG9uIGFueSBzaGVldCB0aGF0IGVsZWN0ZWQgYm90aC4gVHJhY2tpbmcgY29sbGlzaW9ucyBwZXIgcGFzcyBpcyBibGluZCBleGFjdGx5IHdoZXJlIHRoZQogKiB0d28gbWVldCwgc28gdGhlIG5hbWUgbGFiZWxzIGFyZSBwbGFjZWQgYWdhaW5zdCB0aGUgY2FsbG91dHMgYXMgb2JzdGFjbGVzLCBpbiBvbmUgcGFzcywgaGVyZS4KICoKICogU2FtZSBwb3N0dXJlIGFuZCB0aGUgc2FtZSByZXNvbHV0aW9uIG9yZGVyIGFzIFtEaW1lbnNpb25SYWlsTGF5b3V0XToKICogIDEuICoqc2xpZGUgdGhlIGxhYmVsIGhvcml6b250YWxseSBhbG9uZyBpdHMgb3duIGNvbXBvbmVudCdzIHNwYW4qKiDigJQgc21hbGxlc3Qgc2hpZnQgZnJvbSB0aGUKICogICAgIGNlbnRlcmVkIHBvc2l0aW9uIHRoYXQgY2xlYXJzIGV2ZXJ5IG9ic3RhY2xlLiBBIG5hbWUgc3RheXMgbGVnaWJsZSBhbnl3aGVyZSBvdmVyIGl0cyBvd24KICogICAgIGNvbXBvbmVudCwgc28gdGhpcyBpcyBuZWFybHkgZnJlZSBhbmQgY29zdHMgbm8gdmVydGljYWwgcm9vbTsKICogIDIuIG9ubHkgd2hlbiBubyBzbGlkZSBmaXRzLCAqKmRyb3AgdG8gdGhlIG5leHQgcm93KiogYmVsb3cuCiAqCiAqIFB1cmVseSBnZW9tZXRyaWM6IGV2ZXJ5IGlucHV0IGlzIGFuIGFscmVhZHktbWVhc3VyZWQgb3V0cHV0LXVuaXQgKHB0KSBmbG9hdCwgc28gdGhlIGVuZ2luZQogKiBjYXJyaWVzIG5vIFthbmRyb2lkLmdyYXBoaWNzLlBhaW50XSBhbmQgZm9sbG93cyB0aGUgYGdlb20vYCBjb252ZW50aW9uIOKAlCBubyBBbmRyb2lkIGltcG9ydHMsIG5vCiAqIGBwZGZgL2B1aWAgZGVwZW5kZW5jeSwgdW5pdC10ZXN0YWJsZSBvbiB0aGUgSlZNLiBUaGUgY2FsbGVyIG93bnMgdGhlIHBpeGVscyBhbmQgdGhlIG1ldHJpY3MuCiAqLwpvYmplY3QgQmVsb3dTaGFmdExhYmVsTGF5b3V0IHsKCiAgICAvKioKICAgICAqIEhvcml6b250YWwgY2xlYXJhbmNlIGtlcHQgYmV0d2VlbiBhIGxhYmVsIGFuZCBhbnl0aGluZyBpdCBpcyBwbGFjZWQgYmVzaWRlIOKAlCBhbm90aGVyIG5hbWUsCiAgICAgKiBhIMOYIHZhbHVlLCBhIGxlYWRlciAocHQpLiBJdCBtdXN0IHJlYWQgYXMgYSBTRVBBUkFUSU9OLCBub3QgYSB3b3JkIHNwYWNlOiBhdCAzIHB0IChvbmUKICAgICAqIHNwYWNlIG9mIHRoZSAxMCBwdCBsYWJlbCBmYWNlKSB0d28gbmVpZ2hib3VyaW5nIG5hbWVzIHByaW50ZWQgYXMgb25lIHJ1biwgIkFGVCBUaHJlYWQgQUZUCiAgICAgKiBUYXBlciIsIGFuZCBhIGxpbmVyJ3Mgw5ggc2F0IGFnYWluc3QgaXRzIG5hbWUgYXMgIlNlYWwgc2xlZXZlIMOYIDkuMzcw4oCzIiAob24tZGV2aWNlIHJlcG9ydCkuCiAgICAgKiBBYm91dCB0aHJlZSB3b3JkIHNwYWNlcyBvZiB0aGF0IGZhY2UuCiAgICAgKi8KICAgIGNvbnN0IHZhbCBQQURfWDogRmxvYXQgPSA4ZgoKICAgIC8qKiBQb3NpdGlvbnMgdGhhdCBkaWZmZXIgYnkgbGVzcyB0aGFuIHRoaXMgYXJlIHRoZSBzYW1lIHBvc2l0aW9uIChwdCkuICovCiAgICBwcml2YXRlIGNvbnN0IHZhbCBFUFMgPSAxZS0zZgoKICAgIC8qKiBBbiBvY2N1cGllZCByZWN0YW5nbGUgYmVsb3cgdGhlIHNoYWZ0IOKAlCBhIGNhbGxvdXQncyB2YWx1ZSBib3gsIG9yIG9uZSBvZiBpdHMgbGVhZGVyIGxpbmVzLiAqLwogICAgZGF0YSBjbGFzcyBCb3godmFsIGxlZnQ6IEZsb2F0LCB2YWwgcmlnaHQ6IEZsb2F0LCB2YWwgdG9wOiBGbG9hdCwgdmFsIGJvdHRvbTogRmxvYXQpCgogICAgLyoqIFRoZSB2ZXJ0aWNhbCBiYW5kIG9uZSBsYWJlbCByb3cgb2NjdXBpZXMgKHRoZSByb3cncyB0ZXh0IGJveCwgYXNjZW50IHRvIGRlc2NlbnQpLiAqLwogICAgZGF0YSBjbGFzcyBSb3dCYW5kKHZhbCB0b3A6IEZsb2F0LCB2YWwgYm90dG9tOiBGbG9hdCkKCiAgICAvKioKICAgICAqIE9uZSBsYWJlbCBhc2tpbmcgZm9yIHJvb20uCiAgICAgKgogICAgICogQHByb3BlcnR5IHdpZHRoIG1lYXN1cmVkIGFkdmFuY2Ugd2lkdGggb2YgdGhlIHRleHQuCiAgICAgKiBAcHJvcGVydHkgcHJlZmVycmVkTGVmdCB3aGVyZSB0aGUgbGFiZWwgd2FudHMgdG8gc3RhcnQg4oCUIGNlbnRlcmVkIG92ZXIgaXRzIGNvbXBvbmVudC4KICAgICAqIEBwcm9wZXJ0eSBtaW5MZWZ0IGxlZnQgYm91bmQgb2YgdGhlIHdpbmRvdyBpdCBtYXkgc2xpZGUgaW5zaWRlIChpdHMgb3duIHNwYW4sIHdpZGVuZWQgdG8KICAgICAqICAgY29udGFpbiB0aGUgY2VudGVyZWQgcG9zaXRpb24sIGFscmVhZHkgY2xhbXBlZCB0byB0aGUgY29udGVudCByZWN0IGJ5IHRoZSBjYWxsZXIpLgogICAgICogQHByb3BlcnR5IG1heFJpZ2h0IHJpZ2h0IGJvdW5kIG9mIHRoYXQgd2luZG93LgogICAgICovCiAgICBkYXRhIGNsYXNzIFJlcXVlc3QoCiAgICAgICAgdmFsIHdpZHRoOiBGbG9hdCwKICAgICAgICB2YWwgcHJlZmVycmVkTGVmdDogRmxvYXQsCiAgICAgICAgdmFsIG1pbkxlZnQ6IEZsb2F0LAogICAgICAgIHZhbCBtYXhSaWdodDogRmxvYXQsCiAgICApCgogICAgLyoqCiAgICAgKiBXaGVyZSBhIGxhYmVsIGxhbmRlZC4KICAgICAqCiAgICAgKiBAcHJvcGVydHkgbGVmdCB0aGUgZHJhd24gbGVmdCBlZGdlLgogICAgICogQHByb3BlcnR5IHJvdyBpbmRleCBpbnRvIHRoZSBjYWxsZXIncyBiYW5kcy4KICAgICAqIEBwcm9wZXJ0eSBmaXR0ZWQgZmFsc2Ugd2hlbiBub3RoaW5nIGNsZWFyZWQgYW5kIHRoZSBsYWJlbCB0b29rIHRoZSBsZWFzdC1iYWQgcm93IGFueXdheS4KICAgICAqICAgQSBjYWxsZXIgd2l0aCBhIGxldmVyIHRvIHB1bGwg4oCUIHNtYWxsZXIgdGV4dCwgYW5vdGhlciByb3cg4oCUIHJlYWRzIHRoaXMgYW5kIHJldHJpZXM7IG9uZQogICAgICogICB3aXRob3V0IGl0IHByaW50cyB0aGUgbGVhc3QtYmFkIHBsYWNlbWVudCwgd2hpY2ggaXMgc3RpbGwgYmV0dGVyIHRoYW4gYSBkcm9wcGVkIGxhYmVsLgogICAgICovCiAgICBkYXRhIGNsYXNzIFBsYWNlbWVudCh2YWwgbGVmdDogRmxvYXQsIHZhbCByb3c6IEludCwgdmFsIGZpdHRlZDogQm9vbGVhbiA9IHRydWUpCgogICAgLyoqCiAgICAgKiBQbGFjZXMgZXZlcnkgbGFiZWwgc28gaXQgY2xlYXJzIFtvYnN0YWNsZXNdIGFuZCBldmVyeSBvdGhlciBsYWJlbC4KICAgICAqCiAgICAgKiBMYWJlbHMgYXJlIGNvbnNpZGVyZWQgbGVmdC10by1yaWdodCAoZGV0ZXJtaW5pc3RpYyBmb3IgZXF1YWwgaW5wdXRzKSBidXQgdGhlIHJlc3VsdCBpcwogICAgICogcGFyYWxsZWwgdG8gW3JlcXVlc3RzXS4gQSBsYWJlbCB0aGF0IGZpdHMgbm93aGVyZSDigJQgZXZlcnkgcm93IGJsb2NrZWQgYWNyb3NzIGl0cyB3aG9sZQogICAgICogd2luZG93LCB3aGljaCBuZWVkcyBhIGNyb3dkZWQgc2hlZXQgQU5EIG5vIHZlcnRpY2FsIHJvb20gbGVmdCDigJQgdGFrZXMgdGhlIHJvdyB3aGVyZSBpdAogICAgICogb3ZlcmxhcHMgbGVhc3QsIGF0IGl0cyBwcmVmZXJyZWQgcG9zaXRpb246IHRoZSBsZWFzdC1iYWQgcGxhY2VtZW50LCBuZXZlciBhIGRyb3BwZWQgbGFiZWwKICAgICAqICh0aGUgZGVnZW5lcmF0ZSBydWxlIFtEaWFtZXRlckNhbGxvdXRMYXlvdXQuYXNzaWduVGllcnNdIGFscmVhZHkgZm9sbG93cykuCiAgICAgKgogICAgICogQHBhcmFtIHJvd3MgdGhlIHZlcnRpY2FsIGJhbmRzIGF2YWlsYWJsZSwgbmVhcmVzdCB0aGUgc2hhZnQgZmlyc3QuIEVtcHR5IHJvd3MgaW4g4oaSIGV2ZXJ5CiAgICAgKiAgIGxhYmVsIHBsYWNlZCBvbiByb3cgMCBhdCBpdHMgcHJlZmVycmVkIHBvc2l0aW9uIChub3RoaW5nIHRvIHNvbHZlIGFnYWluc3QpLgogICAgICovCiAgICBmdW4gcGxhY2UoCiAgICAgICAgcmVxdWVzdHM6IExpc3Q8UmVxdWVzdD4sCiAgICAgICAgb2JzdGFjbGVzOiBMaXN0PEJveD4sCiAgICAgICAgcm93czogTGlzdDxSb3dCYW5kPiwKICAgICAgICBwYWRYOiBGbG9hdCA9IFBBRF9YLAogICAgKTogTGlzdDxQbGFjZW1lbnQ+IHsKICAgICAgICBpZiAocmVxdWVzdHMuaXNFbXB0eSgpKSByZXR1cm4gZW1wdHlMaXN0KCkKICAgICAgICBpZiAocm93cy5pc0VtcHR5KCkpIHJldHVybiByZXF1ZXN0cy5tYXAgeyBQbGFjZW1lbnQoaXQucHJlZmVycmVkTGVmdCwgMCwgZml0dGVkID0gZmFsc2UpIH0KCiAgICAgICAgLy8gT2JzdGFjbGVzIHRoYXQgbWF0dGVyIHRvIGVhY2ggcm93OiB0aGUgb25lcyB3aG9zZSBiYW5kIG92ZXJsYXBzIHRoYXQgcm93J3MgYmFuZC4KICAgICAgICB2YWwgcGVyUm93T2JzdGFjbGVzID0gcm93cy5tYXAgeyBiYW5kIC0+CiAgICAgICAgICAgIG9ic3RhY2xlcy5maWx0ZXIgeyBpdC5ib3R0b20gPiBiYW5kLnRvcCAmJiBpdC50b3AgPCBiYW5kLmJvdHRvbSB9CiAgICAgICAgICAgICAgICAubWFwIHsgaXQubGVmdCB0byBpdC5yaWdodCB9CiAgICAgICAgfQogICAgICAgIC8vIExhYmVscyBhbHJlYWR5IHBsYWNlZCBvbiBlYWNoIHJvdywgd2hpY2ggYmxvY2sgdGhlIG9uZXMgYWZ0ZXIgdGhlbS4KICAgICAgICB2YWwgcGxhY2VkT25Sb3cgPSByb3dzLm1hcCB7IG11dGFibGVMaXN0T2Y8UGFpcjxGbG9hdCwgRmxvYXQ+PigpIH0KCiAgICAgICAgdmFsIHJlc3VsdCA9IGFycmF5T2ZOdWxsczxQbGFjZW1lbnQ+KHJlcXVlc3RzLnNpemUpCiAgICAgICAgdmFsIG9yZGVyID0gcmVxdWVzdHMuaW5kaWNlcy5zb3J0ZWRXaXRoKAogICAgICAgICAgICBjb21wYXJlQnkoeyByZXF1ZXN0c1tpdF0ucHJlZmVycmVkTGVmdCB9LCB7IGl0IH0pCiAgICAgICAgKQoKICAgICAgICBmb3IgKGlkeCBpbiBvcmRlcikgewogICAgICAgICAgICB2YWwgcmVxID0gcmVxdWVzdHNbaWR4XQogICAgICAgICAgICB2YXIgcGxhY2VtZW50OiBQbGFjZW1lbnQ/ID0gbnVsbAogICAgICAgICAgICBmb3IgKHJvdyBpbiByb3dzLmluZGljZXMpIHsKICAgICAgICAgICAgICAgIHZhbCBsZWZ0ID0gYmVzdExlZnQocmVxLCBwZXJSb3dPYnN0YWNsZXNbcm93XSArIHBsYWNlZE9uUm93W3Jvd10sIHBhZFgpID86IGNvbnRpbnVlCiAgICAgICAgICAgICAgICBwbGFjZW1lbnQgPSBQbGFjZW1lbnQobGVmdCwgcm93KQogICAgICAgICAgICAgICAgYnJlYWsKICAgICAgICAgICAgfQogICAgICAgICAgICBpZiAocGxhY2VtZW50ID09IG51bGwpIHsKICAgICAgICAgICAgICAgIC8vIERlZ2VuZXJhdGU6IG5vdGhpbmcgZml0cyBhbnl3aGVyZS4gVGFrZSB0aGUgcm93IHRoaXMgbGFiZWwgb3ZlcmxhcHMgbGVhc3QgYXQgaXRzCiAgICAgICAgICAgICAgICAvLyBwcmVmZXJyZWQgcG9zaXRpb24sIHNvIHRoZSBkYW1hZ2UgaXMgb25lIGNsaXBwZWQgd29yZCByYXRoZXIgdGhhbiBhIHN0YWNrIG9mIHRoZW0uCiAgICAgICAgICAgICAgICB2YWwgYmVzdCA9IHJvd3MuaW5kaWNlcy5taW5CeU9yTnVsbCB7IHJvdyAtPgogICAgICAgICAgICAgICAgICAgIG92ZXJsYXBBdChyZXEucHJlZmVycmVkTGVmdCwgcmVxLndpZHRoLCBwZXJSb3dPYnN0YWNsZXNbcm93XSArIHBsYWNlZE9uUm93W3Jvd10pCiAgICAgICAgICAgICAgICB9ID86IDAKICAgICAgICAgICAgICAgIHBsYWNlbWVudCA9IFBsYWNlbWVudChyZXEucHJlZmVycmVkTGVmdCwgYmVzdCwgZml0dGVkID0gZmFsc2UpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgcGxhY2VkT25Sb3dbcGxhY2VtZW50LnJvd10uYWRkKHBsYWNlbWVudC5sZWZ0IHRvIHBsYWNlbWVudC5sZWZ0ICsgcmVxLndpZHRoKQogICAgICAgICAgICByZXN1bHRbaWR4XSA9IHBsYWNlbWVudAogICAgICAgIH0KICAgICAgICByZXR1cm4gcmVzdWx0Lm1hcCB7IGl0ISEgfQogICAgfQoKICAgIC8qKgogICAgICogVGhlIGZlYXNpYmxlIGxlZnQgZWRnZSBjbG9zZXN0IHRvIFtSZXF1ZXN0LnByZWZlcnJlZExlZnRdLCBvciBudWxsIHdoZW4gdGhlIGxhYmVsIGNhbm5vdAogICAgICogY2xlYXIgW2Jsb2NrZXJzXSBhbnl3aGVyZSBpbnNpZGUgaXRzIHdpbmRvdy4KICAgICAqCiAgICAgKiBBIGxlZnQgZWRnZSBgeGAgY29sbGlkZXMgd2l0aCBhIGJsb2NrZXIgYFtsLCByXWAgZXhhY3RseSB3aGVuIGB4IDwgciArIHBhZFhgIGFuZAogICAgICogYHggKyB3aWR0aCA+IGwgLSBwYWRYYCwgc28gZWFjaCBibG9ja2VyIGZvcmJpZHMgdGhlIE9QRU4gaW50ZXJ2YWwKICAgICAqIGAobCAtIHBhZFggLSB3aWR0aCwgciArIHBhZFgpYCBvZiBsZWZ0IGVkZ2VzLiBNZXJnaW5nIHRob3NlIHR1cm5zIHRoZSBzZWFyY2ggaW50byAidGhlIHBvaW50CiAgICAgKiBuZWFyZXN0IHRoZSBwcmVmZXJyZWQgb25lIHRoYXQgaXMgb3V0c2lkZSBhIHVuaW9uIG9mIGludGVydmFscyIg4oCUIHRoZSBjYW5kaWRhdGVzIGFyZSB0aGUKICAgICAqIHByZWZlcnJlZCBwb3NpdGlvbiBpdHNlbGYgYW5kIHRoZSBlZGdlcyBvZiB0aGUgbWVyZ2VkIGludGVydmFscywgYWxsIGNsYW1wZWQgdG8gdGhlIHdpbmRvdy4KICAgICAqLwogICAgcHJpdmF0ZSBmdW4gYmVzdExlZnQocmVxOiBSZXF1ZXN0LCBibG9ja2VyczogTGlzdDxQYWlyPEZsb2F0LCBGbG9hdD4+LCBwYWRYOiBGbG9hdCk6IEZsb2F0PyB7CiAgICAgICAgdmFsIGxvID0gcmVxLm1pbkxlZnQKICAgICAgICB2YWwgaGkgPSByZXEubWF4UmlnaHQgLSByZXEud2lkdGgKICAgICAgICBpZiAoaGkgPCBsbyAtIEVQUykgcmV0dXJuIG51bGwgICAvLyB3aW5kb3cgbmFycm93ZXIgdGhhbiB0aGUgbGFiZWwKCiAgICAgICAgdmFsIGZvcmJpZGRlbiA9IGJsb2NrZXJzCiAgICAgICAgICAgIC5tYXAgeyAobCwgcikgLT4gKGwgLSBwYWRYIC0gcmVxLndpZHRoKSB0byAociArIHBhZFgpIH0KICAgICAgICAgICAgLnNvcnRlZEJ5IHsgaXQuZmlyc3QgfQogICAgICAgICAgICAuZm9sZChtdXRhYmxlTGlzdE9mPFBhaXI8RmxvYXQsIEZsb2F0Pj4oKSkgeyBhY2MsIGl2IC0+CiAgICAgICAgICAgICAgICB2YWwgbGFzdCA9IGFjYy5sYXN0T3JOdWxsKCkKICAgICAgICAgICAgICAgIGlmIChsYXN0ICE9IG51bGwgJiYgaXYuZmlyc3QgPD0gbGFzdC5zZWNvbmQgKyBFUFMpIHsKICAgICAgICAgICAgICAgICAgICBhY2NbYWNjLmxhc3RJbmRleF0gPSBsYXN0LmZpcnN0IHRvIG1heE9mKGxhc3Quc2Vjb25kLCBpdi5zZWNvbmQpCiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIGFjYy5hZGQoaXYpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBhY2MKICAgICAgICAgICAgfQoKICAgICAgICBmdW4gZmVhc2libGUoeDogRmxvYXQpID0gZm9yYmlkZGVuLm5vbmUgeyAoYSwgYikgLT4geCA+IGEgKyBFUFMgJiYgeCA8IGIgLSBFUFMgfQoKICAgICAgICB2YWwgY2FuZGlkYXRlcyA9IGJ1aWxkTGlzdCB7CiAgICAgICAgICAgIGFkZChyZXEucHJlZmVycmVkTGVmdCkKICAgICAgICAgICAgZm9yYmlkZGVuLmZvckVhY2ggeyAoYSwgYikgLT4gYWRkKGEpOyBhZGQoYikgfQogICAgICAgIH0ubWFwIHsgaXQuY29lcmNlSW4obG8sIG1heE9mKGxvLCBoaSkpIH0KCiAgICAgICAgcmV0dXJuIGNhbmRpZGF0ZXMuZmlsdGVyIHsgZmVhc2libGUoaXQpIH0ubWluQnlPck51bGwgeyBhYnMoaXQgLSByZXEucHJlZmVycmVkTGVmdCkgfQogICAgfQoKICAgIC8qKiBUb3RhbCBob3Jpem9udGFsIG92ZXJsYXAgYSBsYWJlbCBvZiBbd2lkdGhdIGF0IFtsZWZ0XSBoYXMgd2l0aCBbYmxvY2tlcnNdIOKAlCB0aGUgdGllLWJyZWFrCiAgICAgKiAgZm9yIHRoZSBkZWdlbmVyYXRlIGNhc2UsIHNvICJsZWFzdCBiYWQiIGlzIG1lYXN1cmVkIHJhdGhlciB0aGFuIGd1ZXNzZWQuICovCiAgICBwcml2YXRlIGZ1biBvdmVybGFwQXQobGVmdDogRmxvYXQsIHdpZHRoOiBGbG9hdCwgYmxvY2tlcnM6IExpc3Q8UGFpcjxGbG9hdCwgRmxvYXQ+Pik6IEZsb2F0IHsKICAgICAgICB2YWwgcmlnaHQgPSBsZWZ0ICsgd2lkdGgKICAgICAgICByZXR1cm4gYmxvY2tlcnMuc3VtT2YgeyAobCwgcikgLT4KICAgICAgICAgICAgKG1pbk9mKHJpZ2h0LCByKSAtIG1heE9mKGxlZnQsIGwpKS5jb2VyY2VBdExlYXN0KDBmKS50b0RvdWJsZSgpCiAgICAgICAgfS50b0Zsb2F0KCkKICAgIH0KfQo=
+package com.android.shaftschematic.geom
+
+import kotlin.math.abs
+
+/**
+ * BelowShaftLabelLayout — ONE collision space for everything the schematic prints BELOW the shaft.
+ *
+ * Two independent passes hang text under the drawing: the Ø callouts (leader + value, tiered by
+ * [DiameterCalloutLayout]) and the component-name labels. Both anchor on a component's CENTER, so
+ * a component that shows a name and a Ø aims both strings at the same x — they printed over each
+ * other on any sheet that elected both. Tracking collisions per pass is blind exactly where the
+ * two meet, so the name labels are placed against the callouts as obstacles, in one pass, here.
+ *
+ * Same posture and the same resolution order as [DimensionRailLayout]:
+ *  1. **slide the label horizontally along its own component's span** — smallest shift from the
+ *     centered position that clears every obstacle. A name stays legible anywhere over its own
+ *     component, so this is nearly free and costs no vertical room;
+ *  2. only when no slide fits, **drop to the next row** below.
+ *
+ * Purely geometric: every input is an already-measured output-unit (pt) float, so the engine
+ * carries no [android.graphics.Paint] and follows the `geom/` convention — no Android imports, no
+ * `pdf`/`ui` dependency, unit-testable on the JVM. The caller owns the pixels and the metrics.
+ */
+object BelowShaftLabelLayout {
+
+    /**
+     * Horizontal clearance kept between a label and anything it is placed beside — another name,
+     * a Ø value, a leader (pt). It must read as a SEPARATION, not a word space: at 3 pt (one
+     * space of the 10 pt label face) two neighbouring names printed as one run, "AFT Thread AFT
+     * Taper", and a liner's Ø sat against its name as "Seal sleeve Ø 9.370″" (on-device report).
+     * About three word spaces of that face.
+     */
+    const val PAD_X: Float = 8f
+
+    /** Positions that differ by less than this are the same position (pt). */
+    private const val EPS = 1e-3f
+
+    /** An occupied rectangle below the shaft — a callout's value box, or one of its leader lines. */
+    data class Box(val left: Float, val right: Float, val top: Float, val bottom: Float)
+
+    /** The vertical band one label row occupies (the row's text box, ascent to descent). */
+    data class RowBand(val top: Float, val bottom: Float)
+
+    /**
+     * One label asking for room.
+     *
+     * @property width measured advance width of the text.
+     * @property preferredLeft where the label wants to start — centered over its component.
+     * @property minLeft left bound of the window it may slide inside (its own span, widened to
+     *   contain the centered position, already clamped to the content rect by the caller).
+     * @property maxRight right bound of that window.
+     */
+    data class Request(
+        val width: Float,
+        val preferredLeft: Float,
+        val minLeft: Float,
+        val maxRight: Float,
+    )
+
+    /**
+     * Where a label landed.
+     *
+     * @property left the drawn left edge.
+     * @property row index into the caller's bands.
+     * @property fitted false when nothing cleared and the label took the least-bad row anyway.
+     *   A caller with a lever to pull — smaller text, another row — reads this and retries; one
+     *   without it prints the least-bad placement, which is still better than a dropped label.
+     */
+    data class Placement(val left: Float, val row: Int, val fitted: Boolean = true)
+
+    /**
+     * Places every label so it clears [obstacles] and every other label.
+     *
+     * Labels are considered left-to-right (deterministic for equal inputs) but the result is
+     * parallel to [requests]. A label that fits nowhere — every row blocked across its whole
+     * window, which needs a crowded sheet AND no vertical room left — takes the row where it
+     * overlaps least, at its preferred position: the least-bad placement, never a dropped label
+     * (the degenerate rule [DiameterCalloutLayout.assignTiers] already follows).
+     *
+     * @param rows the vertical bands available, nearest the shaft first. Empty rows in → every
+     *   label placed on row 0 at its preferred position (nothing to solve against).
+     */
+    fun place(
+        requests: List<Request>,
+        obstacles: List<Box>,
+        rows: List<RowBand>,
+        padX: Float = PAD_X,
+    ): List<Placement> {
+        if (requests.isEmpty()) return emptyList()
+        if (rows.isEmpty()) return requests.map { Placement(it.preferredLeft, 0, fitted = false) }
+
+        // Obstacles that matter to each row: the ones whose band overlaps that row's band.
+        val perRowObstacles = rows.map { band ->
+            obstacles.filter { it.bottom > band.top && it.top < band.bottom }
+                .map { it.left to it.right }
+        }
+        // Labels already placed on each row, which block the ones after them.
+        val placedOnRow = rows.map { mutableListOf<Pair<Float, Float>>() }
+
+        val result = arrayOfNulls<Placement>(requests.size)
+        val order = requests.indices.sortedWith(
+            compareBy({ requests[it].preferredLeft }, { it })
+        )
+
+        for (idx in order) {
+            val req = requests[idx]
+            var placement: Placement? = null
+            for (row in rows.indices) {
+                val left = bestLeft(req, perRowObstacles[row] + placedOnRow[row], padX) ?: continue
+                placement = Placement(left, row)
+                break
+            }
+            if (placement == null) {
+                // Degenerate: nothing fits anywhere. Take the row this label overlaps least at its
+                // preferred position, so the damage is one clipped word rather than a stack of them.
+                val best = rows.indices.minByOrNull { row ->
+                    overlapAt(req.preferredLeft, req.width, perRowObstacles[row] + placedOnRow[row])
+                } ?: 0
+                placement = Placement(req.preferredLeft, best, fitted = false)
+            }
+            placedOnRow[placement.row].add(placement.left to placement.left + req.width)
+            result[idx] = placement
+        }
+        return result.map { it!! }
+    }
+
+    /**
+     * The feasible left edge closest to [Request.preferredLeft], or null when the label cannot
+     * clear [blockers] anywhere inside its window.
+     *
+     * A left edge `x` collides with a blocker `[l, r]` exactly when `x < r + padX` and
+     * `x + width > l - padX`, so each blocker forbids the OPEN interval
+     * `(l - padX - width, r + padX)` of left edges. Merging those turns the search into "the point
+     * nearest the preferred one that is outside a union of intervals" — the candidates are the
+     * preferred position itself and the edges of the merged intervals, all clamped to the window.
+     */
+    private fun bestLeft(req: Request, blockers: List<Pair<Float, Float>>, padX: Float): Float? {
+        val lo = req.minLeft
+        val hi = req.maxRight - req.width
+        if (hi < lo - EPS) return null   // window narrower than the label
+
+        val forbidden = blockers
+            .map { (l, r) -> (l - padX - req.width) to (r + padX) }
+            .sortedBy { it.first }
+            .fold(mutableListOf<Pair<Float, Float>>()) { acc, iv ->
+                val last = acc.lastOrNull()
+                if (last != null && iv.first <= last.second + EPS) {
+                    acc[acc.lastIndex] = last.first to maxOf(last.second, iv.second)
+                } else {
+                    acc.add(iv)
+                }
+                acc
+            }
+
+        fun feasible(x: Float) = forbidden.none { (a, b) -> x > a + EPS && x < b - EPS }
+
+        val candidates = buildList {
+            add(req.preferredLeft)
+            forbidden.forEach { (a, b) -> add(a); add(b) }
+        }.map { it.coerceIn(lo, maxOf(lo, hi)) }
+
+        return candidates.filter { feasible(it) }.minByOrNull { abs(it - req.preferredLeft) }
+    }
+
+    /** Total horizontal overlap a label of [width] at [left] has with [blockers] — the tie-break
+     *  for the degenerate case, so "least bad" is measured rather than guessed. */
+    private fun overlapAt(left: Float, width: Float, blockers: List<Pair<Float, Float>>): Float {
+        val right = left + width
+        return blockers.sumOf { (l, r) ->
+            (minOf(right, r) - maxOf(left, l)).coerceAtLeast(0f).toDouble()
+        }.toFloat()
+    }
+}

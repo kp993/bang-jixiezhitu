@@ -1,1 +1,209 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5zY3JlZW4KCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uYmFja2dyb3VuZAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmJvcmRlcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Cb3gKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuUm93CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LndpZHRoSW4KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5zZWxlY3Rpb24uc2VsZWN0YWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnNoYXBlLlJvdW5kZWRDb3JuZXJTaGFwZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5kcmF3LmNsaXAKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MuQ29sb3IKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuZmlsbE1heFdpZHRoCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmhlaWdodEluCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LnBhZGRpbmcKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5zZWxlY3Rpb24udG9nZ2xlYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuQ2hlY2tib3gKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkhvcml6b250YWxEaXZpZGVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5NYXRlcmlhbFRoZW1lCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9zYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLmdldFZhbHVlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUubXV0YWJsZVN0YXRlT2YKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5yZW1lbWJlcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnNldFZhbHVlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLkFsaWdubWVudAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5wbGF0Zm9ybS50ZXN0VGFnCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnNlbWFudGljcy5Sb2xlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuZHAKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLlNoYWZ0RW5kCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbC5TaGFmdEVuZEhvbGVzCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbC5TaGFmdFNwZWMKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLlRocmVhZFNlcmllcwppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuZW5kSG9sZXMKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnV0aWwuVW5pdFN5c3RlbQppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudXRpbC5pc0xlbmd0aFRleHQKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnV0aWwuaXNVbml0bGVzc051bWJlclRleHQKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnV0aWwucGFyc2VGcmFjdGlvbk9yRGVjaW1hbAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudXRpbC50b01tT3JOdWxsCgovKioKICogVGhlIHN0YXJ0IGNhcmQncyAiU2hhZnQgZW5kcyIgc2VjdGlvbjogdGhlIHRhcHBlZCBob2xlcyBpbiBlYWNoIGVuZCBmYWNlIOKAlCB0aGUgZHJhdy1wbGF0ZSBib2x0CiAqIHBhdHRlcm4gKFtTaGFmdEVuZEhvbGVzXSwgb24tZGV2aWNlIHJlcXVlc3Q7IHB1bGxlciBob2xlcyBhcmUgaW4gdGhlIHByb3BlbGxlciwgc28gdGhlcmUgYXJlCiAqIG5vbmUgaGVyZSkuIFRoZXkgYmVsb25nIHRvIHRoZSBzaGFmdCBFTkQsIG5vdCB0byB0aGUgdGFwZXIgb3IgYm9keSB0aGF0IHNpdHMgdGhlcmUsIHdoaWNoIGlzIHdoeQogKiB0aGV5IGxpdmUgb24gdGhlIHN0YXJ0IGNhcmQuIEVhY2ggZW5kIGhhcyBhICJEcmF3IHBsYXRlIGhvbGVzIiBjaGVja2JveCB0aGF0IG9wZW5zIGl0cyBmaWVsZHM7IGEKICogcmVjb3JkIGhvbGRpbmcgdmFsdWVzIGtlZXBzIGl0cyBib3ggdGlja2VkLCBhbmQgdW50aWNraW5nIGNsZWFycyB0aGVtIChvbmUgdW5kbyBzdGVwKS4KICoKICogRXZlcnkgdmFsdWUgY29tbWl0cyBvbiBpdHMgb3duIGxpa2UgdGhlIHN0YXJ0IGNhcmQncyBvdGhlciBmaWVsZHMgYW5kIGlzIHN0b3JlZCB2ZXJiYXRpbToKICogdGhlIHRocmVhZCBzaXplIGFzIHR5cGVkIHRleHQgd2l0aCBpdHMgTkMgfCBORiBzZXJpZXMgb24gdGhlIHRvZ2dsZSBhdCB0aGUgZW5kIG9mIGl0cyBib3ggKGRlZmF1bHQKICogTkMpLCB0aGUgYm9sdCBjaXJjbGUgaW4gdGhlIGRvY3VtZW50IHVuaXQuIE5vIGRlcHRoIOKAlCB0aGUgc2hvcCByZWNvcmRzCiAqIGEgaG9sZSdzIHNpemUsIGNvdW50IGFuZCBib2x0IGNpcmNsZSBvbmx5LiBBIGJsYW5rIGZpZWxkIGNsZWFycyBpdHMgdmFsdWUgKCJub3QgZ2l2ZW4iKS4gVGhleQogKiBwcmludCBvbmx5IGFzIGxpbmVzIGluIHRoYXQgZW5kJ3MgZm9vdGVyIGNvbHVtbi4KICovCkBDb21wb3NhYmxlCmludGVybmFsIGZ1biBTaGFmdEVuZHNTZWN0aW9uKAogICAgc3BlYzogU2hhZnRTcGVjLAogICAgdW5pdDogVW5pdFN5c3RlbSwKICAgIG9uU2V0RW5kSG9sZXM6IChTaGFmdEVuZCwgU2hhZnRFbmRIb2xlcykgLT4gVW5pdCwKKSB7CiAgICBIb3Jpem9udGFsRGl2aWRlcihNb2RpZmllci5wYWRkaW5nKHZlcnRpY2FsID0gNC5kcCkpCiAgICBUZXh0KFNIQUZUX0VORFNfVElUTEUsIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LnRpdGxlU21hbGwpCiAgICBUZXh0KAogICAgICAgIFNIQUZUX0VORFNfQ0FQVElPTiwKICAgICAgICBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5ib2R5U21hbGwsCiAgICAgICAgY29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm9uU3VyZmFjZVZhcmlhbnQsCiAgICApCiAgICBTaGFmdEVuZC52YWx1ZXMoKS5mb3JFYWNoIHsgZW5kIC0+CiAgICAgICAgRW5kSG9sZXNCbG9jayhlbmQsIHNwZWMuZW5kSG9sZXMoZW5kKSwgdW5pdCkgeyBvblNldEVuZEhvbGVzKGVuZCwgaXQpIH0KICAgIH0KfQoKQENvbXBvc2FibGUKcHJpdmF0ZSBmdW4gRW5kSG9sZXNCbG9jaygKICAgIGVuZDogU2hhZnRFbmQsCiAgICBob2xlczogU2hhZnRFbmRIb2xlcywKICAgIHVuaXQ6IFVuaXRTeXN0ZW0sCiAgICBvbkNoYW5nZTogKFNoYWZ0RW5kSG9sZXMpIC0+IFVuaXQsCikgewogICAgdmFsIHRhZyA9IGVuZC5uYW1lLmxvd2VyY2FzZSgpCiAgICBUZXh0KAogICAgICAgIGlmIChlbmQgPT0gU2hhZnRFbmQuQUZUKSAiQUZUIGVuZCIgZWxzZSAiRldEIGVuZCIsCiAgICAgICAgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkubGFiZWxMYXJnZSwKICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLnBhZGRpbmcodG9wID0gNC5kcCksCiAgICApCgogICAgLy8gU3RvcmVkIHZhbHVlcyBhbHdheXMgaG9sZCBhIHNlY3Rpb24gb3BlbjsgYSB0aWNrIGFsb25lIG9wZW5zIGl0IGVtcHR5LgogICAgdmFyIGRyYXdQbGF0ZVRpY2sgYnkgcmVtZW1iZXIoZW5kKSB7IG11dGFibGVTdGF0ZU9mKGZhbHNlKSB9CiAgICB2YWwgZHJhd1BsYXRlT3BlbiA9IGRyYXdQbGF0ZVRpY2sgfHwgaG9sZXMuaGFzRHJhd1BsYXRlCiAgICBFbmRIb2xlR2F0ZVJvdyhEUkFXX1BMQVRFX0dBVEVfTEFCRUwsIGRyYXdQbGF0ZU9wZW4sICJlbmRfJHt0YWd9X2RyYXdfcGxhdGUiKSB7IG9uIC0+CiAgICAgICAgZHJhd1BsYXRlVGljayA9IG9uCiAgICAgICAgaWYgKCFvbiAmJiBob2xlcy5oYXNEcmF3UGxhdGUpIG9uQ2hhbmdlKGhvbGVzLndpdGhvdXREcmF3UGxhdGUoKSkKICAgIH0KICAgIGlmIChkcmF3UGxhdGVPcGVuKSB7CiAgICAgICAgRmllbGRQYWlyKAogICAgICAgICAgICBmaXJzdCA9IHsKICAgICAgICAgICAgICAgIENvbW1pdE51bSgKICAgICAgICAgICAgICAgICAgICBsYWJlbCA9ICJIb2xlcyIsCiAgICAgICAgICAgICAgICAgICAgaW5pdGlhbERpc3BsYXkgPSBpZiAoaG9sZXMuZHJhd1BsYXRlQ291bnQgPiAwKSBob2xlcy5kcmF3UGxhdGVDb3VudC50b1N0cmluZygpIGVsc2UgIiIsCiAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci50ZXN0VGFnKCJlbmRfJHt0YWd9X2RyYXdfcGxhdGVfY291bnQiKSwKICAgICAgICAgICAgICAgICAgICBwYXJzZVZhbGlkID0geyBpdC5pc0JsYW5rKCkgfHwgaXNVbml0bGVzc051bWJlclRleHQoaXQpIH0sCiAgICAgICAgICAgICAgICAgICAgZnJhY3Rpb25LZXkgPSBmYWxzZSwKICAgICAgICAgICAgICAgICAgICB2YWxpZGF0b3IgPSA6OmVuZEhvbGVDb3VudEVycm9yLAogICAgICAgICAgICAgICAgKSB7IHMgLT4gZW5kSG9sZUNvdW50T3JOdWxsKHMpPy5sZXQgeyBvbkNoYW5nZShob2xlcy5jb3B5KGRyYXdQbGF0ZUNvdW50ID0gaXQpKSB9IH0KICAgICAgICAgICAgfSwKICAgICAgICAgICAgc2Vjb25kID0gewogICAgICAgICAgICAgICAgQ29tbWl0VGV4dEZpZWxkKAogICAgICAgICAgICAgICAgICAgIGxhYmVsID0gIlRocmVhZCBzaXplIiwKICAgICAgICAgICAgICAgICAgICBpbml0aWFsVGV4dCA9IGhvbGVzLmRyYXdQbGF0ZVNpemUsCiAgICAgICAgICAgICAgICAgICAgb25Db21taXQgPSB7IG9uQ2hhbmdlKGhvbGVzLmNvcHkoZHJhd1BsYXRlU2l6ZSA9IGl0KSkgfSwKICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLnRlc3RUYWcoImVuZF8ke3RhZ31fZHJhd19wbGF0ZV9zaXplIiksCiAgICAgICAgICAgICAgICAgICAgYWxsQ2FwcyA9IHRydWUsCiAgICAgICAgICAgICAgICAgICAgdHJhaWxpbmcgPSB7CiAgICAgICAgICAgICAgICAgICAgICAgIFRocmVhZFNlcmllc1RvZ2dsZShob2xlcy5kcmF3UGxhdGVTZXJpZXMsICJlbmRfJHt0YWd9X2RyYXdfcGxhdGVfc2VyaWVzIikgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgb25DaGFuZ2UoaG9sZXMuY29weShkcmF3UGxhdGVTZXJpZXMgPSBpdCkpCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9LAogICAgICAgICkKICAgICAgICBMZW5ndGhGaWVsZCgiQm9sdCBjaXJjbGUgw5ggKCR7YWJicih1bml0KX0pIiwgaG9sZXMuZHJhd1BsYXRlQm9sdENpcmNsZU1tLCB1bml0LCAiZW5kXyR7dGFnfV9kcmF3X3BsYXRlX2JjIikgewogICAgICAgICAgICBvbkNoYW5nZShob2xlcy5jb3B5KGRyYXdQbGF0ZUJvbHRDaXJjbGVNbSA9IGl0KSkKICAgICAgICB9CiAgICB9Cn0KCi8qKgogKiBUaGUgTkMgfCBORiBzZWxlY3RvciBhdCB0aGUgZW5kIG9mIHRoZSB0aHJlYWQtc2l6ZSBib3g6IEJPVEggb3B0aW9ucyBzaWRlIGJ5IHNpZGUsIHRoZSBjaG9zZW4gb25lCiAqIGZpbGxlZCBhbmQgdGhlIG90aGVyIG91dGxpbmVkLCBzbyBpdCByZWFkcyBhcyBhIGNob2ljZSAob24tZGV2aWNlIHJlcG9ydDogYSBsb25lICJOQyIgbGFiZWwgZGlkCiAqIG5vdCBsb29rIHRhcHBhYmxlKS4gQSB0YXAgb24gZWl0aGVyIHNlbGVjdHMgaXQgYW5kIGNvbW1pdHMgYXQgb25jZSAob25lIHVuZG8gc3RlcCkuIFRoZSBzaGVldAogKiBwcmludHMgdGhlIHNpemUgd2l0aCB0aGlzIHNlcmllcyBhZnRlciBpdC4KICovCkBDb21wb3NhYmxlCnByaXZhdGUgZnVuIFRocmVhZFNlcmllc1RvZ2dsZShzZXJpZXM6IFRocmVhZFNlcmllcywgdGFnOiBTdHJpbmcsIG9uQ2hhbmdlOiAoVGhyZWFkU2VyaWVzKSAtPiBVbml0KSB7CiAgICB2YWwgc2hhcGUgPSBSb3VuZGVkQ29ybmVyU2hhcGUoOC5kcCkKICAgIFJvdygKICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyCiAgICAgICAgICAgIC5wYWRkaW5nKGVuZCA9IDguZHApCiAgICAgICAgICAgIC5jbGlwKHNoYXBlKQogICAgICAgICAgICAuYm9yZGVyKDEuZHAsIE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUub3V0bGluZSwgc2hhcGUpCiAgICAgICAgICAgIC50ZXN0VGFnKHRhZyksCiAgICApIHsKICAgICAgICBUaHJlYWRTZXJpZXMudmFsdWVzKCkuZm9yRWFjaCB7IG9wdGlvbiAtPgogICAgICAgICAgICB2YWwgc2VsZWN0ZWQgPSBvcHRpb24gPT0gc2VyaWVzCiAgICAgICAgICAgIEJveCgKICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIKICAgICAgICAgICAgICAgICAgICAuYmFja2dyb3VuZChpZiAoc2VsZWN0ZWQpIE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUucHJpbWFyeSBlbHNlIENvbG9yLlRyYW5zcGFyZW50KQogICAgICAgICAgICAgICAgICAgIC5zZWxlY3RhYmxlKHNlbGVjdGVkID0gc2VsZWN0ZWQsIHJvbGUgPSBSb2xlLlJhZGlvQnV0dG9uKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGlmICghc2VsZWN0ZWQpIG9uQ2hhbmdlKG9wdGlvbikKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgLmhlaWdodEluKG1pbiA9IDM2LmRwKQogICAgICAgICAgICAgICAgICAgIC53aWR0aEluKG1pbiA9IDQ0LmRwKQogICAgICAgICAgICAgICAgICAgIC5wYWRkaW5nKGhvcml6b250YWwgPSAxMC5kcCkKICAgICAgICAgICAgICAgICAgICAudGVzdFRhZygiJHt0YWd9XyR7b3B0aW9uLm5hbWUubG93ZXJjYXNlKCl9IiksCiAgICAgICAgICAgICAgICBjb250ZW50QWxpZ25tZW50ID0gQWxpZ25tZW50LkNlbnRlciwKICAgICAgICAgICAgKSB7CiAgICAgICAgICAgICAgICBUZXh0KAogICAgICAgICAgICAgICAgICAgIG9wdGlvbi5uYW1lLAogICAgICAgICAgICAgICAgICAgIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmxhYmVsTGFyZ2UsCiAgICAgICAgICAgICAgICAgICAgY29sb3IgPSBpZiAoc2VsZWN0ZWQpIE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUub25QcmltYXJ5CiAgICAgICAgICAgICAgICAgICAgICAgIGVsc2UgTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2VWYXJpYW50LAogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQp9CgovKiogQSBsZW5ndGggaW4gdGhlIGRvY3VtZW50IHVuaXQ7IDAgc2hvd3MgYW4gZW1wdHkgYm94LCBhbmQgYSBjbGVhcmVkIGJveCBjb21taXRzIDAgKCJub3QgZ2l2ZW4iKS4gKi8KQENvbXBvc2FibGUKcHJpdmF0ZSBmdW4gTGVuZ3RoRmllbGQobGFiZWw6IFN0cmluZywgbW06IEZsb2F0LCB1bml0OiBVbml0U3lzdGVtLCB0YWc6IFN0cmluZywgb25Db21taXQ6IChGbG9hdCkgLT4gVW5pdCkgewogICAgQ29tbWl0TnVtKAogICAgICAgIGxhYmVsID0gbGFiZWwsCiAgICAgICAgaW5pdGlhbERpc3BsYXkgPSBpZiAobW0gPiAwZikgZm9ybWF0RGlzcGxheShtbSwgdW5pdCkgZWxzZSAiIiwKICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLnRlc3RUYWcodGFnKSwKICAgICAgICBwYXJzZVZhbGlkID0geyBpdC5pc0JsYW5rKCkgfHwgaXNMZW5ndGhUZXh0KGl0KSB9LAogICAgKSB7IHQgLT4KICAgICAgICB2YWwgdiA9IGlmICh0LmlzQmxhbmsoKSkgMGYgZWxzZSB0b01tT3JOdWxsKHQsIHVuaXQpID86IHJldHVybkBDb21taXROdW0KICAgICAgICBvbkNvbW1pdCh2KQogICAgfQp9CgpAQ29tcG9zYWJsZQpwcml2YXRlIGZ1biBFbmRIb2xlR2F0ZVJvdyhsYWJlbDogU3RyaW5nLCBjaGVja2VkOiBCb29sZWFuLCB0ZXN0VGFnOiBTdHJpbmcsIG9uQ2hlY2tlZENoYW5nZTogKEJvb2xlYW4pIC0+IFVuaXQpIHsKICAgIFJvdygKICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpLmhlaWdodEluKG1pbiA9IDQ4LmRwKQogICAgICAgICAgICAudG9nZ2xlYWJsZSh2YWx1ZSA9IGNoZWNrZWQsIHJvbGUgPSBSb2xlLkNoZWNrYm94LCBvblZhbHVlQ2hhbmdlID0gb25DaGVja2VkQ2hhbmdlKQogICAgICAgICAgICAudGVzdFRhZyh0ZXN0VGFnKSwKICAgICAgICB2ZXJ0aWNhbEFsaWdubWVudCA9IEFsaWdubWVudC5DZW50ZXJWZXJ0aWNhbGx5LAogICAgKSB7CiAgICAgICAgVGV4dChsYWJlbCwgbW9kaWZpZXIgPSBNb2RpZmllci53ZWlnaHQoMWYpLCBjb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUub25TdXJmYWNlKQogICAgICAgIENoZWNrYm94KGNoZWNrZWQgPSBjaGVja2VkLCBvbkNoZWNrZWRDaGFuZ2UgPSBudWxsKQogICAgfQp9CgovKiogQSBkcmF3LXBsYXRlIGhvbGUgY291bnQ6IGJsYW5rIChub3QgZ2l2ZW4pIG9yIGEgd2hvbGUgbnVtYmVyIOKJpSAwLiAqLwppbnRlcm5hbCBmdW4gZW5kSG9sZUNvdW50T3JOdWxsKHJhdzogU3RyaW5nKTogSW50PyB7CiAgICBpZiAocmF3LmlzQmxhbmsoKSkgcmV0dXJuIDAKICAgIHZhbCB2ID0gcGFyc2VGcmFjdGlvbk9yRGVjaW1hbChyYXcpID86IHJldHVybiBudWxsCiAgICBpZiAodiA8IDAuMCB8fCB2ICE9IGtvdGxpbi5tYXRoLmZsb29yKHYpIHx8IHYgPiA5OTkuMCkgcmV0dXJuIG51bGwKICAgIHJldHVybiB2LnRvSW50KCkKfQoKLyoqIFdoeSBhIGNvdW50IGNhbm5vdCBiZSBzdG9yZWQsIG9yIG51bGwgd2hlbiBpdCBjYW4uICovCmludGVybmFsIGZ1biBlbmRIb2xlQ291bnRFcnJvcihyYXc6IFN0cmluZyk6IFN0cmluZz8gPQogICAgaWYgKGVuZEhvbGVDb3VudE9yTnVsbChyYXcpID09IG51bGwpICJFbnRlciBhIHdob2xlIG51bWJlciBvZiBob2xlcyIgZWxzZSBudWxsCgppbnRlcm5hbCBjb25zdCB2YWwgU0hBRlRfRU5EU19USVRMRSA9ICJTaGFmdCBlbmRzIgppbnRlcm5hbCBjb25zdCB2YWwgU0hBRlRfRU5EU19DQVBUSU9OID0KICAgICJUYXBwZWQgaG9sZXMgaW4gdGhlIGVuZCBmYWNlcy4gVGhleSBwcmludCBpbiB0aGF0IGVuZCdzIGZvb3RlciBjb2x1bW4uIgppbnRlcm5hbCBjb25zdCB2YWwgRFJBV19QTEFURV9HQVRFX0xBQkVMID0gIkRyYXcgcGxhdGUgaG9sZXMiCg==
+package com.android.shaftschematic.ui.screen
+
+import androidx.compose.foundation.background
+import androidx.compose.foundation.border
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.widthIn
+import androidx.compose.foundation.selection.selectable
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.selection.toggleable
+import androidx.compose.material3.Checkbox
+import androidx.compose.material3.HorizontalDivider
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.unit.dp
+import com.android.shaftschematic.model.ShaftEnd
+import com.android.shaftschematic.model.ShaftEndHoles
+import com.android.shaftschematic.model.ShaftSpec
+import com.android.shaftschematic.model.ThreadSeries
+import com.android.shaftschematic.model.endHoles
+import com.android.shaftschematic.util.UnitSystem
+import com.android.shaftschematic.util.isLengthText
+import com.android.shaftschematic.util.isUnitlessNumberText
+import com.android.shaftschematic.util.parseFractionOrDecimal
+import com.android.shaftschematic.util.toMmOrNull
+
+/**
+ * The start card's "Shaft ends" section: the tapped holes in each end face — the draw-plate bolt
+ * pattern ([ShaftEndHoles], on-device request; puller holes are in the propeller, so there are
+ * none here). They belong to the shaft END, not to the taper or body that sits there, which is why
+ * they live on the start card. Each end has a "Draw plate holes" checkbox that opens its fields; a
+ * record holding values keeps its box ticked, and unticking clears them (one undo step).
+ *
+ * Every value commits on its own like the start card's other fields and is stored verbatim:
+ * the thread size as typed text with its NC | NF series on the toggle at the end of its box (default
+ * NC), the bolt circle in the document unit. No depth — the shop records
+ * a hole's size, count and bolt circle only. A blank field clears its value ("not given"). They
+ * print only as lines in that end's footer column.
+ */
+@Composable
+internal fun ShaftEndsSection(
+    spec: ShaftSpec,
+    unit: UnitSystem,
+    onSetEndHoles: (ShaftEnd, ShaftEndHoles) -> Unit,
+) {
+    HorizontalDivider(Modifier.padding(vertical = 4.dp))
+    Text(SHAFT_ENDS_TITLE, style = MaterialTheme.typography.titleSmall)
+    Text(
+        SHAFT_ENDS_CAPTION,
+        style = MaterialTheme.typography.bodySmall,
+        color = MaterialTheme.colorScheme.onSurfaceVariant,
+    )
+    ShaftEnd.values().forEach { end ->
+        EndHolesBlock(end, spec.endHoles(end), unit) { onSetEndHoles(end, it) }
+    }
+}
+
+@Composable
+private fun EndHolesBlock(
+    end: ShaftEnd,
+    holes: ShaftEndHoles,
+    unit: UnitSystem,
+    onChange: (ShaftEndHoles) -> Unit,
+) {
+    val tag = end.name.lowercase()
+    Text(
+        if (end == ShaftEnd.AFT) "AFT end" else "FWD end",
+        style = MaterialTheme.typography.labelLarge,
+        modifier = Modifier.padding(top = 4.dp),
+    )
+
+    // Stored values always hold a section open; a tick alone opens it empty.
+    var drawPlateTick by remember(end) { mutableStateOf(false) }
+    val drawPlateOpen = drawPlateTick || holes.hasDrawPlate
+    EndHoleGateRow(DRAW_PLATE_GATE_LABEL, drawPlateOpen, "end_${tag}_draw_plate") { on ->
+        drawPlateTick = on
+        if (!on && holes.hasDrawPlate) onChange(holes.withoutDrawPlate())
+    }
+    if (drawPlateOpen) {
+        FieldPair(
+            first = {
+                CommitNum(
+                    label = "Holes",
+                    initialDisplay = if (holes.drawPlateCount > 0) holes.drawPlateCount.toString() else "",
+                    modifier = Modifier.testTag("end_${tag}_draw_plate_count"),
+                    parseValid = { it.isBlank() || isUnitlessNumberText(it) },
+                    fractionKey = false,
+                    validator = ::endHoleCountError,
+                ) { s -> endHoleCountOrNull(s)?.let { onChange(holes.copy(drawPlateCount = it)) } }
+            },
+            second = {
+                CommitTextField(
+                    label = "Thread size",
+                    initialText = holes.drawPlateSize,
+                    onCommit = { onChange(holes.copy(drawPlateSize = it)) },
+                    modifier = Modifier.testTag("end_${tag}_draw_plate_size"),
+                    allCaps = true,
+                    trailing = {
+                        ThreadSeriesToggle(holes.drawPlateSeries, "end_${tag}_draw_plate_series") {
+                            onChange(holes.copy(drawPlateSeries = it))
+                        }
+                    },
+                )
+            },
+        )
+        LengthField("Bolt circle Ø (${abbr(unit)})", holes.drawPlateBoltCircleMm, unit, "end_${tag}_draw_plate_bc") {
+            onChange(holes.copy(drawPlateBoltCircleMm = it))
+        }
+    }
+}
+
+/**
+ * The NC | NF selector at the end of the thread-size box: BOTH options side by side, the chosen one
+ * filled and the other outlined, so it reads as a choice (on-device report: a lone "NC" label did
+ * not look tappable). A tap on either selects it and commits at once (one undo step). The sheet
+ * prints the size with this series after it.
+ */
+@Composable
+private fun ThreadSeriesToggle(series: ThreadSeries, tag: String, onChange: (ThreadSeries) -> Unit) {
+    val shape = RoundedCornerShape(8.dp)
+    Row(
+        modifier = Modifier
+            .padding(end = 8.dp)
+            .clip(shape)
+            .border(1.dp, MaterialTheme.colorScheme.outline, shape)
+            .testTag(tag),
+    ) {
+        ThreadSeries.values().forEach { option ->
+            val selected = option == series
+            Box(
+                modifier = Modifier
+                    .background(if (selected) MaterialTheme.colorScheme.primary else Color.Transparent)
+                    .selectable(selected = selected, role = Role.RadioButton) {
+                        if (!selected) onChange(option)
+                    }
+                    .heightIn(min = 36.dp)
+                    .widthIn(min = 44.dp)
+                    .padding(horizontal = 10.dp)
+                    .testTag("${tag}_${option.name.lowercase()}"),
+                contentAlignment = Alignment.Center,
+            ) {
+                Text(
+                    option.name,
+                    style = MaterialTheme.typography.labelLarge,
+                    color = if (selected) MaterialTheme.colorScheme.onPrimary
+                        else MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
+        }
+    }
+}
+
+/** A length in the document unit; 0 shows an empty box, and a cleared box commits 0 ("not given"). */
+@Composable
+private fun LengthField(label: String, mm: Float, unit: UnitSystem, tag: String, onCommit: (Float) -> Unit) {
+    CommitNum(
+        label = label,
+        initialDisplay = if (mm > 0f) formatDisplay(mm, unit) else "",
+        modifier = Modifier.testTag(tag),
+        parseValid = { it.isBlank() || isLengthText(it) },
+    ) { t ->
+        val v = if (t.isBlank()) 0f else toMmOrNull(t, unit) ?: return@CommitNum
+        onCommit(v)
+    }
+}
+
+@Composable
+private fun EndHoleGateRow(label: String, checked: Boolean, testTag: String, onCheckedChange: (Boolean) -> Unit) {
+    Row(
+        modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp)
+            .toggleable(value = checked, role = Role.Checkbox, onValueChange = onCheckedChange)
+            .testTag(testTag),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Text(label, modifier = Modifier.weight(1f), color = MaterialTheme.colorScheme.onSurface)
+        Checkbox(checked = checked, onCheckedChange = null)
+    }
+}
+
+/** A draw-plate hole count: blank (not given) or a whole number ≥ 0. */
+internal fun endHoleCountOrNull(raw: String): Int? {
+    if (raw.isBlank()) return 0
+    val v = parseFractionOrDecimal(raw) ?: return null
+    if (v < 0.0 || v != kotlin.math.floor(v) || v > 999.0) return null
+    return v.toInt()
+}
+
+/** Why a count cannot be stored, or null when it can. */
+internal fun endHoleCountError(raw: String): String? =
+    if (endHoleCountOrNull(raw) == null) "Enter a whole number of holes" else null
+
+internal const val SHAFT_ENDS_TITLE = "Shaft ends"
+internal const val SHAFT_ENDS_CAPTION =
+    "Tapped holes in the end faces. They print in that end's footer column."
+internal const val DRAW_PLATE_GATE_LABEL = "Draw plate holes"

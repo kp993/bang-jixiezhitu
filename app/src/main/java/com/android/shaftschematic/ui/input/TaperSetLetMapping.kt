@@ -1,1 +1,93 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5pbnB1dAoKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLlRhcGVyCgovKioKICogVUktb25seSBtYXBwaW5nIGZvciB0YXBlciBlbmQgbGFiZWxzLgogKgogKiBTaG9wIHNlbWFudGljczoKICogLSBTRVQgPSBTbWFsbCBFbmQgb2YgVGFwZXIKICogLSBMRVQgPSBMYXJnZSBFbmQgb2YgVGFwZXIKICoKICogTW9kZWwgc2VtYW50aWNzICh1bmNoYW5nZWQpOiBzdGFydERpYU1tL2VuZERpYU1tIGFyZSB0aGUgbGVmdOKGknJpZ2h0IGRpYW1ldGVycyBhbG9uZyB0aGUgdGFwZXIuCiAqIFRoZXJlZm9yZSB0aGUgVUkgbXVzdCBmbGlwIGxhYmVscyBmb3IgRldEIHRhcGVycywgd2l0aG91dCBzd2FwcGluZyBzdG9yZWQgdmFsdWVzLgogKgogKiBPTkUgY29udmVudGlvbiBkZWNpZGVzIHdoaWNoIGZhY2UgaXMgdGhlIFNtYWxsIEVuZDogdGhlIHRhcGVyJ3MgKipwaHlzaWNhbCBoYWxmKiogb2YgdGhlCiAqIHNoYWZ0IChtaWRwb2ludCDiiaQgT0FMLzIg4oaSIEFGVCB0YXBlciwgU0VUIGF0IGl0cyBBRlQgZmFjZSkuIExhYmVscywgcmF0ZSBkZXJpdmF0aW9uIGFuZCB0aGUKICogYWRkIHBhdGggYWxsIHJlYWQgW2NsYXNzaWZ5VGFwZXJTaWRlQnlNaWRwb2ludF07IGtleWluZyBhbnkgb2YgdGhlbSBvbiBzb21ldGhpbmcgZWxzZSAodGhlCiAqIEFkZCBkaWFsb2cncyBtZWFzdXJlLWZyb20gY2hpcCwgc2F5KSBtYWtlcyB3cml0ZXIgYW5kIHJlYWRlciBkaXNhZ3JlZSBhbmQgdGhlIHRhcGVyIHN0b3JlcwogKiBiYWNrd2FyZHMuCiAqLwoKZW51bSBjbGFzcyBUYXBlclNpZGUgeyBBRlQsIEZXRCB9CgplbnVtIGNsYXNzIFRhcGVyRW5kUHJvcCB7IFNUQVJUX0RJQSwgRU5EX0RJQSB9CgpkYXRhIGNsYXNzIFRhcGVyU2V0TGV0TWFwcGluZygKICAgIHZhbCBzaWRlOiBUYXBlclNpZGUsCiAgICB2YWwgbGVmdENvZGU6IFN0cmluZywKICAgIHZhbCByaWdodENvZGU6IFN0cmluZywKICAgIHZhbCBsZWZ0QmluZHNUbzogVGFwZXJFbmRQcm9wLAogICAgdmFsIHJpZ2h0QmluZHNUbzogVGFwZXJFbmRQcm9wLAopCgpmdW4gdGFwZXJTZXRMZXRNYXBwaW5nKHRhcGVyOiBUYXBlciwgb3ZlcmFsbExlbmd0aE1tOiBGbG9hdCk6IFRhcGVyU2V0TGV0TWFwcGluZyB7CiAgICB2YWwgc2lkZSA9IGNsYXNzaWZ5VGFwZXJTaWRlQnlNaWRwb2ludCh0YXBlciwgb3ZlcmFsbExlbmd0aE1tKQoKICAgIC8vIEJpbmRpbmcgc3RheXMgeC1vcmRlcmVkOiBsZWZ0IGVkaXRzIHN0YXJ0RGlhTW0sIHJpZ2h0IGVkaXRzIGVuZERpYU1tLgogICAgLy8gT25seSB0aGUgbGFiZWxzIHN3YXAgZm9yIEZXRCB0YXBlcnMuCiAgICByZXR1cm4gd2hlbiAoc2lkZSkgewogICAgICAgIFRhcGVyU2lkZS5BRlQgLT4gVGFwZXJTZXRMZXRNYXBwaW5nKAogICAgICAgICAgICBzaWRlID0gc2lkZSwKICAgICAgICAgICAgbGVmdENvZGUgPSAiUy5FLlQuIiwKICAgICAgICAgICAgcmlnaHRDb2RlID0gIkwuRS5ULiIsCiAgICAgICAgICAgIGxlZnRCaW5kc1RvID0gVGFwZXJFbmRQcm9wLlNUQVJUX0RJQSwKICAgICAgICAgICAgcmlnaHRCaW5kc1RvID0gVGFwZXJFbmRQcm9wLkVORF9ESUEKICAgICAgICApCiAgICAgICAgVGFwZXJTaWRlLkZXRCAtPiBUYXBlclNldExldE1hcHBpbmcoCiAgICAgICAgICAgIHNpZGUgPSBzaWRlLAogICAgICAgICAgICBsZWZ0Q29kZSA9ICJMLkUuVC4iLAogICAgICAgICAgICByaWdodENvZGUgPSAiUy5FLlQuIiwKICAgICAgICAgICAgbGVmdEJpbmRzVG8gPSBUYXBlckVuZFByb3AuU1RBUlRfRElBLAogICAgICAgICAgICByaWdodEJpbmRzVG8gPSBUYXBlckVuZFByb3AuRU5EX0RJQQogICAgICAgICkKICAgIH0KfQoKaW50ZXJuYWwgZnVuIGNsYXNzaWZ5VGFwZXJTaWRlQnlNaWRwb2ludCh0YXBlcjogVGFwZXIsIG92ZXJhbGxMZW5ndGhNbTogRmxvYXQpOiBUYXBlclNpZGUgPQogICAgY2xhc3NpZnlUYXBlclNpZGVCeU1pZHBvaW50KHRhcGVyLnN0YXJ0RnJvbUFmdE1tLCB0YXBlci5sZW5ndGhNbSwgb3ZlcmFsbExlbmd0aE1tKQoKLyoqCiAqIFNpZGUgY2xhc3NpZmljYXRpb24gZnJvbSBhIHJhdyBwbGFjZW1lbnQsIGZvciBjYWxsZXJzIHRoYXQgaG9sZCBhIHNwYW4gcmF0aGVyIHRoYW4gYQogKiBbVGFwZXJdIOKAlCB0aGUgQWRkIGRpYWxvZyBkZWNpZGVzIHdoaWNoIGZhY2UgU0VUIGxhbmRzIG9uIGJlZm9yZSB0aGUgdGFwZXIgZXhpc3RzLgogKiBGYWxscyBiYWNrIHRvIEFGVCB3aGVuIHRoZSBPQUwgaXMgdW5rbm93biAoMCkuCiAqLwppbnRlcm5hbCBmdW4gY2xhc3NpZnlUYXBlclNpZGVCeU1pZHBvaW50KAogICAgc3RhcnRGcm9tQWZ0TW06IEZsb2F0LAogICAgbGVuZ3RoTW06IEZsb2F0LAogICAgb3ZlcmFsbExlbmd0aE1tOiBGbG9hdCwKKTogVGFwZXJTaWRlIHsKICAgIGlmIChvdmVyYWxsTGVuZ3RoTW0gPD0gMGYpIHJldHVybiBUYXBlclNpZGUuQUZUCiAgICB2YWwgbWlkTW0gPSBzdGFydEZyb21BZnRNbSArIGxlbmd0aE1tICogMC41ZgogICAgcmV0dXJuIGlmIChtaWRNbSA8PSBvdmVyYWxsTGVuZ3RoTW0gKiAwLjVmKSBUYXBlclNpZGUuQUZUIGVsc2UgVGFwZXJTaWRlLkZXRAp9CgovKioKICogVGhlIGRpYW1ldGVyIHBhaXIgdG8gU1RPUkUgZm9yIGEgdGFwZXIgYmVpbmcgYWRkZWQsIHgtb3JkZXJlZCBBRlQg4oaSIEZXRCwgZnJvbSB0aGUgc2VtYW50aWMKICogUy5FLlQuL0wuRS5ULiB0aGUgdXNlciB0eXBlZC4KICoKICogU0VUIGZhY2VzIHRoZSBuZWFyZXIgc2hhZnQgZW5kLCBzbyBhIHRhcGVyIHdob3NlIG1pZHBvaW50IGxhbmRzIGluIHRoZSBGV0QgaGFsZiBzdG9yZXMgTEVUCiAqIGF0IGl0cyBBRlQgKHN0YXJ0KSBmYWNlLiBLZXlpbmcgdGhpcyBvbiB0aGUgZGlhbG9nJ3MgbWVhc3VyZS1mcm9tIGNoaXAgaW5zdGVhZCBvZiBbc2lkZV0KICogd291bGQgc3RvcmUgU0VUIGF0IHRoZSB3cm9uZyBmYWNlIHdoZW5ldmVyIHRoZSB0d28gZGlzYWdyZWUg4oCUIGEgdGFwZXIgbWVhc3VyZWQgZnJvbSBBRlQgYnV0CiAqIHBsYWNlZCBpbiB0aGUgRldEIGhhbGYgZHJhd3Mgc21hbGwtZW5kLWluYm9hcmQsIGl0cyBjYXJkIGxhYmVscyByZWFkIHN3YXBwZWQgYWdhaW5zdCB0aGUKICogdHlwZWQgdmFsdWVzLCBhbmQgYSBrZXl3YXkgcmVmZXJlbmNlZCAiZnJvbSBTRVQiIHN0YXJ0cyBhdCB0aGUgZmFyIGZhY2UuCiAqCiAqICJOb3QgZW50ZXJlZCIgc2VudGluZWxzICjiiaQgMCkgcGFzcyB0aHJvdWdoIHVudG91Y2hlZCBzbyByYXRlIGRlcml2YXRpb24gZG93bnN0cmVhbSBzdGlsbAogKiBzZWVzIHdoaWNoIGVuZCBpcyBtaXNzaW5nLgogKi8KaW50ZXJuYWwgZnVuIHRhcGVyQWRkRGlhbWV0ZXJPcmRlcigKICAgIHNldERpYU1tOiBGbG9hdCwKICAgIGxldERpYU1tOiBGbG9hdCwKICAgIHNpZGU6IFRhcGVyU2lkZSwKKTogUGFpcjxGbG9hdCwgRmxvYXQ+ID0KICAgIGlmIChzaWRlID09IFRhcGVyU2lkZS5BRlQpIHNldERpYU1tIHRvIGxldERpYU1tIGVsc2UgbGV0RGlhTW0gdG8gc2V0RGlhTW0K
+package com.android.shaftschematic.ui.input
+
+import com.android.shaftschematic.model.Taper
+
+/**
+ * UI-only mapping for taper end labels.
+ *
+ * Shop semantics:
+ * - SET = Small End of Taper
+ * - LET = Large End of Taper
+ *
+ * Model semantics (unchanged): startDiaMm/endDiaMm are the left→right diameters along the taper.
+ * Therefore the UI must flip labels for FWD tapers, without swapping stored values.
+ *
+ * ONE convention decides which face is the Small End: the taper's **physical half** of the
+ * shaft (midpoint ≤ OAL/2 → AFT taper, SET at its AFT face). Labels, rate derivation and the
+ * add path all read [classifyTaperSideByMidpoint]; keying any of them on something else (the
+ * Add dialog's measure-from chip, say) makes writer and reader disagree and the taper stores
+ * backwards.
+ */
+
+enum class TaperSide { AFT, FWD }
+
+enum class TaperEndProp { START_DIA, END_DIA }
+
+data class TaperSetLetMapping(
+    val side: TaperSide,
+    val leftCode: String,
+    val rightCode: String,
+    val leftBindsTo: TaperEndProp,
+    val rightBindsTo: TaperEndProp,
+)
+
+fun taperSetLetMapping(taper: Taper, overallLengthMm: Float): TaperSetLetMapping {
+    val side = classifyTaperSideByMidpoint(taper, overallLengthMm)
+
+    // Binding stays x-ordered: left edits startDiaMm, right edits endDiaMm.
+    // Only the labels swap for FWD tapers.
+    return when (side) {
+        TaperSide.AFT -> TaperSetLetMapping(
+            side = side,
+            leftCode = "S.E.T.",
+            rightCode = "L.E.T.",
+            leftBindsTo = TaperEndProp.START_DIA,
+            rightBindsTo = TaperEndProp.END_DIA
+        )
+        TaperSide.FWD -> TaperSetLetMapping(
+            side = side,
+            leftCode = "L.E.T.",
+            rightCode = "S.E.T.",
+            leftBindsTo = TaperEndProp.START_DIA,
+            rightBindsTo = TaperEndProp.END_DIA
+        )
+    }
+}
+
+internal fun classifyTaperSideByMidpoint(taper: Taper, overallLengthMm: Float): TaperSide =
+    classifyTaperSideByMidpoint(taper.startFromAftMm, taper.lengthMm, overallLengthMm)
+
+/**
+ * Side classification from a raw placement, for callers that hold a span rather than a
+ * [Taper] — the Add dialog decides which face SET lands on before the taper exists.
+ * Falls back to AFT when the OAL is unknown (0).
+ */
+internal fun classifyTaperSideByMidpoint(
+    startFromAftMm: Float,
+    lengthMm: Float,
+    overallLengthMm: Float,
+): TaperSide {
+    if (overallLengthMm <= 0f) return TaperSide.AFT
+    val midMm = startFromAftMm + lengthMm * 0.5f
+    return if (midMm <= overallLengthMm * 0.5f) TaperSide.AFT else TaperSide.FWD
+}
+
+/**
+ * The diameter pair to STORE for a taper being added, x-ordered AFT → FWD, from the semantic
+ * S.E.T./L.E.T. the user typed.
+ *
+ * SET faces the nearer shaft end, so a taper whose midpoint lands in the FWD half stores LET
+ * at its AFT (start) face. Keying this on the dialog's measure-from chip instead of [side]
+ * would store SET at the wrong face whenever the two disagree — a taper measured from AFT but
+ * placed in the FWD half draws small-end-inboard, its card labels read swapped against the
+ * typed values, and a keyway referenced "from SET" starts at the far face.
+ *
+ * "Not entered" sentinels (≤ 0) pass through untouched so rate derivation downstream still
+ * sees which end is missing.
+ */
+internal fun taperAddDiameterOrder(
+    setDiaMm: Float,
+    letDiaMm: Float,
+    side: TaperSide,
+): Pair<Float, Float> =
+    if (side == TaperSide.AFT) setDiaMm to letDiaMm else letDiaMm to setDiaMm

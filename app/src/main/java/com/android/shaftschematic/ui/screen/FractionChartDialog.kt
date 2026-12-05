@@ -1,1 +1,133 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5zY3JlZW4KCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkFycmFuZ2VtZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkNvbHVtbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Sb3cKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuZmlsbE1heFdpZHRoCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LnBhZGRpbmcKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXp5LkxhenlDb2x1bW4KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXp5Lml0ZW1zCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF6eS5yZW1lbWJlckxhenlMaXN0U3RhdGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkFsZXJ0RGlhbG9nCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5Ib3Jpem9udGFsRGl2aWRlcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuTWF0ZXJpYWxUaGVtZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuVGV4dAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuVGV4dEJ1dHRvbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5MYXVuY2hlZEVmZmVjdAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLmdldFZhbHVlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUubXV0YWJsZUludFN0YXRlT2YKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5yZW1lbWJlcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnNhdmVhYmxlLnJlbWVtYmVyU2F2ZWFibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5zZXRWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5wbGF0Zm9ybS50ZXN0VGFnCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnNlbWFudGljcy5zZW1hbnRpY3MKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5UZXh0U3R5bGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5mb250LkZvbnRXZWlnaHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5zdHlsZS5UZXh0QWxpZ24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudXRpbC5GUkFDVElPTl9DSEFSVF9ERUZBVUxUX0lOVEVSVkFMCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsLkZSQUNUSU9OX0NIQVJUX0lOVEVSVkFMUwppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudXRpbC5GcmFjdGlvbkNoYXJ0Um93CmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsLmZyYWN0aW9uQ2hhcnRSb3dzCgovKioKICogRnJhY3Rpb25DaGFydERpYWxvZyDigJQgdGhlIHNob3AncyBkZWNpbWFsLWVxdWl2YWxlbnQgY2hhcnQ6IGV2ZXJ5IHN0ZXAgb2YgYW4gaW5jaCBhdCB0aGUKICogY2hvc2VuIGludGVydmFsICgxLzggfCAxLzE2IHwgMS8zMiB8IDEvNjQsIG9wZW5pbmcgb24gMS8zMikgd2l0aCBpdHMgZXhhY3QgZGVjaW1hbCBhbmQgaXRzCiAqIG1pbGxpbWV0cmVzLgogKgogKiBTYW1lIHRvb2wgcG9zdHVyZSBhcyBbVW5pdENvbnZlcnRlckRpYWxvZ10gYW5kIFtUYXBlckNhbGNEaWFsb2ddOiBpdCByZWFkcyBub3RoaW5nIGZyb20gdGhlCiAqIHNoYWZ0LCBzdG9yZXMgbm90aGluZywgbWFya3Mgbm90aGluZyBkaXJ0eSBhbmQgcHJpbnRzIG9uIG5vIHNoZWV0OyB0aGUgaW50ZXJ2YWwgcmVzZXRzIHRvIHRoZQogKiBkZWZhdWx0IG9uIGV2ZXJ5IG9wZW4uIEEgcmVmZXJlbmNlLCBub3QgYW4gaW5wdXQg4oCUIHRoZSB1c2VyIHJlYWRzIGEgdmFsdWUgYW5kIHR5cGVzIGl0IHdoZXJlCiAqIGl0IGJlbG9uZ3MuIFJvd3MgYW5kIHRoZWlyIGV4YWN0IGRlY2ltYWxzIGFyZSBwdXJlIChgdXRpbC9GcmFjdGlvbkNoYXJ0Lmt0YCkuCiAqLwpAQ29tcG9zYWJsZQpmdW4gRnJhY3Rpb25DaGFydERpYWxvZyhvbkRpc21pc3M6ICgpIC0+IFVuaXQpIHsKICAgIHZhciBpbnRlcnZhbCBieSByZW1lbWJlclNhdmVhYmxlIHsgbXV0YWJsZUludFN0YXRlT2YoRlJBQ1RJT05fQ0hBUlRfREVGQVVMVF9JTlRFUlZBTCkgfQogICAgdmFsIHJvd3MgPSByZW1lbWJlcihpbnRlcnZhbCkgeyBmcmFjdGlvbkNoYXJ0Um93cyhpbnRlcnZhbCkgfQogICAgdmFsIGxpc3RTdGF0ZSA9IHJlbWVtYmVyTGF6eUxpc3RTdGF0ZSgpCiAgICAvLyBBIG5ldyBpbnRlcnZhbCBzdGFydHMgdGhlIGNvbHVtbiBhdCBpdHMgdG9wOyBzdGF5aW5nIHNjcm9sbGVkIHRvIHJvdyA0MCBvZiA2NHRocyB3b3VsZAogICAgLy8gbGFuZCBwYXN0IHRoZSBlbmQgb2YgYSAxNi1yb3cgY29sdW1uIG9mIHNpeHRlZW50aHMuCiAgICBMYXVuY2hlZEVmZmVjdChpbnRlcnZhbCkgeyBsaXN0U3RhdGUuc2Nyb2xsVG9JdGVtKDApIH0KCiAgICBBbGVydERpYWxvZygKICAgICAgICBvbkRpc21pc3NSZXF1ZXN0ID0gb25EaXNtaXNzLAogICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIudGVzdFRhZygiZnJhY3Rpb25fY2hhcnRfZGlhbG9nIiksCiAgICAgICAgdGl0bGUgPSB7IFRleHQoIkZyYWN0aW9uIGNoYXJ0IikgfSwKICAgICAgICB0ZXh0ID0gewogICAgICAgICAgICBDb2x1bW4odmVydGljYWxBcnJhbmdlbWVudCA9IEFycmFuZ2VtZW50LnNwYWNlZEJ5KDguZHApKSB7CiAgICAgICAgICAgICAgICBTY2FsZUNoaXBSb3coCiAgICAgICAgICAgICAgICAgICAgZGVub21pbmF0b3IgPSBpbnRlcnZhbCwKICAgICAgICAgICAgICAgICAgICBvblNlbGVjdCA9IHsgaW50ZXJ2YWwgPSBpdCB9LAogICAgICAgICAgICAgICAgICAgIG9wdGlvbnMgPSBGUkFDVElPTl9DSEFSVF9JTlRFUlZBTFMsCiAgICAgICAgICAgICAgICAgICAgdGl0bGUgPSAiSW50ZXJ2YWwiLAogICAgICAgICAgICAgICAgICAgIGNoaXBMYWJlbCA9IHsgIjEvJGl0IiB9LAogICAgICAgICAgICAgICAgICAgIHRhZ1ByZWZpeCA9ICJmcmFjdGlvbl9jaGFydF9pbnRlcnZhbF8iLAogICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgQ29sdW1uIHsKICAgICAgICAgICAgICAgICAgICBDaGFydFJvdygKICAgICAgICAgICAgICAgICAgICAgICAgZnJhY3Rpb24gPSAiRnJhY3Rpb24iLAogICAgICAgICAgICAgICAgICAgICAgICBkZWNpbWFsID0gIkRlY2ltYWwgaW4iLAogICAgICAgICAgICAgICAgICAgICAgICBtaWxsaW1ldGVycyA9ICJtbSIsCiAgICAgICAgICAgICAgICAgICAgICAgIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmxhYmVsTWVkaXVtLmNvcHkoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBjb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUub25TdXJmYWNlVmFyaWFudCwKICAgICAgICAgICAgICAgICAgICAgICAgKSwKICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgSG9yaXpvbnRhbERpdmlkZXIoKQogICAgICAgICAgICAgICAgICAgIExhenlDb2x1bW4oCiAgICAgICAgICAgICAgICAgICAgICAgIHN0YXRlID0gbGlzdFN0YXRlLAogICAgICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpLnRlc3RUYWcoImZyYWN0aW9uX2NoYXJ0X2xpc3QiKSwKICAgICAgICAgICAgICAgICAgICApIHsKICAgICAgICAgICAgICAgICAgICAgICAgaXRlbXMocm93cywga2V5ID0geyAiJHtpdC5udW1lcmF0b3J9LyR7aXQuZGVub21pbmF0b3J9IiB9KSB7IHJvdyAtPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgQ2hhcnRFbnRyeShyb3cpCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9LAogICAgICAgIGNvbmZpcm1CdXR0b24gPSB7CiAgICAgICAgICAgIFRleHRCdXR0b24ob25DbGljayA9IG9uRGlzbWlzcywgbW9kaWZpZXIgPSBNb2RpZmllci50ZXN0VGFnKCJmcmFjdGlvbl9jaGFydF9jbG9zZSIpKSB7CiAgICAgICAgICAgICAgICBUZXh0KCJDbG9zZSIpCiAgICAgICAgICAgIH0KICAgICAgICB9LAogICAgKQp9CgovKiogT25lIGNoYXJ0IGxpbmU7IHRoZSBlaWdodGhzIGFyZSBzZXQgYm9sZCBvbiB0aGUgZmluZXIgaW50ZXJ2YWxzLCBhcyBhIHByaW50ZWQgY2hhcnQgZG9lcy4gKi8KQENvbXBvc2FibGUKcHJpdmF0ZSBmdW4gQ2hhcnRFbnRyeShyb3c6IEZyYWN0aW9uQ2hhcnRSb3cpIHsKICAgIHZhbCBiYXNlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmJvZHlMYXJnZQogICAgQ2hhcnRSb3coCiAgICAgICAgZnJhY3Rpb24gPSByb3cuZnJhY3Rpb24sCiAgICAgICAgZGVjaW1hbCA9IHJvdy5kZWNpbWFsLAogICAgICAgIG1pbGxpbWV0ZXJzID0gcm93Lm1pbGxpbWV0ZXJzLAogICAgICAgIHN0eWxlID0gaWYgKHJvdy5pc01ham9yKSBiYXNlLmNvcHkoZm9udFdlaWdodCA9IEZvbnRXZWlnaHQuQm9sZCkgZWxzZSBiYXNlLAogICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIKICAgICAgICAgICAgLnNlbWFudGljcyhtZXJnZURlc2NlbmRhbnRzID0gdHJ1ZSkge30KICAgICAgICAgICAgLnRlc3RUYWcoImZyYWN0aW9uX2NoYXJ0X3Jvd18ke3Jvdy5udW1lcmF0b3J9XyR7cm93LmRlbm9taW5hdG9yfSIpLAogICAgKQp9CgovKioKICogVGhlIHRocmVlIGNvbHVtbnM6IHRoZSBmcmFjdGlvbiBsZWZ0LCB0aGUgdHdvIG51bWJlcnMgcmlnaHQtYWxpZ25lZCBpbiB0YWJ1bGFyIGZpZ3VyZXMgc28KICogdGhlaXIgZGVjaW1hbCBwb2ludHMgbGluZSB1cCBkb3duIHRoZSBjb2x1bW4gKGV2ZXJ5IHJvdyBvZiBhbiBpbnRlcnZhbCBoYXMgdGhlIHNhbWUgcGxhY2VzKS4KICovCkBDb21wb3NhYmxlCnByaXZhdGUgZnVuIENoYXJ0Um93KAogICAgZnJhY3Rpb246IFN0cmluZywKICAgIGRlY2ltYWw6IFN0cmluZywKICAgIG1pbGxpbWV0ZXJzOiBTdHJpbmcsCiAgICBzdHlsZTogVGV4dFN0eWxlLAogICAgbW9kaWZpZXI6IE1vZGlmaWVyID0gTW9kaWZpZXIsCikgewogICAgdmFsIGZpZ3VyZXMgPSBzdHlsZS5jb3B5KGZvbnRGZWF0dXJlU2V0dGluZ3MgPSAidG51bSIpCiAgICBSb3coCiAgICAgICAgbW9kaWZpZXIgPSBtb2RpZmllci5maWxsTWF4V2lkdGgoKS5wYWRkaW5nKHZlcnRpY2FsID0gNi5kcCksCiAgICAgICAgaG9yaXpvbnRhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnkoMTIuZHApLAogICAgKSB7CiAgICAgICAgVGV4dChmcmFjdGlvbiwgc3R5bGUgPSBmaWd1cmVzLCBtb2RpZmllciA9IE1vZGlmaWVyLndlaWdodCgxZikpCiAgICAgICAgVGV4dChkZWNpbWFsLCBzdHlsZSA9IGZpZ3VyZXMsIHRleHRBbGlnbiA9IFRleHRBbGlnbi5FbmQsIG1vZGlmaWVyID0gTW9kaWZpZXIud2VpZ2h0KDEuMmYpKQogICAgICAgIFRleHQobWlsbGltZXRlcnMsIHN0eWxlID0gZmlndXJlcywgdGV4dEFsaWduID0gVGV4dEFsaWduLkVuZCwgbW9kaWZpZXIgPSBNb2RpZmllci53ZWlnaHQoMWYpKQogICAgfQp9Cg==
+package com.android.shaftschematic.ui.screen
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.rememberLazyListState
+import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.HorizontalDivider
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.unit.dp
+import com.android.shaftschematic.util.FRACTION_CHART_DEFAULT_INTERVAL
+import com.android.shaftschematic.util.FRACTION_CHART_INTERVALS
+import com.android.shaftschematic.util.FractionChartRow
+import com.android.shaftschematic.util.fractionChartRows
+
+/**
+ * FractionChartDialog — the shop's decimal-equivalent chart: every step of an inch at the
+ * chosen interval (1/8 | 1/16 | 1/32 | 1/64, opening on 1/32) with its exact decimal and its
+ * millimetres.
+ *
+ * Same tool posture as [UnitConverterDialog] and [TaperCalcDialog]: it reads nothing from the
+ * shaft, stores nothing, marks nothing dirty and prints on no sheet; the interval resets to the
+ * default on every open. A reference, not an input — the user reads a value and types it where
+ * it belongs. Rows and their exact decimals are pure (`util/FractionChart.kt`).
+ */
+@Composable
+fun FractionChartDialog(onDismiss: () -> Unit) {
+    var interval by rememberSaveable { mutableIntStateOf(FRACTION_CHART_DEFAULT_INTERVAL) }
+    val rows = remember(interval) { fractionChartRows(interval) }
+    val listState = rememberLazyListState()
+    // A new interval starts the column at its top; staying scrolled to row 40 of 64ths would
+    // land past the end of a 16-row column of sixteenths.
+    LaunchedEffect(interval) { listState.scrollToItem(0) }
+
+    AlertDialog(
+        onDismissRequest = onDismiss,
+        modifier = Modifier.testTag("fraction_chart_dialog"),
+        title = { Text("Fraction chart") },
+        text = {
+            Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                ScaleChipRow(
+                    denominator = interval,
+                    onSelect = { interval = it },
+                    options = FRACTION_CHART_INTERVALS,
+                    title = "Interval",
+                    chipLabel = { "1/$it" },
+                    tagPrefix = "fraction_chart_interval_",
+                )
+                Column {
+                    ChartRow(
+                        fraction = "Fraction",
+                        decimal = "Decimal in",
+                        millimeters = "mm",
+                        style = MaterialTheme.typography.labelMedium.copy(
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        ),
+                    )
+                    HorizontalDivider()
+                    LazyColumn(
+                        state = listState,
+                        modifier = Modifier.fillMaxWidth().testTag("fraction_chart_list"),
+                    ) {
+                        items(rows, key = { "${it.numerator}/${it.denominator}" }) { row ->
+                            ChartEntry(row)
+                        }
+                    }
+                }
+            }
+        },
+        confirmButton = {
+            TextButton(onClick = onDismiss, modifier = Modifier.testTag("fraction_chart_close")) {
+                Text("Close")
+            }
+        },
+    )
+}
+
+/** One chart line; the eighths are set bold on the finer intervals, as a printed chart does. */
+@Composable
+private fun ChartEntry(row: FractionChartRow) {
+    val base = MaterialTheme.typography.bodyLarge
+    ChartRow(
+        fraction = row.fraction,
+        decimal = row.decimal,
+        millimeters = row.millimeters,
+        style = if (row.isMajor) base.copy(fontWeight = FontWeight.Bold) else base,
+        modifier = Modifier
+            .semantics(mergeDescendants = true) {}
+            .testTag("fraction_chart_row_${row.numerator}_${row.denominator}"),
+    )
+}
+
+/**
+ * The three columns: the fraction left, the two numbers right-aligned in tabular figures so
+ * their decimal points line up down the column (every row of an interval has the same places).
+ */
+@Composable
+private fun ChartRow(
+    fraction: String,
+    decimal: String,
+    millimeters: String,
+    style: TextStyle,
+    modifier: Modifier = Modifier,
+) {
+    val figures = style.copy(fontFeatureSettings = "tnum")
+    Row(
+        modifier = modifier.fillMaxWidth().padding(vertical = 6.dp),
+        horizontalArrangement = Arrangement.spacedBy(12.dp),
+    ) {
+        Text(fraction, style = figures, modifier = Modifier.weight(1f))
+        Text(decimal, style = figures, textAlign = TextAlign.End, modifier = Modifier.weight(1.2f))
+        Text(millimeters, style = figures, textAlign = TextAlign.End, modifier = Modifier.weight(1f))
+    }
+}

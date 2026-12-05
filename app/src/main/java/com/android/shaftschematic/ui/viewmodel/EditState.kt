@@ -1,1 +1,50 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS52aWV3bW9kZWwKCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbC5SdW5vdXRSZWFkaW5ncwppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuUnVub3V0U3RhdGlvblBsYWNlbWVudHMKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLlNoYWZ0U3BlYwppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuVW5kZXJjdXRSZWNvcmQKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLldlYXJSZWNvcmQKCi8qKgogKiBGaWxlOiBFZGl0U3RhdGUua3QKICogTGF5ZXI6IFZpZXdNb2RlbAogKgogKiBUaGUgZnVsbCBzbGljZSBvZiAqZHJhd2luZy1lZGl0b3IqIHN0YXRlIGNvdmVyZWQgYnkgc2Vzc2lvbiB1bmRvL3JlZG8g4oCUIGV2ZXJ5dGhpbmcgYQogKiBzaW5nbGUgdXNlciBlZGl0IGNhbiBjaGFuZ2UgYW5kIHRoYXQgW1Nlc3Npb25IaXN0b3J5XSBtdXN0IGZhaXRoZnVsbHkgcmVzdG9yZToKICogLSBbc3BlY106IHRoZSBjYW5vbmljYWwtbW0gW1NoYWZ0U3BlY10gKGdlb21ldHJ5LCBrZXl3YXlzLCBjb3VwbGVyIGJvbHQgc2xvdHMsIE9BTCwg4oCmKS4KICogLSBbZmluYWxTcGVjXTogdGhlIGRvY3VtZW50J3MgU0VDT05EIGdlb21ldHJ5IOKAlCB0aGUgZmluYWwgZHJhd2luZyDigJQgb3IgbnVsbCB3aGVuIG5vbmUgaGFzCiAqICAgYmVlbiBzdGFydGVkLiBIZWxkIHdob2xlLCBzbyBzdGFydGluZyAvIHJlc2V0dGluZyAvIGRpc2NhcmRpbmcgaXQgdW5kb2VzIGxpa2UgYW55IG90aGVyCiAqICAgZHJhd2luZyBlZGl0LCBhbmQgYW4gZWRpdCBvbiB0aGUgZmluYWwgdW5kb2VzIHdpdGhvdXQgZGlzdHVyYmluZyB0aGUgb3JpZ2luYWwuCiAqIC0gW3dlYXJSZWNvcmRdOiByZWZlcmVuY2Utb25seSB3ZWFyIHNwb3RzICsgcGl0cyAocmlkZXMgdGhlIHNhbWUgZW52ZWxvcGUgYXMgdGhlIHNwZWMpLgogKiAtIFtydW5vdXRSZWFkaW5nc106IHJlZmVyZW5jZS1vbmx5IHBlci1zdGF0aW9uIFRJUiB2YWx1ZXMgKyBoaWdoLXNwb3QgbWFya2Vycy4KICogLSBbcnVub3V0U3RhdGlvblBsYWNlbWVudHNdOiByZWZlcmVuY2Utb25seSBkcmFnZ2VkIHN0YXRpb24gcGlucy4gVW5kb2FibGUgYmVjYXVzZSBhIGRyYWcKICogICBpcyBkaXJlY3QgbWFuaXB1bGF0aW9uIOKAlCBhIGJ1YmJsZSBudWRnZWQgdG8gdGhlIHdyb25nIHNwb3Qgc2hvdWxkIGNvbWUgYmFjayB3aXRoIG9uZQogKiAgIHVuZG8sIG5vdCBieSBkcmFnZ2luZyBpdCBob21lLgogKiAtIFtzdGF0aW9uQ291bnRPdmVycmlkZXNdOiB0aGUgcGVyLWNvbXBvbmVudCBzdGF0aW9uIGNvdW50cywgbWlycm9yaW5nCiAqICAgYFJ1bm91dENvbmZpZy5jb21wb25lbnRPdmVycmlkZXNgLiBUaGUgT05FIHNsaWNlIG9mIGBSdW5vdXRDb25maWdgIHRoYXQgdW5kbyBjb3ZlcnM6IGEKICogICArL+KIkiBvbiBhIHBpbm5lZCBjb21wb25lbnQgcmV3cml0ZXMgcGxhY2VtZW50cyBhbmQgcmVhZGluZ3MgdG9nZXRoZXIgd2l0aCB0aGUgY291bnQsIGFuZAogKiAgIHJlc3RvcmluZyB0aGUgZmlyc3QgdHdvIHdpdGhvdXQgdGhlIHRoaXJkIGxlZnQgYSBwaGFudG9tIGRlcml2ZWQgYnViYmxlIGJlaGluZCBldmVyeQogKiAgIHVuZG8gb2YgYSAiKyIgKG9uLWRldmljZS1yZWFjaGFibGUgZGVzeW5jKS4gVGhlIFJFU1Qgb2YgYFJ1bm91dENvbmZpZ2AgKHR1bmluZyBzbGlkZXJzLAogKiAgIFRJUiBkaXJlY3Rpb24sIGNvdXBsaW5nIGZhY2UpIGRlbGliZXJhdGVseSBzdGF5cyBvdXQ7IHNsaWRlciBjb21taXRzIHJlLWVtaXQgdGhyb3VnaCB0aGUKICogICByZWNvcmRlciBidXQgcHJvZHVjZSBhbiBpZGVudGljYWwgW0VkaXRTdGF0ZV0sIHdoaWNoIFtTZXNzaW9uSGlzdG9yeS5yZWNvcmRdIG5vLW9wcyDigJQgc28KICogICB0aGUgaGlzdG9yeSBzdGlsbCBjYW5ub3QgZmxvb2QuCiAqIC0gW3VuZGVyY3V0UmVjb3JkXTogcmVmZXJlbmNlLW9ubHkgcmVjb3JkZWQgdW5kZXJjdXQgc2VjdGlvbnMuCiAqCiAqIENhcm91c2VsIHJvdyBvcmRlciBpcyBOT1QgcGFydCBvZiB0aGUgc25hcHNob3Q6IHJvd3MgYXJlIGRlcml2ZWQgZnJvbSB0aGUgc3BlYyAocmVzb2x2ZWQKICogY29tcG9uZW50cyBpbiBwaHlzaWNhbCBvcmRlciksIHNvIHJlc3RvcmluZyB0aGUgc3BlYyByZXN0b3JlcyB0aGUgb3JkZXIgd2l0aCBpdC4KICoKICogTWV0YWRhdGEgKGN1c3RvbWVyIC8gdmVzc2VsIC8gam9iIG51bWJlciAvIG5vdGVzIC8gc2hhZnQgcG9zaXRpb24gLyB1bml0KSBpcyBkZWxpYmVyYXRlbHkKICogTk9UIHBhcnQgb2YgdGhpcyBzbmFwc2hvdCDigJQgdGhvc2UgZmllbGRzIGFyZSBub3QgdW5kb2FibGUuIEFzIGEgcGxhaW4gZGF0YSBjbGFzcyBpdHMKICogc3RydWN0dXJhbCBgZXF1YWxzYCBpcyB3aGF0IGxldHMgW1Nlc3Npb25IaXN0b3J5LnJlY29yZF0gbm8tb3AgaWRlbnRpY2FsIHN0YXRlcyAoYW5kIGxldHMKICogdW5kby9yZWRvIHJlLWVtaXNzaW9uIGF2b2lkIHJlLXJlY29yZGluZykuCiAqLwpkYXRhIGNsYXNzIEVkaXRTdGF0ZSgKICAgIHZhbCBzcGVjOiBTaGFmdFNwZWMsCiAgICB2YWwgZmluYWxTcGVjOiBTaGFmdFNwZWM/LAogICAgdmFsIHdlYXJSZWNvcmQ6IFdlYXJSZWNvcmQsCiAgICB2YWwgcnVub3V0UmVhZGluZ3M6IFJ1bm91dFJlYWRpbmdzLAogICAgdmFsIHJ1bm91dFN0YXRpb25QbGFjZW1lbnRzOiBSdW5vdXRTdGF0aW9uUGxhY2VtZW50cywKICAgIHZhbCBzdGF0aW9uQ291bnRPdmVycmlkZXM6IE1hcDxTdHJpbmcsIEludD4sCiAgICB2YWwgdW5kZXJjdXRSZWNvcmQ6IFVuZGVyY3V0UmVjb3JkLAopCg==
+package com.android.shaftschematic.ui.viewmodel
+
+import com.android.shaftschematic.model.RunoutReadings
+import com.android.shaftschematic.model.RunoutStationPlacements
+import com.android.shaftschematic.model.ShaftSpec
+import com.android.shaftschematic.model.UndercutRecord
+import com.android.shaftschematic.model.WearRecord
+
+/**
+ * File: EditState.kt
+ * Layer: ViewModel
+ *
+ * The full slice of *drawing-editor* state covered by session undo/redo — everything a
+ * single user edit can change and that [SessionHistory] must faithfully restore:
+ * - [spec]: the canonical-mm [ShaftSpec] (geometry, keyways, coupler bolt slots, OAL, …).
+ * - [finalSpec]: the document's SECOND geometry — the final drawing — or null when none has
+ *   been started. Held whole, so starting / resetting / discarding it undoes like any other
+ *   drawing edit, and an edit on the final undoes without disturbing the original.
+ * - [wearRecord]: reference-only wear spots + pits (rides the same envelope as the spec).
+ * - [runoutReadings]: reference-only per-station TIR values + high-spot markers.
+ * - [runoutStationPlacements]: reference-only dragged station pins. Undoable because a drag
+ *   is direct manipulation — a bubble nudged to the wrong spot should come back with one
+ *   undo, not by dragging it home.
+ * - [stationCountOverrides]: the per-component station counts, mirroring
+ *   `RunoutConfig.componentOverrides`. The ONE slice of `RunoutConfig` that undo covers: a
+ *   +/− on a pinned component rewrites placements and readings together with the count, and
+ *   restoring the first two without the third left a phantom derived bubble behind every
+ *   undo of a "+" (on-device-reachable desync). The REST of `RunoutConfig` (tuning sliders,
+ *   TIR direction, coupling face) deliberately stays out; slider commits re-emit through the
+ *   recorder but produce an identical [EditState], which [SessionHistory.record] no-ops — so
+ *   the history still cannot flood.
+ * - [undercutRecord]: reference-only recorded undercut sections.
+ *
+ * Carousel row order is NOT part of the snapshot: rows are derived from the spec (resolved
+ * components in physical order), so restoring the spec restores the order with it.
+ *
+ * Metadata (customer / vessel / job number / notes / shaft position / unit) is deliberately
+ * NOT part of this snapshot — those fields are not undoable. As a plain data class its
+ * structural `equals` is what lets [SessionHistory.record] no-op identical states (and lets
+ * undo/redo re-emission avoid re-recording).
+ */
+data class EditState(
+    val spec: ShaftSpec,
+    val finalSpec: ShaftSpec?,
+    val wearRecord: WearRecord,
+    val runoutReadings: RunoutReadings,
+    val runoutStationPlacements: RunoutStationPlacements,
+    val stationCountOverrides: Map<String, Int>,
+    val undercutRecord: UndercutRecord,
+)

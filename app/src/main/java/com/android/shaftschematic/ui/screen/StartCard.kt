@@ -1,1 +1,422 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5zY3JlZW4KCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkJveAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5maWxsTWF4V2lkdGgKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuaGVpZ2h0SW4KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQucGFkZGluZwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuSG9yaXpvbnRhbERpdmlkZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLk1hdGVyaWFsVGhlbWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLk91dGxpbmVkVGV4dEZpZWxkCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9zYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2l0aW9uTG9jYWxQcm92aWRlcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkRpc3Bvc2FibGVFZmZlY3QKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5nZXRWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLm11dGFibGVTdGF0ZU9mCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUucmVtZW1iZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5zZXRWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5mb2N1cy5vbkZvY3VzQ2hhbmdlZAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5wbGF0Zm9ybS5Mb2NhbERlbnNpdHkKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucGxhdGZvcm0uTG9jYWxGb2N1c01hbmFnZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucGxhdGZvcm0udGVzdFRhZwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS50ZXh0LmlucHV0LkltZUFjdGlvbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LkRwCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuZHAKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLmdlb20uY29tcHV0ZU9hbFdpbmRvdwppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuU2hhZnRFbmQKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLlNoYWZ0RW5kSG9sZXMKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLlNoYWZ0UG9zaXRpb24KaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLlNoYWZ0U3BlYwppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuU2hlZXREYXRlTW9kZQppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudWkuaW5wdXQuc2hvdWxkQ29tbWl0T25CbHVyCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsLlVuaXRTeXN0ZW0KaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnV0aWwuaXNMZW5ndGhUZXh0CmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsLnRvTW1Pck51bGwKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnVpLmlucHV0LmFsbENhcHNLZXlib2FyZAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudWkuaW5wdXQubmFtZUtleWJvYXJkCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5pbnB1dC5ub3Rlc0tleWJvYXJkCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5pbnB1dC5yYWlzZUtub3duQ29kZXMKCi8qKgogKiBUaGUgZWRpdG9yJ3Mgc3RhcnQgY2FyZCDigJQgQUxXQVlTIHRoZSBjYXJvdXNlbCdzIGZpcnN0IHBhZ2UsIG9uIHRoZSBTY2hlbWF0aWMgYW5kIHRoZSBGaW5hbCB0YWIsCiAqIGF0IGV2ZXJ5IHdpZHRoLiBJdCBzdGFydHMgYSBqb2I6IHRoZSBvdmVyYWxsIGxlbmd0aCwgdGhlIHNoYWZ0J3MgYmFyZS1zaGFmdCBkaWFtZXRlciwgYW5kIHRoZQogKiBwcm9qZWN0IGluZm9ybWF0aW9uLCBhZnRlciB3aGljaCB0aGUgdXNlciBidWlsZHMgdGhlIHNoYWZ0IG91dCBvZiBjb21wb25lbnRzIChvbi1kZXZpY2UKICogcmVxdWVzdDogdGhlIE9BTCBzdGFuZGluZyBvbiBzY3JlZW4gYWJvdmUgdGhlIGNhcm91c2VsIGFsbCB0aGUgdGltZSBuYWdnZWQsIHdoZW4gaXQgaXMgYQogKiBvbmUtYW5kLWRvbmUgbWVhc3VyZW1lbnQgbGlrZSB0aGUgcmVzdCkuCiAqCiAqIEl0IGlzIG5vdCBhIGNvbXBvbmVudDogbm8gcmVzb2x2ZWQgaWQsIG5vdGhpbmcgc2VsZWN0cyBpdCBidXQgYSBudWxsIHNlbGVjdGlvbiAoYSBuZXcgb3IKICogb3BlbmVkIGRvY3VtZW50LCBhIHN3aXBlIG9udG8gaXQsIHRoZSB0b29sYmFyJ3MgUHJvamVjdCBpbmZvcm1hdGlvbiBidXR0b24pLCBhbmQgaXQgY2FycmllcyBubwogKiByZW1vdmUgYnV0dG9uLCByZW5hbWUgZWRpdG9yIG9yIHVuaXQgY2hpcC4KICoKICogKipPdmVyYWxsIExlbmd0aCoqIGNvbW1pdHMgdGhlIHdheSBldmVyeSBjYXJkIGZpZWxkIGNvbW1pdHMg4oCUIElNRSBEb25lLCBhIGJsdXIgYWZ0ZXIgdGhlIHRleHQKICogY2hhbmdlZCAoYEJsdXJDb21taXRQb2xpY3lgKSwgb3IgdGhlIGNhcmQgU2F2ZSBiYXIgd2hpbGUgaXQgaG9sZHMgYW4gdW5zYXZlZCB2YWx1ZSDigJQgYW5kIG5ldmVyCiAqIHBlciBrZXlzdHJva2UuIFdoYXRldmVyIGl0IGNvbW1pdHMgZ29lcyB0byBbb25TZXRPdmVyYWxsTGVuZ3RoTW1dLCB3aG9zZSBPTkUgcGF0aAogKiAoYFNoYWZ0Vmlld01vZGVsLm9uU2V0T3ZlcmFsbExlbmd0aE1tYCDihpIgYHdpdGhOZXdPYWxgKSByZS1hbmNob3JzIEZXRC1tZWFzdXJlZCBwYXJ0cyBhbmQgc2F5cwogKiBzby4gQW4gZW1wdHkgb3IgdW5yZWFkYWJsZSBlbnRyeSBjb21taXRzIG5vdGhpbmc6IHRoZSBmaWVsZCByZXN0b3JlcyB0aGUgc3RvcmVkIGxlbmd0aCBhbmQKICogbmFtZXMgd2hhdCBpdCBkcm9wcGVkLiBBIGxlbmd0aCBvZiAwIGlzICJub3QgdHlwZWQgeWV0IiBhbmQgaXMgbmV2ZXIgYW4gZXJyb3I7IGEgc2V0IGxlbmd0aAogKiBzaG9ydGVyIHRoYW4gdGhlIHBhcnRzIG9uIGl0IGlzLgogKgogKiAqKlNoYWZ0IGRpYW1ldGVyKiogaXMgdGhlIHNoYWZ0LXdpZGUgYmFyZS1zaGFmdCDDmCAoW1NoYWZ0U3BlYy5hdXRvQm9keURpYU1tXSksIHR5cGVkIGluIHRoZQogKiBkb2N1bWVudCB1bml0IGFuZCBoYW5kZWQgdG8gW29uU2V0U2hhZnREaWFNbV0gdmVyYmF0aW07IGEgYmxhbmsgb3IgemVybyBlbnRyeSBoYW5kcyAwLCB3aGljaAogKiByZXR1cm5zIHRoZSBzaGFmdCB0byB0aGUgZGVyaXZlZCDDmC4gVGhlIFZpZXdNb2RlbCBrZWVwcyBldmVyeSBwZXItc2VjdGlvbiBvdmVycmlkZSwgc28gYQogKiBzZWN0aW9uIGdpdmVuIGl0cyBvd24gw5ggb24gaXRzIGNhcmQgc3RheXMgYXMgdHlwZWQg4oCUIHRoZSBub3RlIHVuZGVyIHRoZSBmaWVsZCBzYXlzIHdoZXJlIHRoYXQKICogaXMgZG9uZS4KICoKICogKipQcm9qZWN0IGluZm9ybWF0aW9uKiogaXMgdGhlIGRvY3VtZW50J3MsIHNoYXJlZCBieSBib3RoIHRhYnM6IGZyZWUgdGV4dCB0aGF0IGNvbW1pdHMgb24gYmx1cgogKiBvciBJTUUgYW5kIHJlZ2lzdGVycyB3aXRoIHRoZSBjYXJkIFNhdmUgYmFyIGxpa2UgdGhlIG51bWVyaWMgZmllbGRzLCBzbyBhIHZhbHVlIHR5cGVkIGFuZCBsZWZ0CiAqIG9uIHNjcmVlbiBpcyBuZXZlciBsb3N0IHRvIGEgc3dpcGUgKHRoZSBjYXJkLWNoYW5nZSBwcm9tcHQgYXNrcyBmaXJzdCkuCiAqCiAqICoqRGF0ZSBvbiBzaGVldHMqKiBwaWNrcyB0aGUgZGF0ZSBldmVyeSBwcmludGVkIHNoZWV0IGNhcnJpZXMgKFtTaGVldERhdGVNb2RlXSwgb24tZGV2aWNlCiAqIHJlcXVlc3Q6IHRoZSB3b3JrIGlzIG5vdCBhbHdheXMgZG9uZSB0aGUgZGF5IHRoZSBzaGVldCBpcyBwcmludGVkKTogVG9kYXkgKHRoZSBjYXB0aW9uIHNheXMgd2hhdAogKiB0aGF0IHByaW50cyksIEN1c3RvbSDigJQgYSBwbGFpbi10ZXh0ICJEYXRlIiBmaWVsZCwgY29tbWl0dGVkIGxpa2UgdGhlIGZpZWxkcyBhYm92ZSBhbmQgcHJpbnRlZAogKiBleGFjdGx5IGFzIHR5cGVkIOKAlCBvciBOb25lLCB3aGljaCBsZWF2ZXMgdGhlIGRhdGUgb2ZmLiBUaGUgY2hpcHMgY29tbWl0IG9uIHRhcC4gV2hldGhlciBhIGdpdmVuCiAqIHNoZWV0IHByaW50cyB0aGF0IGRhdGUgaXMgaXRzIG93biBwZXItam9iIHN3aXRjaCBvbiBpdHMgUERGIG9wdGlvbnMgKFtTaGVldERhdGVPblNoZWV0Um93XSkuCiAqCiAqICoqU2hhZnQgZW5kcyoqIGhvbGRzIGVhY2ggZW5kIGZhY2UncyBkcmF3LXBsYXRlIGhvbGVzIChbU2hhZnRFbmRzU2VjdGlvbl0pLCB3cml0dGVuCiAqIHRocm91Z2ggW29uU2V0RW5kSG9sZXNdIHRvIHRoZSBob3N0aW5nIGVkaXRvcidzIGRyYXdpbmcgbGlrZSB0aGUgdHdvIGdlb21ldHJ5IGZpZWxkcyBhYm92ZS4KICoKICogVGhlIGdlb21ldHJ5IGlzIHdoaWNoZXZlciBkcmF3aW5nIHRoZSBob3N0aW5nIGVkaXRvciBuYW1lczsgdGhlIGNhbGxlciBiaW5kcyBbc3BlY10gYW5kIHRoZSB0d28KICogZ2VvbWV0cnkgY2FsbGJhY2tzIHRvIHRoYXQgdGFyZ2V0LCBuZXZlciB0byBhICJjdXJyZW50IHRhcmdldCIgZmxhZy4KICovCkBDb21wb3NhYmxlCmludGVybmFsIGZ1biBTaGFmdFN0YXJ0Q2FyZCgKICAgIHNwZWM6IFNoYWZ0U3BlYywKICAgIHVuaXQ6IFVuaXRTeXN0ZW0sCiAgICBjdXN0b21lcjogU3RyaW5nLAogICAgdmVzc2VsOiBTdHJpbmcsCiAgICBqb2JOdW1iZXI6IFN0cmluZywKICAgIGl0ZW06IFN0cmluZywKICAgIHNoZWV0RGF0ZU1vZGU6IFNoZWV0RGF0ZU1vZGUsCiAgICBzaGVldERhdGVUZXh0OiBTdHJpbmcsCiAgICBzaGFmdFBvc2l0aW9uOiBTaGFmdFBvc2l0aW9uLAogICAgbm90ZXM6IFN0cmluZywKICAgIG9uU2V0T3ZlcmFsbExlbmd0aE1tOiAoRmxvYXQpIC0+IFVuaXQsCiAgICBvblNldFNoYWZ0RGlhTW06IChGbG9hdCkgLT4gVW5pdCwKICAgIG9uU2V0Q3VzdG9tZXI6IChTdHJpbmcpIC0+IFVuaXQsCiAgICBvblNldFZlc3NlbDogKFN0cmluZykgLT4gVW5pdCwKICAgIG9uU2V0Sm9iTnVtYmVyOiAoU3RyaW5nKSAtPiBVbml0LAogICAgb25TZXRJdGVtOiAoU3RyaW5nKSAtPiBVbml0LAogICAgb25TZXRTaGVldERhdGVNb2RlOiAoU2hlZXREYXRlTW9kZSkgLT4gVW5pdCwKICAgIG9uU2V0U2hlZXREYXRlVGV4dDogKFN0cmluZykgLT4gVW5pdCwKICAgIG9uU2V0U2hhZnRQb3NpdGlvbjogKFNoYWZ0UG9zaXRpb24pIC0+IFVuaXQsCiAgICBvblNldE5vdGVzOiAoU3RyaW5nKSAtPiBVbml0LAogICAgb25TZXRFbmRIb2xlczogKFNoYWZ0RW5kLCBTaGFmdEVuZEhvbGVzKSAtPiBVbml0LAogICAgc2hvd09hbERlYnVnTGFiZWw6IEJvb2xlYW4gPSBmYWxzZSwKICAgIG91dGVyUGFkZGluZ0hvcml6b250YWw6IERwID0gOC5kcCwKKSB7CiAgICBCb3goTW9kaWZpZXIuZmlsbE1heFdpZHRoKCkudGVzdFRhZyhTVEFSVF9DQVJEX1RBRykpIHsKICAgICAgICBDb21wb25lbnRDYXJkKHRpdGxlID0gU1RBUlRfQ0FSRF9USVRMRSwgb3V0ZXJQYWRkaW5nSG9yaXpvbnRhbCA9IG91dGVyUGFkZGluZ0hvcml6b250YWwpIHsKICAgICAgICAgICAgdmFsIGlzT3ZlcnNpemVkID0gc3BlYy5vdmVyYWxsTGVuZ3RoTW0gPiAwZiAmJgogICAgICAgICAgICAgICAgc3BlYy5vdmVyYWxsTGVuZ3RoTW0gPCBsYXN0T2NjdXBpZWRFbmRNbShzcGVjKQoKICAgICAgICAgICAgLy8gVGhlIHR3byB2YWx1ZXMgYXJlIGEgZmV3IGNoYXJhY3RlcnMgZWFjaCwgc28gdGhleSBzaGFyZSBhIHJvdyBhdCBldmVyeSB3aWR0aAogICAgICAgICAgICAvLyAob24tZGV2aWNlIHJlcXVlc3QpIOKAlCBleGNlcHQgYXQgYSBsYXJnZSBzeXN0ZW0gZm9udCBvbiBhIG5hcnJvdyBjYXJkLCB3aGVyZSBldmVuCiAgICAgICAgICAgIC8vIHRoZSBzaG9ydCBsYWJlbHMgd291bGQgbm90IGZpdCBoYWxmIGEgY2FyZCBhbmQgdGhlIGZpZWxkcyBzdGFjayBhcyBiZWZvcmUuCiAgICAgICAgICAgIHZhbCBmb250U2NhbGUgPSBMb2NhbERlbnNpdHkuY3VycmVudC5mb250U2NhbGUKICAgICAgICAgICAgdmFsIHR3b1VwID0gTG9jYWxDYXJkRmllbGRzVHdvVXAuY3VycmVudAogICAgICAgICAgICB2YWwgc2hhcmVSb3cgPSBzdGFydENhcmRGaWVsZHNTaGFyZVJvdyh0d29VcCwgZm9udFNjYWxlKQogICAgICAgICAgICAvLyBIYWxmIGEgcGhvbmUgY2FyZCBob2xkcyBvbmx5IHRoZSBzaG9ydCBsYWJlbHM7IGEgdGFibGV0J3MgdHdvLXVwIGNhcmQgaGFzIHJvb20KICAgICAgICAgICAgLy8gZm9yIHRoZSBmdWxsIG9uZXMuCiAgICAgICAgICAgIHZhbCBzaG9ydExhYmVscyA9IHNoYXJlUm93ICYmICF0d29VcAogICAgICAgICAgICBDb21wb3NpdGlvbkxvY2FsUHJvdmlkZXIoTG9jYWxDYXJkRmllbGRzVHdvVXAgcHJvdmlkZXMgc2hhcmVSb3cpIHsKICAgICAgICAgICAgICAgIEZpZWxkUGFpcigKICAgICAgICAgICAgICAgICAgICBmaXJzdCA9IHsKICAgICAgICAgICAgICAgICAgICAgICAgQ29tbWl0TnVtKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgbGFiZWwgPSBpZiAoc2hvcnRMYWJlbHMpICJPQUwgKCR7YWJicih1bml0KX0pIiBlbHNlIG9hbEZpZWxkTGFiZWwodW5pdCwgZm9udFNjYWxlKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIC8vIE5vdCB0eXBlZCB5ZXQgKDApIHNob3dzIGFuIGVtcHR5IGJveCwgc28gdGhlIGZpcnN0IGVudHJ5IG5lZWRzIG5vCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAvLyBkZWxldGluZyAob24tZGV2aWNlIHJlcXVlc3QpIOKAlCB0aGUgU2hhZnQgZGlhbWV0ZXIgZmllbGQncyBwb3N0dXJlLgogICAgICAgICAgICAgICAgICAgICAgICAgICAgaW5pdGlhbERpc3BsYXkgPSBpZiAoc3BlYy5vdmVyYWxsTGVuZ3RoTW0gPiAwZikgZm9ybWF0RGlzcGxheShzcGVjLm92ZXJhbGxMZW5ndGhNbSwgdW5pdCkgZWxzZSAiIiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIudGVzdFRhZyhPQUxfRklFTERfVEFHKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGV4dGVybmFsSXNzdWVUZXh0ID0gaWYgKGlzT3ZlcnNpemVkKSBPQUxfT1ZFUlNJWkVfTk9USUNFIGVsc2UgbnVsbCwKICAgICAgICAgICAgICAgICAgICAgICAgKSB7IHQgLT4gdG9NbU9yTnVsbCh0LCB1bml0KT8ubGV0KG9uU2V0T3ZlcmFsbExlbmd0aE1tKSB9CiAgICAgICAgICAgICAgICAgICAgfSwKICAgICAgICAgICAgICAgICAgICBzZWNvbmQgPSB7CiAgICAgICAgICAgICAgICAgICAgICAgIENvbW1pdE51bSgKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGxhYmVsID0gc2hhZnREaWFGaWVsZExhYmVsKHVuaXQsIHNob3J0TGFiZWxzKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIC8vIFVuc2V0ICgwKSBzaG93cyBhbiBlbXB0eSBib3g6IHRoZSBkZXJpdmVkIMOYIGlzIG5vdCBhIHR5cGVkIHZhbHVlLgogICAgICAgICAgICAgICAgICAgICAgICAgICAgaW5pdGlhbERpc3BsYXkgPSBpZiAoc3BlYy5hdXRvQm9keURpYU1tID4gMGYpIGZvcm1hdERpc3BsYXkoc3BlYy5hdXRvQm9keURpYU1tLCB1bml0KSBlbHNlICIiLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci50ZXN0VGFnKFNUQVJUX0NBUkRfU0hBRlRfRElBX1RBRyksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAvLyBBIGNsZWFyZWQgYm94IGlzIGEgZGVsaWJlcmF0ZSBjbGVhciwgbm90IGFuIHVucmVhZGFibGUgZW50cnkuCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBwYXJzZVZhbGlkID0geyByYXcgLT4gcmF3LmlzQmxhbmsoKSB8fCBpc0xlbmd0aFRleHQocmF3KSB9LAogICAgICAgICAgICAgICAgICAgICAgICApIHsgdCAtPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgdmFsIG1tID0gaWYgKHQuaXNCbGFuaygpKSAwZiBlbHNlIHRvTW1Pck51bGwodCwgdW5pdCkgPzogcmV0dXJuQENvbW1pdE51bQogICAgICAgICAgICAgICAgICAgICAgICAgICAgb25TZXRTaGFmdERpYU1tKG1tKQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgfSwKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgfQoKICAgICAgICAgICAgLy8gUmVhZC1vbmx5OiB0aGUgZGltZW5zaW9uZWQgc3Bhbiwgb25seSB3aGVuIGFuIGV4Y2x1ZGVkIGVuZCB0aHJlYWQgbWFrZXMgaXQgZGlmZmVyCiAgICAgICAgICAgIC8vIGZyb20gdGhlIHBoeXNpY2FsIGxlbmd0aC4KICAgICAgICAgICAgdmFsIHdpbiA9IHJlbWVtYmVyKHNwZWMub3ZlcmFsbExlbmd0aE1tLCBzcGVjLnRocmVhZHMsIHNwZWMudGFwZXJzKSB7IGNvbXB1dGVPYWxXaW5kb3coc3BlYykgfQogICAgICAgICAgICB2YWwgZWZmZWN0aXZlT2FsV2luZG93TW0gPSB3aW4ub2FsTW0KICAgICAgICAgICAgaWYgKGtvdGxpbi5tYXRoLmFicyhlZmZlY3RpdmVPYWxXaW5kb3dNbSAtIHNwZWMub3ZlcmFsbExlbmd0aE1tLnRvRG91YmxlKCkpID4gT0FMX0VQU19NTSkgewogICAgICAgICAgICAgICAgVGV4dCgKICAgICAgICAgICAgICAgICAgICB0ZXh0ID0gIkRpbWVuc2lvbmVkIE9BTDogJHtmb3JtYXREaXNwbGF5KGVmZmVjdGl2ZU9hbFdpbmRvd01tLnRvRmxvYXQoKSwgdW5pdCl9ICR7YWJicih1bml0KX0iLAogICAgICAgICAgICAgICAgICAgIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmJvZHlTbWFsbCwKICAgICAgICAgICAgICAgICAgICBjb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUub25TdXJmYWNlVmFyaWFudCwKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgfQogICAgICAgICAgICBpZiAoc2hvd09hbERlYnVnTGFiZWwpIHsKICAgICAgICAgICAgICAgIFRleHQoCiAgICAgICAgICAgICAgICAgICAgdGV4dCA9ICJPQUwgZGVidWcg4oCiIHBoeXNpY2FsPSR7Zm9ybWF0RGlzcGxheShzcGVjLm92ZXJhbGxMZW5ndGhNbSwgdW5pdCl9ICR7YWJicih1bml0KX0g4oCiIGVmZmVjdGl2ZT0ke2Zvcm1hdERpc3BsYXkoZWZmZWN0aXZlT2FsV2luZG93TW0udG9GbG9hdCgpLCB1bml0KX0gJHthYmJyKHVuaXQpfSDigKIgY292ZXJlZD0ke2Zvcm1hdERpc3BsYXkobGFzdE9jY3VwaWVkRW5kTW0oc3BlYyksIHVuaXQpfSAke2FiYnIodW5pdCl9IiwKICAgICAgICAgICAgICAgICAgICBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5ib2R5U21hbGwsCiAgICAgICAgICAgICAgICAgICAgY29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm9uU3VyZmFjZVZhcmlhbnQsCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0KICAgICAgICAgICAgVGV4dCgKICAgICAgICAgICAgICAgIFNIQUZUX0RJQV9TRUNUSU9OU19OT1RFLAogICAgICAgICAgICAgICAgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkuYm9keVNtYWxsLAogICAgICAgICAgICAgICAgY29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm9uU3VyZmFjZVZhcmlhbnQsCiAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLnRlc3RUYWcoU1RBUlRfQ0FSRF9ESUFfTk9URV9UQUcpLAogICAgICAgICAgICApCgogICAgICAgICAgICBTaGFmdEVuZHNTZWN0aW9uKHNwZWMgPSBzcGVjLCB1bml0ID0gdW5pdCwgb25TZXRFbmRIb2xlcyA9IG9uU2V0RW5kSG9sZXMpCgogICAgICAgICAgICBIb3Jpem9udGFsRGl2aWRlcihNb2RpZmllci5wYWRkaW5nKHZlcnRpY2FsID0gNC5kcCkpCiAgICAgICAgICAgIFRleHQoIlByb2plY3QgaW5mb3JtYXRpb24iLCBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS50aXRsZVNtYWxsKQoKICAgICAgICAgICAgQ29tbWl0VGV4dEZpZWxkKAogICAgICAgICAgICAgICAgbGFiZWwgPSAiSm9iIE51bWJlciIsCiAgICAgICAgICAgICAgICBpbml0aWFsVGV4dCA9IGpvYk51bWJlciwKICAgICAgICAgICAgICAgIG9uQ29tbWl0ID0gb25TZXRKb2JOdW1iZXIsCiAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLnRlc3RUYWcoUFJPSkVDVF9JTkZPX0pPQl9OVU1CRVJfVEFHKSwKICAgICAgICAgICAgKQogICAgICAgICAgICBDb21taXRUZXh0RmllbGQoCiAgICAgICAgICAgICAgICBsYWJlbCA9ICJDdXN0b21lciIsCiAgICAgICAgICAgICAgICBpbml0aWFsVGV4dCA9IGN1c3RvbWVyLAogICAgICAgICAgICAgICAgb25Db21taXQgPSBvblNldEN1c3RvbWVyLAogICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci50ZXN0VGFnKFBST0pFQ1RfSU5GT19DVVNUT01FUl9UQUcpLAogICAgICAgICAgICApCiAgICAgICAgICAgIENvbW1pdFRleHRGaWVsZCgKICAgICAgICAgICAgICAgIGxhYmVsID0gIlZlc3NlbCIsCiAgICAgICAgICAgICAgICBpbml0aWFsVGV4dCA9IHZlc3NlbCwKICAgICAgICAgICAgICAgIG9uQ29tbWl0ID0gb25TZXRWZXNzZWwsCiAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLnRlc3RUYWcoUFJPSkVDVF9JTkZPX1ZFU1NFTF9UQUcpLAogICAgICAgICAgICApCiAgICAgICAgICAgIC8vIE9wdGlvbmFsIHNoYWZ0IGRlc2lnbmF0aW9uICgiVGFpbCBzaGFmdCIsICJMaW5lIHNoYWZ0Iik7IGJsYW5rIHByaW50cyBub3RoaW5nLgogICAgICAgICAgICBDb21taXRUZXh0RmllbGQoCiAgICAgICAgICAgICAgICBsYWJlbCA9ICJJdGVtIChvcHRpb25hbCkiLAogICAgICAgICAgICAgICAgaW5pdGlhbFRleHQgPSBpdGVtLAogICAgICAgICAgICAgICAgb25Db21taXQgPSBvblNldEl0ZW0sCiAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLnRlc3RUYWcoUFJPSkVDVF9JTkZPX0lURU1fVEFHKSwKICAgICAgICAgICAgKQogICAgICAgICAgICBTaGFmdFBvc2l0aW9uRHJvcGRvd24oCiAgICAgICAgICAgICAgICBzZWxlY3RlZCA9IHNoYWZ0UG9zaXRpb24sCiAgICAgICAgICAgICAgICBvblNlbGVjdGVkID0geyBpZiAoaXQgIT0gc2hhZnRQb3NpdGlvbikgb25TZXRTaGFmdFBvc2l0aW9uKGl0KSB9LAogICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5maWxsTWF4V2lkdGgoKS50ZXN0VGFnKFBST0pFQ1RfSU5GT19QT1NJVElPTl9UQUcpLAogICAgICAgICAgICApCiAgICAgICAgICAgIFNoZWV0RGF0ZVNlY3Rpb24oCiAgICAgICAgICAgICAgICBtb2RlID0gc2hlZXREYXRlTW9kZSwKICAgICAgICAgICAgICAgIHRleHQgPSBzaGVldERhdGVUZXh0LAogICAgICAgICAgICAgICAgb25TZXRNb2RlID0gb25TZXRTaGVldERhdGVNb2RlLAogICAgICAgICAgICAgICAgb25TZXRUZXh0ID0gb25TZXRTaGVldERhdGVUZXh0LAogICAgICAgICAgICApCiAgICAgICAgICAgIENvbW1pdFRleHRGaWVsZCgKICAgICAgICAgICAgICAgIGxhYmVsID0gIk5vdGVzIiwKICAgICAgICAgICAgICAgIGluaXRpYWxUZXh0ID0gbm90ZXMsCiAgICAgICAgICAgICAgICBvbkNvbW1pdCA9IG9uU2V0Tm90ZXMsCiAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLnRlc3RUYWcoUFJPSkVDVF9JTkZPX05PVEVTX1RBRyksCiAgICAgICAgICAgICAgICBzaW5nbGVMaW5lID0gZmFsc2UsCiAgICAgICAgICAgICAgICBtaW5IZWlnaHQgPSA4OC5kcCwKICAgICAgICAgICAgKQogICAgICAgIH0KICAgIH0KfQoKLyoqCiAqIFRoZSBzdGFydCBjYXJkJ3MgIkRhdGUgb24gc2hlZXRzIiBjaG9pY2Ug4oCUIHRoZSBqb2IncyBPTkUgZGF0ZSAoYFByb2plY3RJbmZvLmRhdGVNb2RlYCAvCiAqIGBkYXRlVGV4dGApOiBUb2RheSB8IEN1c3RvbSB8IE5vbmUgd2l0aCB0aGUgdHlwZWQgZGF0ZSB1bmRlciBDdXN0b20sIHRoZW4gdGhlIGxpbmUgc2F5aW5nIGVhY2gKICogc2hlZXQncyBQREYgb3B0aW9ucyBkZWNpZGUgd2hldGhlciB0aGF0IHNoZWV0IHByaW50cyBpdCAoW1NoZWV0RGF0ZU9uU2hlZXRSb3ddKS4KICovCkBDb21wb3NhYmxlCmludGVybmFsIGZ1biBTaGVldERhdGVTZWN0aW9uKAogICAgbW9kZTogU2hlZXREYXRlTW9kZSwKICAgIHRleHQ6IFN0cmluZywKICAgIG9uU2V0TW9kZTogKFNoZWV0RGF0ZU1vZGUpIC0+IFVuaXQsCiAgICBvblNldFRleHQ6IChTdHJpbmcpIC0+IFVuaXQsCikgewogICAgQ2hpcFJvdygKICAgICAgICBsYWJlbCA9IFNIRUVUX0RBVEVfTEFCRUwsCiAgICAgICAgb3B0aW9ucyA9IFNoZWV0RGF0ZU1vZGUudmFsdWVzKCkudG9MaXN0KCksCiAgICAgICAgc2VsZWN0ZWQgPSBtb2RlLAogICAgICAgIGxhYmVsT2YgPSA6OnNoZWV0RGF0ZU1vZGVMYWJlbCwKICAgICAgICB0YWdPZiA9IDo6c2hlZXREYXRlTW9kZVRhZywKICAgICAgICBvblNlbGVjdCA9IHsgaWYgKGl0ICE9IG1vZGUpIG9uU2V0TW9kZShpdCkgfSwKICAgICkKICAgIC8vIFBsYWluIHRleHQsIHZlcmJhdGltOiAiMTEvNi8yMDI2IiBwcmludHMgYXMgdHlwZWQgKGdvbGRlbiBydWxlKS4KICAgIGlmIChtb2RlID09IFNoZWV0RGF0ZU1vZGUuQ1VTVE9NKSBDb21taXRUZXh0RmllbGQoCiAgICAgICAgbGFiZWwgPSAiRGF0ZSIsCiAgICAgICAgaW5pdGlhbFRleHQgPSB0ZXh0LAogICAgICAgIG9uQ29tbWl0ID0gb25TZXRUZXh0LAogICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIudGVzdFRhZyhTVEFSVF9EQVRFX1RFWFRfVEFHKSwKICAgICkKICAgIGlmIChtb2RlID09IFNoZWV0RGF0ZU1vZGUuVE9EQVkpIFRleHQoCiAgICAgICAgU0hFRVRfREFURV9UT0RBWV9DQVBUSU9OLAogICAgICAgIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmJvZHlTbWFsbCwKICAgICAgICBjb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUub25TdXJmYWNlVmFyaWFudCwKICAgICkKICAgIC8vIFVuZGVyIE5vbmUgbm8gc2hlZXQgcHJpbnRzIGEgZGF0ZSwgc28gdGhlcmUgaXMgbm90aGluZyBmb3IgdGhlIHNoZWV0cyB0byBjaG9vc2UuCiAgICBpZiAobW9kZSAhPSBTaGVldERhdGVNb2RlLk5PTkUpIFRleHQoCiAgICAgICAgU0hFRVRfREFURV9TSEVFVFNfTk9URSwKICAgICAgICBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5ib2R5U21hbGwsCiAgICAgICAgY29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm9uU3VyZmFjZVZhcmlhbnQsCiAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci50ZXN0VGFnKFNUQVJUX0RBVEVfU0hFRVRTX05PVEVfVEFHKSwKICAgICkKfQoKLyoqCiAqIEZyZWUtdGV4dCBmaWVsZCB3aXRoIHRoZSBjYXJkIGZpZWxkcycgY29tbWl0IGRpc2NpcGxpbmU6IHR5cGluZyBvbmx5IGNoYW5nZXMgdGhlIGJveDsgdGhlIHRleHQKICogcmVhY2hlcyBbb25Db21taXRdIG9uIGEgYmx1ciBhZnRlciBpdCBjaGFuZ2VkIHNpbmNlIGZvY3VzIChgQmx1ckNvbW1pdFBvbGljeWAg4oCUIGEgdGFwLWFuZC1sZWF2ZQogKiBjb21taXRzIG5vdGhpbmcpIG9yIGZyb20gdGhlIGNhcmQgU2F2ZSBiYXIuIFdoaWxlIGl0IGhvbGRzIGFuIGVkaXQgdGhhdCBoYXMgbm90IGxhbmRlZCBpdAogKiByZWdpc3RlcnMgd2l0aCBbTG9jYWxQZW5kaW5nQ2FyZEVkaXRzXSwgc28gdGhlIFNhdmUgYmFyIHNob3dzIGFuZCBhIGNhcmQgY2hhbmdlIGFza3MgZmlyc3Qg4oCUCiAqIGEgdmFsdWUgdHlwZWQgaW50byB0aGUgbGFzdCBmaWVsZCBpcyBuZXZlciBkcm9wcGVkIGJ5IHN3aXBpbmcgYXdheS4gU2F2ZSBjb21taXRzIGFuZCByZWxlYXNlcwogKiBmb2N1czsgQ2FuY2VsIHB1dHMgdGhlIHNldHRsZWQgdGV4dCBiYWNrLiBCb3RoIG1vdmUgdGhlIGZvY3VzIGJhc2VsaW5lIGZpcnN0LCBzbyB0aGUgYmx1ciB0aGF0CiAqIGZvbGxvd3MgY29tbWl0cyBub3RoaW5nIG1vcmUuCiAqCiAqIEEgc2luZ2xlLWxpbmUgZmllbGQncyBJTUUgYWN0aW9uIGlzIE5leHQ6IG1vdmluZyBvbiBibHVycyBpdCwgd2hpY2ggY29tbWl0cy4KICovCkBDb21wb3NhYmxlCmludGVybmFsIGZ1biBDb21taXRUZXh0RmllbGQoCiAgICBsYWJlbDogU3RyaW5nLAogICAgaW5pdGlhbFRleHQ6IFN0cmluZywKICAgIG9uQ29tbWl0OiAoU3RyaW5nKSAtPiBVbml0LAogICAgbW9kaWZpZXI6IE1vZGlmaWVyID0gTW9kaWZpZXIsCiAgICBzaW5nbGVMaW5lOiBCb29sZWFuID0gdHJ1ZSwKICAgIG1pbkhlaWdodDogRHAgPSBEcC5VbnNwZWNpZmllZCwKICAgIC8qKiBDb250ZW50IGF0IHRoZSBlbmQgb2YgdGhlIGJveCAodGhlIGRyYXctcGxhdGUgdGhyZWFkLXNlcmllcyB0b2dnbGUpOyBub25lIGJ5IGRlZmF1bHQuICovCiAgICB0cmFpbGluZzogKEBDb21wb3NhYmxlICgpIC0+IFVuaXQpPyA9IG51bGwsCiAgICAvKiogRXZlcnkgbGV0dGVyIGEgY2FwaXRhbCAoYSB0aHJlYWQgc2l6ZSk7IGEgc2luZ2xlLWxpbmUgZmllbGQgb3RoZXJ3aXNlIGNhcGl0YWxpc2VzIHdvcmRzLiAqLwogICAgYWxsQ2FwczogQm9vbGVhbiA9IGZhbHNlLAopIHsKICAgIHZhciB0ZXh0IGJ5IHJlbWVtYmVyKGluaXRpYWxUZXh0KSB7IG11dGFibGVTdGF0ZU9mKGluaXRpYWxUZXh0KSB9CiAgICB2YXIgdGV4dFdoZW5Gb2N1c2VkIGJ5IHJlbWVtYmVyKGluaXRpYWxUZXh0KSB7IG11dGFibGVTdGF0ZU9mPFN0cmluZz8+KG51bGwpIH0KICAgIC8vIFRoZSB0ZXh0IGEgd2Fsay1hd2F5IHdvdWxkIGxlYXZlIGJlaGluZDogdGhlIGluY29taW5nIHZhbHVlLCB0aGVuIHdoYXRldmVyIGEgY29tbWl0IG9yIGEKICAgIC8vIHJldmVydCBzZXR0bGVkIG9uLiBUaGUgY2FsbGVyIG1heSBub3JtYWxpc2Ugd2hhdCBpdCBzdG9yZXMgKHRyaW1taW5nKSwgc28gdGhlIHNldHRsZWQgdGV4dAogICAgLy8gaXMgdHJhY2tlZCBoZXJlIHJhdGhlciB0aGFuIHJlYWQgYmFjaywgb3IgdGhlIGZpZWxkIHdvdWxkIHJlcG9ydCBpdHNlbGYgZGlydHkgZm9yZXZlci4KICAgIHZhciBzZXR0bGVkVGV4dCBieSByZW1lbWJlcihpbml0aWFsVGV4dCkgeyBtdXRhYmxlU3RhdGVPZihpbml0aWFsVGV4dCkgfQogICAgdmFsIGlzRGlydHkgPSB0ZXh0ICE9IHNldHRsZWRUZXh0CiAgICB2YWwgZm9jdXNNYW5hZ2VyID0gTG9jYWxGb2N1c01hbmFnZXIuY3VycmVudAogICAgLy8gQSBzaW5nbGUtbGluZSBuYW1lIHJhaXNlcyBzaG9wIGNvZGVzICgiYmMiIOKGkiAiQkMiKTsgdGhlIE5vdGVzIHBhcmFncmFwaCBhbmQgYW4gYWxsLWNhcHMKICAgIC8vIGZpZWxkIGRvIG5vdCBuZWVkIGl0LgogICAgdmFsIHJhaXNlc0NvZGVzID0gc2luZ2xlTGluZSAmJiAhYWxsQ2FwcwoKICAgIGZ1biBmaW5pc2goKSB7CiAgICAgICAgaWYgKHJhaXNlc0NvZGVzKSB0ZXh0ID0gcmFpc2VLbm93bkNvZGVzKHRleHQsIGZpbmlzaGVkID0gdHJ1ZSkKICAgIH0KCiAgICBmdW4gYWNjZXB0RWRpdCgpOiBCb29sZWFuIHsKICAgICAgICBmaW5pc2goKQogICAgICAgIHNldHRsZWRUZXh0ID0gdGV4dAogICAgICAgIHRleHRXaGVuRm9jdXNlZCA9IHRleHQKICAgICAgICBvbkNvbW1pdCh0ZXh0KQogICAgICAgIGZvY3VzTWFuYWdlci5jbGVhckZvY3VzKCkKICAgICAgICByZXR1cm4gdHJ1ZQogICAgfQoKICAgIGZ1biBjYW5jZWxFZGl0KCkgewogICAgICAgIHRleHQgPSBzZXR0bGVkVGV4dAogICAgICAgIHRleHRXaGVuRm9jdXNlZCA9IHNldHRsZWRUZXh0CiAgICAgICAgZm9jdXNNYW5hZ2VyLmNsZWFyRm9jdXMoKQogICAgfQoKICAgIHZhbCBwZW5kaW5nRWRpdHMgPSBMb2NhbFBlbmRpbmdDYXJkRWRpdHMuY3VycmVudAogICAgdmFsIGNhcmRUaXRsZSA9IExvY2FsQ2FyZFRpdGxlLmN1cnJlbnQKICAgIHZhbCBmaWVsZFRva2VuID0gcmVtZW1iZXIgeyBBbnkoKSB9CiAgICBEaXNwb3NhYmxlRWZmZWN0KGlzRGlydHkpIHsKICAgICAgICBwZW5kaW5nRWRpdHM/LnNldCgKICAgICAgICAgICAgZmllbGRUb2tlbiwKICAgICAgICAgICAgaWYgKGlzRGlydHkpIFBlbmRpbmdDYXJkRWRpdChjYXJkVGl0bGUsIGxhYmVsLCB7IGFjY2VwdEVkaXQoKSB9LCB7IGNhbmNlbEVkaXQoKSB9KSBlbHNlIG51bGwsCiAgICAgICAgKQogICAgICAgIG9uRGlzcG9zZSB7IHBlbmRpbmdFZGl0cz8uc2V0KGZpZWxkVG9rZW4sIG51bGwpIH0KICAgIH0KCiAgICBPdXRsaW5lZFRleHRGaWVsZCgKICAgICAgICB2YWx1ZSA9IHRleHQsCiAgICAgICAgb25WYWx1ZUNoYW5nZSA9IHsgdGV4dCA9IGlmIChyYWlzZXNDb2RlcykgcmFpc2VLbm93bkNvZGVzKGl0KSBlbHNlIGl0IH0sCiAgICAgICAgbGFiZWwgPSB7IFRleHQobGFiZWwpIH0sCiAgICAgICAgdHJhaWxpbmdJY29uID0gdHJhaWxpbmcsCiAgICAgICAgc2luZ2xlTGluZSA9IHNpbmdsZUxpbmUsCiAgICAgICAgbWF4TGluZXMgPSBpZiAoc2luZ2xlTGluZSkgMSBlbHNlIDUsCiAgICAgICAgLy8gQSBzaW5nbGUgbGluZSBob2xkcyBhIG5hbWUgKEN1c3RvbWVyLCBWZXNzZWzigKYpOyB0aGUgbXVsdGktbGluZSBib3ggaXMgdGhlIE5vdGVzIHBhcmFncmFwaC4KICAgICAgICBrZXlib2FyZE9wdGlvbnMgPSB3aGVuIHsKICAgICAgICAgICAgIXNpbmdsZUxpbmUgLT4gbm90ZXNLZXlib2FyZCgpCiAgICAgICAgICAgIGFsbENhcHMgLT4gYWxsQ2Fwc0tleWJvYXJkKEltZUFjdGlvbi5OZXh0KQogICAgICAgICAgICBlbHNlIC0+IG5hbWVLZXlib2FyZChJbWVBY3Rpb24uTmV4dCkKICAgICAgICB9LAogICAgICAgIG1vZGlmaWVyID0gbW9kaWZpZXIKICAgICAgICAgICAgLmZpbGxNYXhXaWR0aCgpCiAgICAgICAgICAgIC5sZXQgeyBpZiAobWluSGVpZ2h0ICE9IERwLlVuc3BlY2lmaWVkKSBpdC5oZWlnaHRJbihtaW4gPSBtaW5IZWlnaHQpIGVsc2UgaXQgfQogICAgICAgICAgICAub25Gb2N1c0NoYW5nZWQgeyBmIC0+CiAgICAgICAgICAgICAgICBpZiAoZi5pc0ZvY3VzZWQpIHsKICAgICAgICAgICAgICAgICAgICBpZiAodGV4dFdoZW5Gb2N1c2VkID09IG51bGwpIHRleHRXaGVuRm9jdXNlZCA9IHRleHQKICAgICAgICAgICAgICAgIH0gZWxzZSBpZiAoc2hvdWxkQ29tbWl0T25CbHVyKHRleHRXaGVuRm9jdXNlZCwgdGV4dCkpIHsKICAgICAgICAgICAgICAgICAgICBmaW5pc2goKQogICAgICAgICAgICAgICAgICAgIHNldHRsZWRUZXh0ID0gdGV4dAogICAgICAgICAgICAgICAgICAgIHRleHRXaGVuRm9jdXNlZCA9IG51bGwKICAgICAgICAgICAgICAgICAgICBvbkNvbW1pdCh0ZXh0KQogICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICB0ZXh0V2hlbkZvY3VzZWQgPSBudWxsCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICkKfQoKLyoqCiAqIFdoZXRoZXIgdGhlIHN0YXJ0IGNhcmQncyBPdmVyYWxsIExlbmd0aCBhbmQgU2hhZnQgZGlhbWV0ZXIgc2hhcmUgYSByb3c6IGFsd2F5cyBvbiBhIGNhcmQgdGhhdAogKiBpcyBhbHJlYWR5IHR3by11cCwgYW5kIG9uIGEgbmFycm93IGNhcmQgdW5sZXNzIHRoZSBzeXN0ZW0gZm9udCBpcyBwYXN0CiAqIFtPQUxfU0hPUlRfTEFCRUxfRk9OVF9TQ0FMRV0sIHdoZXJlIGhhbGYgYSBjYXJkIGNhbm5vdCBob2xkIGV2ZW4gdGhlIHNob3J0IGxhYmVscy4KICovCmludGVybmFsIGZ1biBzdGFydENhcmRGaWVsZHNTaGFyZVJvdyhjYXJkRmllbGRzVHdvVXA6IEJvb2xlYW4sIGZvbnRTY2FsZTogRmxvYXQpOiBCb29sZWFuID0KICAgIGNhcmRGaWVsZHNUd29VcCB8fCBmb250U2NhbGUgPD0gT0FMX1NIT1JUX0xBQkVMX0ZPTlRfU0NBTEUKCi8qKiBUaGUgc2hhZnQgZGlhbWV0ZXIgZmllbGQncyBsYWJlbDsgW3Nob3J0XSBpcyB0aGUgaGFsZi1jYXJkIGZvcm0gYmVzaWRlIHRoZSBPQUwgb24gYSBwaG9uZS4gKi8KaW50ZXJuYWwgZnVuIHNoYWZ0RGlhRmllbGRMYWJlbCh1bml0OiBVbml0U3lzdGVtLCBzaG9ydDogQm9vbGVhbik6IFN0cmluZyA9CiAgICBpZiAoc2hvcnQpICJTaGFmdCDDmCAoJHthYmJyKHVuaXQpfSkiIGVsc2UgIlNoYWZ0IGRpYW1ldGVyICgke2FiYnIodW5pdCl9KSIKCi8qKiBUaGUgIkRhdGUgb24gc2hlZXRzIiBjaGlwcycgbGFiZWwg4oCUIHRoZSBkYXRlIGV2ZXJ5IHByaW50ZWQgc2hlZXQgY2Fycmllcy4gKi8KaW50ZXJuYWwgY29uc3QgdmFsIFNIRUVUX0RBVEVfTEFCRUwgPSAiRGF0ZSBvbiBzaGVldHMiCgovKiogVGhlIGNhcHRpb24gdW5kZXIgdGhlIGNoaXBzIHdoaWxlIFRvZGF5IGlzIGNob3Nlbi4gKi8KaW50ZXJuYWwgY29uc3QgdmFsIFNIRUVUX0RBVEVfVE9EQVlfQ0FQVElPTiA9ICJQcmludHMgdGhlIGRheSB0aGUgc2hlZXQgaXMgbWFkZS4iCgppbnRlcm5hbCBmdW4gc2hlZXREYXRlTW9kZUxhYmVsKG1vZGU6IFNoZWV0RGF0ZU1vZGUpOiBTdHJpbmcgPSB3aGVuIChtb2RlKSB7CiAgICBTaGVldERhdGVNb2RlLlRPREFZIC0+ICJUb2RheSIKICAgIFNoZWV0RGF0ZU1vZGUuQ1VTVE9NIC0+ICJDdXN0b20iCiAgICBTaGVldERhdGVNb2RlLk5PTkUgLT4gIk5vbmUiCn0KCmludGVybmFsIGZ1biBzaGVldERhdGVNb2RlVGFnKG1vZGU6IFNoZWV0RGF0ZU1vZGUpOiBTdHJpbmcgPSB3aGVuIChtb2RlKSB7CiAgICBTaGVldERhdGVNb2RlLlRPREFZIC0+IFNUQVJUX0RBVEVfTU9ERV9UT0RBWV9UQUcKICAgIFNoZWV0RGF0ZU1vZGUuQ1VTVE9NIC0+IFNUQVJUX0RBVEVfTU9ERV9DVVNUT01fVEFHCiAgICBTaGVldERhdGVNb2RlLk5PTkUgLT4gU1RBUlRfREFURV9NT0RFX05PTkVfVEFHCn0KCi8qKiBUaGUgc3RhcnQgY2FyZCdzIHRpdGxlIOKAlCB0aGUgY2FyZCBpcyB0aGUgam9iJ3Mgc3RhcnQ6IHRoZSBzaGFmdCdzIHNpemUgYW5kIHdob3NlIGpvYiBpdCBpcy4gKi8KaW50ZXJuYWwgY29uc3QgdmFsIFNUQVJUX0NBUkRfVElUTEUgPSAiU2hhZnQgJiBqb2IiCgovKiogVGhlIG5vdGUgdW5kZXIgdGhlIHNoYWZ0IGRpYW1ldGVyIOKAlCB3aGVyZSBhIHNlY3Rpb24gb2YgYmFyZSBzaGFmdCBnZXRzIGl0cyBvd24gw5guICovCmludGVybmFsIGNvbnN0IHZhbCBTSEFGVF9ESUFfU0VDVElPTlNfTk9URSA9CiAgICAiU2VjdGlvbnMgb2YgYmFyZSBzaGFmdCBjYW4gYmUgZ2l2ZW4gdGhlaXIgb3duIGRpYW1ldGVyIG9uIHRoZWlyIEJvZHkgY2FyZHM7ICIgKwogICAgICAgICJhIHNlY3Rpb24gc2V0IHRoZXJlIGtlZXBzIGl0LiIKCi8qKiBUaGUgT3ZlcmFsbCBMZW5ndGggZmllbGQncyBub3RpY2Ugd2hpbGUgcGFydHMgcnVuIHBhc3QgYSBzZXQgbGVuZ3RoIChhZHZpc29yeTsgaXQgc3RpbGwgY29tbWl0cykuICovCmludGVybmFsIGNvbnN0IHZhbCBPQUxfT1ZFUlNJWkVfTk9USUNFID0gIlBhcnRzIHJ1biBwYXN0IHRoaXMgbGVuZ3RoIgoKaW50ZXJuYWwgY29uc3QgdmFsIFNUQVJUX0NBUkRfVEFHID0gInN0YXJ0X2NhcmQiCmludGVybmFsIGNvbnN0IHZhbCBTVEFSVF9DQVJEX1NIQUZUX0RJQV9UQUcgPSAic3RhcnRfY2FyZF9zaGFmdF9kaWEiCmludGVybmFsIGNvbnN0IHZhbCBTVEFSVF9DQVJEX0RJQV9OT1RFX1RBRyA9ICJzdGFydF9jYXJkX2RpYV9ub3RlIgppbnRlcm5hbCBjb25zdCB2YWwgUFJPSkVDVF9JTkZPX0pPQl9OVU1CRVJfVEFHID0gInByb2plY3RfaW5mb19qb2JfbnVtYmVyIgppbnRlcm5hbCBjb25zdCB2YWwgUFJPSkVDVF9JTkZPX0NVU1RPTUVSX1RBRyA9ICJwcm9qZWN0X2luZm9fY3VzdG9tZXIiCmludGVybmFsIGNvbnN0IHZhbCBQUk9KRUNUX0lORk9fVkVTU0VMX1RBRyA9ICJwcm9qZWN0X2luZm9fdmVzc2VsIgppbnRlcm5hbCBjb25zdCB2YWwgUFJPSkVDVF9JTkZPX0lURU1fVEFHID0gInByb2plY3RfaW5mb19pdGVtIgppbnRlcm5hbCBjb25zdCB2YWwgUFJPSkVDVF9JTkZPX1BPU0lUSU9OX1RBRyA9ICJwcm9qZWN0X2luZm9fcG9zaXRpb24iCmludGVybmFsIGNvbnN0IHZhbCBQUk9KRUNUX0lORk9fTk9URVNfVEFHID0gInByb2plY3RfaW5mb19ub3RlcyIKaW50ZXJuYWwgY29uc3QgdmFsIFNUQVJUX0RBVEVfTU9ERV9UT0RBWV9UQUcgPSAic3RhcnRfZGF0ZV9tb2RlX3RvZGF5IgppbnRlcm5hbCBjb25zdCB2YWwgU1RBUlRfREFURV9NT0RFX0NVU1RPTV9UQUcgPSAic3RhcnRfZGF0ZV9tb2RlX2N1c3RvbSIKaW50ZXJuYWwgY29uc3QgdmFsIFNUQVJUX0RBVEVfTU9ERV9OT05FX1RBRyA9ICJzdGFydF9kYXRlX21vZGVfbm9uZSIKaW50ZXJuYWwgY29uc3QgdmFsIFNUQVJUX0RBVEVfVEVYVF9UQUcgPSAic3RhcnRfZGF0ZV90ZXh0IgppbnRlcm5hbCBjb25zdCB2YWwgU1RBUlRfREFURV9TSEVFVFNfTk9URV9UQUcgPSAic3RhcnRfZGF0ZV9zaGVldHNfbm90ZSIKCnByaXZhdGUgY29uc3QgdmFsIE9BTF9FUFNfTU06IERvdWJsZSA9IDFlLTMK
+package com.android.shaftschematic.ui.screen
+
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.padding
+import androidx.compose.material3.HorizontalDivider
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.DisposableEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.focus.onFocusChanged
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.platform.LocalFocusManager
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.text.input.ImeAction
+import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.unit.dp
+import com.android.shaftschematic.geom.computeOalWindow
+import com.android.shaftschematic.model.ShaftEnd
+import com.android.shaftschematic.model.ShaftEndHoles
+import com.android.shaftschematic.model.ShaftPosition
+import com.android.shaftschematic.model.ShaftSpec
+import com.android.shaftschematic.model.SheetDateMode
+import com.android.shaftschematic.ui.input.shouldCommitOnBlur
+import com.android.shaftschematic.util.UnitSystem
+import com.android.shaftschematic.util.isLengthText
+import com.android.shaftschematic.util.toMmOrNull
+import com.android.shaftschematic.ui.input.allCapsKeyboard
+import com.android.shaftschematic.ui.input.nameKeyboard
+import com.android.shaftschematic.ui.input.notesKeyboard
+import com.android.shaftschematic.ui.input.raiseKnownCodes
+
+/**
+ * The editor's start card — ALWAYS the carousel's first page, on the Schematic and the Final tab,
+ * at every width. It starts a job: the overall length, the shaft's bare-shaft diameter, and the
+ * project information, after which the user builds the shaft out of components (on-device
+ * request: the OAL standing on screen above the carousel all the time nagged, when it is a
+ * one-and-done measurement like the rest).
+ *
+ * It is not a component: no resolved id, nothing selects it but a null selection (a new or
+ * opened document, a swipe onto it, the toolbar's Project information button), and it carries no
+ * remove button, rename editor or unit chip.
+ *
+ * **Overall Length** commits the way every card field commits — IME Done, a blur after the text
+ * changed (`BlurCommitPolicy`), or the card Save bar while it holds an unsaved value — and never
+ * per keystroke. Whatever it commits goes to [onSetOverallLengthMm], whose ONE path
+ * (`ShaftViewModel.onSetOverallLengthMm` → `withNewOal`) re-anchors FWD-measured parts and says
+ * so. An empty or unreadable entry commits nothing: the field restores the stored length and
+ * names what it dropped. A length of 0 is "not typed yet" and is never an error; a set length
+ * shorter than the parts on it is.
+ *
+ * **Shaft diameter** is the shaft-wide bare-shaft Ø ([ShaftSpec.autoBodyDiaMm]), typed in the
+ * document unit and handed to [onSetShaftDiaMm] verbatim; a blank or zero entry hands 0, which
+ * returns the shaft to the derived Ø. The ViewModel keeps every per-section override, so a
+ * section given its own Ø on its card stays as typed — the note under the field says where that
+ * is done.
+ *
+ * **Project information** is the document's, shared by both tabs: free text that commits on blur
+ * or IME and registers with the card Save bar like the numeric fields, so a value typed and left
+ * on screen is never lost to a swipe (the card-change prompt asks first).
+ *
+ * **Date on sheets** picks the date every printed sheet carries ([SheetDateMode], on-device
+ * request: the work is not always done the day the sheet is printed): Today (the caption says what
+ * that prints), Custom — a plain-text "Date" field, committed like the fields above and printed
+ * exactly as typed — or None, which leaves the date off. The chips commit on tap. Whether a given
+ * sheet prints that date is its own per-job switch on its PDF options ([SheetDateOnSheetRow]).
+ *
+ * **Shaft ends** holds each end face's draw-plate holes ([ShaftEndsSection]), written
+ * through [onSetEndHoles] to the hosting editor's drawing like the two geometry fields above.
+ *
+ * The geometry is whichever drawing the hosting editor names; the caller binds [spec] and the two
+ * geometry callbacks to that target, never to a "current target" flag.
+ */
+@Composable
+internal fun ShaftStartCard(
+    spec: ShaftSpec,
+    unit: UnitSystem,
+    customer: String,
+    vessel: String,
+    jobNumber: String,
+    item: String,
+    sheetDateMode: SheetDateMode,
+    sheetDateText: String,
+    shaftPosition: ShaftPosition,
+    notes: String,
+    onSetOverallLengthMm: (Float) -> Unit,
+    onSetShaftDiaMm: (Float) -> Unit,
+    onSetCustomer: (String) -> Unit,
+    onSetVessel: (String) -> Unit,
+    onSetJobNumber: (String) -> Unit,
+    onSetItem: (String) -> Unit,
+    onSetSheetDateMode: (SheetDateMode) -> Unit,
+    onSetSheetDateText: (String) -> Unit,
+    onSetShaftPosition: (ShaftPosition) -> Unit,
+    onSetNotes: (String) -> Unit,
+    onSetEndHoles: (ShaftEnd, ShaftEndHoles) -> Unit,
+    showOalDebugLabel: Boolean = false,
+    outerPaddingHorizontal: Dp = 8.dp,
+) {
+    Box(Modifier.fillMaxWidth().testTag(START_CARD_TAG)) {
+        ComponentCard(title = START_CARD_TITLE, outerPaddingHorizontal = outerPaddingHorizontal) {
+            val isOversized = spec.overallLengthMm > 0f &&
+                spec.overallLengthMm < lastOccupiedEndMm(spec)
+
+            // The two values are a few characters each, so they share a row at every width
+            // (on-device request) — except at a large system font on a narrow card, where even
+            // the short labels would not fit half a card and the fields stack as before.
+            val fontScale = LocalDensity.current.fontScale
+            val twoUp = LocalCardFieldsTwoUp.current
+            val shareRow = startCardFieldsShareRow(twoUp, fontScale)
+            // Half a phone card holds only the short labels; a tablet's two-up card has room
+            // for the full ones.
+            val shortLabels = shareRow && !twoUp
+            CompositionLocalProvider(LocalCardFieldsTwoUp provides shareRow) {
+                FieldPair(
+                    first = {
+                        CommitNum(
+                            label = if (shortLabels) "OAL (${abbr(unit)})" else oalFieldLabel(unit, fontScale),
+                            // Not typed yet (0) shows an empty box, so the first entry needs no
+                            // deleting (on-device request) — the Shaft diameter field's posture.
+                            initialDisplay = if (spec.overallLengthMm > 0f) formatDisplay(spec.overallLengthMm, unit) else "",
+                            modifier = Modifier.testTag(OAL_FIELD_TAG),
+                            externalIssueText = if (isOversized) OAL_OVERSIZE_NOTICE else null,
+                        ) { t -> toMmOrNull(t, unit)?.let(onSetOverallLengthMm) }
+                    },
+                    second = {
+                        CommitNum(
+                            label = shaftDiaFieldLabel(unit, shortLabels),
+                            // Unset (0) shows an empty box: the derived Ø is not a typed value.
+                            initialDisplay = if (spec.autoBodyDiaMm > 0f) formatDisplay(spec.autoBodyDiaMm, unit) else "",
+                            modifier = Modifier.testTag(START_CARD_SHAFT_DIA_TAG),
+                            // A cleared box is a deliberate clear, not an unreadable entry.
+                            parseValid = { raw -> raw.isBlank() || isLengthText(raw) },
+                        ) { t ->
+                            val mm = if (t.isBlank()) 0f else toMmOrNull(t, unit) ?: return@CommitNum
+                            onSetShaftDiaMm(mm)
+                        }
+                    },
+                )
+            }
+
+            // Read-only: the dimensioned span, only when an excluded end thread makes it differ
+            // from the physical length.
+            val win = remember(spec.overallLengthMm, spec.threads, spec.tapers) { computeOalWindow(spec) }
+            val effectiveOalWindowMm = win.oalMm
+            if (kotlin.math.abs(effectiveOalWindowMm - spec.overallLengthMm.toDouble()) > OAL_EPS_MM) {
+                Text(
+                    text = "Dimensioned OAL: ${formatDisplay(effectiveOalWindowMm.toFloat(), unit)} ${abbr(unit)}",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
+            if (showOalDebugLabel) {
+                Text(
+                    text = "OAL debug • physical=${formatDisplay(spec.overallLengthMm, unit)} ${abbr(unit)} • effective=${formatDisplay(effectiveOalWindowMm.toFloat(), unit)} ${abbr(unit)} • covered=${formatDisplay(lastOccupiedEndMm(spec), unit)} ${abbr(unit)}",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
+            Text(
+                SHAFT_DIA_SECTIONS_NOTE,
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                modifier = Modifier.testTag(START_CARD_DIA_NOTE_TAG),
+            )
+
+            ShaftEndsSection(spec = spec, unit = unit, onSetEndHoles = onSetEndHoles)
+
+            HorizontalDivider(Modifier.padding(vertical = 4.dp))
+            Text("Project information", style = MaterialTheme.typography.titleSmall)
+
+            CommitTextField(
+                label = "Job Number",
+                initialText = jobNumber,
+                onCommit = onSetJobNumber,
+                modifier = Modifier.testTag(PROJECT_INFO_JOB_NUMBER_TAG),
+            )
+            CommitTextField(
+                label = "Customer",
+                initialText = customer,
+                onCommit = onSetCustomer,
+                modifier = Modifier.testTag(PROJECT_INFO_CUSTOMER_TAG),
+            )
+            CommitTextField(
+                label = "Vessel",
+                initialText = vessel,
+                onCommit = onSetVessel,
+                modifier = Modifier.testTag(PROJECT_INFO_VESSEL_TAG),
+            )
+            // Optional shaft designation ("Tail shaft", "Line shaft"); blank prints nothing.
+            CommitTextField(
+                label = "Item (optional)",
+                initialText = item,
+                onCommit = onSetItem,
+                modifier = Modifier.testTag(PROJECT_INFO_ITEM_TAG),
+            )
+            ShaftPositionDropdown(
+                selected = shaftPosition,
+                onSelected = { if (it != shaftPosition) onSetShaftPosition(it) },
+                modifier = Modifier.fillMaxWidth().testTag(PROJECT_INFO_POSITION_TAG),
+            )
+            SheetDateSection(
+                mode = sheetDateMode,
+                text = sheetDateText,
+                onSetMode = onSetSheetDateMode,
+                onSetText = onSetSheetDateText,
+            )
+            CommitTextField(
+                label = "Notes",
+                initialText = notes,
+                onCommit = onSetNotes,
+                modifier = Modifier.testTag(PROJECT_INFO_NOTES_TAG),
+                singleLine = false,
+                minHeight = 88.dp,
+            )
+        }
+    }
+}
+
+/**
+ * The start card's "Date on sheets" choice — the job's ONE date (`ProjectInfo.dateMode` /
+ * `dateText`): Today | Custom | None with the typed date under Custom, then the line saying each
+ * sheet's PDF options decide whether that sheet prints it ([SheetDateOnSheetRow]).
+ */
+@Composable
+internal fun SheetDateSection(
+    mode: SheetDateMode,
+    text: String,
+    onSetMode: (SheetDateMode) -> Unit,
+    onSetText: (String) -> Unit,
+) {
+    ChipRow(
+        label = SHEET_DATE_LABEL,
+        options = SheetDateMode.values().toList(),
+        selected = mode,
+        labelOf = ::sheetDateModeLabel,
+        tagOf = ::sheetDateModeTag,
+        onSelect = { if (it != mode) onSetMode(it) },
+    )
+    // Plain text, verbatim: "11/6/2026" prints as typed (golden rule).
+    if (mode == SheetDateMode.CUSTOM) CommitTextField(
+        label = "Date",
+        initialText = text,
+        onCommit = onSetText,
+        modifier = Modifier.testTag(START_DATE_TEXT_TAG),
+    )
+    if (mode == SheetDateMode.TODAY) Text(
+        SHEET_DATE_TODAY_CAPTION,
+        style = MaterialTheme.typography.bodySmall,
+        color = MaterialTheme.colorScheme.onSurfaceVariant,
+    )
+    // Under None no sheet prints a date, so there is nothing for the sheets to choose.
+    if (mode != SheetDateMode.NONE) Text(
+        SHEET_DATE_SHEETS_NOTE,
+        style = MaterialTheme.typography.bodySmall,
+        color = MaterialTheme.colorScheme.onSurfaceVariant,
+        modifier = Modifier.testTag(START_DATE_SHEETS_NOTE_TAG),
+    )
+}
+
+/**
+ * Free-text field with the card fields' commit discipline: typing only changes the box; the text
+ * reaches [onCommit] on a blur after it changed since focus (`BlurCommitPolicy` — a tap-and-leave
+ * commits nothing) or from the card Save bar. While it holds an edit that has not landed it
+ * registers with [LocalPendingCardEdits], so the Save bar shows and a card change asks first —
+ * a value typed into the last field is never dropped by swiping away. Save commits and releases
+ * focus; Cancel puts the settled text back. Both move the focus baseline first, so the blur that
+ * follows commits nothing more.
+ *
+ * A single-line field's IME action is Next: moving on blurs it, which commits.
+ */
+@Composable
+internal fun CommitTextField(
+    label: String,
+    initialText: String,
+    onCommit: (String) -> Unit,
+    modifier: Modifier = Modifier,
+    singleLine: Boolean = true,
+    minHeight: Dp = Dp.Unspecified,
+    /** Content at the end of the box (the draw-plate thread-series toggle); none by default. */
+    trailing: (@Composable () -> Unit)? = null,
+    /** Every letter a capital (a thread size); a single-line field otherwise capitalises words. */
+    allCaps: Boolean = false,
+) {
+    var text by remember(initialText) { mutableStateOf(initialText) }
+    var textWhenFocused by remember(initialText) { mutableStateOf<String?>(null) }
+    // The text a walk-away would leave behind: the incoming value, then whatever a commit or a
+    // revert settled on. The caller may normalise what it stores (trimming), so the settled text
+    // is tracked here rather than read back, or the field would report itself dirty forever.
+    var settledText by remember(initialText) { mutableStateOf(initialText) }
+    val isDirty = text != settledText
+    val focusManager = LocalFocusManager.current
+    // A single-line name raises shop codes ("bc" → "BC"); the Notes paragraph and an all-caps
+    // field do not need it.
+    val raisesCodes = singleLine && !allCaps
+
+    fun finish() {
+        if (raisesCodes) text = raiseKnownCodes(text, finished = true)
+    }
+
+    fun acceptEdit(): Boolean {
+        finish()
+        settledText = text
+        textWhenFocused = text
+        onCommit(text)
+        focusManager.clearFocus()
+        return true
+    }
+
+    fun cancelEdit() {
+        text = settledText
+        textWhenFocused = settledText
+        focusManager.clearFocus()
+    }
+
+    val pendingEdits = LocalPendingCardEdits.current
+    val cardTitle = LocalCardTitle.current
+    val fieldToken = remember { Any() }
+    DisposableEffect(isDirty) {
+        pendingEdits?.set(
+            fieldToken,
+            if (isDirty) PendingCardEdit(cardTitle, label, { acceptEdit() }, { cancelEdit() }) else null,
+        )
+        onDispose { pendingEdits?.set(fieldToken, null) }
+    }
+
+    OutlinedTextField(
+        value = text,
+        onValueChange = { text = if (raisesCodes) raiseKnownCodes(it) else it },
+        label = { Text(label) },
+        trailingIcon = trailing,
+        singleLine = singleLine,
+        maxLines = if (singleLine) 1 else 5,
+        // A single line holds a name (Customer, Vessel…); the multi-line box is the Notes paragraph.
+        keyboardOptions = when {
+            !singleLine -> notesKeyboard()
+            allCaps -> allCapsKeyboard(ImeAction.Next)
+            else -> nameKeyboard(ImeAction.Next)
+        },
+        modifier = modifier
+            .fillMaxWidth()
+            .let { if (minHeight != Dp.Unspecified) it.heightIn(min = minHeight) else it }
+            .onFocusChanged { f ->
+                if (f.isFocused) {
+                    if (textWhenFocused == null) textWhenFocused = text
+                } else if (shouldCommitOnBlur(textWhenFocused, text)) {
+                    finish()
+                    settledText = text
+                    textWhenFocused = null
+                    onCommit(text)
+                } else {
+                    textWhenFocused = null
+                }
+            }
+    )
+}
+
+/**
+ * Whether the start card's Overall Length and Shaft diameter share a row: always on a card that
+ * is already two-up, and on a narrow card unless the system font is past
+ * [OAL_SHORT_LABEL_FONT_SCALE], where half a card cannot hold even the short labels.
+ */
+internal fun startCardFieldsShareRow(cardFieldsTwoUp: Boolean, fontScale: Float): Boolean =
+    cardFieldsTwoUp || fontScale <= OAL_SHORT_LABEL_FONT_SCALE
+
+/** The shaft diameter field's label; [short] is the half-card form beside the OAL on a phone. */
+internal fun shaftDiaFieldLabel(unit: UnitSystem, short: Boolean): String =
+    if (short) "Shaft Ø (${abbr(unit)})" else "Shaft diameter (${abbr(unit)})"
+
+/** The "Date on sheets" chips' label — the date every printed sheet carries. */
+internal const val SHEET_DATE_LABEL = "Date on sheets"
+
+/** The caption under the chips while Today is chosen. */
+internal const val SHEET_DATE_TODAY_CAPTION = "Prints the day the sheet is made."
+
+internal fun sheetDateModeLabel(mode: SheetDateMode): String = when (mode) {
+    SheetDateMode.TODAY -> "Today"
+    SheetDateMode.CUSTOM -> "Custom"
+    SheetDateMode.NONE -> "None"
+}
+
+internal fun sheetDateModeTag(mode: SheetDateMode): String = when (mode) {
+    SheetDateMode.TODAY -> START_DATE_MODE_TODAY_TAG
+    SheetDateMode.CUSTOM -> START_DATE_MODE_CUSTOM_TAG
+    SheetDateMode.NONE -> START_DATE_MODE_NONE_TAG
+}
+
+/** The start card's title — the card is the job's start: the shaft's size and whose job it is. */
+internal const val START_CARD_TITLE = "Shaft & job"
+
+/** The note under the shaft diameter — where a section of bare shaft gets its own Ø. */
+internal const val SHAFT_DIA_SECTIONS_NOTE =
+    "Sections of bare shaft can be given their own diameter on their Body cards; " +
+        "a section set there keeps it."
+
+/** The Overall Length field's notice while parts run past a set length (advisory; it still commits). */
+internal const val OAL_OVERSIZE_NOTICE = "Parts run past this length"
+
+internal const val START_CARD_TAG = "start_card"
+internal const val START_CARD_SHAFT_DIA_TAG = "start_card_shaft_dia"
+internal const val START_CARD_DIA_NOTE_TAG = "start_card_dia_note"
+internal const val PROJECT_INFO_JOB_NUMBER_TAG = "project_info_job_number"
+internal const val PROJECT_INFO_CUSTOMER_TAG = "project_info_customer"
+internal const val PROJECT_INFO_VESSEL_TAG = "project_info_vessel"
+internal const val PROJECT_INFO_ITEM_TAG = "project_info_item"
+internal const val PROJECT_INFO_POSITION_TAG = "project_info_position"
+internal const val PROJECT_INFO_NOTES_TAG = "project_info_notes"
+internal const val START_DATE_MODE_TODAY_TAG = "start_date_mode_today"
+internal const val START_DATE_MODE_CUSTOM_TAG = "start_date_mode_custom"
+internal const val START_DATE_MODE_NONE_TAG = "start_date_mode_none"
+internal const val START_DATE_TEXT_TAG = "start_date_text"
+internal const val START_DATE_SHEETS_NOTE_TAG = "start_date_sheets_note"
+
+private const val OAL_EPS_MM: Double = 1e-3

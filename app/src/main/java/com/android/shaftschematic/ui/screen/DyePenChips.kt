@@ -1,1 +1,46 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5zY3JlZW4KCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkFycmFuZ2VtZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LlJvdwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuTWF0ZXJpYWxUaGVtZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuVGV4dAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuQWxpZ25tZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnBsYXRmb3JtLnRlc3RUYWcKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuRHllUGVuUmVzdWx0CgovKioKICogVGhlIGR5ZSBwZW5ldHJhbnQgcmVzdWx0IGNoaXBzIOKAlCBQYXNzIHwgRmFpbCBvdmVyIHRoZSBPTkUgYFdlYXJSZWNvcmQuZHllUGVuUmVzdWx0YCwgc2hvd24gb24KICogdGhlIFdlYXIgdGFiLCB0aGUgQ29uc29saWRhdGVkIE91dHB1dCB0YWIgYW5kIHRoZSBjb25zb2xpZGF0ZWQgcHJldmlldydzIG9wdGlvbnMgcGFuZWwgZnJvbSB0aGlzCiAqIHNpbmdsZSBjb25zdHJ1Y3Rpb24uIFNlbGVjdGluZyBhIGNoaXAgbWFya3MgdGhhdCBib3ggb24gZXZlcnkgc2hlZXQgdGhhdCBwcmludHMgdGhlIHBhaXI7IHRoZQogKiBvdGhlciBib3ggc3RheXMgcHJlc2VudCBhbmQgYmxhbmsuIFRhcHBpbmcgdGhlIHNlbGVjdGVkIGNoaXAgZGVzZWxlY3RzIGl0LCByZXR1cm5pbmcgYm90aCBib3hlcwogKiB0byBibGFuayBmb3IgaGFuZC1tYXJraW5nIOKAlCBub25lIG9yIG9uZSwgbmV2ZXIgYm90aCAob24tZGV2aWNlIHJlcXVlc3QpLiBUaGUgc3BhcmsgdGVzdCdzIHJlc3VsdAogKiAoYFdlYXJSZWNvcmQuc3BhcmtUZXN0UmVzdWx0YCkgdXNlcyB0aGUgc2FtZSBjaGlwcyB3aXRoIGl0cyBvd24gbGFiZWwgYW5kIFt0YWdQcmVmaXhdLgogKi8KQENvbXBvc2FibGUKaW50ZXJuYWwgZnVuIER5ZVBlblJlc3VsdENoaXBzKAogICAgcmVzdWx0OiBEeWVQZW5SZXN1bHQ/LAogICAgb25TZWxlY3Q6IChEeWVQZW5SZXN1bHQ/KSAtPiBVbml0LAogICAgbGFiZWw6IFN0cmluZyA9ICJEeWUgcGVuIGluc3BlY3Rpb246IiwKICAgIC8qKiBDaGlwIHRhZyBwcmVmaXgg4oCUIGBkeWVfcGVuYCBmb3IgdGhlIGR5ZSBwZW4sIGBzcGFya190ZXN0YCBmb3IgdGhlIHNwYXJrIHRlc3QncyBjaGlwcy4gKi8KICAgIHRhZ1ByZWZpeDogU3RyaW5nID0gImR5ZV9wZW4iLAopIHsKICAgIFJvdygKICAgICAgICBob3Jpem9udGFsQXJyYW5nZW1lbnQgPSBBcnJhbmdlbWVudC5zcGFjZWRCeSg4LmRwKSwKICAgICAgICB2ZXJ0aWNhbEFsaWdubWVudCA9IEFsaWdubWVudC5DZW50ZXJWZXJ0aWNhbGx5LAogICAgKSB7CiAgICAgICAgVGV4dCgKICAgICAgICAgICAgbGFiZWwsCiAgICAgICAgICAgIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmJvZHlNZWRpdW0sCiAgICAgICAgICAgIGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2VWYXJpYW50LAogICAgICAgICkKICAgICAgICBXZWFyQ2hpcCgiUGFzcyIsIHJlc3VsdCA9PSBEeWVQZW5SZXN1bHQuUEFTUywgbW9kaWZpZXIgPSBNb2RpZmllci50ZXN0VGFnKCIke3RhZ1ByZWZpeH1fcGFzcyIpKSB7CiAgICAgICAgICAgIG9uU2VsZWN0KGlmIChyZXN1bHQgPT0gRHllUGVuUmVzdWx0LlBBU1MpIG51bGwgZWxzZSBEeWVQZW5SZXN1bHQuUEFTUykKICAgICAgICB9CiAgICAgICAgV2VhckNoaXAoIkZhaWwiLCByZXN1bHQgPT0gRHllUGVuUmVzdWx0LkZBSUwsIG1vZGlmaWVyID0gTW9kaWZpZXIudGVzdFRhZygiJHt0YWdQcmVmaXh9X2ZhaWwiKSkgewogICAgICAgICAgICBvblNlbGVjdChpZiAocmVzdWx0ID09IER5ZVBlblJlc3VsdC5GQUlMKSBudWxsIGVsc2UgRHllUGVuUmVzdWx0LkZBSUwpCiAgICAgICAgfQogICAgfQp9Cg==
+package com.android.shaftschematic.ui.screen
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Row
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.unit.dp
+import com.android.shaftschematic.model.DyePenResult
+
+/**
+ * The dye penetrant result chips — Pass | Fail over the ONE `WearRecord.dyePenResult`, shown on
+ * the Wear tab, the Consolidated Output tab and the consolidated preview's options panel from this
+ * single construction. Selecting a chip marks that box on every sheet that prints the pair; the
+ * other box stays present and blank. Tapping the selected chip deselects it, returning both boxes
+ * to blank for hand-marking — none or one, never both (on-device request). The spark test's result
+ * (`WearRecord.sparkTestResult`) uses the same chips with its own label and [tagPrefix].
+ */
+@Composable
+internal fun DyePenResultChips(
+    result: DyePenResult?,
+    onSelect: (DyePenResult?) -> Unit,
+    label: String = "Dye pen inspection:",
+    /** Chip tag prefix — `dye_pen` for the dye pen, `spark_test` for the spark test's chips. */
+    tagPrefix: String = "dye_pen",
+) {
+    Row(
+        horizontalArrangement = Arrangement.spacedBy(8.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Text(
+            label,
+            style = MaterialTheme.typography.bodyMedium,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+        )
+        WearChip("Pass", result == DyePenResult.PASS, modifier = Modifier.testTag("${tagPrefix}_pass")) {
+            onSelect(if (result == DyePenResult.PASS) null else DyePenResult.PASS)
+        }
+        WearChip("Fail", result == DyePenResult.FAIL, modifier = Modifier.testTag("${tagPrefix}_fail")) {
+            onSelect(if (result == DyePenResult.FAIL) null else DyePenResult.FAIL)
+        }
+    }
+}

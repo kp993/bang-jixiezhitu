@@ -1,1 +1,231 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZW9tCgovKioKICogV29yblNlY3Rpb25NYXRoIOKAlCBwdXJlIGxheW91dCBmb3IgYSB3b3JuIHNlY3Rpb24ncyBpbi1wcm9maWxlIG1lYXN1cmVkIHZhbHVlcy4KICoKICogQSB3b3JuIHNlY3Rpb24gcHJpbnRzIGl0cyBtZWFzdXJlZCDDmCB2YWx1ZXMgKippbnNpZGUqKiB0aGUgc2hhZnQgcHJvZmlsZTogZWFjaCB2YWx1ZSBpcyBhCiAqIGNvbHVtbiBvZiB0ZXh0IHJvdGF0ZWQgOTDCsCAocmVhZGluZyBib3R0b20tdG8tdG9wKSwgY29sdW1ucyBzdGFja2VkIGxlZnTihpJyaWdodCBhY3Jvc3MgdGhlCiAqIHNwYW4sIHRoZSBncm91cCBjZW50ZXJlZCBvbiB0aGUgc3BhbidzIG1pZHBvaW50IGFuZCBvbiB0aGUgc2hhZnQgY2VudGVybGluZS4gQmVoaW5kIGV2ZXJ5CiAqIGNvbHVtbiBzaXRzIGEgKipoYWxvIHJlY3RhbmdsZSoqIOKAlCB0aGUgZHJhdyBzaXRlcyBlcmFzZSBpdCB0byBzaGVldCB3aGl0ZSBiZWZvcmUgZHJhd2luZwogKiB0aGUgdGV4dCwgd2hpY2ggaXMgd2hhdCBtYWtlcyAibGluZXMgZG8gbm90IGRyYXcgd2hlcmUgdGhlIG1lYXN1cmVtZW50IG51bWJlcnMgYXJlIiB0cnVlCiAqIGZvciBhbnl0aGluZyBhbHJlYWR5IG9uIHRoZSBwcm9maWxlIChzdXJmYWNlIGxpbmVzLCBjb21wb25lbnQgZWRnZXMsIGhhdGNoZXMpLgogKgogKiBTaGFyZWQgYnkgdGhlIHJ1bm91dCBwcmV2aWV3IGNhbnZhcyBhbmQgYFJ1bm91dFBkZkNvbXBvc2VyYCAobm8gYHBkZiDihpIgdWlgIGRlcCkg4oCUIHRoZQogKiBkcmF3LWJvdGgtc2l0ZXMgcnVsZTsgb25seSB0ZXh0IG1lYXN1cmVtZW50IGlzIHN1cHBsaWVkIGJ5IHRoZSBjYWxsZXIsIHNpbmNlIHB4LXBlci1jaGFyCiAqIGRpZmZlcnMgYmV0d2VlbiB0aGUgdHdvIGNhbnZhc2VzLgogKgogKiBVbml0czogcHggKG9yIHB0IOKAlCBhbnkgc2luZ2xlIGxpbmVhciB1bml0LCBjb25zaXN0ZW50bHkpLgogKi8KCi8qKiBDb2x1bW4gcGl0Y2ggKGNlbnRlci10by1jZW50ZXIpIGFzIGEgbXVsdGlwbGUgb2YgdGhlIHRleHQgbGluZSBoZWlnaHQuICovCmNvbnN0IHZhbCBXT1JOX1ZBTFVFX0NPTFVNTl9QSVRDSF9GQUNUT1IgPSAxLjdmCgovKioKICogSGFsbyBwYWRkaW5nIGFyb3VuZCB0aGUgcm90YXRlZCB0ZXh0LCBhcyBhIG11bHRpcGxlIG9mIHRoZSB0aGlja25lc3MgdGhlIGNhbGxlciBsYXlzIHRoZSB2YWx1ZQogKiBvdXQgYXQg4oCUIHRoZSB2YWx1ZSdzIElOSyB0aGlja25lc3Mgb24gdGhlIGNvbnNvbGlkYXRlZCBzaGVldCAodGhlIGRpZ2l0cycgbWVhc3VyZWQgaGVpZ2h0LCBub3QgdGhlCiAqIGZvbnQncyBsaW5lIGJveCksIHNvIHRoZSB3aGl0ZSBib3ggaHVncyB0aGUgZGlnaXRzIGFuZCBuZWlnaGJvdXJpbmcgdmFsdWVzIGNhbiBzaXQgY2xvc2UKICogKG9uLWRldmljZSByZXF1ZXN0OiAidGlnaHRlbiB0aGUgd2hpdGUgYm94IGJlaGluZCB0aGUgd2VhciB2YWx1ZXMiKS4KICovCmNvbnN0IHZhbCBXT1JOX1ZBTFVFX0hBTE9fUEFEX0ZBQ1RPUiA9IDAuMjVmCgovKioKICogRnJhY3Rpb24gb2YgdGhlIGxvY2FsIGJhbmQgaGVpZ2h0IChzdXJmYWNlIGxpbmUgdG8gc3VyZmFjZSBsaW5lKSBhIHZhbHVlICsgaGFsbyBtYXkKICogb2NjdXB5IOKAlCB0aGUgcmVtYWluZGVyIGtlZXBzIHRoZSBoYWxvIGp1c3QgaW5zaWRlIHRoZSBwcm9maWxlIHN0cm9rZXMsIHNvIHRoZSBrbm9ja291dAogKiBuZXZlciBjdXRzIHRoZSBzdXJmYWNlIGxpbmVzLgogKi8KY29uc3QgdmFsIFdPUk5fVkFMVUVfQkFORF9GSVRfRlJBQyA9IDAuOTRmCgovKioKICogQmFuZCBoZWlnaHQgKHNhbWUgdW5pdCBhcyB0aGUgaW5wdXRzKSBhIHZhbHVlIG5lZWRzIHRvIHNpdCBmdWxseSBpbnNpZGUgdGhlIHByb2ZpbGU6CiAqIGl0cyByb3RhdGVkIGxlbmd0aCBwbHVzIHRoZSBoYWxvIHBhZGRpbmcgYm90aCBzaWRlcy4KICovCmZ1biB3b3JuVmFsdWVCYW5kSGVpZ2h0TmVlZGVkKGxhYmVsTGVuZ3RoOiBGbG9hdCwgbGluZUhlaWdodDogRmxvYXQpOiBGbG9hdCA9CiAgICBsYWJlbExlbmd0aCArIDJmICogV09STl9WQUxVRV9IQUxPX1BBRF9GQUNUT1IgKiBsaW5lSGVpZ2h0CgovKioKICogVGV4dCBzaXplIGF0IHdoaWNoIGEgdmFsdWUgZml0cyB0aGUgbG9jYWwgW2JhbmRIZWlnaHRdOiBbYmFzZVRleHRTaXplXSB3aGVuIGl0IGFscmVhZHkKICogZml0cywgb3RoZXJ3aXNlIHNocnVuayBwcm9wb3J0aW9uYWxseSAobGFiZWwgbGVuZ3RoIGFuZCBsaW5lIGhlaWdodCBib3RoIHNjYWxlIGxpbmVhcmx5CiAqIHdpdGggdGV4dCBzaXplKSwgZmxvb3JlZCBhdCBbbWluVGV4dFNpemVdIOKAlCBiZWxvdyB0aGF0IHRoZSBudW1iZXIgaXMgdW5yZWFkYWJsZSwgYW5kIGEKICogc2xpZ2h0IGhhbG8gb3ZlcmhhbmcgaXMgdGhlIGxlc3NlciBldmlsLiBJbnB1dHMgYXJlIG1lYXN1cmVkIGF0IFtiYXNlVGV4dFNpemVdLgogKi8KZnVuIGZpdHRlZFZhbHVlVGV4dFNpemUoCiAgICBiYXNlVGV4dFNpemU6IEZsb2F0LAogICAgbWluVGV4dFNpemU6IEZsb2F0LAogICAgbGFiZWxMZW5ndGhBdEJhc2U6IEZsb2F0LAogICAgbGluZUhlaWdodEF0QmFzZTogRmxvYXQsCiAgICBiYW5kSGVpZ2h0OiBGbG9hdCwKKTogRmxvYXQgewogICAgaWYgKGxhYmVsTGVuZ3RoQXRCYXNlIDw9IDBmIHx8IGJhbmRIZWlnaHQgPD0gMGYpIHJldHVybiBiYXNlVGV4dFNpemUKICAgIHZhbCBuZWVkZWRBdEJhc2UgPSB3b3JuVmFsdWVCYW5kSGVpZ2h0TmVlZGVkKGxhYmVsTGVuZ3RoQXRCYXNlLCBsaW5lSGVpZ2h0QXRCYXNlKQogICAgaWYgKG5lZWRlZEF0QmFzZSA8PSBiYW5kSGVpZ2h0KSByZXR1cm4gYmFzZVRleHRTaXplCiAgICByZXR1cm4gKGJhc2VUZXh0U2l6ZSAqIGJhbmRIZWlnaHQgLyBuZWVkZWRBdEJhc2UpCiAgICAgICAgLmNvZXJjZUluKG1pblRleHRTaXplLmNvZXJjZUF0TW9zdChiYXNlVGV4dFNpemUpLCBiYXNlVGV4dFNpemUpCn0KCi8qKiBPbmUgcm90YXRlZCB2YWx1ZSBjb2x1bW46IHRleHQgY2VudGVyICsgdGhlIGtub2Nrb3V0IHJlY3QgYmVoaW5kIGl0LiAqLwpkYXRhIGNsYXNzIFdvcm5WYWx1ZUNvbHVtbigKICAgIHZhbCBjeDogRmxvYXQsCiAgICB2YWwgY3k6IEZsb2F0LAogICAgdmFsIGhhbG9MZWZ0OiBGbG9hdCwKICAgIHZhbCBoYWxvVG9wOiBGbG9hdCwKICAgIHZhbCBoYWxvUmlnaHQ6IEZsb2F0LAogICAgdmFsIGhhbG9Cb3R0b206IEZsb2F0LAopCgpkYXRhIGNsYXNzIFdvcm5TZWN0aW9uVmFsdWVMYXlvdXQoCiAgICB2YWwgY29sdW1uczogTGlzdDxXb3JuVmFsdWVDb2x1bW4+LAogICAgLyoqCiAgICAgKiBUcnVlIHdoZW4gdGhlIGNvbHVtbiBncm91cCAocGx1cyBvbmUgbGluZSBoZWlnaHQgb2YgYWlyKSBpcyB3aWRlciB0aGFuIHRoZSBzcGFuLgogICAgICogVGhlIGdyb3VwIHN0aWxsIGRyYXdzIOKAlCBjZW50ZXJlZCwgb3ZlcmhhbmdpbmcgYm90aCBib3VuZGFyaWVzIHN5bW1ldHJpY2FsbHkg4oCUIHRoZQogICAgICogZmxhZyBsZXRzIGF1dGhvcmluZyBzdXJmYWNlcyB3YXJuIHJhdGhlciB0aGFuIHNpbGVudGx5IGNsaXAgYSBtZWFzdXJlbWVudC4KICAgICAqLwogICAgdmFsIG92ZXJmbG93czogQm9vbGVhbiwKKQoKLyoqCiAqIExheSBvdXQgW2xhYmVsTGVuZ3Roc10gdmFsdWUgY29sdW1ucyAodGV4dCBsZW5ndGhzIGluIHB4LCBtZWFzdXJlZCBieSB0aGUgY2FsbGVyIGF0IHRoZQogKiBkcmF3IHNpdGUncyB0ZXh0IHNpemUpIGluc2lkZSB0aGUgc3BhbiBbeDBdLi5beDFdLCBjZW50ZXJlZCBvbiBjZW50ZXJsaW5lIFtjeV0uCiAqCiAqIE9yZGVyLXByZXNlcnZpbmc6IGNvbHVtbiBpIGlzIGxhYmVsc1tpXSwgbGVmdOKGknJpZ2h0IOKAlCB0aGUgcmVjb3JkJ3MgbGlzdCBvcmRlciBpcyB0aGUKICogcHJpbnQgb3JkZXIgKGdvbGRlbiBydWxlIHBvc3R1cmU6IHRoZSBzeXN0ZW0gbmV2ZXIgcmVvcmRlcnMgdGhlIG1hY2hpbmlzdCdzIHJlYWRpbmdzKS4KICovCmZ1biBsYXlvdXRXb3JuU2VjdGlvblZhbHVlcygKICAgIHgwOiBGbG9hdCwKICAgIHgxOiBGbG9hdCwKICAgIGN5OiBGbG9hdCwKICAgIGxhYmVsTGVuZ3RoczogTGlzdDxGbG9hdD4sCiAgICBsaW5lSGVpZ2h0OiBGbG9hdCwKICAgIC8qKgogICAgICogSG93IHRoaWNrIG9uZSBjb2x1bW4gaXMgQUNST1NTIHRoZSBzaGFmdCBheGlzIOKAlCBvbmUgbGluZSBieSBkZWZhdWx0LgogICAgICoKICAgICAqIFJvdGF0aW5nIHRoZSB0ZXh0IHN3YXBzIHRoZSBheGVzLCBzbyBhIHR3by1saW5lIHN0YWNrZWQgZHVhbCB2YWx1ZSBpcyB0d28gbGluZXMgdGhpY2sgYWxvbmcKICAgICAqIHRoZSBzaGFmdCBhbmQgb25seSBhcyBMT05HIGFzIGl0cyBsb25nZXIgbGluZS4gVGhhdCBpcyB3aHkgc3RhY2tpbmcgaGVscHMgaGVyZSB3aGVyZSBpdCBjb3N0cwogICAgICogZWxzZXdoZXJlOiB0aGUgYmFuZCBoZWlnaHQgYSB2YWx1ZSBkZW1hbmRzICh3aGljaCBjb21wZXRlcyB3aXRoIHRoZSBkcmF3biBzaGFmdCBkaWFtZXRlciwKICAgICAqIGBmaXR0ZWRWYWx1ZVRleHRTaXplYCkgZmFsbHMgdG8gdGhlIGxvbmdlciB0ZXJtLCBhbmQgdGhlIGV4dHJhIGJ1bGsgZ29lcyBpbnRvIHRoZSBheGlhbAogICAgICogZGlyZWN0aW9uLCB3aGVyZSBhIHdvcm4gc2VjdGlvbiB1c3VhbGx5IGhhcyByb29tLiBQYXNzIHRoZSBzdGFjayBoZWlnaHQgZm9yIGEgc3RhY2tlZCB2YWx1ZTsKICAgICAqIFtsaW5lSGVpZ2h0XSBzdGlsbCBzZXRzIHRoZSBoYWxvIHBhZGRpbmcsIHNvIHRoZSBrbm9ja291dCBkb2VzIG5vdCBibG9hdCB3aXRoIGl0LgogICAgICovCiAgICBjb2x1bW5UaGlja25lc3M6IEZsb2F0ID0gbGluZUhlaWdodCwKKTogV29yblNlY3Rpb25WYWx1ZUxheW91dCB7CiAgICBpZiAobGFiZWxMZW5ndGhzLmlzRW1wdHkoKSkgcmV0dXJuIFdvcm5TZWN0aW9uVmFsdWVMYXlvdXQoZW1wdHlMaXN0KCksIG92ZXJmbG93cyA9IGZhbHNlKQoKICAgIHZhbCB0aGlja25lc3MgPSBjb2x1bW5UaGlja25lc3MuY29lcmNlQXRMZWFzdChsaW5lSGVpZ2h0KQogICAgdmFsIHBpdGNoID0gdGhpY2tuZXNzICogV09STl9WQUxVRV9DT0xVTU5fUElUQ0hfRkFDVE9SCiAgICB2YWwgcGFkID0gbGluZUhlaWdodCAqIFdPUk5fVkFMVUVfSEFMT19QQURfRkFDVE9SCiAgICB2YWwgZ3JvdXBXaWR0aCA9IHBpdGNoICogKGxhYmVsTGVuZ3Rocy5zaXplIC0gMSkKICAgIHZhbCBjZW50ZXJYID0gKHgwICsgeDEpIC8gMmYKICAgIHZhbCBmaXJzdEN4ID0gY2VudGVyWCAtIGdyb3VwV2lkdGggLyAyZgoKICAgIHZhbCBjb2x1bW5zID0gbGFiZWxMZW5ndGhzLm1hcEluZGV4ZWQgeyBpLCBsZW4gLT4KICAgICAgICB2YWwgY3ggPSBmaXJzdEN4ICsgaSAqIHBpdGNoCiAgICAgICAgV29yblZhbHVlQ29sdW1uKAogICAgICAgICAgICBjeCA9IGN4LAogICAgICAgICAgICBjeSA9IGN5LAogICAgICAgICAgICBoYWxvTGVmdCA9IGN4IC0gdGhpY2tuZXNzIC8gMmYgLSBwYWQsCiAgICAgICAgICAgIGhhbG9Ub3AgPSBjeSAtIGxlbiAvIDJmIC0gcGFkLAogICAgICAgICAgICBoYWxvUmlnaHQgPSBjeCArIHRoaWNrbmVzcyAvIDJmICsgcGFkLAogICAgICAgICAgICBoYWxvQm90dG9tID0gY3kgKyBsZW4gLyAyZiArIHBhZCwKICAgICAgICApCiAgICB9CiAgICByZXR1cm4gV29yblNlY3Rpb25WYWx1ZUxheW91dCgKICAgICAgICBjb2x1bW5zID0gY29sdW1ucywKICAgICAgICBvdmVyZmxvd3MgPSBncm91cFdpZHRoICsgdGhpY2tuZXNzID4gKHgxIC0geDApLAogICAgKQp9CgovKioKICogT25lIGluLXByb2ZpbGUgdmFsdWUgdG8gcGxhY2U6IGl0cyBwbGFubmVkIFtjb2x1bW5dLCB0aGUgZHJhd24geCBzcGFuIG9mIHRoZSBwYXJ0IGl0IGlzIG9uLCBhbmQKICogaXRzIGhhbG8gW3BhZF0gKHRoZSBrbm9ja291dCdzIG1hcmdpbiByb3VuZCB0aGUgZGlnaXRzIOKAlCBgV09STl9WQUxVRV9IQUxPX1BBRF9GQUNUT1JgIMOXIGl0cyBsaW5lCiAqIGhlaWdodCksIHNvIHRoZSBkaWdpdHMnIG93biBib3ggaXMgdGhlIGhhbG8gaW5zZXQgYnkgW3BhZF0uCiAqLwpkYXRhIGNsYXNzIFZhbHVlQ29sdW1uUmVxdWVzdCgKICAgIHZhbCBjb2x1bW46IFdvcm5WYWx1ZUNvbHVtbiwKICAgIHZhbCBzcGFuTGVmdDogRmxvYXQsCiAgICB2YWwgc3BhblJpZ2h0OiBGbG9hdCwKICAgIHZhbCBwYWQ6IEZsb2F0ID0gMGYsCikKCi8qKgogKiBBIHZhbHVlIGFscmVhZHkgb24gdGhlIHNoZWV0IHRoYXQgYSBwbGFjZWQgb25lIG11c3QgcmVzcGVjdDogaXRzIGhhbG8geCByYW5nZSwgaGFsbyBwYWQsIGFuZAogKiBbb3JkZXJYXSDigJQgd2hlcmUgaXQgd2FzIHBsYW5uZWQsIHdoaWNoIHNpZGUgb2YgaXQgYSBwbGFjZWQgdmFsdWUgbXVzdCBzdGF5IG9uIChkZWZhdWx0cyB0byBpdHMKICogY2VudHJlKS4KICovCmRhdGEgY2xhc3MgVmFsdWVCb3goCiAgICB2YWwgaGFsb0xlZnQ6IEZsb2F0LAogICAgdmFsIGhhbG9SaWdodDogRmxvYXQsCiAgICB2YWwgcGFkOiBGbG9hdCA9IDBmLAogICAgdmFsIG9yZGVyWDogRmxvYXQgPSAoaGFsb0xlZnQgKyBoYWxvUmlnaHQpIC8gMmYsCikKCi8qKgogKiBUaGUgaW4tcHJvZmlsZSB2YWx1ZSBjb2x1bW5zIG9mIFtyZXF1ZXN0c10sIGVhY2ggbW92ZWQg4oCUIG9ubHkgYXMgZmFyIGFzIGl0IG11c3Qg4oCUIHNvIHRoYXQKICogIC0gaXRzIERJR0lUUyBzdGF5IGluc2lkZSBpdHMgb3duIHBhcnQncyBkcmF3biBzcGFuLCBbY2xlYXJhbmNlXSBjbGVhciBvZiBlYWNoIGVuZCBsaW5lICh0aGUKICogICAgY2FsbGVyIGNsaXBzIHRoZSBrbm9ja291dCB0byB0aGUgcGFydCwgc28gdGhlIHBhZCByb3VuZCB0aGUgZGlnaXRzIG5ldmVyIGVyYXNlcyB0aGUgbGluZSDigJQKICogICAgb24tZGV2aWNlIHJlcG9ydDogYSDDmCByZWFkIG5lYXIgYSBsaW5lciBlbmQga25vY2tlZCBvdXQgdGhlIGxpbmVyJ3MgZW5kIGxpbmU7IHRoZSBvdXRsaW5lCiAqICAgIHRha2VzIHByZWNlZGVuY2UsIGFuZCBhIHZhbHVlIG5lZWQgbm90IHNpdCBleGFjdGx5IG9uIGl0cyBzdGF0aW9uKTsgYW5kCiAqICAtIGl0cyBrbm9ja291dCBuZXZlciBjb3ZlcnMgdGhlIGRpZ2l0cyBvZiBhbm90aGVyIHZhbHVlIGFuZCBpdHMgZGlnaXRzIHNpdCB1bmRlciBubyBvdGhlcgogKiAgICBrbm9ja291dCDigJQgdGhlIHdvcm4tc2VjdGlvbiB2YWx1ZXMgaW4gW29ic3RhY2xlc10gKHBsYWNlZCBmaXJzdCkgYW5kIGV2ZXJ5IHJlYWRpbmcgcGxhY2VkCiAqICAgIGJlZm9yZSBpdC4gVHdvIGtub2Nrb3V0cycgcGFkcyBtYXkgb3ZlcmxhcDogYm90aCBhcmUgcGFwZXIuCiAqIEEgY29sdW1uIGFscmVhZHkgY2xlYXIgZG9lcyBub3QgbW92ZS4gQSB2YWx1ZSBtb3ZlcyBhdCBtb3N0IHR3byBrbm9ja291dCB3aWR0aHMgYW5kIG5ldmVyCiAqIHBhc3QgYW5vdGhlciB2YWx1ZSDigJQgInB1c2hlZCBpbiBhIGxpdHRsZSIsIGFsd2F5cyBpbiBzdGF0aW9uIG9yZGVyIChhIHJlYWRpbmcgMiIgZnJvbSB0aGUgQUZUCiAqIGVuZCBvbmNlIGp1bXBlZCB0byB0aGUgRldEIGVuZCkuIFdpdGhpbiB0aGF0IHJlYWNoIGl0IHRha2VzIHRoZSBORUFSRVNUIGNsZWFyIHNwb3Q7IHdpdGggbm9uZSwKICogdGhlIHNwb3QgaW5zaWRlIGl0cyBzcGFuIHRoYXQgb3ZlcmxhcHMgdGhlIG90aGVyIHZhbHVlcyBsZWFzdCAodGhlIG91dGxpbmUgc3RpbGwgd2lucyk7IHdpdGgKICogaXRzIHNwYW4gdG9vIG5hcnJvdyBmb3IgdGhlIGRpZ2l0cyBpdCBzdGF5cyB3aGVyZSBpdCB3YXMgcGxhbm5lZC4gUmVhZGluZ3MgYXJlIHBsYWNlZCBBRlQgdG8gRldELiBQdXJlIHggc2hpZnRzOiBlYWNoCiAqIGNvbHVtbidzIGhlaWdodCBhbmQgdGhpY2tuZXNzIGFyZSB1bmNoYW5nZWQuCiAqLwpmdW4gcGxhY2VWYWx1ZUNvbHVtbnNDbGVhcigKICAgIHJlcXVlc3RzOiBMaXN0PFZhbHVlQ29sdW1uUmVxdWVzdD4sCiAgICBjbGVhcmFuY2U6IEZsb2F0LAogICAgb2JzdGFjbGVzOiBMaXN0PFZhbHVlQm94PiA9IGVtcHR5TGlzdCgpLAopOiBMaXN0PFdvcm5WYWx1ZUNvbHVtbj4gewogICAgdmFsIGVwcyA9IDFlLTNmCiAgICB2YWwgcGxhY2VkQm94ZXMgPSBvYnN0YWNsZXMudG9NdXRhYmxlTGlzdCgpCiAgICBmdW4gb3ZlcmxhcExlbihhMDogRmxvYXQsIGExOiBGbG9hdCwgYjA6IEZsb2F0LCBiMTogRmxvYXQpID0gKG1pbk9mKGExLCBiMSkgLSBtYXhPZihhMCwgYjApKS5jb2VyY2VBdExlYXN0KDBmKQogICAgLyoqIEhvdyBmYXIgYSBrbm9ja291dCBhdCBbbGVmdF0gcnVucyBvbnRvIG90aGVyIGRpZ2l0cywgYW5kIGl0cyBkaWdpdHMgdW5kZXIgb3RoZXIga25vY2tvdXRzLiAqLwogICAgZnVuIGNsYXNoKGxlZnQ6IEZsb2F0LCB3OiBGbG9hdCwgcGFkOiBGbG9hdCkgPSBwbGFjZWRCb3hlcy5zdW1PZiB7IGIgLT4KICAgICAgICAob3ZlcmxhcExlbihsZWZ0LCBsZWZ0ICsgdywgYi5oYWxvTGVmdCArIGIucGFkLCBiLmhhbG9SaWdodCAtIGIucGFkKSArCiAgICAgICAgICAgIG92ZXJsYXBMZW4obGVmdCArIHBhZCwgbGVmdCArIHcgLSBwYWQsIGIuaGFsb0xlZnQsIGIuaGFsb1JpZ2h0KSkudG9Eb3VibGUoKQogICAgfS50b0Zsb2F0KCkKICAgIHZhbCBvdXQgPSByZXF1ZXN0cy5tYXAgeyBpdC5jb2x1bW4gfS50b011dGFibGVMaXN0KCkKICAgIHJlcXVlc3RzLmluZGljZXMuc29ydGVkQnkgeyByZXF1ZXN0c1tpdF0uY29sdW1uLmN4IH0uZm9yRWFjaCB7IGkgLT4KICAgICAgICB2YWwgcmVxID0gcmVxdWVzdHNbaV0KICAgICAgICB2YWwgY29sID0gcmVxLmNvbHVtbgogICAgICAgIHZhbCB3ID0gY29sLmhhbG9SaWdodCAtIGNvbC5oYWxvTGVmdAogICAgICAgIHZhbCBwYWQgPSByZXEucGFkLmNvZXJjZUluKDBmLCB3IC8gMmYpCiAgICAgICAgLy8gSGFsby1sZWZ0IGJvdW5kcyB0aGF0IGtlZXAgdGhlIGRpZ2l0cyBbY2xlYXJhbmNlXSBpbnNpZGUgdGhlIHNwYW4uCiAgICAgICAgdmFsIGxvID0gcmVxLnNwYW5MZWZ0ICsgY2xlYXJhbmNlIC0gcGFkCiAgICAgICAgdmFsIGhpID0gcmVxLnNwYW5SaWdodCAtIGNsZWFyYW5jZSAtIHcgKyBwYWQKICAgICAgICB2YWwgbGVmdCA9IGlmIChsbyA8PSBoaSkgewogICAgICAgICAgICBidWlsZExpc3QgewogICAgICAgICAgICAgICAgYWRkKGNvbC5oYWxvTGVmdC5jb2VyY2VJbihsbywgaGkpKQogICAgICAgICAgICAgICAgcGxhY2VkQm94ZXMuZm9yRWFjaCB7IGIgLT4KICAgICAgICAgICAgICAgICAgICBhZGQoYi5oYWxvUmlnaHQgLSBwYWQpICAgICAgICAgIC8vIGRpZ2l0cyBzdGFydCB3aGVyZSBpdHMga25vY2tvdXQgZW5kcwogICAgICAgICAgICAgICAgICAgIGFkZChiLmhhbG9SaWdodCAtIGIucGFkKSAgICAgICAgLy8ga25vY2tvdXQgc3RhcnRzIHdoZXJlIGl0cyBkaWdpdHMgZW5kCiAgICAgICAgICAgICAgICAgICAgYWRkKGIuaGFsb0xlZnQgLSB3ICsgcGFkKSAgICAgICAvLyBkaWdpdHMgZW5kIHdoZXJlIGl0cyBrbm9ja291dCBzdGFydHMKICAgICAgICAgICAgICAgICAgICBhZGQoYi5oYWxvTGVmdCArIGIucGFkIC0gdykgICAgIC8vIGtub2Nrb3V0IGVuZHMgd2hlcmUgaXRzIGRpZ2l0cyBzdGFydAogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAuZmlsdGVyIHsgY2FuZCAtPgogICAgICAgICAgICAgICAgICAgIHZhbCBjZW50cmUgPSBjYW5kICsgdyAvIDJmCiAgICAgICAgICAgICAgICAgICAgY2FuZCA+PSBsbyAtIGVwcyAmJiBjYW5kIDw9IGhpICsgZXBzICYmCiAgICAgICAgICAgICAgICAgICAgICAgIGtvdGxpbi5tYXRoLmFicyhjYW5kIC0gY29sLmhhbG9MZWZ0KSA8PSAyZiAqIHcgKyBlcHMgJiYKICAgICAgICAgICAgICAgICAgICAgICAgLy8gU3RhdGlvbiBvcmRlcjogbmV2ZXIgcGFzdCBhIHZhbHVlIGl0IHdhcyBwbGFubmVkIG9uIHRoZSBvdGhlciBzaWRlIG9mLgogICAgICAgICAgICAgICAgICAgICAgICBwbGFjZWRCb3hlcy5hbGwgeyBiIC0+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YWwgYkNlbnRyZSA9IChiLmhhbG9MZWZ0ICsgYi5oYWxvUmlnaHQpIC8gMmYKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlmIChjb2wuY3ggPj0gYi5vcmRlclgpIGNlbnRyZSA+PSBiQ2VudHJlIC0gZXBzIGVsc2UgY2VudHJlIDw9IGJDZW50cmUgKyBlcHMKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgLm1pbldpdGhPck51bGwoCiAgICAgICAgICAgICAgICAgICAgY29tcGFyZUJ5PEZsb2F0Pih7IGlmIChjbGFzaChpdCwgdywgcGFkKSA8PSBlcHMpIDBmIGVsc2UgY2xhc2goaXQsIHcsIHBhZCkgfSkKICAgICAgICAgICAgICAgICAgICAgICAgLnRoZW5CeSB7IGtvdGxpbi5tYXRoLmFicyhpdCAtIGNvbC5oYWxvTGVmdCkgfSwKICAgICAgICAgICAgICAgICkKICAgICAgICB9IGVsc2UgbnVsbAogICAgICAgIC8vIE5vIGNhbmRpZGF0ZSAodGhlIHJlYWNoIG9yIHRoZSBzdGF0aW9uIG9yZGVyIHJ1bGVkIHRoZW0gYWxsIG91dCk6IHRoZSBlbmQtbGluZSBzcG90LAogICAgICAgIC8vIHdoaWNoIHRoZSBvdXRsaW5lIGlzIG93ZWQ7IGEgc3BhbiB0b28gbmFycm93IGZvciB0aGUgZGlnaXRzIGtlZXBzIHRoZSBwbGFubmVkIHNwb3QuCiAgICAgICAgdmFsIGwgPSBsZWZ0ID86IGlmIChsbyA8PSBoaSkgY29sLmhhbG9MZWZ0LmNvZXJjZUluKGxvLCBoaSkgZWxzZSBjb2wuaGFsb0xlZnQKICAgICAgICB2YWwgcGxhY2VkID0gaWYgKGwgPT0gY29sLmhhbG9MZWZ0KSBjb2wgZWxzZSBjb2wuY29weShjeCA9IGNvbC5jeCArIChsIC0gY29sLmhhbG9MZWZ0KSwgaGFsb0xlZnQgPSBsLCBoYWxvUmlnaHQgPSBsICsgdykKICAgICAgICBvdXRbaV0gPSBwbGFjZWQKICAgICAgICBwbGFjZWRCb3hlcyArPSBWYWx1ZUJveChwbGFjZWQuaGFsb0xlZnQsIHBsYWNlZC5oYWxvUmlnaHQsIHBhZCwgb3JkZXJYID0gY29sLmN4KQogICAgfQogICAgcmV0dXJuIG91dAp9Cg==
+package com.android.shaftschematic.geom
+
+/**
+ * WornSectionMath — pure layout for a worn section's in-profile measured values.
+ *
+ * A worn section prints its measured Ø values **inside** the shaft profile: each value is a
+ * column of text rotated 90° (reading bottom-to-top), columns stacked left→right across the
+ * span, the group centered on the span's midpoint and on the shaft centerline. Behind every
+ * column sits a **halo rectangle** — the draw sites erase it to sheet white before drawing
+ * the text, which is what makes "lines do not draw where the measurement numbers are" true
+ * for anything already on the profile (surface lines, component edges, hatches).
+ *
+ * Shared by the runout preview canvas and `RunoutPdfComposer` (no `pdf → ui` dep) — the
+ * draw-both-sites rule; only text measurement is supplied by the caller, since px-per-char
+ * differs between the two canvases.
+ *
+ * Units: px (or pt — any single linear unit, consistently).
+ */
+
+/** Column pitch (center-to-center) as a multiple of the text line height. */
+const val WORN_VALUE_COLUMN_PITCH_FACTOR = 1.7f
+
+/**
+ * Halo padding around the rotated text, as a multiple of the thickness the caller lays the value
+ * out at — the value's INK thickness on the consolidated sheet (the digits' measured height, not the
+ * font's line box), so the white box hugs the digits and neighbouring values can sit close
+ * (on-device request: "tighten the white box behind the wear values").
+ */
+const val WORN_VALUE_HALO_PAD_FACTOR = 0.25f
+
+/**
+ * Fraction of the local band height (surface line to surface line) a value + halo may
+ * occupy — the remainder keeps the halo just inside the profile strokes, so the knockout
+ * never cuts the surface lines.
+ */
+const val WORN_VALUE_BAND_FIT_FRAC = 0.94f
+
+/**
+ * Band height (same unit as the inputs) a value needs to sit fully inside the profile:
+ * its rotated length plus the halo padding both sides.
+ */
+fun wornValueBandHeightNeeded(labelLength: Float, lineHeight: Float): Float =
+    labelLength + 2f * WORN_VALUE_HALO_PAD_FACTOR * lineHeight
+
+/**
+ * Text size at which a value fits the local [bandHeight]: [baseTextSize] when it already
+ * fits, otherwise shrunk proportionally (label length and line height both scale linearly
+ * with text size), floored at [minTextSize] — below that the number is unreadable, and a
+ * slight halo overhang is the lesser evil. Inputs are measured at [baseTextSize].
+ */
+fun fittedValueTextSize(
+    baseTextSize: Float,
+    minTextSize: Float,
+    labelLengthAtBase: Float,
+    lineHeightAtBase: Float,
+    bandHeight: Float,
+): Float {
+    if (labelLengthAtBase <= 0f || bandHeight <= 0f) return baseTextSize
+    val neededAtBase = wornValueBandHeightNeeded(labelLengthAtBase, lineHeightAtBase)
+    if (neededAtBase <= bandHeight) return baseTextSize
+    return (baseTextSize * bandHeight / neededAtBase)
+        .coerceIn(minTextSize.coerceAtMost(baseTextSize), baseTextSize)
+}
+
+/** One rotated value column: text center + the knockout rect behind it. */
+data class WornValueColumn(
+    val cx: Float,
+    val cy: Float,
+    val haloLeft: Float,
+    val haloTop: Float,
+    val haloRight: Float,
+    val haloBottom: Float,
+)
+
+data class WornSectionValueLayout(
+    val columns: List<WornValueColumn>,
+    /**
+     * True when the column group (plus one line height of air) is wider than the span.
+     * The group still draws — centered, overhanging both boundaries symmetrically — the
+     * flag lets authoring surfaces warn rather than silently clip a measurement.
+     */
+    val overflows: Boolean,
+)
+
+/**
+ * Lay out [labelLengths] value columns (text lengths in px, measured by the caller at the
+ * draw site's text size) inside the span [x0]..[x1], centered on centerline [cy].
+ *
+ * Order-preserving: column i is labels[i], left→right — the record's list order is the
+ * print order (golden rule posture: the system never reorders the machinist's readings).
+ */
+fun layoutWornSectionValues(
+    x0: Float,
+    x1: Float,
+    cy: Float,
+    labelLengths: List<Float>,
+    lineHeight: Float,
+    /**
+     * How thick one column is ACROSS the shaft axis — one line by default.
+     *
+     * Rotating the text swaps the axes, so a two-line stacked dual value is two lines thick along
+     * the shaft and only as LONG as its longer line. That is why stacking helps here where it costs
+     * elsewhere: the band height a value demands (which competes with the drawn shaft diameter,
+     * `fittedValueTextSize`) falls to the longer term, and the extra bulk goes into the axial
+     * direction, where a worn section usually has room. Pass the stack height for a stacked value;
+     * [lineHeight] still sets the halo padding, so the knockout does not bloat with it.
+     */
+    columnThickness: Float = lineHeight,
+): WornSectionValueLayout {
+    if (labelLengths.isEmpty()) return WornSectionValueLayout(emptyList(), overflows = false)
+
+    val thickness = columnThickness.coerceAtLeast(lineHeight)
+    val pitch = thickness * WORN_VALUE_COLUMN_PITCH_FACTOR
+    val pad = lineHeight * WORN_VALUE_HALO_PAD_FACTOR
+    val groupWidth = pitch * (labelLengths.size - 1)
+    val centerX = (x0 + x1) / 2f
+    val firstCx = centerX - groupWidth / 2f
+
+    val columns = labelLengths.mapIndexed { i, len ->
+        val cx = firstCx + i * pitch
+        WornValueColumn(
+            cx = cx,
+            cy = cy,
+            haloLeft = cx - thickness / 2f - pad,
+            haloTop = cy - len / 2f - pad,
+            haloRight = cx + thickness / 2f + pad,
+            haloBottom = cy + len / 2f + pad,
+        )
+    }
+    return WornSectionValueLayout(
+        columns = columns,
+        overflows = groupWidth + thickness > (x1 - x0),
+    )
+}
+
+/**
+ * One in-profile value to place: its planned [column], the drawn x span of the part it is on, and
+ * its halo [pad] (the knockout's margin round the digits — `WORN_VALUE_HALO_PAD_FACTOR` × its line
+ * height), so the digits' own box is the halo inset by [pad].
+ */
+data class ValueColumnRequest(
+    val column: WornValueColumn,
+    val spanLeft: Float,
+    val spanRight: Float,
+    val pad: Float = 0f,
+)
+
+/**
+ * A value already on the sheet that a placed one must respect: its halo x range, halo pad, and
+ * [orderX] — where it was planned, which side of it a placed value must stay on (defaults to its
+ * centre).
+ */
+data class ValueBox(
+    val haloLeft: Float,
+    val haloRight: Float,
+    val pad: Float = 0f,
+    val orderX: Float = (haloLeft + haloRight) / 2f,
+)
+
+/**
+ * The in-profile value columns of [requests], each moved — only as far as it must — so that
+ *  - its DIGITS stay inside its own part's drawn span, [clearance] clear of each end line (the
+ *    caller clips the knockout to the part, so the pad round the digits never erases the line —
+ *    on-device report: a Ø read near a liner end knocked out the liner's end line; the outline
+ *    takes precedence, and a value need not sit exactly on its station); and
+ *  - its knockout never covers the digits of another value and its digits sit under no other
+ *    knockout — the worn-section values in [obstacles] (placed first) and every reading placed
+ *    before it. Two knockouts' pads may overlap: both are paper.
+ * A column already clear does not move. A value moves at most two knockout widths and never
+ * past another value — "pushed in a little", always in station order (a reading 2" from the AFT
+ * end once jumped to the FWD end). Within that reach it takes the NEAREST clear spot; with none,
+ * the spot inside its span that overlaps the other values least (the outline still wins); with
+ * its span too narrow for the digits it stays where it was planned. Readings are placed AFT to FWD. Pure x shifts: each
+ * column's height and thickness are unchanged.
+ */
+fun placeValueColumnsClear(
+    requests: List<ValueColumnRequest>,
+    clearance: Float,
+    obstacles: List<ValueBox> = emptyList(),
+): List<WornValueColumn> {
+    val eps = 1e-3f
+    val placedBoxes = obstacles.toMutableList()
+    fun overlapLen(a0: Float, a1: Float, b0: Float, b1: Float) = (minOf(a1, b1) - maxOf(a0, b0)).coerceAtLeast(0f)
+    /** How far a knockout at [left] runs onto other digits, and its digits under other knockouts. */
+    fun clash(left: Float, w: Float, pad: Float) = placedBoxes.sumOf { b ->
+        (overlapLen(left, left + w, b.haloLeft + b.pad, b.haloRight - b.pad) +
+            overlapLen(left + pad, left + w - pad, b.haloLeft, b.haloRight)).toDouble()
+    }.toFloat()
+    val out = requests.map { it.column }.toMutableList()
+    requests.indices.sortedBy { requests[it].column.cx }.forEach { i ->
+        val req = requests[i]
+        val col = req.column
+        val w = col.haloRight - col.haloLeft
+        val pad = req.pad.coerceIn(0f, w / 2f)
+        // Halo-left bounds that keep the digits [clearance] inside the span.
+        val lo = req.spanLeft + clearance - pad
+        val hi = req.spanRight - clearance - w + pad
+        val left = if (lo <= hi) {
+            buildList {
+                add(col.haloLeft.coerceIn(lo, hi))
+                placedBoxes.forEach { b ->
+                    add(b.haloRight - pad)          // digits start where its knockout ends
+                    add(b.haloRight - b.pad)        // knockout starts where its digits end
+                    add(b.haloLeft - w + pad)       // digits end where its knockout starts
+                    add(b.haloLeft + b.pad - w)     // knockout ends where its digits start
+                }
+            }
+                .filter { cand ->
+                    val centre = cand + w / 2f
+                    cand >= lo - eps && cand <= hi + eps &&
+                        kotlin.math.abs(cand - col.haloLeft) <= 2f * w + eps &&
+                        // Station order: never past a value it was planned on the other side of.
+                        placedBoxes.all { b ->
+                            val bCentre = (b.haloLeft + b.haloRight) / 2f
+                            if (col.cx >= b.orderX) centre >= bCentre - eps else centre <= bCentre + eps
+                        }
+                }
+                .minWithOrNull(
+                    compareBy<Float>({ if (clash(it, w, pad) <= eps) 0f else clash(it, w, pad) })
+                        .thenBy { kotlin.math.abs(it - col.haloLeft) },
+                )
+        } else null
+        // No candidate (the reach or the station order ruled them all out): the end-line spot,
+        // which the outline is owed; a span too narrow for the digits keeps the planned spot.
+        val l = left ?: if (lo <= hi) col.haloLeft.coerceIn(lo, hi) else col.haloLeft
+        val placed = if (l == col.haloLeft) col else col.copy(cx = col.cx + (l - col.haloLeft), haloLeft = l, haloRight = l + w)
+        out[i] = placed
+        placedBoxes += ValueBox(placed.haloLeft, placed.haloRight, pad, orderX = col.cx)
+    }
+    return out
+}

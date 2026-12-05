@@ -1,1 +1,128 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5pbwoKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLmRvYy5TSEFGVF9ET1RfRVhUCgovKioKICogQmFja3VwTWlycm9yUGxhbiDigJQgdGhlIHB1cmUgZGVjaXNpb24gbGF5ZXIgYmVoaW5kIHRoZSBiYWNrdXAgYXV0by1taXJyb3IuCiAqCiAqIEFuZHJvaWQtZnJlZSBvbiBwdXJwb3NlOiBTQUYgaXRzZWxmIGNhbm5vdCBiZSBleGVyY2lzZWQgb24gdGhlIEpWTSwgc28gZXZlcnkgZGVjaXNpb24gdGhhdAogKiBjYW4gYmUgbWFkZSB3aXRob3V0IGEgYENvbnRlbnRSZXNvbHZlcmAgaXMgbWFkZSBoZXJlIGFuZCB1bml0LXRlc3RlZCwgbGVhdmluZyBbQmFja3VwTWlycm9yXQogKiBhcyBhIHRoaW4gc2hlbGwgb2YgcHJvdmlkZXIgY2FsbHMuCiAqLwoKLyoqCiAqIE1JTUUgdHlwZSBhIG1pcnJvcmVkIGRvY3VtZW50IGlzIGNyZWF0ZWQgdW5kZXIuCiAqCiAqIGBhcHBsaWNhdGlvbi9vY3RldC1zdHJlYW1gIGlzIGxvYWQtYmVhcmluZy4gQSBgRG9jdW1lbnRzUHJvdmlkZXJgIHJld3JpdGVzIHRoZSBmaWxlbmFtZSB3aGVuCiAqIHRoZSByZXF1ZXN0ZWQgTUlNRSB0eXBlIGFuZCB0aGUgZXh0ZW5zaW9uIGRpc2FncmVlLCBzbyBhc2tpbmcgZm9yIGBhcHBsaWNhdGlvbi9qc29uYCB3b3VsZAogKiBsYW5kIHRoZSBjb3B5IGFzIGBKb2IgMS5zaGFmdC5qc29uYC4gYC5zaGFmdGAgbWFwcyB0byBubyBrbm93biB0eXBlLCB3aGljaCBpcyBleGFjdGx5IHdoYXQKICogb2N0ZXQtc3RyZWFtIG1lYW5zLCBzbyB0aGUgbmFtZSBzdXJ2aXZlcyB2ZXJiYXRpbSBhbmQgdGhlIG1pcnJvciBzdGF5cyBvcGVuYWJsZSBieSB0aGlzIGFwcC4KICovCmNvbnN0IHZhbCBNSVJST1JfRE9DX01JTUUgPSAiYXBwbGljYXRpb24vb2N0ZXQtc3RyZWFtIgoKLyoqIE9uZSBkb2N1bWVudCBhbHJlYWR5IHNpdHRpbmcgaW4gdGhlIG1pcnJvciBmb2xkZXIsIGFzIHJlcG9ydGVkIGJ5IHRoZSBwcm92aWRlci4gKi8KZGF0YSBjbGFzcyBNaXJyb3JGb2xkZXJFbnRyeSgKICAgIHZhbCBkb2N1bWVudElkOiBTdHJpbmcsCiAgICB2YWwgZGlzcGxheU5hbWU6IFN0cmluZywKKQoKLyoqIFdoZXJlIGEgbWlycm9yIHdyaXRlIHNob3VsZCBsYW5kLiAqLwpzZWFsZWQgaW50ZXJmYWNlIE1pcnJvcldyaXRlVGFyZ2V0IHsKICAgIC8qKgogICAgICogQSBkb2N1bWVudCB3aXRoIHRoaXMgbmFtZSBpcyBhbHJlYWR5IHRoZXJlIOKAlCB3cml0ZSBvdmVyIGl0IGluIHBsYWNlLgogICAgICoKICAgICAqIFRoaXMgYnJhbmNoIGlzIHdoYXQga2VlcHMgdGhlIGZvbGRlciBmcm9tIGZpbGxpbmcgd2l0aCBgSm9iIDEgKDEpLnNoYWZ0YCwKICAgICAqIGBKb2IgMSAoMikuc2hhZnRgOiBhIHByb3ZpZGVyJ3MgY3JlYXRlIGNhbGwgZGUtZHVwbGljYXRlcyBieSBhcHBlbmRpbmcgYSBjb3VudGVyIHJhdGhlcgogICAgICogdGhhbiByZXBsYWNpbmcsIHNvIGFuIHVuY29uZGl0aW9uYWwgY3JlYXRlIHdvdWxkIGxlYXZlIGEgbmV3IGNvcHkgb24gZXZlcnkgc2F2ZS4KICAgICAqLwogICAgZGF0YSBjbGFzcyBPdmVyd3JpdGUodmFsIGRvY3VtZW50SWQ6IFN0cmluZykgOiBNaXJyb3JXcml0ZVRhcmdldAoKICAgIC8qKiBOb3RoaW5nIGJ5IHRoYXQgbmFtZSB5ZXQg4oCUIGNyZWF0ZSBpdC4gKi8KICAgIGRhdGEgb2JqZWN0IENyZWF0ZSA6IE1pcnJvcldyaXRlVGFyZ2V0Cn0KCi8qKiBXaGF0IGEgbWlycm9yIGRlbGV0ZSBzaG91bGQgdG91Y2guICovCnNlYWxlZCBpbnRlcmZhY2UgTWlycm9yRGVsZXRlVGFyZ2V0IHsKICAgIC8qKiBUaGUgZm9sZGVyJ3MgY29weSBvZiB0aGUgZG9jdW1lbnQg4oCUIHJlbW92ZSBpdC4gKi8KICAgIGRhdGEgY2xhc3MgRGVsZXRlKHZhbCBkb2N1bWVudElkOiBTdHJpbmcpIDogTWlycm9yRGVsZXRlVGFyZ2V0CgogICAgLyoqIE5vdGhpbmcgYnkgdGhhdCBuYW1lIGlzIGluIHRoZSBmb2xkZXI7IHRoZXJlIGlzIG5vdGhpbmcgdG8gcmVtb3ZlLiAqLwogICAgZGF0YSBvYmplY3QgTm90UHJlc2VudCA6IE1pcnJvckRlbGV0ZVRhcmdldAp9CgovKioKICogVGhlIGZvbGRlciBlbnRyeSBbZGlzcGxheU5hbWVdIHJlZmVycyB0bywgb3IgbnVsbCB3aGVuIHRoZSBmb2xkZXIgaG9sZHMgbm90aGluZyBieSB0aGF0IG5hbWUuCiAqCiAqIEFuIGV4YWN0IG1hdGNoIHdpbnMgb3ZlciBhIGNhc2UtaW5zZW5zaXRpdmUgb25lOiBwcm92aWRlcnMgb24gY2FzZS1wcmVzZXJ2aW5nIGZpbGVzeXN0ZW1zIGNhbgogKiBob2xkIGJvdGggYEpvYiAxLnNoYWZ0YCBhbmQgYEpPQiAxLnNoYWZ0YCwgYW5kIHRoZSBjb3B5IG9mIGEgZG9jdW1lbnQgbXVzdCBnbyBiYWNrIG92ZXIgdGhlCiAqIG5hbWUgaXQgd2FzIHdyaXR0ZW4gdW5kZXIuCiAqCiAqICoqV3JpdGUgYW5kIGRlbGV0ZSByZXNvbHZlIHRoZSBuYW1lIHRoZSBzYW1lIHdheSwgZGVsaWJlcmF0ZWx5LioqIEEgZGVsZXRlIHRoYXQgbWF0Y2hlZCBtb3JlCiAqIHN0cmljdGx5IHRoYW4gdGhlIHdyaXRlIHdvdWxkIGxlYXZlIGJlaGluZCBleGFjdGx5IHRoZSBjb3B5IHRoZSB3cml0ZSBoYWQgYmVlbiBtYWludGFpbmluZyDigJQKICogYSBzdGFsZSBkb2N1bWVudCB1bmRlciBhIG5hbWUgdGhlIHVzZXIgaGFzIGFscmVhZHkgZGVsZXRlZCBvciByZW5hbWVkIGF3YXkuCiAqLwpmdW4gZmluZE1pcnJvckVudHJ5KGVudHJpZXM6IExpc3Q8TWlycm9yRm9sZGVyRW50cnk+LCBkaXNwbGF5TmFtZTogU3RyaW5nKTogTWlycm9yRm9sZGVyRW50cnk/ID0KICAgIGVudHJpZXMuZmlyc3RPck51bGwgeyBpdC5kaXNwbGF5TmFtZSA9PSBkaXNwbGF5TmFtZSB9CiAgICAgICAgPzogZW50cmllcy5maXJzdE9yTnVsbCB7IGl0LmRpc3BsYXlOYW1lLmVxdWFscyhkaXNwbGF5TmFtZSwgaWdub3JlQ2FzZSA9IHRydWUpIH0KCi8qKiBEZWNpZGVzIHdoZXRoZXIgW2Rpc3BsYXlOYW1lXSBhbHJlYWR5IGV4aXN0cyBhbW9uZyBbZW50cmllc10uICovCmZ1biBwbGFuTWlycm9yV3JpdGUoZW50cmllczogTGlzdDxNaXJyb3JGb2xkZXJFbnRyeT4sIGRpc3BsYXlOYW1lOiBTdHJpbmcpOiBNaXJyb3JXcml0ZVRhcmdldCA9CiAgICBmaW5kTWlycm9yRW50cnkoZW50cmllcywgZGlzcGxheU5hbWUpCiAgICAgICAgPy5sZXQgeyBNaXJyb3JXcml0ZVRhcmdldC5PdmVyd3JpdGUoaXQuZG9jdW1lbnRJZCkgfQogICAgICAgID86IE1pcnJvcldyaXRlVGFyZ2V0LkNyZWF0ZQoKLyoqCiAqIERlY2lkZXMgd2hpY2ggZG9jdW1lbnQgYSBkZWxldGUgb2YgW2Rpc3BsYXlOYW1lXSBzaG91bGQgcmVtb3ZlIGZyb20gdGhlIG1pcnJvciBmb2xkZXIuCiAqCiAqIEEgbWlzc2luZyBlbnRyeSBpcyBbTWlycm9yRGVsZXRlVGFyZ2V0Lk5vdFByZXNlbnRdLCBuZXZlciBhbiBlcnJvcjogdGhlIGZvbGRlciBpcyBhbGxvd2VkIHRvCiAqIGJlIGJlaGluZCAoYSBkb2N1bWVudCBzYXZlZCBiZWZvcmUgdGhlIGZvbGRlciB3YXMgcGlja2VkLCBhIGNvcHkgdGhlIHVzZXIgdGlkaWVkIGF3YXkgYnkKICogaGFuZCksIGFuZCBhIGRlbGV0ZSBvZiBzb21ldGhpbmcgdGhhdCB3YXMgbmV2ZXIgbWlycm9yZWQgaGFzIG5vdGhpbmcgdG8gYW5zd2VyIGZvci4KICovCmZ1biBwbGFuTWlycm9yRGVsZXRlKGVudHJpZXM6IExpc3Q8TWlycm9yRm9sZGVyRW50cnk+LCBkaXNwbGF5TmFtZTogU3RyaW5nKTogTWlycm9yRGVsZXRlVGFyZ2V0ID0KICAgIGZpbmRNaXJyb3JFbnRyeShlbnRyaWVzLCBkaXNwbGF5TmFtZSkKICAgICAgICA/LmxldCB7IE1pcnJvckRlbGV0ZVRhcmdldC5EZWxldGUoaXQuZG9jdW1lbnRJZCkgfQogICAgICAgID86IE1pcnJvckRlbGV0ZVRhcmdldC5Ob3RQcmVzZW50CgovKioKICogVHJ1ZSB3aGVuIFtuYW1lXSBpcyBhIGRvY3VtZW50IHRoZSBtaXJyb3IgYXQgW2ZvbGRlclVyaV0gY2FycmllcyDigJQgdGhlIG9uZSBnYXRlIG9uIGV2ZXJ5CiAqIG1pcnJvciBvcGVyYXRpb246IGEgc2F2ZSdzIGNvcHksIGEgZGVsZXRlJ3MgcmVtb3ZhbCwgYSByZW5hbWUncyBwYWlyLCBhIGNhdGNoLXVwJ3MgbGlzdC4KICoKICogRGVsaWJlcmF0ZWx5IG5hcnJvdyDigJQgdGhlIG1pcnJvciBjYXJyaWVzICoqc2F2ZWQgc2hhZnQgZG9jdW1lbnRzIG9ubHkqKjoKICogLSBubyBmb2xkZXIgcGlja2VkIChudWxsL2JsYW5rKSDihpIgbWlycm9yaW5nIGlzIG9mZjsKICogLSBvbmx5IGAuc2hhZnRgIG5hbWVzLCBzbyBhIGAudG1wYC9gLmJha2Agc2libGluZyBvZiBhbiBhdG9taWMgc2F2ZSBjYW4gbmV2ZXIgYmUgY29waWVkOwogKiAtIG9uZSBwYXRoIHNlZ21lbnQgb25seS4gRXZlcnkgd3JpdGUgcmVzb2x2ZXMgdGhlIG5hbWUgYWdhaW5zdCB0aGUgcGlja2VkIHRyZWUsIHNvIGEgbmFtZQogKiAgIGNhcnJ5aW5nIGEgc2VwYXJhdG9yIHdvdWxkIGFkZHJlc3MgYSBkb2N1bWVudCBvdXRzaWRlIHRoZSBmb2xkZXIgdGhlIHVzZXIgZ3JhbnRlZC4KICovCmZ1biBzaG91bGRNaXJyb3JEb2N1bWVudChuYW1lOiBTdHJpbmcsIGZvbGRlclVyaTogU3RyaW5nPyk6IEJvb2xlYW4gewogICAgaWYgKGZvbGRlclVyaS5pc051bGxPckJsYW5rKCkpIHJldHVybiBmYWxzZQoKICAgIHZhbCB0cmltbWVkID0gbmFtZS50cmltKCkKICAgIGlmICh0cmltbWVkICE9IG5hbWUgfHwgdHJpbW1lZC5pc0VtcHR5KCkpIHJldHVybiBmYWxzZQogICAgaWYgKCF0cmltbWVkLmVuZHNXaXRoKFNIQUZUX0RPVF9FWFQsIGlnbm9yZUNhc2UgPSB0cnVlKSkgcmV0dXJuIGZhbHNlCiAgICBpZiAodHJpbW1lZC5sZW5ndGggPT0gU0hBRlRfRE9UX0VYVC5sZW5ndGgpIHJldHVybiBmYWxzZQogICAgaWYgKHRyaW1tZWQuY29udGFpbnMoJy8nKSB8fCB0cmltbWVkLmNvbnRhaW5zKCdcXCcpKSByZXR1cm4gZmFsc2UKCiAgICByZXR1cm4gdHJ1ZQp9CgovKioKICogQSByZWFkYWJsZSBmb2xkZXIgbmFtZSBkZXJpdmVkIGZyb20gYSBTQUYgdHJlZSBVUkkgYWxvbmUsIGZvciB0aGUgU2V0dGluZ3Mgcm93IHRvIHNob3cgYmVmb3JlCiAqIChvciBpbnN0ZWFkIG9mKSB0aGUgcHJvdmlkZXIncyBvd24gZGlzcGxheSBuYW1lLgogKgogKiBVc2VkIHdoZW4gdGhlIHByb3ZpZGVyIGNhbm5vdCBiZSBxdWVyaWVkIOKAlCBhIHJldm9rZWQgZ3JhbnQgb3IgYSBkZWxldGVkIGZvbGRlciBtdXN0IHN0aWxsCiAqIGxlYXZlIHRoZSByb3cgc2F5aW5nICp3aGljaCogZm9sZGVyIGl0IGxvc3QsIG5vdCBhbiBvcGFxdWUgYGNvbnRlbnQ6Ly/igKZgIHN0cmluZy4KICovCmZ1biBtaXJyb3JGb2xkZXJGYWxsYmFja0xhYmVsKHVyaVN0cmluZzogU3RyaW5nKTogU3RyaW5nIHsKICAgIHZhbCBkZWNvZGVkID0gZGVjb2RlUGVyY2VudCh1cmlTdHJpbmcuc3Vic3RyaW5nQWZ0ZXJMYXN0KCIvdHJlZS8iLCAiIikpCiAgICAgICAgLmlmQmxhbmsgeyBkZWNvZGVQZXJjZW50KHVyaVN0cmluZy5zdWJzdHJpbmdBZnRlckxhc3QoJy8nKSkgfQoKICAgIC8vIERvY3VtZW50IGlkcyBhcmUgY29udmVudGlvbmFsbHkgIjxyb290Pjo8cGF0aD4iIChlLmcuICJwcmltYXJ5OkJhY2t1cHMvU2hhZnRzIikuCiAgICB2YWwgYWZ0ZXJSb290ID0gZGVjb2RlZC5zdWJzdHJpbmdBZnRlckxhc3QoJzonKS50cmltKCcvJykKICAgIHZhbCBsZWFmID0gYWZ0ZXJSb290LnN1YnN0cmluZ0FmdGVyTGFzdCgnLycpCiAgICByZXR1cm4gbGVhZi5pZkJsYW5rIHsgYWZ0ZXJSb290LmlmQmxhbmsgeyBkZWNvZGVkLmlmQmxhbmsgeyAiU2VsZWN0ZWQgZm9sZGVyIiB9IH0gfQp9Cgpwcml2YXRlIGZ1biBkZWNvZGVQZXJjZW50KHJhdzogU3RyaW5nKTogU3RyaW5nIHsKICAgIGlmICghcmF3LmNvbnRhaW5zKCclJykpIHJldHVybiByYXcKICAgIHJldHVybiBydW5DYXRjaGluZyB7IGphdmEubmV0LlVSTERlY29kZXIuZGVjb2RlKHJhdywgIlVURi04IikgfS5nZXRPckRlZmF1bHQocmF3KQp9Cg==
+package com.android.shaftschematic.io
+
+import com.android.shaftschematic.doc.SHAFT_DOT_EXT
+
+/**
+ * BackupMirrorPlan — the pure decision layer behind the backup auto-mirror.
+ *
+ * Android-free on purpose: SAF itself cannot be exercised on the JVM, so every decision that
+ * can be made without a `ContentResolver` is made here and unit-tested, leaving [BackupMirror]
+ * as a thin shell of provider calls.
+ */
+
+/**
+ * MIME type a mirrored document is created under.
+ *
+ * `application/octet-stream` is load-bearing. A `DocumentsProvider` rewrites the filename when
+ * the requested MIME type and the extension disagree, so asking for `application/json` would
+ * land the copy as `Job 1.shaft.json`. `.shaft` maps to no known type, which is exactly what
+ * octet-stream means, so the name survives verbatim and the mirror stays openable by this app.
+ */
+const val MIRROR_DOC_MIME = "application/octet-stream"
+
+/** One document already sitting in the mirror folder, as reported by the provider. */
+data class MirrorFolderEntry(
+    val documentId: String,
+    val displayName: String,
+)
+
+/** Where a mirror write should land. */
+sealed interface MirrorWriteTarget {
+    /**
+     * A document with this name is already there — write over it in place.
+     *
+     * This branch is what keeps the folder from filling with `Job 1 (1).shaft`,
+     * `Job 1 (2).shaft`: a provider's create call de-duplicates by appending a counter rather
+     * than replacing, so an unconditional create would leave a new copy on every save.
+     */
+    data class Overwrite(val documentId: String) : MirrorWriteTarget
+
+    /** Nothing by that name yet — create it. */
+    data object Create : MirrorWriteTarget
+}
+
+/** What a mirror delete should touch. */
+sealed interface MirrorDeleteTarget {
+    /** The folder's copy of the document — remove it. */
+    data class Delete(val documentId: String) : MirrorDeleteTarget
+
+    /** Nothing by that name is in the folder; there is nothing to remove. */
+    data object NotPresent : MirrorDeleteTarget
+}
+
+/**
+ * The folder entry [displayName] refers to, or null when the folder holds nothing by that name.
+ *
+ * An exact match wins over a case-insensitive one: providers on case-preserving filesystems can
+ * hold both `Job 1.shaft` and `JOB 1.shaft`, and the copy of a document must go back over the
+ * name it was written under.
+ *
+ * **Write and delete resolve the name the same way, deliberately.** A delete that matched more
+ * strictly than the write would leave behind exactly the copy the write had been maintaining —
+ * a stale document under a name the user has already deleted or renamed away.
+ */
+fun findMirrorEntry(entries: List<MirrorFolderEntry>, displayName: String): MirrorFolderEntry? =
+    entries.firstOrNull { it.displayName == displayName }
+        ?: entries.firstOrNull { it.displayName.equals(displayName, ignoreCase = true) }
+
+/** Decides whether [displayName] already exists among [entries]. */
+fun planMirrorWrite(entries: List<MirrorFolderEntry>, displayName: String): MirrorWriteTarget =
+    findMirrorEntry(entries, displayName)
+        ?.let { MirrorWriteTarget.Overwrite(it.documentId) }
+        ?: MirrorWriteTarget.Create
+
+/**
+ * Decides which document a delete of [displayName] should remove from the mirror folder.
+ *
+ * A missing entry is [MirrorDeleteTarget.NotPresent], never an error: the folder is allowed to
+ * be behind (a document saved before the folder was picked, a copy the user tidied away by
+ * hand), and a delete of something that was never mirrored has nothing to answer for.
+ */
+fun planMirrorDelete(entries: List<MirrorFolderEntry>, displayName: String): MirrorDeleteTarget =
+    findMirrorEntry(entries, displayName)
+        ?.let { MirrorDeleteTarget.Delete(it.documentId) }
+        ?: MirrorDeleteTarget.NotPresent
+
+/**
+ * True when [name] is a document the mirror at [folderUri] carries — the one gate on every
+ * mirror operation: a save's copy, a delete's removal, a rename's pair, a catch-up's list.
+ *
+ * Deliberately narrow — the mirror carries **saved shaft documents only**:
+ * - no folder picked (null/blank) → mirroring is off;
+ * - only `.shaft` names, so a `.tmp`/`.bak` sibling of an atomic save can never be copied;
+ * - one path segment only. Every write resolves the name against the picked tree, so a name
+ *   carrying a separator would address a document outside the folder the user granted.
+ */
+fun shouldMirrorDocument(name: String, folderUri: String?): Boolean {
+    if (folderUri.isNullOrBlank()) return false
+
+    val trimmed = name.trim()
+    if (trimmed != name || trimmed.isEmpty()) return false
+    if (!trimmed.endsWith(SHAFT_DOT_EXT, ignoreCase = true)) return false
+    if (trimmed.length == SHAFT_DOT_EXT.length) return false
+    if (trimmed.contains('/') || trimmed.contains('\\')) return false
+
+    return true
+}
+
+/**
+ * A readable folder name derived from a SAF tree URI alone, for the Settings row to show before
+ * (or instead of) the provider's own display name.
+ *
+ * Used when the provider cannot be queried — a revoked grant or a deleted folder must still
+ * leave the row saying *which* folder it lost, not an opaque `content://…` string.
+ */
+fun mirrorFolderFallbackLabel(uriString: String): String {
+    val decoded = decodePercent(uriString.substringAfterLast("/tree/", ""))
+        .ifBlank { decodePercent(uriString.substringAfterLast('/')) }
+
+    // Document ids are conventionally "<root>:<path>" (e.g. "primary:Backups/Shafts").
+    val afterRoot = decoded.substringAfterLast(':').trim('/')
+    val leaf = afterRoot.substringAfterLast('/')
+    return leaf.ifBlank { afterRoot.ifBlank { decoded.ifBlank { "Selected folder" } } }
+}
+
+private fun decodePercent(raw: String): String {
+    if (!raw.contains('%')) return raw
+    return runCatching { java.net.URLDecoder.decode(raw, "UTF-8") }.getOrDefault(raw)
+}

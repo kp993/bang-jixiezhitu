@@ -1,1 +1,45 @@
-TUlUIExpY2Vuc2UKCkNvcHlyaWdodCAoYykgMjAyNiBDaHJpcyBNZW5kb3phCgpQZXJtaXNzaW9uIGlzIGhlcmVieSBncmFudGVkLCBmcmVlIG9mIGNoYXJnZSwgdG8gYW55IHBlcnNvbiBvYnRhaW5pbmcgYSBjb3B5Cm9mIHRoaXMgc29mdHdhcmUgYW5kIGFzc29jaWF0ZWQgZG9jdW1lbnRhdGlvbiBmaWxlcyAodGhlICJTb2Z0d2FyZSIpLCB0byBkZWFsCmluIHRoZSBTb2Z0d2FyZSB3aXRob3V0IHJlc3RyaWN0aW9uLCBpbmNsdWRpbmcgd2l0aG91dCBsaW1pdGF0aW9uIHRoZSByaWdodHMKdG8gdXNlLCBjb3B5LCBtb2RpZnksIG1lcmdlLCBwdWJsaXNoLCBkaXN0cmlidXRlLCBzdWJsaWNlbnNlLCBhbmQvb3Igc2VsbApjb3BpZXMgb2YgdGhlIFNvZnR3YXJlLCBhbmQgdG8gcGVybWl0IHBlcnNvbnMgdG8gd2hvbSB0aGUgU29mdHdhcmUgaXMKZnVybmlzaGVkIHRvIGRvIHNvLCBzdWJqZWN0IHRvIHRoZSBmb2xsb3dpbmcgY29uZGl0aW9uczoKClRoZSBhYm92ZSBjb3B5cmlnaHQgbm90aWNlIGFuZCB0aGlzIHBlcm1pc3Npb24gbm90aWNlIHNoYWxsIGJlIGluY2x1ZGVkIGluIGFsbApjb3BpZXMgb3Igc3Vic3RhbnRpYWwgcG9ydGlvbnMgb2YgdGhlIFNvZnR3YXJlLgoKVEhFIFNPRlRXQVJFIElTIFBST1ZJREVEICJBUyBJUyIsIFdJVEhPVVQgV0FSUkFOVFkgT0YgQU5ZIEtJTkQsIEVYUFJFU1MgT1IKSU1QTElFRCwgSU5DTFVESU5HIEJVVCBOT1QgTElNSVRFRCBUTyBUSEUgV0FSUkFOVElFUyBPRiBNRVJDSEFOVEFCSUxJVFksCkZJVE5FU1MgRk9SIEEgUEFSVElDVUxBUiBQVVJQT1NFIEFORCBOT05JTkZSSU5HRU1FTlQuIElOIE5PIEVWRU5UIFNIQUxMIFRIRQpBVVRIT1JTIE9SIENPUFlSSUdIVCBIT0xERVJTIEJFIExJQUJMRSBGT1IgQU5ZIENMQUlNLCBEQU1BR0VTIE9SIE9USEVSCkxJQUJJTElUWSwgV0hFVEhFUiBJTiBBTiBBQ1RJT04gT0YgQ09OVFJBQ1QsIFRPUlQgT1IgT1RIRVJXSVNFLCBBUklTSU5HIEZST00sCk9VVCBPRiBPUiBJTiBDT05ORUNUSU9OIFdJVEggVEhFIFNPRlRXQVJFIE9SIFRIRSBVU0UgT1IgT1RIRVIgREVBTElOR1MgSU4gVEhFClNPRlRXQVJFLgoKLS0tCgpTY29wZSBub3RlcyAoaW5mb3JtYXRpb25hbCwgbm90IGFkZGl0aW9uYWwgcmVzdHJpY3Rpb25zIG9uIHRoZSBjb2RlKToKCi0gVGhlIHJlZmVyZW5jZSBwaG90b2dyYXBocyBpbiB0aGUgdG9wLWxldmVsIGBhc3NldHMvYCBkaXJlY3RvcnkgYXJlCiAgcGhvdG9ncmFwaHMgb2Ygc2hvcCBoYW5kLWRyYXdpbmdzIGtlcHQgZm9yIGRldmVsb3BtZW50IHJlZmVyZW5jZS4gVGhleSBhcmUKICBOT1QgcGFydCBvZiB0aGUgU29mdHdhcmUgYW5kIGFyZSBub3QgY292ZXJlZCBieSB0aGlzIGxpY2Vuc2U7IGFsbCByaWdodHMKICByZXNlcnZlZCwgbm8gcmVkaXN0cmlidXRpb24uIFRoZSBhcHAncyBvd24gYnVuZGxlZCBhc3NldHMgdW5kZXIKICBgYXBwL3NyYy9tYWluL2Fzc2V0cy9gIEFSRSBjb3ZlcmVkLCBleGNlcHQgdGhlIHRoaXJkLXBhcnR5IGxpY2Vuc2UgdGV4dHMgaW4KICBgYXBwL3NyYy9tYWluL2Fzc2V0cy9saWNlbnNlcy9gLgotIFRoZSBidW5kbGVkIGZvbnRzIGluIGBhcHAvc3JjL21haW4vcmVzL2ZvbnQvYCBhcmUgbm90IGNvdmVyZWQgYnkgdGhpcwogIGxpY2Vuc2U7IGVhY2ggaXMgZGlzdHJpYnV0ZWQgdW5kZXIgaXRzIG93biwgd2hvc2UgdGV4dCBzaGlwcyBpbgogIGBhcHAvc3JjL21haW4vYXNzZXRzL2xpY2Vuc2VzL2A6CiAgQXRraW5zb24gSHlwZXJsZWdpYmxlIFJlZ3VsYXIgYW5kIEJvbGQgKENvcHlyaWdodCAyMDIwIEJyYWlsbGUgSW5zdGl0dXRlIG9mCiAgQW1lcmljYSwgSW5jLikgYW5kIEF0a2luc29uIEh5cGVybGVnaWJsZSBNb25vIChDb3B5cmlnaHQgMjAyMC0yMDI0IFRoZQogIEF0a2luc29uIEh5cGVybGVnaWJsZSBNb25vIFByb2plY3QgQXV0aG9ycykgdW5kZXIgdGhlIFNJTCBPcGVuIEZvbnQgTGljZW5zZQogIDEuMTsgQjYxMiAoQ29weXJpZ2h0IDIwMTIgVGhlIEI2MTIgUHJvamVjdCBBdXRob3JzKSB1bmRlciB0aGUgU0lMIE9wZW4gRm9udAogIExpY2Vuc2UgMS4xOyBSb2JvdG8gUmVndWxhciBhbmQgTWVkaXVtIChHb29nbGUpIHVuZGVyIHRoZSBBcGFjaGUgTGljZW5zZSAyLjAuCi0gVGhpcyBsaWNlbnNlIGdyYW50cyBubyByaWdodHMgdG8gdGhlICJTaGFmdFNjaGVtYXRpYyIgbmFtZSBvciBpY29uOyBmb3JrcwogIHNob3VsZCBzaGlwIHVuZGVyIHRoZWlyIG93biBicmFuZGluZy4KLSBTaGFmdFNjaGVtYXRpYyBpcyBhIGRyYWZ0aW5nIGFpZC4gSXQgZG9lcyBub3QgdmVyaWZ5IG9yIGNlcnRpZnkgYW55IGRlc2lnbjsKICBldmVyeSBkaW1lbnNpb24gcmVtYWlucyB0aGUgcmVzcG9uc2liaWxpdHkgb2YgdGhlIGVuZ2luZWVyIG9yIG1hY2hpbmlzdCB3aG8KICByZXZpZXdzIGl0Lgo=
+MIT License
+
+Copyright (c) 2026 Chris Mendoza
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+Scope notes (informational, not additional restrictions on the code):
+
+- The reference photographs in the top-level `assets/` directory are
+  photographs of shop hand-drawings kept for development reference. They are
+  NOT part of the Software and are not covered by this license; all rights
+  reserved, no redistribution. The app's own bundled assets under
+  `app/src/main/assets/` ARE covered, except the third-party license texts in
+  `app/src/main/assets/licenses/`.
+- The bundled fonts in `app/src/main/res/font/` are not covered by this
+  license; each is distributed under its own, whose text ships in
+  `app/src/main/assets/licenses/`:
+  Atkinson Hyperlegible Regular and Bold (Copyright 2020 Braille Institute of
+  America, Inc.) and Atkinson Hyperlegible Mono (Copyright 2020-2024 The
+  Atkinson Hyperlegible Mono Project Authors) under the SIL Open Font License
+  1.1; B612 (Copyright 2012 The B612 Project Authors) under the SIL Open Font
+  License 1.1; Roboto Regular and Medium (Google) under the Apache License 2.0.
+- This license grants no rights to the "ShaftSchematic" name or icon; forks
+  should ship under their own branding.
+- ShaftSchematic is a drafting aid. It does not verify or certify any design;
+  every dimension remains the responsibility of the engineer or machinist who
+  reviews it.

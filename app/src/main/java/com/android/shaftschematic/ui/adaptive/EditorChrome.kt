@@ -1,1 +1,15 @@
-Ly8gZmlsZTogYXBwL3NyYy9tYWluL2phdmEvY29tL2FuZHJvaWQvc2hhZnRzY2hlbWF0aWMvdWkvYWRhcHRpdmUvRWRpdG9yQ2hyb21lLmt0CnBhY2thZ2UgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudWkuYWRhcHRpdmUKCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuY29tcG9zaXRpb25Mb2NhbE9mCgovKioKICogV2hldGhlciB0aGUgZWRpdG9yIHNpZGViYXIgaXMgUEVSTUFORU5UIOKAlCBsYWlkIG91dCBiZXNpZGUgdGhlIHRhYiBjb250ZW50IOKAlCByYXRoZXIgdGhhbiB0aGUKICogcGhvbmUncyBzbGlkZS1pbiBvdmVybGF5LiBgU2hhZnRFZGl0b3JSb3V0ZWAgcHJvdmlkZXMgaXQgKHRydWUgaW4gYW4gRVhQQU5ERUQgd2luZG93KTsgZXZlcnkKICogdGFiIHRvb2xiYXIgcmVhZHMgaXQgdG8gaGlkZSBpdHMgaGFtYnVyZ2VyLCBzaW5jZSB0aGVyZSBpcyBub3RoaW5nIHRvIG9wZW4uCiAqCiAqIEEgQ29tcG9zaXRpb25Mb2NhbCByYXRoZXIgdGhhbiBhIHBhcmFtZXRlciBiZWNhdXNlIHNpeCB0YWIgcm91dGVzIHdvdWxkIG90aGVyd2lzZSBlYWNoIGNhcnJ5CiAqIGEgYm9vbGVhbiB3aG9zZSBvbmx5IGNvbnN1bWVyIGlzIG9uZSBpY29uOyB0aGUgcm91dGVzIHN0YXkgdW5hd2FyZSBvZiB0aGUgbGF5b3V0IGRlY2lzaW9uLgogKiBEZWZhdWx0IGZhbHNlLCBzbyBhIHRhYiBob3N0ZWQgb3V0c2lkZSB0aGUgZWRpdG9yIChhIHRlc3QsIGEgcHJldmlldykga2VlcHMgaXRzIG1lbnUgYnV0dG9uLgogKi8KdmFsIExvY2FsU2lkZWJhclBlcm1hbmVudCA9IGNvbXBvc2l0aW9uTG9jYWxPZiB7IGZhbHNlIH0K
+// file: app/src/main/java/com/android/shaftschematic/ui/adaptive/EditorChrome.kt
+package com.android.shaftschematic.ui.adaptive
+
+import androidx.compose.runtime.compositionLocalOf
+
+/**
+ * Whether the editor sidebar is PERMANENT — laid out beside the tab content — rather than the
+ * phone's slide-in overlay. `ShaftEditorRoute` provides it (true in an EXPANDED window); every
+ * tab toolbar reads it to hide its hamburger, since there is nothing to open.
+ *
+ * A CompositionLocal rather than a parameter because six tab routes would otherwise each carry
+ * a boolean whose only consumer is one icon; the routes stay unaware of the layout decision.
+ * Default false, so a tab hosted outside the editor (a test, a preview) keeps its menu button.
+ */
+val LocalSidebarPermanent = compositionLocalOf { false }

@@ -1,1 +1,120 @@
-Ly8gZmlsZTogYXBwL3NyYy9tYWluL2phdmEvY29tL2FuZHJvaWQvc2hhZnRzY2hlbWF0aWMvdWkvc2NyZWVuL0RpYWxvZ0ltZVJlc2l6ZS5rdApwYWNrYWdlIGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnVpLnNjcmVlbgoKaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3CmltcG9ydCBhbmRyb2lkLnZpZXcuVmlld0dyb3VwLkxheW91dFBhcmFtcy5NQVRDSF9QQVJFTlQKaW1wb3J0IGFuZHJvaWQudmlldy5XaW5kb3dNYW5hZ2VyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LldpbmRvd0luc2V0cwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5pbWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQud2lkdGgKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkFsZXJ0RGlhbG9nCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9zYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkRpc3Bvc2FibGVFZmZlY3QKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5TaWRlRWZmZWN0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuZ2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5tdXRhYmxlU3RhdGVPZgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnJlbWVtYmVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuc2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuTW9kaWZpZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucGxhdGZvcm0uTG9jYWxEZW5zaXR5CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnBsYXRmb3JtLkxvY2FsVmlldwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LkRwCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLndpbmRvdy5EaWFsb2dXaW5kb3dQcm92aWRlcgppbXBvcnQgYW5kcm9pZHguY29yZS52aWV3LmRvT25MYXlvdXQKCi8qKgogKiBBbiBbQWxlcnREaWFsb2ddIHRoYXQga2VlcHMgaXRzIHdob2xlIGJveCBBQk9WRSB0aGUga2V5Ym9hcmQg4oCUIGV2ZXJ5IGZpZWxkIHJlYWNoYWJsZSBieQogKiBzY3JvbGxpbmcgYW5kIHRoZSBidXR0b25zIGFsd2F5cyBpbiB2aWV3IOKAlCBhbmQgd2hvc2Ugc2Nyb2xsIHBvc2l0aW9uIHN1cnZpdmVzIHR5cGluZy4KICoKICogQSBDb21wb3NlIGRpYWxvZyB3aW5kb3cgbGVhdmVzIGl0cyBzb2Z0LWlucHV0IG1vZGUgdW5zcGVjaWZpZWQsIGFuZCB3aXRoIG5vIHBsYXRmb3JtCiAqIFNjcm9sbFZpZXcgaW4gdGhlIGhpZXJhcmNoeSB0aGUgc3lzdGVtIHBhbnM6IHRoZSB3aW5kb3cgc2xpZGVzIHVwIG9ubHkgZmFyIGVub3VnaCB0byBzaG93CiAqIHRoZSBjdXJzb3IsIHNvIHRoZSBmaWVsZHMgYmVsb3cgdGhlIGZvY3VzZWQgb25lIGFuZCB0aGUgY29uZmlybSBidXR0b25zIHN0YXkgdW5kZXIgdGhlCiAqIGtleWJvYXJkIGFuZCBhIGB2ZXJ0aWNhbFNjcm9sbGAgY29sdW1uIGNhbm5vdCByZWFjaCB0aGVtIChvbi1kZXZpY2UgcmVwb3J0OiB0aGUga2V5d2F5CiAqIGNhbGN1bGF0b3IncyBjdXR0ZXIgZmllbGRzKS4gVGhyZWUgcGllY2VzIGZpeCB0aGF0LCBhbmQgZWFjaCBvbmUgaXMgbG9hZC1iZWFyaW5nOgogKgogKiAg4oCiICoqVGhlIGtleWJvYXJkJ3Mgb3duIGluc2V0IGxpZnRzIHRoZSBib3guKiogVGhlIGRpYWxvZydzIHJvb3QgdmlldyBpcyBwYWRkZWQgYXQgdGhlIGJvdHRvbQogKiAgICBieSB0aGUgSU1FIGluc2V0IHRoaXMgd2luZG93IHJlY2VpdmVzIChbV2luZG93SW5zZXRzLmltZV0pLCBzbyB0aGUgcGxhdGZvcm0ncyBjZW50ZXJpbmcKICogICAgcGxhY2VzIHRoZSBib3ggaW4gdGhlIHNwYWNlIGFib3ZlIHRoZSBrZXlib2FyZCBhbmQgdGhlIGJveCdzIHNjcm9sbCBjb2x1bW4gZ2V0cyBhIHZpZXdwb3J0CiAqICAgIGl0IGNhbiBzY3JvbGwgdGhlIHJlc3QgaW50by4gVGhlIGluc2V0IGlzIHdoYXQgdGhlIGtleWJvYXJkIEFDVFVBTExZIGNvdmVycyBvZiB0aGlzCiAqICAgIHdpbmRvdzogemVybyB3aGVuIHRoZSBzeXN0ZW0gaGFzIGFscmVhZHkgc2hydW5rIHRoZSB3aW5kb3cgZm9yIHRoZSBrZXlib2FyZCwgdGhlIGZ1bGwKICogICAgb3ZlcmxhcCB3aGVuIGl0IGhhcyBub3QuIGBTT0ZUX0lOUFVUX0FESlVTVF9SRVNJWkVgIGFsb25lIGlzIG5vdCBlbm91Z2gg4oCUIG9uIEFQSSAzNiB0aGUKICogICAgZGlhbG9nIG9wZW5lZCBmaXJzdCwgb3IgcmlnaHQgYWZ0ZXIgYSBTYXZlLCBvZnRlbiBrZXB0IGl0cyBmdWxsLWhlaWdodCBsYXlvdXQgd2hpbGUgdGhlCiAqICAgIGtleWJvYXJkIGluc2V0IHdhcyBkZWxpdmVyZWQgb24gdG9wIG9mIGl0LCBzbyBTYXZlIHNhdCB1bmRlciB0aGUga2V5Ym9hcmQgYW5kIGEgdGFwIGFpbWVkCiAqICAgIGF0IGl0IHR5cGVkIGludG8gdGhlIElNRSBpbnN0ZWFkIChlbXVsYXRvciBRQTogYSBydW5vdXQgcmVhZGluZyBsb3N0IHRoYXQgd2F5KS4KICogIOKAoiAqKmBTT0ZUX0lOUFVUX0FESlVTVF9SRVNJWkVgIHN0YXlzIHNldCoqIHNvIHRoZSBzeXN0ZW0gbmV2ZXIgcGFucyB0aGUgd2luZG93LCBhbmQgc28gdGhlCiAqICAgIEFQSSBsZXZlbHMgd2hvc2UgcmVzaXplIGlzIHJlbGlhYmxlIGtlZXAgZG9pbmcgaXQgKHRoZSBpbnNldCBpcyB0aGVuIHplcm8gYW5kIHRoZSBwYWRkaW5nCiAqICAgIGFkZHMgbm90aGluZykuCiAqICDigKIgKipBIGZpeGVkIGBNQVRDSF9QQVJFTlRgIHdpbmRvdy4qKiBBIGBXUkFQX0NPTlRFTlRgIGRpYWxvZyB3aW5kb3cgaXMgcmUtbWVhc3VyZWQgYnkgdGhlCiAqICAgIHBsYXRmb3JtIGF0IHRoZSBGVUxMIERJU1BMQVkgaGVpZ2h0IGJlZm9yZSBldmVyeSByZS1sYXlvdXQg4oCUIGV2ZXJ5IGtleXN0cm9rZSDigJQgYW5kIGZvciB0aGF0CiAqICAgIG9uZSBwYXNzIHRoZSBzY3JvbGwgY29sdW1uJ3Mgdmlld3BvcnQgaXMgdGFsbGVyIHRoYW4gaXRzIGNvbnRlbnQsIHNvIGBTY3JvbGxTdGF0ZWAgY2xhbXBzCiAqICAgIHRoZSBzY3JvbGwgdG8gMCBhbmQgdGhlIGZvY3VzZWQgZmllbGQgZHJvcHMgYmFjayB1bmRlciB0aGUga2V5Ym9hcmQgKG9uLWRldmljZSByZXBvcnQ6ICJ0aGUKICogICAgd2hvbGUgZGlhbG9nIGtlZXBzIG1vdmluZyBkb3duIiB3aXRoIGVhY2gga2V5KS4gVGhlIHdpbmRvdyBpcyBzd2l0Y2hlZCB0byBgTUFUQ0hfUEFSRU5UYAogKiAgICBvbmNlIHRoZSBwbGF0Zm9ybSBoYXMgY2hvc2VuIHRoZSBkaWFsb2cncyB3aWR0aCwgYW5kIHRoYXQgd2lkdGggaXMgcGlubmVkIG9uIHRoZSBjb250ZW50LAogKiAgICBzbyB0aGUgZGlhbG9nIGJveCBsb29rcyBleGFjdGx5IGFzIGEgcGxhaW4gW0FsZXJ0RGlhbG9nXSBkb2VzLCBjZW50ZXJlZCBpbiB0aGUgd2luZG93LgogKgogKiBFdmVyeSBkaWFsb2cgdGhhdCB0YWtlcyB0eXBlZCBpbnB1dCBnb2VzIHRocm91Z2ggaGVyZSDigJQgdGhlIEFkZC1jb21wb25lbnQgZGlhbG9ncywgdGhlCiAqIGNhbGN1bGF0b3JzLCB0aGUgcnVub3V0IHJlYWRpbmcgZWRpdG9yLCB0aGUgd29ybi1zZWN0aW9uIGVkaXRvci4gQ29udGVudCB0YWxsZXIgdGhhbiB0aGUKICogcm9vbSBhYm92ZSB0aGUga2V5Ym9hcmQgbXVzdCBzaXQgaW4gYSBgdmVydGljYWxTY3JvbGxgIGNvbHVtbiBpbiBbdGV4dF0uIE9ubHkgdGhlCiAqIHBhcmFtZXRlcnMgaXRzIGNhbGxlcnMgdXNlIGFyZSBleHBvc2VkOyBhZGQgb3RoZXJzIGFzIGEgY2FsbGVyIG5lZWRzIHRoZW0uCiAqLwpAQ29tcG9zYWJsZQppbnRlcm5hbCBmdW4gSW1lUmVzaXppbmdBbGVydERpYWxvZygKICAgIG9uRGlzbWlzc1JlcXVlc3Q6ICgpIC0+IFVuaXQsCiAgICBtb2RpZmllcjogTW9kaWZpZXIgPSBNb2RpZmllciwKICAgIHRpdGxlOiAoQENvbXBvc2FibGUgKCkgLT4gVW5pdCk/ID0gbnVsbCwKICAgIHRleHQ6IEBDb21wb3NhYmxlICgpIC0+IFVuaXQsCiAgICBjb25maXJtQnV0dG9uOiBAQ29tcG9zYWJsZSAoKSAtPiBVbml0LAogICAgZGlzbWlzc0J1dHRvbjogKEBDb21wb3NhYmxlICgpIC0+IFVuaXQpPyA9IG51bGwsCikgewogICAgdmFyIHBpbm5lZFdpZHRoIGJ5IHJlbWVtYmVyIHsgbXV0YWJsZVN0YXRlT2Y8RHA/PihudWxsKSB9CiAgICBBbGVydERpYWxvZygKICAgICAgICBvbkRpc21pc3NSZXF1ZXN0ID0gb25EaXNtaXNzUmVxdWVzdCwKICAgICAgICBtb2RpZmllciA9IG1vZGlmaWVyLnRoZW4ocGlubmVkV2lkdGg/LmxldCB7IE1vZGlmaWVyLndpZHRoKGl0KSB9ID86IE1vZGlmaWVyKSwKICAgICAgICB0aXRsZSA9IHRpdGxlLAogICAgICAgIHRleHQgPSB7CiAgICAgICAgICAgIERpYWxvZ0ltZVJlc2l6ZShvbldpZHRoUGlubmVkID0geyBwaW5uZWRXaWR0aCA9IGl0IH0pCiAgICAgICAgICAgIHRleHQoKQogICAgICAgIH0sCiAgICAgICAgY29uZmlybUJ1dHRvbiA9IGNvbmZpcm1CdXR0b24sCiAgICAgICAgZGlzbWlzc0J1dHRvbiA9IGRpc21pc3NCdXR0b24sCiAgICApCn0KCi8qKgogKiBUaGUgd2luZG93LWxldmVsIGhhbGYgb2YgW0ltZVJlc2l6aW5nQWxlcnREaWFsb2ddOiBzZXRzIHRoZSBzb2Z0LWlucHV0IG1vZGUgYXQgb25jZSwga2VlcHMKICogdGhlIGRpYWxvZyByb290J3MgYm90dG9tIHBhZGRpbmcgZXF1YWwgdG8gdGhlIGtleWJvYXJkIGluc2V0IG9uIGV2ZXJ5IGNvbXBvc2l0aW9uIHRoZSBpbnNldAogKiBjaGFuZ2VzLCBhbmQsIGFmdGVyIHRoZSBmaXJzdCBsYXlvdXQgaGFzIHNldHRsZWQgdGhlIHBsYXRmb3JtIHdpZHRoLCByZXBvcnRzIHRoYXQgd2lkdGggYW5kCiAqIHN3aXRjaGVzIHRoZSB3aW5kb3cgdG8gYE1BVENIX1BBUkVOVGAuIENhbGwgZnJvbSBpbnNpZGUgdGhlIGRpYWxvZydzIGNvbnRlbnQ7IGEgbm8tb3AKICogYW55d2hlcmUgZWxzZS4KICovCkBDb21wb3NhYmxlCmludGVybmFsIGZ1biBEaWFsb2dJbWVSZXNpemUob25XaWR0aFBpbm5lZDogKERwKSAtPiBVbml0ID0ge30pIHsKICAgIHZhbCB2aWV3ID0gTG9jYWxWaWV3LmN1cnJlbnQKICAgIHZhbCBkZW5zaXR5ID0gTG9jYWxEZW5zaXR5LmN1cnJlbnQKICAgIC8vIFJlYWQgaW4gY29tcG9zaXRpb24gc28gZXZlcnkgaW5zZXQgY2hhbmdlIOKAlCB0aGUga2V5Ym9hcmQgb3BlbmluZywgY2xvc2luZywgb3IgYW5pbWF0aW5nIOKAlAogICAgLy8gcmVjb21wb3NlcyB0aGlzIG5vZGUgYW5kIHJlLWFwcGxpZXMgdGhlIHBhZGRpbmcuCiAgICB2YWwgaW1lQm90dG9tUHggPSBXaW5kb3dJbnNldHMuaW1lLmdldEJvdHRvbShkZW5zaXR5KQogICAgU2lkZUVmZmVjdCB7CiAgICAgICAgLy8gVGhlIGRpYWxvZydzIHJvb3QgbGF5cyBpdHMgb25lIGNoaWxkIG91dCBjZW50ZXJlZCBpbnNpZGUgaXRzIHBhZGRpbmcsIHNvIGEgYm90dG9tCiAgICAgICAgLy8gcGFkZGluZyBvZiB0aGUgY292ZXJlZCBoZWlnaHQgY2VudGVycyB0aGUgYm94IGluIHRoZSByb29tIGFib3ZlIHRoZSBrZXlib2FyZC4KICAgICAgICB2YWwgcm9vdCA9IHZpZXcucGFyZW50IGFzPyBWaWV3CiAgICAgICAgaWYgKHJvb3QgaXMgRGlhbG9nV2luZG93UHJvdmlkZXIgJiYgcm9vdC5wYWRkaW5nQm90dG9tICE9IGltZUJvdHRvbVB4KSB7CiAgICAgICAgICAgIHJvb3Quc2V0UGFkZGluZyhyb290LnBhZGRpbmdMZWZ0LCByb290LnBhZGRpbmdUb3AsIHJvb3QucGFkZGluZ1JpZ2h0LCBpbWVCb3R0b21QeCkKICAgICAgICB9CiAgICB9CiAgICBEaXNwb3NhYmxlRWZmZWN0KHZpZXcpIHsKICAgICAgICB2YWwgd2luZG93ID0gKHZpZXcucGFyZW50IGFzPyBEaWFsb2dXaW5kb3dQcm92aWRlcik/LndpbmRvdwogICAgICAgIGlmICh3aW5kb3cgIT0gbnVsbCkgewogICAgICAgICAgICB3aW5kb3cuc2V0U29mdElucHV0TW9kZShXaW5kb3dNYW5hZ2VyLkxheW91dFBhcmFtcy5TT0ZUX0lOUFVUX0FESlVTVF9SRVNJWkUpCiAgICAgICAgICAgIC8vIFRoZSBkaWFsb2cncyBDb21wb3NlIHJvb3QgaXMgdGhlIGRpYWxvZyBib3ggaXRzZWxmOyBpdHMgbGFpZC1vdXQgd2lkdGggaXMgdGhlCiAgICAgICAgICAgIC8vIHBsYXRmb3JtJ3MgY2hvaWNlICh0aGUgd3JhcC1jb250ZW50IHdpbmRvdyBzZXR0bGVzIGl0IG9uIHRoZSBmaXJzdCB0cmF2ZXJzYWwpLgogICAgICAgICAgICB2aWV3LmRvT25MYXlvdXQgewogICAgICAgICAgICAgICAgaWYgKGl0LndpZHRoID4gMCkgewogICAgICAgICAgICAgICAgICAgIG9uV2lkdGhQaW5uZWQod2l0aChkZW5zaXR5KSB7IGl0LndpZHRoLnRvRHAoKSB9KQogICAgICAgICAgICAgICAgICAgIHdpbmRvdy5zZXRMYXlvdXQoTUFUQ0hfUEFSRU5ULCBNQVRDSF9QQVJFTlQpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgb25EaXNwb3NlIHsgfQogICAgfQp9Cg==
+// file: app/src/main/java/com/android/shaftschematic/ui/screen/DialogImeResize.kt
+package com.android.shaftschematic.ui.screen
+
+import android.view.View
+import android.view.ViewGroup.LayoutParams.MATCH_PARENT
+import android.view.WindowManager
+import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.ime
+import androidx.compose.foundation.layout.width
+import androidx.compose.material3.AlertDialog
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.DisposableEffect
+import androidx.compose.runtime.SideEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.platform.LocalView
+import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.window.DialogWindowProvider
+import androidx.core.view.doOnLayout
+
+/**
+ * An [AlertDialog] that keeps its whole box ABOVE the keyboard — every field reachable by
+ * scrolling and the buttons always in view — and whose scroll position survives typing.
+ *
+ * A Compose dialog window leaves its soft-input mode unspecified, and with no platform
+ * ScrollView in the hierarchy the system pans: the window slides up only far enough to show
+ * the cursor, so the fields below the focused one and the confirm buttons stay under the
+ * keyboard and a `verticalScroll` column cannot reach them (on-device report: the keyway
+ * calculator's cutter fields). Three pieces fix that, and each one is load-bearing:
+ *
+ *  • **The keyboard's own inset lifts the box.** The dialog's root view is padded at the bottom
+ *    by the IME inset this window receives ([WindowInsets.ime]), so the platform's centering
+ *    places the box in the space above the keyboard and the box's scroll column gets a viewport
+ *    it can scroll the rest into. The inset is what the keyboard ACTUALLY covers of this
+ *    window: zero when the system has already shrunk the window for the keyboard, the full
+ *    overlap when it has not. `SOFT_INPUT_ADJUST_RESIZE` alone is not enough — on API 36 the
+ *    dialog opened first, or right after a Save, often kept its full-height layout while the
+ *    keyboard inset was delivered on top of it, so Save sat under the keyboard and a tap aimed
+ *    at it typed into the IME instead (emulator QA: a runout reading lost that way).
+ *  • **`SOFT_INPUT_ADJUST_RESIZE` stays set** so the system never pans the window, and so the
+ *    API levels whose resize is reliable keep doing it (the inset is then zero and the padding
+ *    adds nothing).
+ *  • **A fixed `MATCH_PARENT` window.** A `WRAP_CONTENT` dialog window is re-measured by the
+ *    platform at the FULL DISPLAY height before every re-layout — every keystroke — and for that
+ *    one pass the scroll column's viewport is taller than its content, so `ScrollState` clamps
+ *    the scroll to 0 and the focused field drops back under the keyboard (on-device report: "the
+ *    whole dialog keeps moving down" with each key). The window is switched to `MATCH_PARENT`
+ *    once the platform has chosen the dialog's width, and that width is pinned on the content,
+ *    so the dialog box looks exactly as a plain [AlertDialog] does, centered in the window.
+ *
+ * Every dialog that takes typed input goes through here — the Add-component dialogs, the
+ * calculators, the runout reading editor, the worn-section editor. Content taller than the
+ * room above the keyboard must sit in a `verticalScroll` column in [text]. Only the
+ * parameters its callers use are exposed; add others as a caller needs them.
+ */
+@Composable
+internal fun ImeResizingAlertDialog(
+    onDismissRequest: () -> Unit,
+    modifier: Modifier = Modifier,
+    title: (@Composable () -> Unit)? = null,
+    text: @Composable () -> Unit,
+    confirmButton: @Composable () -> Unit,
+    dismissButton: (@Composable () -> Unit)? = null,
+) {
+    var pinnedWidth by remember { mutableStateOf<Dp?>(null) }
+    AlertDialog(
+        onDismissRequest = onDismissRequest,
+        modifier = modifier.then(pinnedWidth?.let { Modifier.width(it) } ?: Modifier),
+        title = title,
+        text = {
+            DialogImeResize(onWidthPinned = { pinnedWidth = it })
+            text()
+        },
+        confirmButton = confirmButton,
+        dismissButton = dismissButton,
+    )
+}
+
+/**
+ * The window-level half of [ImeResizingAlertDialog]: sets the soft-input mode at once, keeps
+ * the dialog root's bottom padding equal to the keyboard inset on every composition the inset
+ * changes, and, after the first layout has settled the platform width, reports that width and
+ * switches the window to `MATCH_PARENT`. Call from inside the dialog's content; a no-op
+ * anywhere else.
+ */
+@Composable
+internal fun DialogImeResize(onWidthPinned: (Dp) -> Unit = {}) {
+    val view = LocalView.current
+    val density = LocalDensity.current
+    // Read in composition so every inset change — the keyboard opening, closing, or animating —
+    // recomposes this node and re-applies the padding.
+    val imeBottomPx = WindowInsets.ime.getBottom(density)
+    SideEffect {
+        // The dialog's root lays its one child out centered inside its padding, so a bottom
+        // padding of the covered height centers the box in the room above the keyboard.
+        val root = view.parent as? View
+        if (root is DialogWindowProvider && root.paddingBottom != imeBottomPx) {
+            root.setPadding(root.paddingLeft, root.paddingTop, root.paddingRight, imeBottomPx)
+        }
+    }
+    DisposableEffect(view) {
+        val window = (view.parent as? DialogWindowProvider)?.window
+        if (window != null) {
+            window.setSoftInputMode(WindowManager.LayoutParams.SOFT_INPUT_ADJUST_RESIZE)
+            // The dialog's Compose root is the dialog box itself; its laid-out width is the
+            // platform's choice (the wrap-content window settles it on the first traversal).
+            view.doOnLayout {
+                if (it.width > 0) {
+                    onWidthPinned(with(density) { it.width.toDp() })
+                    window.setLayout(MATCH_PARENT, MATCH_PARENT)
+                }
+            }
+        }
+        onDispose { }
+    }
+}

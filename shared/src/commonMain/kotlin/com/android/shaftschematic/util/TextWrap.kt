@@ -1,1 +1,100 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsCgppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2Z4LlBhaW50CgovKioKICogV29yZCB3cmFwcGluZyBmb3IgZHJhd24gc3BlYyB0ZXh0IOKAlCB0aGUgZm9vdGVyJ3MgYW5zd2VyIHRvIGEgdmFsdWUgdGhhdCBubyBsb25nZXIgZml0cyBpdHMgY29sdW1uLgogKgogKiBUaGUgZm9vdGVyIHVzZWQgdG8gZWxsaXBzaXplOiBgVGhyZWFkOiA1LjI1IiBbMTMzLjQgbW1dIMOXIDQgVFBJIMOXIDUgMTMvMTYiIFsxNDcuNiBt4oCmYCDigJQgdGhlIHZhbHVlCiAqIHRoZSBzaGVldCBleGlzdHMgdG8gY29tbXVuaWNhdGUsIHJlcGxhY2VkIGJ5IGEgYOKApmAgKG9uLWRldmljZSBzaGVldCwKICogYGRvY3MvYXJjaGl2ZS9EdWFsVW5pdFN0YWNraW5nX1BMQU4ubWRgIMKnMWQpLiBEdWFsIHVuaXRzIHJvdWdobHkgZG91YmxlIGEgZm9vdGVyIGxpbmUncyB3aWR0aCwgc28gdGhpcwogKiBzdG9wcGVkIGJlaW5nIGFuIGVkZ2UgY2FzZS4gV3JhcHBpbmcga2VlcHMgZXZlcnkgZmlndXJlIG9uIHRoZSBwYWdlOyB0aGUgY2FsbGVyIHBheXMgZm9yIGl0IGluCiAqIGxpbmUgY291bnQsIHdoaWNoIHRoZSBmb290ZXIncyBwaXRjaCBmaXQtY2xhbXAgYWxyZWFkeSBrbm93cyBob3cgdG8gYWJzb3JiLgogKgogKiAjIyBXaGVyZSBpdCBicmVha3MKICogQXQgc3BhY2VzLCBhbmQgKiphZnRlciBhIGDDl2AqKiDigJQgdGhlIHNlcGFyYXRvciB0aGF0IHN0cnVjdHVyZXMgYSBzcGVjIGxpbmUKICogKGBLVzogMSAzLzQiIFs0NC41IG1tXSDDlyAzLzQiIFsxOSBtbV0gw5cgMjEgMS8yIiBbNTQ2LjEgbW1dYCkuIEJyZWFraW5nIGFmdGVyIHRoZSBgw5dgIGxlYXZlcyBpdAogKiBoYW5naW5nIGF0IHRoZSBlbmQgb2YgdGhlIGxpbmUsIHdoaWNoIHJlYWRzIGFzICJjb250aW51ZXMgYmVsb3ciIHJhdGhlciB0aGFuIGFzIGEgbmV3IHZhbHVlLgogKiBBIHNpbmdsZSBydW4gdG9vIHdpZGUgdG8gZml0IGFsb25lIGlzIE5PVCBicm9rZW4gbWlkLXRva2VuOiBpdCBnb2VzIG9uIGl0cyBvd24gbGluZSBhbmQKICogb3ZlcmhhbmdzLCBiZWNhdXNlIGEgZGltZW5zaW9uIGNob3BwZWQgdGhyb3VnaCB0aGUgbWlkZGxlIGlzIHdvcnNlIHRoYW4gb25lIHRoYXQgdG91Y2hlcyBpdHMKICogbmVpZ2hib3VyLgogKgogKiAqKkEgdmFsdWUgbmV2ZXIgc3BsaXRzIGZyb20gaXRzIG93biBwYXJ0cyoqIChbaXNHbHVlZFNwYWNlXSk6IHRoZSBzcGFjZSBpbnNpZGUgYSBtaXhlZCBudW1iZXIKICogKGA4IDEvNCJgKSBhbmQgdGhlIHNwYWNlIGJldHdlZW4gYSBudW1iZXIgYW5kIGl0cyBgbW1gIGFyZSBub3QgYnJlYWsgb3Bwb3J0dW5pdGllcywgc28gYSB2YWx1ZQogKiBtb3ZlcyB0byB0aGUgbmV4dCBsaW5lIHdob2xlLiBBIHdyYXAgdGhhdCBsZWZ0IGA4YCBhdCBhIGxpbmUgZW5kIGFuZCBgMS80ImAgdW5kZXIgaXQgcmVhZCBhcyB0d28KICogdmFsdWVzLCBhbiA4IGFuZCBhIHF1YXJ0ZXIgKG9uLWRldmljZSByZXBvcnQsIGZvb3RlciB0ZXh0IGF0IDE3NSUpLgogKgogKiAjIyBNZWFzdXJpbmcKICogV2lkdGhzIGNvbWUgZnJvbSBbbWVhc3VyZVJpY2hUZXh0XSB3aGVuIFtyaWNoXSBpcyBzZXQsIHNvIGEgd3JhcHBlZCBsaW5lIGNhcnJ5aW5nIGEgYnVpbHQtdXAKICogZnJhY3Rpb24gaXMgbWVhc3VyZWQgZXhhY3RseSBhcyBpdCB3aWxsIGJlIGRyYXduIOKAlCB0aGUgc2FtZSBtZWFzdXJlL2RyYXcgcGFpcmluZyBydWxlIGFzCiAqIGV2ZXJ5d2hlcmUgZWxzZS4gQ29udGludWF0aW9uIHJvd3MgY2FycnkgW0NPTlRJTlVBVElPTl9JTkRFTlRdIHNvIGEgd3JhcHBlZCBsaW5lIGlzIHZpc2libHkgdGhlCiAqIHRhaWwgb2YgdGhlIG9uZSBhYm92ZSBpdCBhbmQgbm90IGEgbmV3IGZpZWxkLgogKi8KCi8qKiBIYW5naW5nIGluZGVudCBvbiBldmVyeSBsaW5lIGFmdGVyIHRoZSBmaXJzdC4gKi8KY29uc3QgdmFsIENPTlRJTlVBVElPTl9JTkRFTlQ6IFN0cmluZyA9ICIgICAiCgovKioKICogU3BsaXRzIFt0ZXh0XSBpbnRvIGxpbmVzIHRoYXQgZWFjaCBmaXQgW21heFdpZHRoXSwgYnJlYWtpbmcgb25seSBhdCBzcGFjZXMgYW5kIGFmdGVyIGDDl2AuCiAqCiAqIFJldHVybnMgYSBzaW5nbGUtZWxlbWVudCBsaXN0IHdoZW4gdGhlIHRleHQgYWxyZWFkeSBmaXRzICh0aGUgb3ZlcndoZWxtaW5nbHkgY29tbW9uIGNhc2UpLCBzbyBhCiAqIGNhbGxlciBjYW4gd3JhcCB1bmNvbmRpdGlvbmFsbHkgd2l0aG91dCBwYXlpbmcgZm9yIGl0IG9uIG9yZGluYXJ5IGxpbmVzLiBOZXZlciByZXR1cm5zIGVtcHR5LgogKi8KZnVuIHdyYXBSaWNoTGluZXMoCiAgICB0ZXh0OiBTdHJpbmcsCiAgICBwYWludDogUGFpbnQsCiAgICBtYXhXaWR0aDogRmxvYXQsCiAgICByaWNoOiBCb29sZWFuID0gZmFsc2UsCik6IExpc3Q8U3RyaW5nPiB7CiAgICBmdW4gd2lkdGgoczogU3RyaW5nKTogRmxvYXQgPSBpZiAocmljaCkgcGFpbnQubWVhc3VyZVJpY2hUZXh0KHMpIGVsc2UgcGFpbnQubWVhc3VyZVRleHQocykKCiAgICBpZiAodGV4dC5pc0VtcHR5KCkgfHwgbWF4V2lkdGggPD0gMGYgfHwgd2lkdGgodGV4dCkgPD0gbWF4V2lkdGgpIHJldHVybiBsaXN0T2YodGV4dCkKCiAgICAvLyBCcmVhayBvcHBvcnR1bml0aWVzOiBhZnRlciBldmVyeSBzcGFjZSBhIHZhbHVlIGRvZXMgbm90IGdsdWUsIGFuZCBhZnRlciBldmVyeSAiw5ciLiBUb2tlbnMKICAgIC8vIGtlZXAgdGhlaXIgb3duIHRyYWlsaW5nIHNwYWNlIHNvIGpvaW5pbmcgdGhlbSBiYWNrIHVwIHJlcHJvZHVjZXMgdGhlIHNvdXJjZSB0ZXh0IGV4YWN0bHkuCiAgICB2YWwgdG9rZW5zID0gbXV0YWJsZUxpc3RPZjxTdHJpbmc+KCkKICAgIHZhbCBzYiA9IFN0cmluZ0J1aWxkZXIoKQogICAgdGV4dC5mb3JFYWNoSW5kZXhlZCB7IGksIGNoIC0+CiAgICAgICAgc2IuYXBwZW5kKGNoKQogICAgICAgIGlmICgoY2ggPT0gJyAnICYmICFpc0dsdWVkU3BhY2UodGV4dCwgaSkpIHx8IGNoID09ICfDlycpIHsKICAgICAgICAgICAgdG9rZW5zICs9IHNiLnRvU3RyaW5nKCkKICAgICAgICAgICAgc2IuY2xlYXIoKQogICAgICAgIH0KICAgIH0KICAgIGlmIChzYi5pc05vdEVtcHR5KCkpIHRva2VucyArPSBzYi50b1N0cmluZygpCgogICAgdmFsIG91dCA9IG11dGFibGVMaXN0T2Y8U3RyaW5nPigpCiAgICB2YXIgbGluZSA9IFN0cmluZ0J1aWxkZXIoKQogICAgZnVuIGZsdXNoKCkgewogICAgICAgIGlmIChsaW5lLmlzTm90RW1wdHkoKSkgewogICAgICAgICAgICBvdXQgKz0gbGluZS50b1N0cmluZygpLnRyaW1FbmQoKQogICAgICAgICAgICBsaW5lID0gU3RyaW5nQnVpbGRlcigpCiAgICAgICAgfQogICAgfQogICAgdG9rZW5zLmZvckVhY2ggeyB0b2tlbiAtPgogICAgICAgIHZhbCBpbmRlbnQgPSBpZiAob3V0LmlzRW1wdHkoKSAmJiBsaW5lLmlzRW1wdHkoKSkgIiIgZWxzZSBDT05USU5VQVRJT05fSU5ERU5UCiAgICAgICAgdmFsIGNhbmRpZGF0ZSA9IGlmIChsaW5lLmlzRW1wdHkoKSkgaW5kZW50ICsgdG9rZW4gZWxzZSBsaW5lLnRvU3RyaW5nKCkgKyB0b2tlbgogICAgICAgIGlmICh3aWR0aChjYW5kaWRhdGUudHJpbUVuZCgpKSA8PSBtYXhXaWR0aCB8fCBsaW5lLmlzRW1wdHkoKSkgewogICAgICAgICAgICBpZiAobGluZS5pc0VtcHR5KCkpIGxpbmUuYXBwZW5kKGluZGVudCkKICAgICAgICAgICAgbGluZS5hcHBlbmQodG9rZW4pCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgZmx1c2goKQogICAgICAgICAgICBsaW5lLmFwcGVuZChDT05USU5VQVRJT05fSU5ERU5UKS5hcHBlbmQodG9rZW4pCiAgICAgICAgfQogICAgfQogICAgZmx1c2goKQogICAgcmV0dXJuIGlmIChvdXQuaXNFbXB0eSgpKSBsaXN0T2YodGV4dCkgZWxzZSBvdXQKfQoKcHJpdmF0ZSB2YWwgRlJBQ1RJT05fQUhFQUQgPSBSZWdleCgiIiJcZCsvXGQrIiIiKQpwcml2YXRlIHZhbCBNTV9BSEVBRCA9IFJlZ2V4KCIiIm1tKD8hW0EtWmEtel0pIiIiKQoKLyoqCiAqIFdoZXRoZXIgdGhlIHNwYWNlIGF0IFtpXSBpbiBbdGV4dF0gaG9sZHMgYSB2YWx1ZSB0b2dldGhlciwgc28gYSB3cmFwIG1heSBub3QgYnJlYWsgdGhlcmU6IGEKICogZGlnaXQgYmVmb3JlIGl0IGFuZCwgYWZ0ZXIgaXQsIGVpdGhlciBhIGZyYWN0aW9uIChgOCAxLzQiYCDigJQgdGhlIG1peGVkIG51bWJlcikgb3IgdGhlIGBtbWAgdW5pdAogKiAoYDM4LjEgbW1gKS4gQW55IG90aGVyIHNwYWNlIGlzIGFuIG9yZGluYXJ5IGJyZWFrIG9wcG9ydHVuaXR5LgogKi8KZnVuIGlzR2x1ZWRTcGFjZSh0ZXh0OiBTdHJpbmcsIGk6IEludCk6IEJvb2xlYW4gewogICAgaWYgKGkgPD0gMCB8fCBpID49IHRleHQubGVuZ3RoIC0gMSB8fCB0ZXh0W2ldICE9ICcgJyB8fCAhdGV4dFtpIC0gMV0uaXNEaWdpdCgpKSByZXR1cm4gZmFsc2UKICAgIHJldHVybiBGUkFDVElPTl9BSEVBRC5tYXRjaGVzQXQodGV4dCwgaSArIDEpIHx8IE1NX0FIRUFELm1hdGNoZXNBdCh0ZXh0LCBpICsgMSkKfQo=
+package com.android.shaftschematic.util
+
+import com.android.shaftschematic.gfx.Paint
+
+/**
+ * Word wrapping for drawn spec text — the footer's answer to a value that no longer fits its column.
+ *
+ * The footer used to ellipsize: `Thread: 5.25" [133.4 mm] × 4 TPI × 5 13/16" [147.6 m…` — the value
+ * the sheet exists to communicate, replaced by a `…` (on-device sheet,
+ * `docs/archive/DualUnitStacking_PLAN.md` §1d). Dual units roughly double a footer line's width, so this
+ * stopped being an edge case. Wrapping keeps every figure on the page; the caller pays for it in
+ * line count, which the footer's pitch fit-clamp already knows how to absorb.
+ *
+ * ## Where it breaks
+ * At spaces, and **after a `×`** — the separator that structures a spec line
+ * (`KW: 1 3/4" [44.5 mm] × 3/4" [19 mm] × 21 1/2" [546.1 mm]`). Breaking after the `×` leaves it
+ * hanging at the end of the line, which reads as "continues below" rather than as a new value.
+ * A single run too wide to fit alone is NOT broken mid-token: it goes on its own line and
+ * overhangs, because a dimension chopped through the middle is worse than one that touches its
+ * neighbour.
+ *
+ * **A value never splits from its own parts** ([isGluedSpace]): the space inside a mixed number
+ * (`8 1/4"`) and the space between a number and its `mm` are not break opportunities, so a value
+ * moves to the next line whole. A wrap that left `8` at a line end and `1/4"` under it read as two
+ * values, an 8 and a quarter (on-device report, footer text at 175%).
+ *
+ * ## Measuring
+ * Widths come from [measureRichText] when [rich] is set, so a wrapped line carrying a built-up
+ * fraction is measured exactly as it will be drawn — the same measure/draw pairing rule as
+ * everywhere else. Continuation rows carry [CONTINUATION_INDENT] so a wrapped line is visibly the
+ * tail of the one above it and not a new field.
+ */
+
+/** Hanging indent on every line after the first. */
+const val CONTINUATION_INDENT: String = "   "
+
+/**
+ * Splits [text] into lines that each fit [maxWidth], breaking only at spaces and after `×`.
+ *
+ * Returns a single-element list when the text already fits (the overwhelmingly common case), so a
+ * caller can wrap unconditionally without paying for it on ordinary lines. Never returns empty.
+ */
+fun wrapRichLines(
+    text: String,
+    paint: Paint,
+    maxWidth: Float,
+    rich: Boolean = false,
+): List<String> {
+    fun width(s: String): Float = if (rich) paint.measureRichText(s) else paint.measureText(s)
+
+    if (text.isEmpty() || maxWidth <= 0f || width(text) <= maxWidth) return listOf(text)
+
+    // Break opportunities: after every space a value does not glue, and after every "×". Tokens
+    // keep their own trailing space so joining them back up reproduces the source text exactly.
+    val tokens = mutableListOf<String>()
+    val sb = StringBuilder()
+    text.forEachIndexed { i, ch ->
+        sb.append(ch)
+        if ((ch == ' ' && !isGluedSpace(text, i)) || ch == '×') {
+            tokens += sb.toString()
+            sb.clear()
+        }
+    }
+    if (sb.isNotEmpty()) tokens += sb.toString()
+
+    val out = mutableListOf<String>()
+    var line = StringBuilder()
+    fun flush() {
+        if (line.isNotEmpty()) {
+            out += line.toString().trimEnd()
+            line = StringBuilder()
+        }
+    }
+    tokens.forEach { token ->
+        val indent = if (out.isEmpty() && line.isEmpty()) "" else CONTINUATION_INDENT
+        val candidate = if (line.isEmpty()) indent + token else line.toString() + token
+        if (width(candidate.trimEnd()) <= maxWidth || line.isEmpty()) {
+            if (line.isEmpty()) line.append(indent)
+            line.append(token)
+        } else {
+            flush()
+            line.append(CONTINUATION_INDENT).append(token)
+        }
+    }
+    flush()
+    return if (out.isEmpty()) listOf(text) else out
+}
+
+private val FRACTION_AHEAD = Regex("""\d+/\d+""")
+private val MM_AHEAD = Regex("""mm(?![A-Za-z])""")
+
+/**
+ * Whether the space at [i] in [text] holds a value together, so a wrap may not break there: a
+ * digit before it and, after it, either a fraction (`8 1/4"` — the mixed number) or the `mm` unit
+ * (`38.1 mm`). Any other space is an ordinary break opportunity.
+ */
+fun isGluedSpace(text: String, i: Int): Boolean {
+    if (i <= 0 || i >= text.length - 1 || text[i] != ' ' || !text[i - 1].isDigit()) return false
+    return FRACTION_AHEAD.matchesAt(text, i + 1) || MM_AHEAD.matchesAt(text, i + 1)
+}

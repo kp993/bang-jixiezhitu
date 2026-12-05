@@ -1,1 +1,199 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsCgppbXBvcnQga290bGluLm1hdGguYWJzCgovKgogKiBUaGUgT05FIG51bWVyaWMgZ3JhbW1hciBldmVyeSB0eXBlZCBmaWVsZCByZWFkcyAoc2VlIGBkb2NzL2NvbnRyYWN0cy9OdW1iZXJGaWVsZC5tZGApLgogKgogKiBBIG51bWJlciBpcywgYWZ0ZXIgdHJpbW1pbmcgYW5kIGNvbGxhcHNpbmcgd2hpdGVzcGFjZToKICogLSBhIGRlY2ltYWw6IGAxMmAsIGAxLjI1YCwgYC41YCwgYC0zYDsKICogLSBhIGZyYWN0aW9uOiBgMy80YCwgYC0xLzRgOwogKiAtIGEgbWl4ZWQgZnJhY3Rpb24sIHNwYWNlLSBvciBoeXBoZW4tc2VwYXJhdGVkOiBgMTUgMS8yYCwgYDEwLTEvNGAsIGAtMTAtMS80YC4gT25seSBhIGAtYAogKiAgIEJFVFdFRU4gYSB3aG9sZSBudW1iZXIgYW5kIGEgZnJhY3Rpb24gaXMgYSBzZXBhcmF0b3I7IGEgbGVhZGluZyBgLWAgaXMgYSBzaWduOwogKiAtIGEgcmF0aW8gYDE6MTJgIChhIHR5cGVkIHRhcGVyIHJhdGUpOwogKiAtIGEgZGVjaW1hbCBjb21tYTogYDEsNWAgYW5kIGAxMiw3NWAgcmVhZCBhcyAxLjUgYW5kIDEyLjc1IChhIEV1cm9wZWFuLWxvY2FsZSBudW1lcmljIGtleXBhZAogKiAgIHNlbmRzIGAsYCBhcyBpdHMgZGVjaW1hbCBrZXkpLiBgMSw1MDBgIOKAlCBvbmUgY29tbWEgYmVmb3JlIGV4YWN0bHkgdGhyZWUgZGlnaXRzLCB3aXRoIGEKICogICBub24temVybyB3aG9sZSBwYXJ0IOKAlCBjb3VsZCBiZSAxLjUgb3IgMTUwMCwgc28gaXQgaXMgTk9UIGEgbnVtYmVyLiBXaXRoIGEgYC5gIHByZXNlbnQsCiAqICAgY29tbWFzIGFyZSB0aG91c2FuZHMgc2VwYXJhdG9ycyBvbmx5IG9uIDMtZGlnaXQgZ3JvdXBzIGJlZm9yZSB0aGUgZG90IChgMSwyMzQuNWApLgogKgogKiBBIExFTkdUSCBtYXkgZW5kIGluIGEgdW5pdCBzdWZmaXgg4oCUIGBtbWAsIG9yIGBpbmAsIGAiYCwgYOKAs2AsIGAnJ2AgZm9yIGluY2hlcywgYW55IGNhc2UsIHdpdGgKICogb3Igd2l0aG91dCBhIHNwYWNlIGJlZm9yZSBpdC4gQSBzdWZmaXggbmFtZXMgdGhlIHVuaXQgdGhlIHZhbHVlIGlzIGluLCB3aGF0ZXZlciB0aGUgZG9jdW1lbnQKICogdW5pdDogYDI2MG1tYCBpbiBhbiBpbmNoIGRyYXdpbmcgaXMgMjYwIG1tLCBgMTEiYCBpbiBhIG1pbGxpbWV0cmUgZHJhd2luZyBpcyAyNzkuNCBtbS4gQW55CiAqIG90aGVyIHRyYWlsaW5nIGxldHRlcnMgbWFrZSB0aGUgdGV4dCBub3QgYSBudW1iZXIg4oCUIGEgc3VmZml4IGlzIGVpdGhlciByZWFkIG9yIHJlZnVzZWQsIG5ldmVyCiAqIGRyb3BwZWQuCiAqLwoKLyoqIEEgdHlwZWQgdmFsdWUgc3BsaXQgaW50byBpdHMgbnVtZXJpYyBib2R5IGFuZCB0aGUgdW5pdCBpdHMgc3VmZml4IG5hbWVzIChudWxsOiBubyBzdWZmaXgpLiAqLwpwcml2YXRlIGNsYXNzIFN1ZmZpeFNwbGl0KHZhbCBib2R5OiBTdHJpbmcsIHZhbCB1bml0OiBVbml0U3lzdGVtPykKCi8qKiBSZWNvZ25pc2VkIHVuaXQgc3VmZml4ZXMsIGNoZWNrZWQgYWdhaW5zdCB0aGUgRU5EIG9mIHRoZSB0cmltbWVkIHRleHQsIGNhc2UtaW5zZW5zaXRpdmVseS4gKi8KcHJpdmF0ZSB2YWwgVU5JVF9TVUZGSVhFUzogTGlzdDxQYWlyPFN0cmluZywgVW5pdFN5c3RlbT4+ID0gbGlzdE9mKAogICAgIm1tIiB0byBVbml0U3lzdGVtLk1JTExJTUVURVJTLAogICAgImluIiB0byBVbml0U3lzdGVtLklOQ0hFUywKICAgICInJyIgdG8gVW5pdFN5c3RlbS5JTkNIRVMsCiAgICAiXCIiIHRvIFVuaXRTeXN0ZW0uSU5DSEVTLAogICAgIuKAsyIgdG8gVW5pdFN5c3RlbS5JTkNIRVMsCikKCi8qKiBDaGFyYWN0ZXJzIGEgbnVtZXJpYyBib2R5IG1heSBob2xkOyBhbnl0aGluZyBlbHNlIChhIGxldHRlciwgYSBzdHJheSBtYXJrKSBpcyBub3QgYSBudW1iZXIuICovCnByaXZhdGUgY29uc3QgdmFsIEJPRFlfQ0hBUlMgPSAiMDEyMzQ1Njc4OS4sLzorLSAiCgpwcml2YXRlIGZ1biBzcGxpdFVuaXRTdWZmaXgocmF3OiBTdHJpbmcpOiBTdWZmaXhTcGxpdD8gewogICAgdmFsIHMgPSByYXcudHJpbSgpCiAgICBpZiAocy5pc0VtcHR5KCkpIHJldHVybiBudWxsCiAgICBmb3IgKChzdWZmaXgsIHVuaXQpIGluIFVOSVRfU1VGRklYRVMpIHsKICAgICAgICBpZiAocy5lbmRzV2l0aChzdWZmaXgsIGlnbm9yZUNhc2UgPSB0cnVlKSkgewogICAgICAgICAgICByZXR1cm4gU3VmZml4U3BsaXQocy5kcm9wTGFzdChzdWZmaXgubGVuZ3RoKS50cmltKCksIHVuaXQpCiAgICAgICAgfQogICAgfQogICAgcmV0dXJuIFN1ZmZpeFNwbGl0KHMsIG51bGwpCn0KCi8qKgogKiBQYXJzZXMgYSBVTklUTEVTUyBudW1iZXIg4oCUIGRlY2ltYWwsIHNob3AgZnJhY3Rpb24sIG1peGVkIGZyYWN0aW9uLCByYXRpbyBvciBkZWNpbWFsIGNvbW1hIChzZWUKICogdGhlIGdyYW1tYXIgYWJvdmUpIOKAlCByZXR1cm5pbmcgYG51bGxgIG9uIGJsYW5rIG9yIGludmFsaWQgaW5wdXQuCiAqCiAqIFVuaXQtYmxpbmQgYnkgZGVzaWduLCBzbyBhIHZhbHVlIGNhcnJ5aW5nIEFOWSB1bml0IHN1ZmZpeCAoYDRpbmAsIGAyNjBtbWAsIGAxMSJgKSBpcyBgbnVsbGAKICogaGVyZTogYSBjYWxsZXIgdGhhdCBtdWx0aXBsaWVkIHRoZSByZXN1bHQgYnkgdGhlIGRvY3VtZW50IHVuaXQgd291bGQgc2lsZW50bHkgdGhyb3cgdGhlCiAqIHN1ZmZpeCBhd2F5LiBMZW5ndGhzIGFuZCBkaWFtZXRlcnMgZ28gdGhyb3VnaCBbdG9NbU9yTnVsbF0sIFtwYXJzZVRvTW1dIG9yCiAqIFtwYXJzZUxlbmd0aEluVW5pdF0sIHdoaWNoIHJlYWQgdGhlIHN1ZmZpeC4gVGhpcyBwYXJzZXIgaXMgZm9yIFRQSSwgY291bnRzLCByYXRpb3MgYW5kIHJ1bm91dAogKiBUSVIgdmFsdWVzLgogKi8KZnVuIHBhcnNlRnJhY3Rpb25PckRlY2ltYWwocmF3OiBTdHJpbmcpOiBEb3VibGU/IHsKICAgIHZhbCBzcGxpdCA9IHNwbGl0VW5pdFN1ZmZpeChyYXcpID86IHJldHVybiBudWxsCiAgICBpZiAoc3BsaXQudW5pdCAhPSBudWxsKSByZXR1cm4gbnVsbAogICAgcmV0dXJuIHBhcnNlTnVtZXJpY0JvZHkoc3BsaXQuYm9keSkKfQoKLyoqCiAqIFBhcnNlcyBhIHR5cGVkIExFTkdUSCBpbnRvIGNhbm9uaWNhbCBtaWxsaW1ldHJlczogdGhlIHN1ZmZpeCdzIHVuaXQgd2hlbiB0aGUgdGV4dCBjYXJyaWVzIG9uZQogKiAoYDI2MG1tYCwgYDExImApLCBbdW5pdF0gKHRoZSBkb2N1bWVudCB1bml0KSBvdGhlcndpc2UuIGBudWxsYCBvbiBibGFuayBvciBpbnZhbGlkIGlucHV0LgogKi8KZnVuIHBhcnNlTGVuZ3RoTW1Pck51bGwocmF3OiBTdHJpbmcsIHVuaXQ6IFVuaXRTeXN0ZW0pOiBEb3VibGU/IHsKICAgIHZhbCBzcGxpdCA9IHNwbGl0VW5pdFN1ZmZpeChyYXcpID86IHJldHVybiBudWxsCiAgICB2YWwgdiA9IHBhcnNlTnVtZXJpY0JvZHkoc3BsaXQuYm9keSkgPzogcmV0dXJuIG51bGwKICAgIHJldHVybiAoc3BsaXQudW5pdCA/OiB1bml0KS50b01pbGxpbWV0ZXJzKHYpCn0KCi8qKgogKiBQYXJzZXMgYSB0eXBlZCBMRU5HVEggaW50byBbdW5pdF0g4oCUIGEgc3VmZml4IGluIGFub3RoZXIgdW5pdCBpcyBjb252ZXJ0ZWQgKGAyMG1tYCBpbiBhbiBpbmNoCiAqIGNhbGN1bGF0b3IgcmVhZHMgMC43ODc0KS4gRm9yIHRvb2xzIHRoYXQgY29tcHV0ZSBpbiB0aGUgZW50cnkgdW5pdCByYXRoZXIgdGhhbiBpbiBtbS4KICovCmZ1biBwYXJzZUxlbmd0aEluVW5pdChyYXc6IFN0cmluZywgdW5pdDogVW5pdFN5c3RlbSk6IERvdWJsZT8gPQogICAgcGFyc2VMZW5ndGhNbU9yTnVsbChyYXcsIHVuaXQpPy5sZXQgeyB1bml0LmZyb21NaWxsaW1ldGVycyhpdCkgfQoKLyoqIFRydWUgd2hlbiBbcmF3XSByZWFkcyBhcyBhIGxlbmd0aCAoc3VmZml4IG9yIG5vdCkg4oCUIHRoZSBjb21taXQgZ2F0ZSBmb3IgbGVuZ3RoL8OYIGZpZWxkcy4gKi8KZnVuIGlzTGVuZ3RoVGV4dChyYXc6IFN0cmluZyk6IEJvb2xlYW4gPSBwYXJzZUxlbmd0aE1tT3JOdWxsKHJhdywgVW5pdFN5c3RlbS5NSUxMSU1FVEVSUykgIT0gbnVsbAoKLyoqIFRydWUgd2hlbiBbcmF3XSByZWFkcyBhcyBhIHVuaXRsZXNzIG51bWJlciDigJQgdGhlIGNvbW1pdCBnYXRlIGZvciBUUEkgYW5kIHNpbWlsYXIgZmllbGRzLiAqLwpmdW4gaXNVbml0bGVzc051bWJlclRleHQocmF3OiBTdHJpbmcpOiBCb29sZWFuID0gcGFyc2VGcmFjdGlvbk9yRGVjaW1hbChyYXcpICE9IG51bGwKCi8qKgogKiBQYXJzZXMgdXNlciBpbnB1dCB0ZXh0IGludG8gYSBjYW5vbmljYWwgbWlsbGltZXRlciBEb3VibGUsIGhvbm91cmluZyBhIHVuaXQgc3VmZml4IChzZWUKICogW3BhcnNlTGVuZ3RoTW1Pck51bGxdKS4gRW1wdHkgb3IgaW52YWxpZCBpbnB1dCB5aWVsZHMgMC4wLCBmb3IgY2FsbGVycyB0aGF0IGFsd2F5cyBuZWVkIGEKICogbnVtYmVyLgogKgogKiBUaGlzIGtlZXBzIHBhcnNpbmcgbmV1dHJhbDogZG8gbm90IGNsYW1wIG5lZ2F0aXZlcyBvciBlbmZvcmNlIHJhbmdlcyBoZXJlLgogKiBDYWxsZXJzIChlLmcuLCBWaWV3TW9kZWwgc2V0dGVycykgY2FuIGxheWVyIHZhbGlkYXRpb24gaWYgbmVlZGVkLgogKi8KZnVuIHBhcnNlVG9NbShyYXc6IFN0cmluZywgdW5pdDogVW5pdFN5c3RlbSk6IERvdWJsZSA9IHBhcnNlTGVuZ3RoTW1Pck51bGwocmF3LCB1bml0KSA/OiAwLjAKCi8qKgogKiBQYXJzZXMgdXNlciBpbnB1dCB0ZXh0IChzZWUgW3BhcnNlTGVuZ3RoTW1Pck51bGxdKSBpbnRvIG1pbGxpbWV0ZXJzLCByZXR1cm5pbmcgYG51bGxgIG9uIGJsYW5rCiAqIG9yIHVucGFyc2VhYmxlIGlucHV0LiBVbmxpa2UgW3BhcnNlVG9NbV0gKHdoaWNoIHlpZWxkcyAwLjAgb24gaW52YWxpZCBpbnB1dCwgZm9yIGNhbGxlcnMgdGhhdAogKiBhbHdheXMgbmVlZCBhIG51bWJlciksIHRoaXMgaXMgZm9yIGNvbW1pdC1vbi1ibHVyIGZpZWxkIGhhbmRsZXJzIHRoYXQgbXVzdCBkaXN0aW5ndWlzaAogKiAibm8gZWRpdCIgZnJvbSAidHlwZWQgemVybyIuCiAqLwpmdW4gdG9NbU9yTnVsbCh0ZXh0OiBTdHJpbmcsIHVuaXQ6IFVuaXRTeXN0ZW0pOiBGbG9hdD8gPSBwYXJzZUxlbmd0aE1tT3JOdWxsKHRleHQsIHVuaXQpPy50b0Zsb2F0KCkKCi8qKgogKiBUaGUgdmFsdWUgYW4gZWRpdCBkaWFsb2cncyBTYXZlIGNvbW1pdHMgZm9yIG9uZSBmaWVsZCB0aGF0IG9wZW5lZCBvbiBhIFNUT1JFRCBtZWFzdXJlbWVudC4KICoKICogVGhlIGZpZWxkIGlzIHNlZWRlZCB3aXRoIGEgcm91bmRlZCBkaXNwbGF5IG9mIFtzdG9yZWRNbV0gKGEgVElSIGF0IDMgZGVjaW1hbHMsIGEgbGVuZ3RoIG9yIMOYCiAqIGF0IHRoZSBjYXJkIHByZWNpc2lvbiksIHNvIHJlLXBhcnNpbmcgYW4gdW50b3VjaGVkIHNlZWQgd291bGQgcmV3cml0ZSB0aGUgdHlwZWQgdmFsdWUgd2l0aCBpdHMKICogb3duIHJvdW5kaW5nIOKAlCBhIGAwLjAwMTUiYCBUSVIgc2F2ZWQgYmFjayBhcyBgLjAwMiJgIHdoZW4gb25seSB0aGUgaGlnaCBzcG90IHdhcyBtb3ZlZAogKiAoZW11bGF0b3IgUUEpLiBVbnRpbCB0aGUgdXNlciBoYXMgW2VkaXRlZF0gdGhlIGZpZWxkIHRoZSBzdG9yZWQgdmFsdWUgaXMgcmV0dXJuZWQgdW50b3VjaGVkOwogKiBhbiBlZGl0ZWQgdGV4dCBhbHdheXMgZ29lcyB0aHJvdWdoIFtwYXJzZV0sIGV2ZW4gb25lIHJldHlwZWQgdG8gcmVhZCBleGFjdGx5IGxpa2UgdGhlIHNlZWQg4oCUCiAqIHRoZSB1c2VyIHR5cGVkIHRoYXQgdmFsdWUsIHNvIGl0IGlzIHRoZSB2YWx1ZSBrZXB0LiBBIGZpZWxkIHRoYXQgb3BlbmVkIGVtcHR5IChbc3RvcmVkTW1dCiAqIG51bGwpIGFsd2F5cyBwYXJzZXMuCiAqLwpmdW4gdmFsdWVGb3JTYXZlKAogICAgdGV4dDogU3RyaW5nLAogICAgZWRpdGVkOiBCb29sZWFuLAogICAgc3RvcmVkTW06IEZsb2F0PywKICAgIHBhcnNlOiAoU3RyaW5nKSAtPiBGbG9hdD8sCik6IEZsb2F0PyA9IGlmIChzdG9yZWRNbSAhPSBudWxsICYmICFlZGl0ZWQpIHN0b3JlZE1tIGVsc2UgcGFyc2UodGV4dCkKCi8qKiBgVy1OL0RgIHdpdGggYW4gb3B0aW9uYWwgc2lnbiBvbiB0aGUgd2hvbGUgbnVtYmVyOiBgMTAtMS80YCwgYC0xMC0xLzRgLCBgMTAgLSAxLzRgLiAqLwpwcml2YXRlIHZhbCBIWVBIRU5fTUlYRUQgPSBSZWdleCgiIiJeKFsrLV0/KShcZCspXHMqLVxzKihcZCsoPzpcLlxkKyk/XHMqL1xzKlxkKyg/OlwuXGQrKT8pJCIiIikKCi8qKiBBIGRlY2ltYWwtY29tbWEgdmFsdWU6IG9uZSBjb21tYSwgZGlnaXRzIGFmdGVyIGl0LCBubyBkb3QuICovCnByaXZhdGUgdmFsIERFQ0lNQUxfQ09NTUEgPSBSZWdleCgiIiJeWystXT9cZCosXGQrJCIiIikKCi8qKiBPbmUgY29tbWEgYmVmb3JlIGV4YWN0bHkgdGhyZWUgZGlnaXRzIHdpdGggYSBub24temVybyB3aG9sZSBwYXJ0IOKAlCAxLjUgb3IgMTUwMD8gUmVmdXNlZC4gKi8KcHJpdmF0ZSB2YWwgVEhPVVNBTkRTX0FNQklHVU9VUyA9IFJlZ2V4KCIiIl5bKy1dP1sxLTldXGR7MCwyfSxcZHszfSQiIiIpCgovKiogVGhvdXNhbmRzIGdyb3VwcyBiZWZvcmUgYSBkZWNpbWFsIHBvaW50OiBgMSwyMzQuNWAsIGAxMiwzNDUsNjc4LjI1YC4gKi8KcHJpdmF0ZSB2YWwgVEhPVVNBTkRTX1dJVEhfRE9UID0gUmVnZXgoIiIiXlsrLV0/XGR7MSwzfSg/OixcZHszfSkrXC5cZCokIiIiKQoKcHJpdmF0ZSBmdW4gcGFyc2VOdW1lcmljQm9keShib2R5OiBTdHJpbmcpOiBEb3VibGU/IHsKICAgIGlmIChib2R5LmlzRW1wdHkoKSkgcmV0dXJuIG51bGwKICAgIGlmIChib2R5LmFueSB7IGl0ICFpbiBCT0RZX0NIQVJTICYmICFpdC5pc1doaXRlc3BhY2UoKSB9KSByZXR1cm4gbnVsbAogICAgdmFyIHQgPSBib2R5LnRyaW0oKS5yZXBsYWNlKFJlZ2V4KCJcXHMrIiksICIgIikKICAgIGlmICh0LmlzRW1wdHkoKSkgcmV0dXJuIG51bGwKCiAgICBpZiAodC5jb250YWlucygnLCcpKSB7CiAgICAgICAgdCA9IHdoZW4gewogICAgICAgICAgICB0LmNvbnRhaW5zKCcuJykgLT4KICAgICAgICAgICAgICAgIGlmIChUSE9VU0FORFNfV0lUSF9ET1QubWF0Y2hlcyh0KSkgdC5yZXBsYWNlKCIsIiwgIiIpIGVsc2UgcmV0dXJuIG51bGwKICAgICAgICAgICAgVEhPVVNBTkRTX0FNQklHVU9VUy5tYXRjaGVzKHQpIC0+IHJldHVybiBudWxsCiAgICAgICAgICAgIERFQ0lNQUxfQ09NTUEubWF0Y2hlcyh0KSAtPiB0LnJlcGxhY2UoJywnLCAnLicpCiAgICAgICAgICAgIGVsc2UgLT4gcmV0dXJuIG51bGwKICAgICAgICB9CiAgICB9CgogICAgLy8gTWl4ZWQgZnJhY3Rpb24sIGh5cGhlbi1zZXBhcmF0ZWQ6IFctTi9ELiBDaGVja2VkIGJlZm9yZSB0aGUgc3BhY2UgZm9ybSBzbyAiMTAgLSAxLzQiCiAgICAvLyBpcyBub3Qgc3BsaXQgaW50byAiMTAiLCAiLSIsICIxLzQiLgogICAgSFlQSEVOX01JWEVELm1hdGNoRW50aXJlKHQpPy5sZXQgeyBtIC0+CiAgICAgICAgdmFsIHdob2xlID0gbS5ncm91cFZhbHVlc1syXS50b0RvdWJsZU9yTnVsbCgpID86IHJldHVybiBudWxsCiAgICAgICAgdmFsIGZyYWMgPSBwYXJzZVNpbXBsZUZyYWN0aW9uKG0uZ3JvdXBWYWx1ZXNbM10pID86IHJldHVybiBudWxsCiAgICAgICAgdmFsIG1hZ25pdHVkZSA9IHdob2xlICsgZnJhYwogICAgICAgIHJldHVybiBpZiAobS5ncm91cFZhbHVlc1sxXSA9PSAiLSIpIC1tYWduaXR1ZGUgZWxzZSBtYWduaXR1ZGUKICAgIH0KCiAgICAvLyBNaXhlZCBmcmFjdGlvbjogVyBOL0QKICAgIHZhbCBwYXJ0cyA9IHQuc3BsaXQoJyAnKS5maWx0ZXIgeyBpdC5pc05vdEJsYW5rKCkgfQogICAgaWYgKHBhcnRzLnNpemUgPT0gMiAmJiBwYXJ0c1sxXS5jb250YWlucygnLycpKSB7CiAgICAgICAgdmFsIHdob2xlID0gcGFydHNbMF0udG9Eb3VibGVPck51bGwoKSA/OiByZXR1cm4gbnVsbAogICAgICAgIHZhbCBmcmFjID0gcGFyc2VTaW1wbGVGcmFjdGlvbihwYXJ0c1sxXSkgPzogcmV0dXJuIG51bGwKICAgICAgICByZXR1cm4gaWYgKHdob2xlIDwgMCB8fCBwYXJ0c1swXS5zdGFydHNXaXRoKCItIikpIHdob2xlIC0gZnJhYyBlbHNlIHdob2xlICsgZnJhYwogICAgfQoKICAgIC8vIFJhdGlvOiBOOkQKICAgIGlmICh0LmNvbnRhaW5zKCc6JykpIHJldHVybiBwYXJzZVNpbXBsZVJhdGlvKHQpCgogICAgLy8gU2ltcGxlIGZyYWN0aW9uOiBOL0QKICAgIGlmICh0LmNvbnRhaW5zKCcvJykpIHJldHVybiBwYXJzZVNpbXBsZUZyYWN0aW9uKHQpCgogICAgcmV0dXJuIHQudG9Eb3VibGVPck51bGwoKQp9Cgpwcml2YXRlIGZ1biBwYXJzZVNpbXBsZUZyYWN0aW9uKHRleHQ6IFN0cmluZyk6IERvdWJsZT8gewogICAgdmFsIHMgPSB0ZXh0LnRyaW0oKQogICAgdmFsIHNsYXNoID0gcy5pbmRleE9mKCcvJykKICAgIGlmIChzbGFzaCA8PSAwIHx8IHNsYXNoID49IHMubGFzdEluZGV4KSByZXR1cm4gbnVsbAogICAgdmFsIGEgPSBzLnN1YnN0cmluZygwLCBzbGFzaCkudHJpbSgpLnRvRG91YmxlT3JOdWxsKCkgPzogcmV0dXJuIG51bGwKICAgIHZhbCBiID0gcy5zdWJzdHJpbmcoc2xhc2ggKyAxKS50cmltKCkudG9Eb3VibGVPck51bGwoKSA/OiByZXR1cm4gbnVsbAogICAgaWYgKGFicyhiKSA8IDFlLTEyKSByZXR1cm4gbnVsbAogICAgcmV0dXJuIGEgLyBiCn0KCnByaXZhdGUgZnVuIHBhcnNlU2ltcGxlUmF0aW8odGV4dDogU3RyaW5nKTogRG91YmxlPyB7CiAgICB2YWwgcyA9IHRleHQudHJpbSgpCiAgICB2YWwgY29sb24gPSBzLmluZGV4T2YoJzonKQogICAgaWYgKGNvbG9uIDw9IDAgfHwgY29sb24gPj0gcy5sYXN0SW5kZXgpIHJldHVybiBudWxsCiAgICB2YWwgYSA9IHMuc3Vic3RyaW5nKDAsIGNvbG9uKS50cmltKCkudG9Eb3VibGVPck51bGwoKSA/OiByZXR1cm4gbnVsbAogICAgdmFsIGIgPSBzLnN1YnN0cmluZyhjb2xvbiArIDEpLnRyaW0oKS50b0RvdWJsZU9yTnVsbCgpID86IHJldHVybiBudWxsCiAgICBpZiAoYWJzKGIpIDwgMWUtMTIpIHJldHVybiBudWxsCiAgICByZXR1cm4gYSAvIGIKfQo=
+package com.android.shaftschematic.util
+
+import kotlin.math.abs
+
+/*
+ * The ONE numeric grammar every typed field reads (see `docs/contracts/NumberField.md`).
+ *
+ * A number is, after trimming and collapsing whitespace:
+ * - a decimal: `12`, `1.25`, `.5`, `-3`;
+ * - a fraction: `3/4`, `-1/4`;
+ * - a mixed fraction, space- or hyphen-separated: `15 1/2`, `10-1/4`, `-10-1/4`. Only a `-`
+ *   BETWEEN a whole number and a fraction is a separator; a leading `-` is a sign;
+ * - a ratio `1:12` (a typed taper rate);
+ * - a decimal comma: `1,5` and `12,75` read as 1.5 and 12.75 (a European-locale numeric keypad
+ *   sends `,` as its decimal key). `1,500` — one comma before exactly three digits, with a
+ *   non-zero whole part — could be 1.5 or 1500, so it is NOT a number. With a `.` present,
+ *   commas are thousands separators only on 3-digit groups before the dot (`1,234.5`).
+ *
+ * A LENGTH may end in a unit suffix — `mm`, or `in`, `"`, `″`, `''` for inches, any case, with
+ * or without a space before it. A suffix names the unit the value is in, whatever the document
+ * unit: `260mm` in an inch drawing is 260 mm, `11"` in a millimetre drawing is 279.4 mm. Any
+ * other trailing letters make the text not a number — a suffix is either read or refused, never
+ * dropped.
+ */
+
+/** A typed value split into its numeric body and the unit its suffix names (null: no suffix). */
+private class SuffixSplit(val body: String, val unit: UnitSystem?)
+
+/** Recognised unit suffixes, checked against the END of the trimmed text, case-insensitively. */
+private val UNIT_SUFFIXES: List<Pair<String, UnitSystem>> = listOf(
+    "mm" to UnitSystem.MILLIMETERS,
+    "in" to UnitSystem.INCHES,
+    "''" to UnitSystem.INCHES,
+    "\"" to UnitSystem.INCHES,
+    "″" to UnitSystem.INCHES,
+)
+
+/** Characters a numeric body may hold; anything else (a letter, a stray mark) is not a number. */
+private const val BODY_CHARS = "0123456789.,/:+- "
+
+private fun splitUnitSuffix(raw: String): SuffixSplit? {
+    val s = raw.trim()
+    if (s.isEmpty()) return null
+    for ((suffix, unit) in UNIT_SUFFIXES) {
+        if (s.endsWith(suffix, ignoreCase = true)) {
+            return SuffixSplit(s.dropLast(suffix.length).trim(), unit)
+        }
+    }
+    return SuffixSplit(s, null)
+}
+
+/**
+ * Parses a UNITLESS number — decimal, shop fraction, mixed fraction, ratio or decimal comma (see
+ * the grammar above) — returning `null` on blank or invalid input.
+ *
+ * Unit-blind by design, so a value carrying ANY unit suffix (`4in`, `260mm`, `11"`) is `null`
+ * here: a caller that multiplied the result by the document unit would silently throw the
+ * suffix away. Lengths and diameters go through [toMmOrNull], [parseToMm] or
+ * [parseLengthInUnit], which read the suffix. This parser is for TPI, counts, ratios and runout
+ * TIR values.
+ */
+fun parseFractionOrDecimal(raw: String): Double? {
+    val split = splitUnitSuffix(raw) ?: return null
+    if (split.unit != null) return null
+    return parseNumericBody(split.body)
+}
+
+/**
+ * Parses a typed LENGTH into canonical millimetres: the suffix's unit when the text carries one
+ * (`260mm`, `11"`), [unit] (the document unit) otherwise. `null` on blank or invalid input.
+ */
+fun parseLengthMmOrNull(raw: String, unit: UnitSystem): Double? {
+    val split = splitUnitSuffix(raw) ?: return null
+    val v = parseNumericBody(split.body) ?: return null
+    return (split.unit ?: unit).toMillimeters(v)
+}
+
+/**
+ * Parses a typed LENGTH into [unit] — a suffix in another unit is converted (`20mm` in an inch
+ * calculator reads 0.7874). For tools that compute in the entry unit rather than in mm.
+ */
+fun parseLengthInUnit(raw: String, unit: UnitSystem): Double? =
+    parseLengthMmOrNull(raw, unit)?.let { unit.fromMillimeters(it) }
+
+/** True when [raw] reads as a length (suffix or not) — the commit gate for length/Ø fields. */
+fun isLengthText(raw: String): Boolean = parseLengthMmOrNull(raw, UnitSystem.MILLIMETERS) != null
+
+/** True when [raw] reads as a unitless number — the commit gate for TPI and similar fields. */
+fun isUnitlessNumberText(raw: String): Boolean = parseFractionOrDecimal(raw) != null
+
+/**
+ * Parses user input text into a canonical millimeter Double, honouring a unit suffix (see
+ * [parseLengthMmOrNull]). Empty or invalid input yields 0.0, for callers that always need a
+ * number.
+ *
+ * This keeps parsing neutral: do not clamp negatives or enforce ranges here.
+ * Callers (e.g., ViewModel setters) can layer validation if needed.
+ */
+fun parseToMm(raw: String, unit: UnitSystem): Double = parseLengthMmOrNull(raw, unit) ?: 0.0
+
+/**
+ * Parses user input text (see [parseLengthMmOrNull]) into millimeters, returning `null` on blank
+ * or unparseable input. Unlike [parseToMm] (which yields 0.0 on invalid input, for callers that
+ * always need a number), this is for commit-on-blur field handlers that must distinguish
+ * "no edit" from "typed zero".
+ */
+fun toMmOrNull(text: String, unit: UnitSystem): Float? = parseLengthMmOrNull(text, unit)?.toFloat()
+
+/**
+ * The value an edit dialog's Save commits for one field that opened on a STORED measurement.
+ *
+ * The field is seeded with a rounded display of [storedMm] (a TIR at 3 decimals, a length or Ø
+ * at the card precision), so re-parsing an untouched seed would rewrite the typed value with its
+ * own rounding — a `0.0015"` TIR saved back as `.002"` when only the high spot was moved
+ * (emulator QA). Until the user has [edited] the field the stored value is returned untouched;
+ * an edited text always goes through [parse], even one retyped to read exactly like the seed —
+ * the user typed that value, so it is the value kept. A field that opened empty ([storedMm]
+ * null) always parses.
+ */
+fun valueForSave(
+    text: String,
+    edited: Boolean,
+    storedMm: Float?,
+    parse: (String) -> Float?,
+): Float? = if (storedMm != null && !edited) storedMm else parse(text)
+
+/** `W-N/D` with an optional sign on the whole number: `10-1/4`, `-10-1/4`, `10 - 1/4`. */
+private val HYPHEN_MIXED = Regex("""^([+-]?)(\d+)\s*-\s*(\d+(?:\.\d+)?\s*/\s*\d+(?:\.\d+)?)$""")
+
+/** A decimal-comma value: one comma, digits after it, no dot. */
+private val DECIMAL_COMMA = Regex("""^[+-]?\d*,\d+$""")
+
+/** One comma before exactly three digits with a non-zero whole part — 1.5 or 1500? Refused. */
+private val THOUSANDS_AMBIGUOUS = Regex("""^[+-]?[1-9]\d{0,2},\d{3}$""")
+
+/** Thousands groups before a decimal point: `1,234.5`, `12,345,678.25`. */
+private val THOUSANDS_WITH_DOT = Regex("""^[+-]?\d{1,3}(?:,\d{3})+\.\d*$""")
+
+private fun parseNumericBody(body: String): Double? {
+    if (body.isEmpty()) return null
+    if (body.any { it !in BODY_CHARS && !it.isWhitespace() }) return null
+    var t = body.trim().replace(Regex("\\s+"), " ")
+    if (t.isEmpty()) return null
+
+    if (t.contains(',')) {
+        t = when {
+            t.contains('.') ->
+                if (THOUSANDS_WITH_DOT.matches(t)) t.replace(",", "") else return null
+            THOUSANDS_AMBIGUOUS.matches(t) -> return null
+            DECIMAL_COMMA.matches(t) -> t.replace(',', '.')
+            else -> return null
+        }
+    }
+
+    // Mixed fraction, hyphen-separated: W-N/D. Checked before the space form so "10 - 1/4"
+    // is not split into "10", "-", "1/4".
+    HYPHEN_MIXED.matchEntire(t)?.let { m ->
+        val whole = m.groupValues[2].toDoubleOrNull() ?: return null
+        val frac = parseSimpleFraction(m.groupValues[3]) ?: return null
+        val magnitude = whole + frac
+        return if (m.groupValues[1] == "-") -magnitude else magnitude
+    }
+
+    // Mixed fraction: W N/D
+    val parts = t.split(' ').filter { it.isNotBlank() }
+    if (parts.size == 2 && parts[1].contains('/')) {
+        val whole = parts[0].toDoubleOrNull() ?: return null
+        val frac = parseSimpleFraction(parts[1]) ?: return null
+        return if (whole < 0 || parts[0].startsWith("-")) whole - frac else whole + frac
+    }
+
+    // Ratio: N:D
+    if (t.contains(':')) return parseSimpleRatio(t)
+
+    // Simple fraction: N/D
+    if (t.contains('/')) return parseSimpleFraction(t)
+
+    return t.toDoubleOrNull()
+}
+
+private fun parseSimpleFraction(text: String): Double? {
+    val s = text.trim()
+    val slash = s.indexOf('/')
+    if (slash <= 0 || slash >= s.lastIndex) return null
+    val a = s.substring(0, slash).trim().toDoubleOrNull() ?: return null
+    val b = s.substring(slash + 1).trim().toDoubleOrNull() ?: return null
+    if (abs(b) < 1e-12) return null
+    return a / b
+}
+
+private fun parseSimpleRatio(text: String): Double? {
+    val s = text.trim()
+    val colon = s.indexOf(':')
+    if (colon <= 0 || colon >= s.lastIndex) return null
+    val a = s.substring(0, colon).trim().toDoubleOrNull() ?: return null
+    val b = s.substring(colon + 1).trim().toDoubleOrNull() ?: return null
+    if (abs(b) < 1e-12) return null
+    return a / b
+}

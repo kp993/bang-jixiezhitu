@@ -1,1 +1,42 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS52aWV3bW9kZWwKCi8qKgogKiBTaGFmdFZpZXdNb2RlbEZpbmFsIOKAlCB0aGUgZmluYWwgZHJhd2luZydzIGxpZmVjeWNsZTogc3RhcnQgaXQsIHJlc2V0IGl0LCBkcm9wIGl0LgogKgogKiBFdmVyeXRoaW5nIHRoYXQgRURJVFMgYSBmaW5hbCBkcmF3aW5nIGdvZXMgdGhyb3VnaCB0aGUgb3JkaW5hcnkgY29tcG9uZW50IG11dGF0b3JzIHdpdGgKICogYHRhcmdldCA9IFNwZWNUYXJnZXQuRklOQUxgOyBvbmx5IHRoZXNlIHRocmVlIG93biB0aGUgZXhpc3RlbmNlIG9mIHRoZSBzZWNvbmQgZ2VvbWV0cnkuCiAqIEVhY2ggb25lIGlzIGEgcGxhaW4gd3JpdGUgdG8gYF9maW5hbFNwZWNgLCBzbyBpdCByaWRlcyB0aGUgc2FtZSB1bmRvIHJlY29yZGVyIGFzIGFueQogKiBkcmF3aW5nIGVkaXQgYW5kIHRoZSBzYW1lIGF1dG9zYXZlIGNvbWJpbmUgYXMgYW55IHNwZWMgY2hhbmdlLgogKgogKiBFeHRyYWN0ZWQgZnJvbSBTaGFmdFZpZXdNb2RlbCB0byBrZWVwIHRoZSBmaW5hbCBkcmF3aW5nJ3MgYm91bmRhcnkgYWN0aW9ucyBncm91cGVkIGJ5CiAqIGNvbmNlcm4uIEFsbCBmdW5jdGlvbnMgYXJlIGV4dGVuc2lvbnMgb24gU2hhZnRWaWV3TW9kZWwgYW5kIGFjY2VzcyBpbnRlcm5hbC12aXNpYmlsaXR5CiAqIGJhY2tpbmcgZmllbGRzIGRlY2xhcmVkIGluIHRoZSBwcmltYXJ5IGNsYXNzIGZpbGUuCiAqLwoKLyoqCiAqIEJlZ2luIHRoZSBmaW5hbCBkcmF3aW5nIGFzIGEgc3RydWN0dXJhbCBjb3B5IG9mIHRoZSBvcmlnaW5hbCDigJQgY29tcG9uZW50IGlkcyBJTkNMVURFRCwgc28KICogcGVyLWNvbXBvbmVudCB1bml0IG92ZXJyaWRlcyAoa2V5ZWQgYnkgcmVzb2x2ZWQgaWQpIGFuZCBhIGZ1dHVyZSBiZWZvcmUvYWZ0ZXIgY29tcGFyaXNvbgogKiBsaW5lIHRoZSB0d28gZHJhd2luZ3MgdXAgY29tcG9uZW50IGZvciBjb21wb25lbnQuCiAqCiAqIE5vLW9wIHdoZW4gYSBmaW5hbCBkcmF3aW5nIGFscmVhZHkgZXhpc3RzOiB0aGlzIGlzIHRoZSAiU3RhcnQgZnJvbSBvcmlnaW5hbCIgYWN0aW9uLCBhbmQKICogc2lsZW50bHkgcmVwbGFjaW5nIHdvcmsgYWxyZWFkeSBkb25lIG9uIHRoZSBmaW5hbCBpcyBbcmVzZXRGaW5hbFNwZWNdJ3Mgam9iLCBiZWhpbmQgaXRzIG93bgogKiBjb25maXJtYXRpb24uCiAqLwpmdW4gU2hhZnRWaWV3TW9kZWwuc3RhcnRGaW5hbFNwZWMoKSB7CiAgICBpZiAoX2ZpbmFsU3BlYy52YWx1ZSAhPSBudWxsKSByZXR1cm4KICAgIF9maW5hbFNwZWMudmFsdWUgPSBfc3BlYy52YWx1ZQp9CgovKioKICogUmVwbGFjZSB0aGUgZmluYWwgZHJhd2luZyB3aXRoIGEgZnJlc2ggY29weSBvZiB0aGUgb3JpZ2luYWwgKCJSZXNldCB0byBvcmlnaW5hbCIpLiBVbmxpa2UKICogW3N0YXJ0RmluYWxTcGVjXSB0aGlzIGFsd2F5cyBvdmVyd3JpdGVzIOKAlCBpdCBpcyB0aGUgZGVsaWJlcmF0ZSB0aHJvdy1hd2F5IOKAlCBhbmQsIGxpa2UgZXZlcnkKICogb3RoZXIgd3JpdGUgaGVyZSwgaXQgaXMgdW5kb2FibGUuCiAqLwpmdW4gU2hhZnRWaWV3TW9kZWwucmVzZXRGaW5hbFNwZWMoKSB7CiAgICBfZmluYWxTcGVjLnZhbHVlID0gX3NwZWMudmFsdWUKfQoKLyoqIERyb3AgdGhlIGZpbmFsIGRyYXdpbmcgZW50aXJlbHk7IHRoZSBkb2N1bWVudCBpcyBiYWNrIHRvIGhhdmluZyBvbmx5IGl0cyBvcmlnaW5hbC4gKi8KZnVuIFNoYWZ0Vmlld01vZGVsLmRpc2NhcmRGaW5hbFNwZWMoKSB7CiAgICBfZmluYWxTcGVjLnZhbHVlID0gbnVsbAp9Cg==
+package com.android.shaftschematic.ui.viewmodel
+
+/**
+ * ShaftViewModelFinal — the final drawing's lifecycle: start it, reset it, drop it.
+ *
+ * Everything that EDITS a final drawing goes through the ordinary component mutators with
+ * `target = SpecTarget.FINAL`; only these three own the existence of the second geometry.
+ * Each one is a plain write to `_finalSpec`, so it rides the same undo recorder as any
+ * drawing edit and the same autosave combine as any spec change.
+ *
+ * Extracted from ShaftViewModel to keep the final drawing's boundary actions grouped by
+ * concern. All functions are extensions on ShaftViewModel and access internal-visibility
+ * backing fields declared in the primary class file.
+ */
+
+/**
+ * Begin the final drawing as a structural copy of the original — component ids INCLUDED, so
+ * per-component unit overrides (keyed by resolved id) and a future before/after comparison
+ * line the two drawings up component for component.
+ *
+ * No-op when a final drawing already exists: this is the "Start from original" action, and
+ * silently replacing work already done on the final is [resetFinalSpec]'s job, behind its own
+ * confirmation.
+ */
+fun ShaftViewModel.startFinalSpec() {
+    if (_finalSpec.value != null) return
+    _finalSpec.value = _spec.value
+}
+
+/**
+ * Replace the final drawing with a fresh copy of the original ("Reset to original"). Unlike
+ * [startFinalSpec] this always overwrites — it is the deliberate throw-away — and, like every
+ * other write here, it is undoable.
+ */
+fun ShaftViewModel.resetFinalSpec() {
+    _finalSpec.value = _spec.value
+}
+
+/** Drop the final drawing entirely; the document is back to having only its original. */
+fun ShaftViewModel.discardFinalSpec() {
+    _finalSpec.value = null
+}

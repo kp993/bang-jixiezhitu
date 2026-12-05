@@ -1,1 +1,12 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHJlc291cmNlcz4KICAgIDwhLS0KICAgICAgVGhlIGFjdGl2aXR5J3MgYmFzZSBvcmllbnRhdGlvbiwgYXBwbGllZCBieSBNYWluQWN0aXZpdHkub25DcmVhdGUgYW5kIHJlc3RvcmVkIGJ5IHRoZQogICAgICBQREYgcHJldmlldyBzY3JlZW5zIHdoZW4gdGhleSBnaXZlIHJvdGF0aW9uIGJhY2suIFBob25lcyBsb2NrIHRvIHBvcnRyYWl0CiAgICAgIChBY3Rpdml0eUluZm8uU0NSRUVOX09SSUVOVEFUSU9OX1BPUlRSQUlUID0gMSk6IHRoZSBlZGl0b3IgaXMgYSBwb3J0cmFpdCBsYXlvdXQgdGhlcmUuCiAgICAgIHZhbHVlcy1zdzYwMGRwIG92ZXJyaWRlcyBpdCBmb3IgdGFibGV0cy4gSXQgaXMgZGVsaWJlcmF0ZWx5IE5PVCByZWZlcmVuY2VkIGZyb20gdGhlCiAgICAgIG1hbmlmZXN0OiBhIG1hbmlmZXN0IHJlc291cmNlIGNhbm5vdCB2YXJ5IGJ5IGNvbmZpZ3VyYXRpb24gKGxpbnQgTWFuaWZlc3RSZXNvdXJjZSksIHNvCiAgICAgIHRoZSB0YWJsZXQgb3ZlcnJpZGUgd291bGQgbmV2ZXIgYmUgcmVhZCB0aGVyZS4gU2VlIGRvY3MvY29udHJhY3RzL0FkYXB0aXZlLm1kLgogICAgLS0+CiAgICA8aW50ZWdlciBuYW1lPSJhY3Rpdml0eV9vcmllbnRhdGlvbiI+MTwvaW50ZWdlcj4KPC9yZXNvdXJjZXM+Cg==
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      The activity's base orientation, applied by MainActivity.onCreate and restored by the
+      PDF preview screens when they give rotation back. Phones lock to portrait
+      (ActivityInfo.SCREEN_ORIENTATION_PORTRAIT = 1): the editor is a portrait layout there.
+      values-sw600dp overrides it for tablets. It is deliberately NOT referenced from the
+      manifest: a manifest resource cannot vary by configuration (lint ManifestResource), so
+      the tablet override would never be read there. See docs/contracts/Adaptive.md.
+    -->
+    <integer name="activity_orientation">1</integer>
+</resources>

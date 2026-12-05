@@ -1,1 +1,159 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5pbnB1dAoKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5iYWNrZ3JvdW5kCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkFycmFuZ2VtZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkJveAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Db2x1bW4KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuSW50cmluc2ljU2l6ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5maWxsTWF4V2lkdGgKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuaGVpZ2h0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LnBhZGRpbmcKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQud2lkdGgKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkljb25CdXR0b24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLk1hdGVyaWFsVGhlbWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlRleHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuU3RhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuY29tcG9zaXRpb25Mb2NhbE9mCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuZ2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5tdXRhYmxlU3RhdGVPZgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnJlbWVtYmVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuc2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuQWxpZ25tZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmZvY3VzLmZvY3VzUHJvcGVydGllcwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5wbGF0Zm9ybS50ZXN0VGFnCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnNlbWFudGljcy5jbGVhckFuZFNldFNlbWFudGljcwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5zZW1hbnRpY3MuY29udGVudERlc2NyaXB0aW9uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnNlbWFudGljcy5zZW1hbnRpY3MKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5UZXh0UmFuZ2UKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5mb250LkZvbnRXZWlnaHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5pbnB1dC5UZXh0RmllbGRWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS50ZXh0LnN0eWxlLlRleHRBbGlnbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LmRwCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuc3AKCi8qKgogKiBGaWxlOiBGcmFjdGlvbktleS5rdAogKiBMYXllcjogVUkg4oaSIElucHV0CiAqCiAqIFRoZSBpbi1maWVsZCBmcmFjdGlvbiBrZXk6IG51bWJlciBmaWVsZHMgYXNrIGZvciB0aGUga2V5Ym9hcmQncyBudW1iZXIgcGFkLCBhbmQgYSBudW1iZXIgcGFkCiAqIGhhcyBkaWdpdHMsIGAuYCwgYC1gIGFuZCB1c3VhbGx5IGEgc3BhY2UsIGJ1dCBubyBmcmFjdGlvbiBiYXIgKEdib2FyZCdzIGhhcyBub25lKS4gVGhlIGtleSB0eXBlcwogKiB0aGUgYmFyIGludG8gdGhlIGZvY3VzZWQgZmllbGQsIHNvIGAxMCAxLzRgIGFuZCBgMTAtMS80YCBjYW4gYmUgZW50ZXJlZCBvbiBhbnkga2V5Ym9hcmQuCiAqCiAqIEl0cyBmYWNlIGlzIGEgc21hbGwgc3RhY2tlZCBmcmFjdGlvbiDigJQgYSBncmV5ICJuIiBvdmVyIGEgc2hvcnQgYmFyIG92ZXIgYSBncmV5ICJkIiDigJQgYmVjYXVzZSBhCiAqIGJhcmUgIi8iIGluIGEgZmllbGQncyB0cmFpbGluZyBzbG90IHJlYWRzIGFzIGEgZGl2aWRlciBvciBhIGNsZWFyIGJ1dHRvbiwgbm90IGFzICJmcmFjdGlvbiIKICogKG9uLWRldmljZSByZXBvcnQpLiBUaGUgZ2x5cGggaXMgYnVpbHQgZnJvbSB0ZXh0IGFuZCBhIDEgZHAgYmFyLCBuZXZlciBhIFVuaWNvZGUgdnVsZ2FyCiAqIGZyYWN0aW9uIGNoYXJhY3RlciwgYW5kIGl0IGlzIG5vdCBhIGRyYXduIHNoZWV0IGZyYWN0aW9uIChgRnJhY3Rpb25UZXh0YCBkb2VzIG5vdCBhcHBseSkuCiAqIFNlZSBgZG9jcy9jb250cmFjdHMvTnVtYmVyRmllbGQubWRgIMKnIktleWJvYXJkIi4KICovCgovKioKICogV2hldGhlciBmcmFjdGlvbi1jYXBhYmxlIG51bWJlciBmaWVsZHMgc2hvdyB0aGUgW0ZyYWN0aW9uS2V5XSB3aGlsZSBmb2N1c2VkLiBUaGUgYXBwIHJvb3QKICogcHJvdmlkZXMgYHRydWVgIGZvciBhbiBpbmNoIGRvY3VtZW50IGFuZCBgZmFsc2VgIGZvciBhIG1pbGxpbWV0cmUgb25lLCB3aGVyZSBub2JvZHkgdHlwZXMKICogZnJhY3Rpb25zOyB0aGUgZGVmYXVsdCAoYHRydWVgKSBpcyB3aGF0IGEgZmllbGQgb3V0c2lkZSB0aGF0IHByb3ZpZGVyIOKAlCBhIHRlc3Qg4oCUIGdldHMuCiAqLwp2YWwgTG9jYWxGcmFjdGlvbktleUVuYWJsZWQgPSBjb21wb3NpdGlvbkxvY2FsT2YgeyB0cnVlIH0KCi8qKiB0ZXN0VGFnIG9mIGV2ZXJ5IFtGcmFjdGlvbktleV0uICovCmNvbnN0IHZhbCBGUkFDVElPTl9LRVlfVEFHID0gImZyYWN0aW9uX2tleSIKCi8qKgogKiBbdGhpc10gd2l0aCBpdHMgc2VsZWN0aW9uIHJlcGxhY2VkIGJ5IFtpbnNlcnRdIGFuZCB0aGUgY3Vyc29yIHBsYWNlZCBhZnRlciBpdCDigJQgd2hhdCB0eXBpbmcKICogW2luc2VydF0gb24gdGhlIGtleWJvYXJkIHdvdWxkIGxlYXZlLgogKi8KZnVuIFRleHRGaWVsZFZhbHVlLmluc2VydEF0Q3Vyc29yKGluc2VydDogU3RyaW5nKTogVGV4dEZpZWxkVmFsdWUgewogICAgdmFsIHN0YXJ0ID0gc2VsZWN0aW9uLm1pbi5jb2VyY2VJbigwLCB0ZXh0Lmxlbmd0aCkKICAgIHZhbCBlbmQgPSBzZWxlY3Rpb24ubWF4LmNvZXJjZUluKDAsIHRleHQubGVuZ3RoKQogICAgdmFsIG5ld1RleHQgPSB0ZXh0LnN1YnN0cmluZygwLCBzdGFydCkgKyBpbnNlcnQgKyB0ZXh0LnN1YnN0cmluZyhlbmQpCiAgICByZXR1cm4gVGV4dEZpZWxkVmFsdWUobmV3VGV4dCwgVGV4dFJhbmdlKHN0YXJ0ICsgaW5zZXJ0Lmxlbmd0aCkpCn0KCi8qKiBBY2Nlc3NpYmlsaXR5IGxhYmVsIG9mIGV2ZXJ5IFtGcmFjdGlvbktleV07IHRoZSBnbHlwaCBpdHNlbGYgaXMgaGlkZGVuIGZyb20gc2VtYW50aWNzLiAqLwpjb25zdCB2YWwgRlJBQ1RJT05fS0VZX0RFU0NSSVBUSU9OID0gIkZyYWN0aW9uIGJhciDigJQgdHlwZXMgLyIKCi8qKgogKiBUaGUgZnJhY3Rpb24ga2V5LCBzaXplZCBmb3IgYSB0ZXh0IGZpZWxkJ3MgdHJhaWxpbmcgc2xvdDogYSBzdGFja2VkIG4tb3Zlci1kIGdseXBoIGluIHRoZQogKiBmaWVsZCBsYWJlbHMnIGdyZXkgKGBvblN1cmZhY2VWYXJpYW50YCkgdGhhdCB0eXBlcyAiLyIgYXQgdGhlIGN1cnNvci4gVGhlIGJ1dHRvbiBjYW4gbmV2ZXIgdGFrZQogKiBmb2N1cyDigJQgYSB0b3VjaC1tb2RlIGNsaWNrIG5ldmVyIG1vdmVzIGZvY3VzLCBhbmQgYGNhbkZvY3VzID0gZmFsc2VgIGtlZXBzIGEgaGFyZHdhcmUta2V5Ym9hcmQKICogb3IgRC1wYWQgcHJlc3MgZnJvbSBwdWxsaW5nIGl0IG91dCBvZiB0aGUgZmllbGQgdG9vIOKAlCBzbyB0aGUga2V5Ym9hcmQgc3RheXMgdXAgYW5kIHR5cGluZwogKiBjYXJyaWVzIG9uIGFmdGVyIHRoZSBiYXIuCiAqLwpAQ29tcG9zYWJsZQpmdW4gRnJhY3Rpb25LZXkob25DbGljazogKCkgLT4gVW5pdCwgbW9kaWZpZXI6IE1vZGlmaWVyID0gTW9kaWZpZXIpIHsKICAgIEljb25CdXR0b24oCiAgICAgICAgb25DbGljayA9IG9uQ2xpY2ssCiAgICAgICAgbW9kaWZpZXIgPSBtb2RpZmllcgogICAgICAgICAgICAuZm9jdXNQcm9wZXJ0aWVzIHsgY2FuRm9jdXMgPSBmYWxzZSB9CiAgICAgICAgICAgIC50ZXN0VGFnKEZSQUNUSU9OX0tFWV9UQUcpCiAgICAgICAgICAgIC5zZW1hbnRpY3MgeyBjb250ZW50RGVzY3JpcHRpb24gPSBGUkFDVElPTl9LRVlfREVTQ1JJUFRJT04gfSwKICAgICkgewogICAgICAgIFN0YWNrZWRGcmFjdGlvbkdseXBoKCkKICAgIH0KfQoKLyoqCiAqICJuIiBvdmVyIGEgMSBkcCBiYXIgb3ZlciAiZCIuIFRoZSBjb2x1bW4gdGFrZXMgaXRzIGludHJpbnNpYyB3aWR0aCwgc28gdGhlIGJhciBzcGFucyBleGFjdGx5CiAqIHRoZSB3aWRlciBsZXR0ZXI7IGF0IDExIHNwIHRoZSBzdGFjayBpcyB1bmRlciAzMCBkcCB0YWxsIGFuZCBzaXRzIGNlbnRyZWQgaW4gdGhlIGJ1dHRvbidzCiAqIDQ4IGRwIHNsb3QuCiAqLwpAQ29tcG9zYWJsZQpwcml2YXRlIGZ1biBTdGFja2VkRnJhY3Rpb25HbHlwaCgpIHsKICAgIHZhbCBjb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUub25TdXJmYWNlVmFyaWFudAogICAgdmFsIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmxhYmVsU21hbGwuY29weSgKICAgICAgICBmb250U2l6ZSA9IDExLnNwLAogICAgICAgIGxpbmVIZWlnaHQgPSAxMi5zcCwKICAgICAgICBmb250V2VpZ2h0ID0gRm9udFdlaWdodC5NZWRpdW0sCiAgICAgICAgdGV4dEFsaWduID0gVGV4dEFsaWduLkNlbnRlciwKICAgICkKICAgIENvbHVtbigKICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyCiAgICAgICAgICAgIC53aWR0aChJbnRyaW5zaWNTaXplLk1heCkKICAgICAgICAgICAgLmNsZWFyQW5kU2V0U2VtYW50aWNzIHsgfSwKICAgICAgICBob3Jpem9udGFsQWxpZ25tZW50ID0gQWxpZ25tZW50LkNlbnRlckhvcml6b250YWxseSwKICAgICAgICB2ZXJ0aWNhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuQ2VudGVyLAogICAgKSB7CiAgICAgICAgVGV4dCgibiIsIGNvbG9yID0gY29sb3IsIHN0eWxlID0gc3R5bGUpCiAgICAgICAgQm94KAogICAgICAgICAgICBNb2RpZmllcgogICAgICAgICAgICAgICAgLnBhZGRpbmcodmVydGljYWwgPSAxLmRwKQogICAgICAgICAgICAgICAgLmZpbGxNYXhXaWR0aCgpCiAgICAgICAgICAgICAgICAuaGVpZ2h0KDEuZHApCiAgICAgICAgICAgICAgICAuYmFja2dyb3VuZChjb2xvciksCiAgICAgICAgKQogICAgICAgIFRleHQoImQiLCBjb2xvciA9IGNvbG9yLCBzdHlsZSA9IHN0eWxlKQogICAgfQp9CgovKioKICogVGhlIGN1cnNvciBicmlkZ2UgZm9yIGEgZmllbGQgd2hvc2Ugc3RhdGUgaXMgYSBwbGFpbiBgU3RyaW5nYDogdGhlIFtGcmFjdGlvbktleV0gaGFzIHRvIGluc2VydAogKiBhdCB0aGUgY3Vyc29yLCBhbmQgYSBgU3RyaW5nYCBmaWVsZCBmb3JnZXRzIHdoZXJlIGl0cyBjdXJzb3Igd2FzIOKAlCByZXBsYWNpbmcgaXRzIHRleHQgZnJvbQogKiBvdXRzaWRlIGxlYXZlcyB0aGUgY3Vyc29yIGJlZm9yZSB0aGUgaW5zZXJ0ZWQgYmFyLCBzbyB0aGUgbmV4dCBkaWdpdCBsYW5kcyBpbiBmcm9udCBvZiBpdC4KICogVGhlIGZpZWxkIHNob3dzIFt2YWx1ZUZvcl0gYW5kIHJlcG9ydHMgZXZlcnkgZWRpdCB0byBbdHJhY2tdOyBbZm9jdXNlZF0gZ2F0ZXMgdGhlIGtleS4KICovCkBTdGFibGUKY2xhc3MgRmllbGRDdXJzb3IgewogICAgcHJpdmF0ZSB2YXIgbGFzdCBieSBtdXRhYmxlU3RhdGVPZihUZXh0RmllbGRWYWx1ZSgiIikpCgogICAgLyoqIFdoZXRoZXIgdGhlIGZpZWxkIGhvbGRzIGZvY3VzIOKAlCB0aGUga2V5IGlzIHNob3duIG9ubHkgdGhlbi4gKi8KICAgIHZhciBmb2N1c2VkIGJ5IG11dGFibGVTdGF0ZU9mKGZhbHNlKQoKICAgIC8qKgogICAgICogVGhlIGJveCB2YWx1ZSBmb3IgW3RleHRdOiB0aGUgbGFzdCBlZGl0IChjdXJzb3IgYW5kIElNRSBjb21wb3NpdGlvbiBpbnRhY3QpIHdoaWxlIGl0IHN0aWxsCiAgICAgKiBob2xkcyBbdGV4dF0sIGVsc2UgW3RleHRdIHdpdGggdGhlIGN1cnNvciBhdCBpdHMgZW5kIOKAlCB0aGUgdGV4dCBtb3ZlZCB1bmRlciB0aGUgZmllbGQgKGEKICAgICAqIHJldmVydCwgYSBsb2FkKS4KICAgICAqLwogICAgZnVuIHZhbHVlRm9yKHRleHQ6IFN0cmluZyk6IFRleHRGaWVsZFZhbHVlID0KICAgICAgICBpZiAobGFzdC50ZXh0ID09IHRleHQpIGxhc3QgZWxzZSBUZXh0RmllbGRWYWx1ZSh0ZXh0LCBUZXh0UmFuZ2UodGV4dC5sZW5ndGgpKQoKICAgIC8qKiBSZWNvcmRzIGFuIGVkaXQgdGhlIGZpZWxkIHJlcG9ydGVkLiAqLwogICAgZnVuIHRyYWNrKHZhbHVlOiBUZXh0RmllbGRWYWx1ZSkgewogICAgICAgIGxhc3QgPSB2YWx1ZQogICAgfQoKICAgIC8qKiBbdGV4dF0gd2l0aCBhIGZyYWN0aW9uIGJhciB0eXBlZCBhdCB0aGUgY3Vyc29yOyBhbHNvIHJlY29yZGVkLCBhcyBhbiBlZGl0IHdvdWxkIGJlLiAqLwogICAgZnVuIGluc2VydEJhcih0ZXh0OiBTdHJpbmcpOiBUZXh0RmllbGRWYWx1ZSA9IHZhbHVlRm9yKHRleHQpLmluc2VydEF0Q3Vyc29yKCIvIikuYWxzbyg6OnRyYWNrKQp9CgpAQ29tcG9zYWJsZQpmdW4gcmVtZW1iZXJGaWVsZEN1cnNvcigpOiBGaWVsZEN1cnNvciA9IHJlbWVtYmVyIHsgRmllbGRDdXJzb3IoKSB9Cg==
+package com.android.shaftschematic.ui.input
+
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.IntrinsicSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.width
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.Stable
+import androidx.compose.runtime.compositionLocalOf
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.focus.focusProperties
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.semantics.clearAndSetSemantics
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.text.TextRange
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.input.TextFieldValue
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+
+/**
+ * File: FractionKey.kt
+ * Layer: UI → Input
+ *
+ * The in-field fraction key: number fields ask for the keyboard's number pad, and a number pad
+ * has digits, `.`, `-` and usually a space, but no fraction bar (Gboard's has none). The key types
+ * the bar into the focused field, so `10 1/4` and `10-1/4` can be entered on any keyboard.
+ *
+ * Its face is a small stacked fraction — a grey "n" over a short bar over a grey "d" — because a
+ * bare "/" in a field's trailing slot reads as a divider or a clear button, not as "fraction"
+ * (on-device report). The glyph is built from text and a 1 dp bar, never a Unicode vulgar
+ * fraction character, and it is not a drawn sheet fraction (`FractionText` does not apply).
+ * See `docs/contracts/NumberField.md` §"Keyboard".
+ */
+
+/**
+ * Whether fraction-capable number fields show the [FractionKey] while focused. The app root
+ * provides `true` for an inch document and `false` for a millimetre one, where nobody types
+ * fractions; the default (`true`) is what a field outside that provider — a test — gets.
+ */
+val LocalFractionKeyEnabled = compositionLocalOf { true }
+
+/** testTag of every [FractionKey]. */
+const val FRACTION_KEY_TAG = "fraction_key"
+
+/**
+ * [this] with its selection replaced by [insert] and the cursor placed after it — what typing
+ * [insert] on the keyboard would leave.
+ */
+fun TextFieldValue.insertAtCursor(insert: String): TextFieldValue {
+    val start = selection.min.coerceIn(0, text.length)
+    val end = selection.max.coerceIn(0, text.length)
+    val newText = text.substring(0, start) + insert + text.substring(end)
+    return TextFieldValue(newText, TextRange(start + insert.length))
+}
+
+/** Accessibility label of every [FractionKey]; the glyph itself is hidden from semantics. */
+const val FRACTION_KEY_DESCRIPTION = "Fraction bar — types /"
+
+/**
+ * The fraction key, sized for a text field's trailing slot: a stacked n-over-d glyph in the
+ * field labels' grey (`onSurfaceVariant`) that types "/" at the cursor. The button can never take
+ * focus — a touch-mode click never moves focus, and `canFocus = false` keeps a hardware-keyboard
+ * or D-pad press from pulling it out of the field too — so the keyboard stays up and typing
+ * carries on after the bar.
+ */
+@Composable
+fun FractionKey(onClick: () -> Unit, modifier: Modifier = Modifier) {
+    IconButton(
+        onClick = onClick,
+        modifier = modifier
+            .focusProperties { canFocus = false }
+            .testTag(FRACTION_KEY_TAG)
+            .semantics { contentDescription = FRACTION_KEY_DESCRIPTION },
+    ) {
+        StackedFractionGlyph()
+    }
+}
+
+/**
+ * "n" over a 1 dp bar over "d". The column takes its intrinsic width, so the bar spans exactly
+ * the wider letter; at 11 sp the stack is under 30 dp tall and sits centred in the button's
+ * 48 dp slot.
+ */
+@Composable
+private fun StackedFractionGlyph() {
+    val color = MaterialTheme.colorScheme.onSurfaceVariant
+    val style = MaterialTheme.typography.labelSmall.copy(
+        fontSize = 11.sp,
+        lineHeight = 12.sp,
+        fontWeight = FontWeight.Medium,
+        textAlign = TextAlign.Center,
+    )
+    Column(
+        modifier = Modifier
+            .width(IntrinsicSize.Max)
+            .clearAndSetSemantics { },
+        horizontalAlignment = Alignment.CenterHorizontally,
+        verticalArrangement = Arrangement.Center,
+    ) {
+        Text("n", color = color, style = style)
+        Box(
+            Modifier
+                .padding(vertical = 1.dp)
+                .fillMaxWidth()
+                .height(1.dp)
+                .background(color),
+        )
+        Text("d", color = color, style = style)
+    }
+}
+
+/**
+ * The cursor bridge for a field whose state is a plain `String`: the [FractionKey] has to insert
+ * at the cursor, and a `String` field forgets where its cursor was — replacing its text from
+ * outside leaves the cursor before the inserted bar, so the next digit lands in front of it.
+ * The field shows [valueFor] and reports every edit to [track]; [focused] gates the key.
+ */
+@Stable
+class FieldCursor {
+    private var last by mutableStateOf(TextFieldValue(""))
+
+    /** Whether the field holds focus — the key is shown only then. */
+    var focused by mutableStateOf(false)
+
+    /**
+     * The box value for [text]: the last edit (cursor and IME composition intact) while it still
+     * holds [text], else [text] with the cursor at its end — the text moved under the field (a
+     * revert, a load).
+     */
+    fun valueFor(text: String): TextFieldValue =
+        if (last.text == text) last else TextFieldValue(text, TextRange(text.length))
+
+    /** Records an edit the field reported. */
+    fun track(value: TextFieldValue) {
+        last = value
+    }
+
+    /** [text] with a fraction bar typed at the cursor; also recorded, as an edit would be. */
+    fun insertBar(text: String): TextFieldValue = valueFor(text).insertAtCursor("/").also(::track)
+}
+
+@Composable
+fun rememberFieldCursor(): FieldCursor = remember { FieldCursor() }

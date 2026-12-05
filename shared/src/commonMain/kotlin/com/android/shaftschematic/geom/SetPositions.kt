@@ -1,1 +1,10 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZW9tCgovKioKICogU0VUIHBvc2l0aW9ucyBleHByZXNzZWQgaW4gbWVhc3VyZW1lbnQtc3BhY2UuCiAqIERlZmF1bHRzOiBBRlQgU0VUIGF0IDAsIEZXRCBTRVQgYXQgT0FMLiBDYW4gbGF0ZXIgbWFwIHRvIGFjdHVhbCB0YXBlci1kZXJpdmVkIFNFVHMuCiAqLwpkYXRhIGNsYXNzIFNldFBvc2l0aW9ucygKICAgIHZhbCBhZnRTRVR4TW06IERvdWJsZSwKICAgIHZhbCBmd2RTRVR4TW06IERvdWJsZQopCg==
+package com.android.shaftschematic.geom
+
+/**
+ * SET positions expressed in measurement-space.
+ * Defaults: AFT SET at 0, FWD SET at OAL. Can later map to actual taper-derived SETs.
+ */
+data class SetPositions(
+    val aftSETxMm: Double,
+    val fwdSETxMm: Double
+)

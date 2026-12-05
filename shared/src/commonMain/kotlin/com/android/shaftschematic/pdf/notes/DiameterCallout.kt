@@ -1,1 +1,75 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5wZGYubm90ZXMKCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsLlVuaXRTeXN0ZW0KCi8qKgogKiBEaWFtZXRlciBjYWxsb3V0IGFuY2hvcmVkIGF0IGEgc3BlY2lmaWMgYXhpYWwgc3RhdGlvbi4KICogdmFsdWVNbSBpcyB0aGUgZGlhbWV0ZXIgaW4gbW07IGRpc3BsYXkgZm9ybWF0dGluZyBoYXBwZW5zIGluIHRoZSByZW5kZXJlci4KICoKICogQHByb3BlcnR5IHVuaXQgVGhlIHJlc29sdmVkIGRpc3BsYXkgdW5pdCBmb3IgdGhpcyBjYWxsb3V0J3Mgb3duaW5nIGNvbXBvbmVudAogKiAgIChgRGlzcGxheVVuaXRzLnVuaXRGb3IoY29tcG9uZW50SWQpYCBhdCB0aGUgYnVpbGRlciBjYWxsIHNpdGUpIOKAlCBlYWNoIGNhbGxvdXQgY2FycmllcwogKiAgIGl0cyBvd24gdW5pdCBzbyBhIG1peGVkLXVuaXQgc2hlZXQgY2FuIHNob3cgYSBib2R5IGluIG1tIGJlc2lkZSBhIGxpbmVyIGluIGluY2hlcy4KICogQHByb3BlcnR5IGR1YWwgV2hlbiB0cnVlIHRoZSByZW5kZXJlciBwcmludHMgYm90aCB1bml0cyBpbmxpbmUgKGBEaXNwbGF5VW5pdHMuZHVhbGApLgogKi8KZGF0YSBjbGFzcyBEaWFDYWxsb3V0KAogICAgdmFsIHhNbTogRG91YmxlLAogICAgdmFsIHZhbHVlTW06IERvdWJsZSwKICAgIHZhbCBzaWRlOiBMZWFkZXJTaWRlID0gTGVhZGVyU2lkZS5BQk9WRSwKICAgIHZhbCB1bml0OiBVbml0U3lzdGVtID0gVW5pdFN5c3RlbS5JTkNIRVMsCiAgICB2YWwgZHVhbDogQm9vbGVhbiA9IGZhbHNlLAogICAgLyoqCiAgICAgKiBXaGF0IHRoZSB2YWx1ZSBpcy4gW0NhbGxvdXRLaW5kLkRJQU1FVEVSXSAodGhlIGRlZmF1bHQg4oCUIGV2ZXJ5IGNhbGxvdXQgYnVpbHQgYmVmb3JlIHRoZQogICAgICogb3RoZXJzIGV4aXN0ZWQpIHByaW50cyBgw5hgICsgW3ZhbHVlTW1dOyBbQ2FsbG91dEtpbmQuQU5HTEVdIGlzIGFuIEFuZ2xlLW1vZGUgYmxlbmQncyBPTkUKICAgICAqIGNhbGxvdXQ6IFthbmdsZURlZ10gYXMgYDQ1wrBgLCBmb2xsb3dlZCBieSBpdHMgY29ybmVyIHJhZGl1cyB3aGVuIFt2YWx1ZU1tXSA+IDAKICAgICAqIChgNDXCsCwgMy84IiBSYCkg4oCUIFNUT1JFRCB2YWx1ZXMsIG5ldmVyIG1lYXN1cmVkIG9mZiB0aGUgZHJhd2luZy4KICAgICAqLwogICAgdmFsIGtpbmQ6IENhbGxvdXRLaW5kID0gQ2FsbG91dEtpbmQuRElBTUVURVIsCiAgICAvKiogVGhlIGFuZ2xlIGFuIFtDYWxsb3V0S2luZC5BTkdMRV0gY2FsbG91dCBwcmludHMsIGRlZ3JlZXM7IHVudXNlZCBvdGhlcndpc2UuICovCiAgICB2YWwgYW5nbGVEZWc6IEZsb2F0ID0gMGYsCiAgICAvKioKICAgICAqIFBhZ2UgcG9pbnQgdGhlIGxlYWRlciBsZWF2ZXMgZnJvbSwgd2hlbiBpdCBwb2ludHMgYXQgYSBGRUFUVVJFIHJhdGhlciB0aGFuIGEgY29tcG9uZW50J3MKICAgICAqIGRpYW1ldGVyOiBhbiBBbmdsZS1tb2RlIGJsZW5kJ3MgbGVhZGVyIGxhbmRzIG9uIHRoZSBjaGFtZmVyJ3MgYm90dG9tIG91dGxpbmUsIG5vdCBhdCB0aGUKICAgICAqIHNoYWZ0J3MgbG93ZXN0IGVkZ2UuIE51bGwgKHRoZSBkZWZhdWx0KSA9IGBwYWdlWCh4TW0pYCBhbmQgdGhlIHNoYWZ0J3MgYm90dG9tIGVkZ2UsIGFzCiAgICAgKiBiZWZvcmUuIEJvdGggb3IgbmVpdGhlciBhcmUgc2V0LgogICAgICovCiAgICB2YWwgYW5jaG9yWFB0OiBGbG9hdD8gPSBudWxsLAogICAgdmFsIGFuY2hvcllQdDogRmxvYXQ/ID0gbnVsbCwKICAgIC8qKgogICAgICogVGhlIGF4aWFsIHNwYW4gKG1tKSBvZiB0aGUgY29tcG9uZW50IGEgW0NhbGxvdXRLaW5kLkRJQU1FVEVSXSB2YWx1ZSBiZWxvbmdzIHRvLiBJdHMgbGVhZGVyCiAgICAgKiBzdGFuZHMgYXQgW3hNbV0gdW5sZXNzIHRoYXQgY29sbGlkZXMsIGFuZCBtYXkgdGhlbiBzbGlkZSBhbnl3aGVyZSBpbnNpZGUgdGhpcyBzcGFuIOKAlCB0aGUKICAgICAqIHZhbHVlIHJlYWRzIGFzIGl0cyBjb21wb25lbnQncyBmcm9tIGFueSBwb2ludCBhbG9uZyBpdC4gTnVsbCAodGhlIGRlZmF1bHQpID0gdGhlIGxlYWRlcgogICAgICogc3RheXMgYXQgW3hNbV0uIEJvdGggb3IgbmVpdGhlciBhcmUgc2V0LgogICAgICovCiAgICB2YWwgc3BhblN0YXJ0TW06IERvdWJsZT8gPSBudWxsLAogICAgdmFsIHNwYW5FbmRNbTogRG91YmxlPyA9IG51bGwsCiAgICAvKioKICAgICAqIEEgU0VDT05EIGxlYWRlciwgZm9yIG9uZSB2YWx1ZSB0aGF0IGJlbG9uZ3MgdG8gdHdvIGNvbXBvbmVudHM6IGEgbGluZXIgYW5kIHRoZSBzaG93biBib2R5CiAgICAgKiB0b3VjaGluZyBpdCBhdCB0aGUgc2FtZSDDmCBwcmludCB0aGUgdmFsdWUgb25jZSB3aXRoIGEgbGVhZGVyIHRvIGVhY2ggKG9uLWRldmljZSByZXF1ZXN0IOKAlAogICAgICogYGpvaW5TaGFyZWRPZENhbGxvdXRzYCkuIEJvdGggbGVhZGVycyBkcm9wIHRvIHRoZSBzYW1lIHJvdywgYSBsaW5lIG9uIHRoYXQgcm93IGpvaW5zIHRoZW0sCiAgICAgKiBhbmQgdGhlIHZhbHVlIGhhbmdzIHBhc3QgdGhlIG91dGVyIG9uZS4gW3NlY29uZFhNbV0gaXMgdGhlIHNlY29uZCBjb21wb25lbnQncyBjZW50cmUgYW5kCiAgICAgKiBbc2Vjb25kU3BhblN0YXJ0TW1dL1tzZWNvbmRTcGFuRW5kTW1dIGl0cyBheGlhbCBzcGFuOyB0aGUgcmVuZGVyZXIgc3RhbmRzIHRoYXQgbGVhZGVyIG5lYXIgdGhlCiAgICAgKiBmYWNlIGl0IHNoYXJlcyB3aXRoIHRoZSBmaXJzdCBjb21wb25lbnQuIE51bGwgKHRoZSBkZWZhdWx0KSA9IG9uZSBsZWFkZXIuCiAgICAgKi8KICAgIHZhbCBzZWNvbmRYTW06IERvdWJsZT8gPSBudWxsLAogICAgdmFsIHNlY29uZFNwYW5TdGFydE1tOiBEb3VibGU/ID0gbnVsbCwKICAgIHZhbCBzZWNvbmRTcGFuRW5kTW06IERvdWJsZT8gPSBudWxsLAogICAgLyoqCiAgICAgKiBUaGUgdmFsdWUncyBzdGFja2VkIHRvbGVyYW5jZSDigJQgYSBsaW5lciBPRCdzIG9yIGFuIGV4cGxpY2l0IGJvZHkgw5gncyAob24tZGV2aWNlIHJlcXVlc3QpLAogICAgICogdGhlIHR3byBsaW1pdHMgYWxyZWFkeSBmb3JtYXR0ZWQgaW4gW3VuaXRdIGJ5IGBmb3JtYXREaWFUb2xlcmFuY2VgLiBUaGUgcmVuZGVyZXIgc2V0cyB0aGVtCiAgICAgKiBhZnRlciB0aGUgUFJJTUFSWSB2YWx1ZSBpbiBzbWFsbGVyIHRleHQsIHVwcGVyIG92ZXIgbG93ZXIuIE51bGwgKHRoZSBkZWZhdWx0KSA9IG5vCiAgICAgKiB0b2xlcmFuY2UsIGFuZCB0aGUgY2FsbG91dCBkcmF3cyBleGFjdGx5IGFzIGl0IGFsd2F5cyBoYXMuCiAgICAgKi8KICAgIHZhbCB0b2xlcmFuY2U6IERpYVRvbGVyYW5jZVRleHQ/ID0gbnVsbCwKKQoKLyoqCiAqIEEgw5ggdG9sZXJhbmNlJ3MgdHdvIHByaW50ZWQgbGltaXRzOiBbdXBwZXJdIChgKy4wMDJgKSBzZXQgb3ZlciBbbG93ZXJdIChgLS4wMDBgKS4gQnVpbHQgb25seSBieQogKiBgZm9ybWF0RGlhVG9sZXJhbmNlYDsgcGFydCBvZiBhIGNhbGxvdXQncyBncm91cGluZyBpZGVudGl0eSwgc28gdHdvIHZhbHVlcyB0aGF0IGFncmVlIGJ1dAogKiBjYXJyeSBkaWZmZXJlbnQgdG9sZXJhbmNlcyBwcmludCBzZXBhcmF0ZWx5LgogKi8KZGF0YSBjbGFzcyBEaWFUb2xlcmFuY2VUZXh0KHZhbCB1cHBlcjogU3RyaW5nLCB2YWwgbG93ZXI6IFN0cmluZykKCmVudW0gY2xhc3MgTGVhZGVyU2lkZSB7IEFCT1ZFLCBCRUxPVyB9CgovKiogV2hhdCBhIGJlbG93LXNoYWZ0IGxlYWRlciBjYWxsb3V0IHJlcG9ydHMg4oCUIHNlZSBbRGlhQ2FsbG91dC5raW5kXS4gKi8KZW51bSBjbGFzcyBDYWxsb3V0S2luZCB7IERJQU1FVEVSLCBBTkdMRSB9Cg==
+package com.android.shaftschematic.pdf.notes
+
+import com.android.shaftschematic.util.UnitSystem
+
+/**
+ * Diameter callout anchored at a specific axial station.
+ * valueMm is the diameter in mm; display formatting happens in the renderer.
+ *
+ * @property unit The resolved display unit for this callout's owning component
+ *   (`DisplayUnits.unitFor(componentId)` at the builder call site) — each callout carries
+ *   its own unit so a mixed-unit sheet can show a body in mm beside a liner in inches.
+ * @property dual When true the renderer prints both units inline (`DisplayUnits.dual`).
+ */
+data class DiaCallout(
+    val xMm: Double,
+    val valueMm: Double,
+    val side: LeaderSide = LeaderSide.ABOVE,
+    val unit: UnitSystem = UnitSystem.INCHES,
+    val dual: Boolean = false,
+    /**
+     * What the value is. [CalloutKind.DIAMETER] (the default — every callout built before the
+     * others existed) prints `Ø` + [valueMm]; [CalloutKind.ANGLE] is an Angle-mode blend's ONE
+     * callout: [angleDeg] as `45°`, followed by its corner radius when [valueMm] > 0
+     * (`45°, 3/8" R`) — STORED values, never measured off the drawing.
+     */
+    val kind: CalloutKind = CalloutKind.DIAMETER,
+    /** The angle an [CalloutKind.ANGLE] callout prints, degrees; unused otherwise. */
+    val angleDeg: Float = 0f,
+    /**
+     * Page point the leader leaves from, when it points at a FEATURE rather than a component's
+     * diameter: an Angle-mode blend's leader lands on the chamfer's bottom outline, not at the
+     * shaft's lowest edge. Null (the default) = `pageX(xMm)` and the shaft's bottom edge, as
+     * before. Both or neither are set.
+     */
+    val anchorXPt: Float? = null,
+    val anchorYPt: Float? = null,
+    /**
+     * The axial span (mm) of the component a [CalloutKind.DIAMETER] value belongs to. Its leader
+     * stands at [xMm] unless that collides, and may then slide anywhere inside this span — the
+     * value reads as its component's from any point along it. Null (the default) = the leader
+     * stays at [xMm]. Both or neither are set.
+     */
+    val spanStartMm: Double? = null,
+    val spanEndMm: Double? = null,
+    /**
+     * A SECOND leader, for one value that belongs to two components: a liner and the shown body
+     * touching it at the same Ø print the value once with a leader to each (on-device request —
+     * `joinSharedOdCallouts`). Both leaders drop to the same row, a line on that row joins them,
+     * and the value hangs past the outer one. [secondXMm] is the second component's centre and
+     * [secondSpanStartMm]/[secondSpanEndMm] its axial span; the renderer stands that leader near the
+     * face it shares with the first component. Null (the default) = one leader.
+     */
+    val secondXMm: Double? = null,
+    val secondSpanStartMm: Double? = null,
+    val secondSpanEndMm: Double? = null,
+    /**
+     * The value's stacked tolerance — a liner OD's or an explicit body Ø's (on-device request),
+     * the two limits already formatted in [unit] by `formatDiaTolerance`. The renderer sets them
+     * after the PRIMARY value in smaller text, upper over lower. Null (the default) = no
+     * tolerance, and the callout draws exactly as it always has.
+     */
+    val tolerance: DiaToleranceText? = null,
+)
+
+/**
+ * A Ø tolerance's two printed limits: [upper] (`+.002`) set over [lower] (`-.000`). Built only by
+ * `formatDiaTolerance`; part of a callout's grouping identity, so two values that agree but
+ * carry different tolerances print separately.
+ */
+data class DiaToleranceText(val upper: String, val lower: String)
+
+enum class LeaderSide { ABOVE, BELOW }
+
+/** What a below-shaft leader callout reports — see [DiaCallout.kind]. */
+enum class CalloutKind { DIAMETER, ANGLE }

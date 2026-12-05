@@ -1,1 +1,23 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS51dGlsCgovKioKICogUHVyZSBzaG93L2Rpc21pc3MgbG9naWMgZm9yIHRoZSBTY2hlbWF0aWMgdGFiJ3Mgc3BlYy1sZXZlbCB3YXJuaW5nIGJhbm5lcgogKiAoW3NwZWNJc3N1ZXNdIG1lc3NhZ2VzKS4gRGlzbWlzc2FsIGlzIGtleWVkIHRvIHRoZSBleGFjdCB3YXJuaW5nIG1lc3NhZ2Ugc2V0IHNvIGEgY2hhbmdlZCBzZXQKICogKGEgbmV3IG9yIGRpZmZlcmVudCB3YXJuaW5nKSByZS1zaG93cyB0aGUgYmFubmVyIGV2ZW4gd2hpbGUgYW4gdW5jaGFuZ2VkIHNldCBzdGF5cyBoaWRkZW4uIFRoaXMKICogaXMgYSB2aWV3LXN0YXRlIGhlbHBlciBvbmx5IC0tIHRoZSBkaXNtaXNzZWQga2V5IGl0c2VsZiBsaXZlcyBpbiBDb21wb3NlIGByZW1lbWJlclNhdmVhYmxlYCBhdAogKiB0aGUgY2FsbCBzaXRlLCBuZXZlciBpbiB0aGUgZG9jdW1lbnQsIGBFZGl0U3RhdGVgLCBvciB1bmRvIGhpc3RvcnkuCiAqLwoKLy8gUGlwZSBjYW5ub3QgYXBwZWFyIGluIGEgd2FybmluZyBzdHJpbmcgKHBsYWluIEVuZ2xpc2ggYWR2aXNvcmllcyksIHNvIGl0IGlzIGEgc2FmZSwKLy8gY29sbGlzaW9uLWZyZWUgam9pbiBkZWxpbWl0ZXIgZm9yIHRoZSBkaXNtaXNzZWQtc2V0IGtleSBiZWxvdy4KcHJpdmF0ZSBjb25zdCB2YWwgV0FSTklOR19LRVlfU0VQQVJBVE9SID0gInwiCgovKiogT3JkZXItcHJlc2VydmluZyBqb2luIGtleSBmb3IgYSB3YXJuaW5nIG1lc3NhZ2UgbGlzdCwgdXNlZCB0byBkZXRlY3QgYSBjaGFuZ2VkIHdhcm5pbmcgc2V0LiAqLwpmdW4gd2FybmluZ1NldEtleShtZXNzYWdlczogTGlzdDxTdHJpbmc+KTogU3RyaW5nID0gbWVzc2FnZXMuam9pblRvU3RyaW5nKFdBUk5JTkdfS0VZX1NFUEFSQVRPUikKCi8qKgogKiBUcnVlIHdoZW4gdGhlIHNwZWMtbGV2ZWwgd2FybmluZyBiYW5uZXIgc2hvdWxkIGJlIHZpc2libGU6IHRoZXJlIGlzIGF0IGxlYXN0IG9uZSBtZXNzYWdlIGFuZAogKiBpdHMgc2V0IGRpZmZlcnMgZnJvbSBbZGlzbWlzc2VkS2V5XSAobnVsbCB3aGVuIG5vdGhpbmcgaGFzIGJlZW4gZGlzbWlzc2VkIHRoaXMgc2Vzc2lvbikuCiAqLwpmdW4gYmFubmVyVmlzaWJsZShtZXNzYWdlczogTGlzdDxTdHJpbmc+LCBkaXNtaXNzZWRLZXk6IFN0cmluZz8pOiBCb29sZWFuID0KICAgIG1lc3NhZ2VzLmlzTm90RW1wdHkoKSAmJiB3YXJuaW5nU2V0S2V5KG1lc3NhZ2VzKSAhPSBkaXNtaXNzZWRLZXkK
+package com.android.shaftschematic.ui.util
+
+/**
+ * Pure show/dismiss logic for the Schematic tab's spec-level warning banner
+ * ([specIssues] messages). Dismissal is keyed to the exact warning message set so a changed set
+ * (a new or different warning) re-shows the banner even while an unchanged set stays hidden. This
+ * is a view-state helper only -- the dismissed key itself lives in Compose `rememberSaveable` at
+ * the call site, never in the document, `EditState`, or undo history.
+ */
+
+// Pipe cannot appear in a warning string (plain English advisories), so it is a safe,
+// collision-free join delimiter for the dismissed-set key below.
+private const val WARNING_KEY_SEPARATOR = "|"
+
+/** Order-preserving join key for a warning message list, used to detect a changed warning set. */
+fun warningSetKey(messages: List<String>): String = messages.joinToString(WARNING_KEY_SEPARATOR)
+
+/**
+ * True when the spec-level warning banner should be visible: there is at least one message and
+ * its set differs from [dismissedKey] (null when nothing has been dismissed this session).
+ */
+fun bannerVisible(messages: List<String>, dismissedKey: String?): Boolean =
+    messages.isNotEmpty() && warningSetKey(messages) != dismissedKey

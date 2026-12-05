@@ -1,1 +1,48 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5zY3JlZW4KCmltcG9ydCBrb3RsaW4ubWF0aC5tYXgKaW1wb3J0IGtvdGxpbi5tYXRoLm1pbgoKLyoqCiAqIEdpdmVzIGJhY2sgYSBjYXJkJ3Mgc2Nyb2xsIHRoYXQgdGhlIGtleWJvYXJkIHRvb2suCiAqCiAqIEEgY2Fyb3VzZWwgY2FyZCBzY3JvbGxzIGluc2lkZSBpdHNlbGYgKGBDb21wb25lbnRDYXJkYCkuIFdoZW4gdGhlIGtleWJvYXJkIG9wZW5zLCB0aGUgY2FyZCdzCiAqIHZpZXdwb3J0IHNocmlua3MgYW5kIHRoZSBmb2N1c2VkIGZpZWxkIGlzIGJyb3VnaHQgaW50byB2aWV3IGJ5IHNjcm9sbGluZyB0aGUgY2FyZCDigJQgb24gYSB0YWxsCiAqIGNhcmQgKHRoZSBzdGFydCBjYXJkIG9uIGEgdGFibGV0KSB0aGF0IHB1c2hlcyB0aGUgdGl0bGUgb2ZmIHRoZSB0b3AuIENvbXBvc2UgbmV2ZXIgc2Nyb2xscyBpdAogKiBiYWNrIHdoZW4gdGhlIGtleWJvYXJkIGNsb3NlczogdGhlIGNhcmQgaXMgc3RpbGwgdGFsbGVyIHRoYW4gaXRzIHZpZXdwb3J0LCBzbyB0aGUgb2Zmc2V0IHN0YXlzCiAqIGxlZ2FsLCBhbmQgdGhlIHRpdGxlIHN0YXlzIGN1dCBvZmYg4oCUIG9uIGV2ZXJ5IGxhdGVyIHZpc2l0IHRvIHRoZSBjYXJkIChvbi1kZXZpY2UgUUEpLiBUaGlzCiAqIHVuZG9lcyBpdDogd2hpbGUgdGhlIHZpZXdwb3J0IGdyb3dzIGJhY2ssIHRoZSBjYXJkIHNjcm9sbHMgdXAgYnkgdGhlIGhlaWdodCBpdCByZWdhaW5lZCwgbmV2ZXIKICogYWJvdmUgdGhlIG9mZnNldCBpdCBoYWQgYmVmb3JlIHRoZSB2aWV3cG9ydCBmaXJzdCBzaHJhbmssIGFuZCBuZXZlciBkb3duLgogKgogKiBTY3JvbGxpbmcgdXAgYnkgbm8gbW9yZSB0aGFuIHRoZSByZWdhaW5lZCBoZWlnaHQga2VlcHMgZXZlcnl0aGluZyB0aGF0IHdhcyB2aXNpYmxlIGluIHRoZSBzbWFsbAogKiB2aWV3cG9ydCB2aXNpYmxlIGluIHRoZSBsYXJnZXIgb25lICh0aGUgdmlld3BvcnQncyBib3R0b20gbW92ZWQgZG93biBieSB0aGUgc2FtZSBhbW91bnQpLCBzbyBhCiAqIGZvY3VzZWQgZmllbGQgcmVhY2hlZCB3aXRoIE5leHQgd2hpbGUgdGhlIGtleWJvYXJkIHdhcyB1cCBzdGF5cyBvbiBzY3JlZW4uIEEgc2Nyb2xsIHRoZSB1c2VyCiAqIG1hZGUgaW4gdGhlIG1lYW50aW1lIGlzIHJlc3BlY3RlZDogdGhlIGNhcmQgb25seSBldmVyIG1vdmVzIHRvd2FyZCB0aGUgcHJlLWtleWJvYXJkIG9mZnNldC4KICogQSB2aWV3cG9ydCB0aGF0IGdyb3dzIHdpdGhvdXQgaGF2aW5nIHNocnVuayBmaXJzdCAoZmlyc3QgbGF5b3V0LCBhIHJlc2l6ZSkgbW92ZXMgbm90aGluZy4KICoKICogUHVyZTogdGhlIGNhbGxlciBmZWVkcyBldmVyeSB2aWV3cG9ydCBoZWlnaHQgd2l0aCB0aGUgc2Nyb2xsIG9mZnNldCBhdCB0aGF0IG1vbWVudCBhbmQgYXBwbGllcwogKiB0aGUgcmV0dXJuZWQgZGVsdGEgKOKJpCAwKS4KICovCmludGVybmFsIGNsYXNzIENhcmRLZXlib2FyZFNjcm9sbFVuZG8gewogICAgcHJpdmF0ZSB2YXIgbGFzdEhlaWdodCA9IC0xCiAgICBwcml2YXRlIHZhciBhbmNob3JIZWlnaHQgPSAtMQogICAgcHJpdmF0ZSB2YXIgYW5jaG9yVmFsdWUgPSAwCgogICAgLyoqIFRoZSBzY3JvbGwgZGVsdGEgKOKJpCAwKSB0byBhcHBseSBub3cgdGhhdCB0aGUgdmlld3BvcnQgaXMgW2hlaWdodF0gcHggd2l0aCB0aGUgY2FyZCBhdCBbdmFsdWVdLiAqLwogICAgZnVuIG9uVmlld3BvcnQoaGVpZ2h0OiBJbnQsIHZhbHVlOiBJbnQpOiBJbnQgewogICAgICAgIHZhbCBwcmV2ID0gbGFzdEhlaWdodAogICAgICAgIGxhc3RIZWlnaHQgPSBoZWlnaHQKICAgICAgICBpZiAocHJldiA8IDAgfHwgaGVpZ2h0ID09IHByZXYpIHJldHVybiAwCiAgICAgICAgaWYgKGhlaWdodCA8IHByZXYpIHsKICAgICAgICAgICAgaWYgKGFuY2hvckhlaWdodCA8IDApIHsKICAgICAgICAgICAgICAgIGFuY2hvckhlaWdodCA9IHByZXYKICAgICAgICAgICAgICAgIGFuY2hvclZhbHVlID0gdmFsdWUKICAgICAgICAgICAgfQogICAgICAgICAgICByZXR1cm4gMAogICAgICAgIH0KICAgICAgICBpZiAoYW5jaG9ySGVpZ2h0IDwgMCkgcmV0dXJuIDAKICAgICAgICB2YWwgdGFyZ2V0ID0gbWluKHZhbHVlLCBtYXgoYW5jaG9yVmFsdWUsIHZhbHVlIC0gKGhlaWdodCAtIHByZXYpKSkKICAgICAgICBpZiAoaGVpZ2h0ID49IGFuY2hvckhlaWdodCkgYW5jaG9ySGVpZ2h0ID0gLTEKICAgICAgICByZXR1cm4gdGFyZ2V0IC0gdmFsdWUKICAgIH0KfQo=
+package com.android.shaftschematic.ui.screen
+
+import kotlin.math.max
+import kotlin.math.min
+
+/**
+ * Gives back a card's scroll that the keyboard took.
+ *
+ * A carousel card scrolls inside itself (`ComponentCard`). When the keyboard opens, the card's
+ * viewport shrinks and the focused field is brought into view by scrolling the card — on a tall
+ * card (the start card on a tablet) that pushes the title off the top. Compose never scrolls it
+ * back when the keyboard closes: the card is still taller than its viewport, so the offset stays
+ * legal, and the title stays cut off — on every later visit to the card (on-device QA). This
+ * undoes it: while the viewport grows back, the card scrolls up by the height it regained, never
+ * above the offset it had before the viewport first shrank, and never down.
+ *
+ * Scrolling up by no more than the regained height keeps everything that was visible in the small
+ * viewport visible in the larger one (the viewport's bottom moved down by the same amount), so a
+ * focused field reached with Next while the keyboard was up stays on screen. A scroll the user
+ * made in the meantime is respected: the card only ever moves toward the pre-keyboard offset.
+ * A viewport that grows without having shrunk first (first layout, a resize) moves nothing.
+ *
+ * Pure: the caller feeds every viewport height with the scroll offset at that moment and applies
+ * the returned delta (≤ 0).
+ */
+internal class CardKeyboardScrollUndo {
+    private var lastHeight = -1
+    private var anchorHeight = -1
+    private var anchorValue = 0
+
+    /** The scroll delta (≤ 0) to apply now that the viewport is [height] px with the card at [value]. */
+    fun onViewport(height: Int, value: Int): Int {
+        val prev = lastHeight
+        lastHeight = height
+        if (prev < 0 || height == prev) return 0
+        if (height < prev) {
+            if (anchorHeight < 0) {
+                anchorHeight = prev
+                anchorValue = value
+            }
+            return 0
+        }
+        if (anchorHeight < 0) return 0
+        val target = min(value, max(anchorValue, value - (height - prev)))
+        if (height >= anchorHeight) anchorHeight = -1
+        return target - value
+    }
+}

@@ -1,1 +1,196 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5kcmF3aW5nLnJlbmRlcgoKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLlNoYWZ0U3BlYwppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudWkucmVzb2x2ZWQuUmVzb2x2ZWRDb21wb25lbnQKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnVpLnJlc29sdmVkLm1heERpYU1tCmltcG9ydCBrb3RsaW4ubWF0aC5tYXgKaW1wb3J0IGtvdGxpbi5tYXRoLm1pbgoKLyoqCiAqIEZpbGU6IFNoYWZ0TGF5b3V0Lmt0CiAqIExheWVyOiBVSSDihpIgRHJhd2luZy9MYXlvdXQKICogUHVycG9zZTogQ29tcHV0ZSBhIHN0YWJsZSBtYXBwaW5nIGZyb20gKipzaGFmdCBzcGFjZSAobW0pKiogdG8gKipjYW52YXMgc3BhY2UgKHB4KSoqLgogKgogKiBJbnZhcmlhbnRzCiAqIOKAoiBBbGwgaW5wdXRzIGZyb20gbW9kZWwgYXJlICoqbWlsbGltZXRlcnMqKi4KICog4oCiIEdlb21ldHJ5IG5ldmVyIGluc3BlY3RzIFVJIHVuaXRzOyBjb252ZXJzaW9uIGhhcHBlbnMgaW4gdGhlIFVJIGxheWVyIG9ubHkuCiAqLwovKioKICogVGhlIGF4aWFsIHJhbmdlIChtbSkgdGhlc2UgY29tcG9uZW50cyBvY2N1cHkg4oCUIHRoZSBzbWFsbGVzdCBwaHlzaWNhbCBzdGFydCB0byB0aGUgbGFyZ2VzdAogKiBwaHlzaWNhbCBlbmQg4oCUIG9yIG51bGwgZm9yIG5vbmUuIEEgY2FudmFzIHBhc3NlcyBpdCBhcyBbU2hhZnRMYXlvdXQuY29tcHV0ZV0ncyBgZXh0ZW50TW1gIHNvIGEKICogcGFydCBoYW5naW5nIHBhc3QgYW4gZW5kIChhIGJvZHkgbGVmdCBydW5uaW5nIHBhc3QgYSBzaG9ydGVuZWQgT0FMKSBkcmF3cyBpbnNpZGUgdGhlIGNhbnZhcwogKiBpbnN0ZWFkIG9mIG9mZiBpdHMgZWRnZSwgdGhlIHdpbmRvdyB0aGUgZWRpdG9yIHByZXZpZXcgZ2V0cyBmcm9tIGl0cyBwcm9ibGVtIG1hcmtzLiBGb3IgYSBzaGFmdAogKiB3aG9zZSBwYXJ0cyBhbGwgc2l0IGluc2lkZSB0aGUgb3ZlcmFsbCBsZW5ndGggKGV4Y2x1ZGVkIHRocmVhZHMgYXNpZGUsIHdoaWNoIHRoZSBsYXlvdXQgYWxyZWFkeQogKiBob2xkcykgdGhlIHdpbmRvdyBpcyB1bmNoYW5nZWQ7IHRoZSBPQUwgaXRzZWxmIGlzIG5ldmVyIGNoYW5nZWQuCiAqLwpmdW4gTGlzdDxSZXNvbHZlZENvbXBvbmVudD4uY29tcG9uZW50QXhpYWxFeHRlbnRNbSgpOiBQYWlyPEZsb2F0LCBGbG9hdD4/ID0KICAgIGlmIChpc0VtcHR5KCkpIG51bGwgZWxzZSBtaW5PZiB7IGl0LnN0YXJ0TW1QaHlzaWNhbCB9IHRvIG1heE9mIHsgaXQuZW5kTW1QaHlzaWNhbCB9CgovKiogVGhlIHNtYWxsZXN0IGRpYW1ldGVyIChtbSkgdGhlIGxheW91dCBmaXRzIHZlcnRpY2FsbHksIHNvIGEgdmVyeSB0aGluIHNoYWZ0IGtlZXBzIHNvbWUgaGVpZ2h0LiAqLwppbnRlcm5hbCBjb25zdCB2YWwgTEFZT1VUX01JTl9GSVRfRElBX01NID0gMTBmCgpvYmplY3QgU2hhZnRMYXlvdXQgewoKICAgIGRhdGEgY2xhc3MgUmVzdWx0KAogICAgICAgIHZhbCBzcGVjOiBTaGFmdFNwZWMsCiAgICAgICAgLy8gY29udGVudCByZWN0IGluIHBpeGVscyAoaW5zaWRlIG1hcmdpbnMpCiAgICAgICAgdmFsIGNvbnRlbnRMZWZ0UHg6IEZsb2F0LAogICAgICAgIHZhbCBjb250ZW50VG9wUHg6IEZsb2F0LAogICAgICAgIHZhbCBjb250ZW50UmlnaHRQeDogRmxvYXQsCiAgICAgICAgdmFsIGNvbnRlbnRCb3R0b21QeDogRmxvYXQsCiAgICAgICAgLy8gbWFwcGluZyAvIHNwYW4KICAgICAgICB2YWwgcHhQZXJNbTogRmxvYXQsCiAgICAgICAgdmFsIG1pblhNbTogRmxvYXQsCiAgICAgICAgdmFsIG1heFhNbTogRmxvYXQsCiAgICAgICAgLy8gZ3VpZGVzCiAgICAgICAgdmFsIGNlbnRlcmxpbmVZUHg6IEZsb2F0LAogICAgICAgIC8qKiBUaGUgbGFyZ2VzdCBkaWFtZXRlciB0aGUgc2hhZnQgZHJhd3MgKG1tKSDigJQgdGhlIGRyYXduIHNoYWZ0IHRvcCBpcyBgY2VudGVybGluZSDiiJIgclB4KHRoaXMpYC4gKi8KICAgICAgICB2YWwgbWF4RGlhTW06IEZsb2F0ID0gMGYsCiAgICAgICAgLyoqCiAgICAgICAgICogVGhlIHNjaGVtYXRpYyBzaGVldCdzIHByb2ZpbGUgd2hlbiB0aGUgZWRpdG9yIHByZXZpZXcgZHJhd3MgbGlrZSB0aGUgc2hlZXQKICAgICAgICAgKiAoW1ByZXZpZXdTaGVldFByb2ZpbGVdKTogeCBydW5zIHRocm91Z2ggaXRzIGNvbXByZXNzZWQgbWFwIGFuZCBbcHhQZXJNbV0gaXMgaXRzCiAgICAgICAgICogRElBTUVURVIgc2NhbGUsIHNvIGxlbmd0aCBhbmQgZGlhbWV0ZXIgbm8gbG9uZ2VyIHNoYXJlIG9uZSBzY2FsZS4gTnVsbCAoZXZlcnkgb3RoZXIKICAgICAgICAgKiBjYW52YXMsIGFuZCB0aGUgcHJldmlldydzIGZhbGxiYWNrcykgaXMgdGhlIGxpbmVhciBtYXAsIGV4YWN0bHkgYXMgYmVmb3JlLgogICAgICAgICAqLwogICAgICAgIHZhbCBzaGVldDogUHJldmlld1NoZWV0UHJvZmlsZT8gPSBudWxsLAogICAgKSB7CiAgICAgICAgLyoqIENhbnZhcyB5IG9mIHRoZSBkcmF3biBzaGFmdCdzIHRvcCBzaWxob3VldHRlLiAqLwogICAgICAgIHZhbCBzaGFmdFRvcFB4OiBGbG9hdCBnZXQoKSA9IGNlbnRlcmxpbmVZUHggLSByUHgobWF4RGlhTW0pCgogICAgICAgIC8qKiBNYXBzIGF4aWFsIHBvc2l0aW9uIGluIG1pbGxpbWV0ZXJzIHRvIGNhbnZhcyBYIGluIHBpeGVscy4gKi8KICAgICAgICBmdW4geFB4KG1tOiBGbG9hdCk6IEZsb2F0ID0KICAgICAgICAgICAgc2hlZXQ/LmxldCB7IGNvbnRlbnRMZWZ0UHggKyBpdC54TWFwLnhBdChtbSkgKiBpdC5weFBlclB0IH0KICAgICAgICAgICAgICAgID86IChjb250ZW50TGVmdFB4ICsgKG1tIC0gbWluWE1tKSAqIHB4UGVyTW0pCiAgICAgICAgLyoqIE1hcHMgY2FudmFzIFggaW4gcGl4ZWxzIHRvIGF4aWFsIHBvc2l0aW9uIGluIG1pbGxpbWV0ZXJzICh0aGUgbWFwJ3MgaW52ZXJzZSB1bmRlciBbc2hlZXRdKS4gKi8KICAgICAgICBmdW4geE1tRnJvbVB4KHhQeDogRmxvYXQpOiBGbG9hdCA9CiAgICAgICAgICAgIHNoZWV0Py5sZXQgeyBpdC54TWFwLm1tQXQoKHhQeCAtIGNvbnRlbnRMZWZ0UHgpIC8gaXQucHhQZXJQdCkgfQogICAgICAgICAgICAgICAgPzogKG1pblhNbSArICh4UHggLSBjb250ZW50TGVmdFB4KSAvIHB4UGVyTW0pCiAgICAgICAgLyoqIE1hcHMgZGlhbWV0ZXIgKG1tKSB0byByYWRpdXMgKHB4KSB1c2luZyBjdXJyZW50IHNjYWxlIOKAlCB0aGUgZGlhbWV0ZXIgc2NhbGUgdW5kZXIgW3NoZWV0XS4gKi8KICAgICAgICBmdW4gclB4KGRpYU1tOiBGbG9hdCk6IEZsb2F0ID0gKGRpYU1tICogMC41ZikgKiBweFBlck1tCgogICAgICAgIC8qKiBEZWJ1ZyBzbmFwc2hvdCBzdHJpbmcgZm9yIG92ZXJsYXlzL2xvZ2NhdC4gKi8KICAgICAgICBmdW4gZGJnKCk6IFN0cmluZyA9IGJ1aWxkU3RyaW5nIHsKICAgICAgICAgICAgYXBwZW5kKCJweFBlck1tPSIpLmFwcGVuZCgiJS4zZiIuZm9ybWF0KHB4UGVyTW0pKQogICAgICAgICAgICBhcHBlbmQoIiBjb250ZW50PSgiKQogICAgICAgICAgICBhcHBlbmQoIiUuMGYiLmZvcm1hdChjb250ZW50TGVmdFB4KSkuYXBwZW5kKCcsJykKICAgICAgICAgICAgYXBwZW5kKCIlLjBmIi5mb3JtYXQoY29udGVudFRvcFB4KSkuYXBwZW5kKCIp4oCTKCIpCiAgICAgICAgICAgIGFwcGVuZCgiJS4wZiIuZm9ybWF0KGNvbnRlbnRSaWdodFB4KSkuYXBwZW5kKCcsJykKICAgICAgICAgICAgYXBwZW5kKCIlLjBmIi5mb3JtYXQoY29udGVudEJvdHRvbVB4KSkuYXBwZW5kKCcpJykKICAgICAgICAgICAgYXBwZW5kKCIgc3Bhbk1tPVsiKS5hcHBlbmQoIiUuMWYiLmZvcm1hdChtaW5YTW0pKQogICAgICAgICAgICBhcHBlbmQoIuKGkiIpLmFwcGVuZCgiJS4xZiIuZm9ybWF0KG1heFhNbSkpLmFwcGVuZCgiXSIpCiAgICAgICAgfQogICAgfQoKICAgIC8qKgogICAgICogQ29tcHV0ZSBsYXlvdXQgZm9yIHRoZSBnaXZlbiBjYW52YXMgcmVjdCAocHgpLiBBZGRzIGlubmVyIG1hcmdpbnMgKHB4KS4KICAgICAqCiAgICAgKiBAcGFyYW0gbGVmdFB4IENhbnZhcyBsZWZ0CiAgICAgKiBAcGFyYW0gdG9wUHggIENhbnZhcyB0b3AKICAgICAqIEBwYXJhbSByaWdodFB4IENhbnZhcyByaWdodAogICAgICogQHBhcmFtIGJvdHRvbVB4IENhbnZhcyBib3R0b20KICAgICAqIEBwYXJhbSBtYXJnaW5QeCBJbm5lciBtYXJnaW4gb24gYWxsIHNpZGVzIChkZWZhdWx0IDEyIHB4KQogICAgICogQHBhcmFtIGV4dGVudE1tIEFuIGV4dHJhIGF4aWFsIHJhbmdlIChtbSkgdGhlIHdpbmRvdyBtdXN0IGFsc28gaG9sZCDigJQgdGhlIGVkaXRvciBwcmV2aWV3J3MKICAgICAqICAgcHJvYmxlbSBtYXJrcywgc28gYSBwYXJ0IGhhbmdpbmcgcGFzdCBhbiBlbmQgc3RheXMgb24gc2NyZWVuLiBOdWxsIChldmVyeSBvdGhlciBjYW52YXMpCiAgICAgKiAgIGxlYXZlcyB0aGUgd2luZG93IGV4YWN0bHkgYXMgYmVmb3JlOyB0aGUgT0FMIGl0c2VsZiBpcyBuZXZlciBjaGFuZ2VkLgogICAgICovCiAgICBmdW4gY29tcHV0ZSgKICAgICAgICBzcGVjOiBTaGFmdFNwZWMsCiAgICAgICAgbGVmdFB4OiBGbG9hdCwKICAgICAgICB0b3BQeDogRmxvYXQsCiAgICAgICAgcmlnaHRQeDogRmxvYXQsCiAgICAgICAgYm90dG9tUHg6IEZsb2F0LAogICAgICAgIG1hcmdpblB4OiBGbG9hdCA9IDEyZiwKICAgICAgICByZXNvbHZlZENvbXBvbmVudHM6IExpc3Q8UmVzb2x2ZWRDb21wb25lbnQ+PyA9IG51bGwsCiAgICAgICAgZXh0ZW50TW06IFBhaXI8RmxvYXQsIEZsb2F0Pj8gPSBudWxsLAogICAgICAgIC8qKgogICAgICAgICAqIFRoZSBzaGVldCBwcm9maWxlIHRvIGRyYXcgb24gKFtwcmV2aWV3U2hlZXRQcm9maWxlXSksIHNvbHZlZCBmb3IgdGhpcyByZWN0J3MgY29udGVudAogICAgICAgICAqIHdpZHRoOyBpdHMgZGlhbWV0ZXIgc2NhbGUgcmVwbGFjZXMgdGhlIGZpdHRlZCBvbmUgYW5kIHRoZSBjb250ZW50IHJlY3Qgb25seSBwbGFjZXMgdGhlCiAgICAgICAgICogY2VudHJlbGluZS4gTnVsbCA9IHRoZSBsaW5lYXIgbGF5b3V0LCB1bmNoYW5nZWQuCiAgICAgICAgICovCiAgICAgICAgc2hlZXQ6IFByZXZpZXdTaGVldFByb2ZpbGU/ID0gbnVsbCwKICAgICk6IFJlc3VsdCB7CiAgICAgICAgLy8gTm9ybWFsaXplIHJlY3QKICAgICAgICB2YWwgTCA9IG1pbihsZWZ0UHgsIHJpZ2h0UHgpCiAgICAgICAgdmFsIFIgPSBtYXgobGVmdFB4LCByaWdodFB4KQogICAgICAgIHZhbCBUID0gbWluKHRvcFB4LCBib3R0b21QeCkKICAgICAgICB2YWwgQiA9IG1heCh0b3BQeCwgYm90dG9tUHgpCiAgICAgICAgdmFsIFcgPSBtYXgoMWYsIFIgLSBMKQogICAgICAgIHZhbCBIID0gbWF4KDFmLCBCIC0gVCkKCiAgICAgICAgLy8gQ29udGVudCByZWN0IGluc2lkZSBtYXJnaW5zIChjbGFtcGVkIHNvIGl0IGRvZXNuJ3QgaW52ZXJ0KQogICAgICAgIHZhbCBtID0gbWF4KDBmLCBtYXJnaW5QeCkKICAgICAgICB2YWwgY0wgPSBMICsgbQogICAgICAgIHZhbCBjVCA9IFQgKyBtCiAgICAgICAgdmFsIGNSID0gUiAtIG0KICAgICAgICB2YWwgY0IgPSBCIC0gbQogICAgICAgIHZhbCBjVyA9IG1heCgxZiwgY1IgLSBjTCkKICAgICAgICB2YWwgY0ggPSBtYXgoMWYsIGNCIC0gY1QpCgogICAgICAgIC8vIEF4aWFsIHNwYW4gKG1tKS4KICAgICAgICAvLyBFeGNsdWRlZCB0aHJlYWRzIHJlbmRlciBvdXRzaWRlIDAuLk9BTCAoQUZUIHRocmVhZHMgaGF2ZSBuZWdhdGl2ZSBzdGFydEZyb21BZnRNbSwKICAgICAgICAvLyBGV0QgdGhyZWFkcyBzdGFydCBhdCBPQUwpLiAgRXhwYW5kIHRoZSB3aW5kb3cgdG8gaW5jbHVkZSB0aGVtIHNvIHRoZXkgYXJlIHZpc2libGUKICAgICAgICAvLyBpbiBib3RoIHRoZSBwcmV2aWV3IGFuZCB0aGUgUERGIHdpdGhvdXQgY2xpcHBpbmcuCiAgICAgICAgdmFsIGV4Y2x1ZGVkQWZ0TWluID0gc3BlYy50aHJlYWRzCiAgICAgICAgICAgIC5maWx0ZXIgeyBpdC5leGNsdWRlRnJvbU9BTCAmJiBpdC5pc0FmdEVuZCB9CiAgICAgICAgICAgIC5taW5PZk9yTnVsbCB7IGl0LnN0YXJ0RnJvbUFmdE1tIH0gPzogMGYKICAgICAgICB2YWwgZXhjbHVkZWRGd2RNYXggPSBzcGVjLnRocmVhZHMKICAgICAgICAgICAgLmZpbHRlciB7IGl0LmV4Y2x1ZGVGcm9tT0FMICYmICFpdC5pc0FmdEVuZCB9CiAgICAgICAgICAgIC5tYXhPZk9yTnVsbCB7IGl0LnN0YXJ0RnJvbUFmdE1tICsgaXQubGVuZ3RoTW0gfSA/OiBzcGVjLm92ZXJhbGxMZW5ndGhNbQogICAgICAgIHZhbCBtaW5YTW0gPSBtaW4obWluKDBmLCBleGNsdWRlZEFmdE1pbiksIGV4dGVudE1tPy5maXJzdCA/OiAwZikKICAgICAgICB2YWwgbWF4WE1tID0gbWF4KG1heChtYXgoMWYsIHNwZWMub3ZlcmFsbExlbmd0aE1tKSwgZXhjbHVkZWRGd2RNYXgpLCBleHRlbnRNbT8uc2Vjb25kID86IDBmKQogICAgICAgIHZhbCBheGlhbFNwYW5NbSA9IG1heFhNbSAtIG1pblhNbQoKICAgICAgICAvLyBSYWRpYWwgc3BhbiAobW0pIOKAlCB1c2UgbWF4IGRpYW1ldGVyIGFjcm9zcyBhbGwgY29tcG9uZW50cyAoYW5kIGF0IGxlYXN0IGEgc21hbGwgbWluaW11bSkKICAgICAgICB2YWwgbWF4RGlhTW0gPSBpZiAoIXJlc29sdmVkQ29tcG9uZW50cy5pc051bGxPckVtcHR5KCkpIHsKICAgICAgICAgICAgcmVzb2x2ZWRDb21wb25lbnRzLm1heE9mT3JOdWxsIHsgaXQubWF4RGlhTW0oKSB9ID86IDBmCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgbGlzdE9mKAogICAgICAgICAgICAgICAgc3BlYy5ib2RpZXMubWF4T2ZPck51bGwgIHsgaXQuZGlhTW0gfSA/OiAwZiwKICAgICAgICAgICAgICAgIHNwZWMudGFwZXJzLm1heE9mT3JOdWxsICB7IG1heChpdC5zdGFydERpYU1tLCBpdC5lbmREaWFNbSkgfSA/OiAwZiwKICAgICAgICAgICAgICAgIHNwZWMubGluZXJzLm1heE9mT3JOdWxsICB7IGl0Lm9kTW0gfSA/OiAwZiwKICAgICAgICAgICAgICAgIHNwZWMudGhyZWFkcy5tYXhPZk9yTnVsbCB7IGl0Lm1ham9yRGlhTW0gfSA/OiAwZgogICAgICAgICAgICApLm1heE9yTnVsbCgpID86IDBmCiAgICAgICAgfQoKICAgICAgICAvLyBNaW5pbXVtIHJhZGlhbCBzcGFuIHNvIGEgdmVyeSB0aGluIHNoYWZ0IHN0aWxsIGdldHMgc29tZSB2ZXJ0aWNhbCBwcmVzZW5jZQogICAgICAgIHZhbCBmaXREaWFNbSA9IG1heChtYXhEaWFNbSwgTEFZT1VUX01JTl9GSVRfRElBX01NKQogICAgICAgIHZhbCByYWRpYWxTcGFuTW0gPSBmaXREaWFNbSAvLyB3ZSByZW5kZXIgYXJvdW5kIGNlbnRlcmxpbmUsIHNvIHRvcC9ib3R0b20gc3BsaXQgZXZlbmx5CgogICAgICAgIC8vIFNjYWxlOiBjaG9vc2UgdGhlIHRpZ2h0ZXIgb2Ygd2lkdGgvaGVpZ2h0IGNvbnN0cmFpbnRzCiAgICAgICAgdmFsIHB4UGVyTW1YID0gY1cgLyBheGlhbFNwYW5NbQogICAgICAgIHZhbCBweFBlck1tWSA9IGNIIC8gcmFkaWFsU3Bhbk1tCiAgICAgICAgdmFsIHB4UGVyTW0gPSBtaW4ocHhQZXJNbVgsIHB4UGVyTW1ZKS5jb2VyY2VBdExlYXN0KDAuMDAwMWYpIC8vIGF2b2lkIHplcm8KCiAgICAgICAgLy8gVmVydGljYWwgY2VudGVybGluZQogICAgICAgIHZhbCBjZW50ZXJsaW5lWSA9IGNUICsgY0ggKiAwLjVmCgogICAgICAgIGlmIChzaGVldCAhPSBudWxsKSB7CiAgICAgICAgICAgIHJldHVybiBSZXN1bHQoCiAgICAgICAgICAgICAgICBzcGVjID0gc3BlYywKICAgICAgICAgICAgICAgIGNvbnRlbnRMZWZ0UHggPSBjTCwKICAgICAgICAgICAgICAgIGNvbnRlbnRUb3BQeCA9IGNULAogICAgICAgICAgICAgICAgY29udGVudFJpZ2h0UHggPSBjUiwKICAgICAgICAgICAgICAgIGNvbnRlbnRCb3R0b21QeCA9IGNCLAogICAgICAgICAgICAgICAgcHhQZXJNbSA9IHNoZWV0LmRpYVB0UGVyTW0gKiBzaGVldC5weFBlclB0LAogICAgICAgICAgICAgICAgbWluWE1tID0gc2hlZXQueE1hcC5zdGFydE1tLAogICAgICAgICAgICAgICAgbWF4WE1tID0gc2hlZXQueE1hcC5lbmRNbSwKICAgICAgICAgICAgICAgIGNlbnRlcmxpbmVZUHggPSBjZW50ZXJsaW5lWSwKICAgICAgICAgICAgICAgIG1heERpYU1tID0gbWF4RGlhTW0sCiAgICAgICAgICAgICAgICBzaGVldCA9IHNoZWV0LAogICAgICAgICAgICApCiAgICAgICAgfQoKICAgICAgICByZXR1cm4gUmVzdWx0KAogICAgICAgICAgICBzcGVjID0gc3BlYywKICAgICAgICAgICAgY29udGVudExlZnRQeCA9IGNMLAogICAgICAgICAgICBjb250ZW50VG9wUHggPSBjVCwKICAgICAgICAgICAgY29udGVudFJpZ2h0UHggPSBjUiwKICAgICAgICAgICAgY29udGVudEJvdHRvbVB4ID0gY0IsCiAgICAgICAgICAgIHB4UGVyTW0gPSBweFBlck1tLAogICAgICAgICAgICBtaW5YTW0gPSBtaW5YTW0sCiAgICAgICAgICAgIG1heFhNbSA9IG1heFhNbSwKICAgICAgICAgICAgY2VudGVybGluZVlQeCA9IGNlbnRlcmxpbmVZLAogICAgICAgICAgICBtYXhEaWFNbSA9IG1heERpYU1tLAogICAgICAgICkKICAgIH0KfQo=
+package com.android.shaftschematic.ui.drawing.render
+
+import com.android.shaftschematic.model.ShaftSpec
+import com.android.shaftschematic.ui.resolved.ResolvedComponent
+import com.android.shaftschematic.ui.resolved.maxDiaMm
+import kotlin.math.max
+import kotlin.math.min
+
+/**
+ * File: ShaftLayout.kt
+ * Layer: UI → Drawing/Layout
+ * Purpose: Compute a stable mapping from **shaft space (mm)** to **canvas space (px)**.
+ *
+ * Invariants
+ * • All inputs from model are **millimeters**.
+ * • Geometry never inspects UI units; conversion happens in the UI layer only.
+ */
+/**
+ * The axial range (mm) these components occupy — the smallest physical start to the largest
+ * physical end — or null for none. A canvas passes it as [ShaftLayout.compute]'s `extentMm` so a
+ * part hanging past an end (a body left running past a shortened OAL) draws inside the canvas
+ * instead of off its edge, the window the editor preview gets from its problem marks. For a shaft
+ * whose parts all sit inside the overall length (excluded threads aside, which the layout already
+ * holds) the window is unchanged; the OAL itself is never changed.
+ */
+fun List<ResolvedComponent>.componentAxialExtentMm(): Pair<Float, Float>? =
+    if (isEmpty()) null else minOf { it.startMmPhysical } to maxOf { it.endMmPhysical }
+
+/** The smallest diameter (mm) the layout fits vertically, so a very thin shaft keeps some height. */
+internal const val LAYOUT_MIN_FIT_DIA_MM = 10f
+
+object ShaftLayout {
+
+    data class Result(
+        val spec: ShaftSpec,
+        // content rect in pixels (inside margins)
+        val contentLeftPx: Float,
+        val contentTopPx: Float,
+        val contentRightPx: Float,
+        val contentBottomPx: Float,
+        // mapping / span
+        val pxPerMm: Float,
+        val minXMm: Float,
+        val maxXMm: Float,
+        // guides
+        val centerlineYPx: Float,
+        /** The largest diameter the shaft draws (mm) — the drawn shaft top is `centerline − rPx(this)`. */
+        val maxDiaMm: Float = 0f,
+        /**
+         * The schematic sheet's profile when the editor preview draws like the sheet
+         * ([PreviewSheetProfile]): x runs through its compressed map and [pxPerMm] is its
+         * DIAMETER scale, so length and diameter no longer share one scale. Null (every other
+         * canvas, and the preview's fallbacks) is the linear map, exactly as before.
+         */
+        val sheet: PreviewSheetProfile? = null,
+    ) {
+        /** Canvas y of the drawn shaft's top silhouette. */
+        val shaftTopPx: Float get() = centerlineYPx - rPx(maxDiaMm)
+
+        /** Maps axial position in millimeters to canvas X in pixels. */
+        fun xPx(mm: Float): Float =
+            sheet?.let { contentLeftPx + it.xMap.xAt(mm) * it.pxPerPt }
+                ?: (contentLeftPx + (mm - minXMm) * pxPerMm)
+        /** Maps canvas X in pixels to axial position in millimeters (the map's inverse under [sheet]). */
+        fun xMmFromPx(xPx: Float): Float =
+            sheet?.let { it.xMap.mmAt((xPx - contentLeftPx) / it.pxPerPt) }
+                ?: (minXMm + (xPx - contentLeftPx) / pxPerMm)
+        /** Maps diameter (mm) to radius (px) using current scale — the diameter scale under [sheet]. */
+        fun rPx(diaMm: Float): Float = (diaMm * 0.5f) * pxPerMm
+
+        /** Debug snapshot string for overlays/logcat. */
+        fun dbg(): String = buildString {
+            append("pxPerMm=").append("%.3f".format(pxPerMm))
+            append(" content=(")
+            append("%.0f".format(contentLeftPx)).append(',')
+            append("%.0f".format(contentTopPx)).append(")–(")
+            append("%.0f".format(contentRightPx)).append(',')
+            append("%.0f".format(contentBottomPx)).append(')')
+            append(" spanMm=[").append("%.1f".format(minXMm))
+            append("→").append("%.1f".format(maxXMm)).append("]")
+        }
+    }
+
+    /**
+     * Compute layout for the given canvas rect (px). Adds inner margins (px).
+     *
+     * @param leftPx Canvas left
+     * @param topPx  Canvas top
+     * @param rightPx Canvas right
+     * @param bottomPx Canvas bottom
+     * @param marginPx Inner margin on all sides (default 12 px)
+     * @param extentMm An extra axial range (mm) the window must also hold — the editor preview's
+     *   problem marks, so a part hanging past an end stays on screen. Null (every other canvas)
+     *   leaves the window exactly as before; the OAL itself is never changed.
+     */
+    fun compute(
+        spec: ShaftSpec,
+        leftPx: Float,
+        topPx: Float,
+        rightPx: Float,
+        bottomPx: Float,
+        marginPx: Float = 12f,
+        resolvedComponents: List<ResolvedComponent>? = null,
+        extentMm: Pair<Float, Float>? = null,
+        /**
+         * The sheet profile to draw on ([previewSheetProfile]), solved for this rect's content
+         * width; its diameter scale replaces the fitted one and the content rect only places the
+         * centreline. Null = the linear layout, unchanged.
+         */
+        sheet: PreviewSheetProfile? = null,
+    ): Result {
+        // Normalize rect
+        val L = min(leftPx, rightPx)
+        val R = max(leftPx, rightPx)
+        val T = min(topPx, bottomPx)
+        val B = max(topPx, bottomPx)
+        val W = max(1f, R - L)
+        val H = max(1f, B - T)
+
+        // Content rect inside margins (clamped so it doesn't invert)
+        val m = max(0f, marginPx)
+        val cL = L + m
+        val cT = T + m
+        val cR = R - m
+        val cB = B - m
+        val cW = max(1f, cR - cL)
+        val cH = max(1f, cB - cT)
+
+        // Axial span (mm).
+        // Excluded threads render outside 0..OAL (AFT threads have negative startFromAftMm,
+        // FWD threads start at OAL).  Expand the window to include them so they are visible
+        // in both the preview and the PDF without clipping.
+        val excludedAftMin = spec.threads
+            .filter { it.excludeFromOAL && it.isAftEnd }
+            .minOfOrNull { it.startFromAftMm } ?: 0f
+        val excludedFwdMax = spec.threads
+            .filter { it.excludeFromOAL && !it.isAftEnd }
+            .maxOfOrNull { it.startFromAftMm + it.lengthMm } ?: spec.overallLengthMm
+        val minXMm = min(min(0f, excludedAftMin), extentMm?.first ?: 0f)
+        val maxXMm = max(max(max(1f, spec.overallLengthMm), excludedFwdMax), extentMm?.second ?: 0f)
+        val axialSpanMm = maxXMm - minXMm
+
+        // Radial span (mm) — use max diameter across all components (and at least a small minimum)
+        val maxDiaMm = if (!resolvedComponents.isNullOrEmpty()) {
+            resolvedComponents.maxOfOrNull { it.maxDiaMm() } ?: 0f
+        } else {
+            listOf(
+                spec.bodies.maxOfOrNull  { it.diaMm } ?: 0f,
+                spec.tapers.maxOfOrNull  { max(it.startDiaMm, it.endDiaMm) } ?: 0f,
+                spec.liners.maxOfOrNull  { it.odMm } ?: 0f,
+                spec.threads.maxOfOrNull { it.majorDiaMm } ?: 0f
+            ).maxOrNull() ?: 0f
+        }
+
+        // Minimum radial span so a very thin shaft still gets some vertical presence
+        val fitDiaMm = max(maxDiaMm, LAYOUT_MIN_FIT_DIA_MM)
+        val radialSpanMm = fitDiaMm // we render around centerline, so top/bottom split evenly
+
+        // Scale: choose the tighter of width/height constraints
+        val pxPerMmX = cW / axialSpanMm
+        val pxPerMmY = cH / radialSpanMm
+        val pxPerMm = min(pxPerMmX, pxPerMmY).coerceAtLeast(0.0001f) // avoid zero
+
+        // Vertical centerline
+        val centerlineY = cT + cH * 0.5f
+
+        if (sheet != null) {
+            return Result(
+                spec = spec,
+                contentLeftPx = cL,
+                contentTopPx = cT,
+                contentRightPx = cR,
+                contentBottomPx = cB,
+                pxPerMm = sheet.diaPtPerMm * sheet.pxPerPt,
+                minXMm = sheet.xMap.startMm,
+                maxXMm = sheet.xMap.endMm,
+                centerlineYPx = centerlineY,
+                maxDiaMm = maxDiaMm,
+                sheet = sheet,
+            )
+        }
+
+        return Result(
+            spec = spec,
+            contentLeftPx = cL,
+            contentTopPx = cT,
+            contentRightPx = cR,
+            contentBottomPx = cB,
+            pxPerMm = pxPerMm,
+            minXMm = minXMm,
+            maxXMm = maxXMm,
+            centerlineYPx = centerlineY,
+            maxDiaMm = maxDiaMm,
+        )
+    }
+}

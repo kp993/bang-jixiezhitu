@@ -1,1 +1,96 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5wZGYKCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZW9tLldlYXJUcmFjZVZlcnRleAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2Z4LkNhbnZhcwppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2Z4LlBhaW50CmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZnguUGF0aAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2Z4LnN0cm9rZVdpZHRoCgovKioKICogVGhlIE9ORSBkcmF3IG9mIGEgYm9keSdzIHdvcm4tcHJvZmlsZSB0cmFjZSBpbnNpZGUgaXRzIG5hbWVkIHdlYXIgem9uZXMgKGB3ZWFyQm9keVpvbmVUcmFjZXNgLAogKiBgZ2VvbS9XZWFyVHJhY2VNYXRoLmt0YCksIGJlaGluZCBldmVyeSB3ZWFyIGRyYXcgc2l0ZSB0aGF0IHRyYWNlcyDigJQgdGhlIHdlYXIgc2hlZXQncyBtYWluCiAqIHByb2ZpbGUgYW5kIGRldGFpbCBzdHJpcHMsIHRoZSBXZWFyIHRhYidzIHNoYWZ0IGNhbnZhcyBhbmQgdGhlIHdlYXIgZGV0YWlsIGNhbnZhcy4KICoKICogVGhlIGJvZHkgaGFzIGFscmVhZHkgYmVlbiBkcmF3biBwbGFpbiAoZmlsbCBhbmQgc3RyYWlnaHQgb3V0bGluZSkuIE92ZXIgdGhlIHNwYW4gdGhlIHRyYWNlCiAqIGNvdmVycywgdGhpcyBjbGVhcnMgdGhlIG1ldGFsIG1lYXN1cmVkIGF3YXkgdG8gW3BhcGVyXSDigJQgYmV0d2VlbiB0aGUgbm9taW5hbCBzdXJmYWNlIChhbmQgdGhlCiAqIG91dGxpbmUgc3Ryb2tlIG9uIGl0KSBhbmQgdGhlIHRyYWNlZCBlZGdlLCB0b3AgYW5kIGJvdHRvbSDigJQgYW5kIHN0cm9rZXMgdGhlIHRyYWNlZCBlZGdlcyB3aXRoCiAqIFtvdXRsaW5lXS4gRWFjaCB6b25lJ3MgdHJhY2Ugb3BlbnMgYW5kIGNsb3NlcyBvbiB0aGUgc3VyZmFjZSwgc28gb3V0c2lkZSB0aGUgem9uZXMgdGhlIGJvZHkKICoga2VlcHMgdGhlIGVkZ2UgaXQgd2FzIGRyYXduIHdpdGguIFt4QXRMb2NhbF0gbWFwcyBib2R5LWxvY2FsIG1tIHRvIHRoZSBzaXRlJ3MgeDsgW3JhZGl1c10gaXMKICogdGhlIGJvZHkncyBkcmF3biByYWRpdXMgYWJvdXQgW2N5XS4KICoKICogW3Zpc2libGVYXSwgd2hlbiBnaXZlbiwgYXJlIHRoZSB4IHN0cmV0Y2hlcyB0aGUgYm9keSBpcyBkcmF3biBvdmVyIChhIGJyb2tlbiBydW4ncyB0d28gc3R1YnMpOgogKiB0aGUgdHJhY2UgZHJhd3MgaW5zaWRlIHRoZW0gb25seSwgc2luY2UgdGhlIFMtYnJlYWsgZ2FwIGJldHdlZW4gdGhlbSBpcyBiYXJlIHBhcGVyLgogKi8KZnVuIGRyYXdCb2R5Wm9uZVRyYWNlKAogICAgYzogQ2FudmFzLAogICAgdmVydHM6IExpc3Q8V2VhclRyYWNlVmVydGV4PiwKICAgIHhBdExvY2FsOiAoRmxvYXQpIC0+IEZsb2F0LAogICAgY3k6IEZsb2F0LAogICAgcmFkaXVzOiBGbG9hdCwKICAgIG91dGxpbmU6IFBhaW50LAogICAgcGFwZXI6IFBhaW50LAogICAgdmlzaWJsZVg6IExpc3Q8Q2xvc2VkRmxvYXRpbmdQb2ludFJhbmdlPEZsb2F0Pj4/ID0gbnVsbCwKKSB7CiAgICBpZiAodmVydHMuc2l6ZSA8IDIgfHwgcmFkaXVzIDw9IDBmKSByZXR1cm4KICAgIHZhbCB0b3AgPSBjeSAtIHJhZGl1cwogICAgdmFsIGJvdCA9IGN5ICsgcmFkaXVzCiAgICAvLyBDbGVhciB0aGUgZnVsbCBvdXRsaW5lIHN0cm9rZSBhYm92ZSAoYmVsb3cpIHRoZSBub21pbmFsIHN1cmZhY2UsIHNvIG5vIHNsaXZlciBvZiB0aGUKICAgIC8vIHN0cmFpZ2h0IGVkZ2Ugc2hvd3MgaW5zaWRlIHRoZSBkaXAuCiAgICB2YWwgY2xlYXJhbmNlID0gb3V0bGluZS5zdHJva2VXaWR0aAoKICAgIGZ1biBkcmF3KCkgewogICAgICAgIGMuZHJhd1BhdGgoYm9keVpvbmVDbGVhclBhdGgodmVydHMsIHhBdExvY2FsLCB0b3AsIDFmLCByYWRpdXMsIGNsZWFyYW5jZSksIHBhcGVyKQogICAgICAgIGMuZHJhd1BhdGgoYm9keVpvbmVDbGVhclBhdGgodmVydHMsIHhBdExvY2FsLCBib3QsIC0xZiwgcmFkaXVzLCBjbGVhcmFuY2UpLCBwYXBlcikKICAgICAgICBjLmRyYXdQYXRoKGJvZHlab25lRWRnZVBhdGgodmVydHMsIHhBdExvY2FsLCB0b3AsIDFmLCByYWRpdXMpLCBvdXRsaW5lKQogICAgICAgIGMuZHJhd1BhdGgoYm9keVpvbmVFZGdlUGF0aCh2ZXJ0cywgeEF0TG9jYWwsIGJvdCwgLTFmLCByYWRpdXMpLCBvdXRsaW5lKQogICAgfQoKICAgIGlmICh2aXNpYmxlWCA9PSBudWxsKSB7CiAgICAgICAgZHJhdygpCiAgICAgICAgcmV0dXJuCiAgICB9CiAgICB2YWwgcmVhY2ggPSByYWRpdXMgKyBjbGVhcmFuY2UgKiAyZgogICAgdmlzaWJsZVguZm9yRWFjaCB7IHJhbmdlIC0+CiAgICAgICAgdmFsIHNhdmVkID0gYy5zYXZlKCkKICAgICAgICBjLmNsaXBSZWN0KHJhbmdlLnN0YXJ0LCB0b3AgLSByZWFjaCwgcmFuZ2UuZW5kSW5jbHVzaXZlLCBib3QgKyByZWFjaCkKICAgICAgICBkcmF3KCkKICAgICAgICBjLnJlc3RvcmVUb0NvdW50KHNhdmVkKQogICAgfQp9CgovKiogQSB0cmFjZWQgZWRnZTogW2VkZ2VZXSBtb3ZlZCBbZGlyXSDDlyBkZXB0aCDDlyByYWRpdXMgYXQgZXZlcnkgdmVydGV4IChkaXIgMSA9IGRvd24sIHRoZSB0b3AgZWRnZSkuICovCmludGVybmFsIGZ1biBib2R5Wm9uZUVkZ2VQYXRoKAogICAgdmVydHM6IExpc3Q8V2VhclRyYWNlVmVydGV4PiwKICAgIHhBdExvY2FsOiAoRmxvYXQpIC0+IEZsb2F0LAogICAgZWRnZVk6IEZsb2F0LAogICAgZGlyOiBGbG9hdCwKICAgIHJhZGl1czogRmxvYXQsCik6IFBhdGggPSBQYXRoKCkuYXBwbHkgewogICAgdmVydHMuZm9yRWFjaEluZGV4ZWQgeyBpLCB2IC0+CiAgICAgICAgdmFsIHggPSB4QXRMb2NhbCh2LmxvY2FsTW0pCiAgICAgICAgdmFsIHkgPSBlZGdlWSArIGRpciAqIHYuZGVwdGhGcmFjICogcmFkaXVzCiAgICAgICAgaWYgKGkgPT0gMCkgbW92ZVRvKHgsIHkpIGVsc2UgbGluZVRvKHgsIHkpCiAgICB9Cn0KCi8qKgogKiBUaGUgcmVnaW9uIHRoZSB3ZWFyIHJlbW92ZWQgZnJvbSBvbmUgZWRnZTogZnJvbSB0aGUgdHJhY2UncyBmaXJzdCB4IHRvIGl0cyBsYXN0LCB0aGUgYmFuZAogKiBiZXR3ZWVuIFtjbGVhcmFuY2VdIE9VVFNJREUgdGhlIG5vbWluYWwgc3VyZmFjZSBhbmQgdGhlIHRyYWNlZCBlZGdlLgogKi8KaW50ZXJuYWwgZnVuIGJvZHlab25lQ2xlYXJQYXRoKAogICAgdmVydHM6IExpc3Q8V2VhclRyYWNlVmVydGV4PiwKICAgIHhBdExvY2FsOiAoRmxvYXQpIC0+IEZsb2F0LAogICAgZWRnZVk6IEZsb2F0LAogICAgZGlyOiBGbG9hdCwKICAgIHJhZGl1czogRmxvYXQsCiAgICBjbGVhcmFuY2U6IEZsb2F0LAopOiBQYXRoID0gUGF0aCgpLmFwcGx5IHsKICAgIHZhbCBvdXRzaWRlID0gZWRnZVkgLSBkaXIgKiBjbGVhcmFuY2UKICAgIG1vdmVUbyh4QXRMb2NhbCh2ZXJ0cy5maXJzdCgpLmxvY2FsTW0pLCBvdXRzaWRlKQogICAgbGluZVRvKHhBdExvY2FsKHZlcnRzLmxhc3QoKS5sb2NhbE1tKSwgb3V0c2lkZSkKICAgIGZvciAoaSBpbiB2ZXJ0cy5pbmRpY2VzLnJldmVyc2VkKCkpIHsKICAgICAgICB2YWwgdiA9IHZlcnRzW2ldCiAgICAgICAgbGluZVRvKHhBdExvY2FsKHYubG9jYWxNbSksIGVkZ2VZICsgZGlyICogdi5kZXB0aEZyYWMgKiByYWRpdXMpCiAgICB9CiAgICBjbG9zZSgpCn0K
+package com.android.shaftschematic.pdf
+
+import com.android.shaftschematic.geom.WearTraceVertex
+import com.android.shaftschematic.gfx.Canvas
+import com.android.shaftschematic.gfx.Paint
+import com.android.shaftschematic.gfx.Path
+import com.android.shaftschematic.gfx.strokeWidth
+
+/**
+ * The ONE draw of a body's worn-profile trace inside its named wear zones (`wearBodyZoneTraces`,
+ * `geom/WearTraceMath.kt`), behind every wear draw site that traces — the wear sheet's main
+ * profile and detail strips, the Wear tab's shaft canvas and the wear detail canvas.
+ *
+ * The body has already been drawn plain (fill and straight outline). Over the span the trace
+ * covers, this clears the metal measured away to [paper] — between the nominal surface (and the
+ * outline stroke on it) and the traced edge, top and bottom — and strokes the traced edges with
+ * [outline]. Each zone's trace opens and closes on the surface, so outside the zones the body
+ * keeps the edge it was drawn with. [xAtLocal] maps body-local mm to the site's x; [radius] is
+ * the body's drawn radius about [cy].
+ *
+ * [visibleX], when given, are the x stretches the body is drawn over (a broken run's two stubs):
+ * the trace draws inside them only, since the S-break gap between them is bare paper.
+ */
+fun drawBodyZoneTrace(
+    c: Canvas,
+    verts: List<WearTraceVertex>,
+    xAtLocal: (Float) -> Float,
+    cy: Float,
+    radius: Float,
+    outline: Paint,
+    paper: Paint,
+    visibleX: List<ClosedFloatingPointRange<Float>>? = null,
+) {
+    if (verts.size < 2 || radius <= 0f) return
+    val top = cy - radius
+    val bot = cy + radius
+    // Clear the full outline stroke above (below) the nominal surface, so no sliver of the
+    // straight edge shows inside the dip.
+    val clearance = outline.strokeWidth
+
+    fun draw() {
+        c.drawPath(bodyZoneClearPath(verts, xAtLocal, top, 1f, radius, clearance), paper)
+        c.drawPath(bodyZoneClearPath(verts, xAtLocal, bot, -1f, radius, clearance), paper)
+        c.drawPath(bodyZoneEdgePath(verts, xAtLocal, top, 1f, radius), outline)
+        c.drawPath(bodyZoneEdgePath(verts, xAtLocal, bot, -1f, radius), outline)
+    }
+
+    if (visibleX == null) {
+        draw()
+        return
+    }
+    val reach = radius + clearance * 2f
+    visibleX.forEach { range ->
+        val saved = c.save()
+        c.clipRect(range.start, top - reach, range.endInclusive, bot + reach)
+        draw()
+        c.restoreToCount(saved)
+    }
+}
+
+/** A traced edge: [edgeY] moved [dir] × depth × radius at every vertex (dir 1 = down, the top edge). */
+internal fun bodyZoneEdgePath(
+    verts: List<WearTraceVertex>,
+    xAtLocal: (Float) -> Float,
+    edgeY: Float,
+    dir: Float,
+    radius: Float,
+): Path = Path().apply {
+    verts.forEachIndexed { i, v ->
+        val x = xAtLocal(v.localMm)
+        val y = edgeY + dir * v.depthFrac * radius
+        if (i == 0) moveTo(x, y) else lineTo(x, y)
+    }
+}
+
+/**
+ * The region the wear removed from one edge: from the trace's first x to its last, the band
+ * between [clearance] OUTSIDE the nominal surface and the traced edge.
+ */
+internal fun bodyZoneClearPath(
+    verts: List<WearTraceVertex>,
+    xAtLocal: (Float) -> Float,
+    edgeY: Float,
+    dir: Float,
+    radius: Float,
+    clearance: Float,
+): Path = Path().apply {
+    val outside = edgeY - dir * clearance
+    moveTo(xAtLocal(verts.first().localMm), outside)
+    lineTo(xAtLocal(verts.last().localMm), outside)
+    for (i in verts.indices.reversed()) {
+        val v = verts[i]
+        lineTo(xAtLocal(v.localMm), edgeY + dir * v.depthFrac * radius)
+    }
+    close()
+}

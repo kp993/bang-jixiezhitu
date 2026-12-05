@@ -1,1 +1,19 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHByb2plY3QgdmVyc2lvbj0iNCI+CiAgPGNvbXBvbmVudCBuYW1lPSJHcmFkbGVNaWdyYXRpb25TZXR0aW5ncyIgbWlncmF0aW9uVmVyc2lvbj0iMSIgLz4KICA8Y29tcG9uZW50IG5hbWU9IkdyYWRsZVNldHRpbmdzIj4KICAgIDxvcHRpb24gbmFtZT0ibGlua2VkRXh0ZXJuYWxQcm9qZWN0c1NldHRpbmdzIj4KICAgICAgPEdyYWRsZVByb2plY3RTZXR0aW5ncz4KICAgICAgICA8b3B0aW9uIG5hbWU9InRlc3RSdW5uZXIiIHZhbHVlPSJDSE9PU0VfUEVSX1RFU1QiIC8+CiAgICAgICAgPG9wdGlvbiBuYW1lPSJleHRlcm5hbFByb2plY3RQYXRoIiB2YWx1ZT0iJFBST0pFQ1RfRElSJCIgLz4KICAgICAgICA8b3B0aW9uIG5hbWU9Im1vZHVsZXMiPgogICAgICAgICAgPHNldD4KICAgICAgICAgICAgPG9wdGlvbiB2YWx1ZT0iJFBST0pFQ1RfRElSJCIgLz4KICAgICAgICAgICAgPG9wdGlvbiB2YWx1ZT0iJFBST0pFQ1RfRElSJC9hcHAiIC8+CiAgICAgICAgICAgIDxvcHRpb24gdmFsdWU9IiRQUk9KRUNUX0RJUiQvc2hhcmVkIiAvPgogICAgICAgICAgPC9zZXQ+CiAgICAgICAgPC9vcHRpb24+CiAgICAgIDwvR3JhZGxlUHJvamVjdFNldHRpbmdzPgogICAgPC9vcHRpb24+CiAgPC9jb21wb25lbnQ+CjwvcHJvamVjdD4=
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="GradleMigrationSettings" migrationVersion="1" />
+  <component name="GradleSettings">
+    <option name="linkedExternalProjectsSettings">
+      <GradleProjectSettings>
+        <option name="testRunner" value="CHOOSE_PER_TEST" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$" />
+            <option value="$PROJECT_DIR$/app" />
+            <option value="$PROJECT_DIR$/shared" />
+          </set>
+        </option>
+      </GradleProjectSettings>
+    </option>
+  </component>
+</project>

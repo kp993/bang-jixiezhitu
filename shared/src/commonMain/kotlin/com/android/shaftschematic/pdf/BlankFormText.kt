@@ -1,1 +1,72 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5wZGYKCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZnguQ2FudmFzCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZnguUGFpbnQKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLmdmeC5QYWludFN0eWxlCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZnguc3Ryb2tlV2lkdGgKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLmdmeC5zdHlsZQoKLyoqCiAqIEJsYW5rLWRyYWZ0ICh3cml0ZS1pbikgaGVscGVycyBzaGFyZWQgYnkgdGhlIHNjaGVtYXRpYywgcnVub3V0LCBhbmQgd2VhciBjb21wb3NlcnMuCiAqCiAqIEEgYmxhbmsgZHJhZnQga2VlcHMgdGhlIGZ1bGwgZHJhd2luZyBhbmQgZXZlcnkgZmllbGQgTEFCRUwsIGJ1dCByZXBsYWNlcyBlYWNoIHByaW50ZWQKICogVkFMVUUgd2l0aCBhIHRoaW4gd3JpdGluZyBydWxlIHNvIHRoZSBzaGVldCBjYW4gYmUgZmlsbGVkIGluIGJ5IGhhbmQuIEFsbCB0aHJlZQogKiBjb21wb3NlcnMgbXVzdCB1c2UgdGhlIHNhbWUgcnVsZSBzdHlsZSBzbyB0aGUgZG9jdW1lbnRzIHJlYWQgYXMgb25lIGZhbWlseS4KICovCgovKiogRGVmYXVsdCB3cml0YWJsZSBydWxlIGxlbmd0aCBhZnRlciBhIGxhYmVsIChwdCkuICovCmludGVybmFsIGNvbnN0IHZhbCBCTEFOS19SVUxFX1BUID0gNzBmCgovKioKICogV3JpdGFibGUgZ2FwIHJlc2VydmVkIGluc2lkZSBhIGRpbWVuc2lvbi1saW5lIGJyZWFrIHdoZW4gdGhlIHZhbHVlIGlzIGJsYW5rZWQgKHB0KS4KICogU2l6ZWQgZm9yIGhhbmR3cml0aW5nIGEgZGltZW5zaW9uIGxpa2UgYDYwIDEvNCJgIG9uIGEgY2xpcGJvYXJkIOKAlCBhIHByaW50LXdpZHRoIGdhcCBpcwogKiB0b28gdGlnaHQgdG8gd3JpdGUgaW4gKG9uLWRldmljZSByZXBvcnQpLiBBIHNwYW4gdG9vIHNob3J0IHRvIGhvc3QgaXQgd2l0aCBpbndhcmQgYXJyb3dzCiAqIGN1dHMgYSBuYXJyb3dlciBnYXAgaW5zdGVhZCAoW0JMQU5LX0RJTV9HQVBfTUlOX1BUXSksIHNvIHdpZGVuaW5nIHRoaXMgbmV2ZXIgY29zdHMgYSByYWlsCiAqIGl0cyB3cml0ZS1pbiBzcG90LgogKi8KY29uc3QgdmFsIEJMQU5LX0RJTV9HQVBfUFQgPSA2MGYKCi8qKgogKiBTbWFsbGVzdCB3cml0ZS1pbiBnYXAgc3RpbGwgd29ydGggY3V0dGluZyAocHQpIOKAlCByb3VnaGx5IGEgY3JhbXBlZCBgMTkgMS8yYC4gQSBzcGFuIHRoYXQKICogY2Fubm90IGhvc3QgZXZlbiB0aGlzIGtlZXBzIHRoZSBjb250aW51b3VzLWxpbmUgZmFsbGJhY2s6IGEgZ2FwIHRvbyBzbWFsbCB0byB3cml0ZSBhCiAqIGRpbWVuc2lvbiBpbnRvIGlzIHdvcnNlIHRoYW4gYW4gdW5icm9rZW4gbGluZSwgc2luY2UgaXQgcmVhZHMgYXMgYSBwcmludGVkIGJyZWFrLgogKi8KaW50ZXJuYWwgY29uc3QgdmFsIEJMQU5LX0RJTV9HQVBfTUlOX1BUID0gMjhmCgovKioKICogQWlyIGJldHdlZW4gYSBwcmludGVkIGRpbWVuc2lvbiB2YWx1ZSBhbmQgZWFjaCBsaW5lIHN0dWIgd2hlbiBpdCBzZWF0cyBpbiBpdHMgYnJlYWsKICogKHB0KSDigJQgdGhlIHdlYXIvcnVub3V0IE9BTCBsaW5lcyBhbmQgdGhlIHdlYXIgc3RyaXBzJyBjaGFpbmVkIHJhaWxzIG1pbWljIHRoZQogKiBzY2hlbWF0aWMncyB2YWx1ZS1pbi1hLWJyZWFrIGNvbnZlbnRpb24gc28gYWxsIGRyYXdpbmcgb3V0cHV0cyByZWFkIHRoZSBzYW1lLgogKiBgbGF5b3V0V2VhclN0cmlwUmFpbGAncyBgdGV4dFBhZFB0YCBkZWZhdWx0IG11c3Qgc3RheSBlcXVhbCB0byB0aGlzOiBpdHMgaW53YXJkLWFycm93CiAqIGZpdCB0ZXN0IGlzIHdoYXQgZ3VhcmFudGVlcyBhIGJyZWFrIGN1dCBhdCB0aGlzIHBhZCBsZWF2ZXMgc3R1YiByb29tIGZvciB0aGUgYXJyb3dzLgogKi8KY29uc3QgdmFsIERJTV9CUkVBS19URVhUX1BBRF9QVCA9IDRmCgovKiogUnVsZSBzaXRzIHNsaWdodGx5IGJlbG93IHRoZSB0ZXh0IGJhc2VsaW5lLCBsaWtlIGFuIHVuZGVyc2NvcmUuICovCnByaXZhdGUgY29uc3QgdmFsIFJVTEVfRFJPUF9QVCA9IDJmCgpwcml2YXRlIGZ1biBydWxlUGFpbnQodGV4dDogUGFpbnQpOiBQYWludCA9IFBhaW50KHRleHQpLmFwcGx5IHsKICAgIHN0eWxlID0gUGFpbnRTdHlsZS5TVFJPS0UKICAgIHN0cm9rZVdpZHRoID0gMC43Zgp9CgovKioKICogRHJhd3MgYGxhYmVsYCBhdCAoW3hdLCBbeV0pIGZvbGxvd2VkIGJ5IGEgd3JpdGFibGUgcnVsZSBvZiBbcnVsZVdpZHRoXSBwdCAoY2xhbXBlZCB0bwogKiBbbWF4UmlnaHRdKS4gUmV0dXJucyB0aGUgeCBqdXN0IHBhc3QgdGhlIHJ1bGUgKHBsdXMgYSBzbWFsbCBnYXApLCBzbyBoZWFkZXIgc2VnbWVudHMKICogY2FuIGJlIGNoYWluZWQgb24gb25lIGxpbmUuCiAqLwppbnRlcm5hbCBmdW4gZHJhd0xhYmVsV2l0aFJ1bGUoCiAgICBjOiBDYW52YXMsCiAgICBsYWJlbDogU3RyaW5nLAogICAgeDogRmxvYXQsCiAgICB5OiBGbG9hdCwKICAgIHRleHQ6IFBhaW50LAogICAgcnVsZVdpZHRoOiBGbG9hdCA9IEJMQU5LX1JVTEVfUFQsCiAgICBtYXhSaWdodDogRmxvYXQgPSBGbG9hdC5NQVhfVkFMVUUsCik6IEZsb2F0IHsKICAgIGMuZHJhd1RleHQobGFiZWwsIHgsIHksIHRleHQpCiAgICB2YWwgcnVsZVN0YXJ0ID0geCArIHRleHQubWVhc3VyZVRleHQobGFiZWwpICsgNGYKICAgIHZhbCBydWxlRW5kID0gKHJ1bGVTdGFydCArIHJ1bGVXaWR0aCkuY29lcmNlQXRNb3N0KG1heFJpZ2h0KQogICAgaWYgKHJ1bGVFbmQgPiBydWxlU3RhcnQpIGMuZHJhd0xpbmUocnVsZVN0YXJ0LCB5ICsgUlVMRV9EUk9QX1BULCBydWxlRW5kLCB5ICsgUlVMRV9EUk9QX1BULCBydWxlUGFpbnQodGV4dCkpCiAgICByZXR1cm4gcnVsZUVuZCArIDE0Zgp9Cg==
+package com.android.shaftschematic.pdf
+
+import com.android.shaftschematic.gfx.Canvas
+import com.android.shaftschematic.gfx.Paint
+import com.android.shaftschematic.gfx.PaintStyle
+import com.android.shaftschematic.gfx.strokeWidth
+import com.android.shaftschematic.gfx.style
+
+/**
+ * Blank-draft (write-in) helpers shared by the schematic, runout, and wear composers.
+ *
+ * A blank draft keeps the full drawing and every field LABEL, but replaces each printed
+ * VALUE with a thin writing rule so the sheet can be filled in by hand. All three
+ * composers must use the same rule style so the documents read as one family.
+ */
+
+/** Default writable rule length after a label (pt). */
+internal const val BLANK_RULE_PT = 70f
+
+/**
+ * Writable gap reserved inside a dimension-line break when the value is blanked (pt).
+ * Sized for handwriting a dimension like `60 1/4"` on a clipboard — a print-width gap is
+ * too tight to write in (on-device report). A span too short to host it with inward arrows
+ * cuts a narrower gap instead ([BLANK_DIM_GAP_MIN_PT]), so widening this never costs a rail
+ * its write-in spot.
+ */
+const val BLANK_DIM_GAP_PT = 60f
+
+/**
+ * Smallest write-in gap still worth cutting (pt) — roughly a cramped `19 1/2`. A span that
+ * cannot host even this keeps the continuous-line fallback: a gap too small to write a
+ * dimension into is worse than an unbroken line, since it reads as a printed break.
+ */
+internal const val BLANK_DIM_GAP_MIN_PT = 28f
+
+/**
+ * Air between a printed dimension value and each line stub when it seats in its break
+ * (pt) — the wear/runout OAL lines and the wear strips' chained rails mimic the
+ * schematic's value-in-a-break convention so all drawing outputs read the same.
+ * `layoutWearStripRail`'s `textPadPt` default must stay equal to this: its inward-arrow
+ * fit test is what guarantees a break cut at this pad leaves stub room for the arrows.
+ */
+const val DIM_BREAK_TEXT_PAD_PT = 4f
+
+/** Rule sits slightly below the text baseline, like an underscore. */
+private const val RULE_DROP_PT = 2f
+
+private fun rulePaint(text: Paint): Paint = Paint(text).apply {
+    style = PaintStyle.STROKE
+    strokeWidth = 0.7f
+}
+
+/**
+ * Draws `label` at ([x], [y]) followed by a writable rule of [ruleWidth] pt (clamped to
+ * [maxRight]). Returns the x just past the rule (plus a small gap), so header segments
+ * can be chained on one line.
+ */
+internal fun drawLabelWithRule(
+    c: Canvas,
+    label: String,
+    x: Float,
+    y: Float,
+    text: Paint,
+    ruleWidth: Float = BLANK_RULE_PT,
+    maxRight: Float = Float.MAX_VALUE,
+): Float {
+    c.drawText(label, x, y, text)
+    val ruleStart = x + text.measureText(label) + 4f
+    val ruleEnd = (ruleStart + ruleWidth).coerceAtMost(maxRight)
+    if (ruleEnd > ruleStart) c.drawLine(ruleStart, y + RULE_DROP_PT, ruleEnd, y + RULE_DROP_PT, rulePaint(text))
+    return ruleEnd + 14f
+}

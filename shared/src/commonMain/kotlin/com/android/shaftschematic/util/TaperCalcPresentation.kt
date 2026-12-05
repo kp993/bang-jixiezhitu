@@ -1,1 +1,237 @@
-Ly8gZmlsZTogc2hhcmVkL3NyYy9jb21tb25NYWluL2tvdGxpbi9jb20vYW5kcm9pZC9zaGFmdHNjaGVtYXRpYy91dGlsL1RhcGVyQ2FsY1ByZXNlbnRhdGlvbi5rdApwYWNrYWdlIGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnV0aWwKCi8qKgogKiBXaGF0IHRoZSB0YXBlciBjYWxjdWxhdG9yIFNIT1dTIGZvciBhIGdpdmVuIHNldCBvZiBlbnRyaWVzIOKAlCBwdXJlLCBzbyBldmVyeSBzdGF0ZSB0aGUgZGlhbG9nCiAqIGNhbiBiZSBpbiBpcyBhc3NlcnRlZCB3aXRob3V0IGEgQ29tcG9zZSBoYXJuZXNzICh0aGUgY2FsY3VsYXRvciBkaWFsb2dzIGNhbm5vdCBiZSBob3N0ZWQKICogdW5kZXIgdGhlIFJvYm9sZWN0cmljIGhhcm5lc3M7IGEgY2FsY3VsYXRvciB3aG9zZSBkaXNwbGF5IHJ1bGVzIGxpdmUgaW4gdGhlIGNvbXBvc2FibGUgaXMgYQogKiBjYWxjdWxhdG9yIHdpdGggbm8gdGVzdHMpLgogKgogKiBUaGUgY2FsY3VsYXRvciBpcyBidXR0b24tZHJpdmVuOiBub3RoaW5nIGlzIGRlcml2ZWQgdW50aWwgdGhlIHVzZXIgdGFwcyBDYWxjdWxhdGUsIGFuZCB0aGUKICogcmVzdWx0IGlzIHNob3duIElOIHRoZSBlbXB0eSBmaWVsZCDigJQgYXMgYSBwcmV2aWV3IHRoZSB1c2VyIHJlYWRzLCBuZXZlciBhcyB0ZXh0IHdyaXR0ZW4gaW50bwogKiBpdCAodGhlIGdvbGRlbiBydWxlOiBhIGZpZWxkIGhvbGRzIHdoYXQgdGhlIHVzZXIgdHlwZWQgYW5kIG5vdGhpbmcgZWxzZSkuIEJlY2F1c2UgYSBkZXJpdmVkCiAqIG51bWJlciB0aGF0IG5vIGxvbmdlciBmb2xsb3dzIGZyb20gdGhlIGZpZWxkcyB3b3VsZCBiZSBhIGxpZSBvbiBzY3JlZW4sIHRoZSBkaWFsb2cgZHJvcHMgdGhlCiAqIGNhbGN1bGF0ZWQgc3RhdGUgdGhlIG1vbWVudCBhbnkgZW50cnkgb3IgdGhlIHVuaXQgY2hhbmdlcywgYW5kIHRoaXMgZnVuY3Rpb24gc2ltcGx5IHJlY2VpdmVzCiAqIGBjYWxjdWxhdGVkID0gZmFsc2VgIGFnYWluLgogKgogKiBGZWVkYmFjayBzcGxpdHMgYnkgd2hhdCBpdCBpcyBhYm91dDoKICogLSBBIGZpZWxkIHdob3NlIFRFWFQgY2Fubm90IGJlIHJlYWQgKGAiYWJjImAsIGAiMToiYCkgaXMgcmVkIGltbWVkaWF0ZWx5IOKAlCB0aGF0IGlzIGFib3V0IHRoZQogKiAgIGtleXN0cm9rZXMsIGFuZCB3YWl0aW5nIGZvciBhIGJ1dHRvbiB0byBzYXkgc28gd291bGQgbGV0IGEgdHlwbyBoaWRlIGJlaGluZCBhIGJsYW5rIHJlc3VsdC4KICogLSBFdmVyeXRoaW5nIGFib3V0IHRoZSBTRVQgb2YgdmFsdWVzIOKAlCB0b28gZmV3LCBhIHNtYWxsIGVuZCBsYXJnZXIgdGhhbiB0aGUgbGFyZ2UgZW5kLCBhIHJhdGUKICogICB0aGF0IGNvbnN1bWVzIHRoZSBkaWFtZXRlciwgYSB0eXBlZCByYXRlIHRoYXQgZGlzYWdyZWVzIOKAlCB3YWl0cyBmb3IgQ2FsY3VsYXRlLiBBbiBlbXB0eSBmb3JtCiAqICAgaXMgbm90IHdyb25nOyBvbmx5IGEgZm9ybSB0aGF0IHdhcyBhc2tlZCB0byBzb2x2ZSBhbmQgY291bGQgbm90IGlzLgogKi8KCmVudW0gY2xhc3MgVGFwZXJDYWxjRmllbGQodmFsIHNob3J0TmFtZTogU3RyaW5nKSB7CiAgICBMQVJHRV9ESUEoIkxhcmdlIGVuZCDDmCIpLAogICAgU01BTExfRElBKCJTbWFsbCBlbmQgw5giKSwKICAgIExFTkdUSCgiTGVuZ3RoIiksCiAgICBSQVRFKCJUYXBlciByYXRlIiksCn0KCi8qKgogKiBUaGUgcmF3IHRleHQgb2YgdGhlIGZvdXIgZmllbGRzIHBsdXMgdGhlIGVudHJ5IHVuaXQg4oCUIHdoYXQgdGhlIHVzZXIgaGFzIHR5cGVkLCB2ZXJiYXRpbSDigJQgYW5kCiAqIHRoZSAiUmF0ZSBhcyIgY2hpcHMnIG5vdGF0aW9uIChbcmF0ZUVudHJ5XSksIHdoaWNoIHNheXMgaG93IGEgYmFyZSBudW1iZXIgaW4gdGhlIHJhdGUgZmllbGQgcmVhZHMuCiAqLwpkYXRhIGNsYXNzIFRhcGVyQ2FsY0VudHJpZXMoCiAgICB2YWwgbGFyZ2VEaWE6IFN0cmluZyA9ICIiLAogICAgdmFsIHNtYWxsRGlhOiBTdHJpbmcgPSAiIiwKICAgIHZhbCBsZW5ndGg6IFN0cmluZyA9ICIiLAogICAgdmFsIHJhdGU6IFN0cmluZyA9ICIiLAogICAgdmFsIHVuaXQ6IFVuaXRTeXN0ZW0gPSBVbml0U3lzdGVtLklOQ0hFUywKICAgIHZhbCByYXRlRW50cnk6IFRhcGVyUmF0ZUVudHJ5ID0gVGFwZXJSYXRlRW50cnkuUkFUSU8sCikgewogICAgLyoqIFRoZSBub3RhdGlvbiB0aGUgcmF0ZSBmaWVsZCByZWFkcyBpbjogcGVyIGZvb3Qgb25seSBvbiBhbiBpbmNoIGVudHJ5LiAqLwogICAgdmFsIGVmZmVjdGl2ZVJhdGVFbnRyeTogVGFwZXJSYXRlRW50cnkgZ2V0KCkgPSBlZmZlY3RpdmVUYXBlclJhdGVFbnRyeShyYXRlRW50cnksIHVuaXQpCgogICAgLyoqIFRoZSByYXRlIGFzIGl0IGlzIFJFQUQgKGFuZCBhcHBsaWVkKTogYSBiYXJlIG51bWJlciB1bmRlciBpbi9mdCBzcGVsbGVkIG91dCBhcyBgbiIvZnRgLiAqLwogICAgdmFsIHJhdGVSZWFkOiBTdHJpbmcgZ2V0KCkgPSBub3JtYWxpemVUYXBlclJhdGVFbnRyeShyYXRlLCBlZmZlY3RpdmVSYXRlRW50cnkpCgogICAgZnVuIHRleHQoZmllbGQ6IFRhcGVyQ2FsY0ZpZWxkKTogU3RyaW5nID0gd2hlbiAoZmllbGQpIHsKICAgICAgICBUYXBlckNhbGNGaWVsZC5MQVJHRV9ESUEgLT4gbGFyZ2VEaWEKICAgICAgICBUYXBlckNhbGNGaWVsZC5TTUFMTF9ESUEgLT4gc21hbGxEaWEKICAgICAgICBUYXBlckNhbGNGaWVsZC5MRU5HVEggLT4gbGVuZ3RoCiAgICAgICAgVGFwZXJDYWxjRmllbGQuUkFURSAtPiByYXRlCiAgICB9CgogICAgZnVuIHdpdGgoZmllbGQ6IFRhcGVyQ2FsY0ZpZWxkLCB0ZXh0OiBTdHJpbmcpOiBUYXBlckNhbGNFbnRyaWVzID0gd2hlbiAoZmllbGQpIHsKICAgICAgICBUYXBlckNhbGNGaWVsZC5MQVJHRV9ESUEgLT4gY29weShsYXJnZURpYSA9IHRleHQpCiAgICAgICAgVGFwZXJDYWxjRmllbGQuU01BTExfRElBIC0+IGNvcHkoc21hbGxEaWEgPSB0ZXh0KQogICAgICAgIFRhcGVyQ2FsY0ZpZWxkLkxFTkdUSCAtPiBjb3B5KGxlbmd0aCA9IHRleHQpCiAgICAgICAgVGFwZXJDYWxjRmllbGQuUkFURSAtPiBjb3B5KHJhdGUgPSB0ZXh0KQogICAgfQp9CgovKioKICogT25lIGZpZWxkJ3MgZGlzcGxheSBzdGF0ZS4KICoKICogQHBhcmFtIGRlcml2ZWRUZXh0IFRoZSBjYWxjdWxhdGVkIHZhbHVlIGZvciB0aGlzIGZpZWxkLCBpbiB0aGUgZW50cnkgdW5pdCBXSVRIT1VUIGl0cyBzdWZmaXgKICogICAodGhlIGZpZWxkIGFscmVhZHkgc2hvd3Mgb25lKSDigJQgc2hvd24gYXMgYW4gaXRhbGljIHByZXZpZXcgaW4gdGhlIGVtcHR5IGZpZWxkLiBgbnVsbGAgd2hlbgogKiAgIHRoaXMgZmllbGQgd2FzIHR5cGVkLCBvciBub3RoaW5nIGhhcyBiZWVuIGNhbGN1bGF0ZWQuCiAqIEBwYXJhbSBzdXBwb3J0aW5nVGV4dCBBIGxpbmUgdW5kZXIgdGhlIGZpZWxkLiBPbmx5IHRoZSByYXRlIGNhcnJpZXMgb25lOiB0aGUgaW5jaGVzLXBlci1mb290CiAqICAgcmVhZGluZyBhbmQgdGhlIGNvbW1vbiByYXRlIGl0IGxhbmRzIG9uLgogKiBAcGFyYW0gaXNFcnJvciBSZWQgb3V0bGluZSDigJQgYSBwYXJzZSBmYWlsdXJlIGF0IGFueSB0aW1lLCBvciwgYWZ0ZXIgQ2FsY3VsYXRlLCBhIHZhbHVlIHRoYXQKICogICBpcyBtaXNzaW5nIG9yIGNhbm5vdCBtYWtlIGEgdGFwZXIgd2l0aCB0aGUgb3RoZXJzLgogKi8KZGF0YSBjbGFzcyBUYXBlckNhbGNGaWVsZFN0YXRlKAogICAgdmFsIGRlcml2ZWRUZXh0OiBTdHJpbmc/ID0gbnVsbCwKICAgIHZhbCBzdXBwb3J0aW5nVGV4dDogU3RyaW5nPyA9IG51bGwsCiAgICB2YWwgaXNFcnJvcjogQm9vbGVhbiA9IGZhbHNlLAopCgovKioKICogVGhlIHdob2xlIGRpYWxvZydzIGRpc3BsYXkgc3RhdGUuIFttZXNzYWdlXSBpcyB0aGUgb25lIGxpbmUgdW5kZXIgdGhlIGZpZWxkczsKICogW21lc3NhZ2VJc0Vycm9yXSBjb2xvdXJzIGl0LiBbaXNTb2x2ZWRdIGlzIHRydWUgd2hlbmV2ZXIgYSBmdWxsIHRhcGVyIGV4aXN0cyBvbiBzY3JlZW4uCiAqIFthcHBsaWNhYmxlXSBpcyB0aGF0IHRhcGVyIHdoZW4gaXQgbWF5IGJlIHdyaXR0ZW4gdG8gdGhlIHNoYWZ0OiBmb3VyIHR5cGVkIHZhbHVlcyB0aGF0IGRpc2FncmVlCiAqIGFyZSBhIHF1ZXN0aW9uIHRoZSB1c2VyIGhhcyBub3Qgc2V0dGxlZCB5ZXQsIHNvIHRoZXJlIGlzIG5vdGhpbmcgdG8gYXBwbHkgdW50aWwgdGhleSBkby4KICovCmRhdGEgY2xhc3MgVGFwZXJDYWxjUHJlc2VudGF0aW9uKAogICAgdmFsIGZpZWxkczogTWFwPFRhcGVyQ2FsY0ZpZWxkLCBUYXBlckNhbGNGaWVsZFN0YXRlPiwKICAgIHZhbCBtZXNzYWdlOiBTdHJpbmc/ID0gbnVsbCwKICAgIHZhbCBtZXNzYWdlSXNFcnJvcjogQm9vbGVhbiA9IGZhbHNlLAogICAgdmFsIGlzU29sdmVkOiBCb29sZWFuID0gZmFsc2UsCiAgICB2YWwgYXBwbGljYWJsZTogVGFwZXJDYWxjUmVzdWx0LlNvbHZlZD8gPSBudWxsLAopIHsKICAgIGZ1biBmaWVsZChmOiBUYXBlckNhbGNGaWVsZCk6IFRhcGVyQ2FsY0ZpZWxkU3RhdGUgPSBmaWVsZHMuZ2V0VmFsdWUoZikKfQoKLyoqCiAqIFJlYWRzIG9uZSBsZW5ndGggZW50cnkgaW4gdGhlIHNlbGVjdGVkIHVuaXQsIGFzIGNhbm9uaWNhbCBtbS4gQmxhbmsgYW5kIHVucmVhZGFibGUgYm90aCBjb21lCiAqIGJhY2sgYG51bGxgIOKAlCAibm90IGVudGVyZWQiIGZvciB0aGUgc29sdmU7IFtpc1VucmVhZGFibGVdIGlzIHdoYXQgc2VwYXJhdGVzIHRoZW0uCiAqLwpwcml2YXRlIGZ1biBlbnRyeVRvTW0ocmF3OiBTdHJpbmcsIHVuaXQ6IFVuaXRTeXN0ZW0pOiBEb3VibGU/IHsKICAgIGlmIChyYXcuaXNCbGFuaygpKSByZXR1cm4gbnVsbAogICAgcmV0dXJuIHBhcnNlTGVuZ3RoTW1Pck51bGwocmF3LCB1bml0KQp9CgovKiogVHlwZWQgc29tZXRoaW5nLCBhbmQgaXQgZG9lcyBub3QgcmVhZCBhcyBhIG51bWJlciAob3IsIGZvciB0aGUgcmF0ZSwgYXMgYSByYXRpbykuICovCnByaXZhdGUgZnVuIGlzVW5yZWFkYWJsZShmaWVsZDogVGFwZXJDYWxjRmllbGQsIGVudHJpZXM6IFRhcGVyQ2FsY0VudHJpZXMpOiBCb29sZWFuIHsKICAgIHZhbCByYXcgPSBlbnRyaWVzLnRleHQoZmllbGQpCiAgICBpZiAocmF3LmlzQmxhbmsoKSkgcmV0dXJuIGZhbHNlCiAgICByZXR1cm4gd2hlbiAoZmllbGQpIHsKICAgICAgICAvLyBCYXJlICIxIiBzdGF5cyBibG9ja2VkIGFzIGFtYmlndW91cywgdGhlIHNhbWUgcnVsZSB0aGUgdGFwZXIgY2FyZCBhcHBsaWVzIOKAlCB1bmRlciAxOk47CiAgICAgICAgLy8gdW5kZXIgaW4vZnQgaXQgcmVhZHMgYXMgMSIvZnQuCiAgICAgICAgVGFwZXJDYWxjRmllbGQuUkFURSAtPiBwYXJzZVRhcGVyUmF0ZVRleHQoZW50cmllcy5yYXRlUmVhZCwgYWxsb3dBbWJpZ3VvdXNCYXJlT25lID0gZmFsc2UpID09IG51bGwKICAgICAgICBlbHNlIC0+ICFpc0xlbmd0aFRleHQocmF3KQogICAgfQp9CgpmdW4gcHJlc2VudFRhcGVyQ2FsYyhlbnRyaWVzOiBUYXBlckNhbGNFbnRyaWVzLCBjYWxjdWxhdGVkOiBCb29sZWFuKTogVGFwZXJDYWxjUHJlc2VudGF0aW9uIHsKICAgIHZhbCB1bml0ID0gZW50cmllcy51bml0CiAgICB2YWwgdW5yZWFkYWJsZSA9IFRhcGVyQ2FsY0ZpZWxkLmVudHJpZXMuZmlsdGVyIHsgaXNVbnJlYWRhYmxlKGl0LCBlbnRyaWVzKSB9LnRvU2V0KCkKICAgIHZhbCBwZXJGb290ID0gZW50cmllcy5lZmZlY3RpdmVSYXRlRW50cnkgPT0gVGFwZXJSYXRlRW50cnkuUEVSX0ZPT1QKICAgIHZhbCBibGFuayA9IFRhcGVyQ2FsY0ZpZWxkLmVudHJpZXMuZmlsdGVyIHsgZW50cmllcy50ZXh0KGl0KS5pc0JsYW5rKCkgfS50b1NldCgpCgogICAgLy8gUGFyc2UgZXJyb3JzIGFyZSBsaXZlOiB0aGV5IGFyZSBhYm91dCB0aGUga2V5c3Ryb2tlcywgbm90IGFib3V0IHRoZSBzb2x2ZS4KICAgIHZhbCBzdGF0ZXMgPSBUYXBlckNhbGNGaWVsZC5lbnRyaWVzLmFzc29jaWF0ZVdpdGggeyBmIC0+CiAgICAgICAgVGFwZXJDYWxjRmllbGRTdGF0ZShpc0Vycm9yID0gZiBpbiB1bnJlYWRhYmxlKQogICAgfS50b011dGFibGVNYXAoKQoKICAgIGlmICghY2FsY3VsYXRlZCkgcmV0dXJuIFRhcGVyQ2FsY1ByZXNlbnRhdGlvbihzdGF0ZXMpCgogICAgdmFsIGxldCA9IGVudHJ5VG9NbShlbnRyaWVzLmxhcmdlRGlhLCB1bml0KQogICAgdmFsIHNldCA9IGVudHJ5VG9NbShlbnRyaWVzLnNtYWxsRGlhLCB1bml0KQogICAgdmFsIGxlbiA9IGVudHJ5VG9NbShlbnRyaWVzLmxlbmd0aCwgdW5pdCkKICAgIHZhbCBzbG9wZSA9IHBhcnNlVGFwZXJSYXRlVGV4dChlbnRyaWVzLnJhdGVSZWFkLCBhbGxvd0FtYmlndW91c0JhcmVPbmUgPSBmYWxzZSk/LnRvRG91YmxlKCkKCiAgICByZXR1cm4gd2hlbiAodmFsIHJlc3VsdCA9IHNvbHZlVGFwZXJDYWxjKGxldCwgc2V0LCBsZW4sIHNsb3BlKSkgewogICAgICAgIFRhcGVyQ2FsY1Jlc3VsdC5JbmNvbXBsZXRlIC0+IHsKICAgICAgICAgICAgLy8gVG9vIGZldyB2YWx1ZXM6IHRoZSBmaWVsZHMgdGhhdCBjb3VsZCBjb21wbGV0ZSB0aGUgc29sdmUgZ28gcmVkLCBhbmQgdGhlIG1lc3NhZ2UKICAgICAgICAgICAgLy8gbmFtZXMgdGhlbSDigJQgImVudGVyIG9uZSBtb3JlIHZhbHVlIiBpcyBvbmx5IGhhbGYgYW4gaW5zdHJ1Y3Rpb24uCiAgICAgICAgICAgIHZhbCBtaXNzaW5nID0gVGFwZXJDYWxjRmllbGQuZW50cmllcy5maWx0ZXIgeyBpdCBpbiBibGFuayB8fCBpdCBpbiB1bnJlYWRhYmxlIH0KICAgICAgICAgICAgbWlzc2luZy5mb3JFYWNoIHsgc3RhdGVzW2l0XSA9IHN0YXRlcy5nZXRWYWx1ZShpdCkuY29weShpc0Vycm9yID0gdHJ1ZSkgfQogICAgICAgICAgICB2YWwgbWVzc2FnZSA9IHdoZW4gewogICAgICAgICAgICAgICAgdW5yZWFkYWJsZS5pc05vdEVtcHR5KCkgLT4gIkZpeCB0aGUgaGlnaGxpZ2h0ZWQgdmFsdWUgZmlyc3QuIgogICAgICAgICAgICAgICAgbWlzc2luZy5zaXplID09IDIgLT4KICAgICAgICAgICAgICAgICAgICAiRW50ZXIgb25lIG1vcmUgdmFsdWUg4oCUICR7bWlzc2luZ1swXS5zaG9ydE5hbWV9IG9yICR7bWlzc2luZ1sxXS5zaG9ydE5hbWV9LiIKICAgICAgICAgICAgICAgIGVsc2UgLT4gIkVudGVyIGFueSB0aHJlZSB2YWx1ZXMgdG8gY2FsY3VsYXRlIHRoZSBmb3VydGguIgogICAgICAgICAgICB9CiAgICAgICAgICAgIFRhcGVyQ2FsY1ByZXNlbnRhdGlvbihzdGF0ZXMsIG1lc3NhZ2UgPSBtZXNzYWdlLCBtZXNzYWdlSXNFcnJvciA9IHRydWUpCiAgICAgICAgfQoKICAgICAgICBpcyBUYXBlckNhbGNSZXN1bHQuSW52YWxpZCAtPiB7CiAgICAgICAgICAgIGludmFsaWRGaWVsZHMocmVzdWx0Lmlzc3VlKS5mb3JFYWNoIHsgc3RhdGVzW2l0XSA9IHN0YXRlcy5nZXRWYWx1ZShpdCkuY29weShpc0Vycm9yID0gdHJ1ZSkgfQogICAgICAgICAgICBUYXBlckNhbGNQcmVzZW50YXRpb24oc3RhdGVzLCBtZXNzYWdlID0gaXNzdWVNZXNzYWdlKHJlc3VsdC5pc3N1ZSksIG1lc3NhZ2VJc0Vycm9yID0gdHJ1ZSkKICAgICAgICB9CgogICAgICAgIGlzIFRhcGVyQ2FsY1Jlc3VsdC5Tb2x2ZWQgLT4gewogICAgICAgICAgICB2YWwgZGVyaXZlZEZpZWxkID0gd2hlbiAocmVzdWx0LnVua25vd24pIHsKICAgICAgICAgICAgICAgIFRhcGVyQ2FsY1Vua25vd24uTEFSR0VfRElBIC0+IFRhcGVyQ2FsY0ZpZWxkLkxBUkdFX0RJQQogICAgICAgICAgICAgICAgVGFwZXJDYWxjVW5rbm93bi5TTUFMTF9ESUEgLT4gVGFwZXJDYWxjRmllbGQuU01BTExfRElBCiAgICAgICAgICAgICAgICBUYXBlckNhbGNVbmtub3duLkxFTkdUSCAtPiBUYXBlckNhbGNGaWVsZC5MRU5HVEgKICAgICAgICAgICAgICAgIFRhcGVyQ2FsY1Vua25vd24uUkFURSAtPiBUYXBlckNhbGNGaWVsZC5SQVRFCiAgICAgICAgICAgICAgICBudWxsIC0+IG51bGwKICAgICAgICAgICAgfQogICAgICAgICAgICBpZiAoZGVyaXZlZEZpZWxkICE9IG51bGwpIHsKICAgICAgICAgICAgICAgIHZhbCB0ZXh0ID0gd2hlbiAoZGVyaXZlZEZpZWxkKSB7CiAgICAgICAgICAgICAgICAgICAgVGFwZXJDYWxjRmllbGQuTEFSR0VfRElBIC0+IHRhcGVyQ2FsY051bWJlclRleHQocmVzdWx0LmxhcmdlRGlhTW0sIHVuaXQpCiAgICAgICAgICAgICAgICAgICAgVGFwZXJDYWxjRmllbGQuU01BTExfRElBIC0+IHRhcGVyQ2FsY051bWJlclRleHQocmVzdWx0LnNtYWxsRGlhTW0sIHVuaXQpCiAgICAgICAgICAgICAgICAgICAgVGFwZXJDYWxjRmllbGQuTEVOR1RIIC0+IHRhcGVyQ2FsY051bWJlclRleHQocmVzdWx0Lmxlbmd0aE1tLCB1bml0KQogICAgICAgICAgICAgICAgICAgIFRhcGVyQ2FsY0ZpZWxkLlJBVEUgLT4gcmVzdWx0LnJhdGUudGV4dEluKHBlckZvb3QpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBzdGF0ZXNbZGVyaXZlZEZpZWxkXSA9IHN0YXRlcy5nZXRWYWx1ZShkZXJpdmVkRmllbGQpLmNvcHkoZGVyaXZlZFRleHQgPSB0ZXh0KQogICAgICAgICAgICB9CiAgICAgICAgICAgIC8vIFRoZSByYXRlJ3Mgb3RoZXIgc3BlbGxpbmdzIHJpZGUgdW5kZXIgdGhlIHJhdGUgZmllbGQgd2hpY2hldmVyIHZhbHVlIHdhcyBkZXJpdmVkOgogICAgICAgICAgICAvLyB0aGUgcGVyLWZvb3QgbGluZSBpcyBpbmNoLWRyYXdpbmcgc2hvcCBub3RhdGlvbiwgYW5kIHRoZSBjb21tb24gcmF0ZSBpcyB0aGUgbmFtZSBhCiAgICAgICAgICAgIC8vIGRyYXdpbmcgd291bGQgY2Fycnkg4oCUIHNhaWQgb25seSB3aGVuIGl0IGRpZmZlcnMgZnJvbSB0aGUgZXhhY3QgcmF0aW8uCiAgICAgICAgICAgIHN0YXRlc1tUYXBlckNhbGNGaWVsZC5SQVRFXSA9IHN0YXRlcy5nZXRWYWx1ZShUYXBlckNhbGNGaWVsZC5SQVRFKQogICAgICAgICAgICAgICAgLmNvcHkoc3VwcG9ydGluZ1RleHQgPSByYXRlU3VwcG9ydGluZ1RleHQocmVzdWx0LnJhdGUsIHVuaXQsIHBlckZvb3QpKQoKICAgICAgICAgICAgLy8gQWxsIGZvdXIgdHlwZWQ6IGEgbWlzbWF0Y2ggaXMgaW5mb3JtYXRpb24gYWJvdXQgd2hhdCB3YXMgZW50ZXJlZCwgbm90IGEgcmVqZWN0aW9uLgogICAgICAgICAgICAvLyBOb3RoaW5nIGlzIHJld3JpdHRlbiB0byByZWNvbmNpbGUgdGhlIHR3by4KICAgICAgICAgICAgdmFsIG1lc3NhZ2UgPSB3aGVuIChyZXN1bHQudHlwZWRTbG9wZUFncmVlcykgewogICAgICAgICAgICAgICAgZmFsc2UgLT4gewogICAgICAgICAgICAgICAgICAgIHN0YXRlc1tUYXBlckNhbGNGaWVsZC5SQVRFXSA9IHN0YXRlcy5nZXRWYWx1ZShUYXBlckNhbGNGaWVsZC5SQVRFKS5jb3B5KGlzRXJyb3IgPSB0cnVlKQogICAgICAgICAgICAgICAgICAgICJUaGUgdHlwZWQgcmF0ZSBkb2VzIG5vdCBtYXRjaCB0aGVzZSB0aHJlZSB2YWx1ZXMg4oCUIHRoZXkgZ2l2ZSAke3Jlc3VsdC5yYXRlLnRleHRJbihwZXJGb290KX0uIgogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgdHJ1ZSAtPiAiQWxsIGZvdXIgdmFsdWVzIGFncmVlLiIKICAgICAgICAgICAgICAgIG51bGwgLT4gbnVsbAogICAgICAgICAgICB9CiAgICAgICAgICAgIFRhcGVyQ2FsY1ByZXNlbnRhdGlvbigKICAgICAgICAgICAgICAgIHN0YXRlcywKICAgICAgICAgICAgICAgIG1lc3NhZ2UgPSBtZXNzYWdlLAogICAgICAgICAgICAgICAgbWVzc2FnZUlzRXJyb3IgPSByZXN1bHQudHlwZWRTbG9wZUFncmVlcyA9PSBmYWxzZSwKICAgICAgICAgICAgICAgIGlzU29sdmVkID0gdHJ1ZSwKICAgICAgICAgICAgICAgIGFwcGxpY2FibGUgPSByZXN1bHQudGFrZUlmIHsgaXQudHlwZWRTbG9wZUFncmVlcyAhPSBmYWxzZSB9LAogICAgICAgICAgICApCiAgICAgICAgfQogICAgfQp9CgovKiogV2hpY2ggZmllbGRzIGEgc29sdmUtbGV2ZWwgaXNzdWUgaXMgYWJvdXQg4oCUIHRoZSBvbmVzIHRoYXQgZ28gcmVkIGJlc2lkZSB0aGUgbWVzc2FnZS4gKi8KcHJpdmF0ZSBmdW4gaW52YWxpZEZpZWxkcyhpc3N1ZTogVGFwZXJDYWxjSXNzdWUpOiBMaXN0PFRhcGVyQ2FsY0ZpZWxkPiA9IHdoZW4gKGlzc3VlKSB7CiAgICBUYXBlckNhbGNJc3N1ZS5OT05fUE9TSVRJVkVfTEVOR1RIIC0+IGxpc3RPZihUYXBlckNhbGNGaWVsZC5MRU5HVEgpCiAgICBUYXBlckNhbGNJc3N1ZS5OT05fUE9TSVRJVkVfRElBIC0+IGxpc3RPZihUYXBlckNhbGNGaWVsZC5MQVJHRV9ESUEsIFRhcGVyQ2FsY0ZpZWxkLlNNQUxMX0RJQSkKICAgIFRhcGVyQ2FsY0lzc3VlLk5PTl9QT1NJVElWRV9SQVRFIC0+IGxpc3RPZihUYXBlckNhbGNGaWVsZC5SQVRFKQogICAgVGFwZXJDYWxjSXNzdWUuU0VUX05PVF9TTUFMTEVSIC0+IGxpc3RPZihUYXBlckNhbGNGaWVsZC5MQVJHRV9ESUEsIFRhcGVyQ2FsY0ZpZWxkLlNNQUxMX0RJQSkKICAgIFRhcGVyQ2FsY0lzc3VlLlJBVEVfQ09OU1VNRVNfRElBIC0+IGxpc3RPZihUYXBlckNhbGNGaWVsZC5TTUFMTF9ESUEsIFRhcGVyQ2FsY0ZpZWxkLlJBVEUpCn0KCnByaXZhdGUgZnVuIGlzc3VlTWVzc2FnZShpc3N1ZTogVGFwZXJDYWxjSXNzdWUpOiBTdHJpbmcgPSB3aGVuIChpc3N1ZSkgewogICAgVGFwZXJDYWxjSXNzdWUuTk9OX1BPU0lUSVZFX0xFTkdUSCAtPiAiTGVuZ3RoIG11c3QgYmUgZ3JlYXRlciB0aGFuIDAuIgogICAgVGFwZXJDYWxjSXNzdWUuTk9OX1BPU0lUSVZFX0RJQSAtPiAiQm90aCBkaWFtZXRlcnMgbXVzdCBiZSBncmVhdGVyIHRoYW4gMC4iCiAgICBUYXBlckNhbGNJc3N1ZS5OT05fUE9TSVRJVkVfUkFURSAtPiAiRW50ZXIgYSByYXRlIGxpa2UgMToxMiwgMVwiL2Z0LCBvciAxMi4iCiAgICBUYXBlckNhbGNJc3N1ZS5TRVRfTk9UX1NNQUxMRVIgLT4KICAgICAgICAiVGhlIHNtYWxsIGVuZCBtdXN0IGJlIHNtYWxsZXIgdGhhbiB0aGUgbGFyZ2UgZW5kIOKAlCBlcXVhbCBlbmRzIGFyZSBhIHN0cmFpZ2h0IHNoYWZ0LCAiICsKICAgICAgICAgICAgIndoaWNoIGhhcyBubyB0YXBlciByYXRlLiIKICAgIFRhcGVyQ2FsY0lzc3VlLlJBVEVfQ09OU1VNRVNfRElBIC0+CiAgICAgICAgIlRoYXQgcmF0ZSBvdmVyIHRoYXQgbGVuZ3RoIHJlbW92ZXMgdGhlIHdob2xlIGxhcmdlIGVuZDsgdGhlIHNtYWxsIGVuZCB3b3VsZCBiZSAwIG9yIGxlc3MuIgp9CgovKiogVGhlIHJhdGUgaW4gdGhlIGZpZWxkJ3Mgbm90YXRpb246IHRoZSBleGFjdCBgMTpOYCwgb3IgdGhlIGV4YWN0IGluY2hlcyBwZXIgZm9vdCB1bmRlciBpbi9mdC4gKi8KcHJpdmF0ZSBmdW4gVGFwZXJDYWxjUmF0ZS50ZXh0SW4ocGVyRm9vdDogQm9vbGVhbik6IFN0cmluZyA9CiAgICBpZiAocGVyRm9vdCkgIiRpbmNoZXNQZXJGb290VGV4dFwiL2Z0IiBlbHNlIGV4YWN0VGV4dAoKLyoqCiAqIGAzLzQiL2Z0IMK3IOKJiCAxOjE2YCBvbiBhbiBpbmNoIGVudHJ5OyBg4omIIDE6MTZgIGFsb25lIG9uIGEgbWV0cmljIG9uZTsgYG51bGxgIHdpdGggbm90aGluZyB0byBhZGQuCiAqIFVuZGVyIGluL2Z0IChbcGVyRm9vdF0pIHRoZSBmaWVsZCBpdHNlbGYgc2hvd3MgdGhlIHBlci1mb290IGZpZ3VyZSwgc28gdGhlIGxpbmUgbmFtZXMgdGhlIHJhdGlvCiAqIGluc3RlYWQ6IGAxOjE2YCwgb3IgYDE6MTUuODc1IMK3IOKJiCAxOjE2ICh3aXRoaW4gMyUpYC4KICovCmZ1biByYXRlU3VwcG9ydGluZ1RleHQocmF0ZTogVGFwZXJDYWxjUmF0ZSwgdW5pdDogVW5pdFN5c3RlbSwgcGVyRm9vdDogQm9vbGVhbiA9IGZhbHNlKTogU3RyaW5nPyB7CiAgICB2YWwgcGFydHMgPSBtdXRhYmxlTGlzdE9mPFN0cmluZz4oKQogICAgaWYgKHBlckZvb3QpIHBhcnRzICs9IHJhdGUuZXhhY3RUZXh0CiAgICBlbHNlIGlmICh1bml0ID09IFVuaXRTeXN0ZW0uSU5DSEVTKSBwYXJ0cyArPSAiJHtyYXRlLmluY2hlc1BlckZvb3RUZXh0fVwiL2Z0IgogICAgdmFsIGNvbW1vbiA9IHJhdGUuY29tbW9uVGV4dAogICAgaWYgKGNvbW1vbiAhPSBudWxsICYmIGNvbW1vbiAhPSByYXRlLmV4YWN0VGV4dCkgcGFydHMgKz0gIuKJiCAkY29tbW9uICh3aXRoaW4gMyUpIgogICAgcmV0dXJuIHBhcnRzLnRha2VJZiB7IGl0LmlzTm90RW1wdHkoKSB9Py5qb2luVG9TdHJpbmcoIiDCtyAiKQp9Cg==
+// file: shared/src/commonMain/kotlin/com/android/shaftschematic/util/TaperCalcPresentation.kt
+package com.android.shaftschematic.util
+
+/**
+ * What the taper calculator SHOWS for a given set of entries — pure, so every state the dialog
+ * can be in is asserted without a Compose harness (the calculator dialogs cannot be hosted
+ * under the Robolectric harness; a calculator whose display rules live in the composable is a
+ * calculator with no tests).
+ *
+ * The calculator is button-driven: nothing is derived until the user taps Calculate, and the
+ * result is shown IN the empty field — as a preview the user reads, never as text written into
+ * it (the golden rule: a field holds what the user typed and nothing else). Because a derived
+ * number that no longer follows from the fields would be a lie on screen, the dialog drops the
+ * calculated state the moment any entry or the unit changes, and this function simply receives
+ * `calculated = false` again.
+ *
+ * Feedback splits by what it is about:
+ * - A field whose TEXT cannot be read (`"abc"`, `"1:"`) is red immediately — that is about the
+ *   keystrokes, and waiting for a button to say so would let a typo hide behind a blank result.
+ * - Everything about the SET of values — too few, a small end larger than the large end, a rate
+ *   that consumes the diameter, a typed rate that disagrees — waits for Calculate. An empty form
+ *   is not wrong; only a form that was asked to solve and could not is.
+ */
+
+enum class TaperCalcField(val shortName: String) {
+    LARGE_DIA("Large end Ø"),
+    SMALL_DIA("Small end Ø"),
+    LENGTH("Length"),
+    RATE("Taper rate"),
+}
+
+/**
+ * The raw text of the four fields plus the entry unit — what the user has typed, verbatim — and
+ * the "Rate as" chips' notation ([rateEntry]), which says how a bare number in the rate field reads.
+ */
+data class TaperCalcEntries(
+    val largeDia: String = "",
+    val smallDia: String = "",
+    val length: String = "",
+    val rate: String = "",
+    val unit: UnitSystem = UnitSystem.INCHES,
+    val rateEntry: TaperRateEntry = TaperRateEntry.RATIO,
+) {
+    /** The notation the rate field reads in: per foot only on an inch entry. */
+    val effectiveRateEntry: TaperRateEntry get() = effectiveTaperRateEntry(rateEntry, unit)
+
+    /** The rate as it is READ (and applied): a bare number under in/ft spelled out as `n"/ft`. */
+    val rateRead: String get() = normalizeTaperRateEntry(rate, effectiveRateEntry)
+
+    fun text(field: TaperCalcField): String = when (field) {
+        TaperCalcField.LARGE_DIA -> largeDia
+        TaperCalcField.SMALL_DIA -> smallDia
+        TaperCalcField.LENGTH -> length
+        TaperCalcField.RATE -> rate
+    }
+
+    fun with(field: TaperCalcField, text: String): TaperCalcEntries = when (field) {
+        TaperCalcField.LARGE_DIA -> copy(largeDia = text)
+        TaperCalcField.SMALL_DIA -> copy(smallDia = text)
+        TaperCalcField.LENGTH -> copy(length = text)
+        TaperCalcField.RATE -> copy(rate = text)
+    }
+}
+
+/**
+ * One field's display state.
+ *
+ * @param derivedText The calculated value for this field, in the entry unit WITHOUT its suffix
+ *   (the field already shows one) — shown as an italic preview in the empty field. `null` when
+ *   this field was typed, or nothing has been calculated.
+ * @param supportingText A line under the field. Only the rate carries one: the inches-per-foot
+ *   reading and the common rate it lands on.
+ * @param isError Red outline — a parse failure at any time, or, after Calculate, a value that
+ *   is missing or cannot make a taper with the others.
+ */
+data class TaperCalcFieldState(
+    val derivedText: String? = null,
+    val supportingText: String? = null,
+    val isError: Boolean = false,
+)
+
+/**
+ * The whole dialog's display state. [message] is the one line under the fields;
+ * [messageIsError] colours it. [isSolved] is true whenever a full taper exists on screen.
+ * [applicable] is that taper when it may be written to the shaft: four typed values that disagree
+ * are a question the user has not settled yet, so there is nothing to apply until they do.
+ */
+data class TaperCalcPresentation(
+    val fields: Map<TaperCalcField, TaperCalcFieldState>,
+    val message: String? = null,
+    val messageIsError: Boolean = false,
+    val isSolved: Boolean = false,
+    val applicable: TaperCalcResult.Solved? = null,
+) {
+    fun field(f: TaperCalcField): TaperCalcFieldState = fields.getValue(f)
+}
+
+/**
+ * Reads one length entry in the selected unit, as canonical mm. Blank and unreadable both come
+ * back `null` — "not entered" for the solve; [isUnreadable] is what separates them.
+ */
+private fun entryToMm(raw: String, unit: UnitSystem): Double? {
+    if (raw.isBlank()) return null
+    return parseLengthMmOrNull(raw, unit)
+}
+
+/** Typed something, and it does not read as a number (or, for the rate, as a ratio). */
+private fun isUnreadable(field: TaperCalcField, entries: TaperCalcEntries): Boolean {
+    val raw = entries.text(field)
+    if (raw.isBlank()) return false
+    return when (field) {
+        // Bare "1" stays blocked as ambiguous, the same rule the taper card applies — under 1:N;
+        // under in/ft it reads as 1"/ft.
+        TaperCalcField.RATE -> parseTaperRateText(entries.rateRead, allowAmbiguousBareOne = false) == null
+        else -> !isLengthText(raw)
+    }
+}
+
+fun presentTaperCalc(entries: TaperCalcEntries, calculated: Boolean): TaperCalcPresentation {
+    val unit = entries.unit
+    val unreadable = TaperCalcField.entries.filter { isUnreadable(it, entries) }.toSet()
+    val perFoot = entries.effectiveRateEntry == TaperRateEntry.PER_FOOT
+    val blank = TaperCalcField.entries.filter { entries.text(it).isBlank() }.toSet()
+
+    // Parse errors are live: they are about the keystrokes, not about the solve.
+    val states = TaperCalcField.entries.associateWith { f ->
+        TaperCalcFieldState(isError = f in unreadable)
+    }.toMutableMap()
+
+    if (!calculated) return TaperCalcPresentation(states)
+
+    val let = entryToMm(entries.largeDia, unit)
+    val set = entryToMm(entries.smallDia, unit)
+    val len = entryToMm(entries.length, unit)
+    val slope = parseTaperRateText(entries.rateRead, allowAmbiguousBareOne = false)?.toDouble()
+
+    return when (val result = solveTaperCalc(let, set, len, slope)) {
+        TaperCalcResult.Incomplete -> {
+            // Too few values: the fields that could complete the solve go red, and the message
+            // names them — "enter one more value" is only half an instruction.
+            val missing = TaperCalcField.entries.filter { it in blank || it in unreadable }
+            missing.forEach { states[it] = states.getValue(it).copy(isError = true) }
+            val message = when {
+                unreadable.isNotEmpty() -> "Fix the highlighted value first."
+                missing.size == 2 ->
+                    "Enter one more value — ${missing[0].shortName} or ${missing[1].shortName}."
+                else -> "Enter any three values to calculate the fourth."
+            }
+            TaperCalcPresentation(states, message = message, messageIsError = true)
+        }
+
+        is TaperCalcResult.Invalid -> {
+            invalidFields(result.issue).forEach { states[it] = states.getValue(it).copy(isError = true) }
+            TaperCalcPresentation(states, message = issueMessage(result.issue), messageIsError = true)
+        }
+
+        is TaperCalcResult.Solved -> {
+            val derivedField = when (result.unknown) {
+                TaperCalcUnknown.LARGE_DIA -> TaperCalcField.LARGE_DIA
+                TaperCalcUnknown.SMALL_DIA -> TaperCalcField.SMALL_DIA
+                TaperCalcUnknown.LENGTH -> TaperCalcField.LENGTH
+                TaperCalcUnknown.RATE -> TaperCalcField.RATE
+                null -> null
+            }
+            if (derivedField != null) {
+                val text = when (derivedField) {
+                    TaperCalcField.LARGE_DIA -> taperCalcNumberText(result.largeDiaMm, unit)
+                    TaperCalcField.SMALL_DIA -> taperCalcNumberText(result.smallDiaMm, unit)
+                    TaperCalcField.LENGTH -> taperCalcNumberText(result.lengthMm, unit)
+                    TaperCalcField.RATE -> result.rate.textIn(perFoot)
+                }
+                states[derivedField] = states.getValue(derivedField).copy(derivedText = text)
+            }
+            // The rate's other spellings ride under the rate field whichever value was derived:
+            // the per-foot line is inch-drawing shop notation, and the common rate is the name a
+            // drawing would carry — said only when it differs from the exact ratio.
+            states[TaperCalcField.RATE] = states.getValue(TaperCalcField.RATE)
+                .copy(supportingText = rateSupportingText(result.rate, unit, perFoot))
+
+            // All four typed: a mismatch is information about what was entered, not a rejection.
+            // Nothing is rewritten to reconcile the two.
+            val message = when (result.typedSlopeAgrees) {
+                false -> {
+                    states[TaperCalcField.RATE] = states.getValue(TaperCalcField.RATE).copy(isError = true)
+                    "The typed rate does not match these three values — they give ${result.rate.textIn(perFoot)}."
+                }
+                true -> "All four values agree."
+                null -> null
+            }
+            TaperCalcPresentation(
+                states,
+                message = message,
+                messageIsError = result.typedSlopeAgrees == false,
+                isSolved = true,
+                applicable = result.takeIf { it.typedSlopeAgrees != false },
+            )
+        }
+    }
+}
+
+/** Which fields a solve-level issue is about — the ones that go red beside the message. */
+private fun invalidFields(issue: TaperCalcIssue): List<TaperCalcField> = when (issue) {
+    TaperCalcIssue.NON_POSITIVE_LENGTH -> listOf(TaperCalcField.LENGTH)
+    TaperCalcIssue.NON_POSITIVE_DIA -> listOf(TaperCalcField.LARGE_DIA, TaperCalcField.SMALL_DIA)
+    TaperCalcIssue.NON_POSITIVE_RATE -> listOf(TaperCalcField.RATE)
+    TaperCalcIssue.SET_NOT_SMALLER -> listOf(TaperCalcField.LARGE_DIA, TaperCalcField.SMALL_DIA)
+    TaperCalcIssue.RATE_CONSUMES_DIA -> listOf(TaperCalcField.SMALL_DIA, TaperCalcField.RATE)
+}
+
+private fun issueMessage(issue: TaperCalcIssue): String = when (issue) {
+    TaperCalcIssue.NON_POSITIVE_LENGTH -> "Length must be greater than 0."
+    TaperCalcIssue.NON_POSITIVE_DIA -> "Both diameters must be greater than 0."
+    TaperCalcIssue.NON_POSITIVE_RATE -> "Enter a rate like 1:12, 1\"/ft, or 12."
+    TaperCalcIssue.SET_NOT_SMALLER ->
+        "The small end must be smaller than the large end — equal ends are a straight shaft, " +
+            "which has no taper rate."
+    TaperCalcIssue.RATE_CONSUMES_DIA ->
+        "That rate over that length removes the whole large end; the small end would be 0 or less."
+}
+
+/** The rate in the field's notation: the exact `1:N`, or the exact inches per foot under in/ft. */
+private fun TaperCalcRate.textIn(perFoot: Boolean): String =
+    if (perFoot) "$inchesPerFootText\"/ft" else exactText
+
+/**
+ * `3/4"/ft · ≈ 1:16` on an inch entry; `≈ 1:16` alone on a metric one; `null` with nothing to add.
+ * Under in/ft ([perFoot]) the field itself shows the per-foot figure, so the line names the ratio
+ * instead: `1:16`, or `1:15.875 · ≈ 1:16 (within 3%)`.
+ */
+fun rateSupportingText(rate: TaperCalcRate, unit: UnitSystem, perFoot: Boolean = false): String? {
+    val parts = mutableListOf<String>()
+    if (perFoot) parts += rate.exactText
+    else if (unit == UnitSystem.INCHES) parts += "${rate.inchesPerFootText}\"/ft"
+    val common = rate.commonText
+    if (common != null && common != rate.exactText) parts += "≈ $common (within 3%)"
+    return parts.takeIf { it.isNotEmpty() }?.joinToString(" · ")
+}

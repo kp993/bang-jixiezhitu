@@ -1,1 +1,195 @@
-Ly8gZmlsZTogYXBwL3NyYy9tYWluL2phdmEvY29tL2FuZHJvaWQvc2hhZnRzY2hlbWF0aWMvdWkvc2NyZWVuL0hlbHBTZWFyY2gua3QKcGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5zY3JlZW4KCi8qKgogKiBQdXJlIEhlbHAtc2NyZWVuIGxvZ2ljOiB0b3BpYyBrZXlzLCBzZWFyY2ggZmlsdGVyaW5nLCBhbmQgdGhlIGZsYXQgbGlzdCBpbmRleCBhIGRlZXAgbGluawogKiBzY3JvbGxzIHRvLiBObyBBbmRyb2lkLCBubyBDb21wb3NlIOKAlCBldmVyeXRoaW5nIGhlcmUgaXMgdW5pdC10ZXN0YWJsZSBvbiB0aGUgSlZNLCBzbyB0aGUKICogc2NyZWVuIGtlZXBzIG9ubHkgdGhlIENvbXBvc2Ugd29yay4KICovCgovKioKICogVGhlIHN0YWJsZSBzbHVnIGEgdG9waWMgaXMgYWRkcmVzc2VkIGJ5IOKAlCB0aGUgYExhenlDb2x1bW5gIGl0ZW0ga2V5LCB0aGUgYHJlbWVtYmVyU2F2ZWFibGVgCiAqIGV4cGFuc2lvbiBrZXksIGFuZCB0aGUgYHRvcGljYCBxdWVyeSBhcmd1bWVudCBvZiB0aGUgYGhlbHBgIHJvdXRlLgogKgogKiBEZXJpdmVkIGZyb20gdGhlIHRpdGxlIHNvIG5vIHRvcGljIGNhcnJpZXMgYSBoYW5kLXdyaXR0ZW4ga2V5IHRoYXQgY2FuIGRyaWZ0IGZyb20gdGhlIHRleHQKICogYWJvdmUgaXQ7IHRoZSB0cmFkZSBpcyB0aGF0IHRpdGxlcyBtdXN0IHN0YXkgZGlzdGluY3QgdW5kZXIgc2x1Z2lmaWNhdGlvbiwgd2hpY2gKICogYEhlbHBTZWFyY2hUZXN0YCBhc3NlcnRzIGFjcm9zcyB0aGUgcmVhbCBjb250ZW50LgogKi8KaW50ZXJuYWwgZnVuIGhlbHBUb3BpY0tleSh0aXRsZTogU3RyaW5nKTogU3RyaW5nID0KICAgIHRpdGxlLmxvd2VyY2FzZSgpCiAgICAgICAgLm1hcCB7IGMgLT4gaWYgKGMgaW4gJ2EnLi4neicgfHwgYyBpbiAnMCcuLic5JykgYyBlbHNlICctJyB9CiAgICAgICAgLmpvaW5Ub1N0cmluZygiIikKICAgICAgICAuc3BsaXQoJy0nKQogICAgICAgIC5maWx0ZXIgeyBpdC5pc05vdEVtcHR5KCkgfQogICAgICAgIC5qb2luVG9TdHJpbmcoIi0iKQoKLy8gVG9waWMga2V5cyB0aGUgZG9jdW1lbnQgdGFicyBkZWVwLWxpbmsgdG8uIENvbnN0YW50cyByYXRoZXIgdGhhbiBsaXRlcmFscyBhdCB0aGUgY2FsbAovLyBzaXRlcyBzbyBhIHJlbmFtZWQgdG9waWMgYnJlYWtzIG9uZSB0ZXN0IGluc3RlYWQgb2Ygc2lsZW50bHkgb3BlbmluZyBIZWxwIGF0IHRoZSB0b3A7Ci8vIGBIZWxwU2VhcmNoVGVzdGAgcGlucyBlYWNoIG9mIHRoZXNlIHRvIGEgdG9waWMgdGhhdCBzdGlsbCBleGlzdHMuCmludGVybmFsIGNvbnN0IHZhbCBIRUxQX1RPUElDX1JFQ09SRF9SVU5PVVQgPSAicmVjb3JkLXJ1bm91dCIKaW50ZXJuYWwgY29uc3QgdmFsIEhFTFBfVE9QSUNfUkVDT1JEX1dFQVIgPSAicmVjb3JkLXdlYXItcmVhZGluZ3MiCmludGVybmFsIGNvbnN0IHZhbCBIRUxQX1RPUElDX1JFQ09SRF9VTkRFUkNVVCA9ICJyZWNvcmQtdW5kZXJjdXQtc2VjdGlvbnMiCmludGVybmFsIGNvbnN0IHZhbCBIRUxQX1RPUElDX0NPTlNPTElEQVRFRF9PVVRQVVQgPSAiY29uc29saWRhdGVkLW91dHB1dC1hbmQtZXhwb3J0LWFsbCIKCi8qKgogKiBXb3JkcyBhIHF1ZXN0aW9uIGlzIHBocmFzZWQgd2l0aCB0aGF0IGNhcnJ5IG5vIHRvcGljIG9mIHRoZWlyIG93bi4gRHJvcHBlZCBmcm9tIGEgcXVlcnkgc28KICogImhvdyBkbyBJIGFkZCBhIGxpbmVyIiBzZWFyY2hlcyBmb3IgImFkZCIgYW5kICJsaW5lciIg4oCUIGtlcHQgd2hlbiB0aGV5IGFyZSBBTEwgdGhlIHF1ZXJ5IGhhcywKICogc28gYSBsb25lICJ3aHkiIHN0aWxsIGZpbmRzIHRoZSBGQVEuCiAqLwpwcml2YXRlIHZhbCBIRUxQX1NFQVJDSF9TVE9QX1dPUkRTID0gc2V0T2YoCiAgICAiYSIsICJhbiIsICJhbmQiLCAiYXJlIiwgImNhbiIsICJkbyIsICJkb2VzIiwgImZvciIsICJob3ciLCAiaSIsICJpbiIsICJpcyIsICJpdCIsICJteSIsCiAgICAib2YiLCAib24iLCAib3IiLCAidGhlIiwgInRvIiwgIndoYXQiLCAid2hlcmUiLCAid2h5IiwKKQoKLyoqCiAqIFRoZSBzZWFyY2ggd29yZHMgaW4gW3F1ZXJ5XTogbG93ZXJjYXNlLCBzcGxpdCBvbiB3aGl0ZXNwYWNlLCBlbmQgcHVuY3R1YXRpb24gdHJpbW1lZCAoaW5uZXIKICogcHVuY3R1YXRpb24gc3RheXMsIHNvICJTLkUuVC4iIGFuZCAiMy80IiBzdXJ2aXZlIHdob2xlKSwgcXVlc3Rpb24gZmlsbGVyIGRyb3BwZWQsIGFuZCBhIHBsYWluCiAqIHBsdXJhbCBlbmRpbmcgcmVtb3ZlZCBieSBbaGVscFNlYXJjaFN0ZW1dIOKAlCBhIHJlYWRlciB0eXBlcyAidW5kZXJjdXRzIiBmb3IgYSB0b3BpYyB0aXRsZWQKICogInVuZGVyY3V0IHNlY3Rpb25zIi4gQmxhbmsgcXVlcnkg4oaSIG5vIHRlcm1zLgogKi8KaW50ZXJuYWwgZnVuIGhlbHBTZWFyY2hUZXJtcyhxdWVyeTogU3RyaW5nKTogTGlzdDxTdHJpbmc+IHsKICAgIHZhbCB3b3JkcyA9IHF1ZXJ5Lmxvd2VyY2FzZSgpCiAgICAgICAgLnNwbGl0KFJlZ2V4KCJcXHMrIikpCiAgICAgICAgLm1hcCB7IHdvcmQgLT4gd29yZC50cmltIHsgIWl0LmlzTGV0dGVyT3JEaWdpdCgpIH0gfQogICAgICAgIC5maWx0ZXIgeyBpdC5pc05vdEVtcHR5KCkgfQogICAgdmFsIGNvbnRlbnQgPSB3b3Jkcy5maWx0ZXIgeyBpdCAhaW4gSEVMUF9TRUFSQ0hfU1RPUF9XT1JEUyB9LmlmRW1wdHkgeyB3b3JkcyB9CiAgICByZXR1cm4gY29udGVudC5tYXAoOjpoZWxwU2VhcmNoU3RlbSkuZGlzdGluY3QoKQp9CgovKioKICogQSBzZWFyY2ggd29yZCB3aXRoIGl0cyBwbHVyYWwgZW5kaW5nIGRyb3BwZWQsIHNvIHRoZSBzdGVtIGlzIGEgc3Vic3RyaW5nIG9mIGJvdGggdGhlIHNpbmd1bGFyCiAqIGFuZCB0aGUgcGx1cmFsIGluIHRoZSB0ZXh0OiAidW5kZXJjdXRzIiDihpIgInVuZGVyY3V0IiwgImJvZGllcyIg4oaSICJib2QiIChtYXRjaGVzIGJvZHkgYW5kCiAqIGJvZGllcyksICJpbmNoZXMiIOKGkiAiaW5jaCIsICJUSVIncyIg4oaSICJ0aXIiLiBTaG9ydCB3b3JkcyBhbmQgLXNzLy11cy8taXMgZW5kaW5ncyAoImF4aXMiLAogKiAiY2xhc3MiKSBhcmUgbGVmdCBhbG9uZS4KICovCmludGVybmFsIGZ1biBoZWxwU2VhcmNoU3RlbSh3b3JkOiBTdHJpbmcpOiBTdHJpbmcgPSB3aGVuIHsKICAgIHdvcmQuZW5kc1dpdGgoIidzIikgJiYgd29yZC5sZW5ndGggPiAzIC0+IHdvcmQuZHJvcExhc3QoMikKICAgIHdvcmQubGVuZ3RoID49IDUgJiYgd29yZC5lbmRzV2l0aCgiaWVzIikgLT4gd29yZC5kcm9wTGFzdCgzKQogICAgd29yZC5sZW5ndGggPj0gNSAmJiBsaXN0T2YoImNoZXMiLCAic2hlcyIsICJzc2VzIiwgInhlcyIpLmFueSB7IHdvcmQuZW5kc1dpdGgoaXQpIH0gLT4KICAgICAgICB3b3JkLmRyb3BMYXN0KDIpCiAgICB3b3JkLmxlbmd0aCA+PSA0ICYmIHdvcmQuZW5kc1dpdGgoInMiKSAmJiBsaXN0T2YoInNzIiwgInVzIiwgImlzIikubm9uZSB7IHdvcmQuZW5kc1dpdGgoaXQpIH0gLT4KICAgICAgICB3b3JkLmRyb3BMYXN0KDEpCiAgICBlbHNlIC0+IHdvcmQKfQoKLyoqIEhvdyBtYW55IHRpbWVzIFt0ZXJtXSBvY2N1cnMgaW4gW3RleHRdLCBpZ25vcmluZyBjYXNlLiAqLwpwcml2YXRlIGZ1biBvY2N1cnJlbmNlcyh0ZXh0OiBTdHJpbmcsIHRlcm06IFN0cmluZyk6IEludCB7CiAgICB2YXIgY291bnQgPSAwCiAgICB2YXIgZnJvbSA9IHRleHQuaW5kZXhPZih0ZXJtLCBpZ25vcmVDYXNlID0gdHJ1ZSkKICAgIHdoaWxlIChmcm9tID49IDApIHsKICAgICAgICBjb3VudCsrCiAgICAgICAgZnJvbSA9IHRleHQuaW5kZXhPZih0ZXJtLCBmcm9tICsgdGVybS5sZW5ndGgsIGlnbm9yZUNhc2UgPSB0cnVlKQogICAgfQogICAgcmV0dXJuIGNvdW50Cn0KCi8qKgogKiBIb3cgc3Ryb25nbHkgW3RvcGljXSBhbnN3ZXJzIFt0ZXJtc10sIG9yIG51bGwgd2hlbiBvbmUgdGVybSBpcyBmb3VuZCBub3doZXJlIOKAlCBldmVyeSB3b3JkCiAqIG11c3QgYmUgZm91bmQgaW4gdGhlIHRvcGljJ3MgdGl0bGUsIGl0cyBib2R5LCBvciBpdHMgc2VjdGlvbidzIHRpdGxlLgogKgogKiBBIHdvcmQgaW4gdGhlIFRJVExFIG91dHJhbmtzIGFueSBudW1iZXIgaW4gdGhlIGJvZHkgKHRoZSB0b3BpYyBpcyBBQk9VVCBpdCk7IGJvZHkgaGl0cyBhZGQgYQogKiBsaXR0bGUgcGVyIG9jY3VycmVuY2UsIGNhcHBlZCBzbyBvbmUgbG9uZyB0b3BpYyBjYW5ub3QgZHJvd24gYSBzaG9ydCBleGFjdCBvbmU7IGEgd29yZCBvbmx5IGluCiAqIHRoZSBzZWN0aW9uJ3MgdGl0bGUgKGEgImdsb3NzYXJ5IiBxdWVyeSkgcXVhbGlmaWVzIHRoZSB0b3BpYyBhdCB0aGUgbG93ZXN0IHdlaWdodC4KICovCmludGVybmFsIGZ1biBoZWxwVG9waWNTY29yZShzZWN0aW9uVGl0bGU6IFN0cmluZywgdG9waWM6IEhlbHBUb3BpYywgdGVybXM6IExpc3Q8U3RyaW5nPik6IEludD8gewogICAgdmFyIHNjb3JlID0gMAogICAgZm9yICh0ZXJtIGluIHRlcm1zKSB7CiAgICAgICAgc2NvcmUgKz0gd2hlbiB7CiAgICAgICAgICAgIHRvcGljLnRpdGxlLmNvbnRhaW5zKHRlcm0sIGlnbm9yZUNhc2UgPSB0cnVlKSAtPiAxMDAKICAgICAgICAgICAgdG9waWMuYm9keS5jb250YWlucyh0ZXJtLCBpZ25vcmVDYXNlID0gdHJ1ZSkgLT4KICAgICAgICAgICAgICAgIDEwICsgb2NjdXJyZW5jZXModG9waWMuYm9keSwgdGVybSkuY29lcmNlQXRNb3N0KDUpCiAgICAgICAgICAgIHNlY3Rpb25UaXRsZS5jb250YWlucyh0ZXJtLCBpZ25vcmVDYXNlID0gdHJ1ZSkgLT4gNQogICAgICAgICAgICBlbHNlIC0+IHJldHVybiBudWxsCiAgICAgICAgfQogICAgfQogICAgcmV0dXJuIHNjb3JlCn0KCi8qKgogKiBUaGUgSGVscCBjb250ZW50IG5hcnJvd2VkIGFuZCBSQU5LRUQgZm9yIFtxdWVyeV0g4oCUIHNlZSBbaGVscFNlYXJjaFRlcm1zXSBmb3Igd2hhdCBjb3VudHMgYXMgYQogKiB3b3JkIGFuZCBbaGVscFRvcGljU2NvcmVdIGZvciB3aGF0IGNvdW50cyBhcyBhIGhpdC4KICoKICogQSBibGFuayBvciB3aGl0ZXNwYWNlLW9ubHkgcXVlcnkgcmV0dXJucyBbc2VjdGlvbnNdIHVuY2hhbmdlZCAoaWRlbnRpdHksIG5vdCBhIGNvcHkpLCBzbyB0aGUKICogdW5maWx0ZXJlZCBzY3JlZW4gaXMgdGhlIHVudG91Y2hlZCBjb250ZW50IGxpc3QuIE90aGVyd2lzZSB0aGUgY2F0ZWdvcnkgaGVhZGluZ3Mgc3RheSDigJQgYQogKiByZXN1bHQga2VlcHMgc2F5aW5nIHdoZXJlIGluIEhlbHAgaXQgbGl2ZXMg4oCUIGJ1dCB0aGUgY2F0ZWdvcmllcyBhcmUgb3JkZXJlZCBieSB0aGVpciBiZXN0CiAqIHRvcGljIGFuZCB0aGUgdG9waWNzIGluc2lkZSBlYWNoIGJ5IHRoZWlyIG93biBzY29yZSwgc28gdGhlIHRvcGljIGEgd29yZCBpcyB0aGUgdGl0bGUgb2YKICogbGVhZHMgYW5kIHRoZSB0b3BpY3MgdGhhdCBvbmx5IG1lbnRpb24gaXQgZm9sbG93LiBUaWVzIGtlZXAgY29udGVudCBvcmRlciwgd2hpY2ggaXMgdGhlCiAqIHJlYWRlcidzIG1lbnRhbCBpbmRleCBvZiB0aGUgc2NyZWVuLiBTZWN0aW9ucyB3aXRoIG5vIHN1cnZpdmluZyB0b3BpYyBhcmUgZHJvcHBlZC4KICovCmludGVybmFsIGZ1biBmaWx0ZXJIZWxwU2VjdGlvbnMoCiAgICBzZWN0aW9uczogTGlzdDxIZWxwU2VjdGlvbj4sCiAgICBxdWVyeTogU3RyaW5nLAopOiBMaXN0PEhlbHBTZWN0aW9uPiB7CiAgICB2YWwgdGVybXMgPSBoZWxwU2VhcmNoVGVybXMocXVlcnkpCiAgICBpZiAodGVybXMuaXNFbXB0eSgpKSByZXR1cm4gc2VjdGlvbnMKICAgIHJldHVybiBzZWN0aW9ucwogICAgICAgIC5tYXBOb3ROdWxsIHsgc2VjdGlvbiAtPgogICAgICAgICAgICB2YWwgc2NvcmVkID0gc2VjdGlvbi50b3BpY3MKICAgICAgICAgICAgICAgIC5tYXBOb3ROdWxsIHsgdG9waWMgLT4gaGVscFRvcGljU2NvcmUoc2VjdGlvbi50aXRsZSwgdG9waWMsIHRlcm1zKT8ubGV0IHsgdG9waWMgdG8gaXQgfSB9CiAgICAgICAgICAgICAgICAuc29ydGVkQnlEZXNjZW5kaW5nIHsgaXQuc2Vjb25kIH0gLy8gc3RhYmxlOiB0aWVzIGtlZXAgY29udGVudCBvcmRlcgogICAgICAgICAgICBpZiAoc2NvcmVkLmlzRW1wdHkoKSkgbnVsbAogICAgICAgICAgICBlbHNlIEhlbHBTZWN0aW9uKHNlY3Rpb24udGl0bGUsIHNjb3JlZC5tYXAgeyBpdC5maXJzdCB9KSB0byBzY29yZWQuZmlyc3QoKS5zZWNvbmQKICAgICAgICB9CiAgICAgICAgLnNvcnRlZEJ5RGVzY2VuZGluZyB7IGl0LnNlY29uZCB9CiAgICAgICAgLm1hcCB7IGl0LmZpcnN0IH0KfQoKLyoqIFdvcmQgZW5kaW5ncyBhIGhpZ2hsaWdodCBjYXJyaWVzIG92ZXIg4oCUIHRoZSBpbnZlcnNlIG9mIFtoZWxwU2VhcmNoU3RlbV07IGxvbmdlc3QgZmlyc3QuICovCnByaXZhdGUgdmFsIEhJR0hMSUdIVF9FTkRJTkdTID0gbGlzdE9mKCJpZXMiLCAiJ3MiLCAiZXMiLCAicyIsICJ5IikKCi8qKgogKiBUaGUgc3BhbnMgb2YgW3RleHRdIGEgc2VhcmNoIGZvciBbdGVybXNdIGhpZ2hsaWdodHM6IGV2ZXJ5IGNhc2UtaW5zZW5zaXRpdmUgb2NjdXJyZW5jZSBvZgogKiBlYWNoIHRlcm0sIGNhcnJpZWQgb3ZlciBhIHdvcmQgZW5kaW5nIHRoYXQgZm9sbG93cyBpdCBhbmQgY2xvc2VzIHRoZSB3b3JkIChzbyBhIHN0ZW1tZWQKICogInVuZGVyY3V0IiBsaWdodHMgYWxsIG9mICJ1bmRlcmN1dHMiLCBhbmQgImJvZCIgYWxsIG9mICJib2R5IiBhbmQgImJvZGllcyIpLCBvdmVybGFwcyBtZXJnZWQsCiAqIGluIHRleHQgb3JkZXIuIE5vIHRlcm1zIOKGkiBubyBzcGFucy4KICovCmludGVybmFsIGZ1biBoZWxwSGlnaGxpZ2h0UmFuZ2VzKHRleHQ6IFN0cmluZywgdGVybXM6IExpc3Q8U3RyaW5nPik6IExpc3Q8SW50UmFuZ2U+IHsKICAgIHZhbCBoaXRzID0gbXV0YWJsZUxpc3RPZjxJbnRSYW5nZT4oKQogICAgZm9yICh0ZXJtIGluIHRlcm1zKSB7CiAgICAgICAgdmFyIGZyb20gPSB0ZXh0LmluZGV4T2YodGVybSwgaWdub3JlQ2FzZSA9IHRydWUpCiAgICAgICAgd2hpbGUgKGZyb20gPj0gMCkgewogICAgICAgICAgICB2YXIgZW5kID0gZnJvbSArIHRlcm0ubGVuZ3RoCiAgICAgICAgICAgIGZvciAoZW5kaW5nIGluIEhJR0hMSUdIVF9FTkRJTkdTKSB7CiAgICAgICAgICAgICAgICBpZiAodGV4dC5yZWdpb25NYXRjaGVzKGVuZCwgZW5kaW5nLCAwLCBlbmRpbmcubGVuZ3RoLCBpZ25vcmVDYXNlID0gdHJ1ZSkgJiYKICAgICAgICAgICAgICAgICAgICAoZW5kICsgZW5kaW5nLmxlbmd0aCA9PSB0ZXh0Lmxlbmd0aCB8fCAhdGV4dFtlbmQgKyBlbmRpbmcubGVuZ3RoXS5pc0xldHRlck9yRGlnaXQoKSkKICAgICAgICAgICAgICAgICkgewogICAgICAgICAgICAgICAgICAgIGVuZCArPSBlbmRpbmcubGVuZ3RoCiAgICAgICAgICAgICAgICAgICAgYnJlYWsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBoaXRzICs9IGZyb20gdW50aWwgZW5kCiAgICAgICAgICAgIGZyb20gPSB0ZXh0LmluZGV4T2YodGVybSwgZnJvbSArIHRlcm0ubGVuZ3RoLCBpZ25vcmVDYXNlID0gdHJ1ZSkKICAgICAgICB9CiAgICB9CiAgICB2YWwgbWVyZ2VkID0gbXV0YWJsZUxpc3RPZjxJbnRSYW5nZT4oKQogICAgZm9yIChyYW5nZSBpbiBoaXRzLnNvcnRlZEJ5IHsgaXQuZmlyc3QgfSkgewogICAgICAgIHZhbCBsYXN0ID0gbWVyZ2VkLmxhc3RPck51bGwoKQogICAgICAgIGlmIChsYXN0ICE9IG51bGwgJiYgcmFuZ2UuZmlyc3QgPD0gbGFzdC5sYXN0ICsgMSkgewogICAgICAgICAgICBtZXJnZWRbbWVyZ2VkLmxhc3RJbmRleF0gPSBsYXN0LmZpcnN0Li5tYXhPZihsYXN0Lmxhc3QsIHJhbmdlLmxhc3QpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgbWVyZ2VkICs9IHJhbmdlCiAgICAgICAgfQogICAgfQogICAgcmV0dXJuIG1lcmdlZAp9CgovKioKICogVGhlIGZsYXQgYExhenlDb2x1bW5gIGluZGV4IG9mIHRoZSB0b3BpYyBrZXllZCBbdG9waWNLZXldLCBvciBudWxsIHdoZW4gbm90aGluZyBtYXRjaGVzIOKAlAogKiBhbiB1bmtub3duIGtleSBsZWF2ZXMgdGhlIGxpc3QgYXQgdGhlIHRvcCByYXRoZXIgdGhhbiB0aHJvd2luZyBvciBndWVzc2luZy4KICoKICogQ291bnRzIGl0ZW1zIGV4YWN0bHkgYXMgdGhlIHNjcmVlbiBsYXlzIHRoZW0gb3V0OiBvbmUgaGVhZGVyIHBlciBzZWN0aW9uLCB0aGVuIGl0cyB0b3BpY3MuCiAqIEEgc2Vjb25kIGNvdW50aW5nIHJ1bGUgaW4gdGhlIGNvbXBvc2FibGUgaXMgd2hhdCB3b3VsZCBtYWtlIGEgZGVlcCBsaW5rIGxhbmQgYmVzaWRlIGl0cwogKiB0b3BpYyBpbnN0ZWFkIG9mIG9uIGl0LgogKi8KaW50ZXJuYWwgZnVuIGhlbHBUb3BpY0l0ZW1JbmRleChzZWN0aW9uczogTGlzdDxIZWxwU2VjdGlvbj4sIHRvcGljS2V5OiBTdHJpbmc/KTogSW50PyB7CiAgICBpZiAodG9waWNLZXkuaXNOdWxsT3JCbGFuaygpKSByZXR1cm4gbnVsbAogICAgdmFyIGluZGV4ID0gMAogICAgc2VjdGlvbnMuZm9yRWFjaCB7IHNlY3Rpb24gLT4KICAgICAgICBpbmRleCsrCiAgICAgICAgc2VjdGlvbi50b3BpY3MuZm9yRWFjaCB7IHRvcGljIC0+CiAgICAgICAgICAgIGlmICh0b3BpYy5rZXkgPT0gdG9waWNLZXkpIHJldHVybiBpbmRleAogICAgICAgICAgICBpbmRleCsrCiAgICAgICAgfQogICAgfQogICAgcmV0dXJuIG51bGwKfQo=
+// file: app/src/main/java/com/android/shaftschematic/ui/screen/HelpSearch.kt
+package com.android.shaftschematic.ui.screen
+
+/**
+ * Pure Help-screen logic: topic keys, search filtering, and the flat list index a deep link
+ * scrolls to. No Android, no Compose — everything here is unit-testable on the JVM, so the
+ * screen keeps only the Compose work.
+ */
+
+/**
+ * The stable slug a topic is addressed by — the `LazyColumn` item key, the `rememberSaveable`
+ * expansion key, and the `topic` query argument of the `help` route.
+ *
+ * Derived from the title so no topic carries a hand-written key that can drift from the text
+ * above it; the trade is that titles must stay distinct under slugification, which
+ * `HelpSearchTest` asserts across the real content.
+ */
+internal fun helpTopicKey(title: String): String =
+    title.lowercase()
+        .map { c -> if (c in 'a'..'z' || c in '0'..'9') c else '-' }
+        .joinToString("")
+        .split('-')
+        .filter { it.isNotEmpty() }
+        .joinToString("-")
+
+// Topic keys the document tabs deep-link to. Constants rather than literals at the call
+// sites so a renamed topic breaks one test instead of silently opening Help at the top;
+// `HelpSearchTest` pins each of these to a topic that still exists.
+internal const val HELP_TOPIC_RECORD_RUNOUT = "record-runout"
+internal const val HELP_TOPIC_RECORD_WEAR = "record-wear-readings"
+internal const val HELP_TOPIC_RECORD_UNDERCUT = "record-undercut-sections"
+internal const val HELP_TOPIC_CONSOLIDATED_OUTPUT = "consolidated-output-and-export-all"
+
+/**
+ * Words a question is phrased with that carry no topic of their own. Dropped from a query so
+ * "how do I add a liner" searches for "add" and "liner" — kept when they are ALL the query has,
+ * so a lone "why" still finds the FAQ.
+ */
+private val HELP_SEARCH_STOP_WORDS = setOf(
+    "a", "an", "and", "are", "can", "do", "does", "for", "how", "i", "in", "is", "it", "my",
+    "of", "on", "or", "the", "to", "what", "where", "why",
+)
+
+/**
+ * The search words in [query]: lowercase, split on whitespace, end punctuation trimmed (inner
+ * punctuation stays, so "S.E.T." and "3/4" survive whole), question filler dropped, and a plain
+ * plural ending removed by [helpSearchStem] — a reader types "undercuts" for a topic titled
+ * "undercut sections". Blank query → no terms.
+ */
+internal fun helpSearchTerms(query: String): List<String> {
+    val words = query.lowercase()
+        .split(Regex("\\s+"))
+        .map { word -> word.trim { !it.isLetterOrDigit() } }
+        .filter { it.isNotEmpty() }
+    val content = words.filter { it !in HELP_SEARCH_STOP_WORDS }.ifEmpty { words }
+    return content.map(::helpSearchStem).distinct()
+}
+
+/**
+ * A search word with its plural ending dropped, so the stem is a substring of both the singular
+ * and the plural in the text: "undercuts" → "undercut", "bodies" → "bod" (matches body and
+ * bodies), "inches" → "inch", "TIR's" → "tir". Short words and -ss/-us/-is endings ("axis",
+ * "class") are left alone.
+ */
+internal fun helpSearchStem(word: String): String = when {
+    word.endsWith("'s") && word.length > 3 -> word.dropLast(2)
+    word.length >= 5 && word.endsWith("ies") -> word.dropLast(3)
+    word.length >= 5 && listOf("ches", "shes", "sses", "xes").any { word.endsWith(it) } ->
+        word.dropLast(2)
+    word.length >= 4 && word.endsWith("s") && listOf("ss", "us", "is").none { word.endsWith(it) } ->
+        word.dropLast(1)
+    else -> word
+}
+
+/** How many times [term] occurs in [text], ignoring case. */
+private fun occurrences(text: String, term: String): Int {
+    var count = 0
+    var from = text.indexOf(term, ignoreCase = true)
+    while (from >= 0) {
+        count++
+        from = text.indexOf(term, from + term.length, ignoreCase = true)
+    }
+    return count
+}
+
+/**
+ * How strongly [topic] answers [terms], or null when one term is found nowhere — every word
+ * must be found in the topic's title, its body, or its section's title.
+ *
+ * A word in the TITLE outranks any number in the body (the topic is ABOUT it); body hits add a
+ * little per occurrence, capped so one long topic cannot drown a short exact one; a word only in
+ * the section's title (a "glossary" query) qualifies the topic at the lowest weight.
+ */
+internal fun helpTopicScore(sectionTitle: String, topic: HelpTopic, terms: List<String>): Int? {
+    var score = 0
+    for (term in terms) {
+        score += when {
+            topic.title.contains(term, ignoreCase = true) -> 100
+            topic.body.contains(term, ignoreCase = true) ->
+                10 + occurrences(topic.body, term).coerceAtMost(5)
+            sectionTitle.contains(term, ignoreCase = true) -> 5
+            else -> return null
+        }
+    }
+    return score
+}
+
+/**
+ * The Help content narrowed and RANKED for [query] — see [helpSearchTerms] for what counts as a
+ * word and [helpTopicScore] for what counts as a hit.
+ *
+ * A blank or whitespace-only query returns [sections] unchanged (identity, not a copy), so the
+ * unfiltered screen is the untouched content list. Otherwise the category headings stay — a
+ * result keeps saying where in Help it lives — but the categories are ordered by their best
+ * topic and the topics inside each by their own score, so the topic a word is the title of
+ * leads and the topics that only mention it follow. Ties keep content order, which is the
+ * reader's mental index of the screen. Sections with no surviving topic are dropped.
+ */
+internal fun filterHelpSections(
+    sections: List<HelpSection>,
+    query: String,
+): List<HelpSection> {
+    val terms = helpSearchTerms(query)
+    if (terms.isEmpty()) return sections
+    return sections
+        .mapNotNull { section ->
+            val scored = section.topics
+                .mapNotNull { topic -> helpTopicScore(section.title, topic, terms)?.let { topic to it } }
+                .sortedByDescending { it.second } // stable: ties keep content order
+            if (scored.isEmpty()) null
+            else HelpSection(section.title, scored.map { it.first }) to scored.first().second
+        }
+        .sortedByDescending { it.second }
+        .map { it.first }
+}
+
+/** Word endings a highlight carries over — the inverse of [helpSearchStem]; longest first. */
+private val HIGHLIGHT_ENDINGS = listOf("ies", "'s", "es", "s", "y")
+
+/**
+ * The spans of [text] a search for [terms] highlights: every case-insensitive occurrence of
+ * each term, carried over a word ending that follows it and closes the word (so a stemmed
+ * "undercut" lights all of "undercuts", and "bod" all of "body" and "bodies"), overlaps merged,
+ * in text order. No terms → no spans.
+ */
+internal fun helpHighlightRanges(text: String, terms: List<String>): List<IntRange> {
+    val hits = mutableListOf<IntRange>()
+    for (term in terms) {
+        var from = text.indexOf(term, ignoreCase = true)
+        while (from >= 0) {
+            var end = from + term.length
+            for (ending in HIGHLIGHT_ENDINGS) {
+                if (text.regionMatches(end, ending, 0, ending.length, ignoreCase = true) &&
+                    (end + ending.length == text.length || !text[end + ending.length].isLetterOrDigit())
+                ) {
+                    end += ending.length
+                    break
+                }
+            }
+            hits += from until end
+            from = text.indexOf(term, from + term.length, ignoreCase = true)
+        }
+    }
+    val merged = mutableListOf<IntRange>()
+    for (range in hits.sortedBy { it.first }) {
+        val last = merged.lastOrNull()
+        if (last != null && range.first <= last.last + 1) {
+            merged[merged.lastIndex] = last.first..maxOf(last.last, range.last)
+        } else {
+            merged += range
+        }
+    }
+    return merged
+}
+
+/**
+ * The flat `LazyColumn` index of the topic keyed [topicKey], or null when nothing matches —
+ * an unknown key leaves the list at the top rather than throwing or guessing.
+ *
+ * Counts items exactly as the screen lays them out: one header per section, then its topics.
+ * A second counting rule in the composable is what would make a deep link land beside its
+ * topic instead of on it.
+ */
+internal fun helpTopicItemIndex(sections: List<HelpSection>, topicKey: String?): Int? {
+    if (topicKey.isNullOrBlank()) return null
+    var index = 0
+    sections.forEach { section ->
+        index++
+        section.topics.forEach { topic ->
+            if (topic.key == topicKey) return index
+            index++
+        }
+    }
+    return null
+}

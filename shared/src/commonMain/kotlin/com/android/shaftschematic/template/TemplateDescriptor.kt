@@ -1,1 +1,157 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy50ZW1wbGF0ZQoKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLmRvYy5zdHJpcFNoYWZ0RG9jRXh0ZW5zaW9uCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbC5TaGFmdFNwZWMKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLmNvdmVyYWdlRW5kTW0KaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLm1heE91dGVyRGlhTW0KaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnBkZi5mb3JtYXREaWFXaXRoVW5pdAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMucGRmLmZvcm1hdExlbldpdGhVbml0CmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsLlVuaXRTeXN0ZW0KCi8qKgogKiBUZW1wbGF0ZURlc2NyaXB0b3Ig4oCUIHRoZSBvbmUtbGluZSBzdW1tYXJ5IGEgdGVtcGxhdGUgY2FyZCBhbmQgYSB0ZW1wbGF0ZSdzIHN1Z2dlc3RlZCBuYW1lIGFyZQogKiBidWlsdCBmcm9tLgogKgogKiBUd28gdGVtcGxhdGVzIGNhbiBzaGFyZSBhIGJ1Y2tldCwgYSBzaXplIGFuZCBhIGxpbmVyIGNvdW50IGFuZCBzdGlsbCBiZSBkaWZmZXJlbnQgc2hhZnRzOiB0aGUKICogbGluZXJzIHNpdCBpbiBkaWZmZXJlbnQgUExBQ0VTLiBgw5g4IGxpbmVycyDDlyAzYCB0d2ljZSBvdmVyIGlzIGV4YWN0bHkgdGhlIGNhc2UgYSBicm93c2VyIGhhcyB0bwogKiBkaXNhbWJpZ3VhdGUgd2l0aG91dCBsZWFuaW5nIG9uIHdoYXRldmVyIHRoZSB1c2VyIGhhcHBlbmVkIHRvIHR5cGUgaW4gdGhlIG5hbWUgZmllbGQsIHNvIHRoZQogKiBkZXNjcmlwdG9yIGNhcnJpZXMgYSAqKmxpbmVyIHpvbmUgc3RyaW5nKiog4oCUIGVhY2ggbGluZXIncyBjZW50cmUgbWFwcGVkIGludG8gdGhlIGFmdCAvIG1pZGRsZSAvCiAqIGZvcndhcmQgdGhpcmQgb2YgdGhlIHNoYWZ0LCByZWFkIEFGVOKGkkZXRCAoIkHCt03Ct0YiLCAiQcK3QcK3RiIpLgogKgogKiBFdmVyeXRoaW5nIGhlcmUgaXMgREVSSVZFRCBmcm9tIHRoZSBzdG9yZWQgc3BlYywgbmV2ZXIgc3RvcmVkIOKAlCB0aGUgYFRlbXBsYXRlQnVja2V0c2AgcnVsZSwgZm9yCiAqIHRoZSBzYW1lIHJlYXNvbjogYW4gZWRpdGVkIHRlbXBsYXRlIHJlLWRlc2NyaWJlcyBpdHNlbGYgYW5kIG5vIGluZGV4IGNhbiBmYWxsIG91dCBvZiBzeW5jLgogKgogKiBQdXJlIEtvdGxpbiAodGhlIGZvcm1hdHRlcnMgaXQgYm9ycm93cyBmcm9tIGBwZGYvVW5pdEZvcm1hdC5rdGAgYXJlIHRoZW1zZWx2ZXMgQW5kcm9pZC1mcmVlKSwgc28KICogdGhlIHdob2xlIHRoaW5nIGlzIHVuaXQtdGVzdGFibGUuCiAqLwoKLyoqIFpvbmUgbWFya3MsIGFmdCDihpIgZm9yd2FyZC4gU2luZ2xlIGxldHRlcnMgc28gdGhyZWUgb2YgdGhlbSBzdGlsbCBmaXQgYSBjYXJkJ3MgY2FwdGlvbi4gKi8KY29uc3QgdmFsIFRFTVBMQVRFX1pPTkVfQUZUID0gIkEiCmNvbnN0IHZhbCBURU1QTEFURV9aT05FX01JRCA9ICJNIgpjb25zdCB2YWwgVEVNUExBVEVfWk9ORV9GV0QgPSAiRiIKCi8qKiBSZWFkcyBhcyBhIHNlcGFyYXRvciB3aXRob3V0IHJlYWRpbmcgYXMgYSBtaW51cyBzaWduIG9yIGEgZGVjaW1hbCBwb2ludC4gKi8KY29uc3QgdmFsIFRFTVBMQVRFX1pPTkVfU0VQQVJBVE9SID0gIsK3IgoKLyoqIFRoZSBzYW1lIHNlcGFyYXRvciBmb3IgYSBGSUxFTkFNRSDigJQgYMK3YCBpcyBsZWdhbCBvbiBtb3N0IGZpbGVzeXN0ZW1zIGJ1dCB1Z2x5IGluIGEgcGlja2VyLiAqLwpjb25zdCB2YWwgVEVNUExBVEVfWk9ORV9OQU1FX1NFUEFSQVRPUiA9ICItIgoKLyoqCiAqIFdoZXJlIGVhY2ggbGluZXIgc2l0cyBhbG9uZyB0aGUgc2hhZnQsIEFGVOKGkkZXRCwgZS5nLiBgIkHCt03Ct0YiYCAob25lIHBlciB0aGlyZCkgb3IgYCJBwrdBwrdGImAKICogKHR3byBhZnQsIG9uZSBmb3J3YXJkKS4KICoKICogQSBsaW5lciBpcyBwbGFjZWQgYnkgaXRzICoqY2VudHJlKiogcmF0aGVyIHRoYW4gZWl0aGVyIGVkZ2U6IGFuIGVkZ2Ugc2l0cyBpbiBhIG5laWdoYm91cmluZyB0aGlyZAogKiBhcyBvZnRlbiBhcyBub3QsIGFuZCBhIHNob3AgZGVzY3JpYmVzIGEgbGluZXIgYnkgd2hlcmUgaXQgaXMsIG5vdCB3aGVyZSBpdCBzdGFydHMuCiAqCiAqIFRoZSBzcGFuIGlzIHRoZSBzaGFmdCdzIG92ZXJhbGwgbGVuZ3RoLCBmYWxsaW5nIGJhY2sgdG8gW2NvdmVyYWdlRW5kTW1dIHdoZW4gT0FMIGlzIHVuc2V0IOKAlCB0aGUKICogc2FtZSBvcmRlciB0aGUgZHJhd2luZyB1c2VzLiBSZXR1cm5zIG51bGwgd2hlbiB0aGVyZSBpcyBub3RoaW5nIHRvIGRlc2NyaWJlOiBubyBmaW5pc2hlZCBsaW5lcnMsCiAqIG9yIG5vIHNwYW4gdG8gbWVhc3VyZSBhZ2FpbnN0IChhIHNwZWMgd2l0aCBuZWl0aGVyIGlzIG5vdCB5ZXQgYSBzaGFmdCkuCiAqLwpmdW4gbGluZXJab25lU3RyaW5nKHNwZWM6IFNoYWZ0U3BlYyk6IFN0cmluZz8gewogICAgdmFsIGNlbnRlcnMgPSBzcGVjLmxpbmVycwogICAgICAgIC5maWx0ZXIgeyBpdC5vZE1tID4gMGYgfQogICAgICAgIC5tYXAgeyBpdC5zdGFydEZyb21BZnRNbSArIGl0Lmxlbmd0aE1tIC8gMmYgfQogICAgaWYgKGNlbnRlcnMuaXNFbXB0eSgpKSByZXR1cm4gbnVsbAoKICAgIHZhbCBzcGFuTW0gPSBzcGVjLm92ZXJhbGxMZW5ndGhNbS50YWtlSWYgeyBpdCA+IDBmIH0KICAgICAgICA/OiBzcGVjLmNvdmVyYWdlRW5kTW0oKS50YWtlSWYgeyBpdCA+IDBmIH0KICAgICAgICA/OiByZXR1cm4gbnVsbAoKICAgIHJldHVybiBjZW50ZXJzLnNvcnRlZCgpLmpvaW5Ub1N0cmluZyhURU1QTEFURV9aT05FX1NFUEFSQVRPUikgeyB6b25lTWFyayhpdCwgc3Bhbk1tKSB9Cn0KCi8qKgogKiBUaGUgdGhpcmQgW2NlbnRlck1tXSBmYWxscyBpbi4gQm91bmRhcmllcyBiZWxvbmcgdG8gdGhlIEZPUldBUkQgc2lkZSAoYSBjZW50cmUgZXhhY3RseSBvbiB0aGUKICogb25lLXRoaXJkIG1hcmsgcmVhZHMgTSwgbm90IEEpIHNvIHRoZSB0aHJlZSB6b25lcyB0aWxlIHRoZSBzaGFmdCB3aXRoIG5vIGdhcCBhbmQgbm8gb3ZlcmxhcC4KICovCnByaXZhdGUgZnVuIHpvbmVNYXJrKGNlbnRlck1tOiBGbG9hdCwgc3Bhbk1tOiBGbG9hdCk6IFN0cmluZyB7CiAgICB2YWwgZnJhYyA9IChjZW50ZXJNbSAvIHNwYW5NbSkuY29lcmNlSW4oMGYsIDFmKQogICAgcmV0dXJuIHdoZW4gewogICAgICAgIGZyYWMgPCAxZiAvIDNmIC0+IFRFTVBMQVRFX1pPTkVfQUZUCiAgICAgICAgZnJhYyA8IDJmIC8gM2YgLT4gVEVNUExBVEVfWk9ORV9NSUQKICAgICAgICBlbHNlIC0+IFRFTVBMQVRFX1pPTkVfRldECiAgICB9Cn0KCi8qKgogKiBgOTQgMS8yIiBPQUwgwrcgw5g2IiBtYXggwrcgMyBsaW5lcnMgKEHCt03Ct0YpYCDigJQgdGhlIHRlbXBsYXRlIGNhcmQncyBjYXB0aW9uLgogKgogKiBGb3JtYXR0ZWQgaW4gdGhlIGFwcCdzIEFDVElWRSBbdW5pdF0sIG5vdCB0aGUgdGVtcGxhdGUncyBhdXRob3JlZCBvbmUsIHNvIHRoZSBjYXB0aW9uIHJlYWRzIGluCiAqIHRoZSB1bml0cyB0aGUgdXNlciBpcyB3b3JraW5nIGluIHJpZ2h0IG5vdzsgdGhlIHNob3AgbGFiZWwgZm9ybWF0dGVycyAoYGZvcm1hdExlbldpdGhVbml0YCAvCiAqIGBmb3JtYXREaWFXaXRoVW5pdGApIGFyZSB0aGUgb25lcyB0aGUgZHJhd2luZ3MgYW5kIGZvb3RlcnMgYWxyZWFkeSB1c2UsIHNvIGEgY2FwdGlvbiBhbmQgYSBzaGVldAogKiBuZXZlciBkaXNhZ3JlZSBhYm91dCBob3cgc2l4IGluY2hlcyBpcyB3cml0dGVuLgogKgogKiBUaGUgbWF4IMOYIGNvbWVzIGZyb20gdGhlIGNhbm9uaWNhbCBbbWF4T3V0ZXJEaWFNbV0sIHdoaWNoIHNlZXMgdGhyZWFkcyBhbmQgdGFwZXJzIHRvbyDigJQgYQogKiB0aHJlYWQtZG9taW5hdGVkIHNoYWZ0IHVzZWQgdG8gYWR2ZXJ0aXNlIGEgc21hbGxlciBkaWFtZXRlciB0aGFuIGl0IGhhcy4KICoKICogQSBsaW5lcmxlc3Mgc2hhZnQgc2F5cyAiTm8gbGluZXJzIiAqKm9uY2UqKjogaXQgaGFzIG5vIHpvbmVzIHRvIHJlcG9ydCwgYW5kIHRoZSBjb3VudCBsYWJlbAogKiBhbHJlYWR5IGNhcnJpZXMgdGhlIHdob2xlIHN0b3J5LgogKi8KZnVuIHRlbXBsYXRlRGVzY3JpcHRvcihzcGVjOiBTaGFmdFNwZWMsIHVuaXQ6IFVuaXRTeXN0ZW0pOiBTdHJpbmcgewogICAgdmFsIHBhcnRzID0gbXV0YWJsZUxpc3RPZjxTdHJpbmc+KCkKCiAgICBpZiAoc3BlYy5vdmVyYWxsTGVuZ3RoTW0gPiAwZikgewogICAgICAgIHBhcnRzICs9ICIke2Zvcm1hdExlbldpdGhVbml0KHNwZWMub3ZlcmFsbExlbmd0aE1tLnRvRG91YmxlKCksIHVuaXQpfSBPQUwiCiAgICB9CiAgICB2YWwgbWF4RGlhID0gc3BlYy5tYXhPdXRlckRpYU1tKCkKICAgIGlmIChtYXhEaWEgPiAwZikgcGFydHMgKz0gIsOYJHtmb3JtYXREaWFXaXRoVW5pdChtYXhEaWEudG9Eb3VibGUoKSwgdW5pdCl9IG1heCIKCiAgICB2YWwgY291bnQgPSB0ZW1wbGF0ZUxpbmVyQ291bnQoc3BlYykKICAgIHZhbCB6b25lcyA9IGlmIChjb3VudCA9PSBUZW1wbGF0ZUxpbmVyQ291bnQuTk9ORSkgbnVsbCBlbHNlIGxpbmVyWm9uZVN0cmluZyhzcGVjKQogICAgcGFydHMgKz0gaWYgKHpvbmVzID09IG51bGwpIGNvdW50LmxhYmVsIGVsc2UgIiR7Y291bnQubGFiZWx9ICgkem9uZXMpIgoKICAgIHJldHVybiBwYXJ0cy5qb2luVG9TdHJpbmcoIiDCtyAiKQp9CgovKioKICogIkZpbGVzIHVuZGVyOiDigKYiIOKAlCB0aGUgYnVja2V0IHBhdGggYSB0ZW1wbGF0ZSB3aWxsIGJlIGZpbGVkIGF0LgogKgogKiBBIGxpbmVybGVzcyBzaGFmdCBidWNrZXRzIGFzIGBOb25lYCBvbiBCT1RIIGF4ZXMsIHdoaWNoIHNwZWxsZWQgb3V0IGxvbmdoYW5kIHJlYWRzCiAqICJObyBsaW5lcnMgwrcgTm8gbGluZXJzIi4gSXQgaXMgb25lIGZhY3QsIHNvIGl0IGlzIHNhaWQgb25jZS4KICovCmZ1biB0ZW1wbGF0ZUJ1Y2tldFBhdGgoc3BlYzogU2hhZnRTcGVjKTogU3RyaW5nIHsKICAgIHZhbCBzaXplID0gdGVtcGxhdGVTaXplQnVja2V0KHNwZWMpCiAgICB2YWwgY291bnQgPSB0ZW1wbGF0ZUxpbmVyQ291bnQoc3BlYykKICAgIGlmIChzaXplIGlzIFRlbXBsYXRlU2l6ZUJ1Y2tldC5Ob25lICYmIGNvdW50ID09IFRlbXBsYXRlTGluZXJDb3VudC5OT05FKSByZXR1cm4gY291bnQubGFiZWwKICAgIHJldHVybiAiJHtzaXplLmxhYmVsfSDCtyAke2NvdW50LmxhYmVsfSIKfQoKLyoqCiAqIE5hbWVzIGEgbmV3IHRlbXBsYXRlIGFmdGVyIHdoYXQgaXQgSVMg4oCUIGl0cyBsaW5lciBzaXplLCBjb3VudCBhbmQgbGF5b3V0IOKAlCByYXRoZXIgdGhhbiBhZnRlciB0aGUKICogam9iIGl0IGNhbWUgZnJvbSwgc2luY2Ugam9iIGlkZW50aXR5IGlzIGV4YWN0bHkgd2hhdCBhIHRlbXBsYXRlIGRyb3BzLiBGYWxscyBiYWNrIHRvIHRoZSBkb2N1bWVudAogKiBuYW1lIHRoZSB1c2VyIHdhcyBhbHJlYWR5IHR5cGluZyB3aGVuIHRoZSBzaGFmdCBoYXMgbm8gbGluZXJzIHRvIGRlc2NyaWJlLgogKgogKiBUaGUgem9uZXMgdXNlIFtURU1QTEFURV9aT05FX05BTUVfU0VQQVJBVE9SXSwgc28gdGhlIHNlZWQgaXMgYSBmaWxlbmFtZSBmaXJzdCBhbmQgYSBjYXB0aW9uCiAqIHNlY29uZDogYDZpbiAzIGxpbmVycyBBLU0tRmAuCiAqLwpmdW4gc3VnZ2VzdGVkVGVtcGxhdGVOYW1lKHNwZWM6IFNoYWZ0U3BlYywgZG9jdW1lbnROYW1lOiBTdHJpbmcpOiBTdHJpbmcgewogICAgdmFsIHNpemUgPSB0ZW1wbGF0ZVNpemVCdWNrZXQoc3BlYykKICAgIHZhbCBjb3VudCA9IHRlbXBsYXRlTGluZXJDb3VudChzcGVjKQogICAgcmV0dXJuIHdoZW4gewogICAgICAgIHNpemUgaXMgVGVtcGxhdGVTaXplQnVja2V0LkluY2hlcyAtPiB7CiAgICAgICAgICAgIHZhbCB6b25lcyA9IGxpbmVyWm9uZVN0cmluZyhzcGVjKQogICAgICAgICAgICAgICAgPy5yZXBsYWNlKFRFTVBMQVRFX1pPTkVfU0VQQVJBVE9SLCBURU1QTEFURV9aT05FX05BTUVfU0VQQVJBVE9SKQogICAgICAgICAgICBsaXN0T2ZOb3ROdWxsKCIke3NpemUuaW5jaGVzfWluICR7Y291bnQubGFiZWwubG93ZXJjYXNlKCl9Iiwgem9uZXMpLmpvaW5Ub1N0cmluZygiICIpCiAgICAgICAgfQogICAgICAgIGNvdW50ID09IFRlbXBsYXRlTGluZXJDb3VudC5OT05FIC0+CiAgICAgICAgICAgIHN0cmlwU2hhZnREb2NFeHRlbnNpb24oZG9jdW1lbnROYW1lLnRyaW0oKSkuaWZCbGFuayB7ICJTdHJhaWdodCBzaGFmdCIgfQogICAgICAgIGVsc2UgLT4gc3RyaXBTaGFmdERvY0V4dGVuc2lvbihkb2N1bWVudE5hbWUudHJpbSgpKS5pZkJsYW5rIHsgIlNoYWZ0IHRlbXBsYXRlIiB9CiAgICB9Cn0KCi8qKgogKiBgYmFzZWAsIG9yIHRoZSBmaXJzdCBgYmFzZSAobilgIHRoYXQgbm8gdGVtcGxhdGUgYWxyZWFkeSBjbGFpbXMuCiAqCiAqIEEgZGVyaXZlZCBzZWVkIGRlc2NyaWJlcyBhIFNIQVBFLCBzbyB0d28gdGVtcGxhdGVzIG9mIHRoZSBzYW1lIHNoYXBlIG5hdHVyYWxseSBzZWVkIHRoZSBzYW1lCiAqIG5hbWUg4oCUIGFuZCB0aGUgc2F2ZSBkaWFsb2cgd291bGQgdGhlbiBvcGVuIHByZS1sb2FkZWQgd2l0aCBhIG5hbWUgd2hvc2Ugb25seSBvdXRjb21lIGlzIGFuCiAqIG92ZXJ3cml0ZSBwcm9tcHQuIE9yZGluYWxzIGFyZSBjb21wYXJlZCBjYXNlLWluc2Vuc2l0aXZlbHkgYW5kIGFnYWluc3QgdGhlIGJhc2UgbmFtZXMgKGV4dGVuc2lvbgogKiBzdHJpcHBlZCkgZm9yIHRoZSBzYW1lIHJlYXNvbiB0aGUgc3RvcmUncyBjb2xsaXNpb24gY2hlY2sgaXM6IG9uZSBicm93c2VyIHJvdyBtdXN0IG5ldmVyIGZvcmsKICogaW50byB0d28gY2FzZS12YXJpYW50IGZpbGVzLgogKi8KZnVuIGRlZHVwZVRlbXBsYXRlTmFtZShiYXNlOiBTdHJpbmcsIGV4aXN0aW5nRmlsZW5hbWVzOiBDb2xsZWN0aW9uPFN0cmluZz4pOiBTdHJpbmcgewogICAgdmFsIHRha2VuID0gZXhpc3RpbmdGaWxlbmFtZXMubWFwIHsgc3RyaXBTaGFmdERvY0V4dGVuc2lvbihpdCkubG93ZXJjYXNlKCkgfS50b1NldCgpCiAgICBpZiAoYmFzZS5sb3dlcmNhc2UoKSAhaW4gdGFrZW4pIHJldHVybiBiYXNlCiAgICB2YXIgbiA9IDIKICAgIHdoaWxlICgiJGJhc2UgKCRuKSIubG93ZXJjYXNlKCkgaW4gdGFrZW4pIG4rKwogICAgcmV0dXJuICIkYmFzZSAoJG4pIgp9Cg==
+package com.android.shaftschematic.template
+
+import com.android.shaftschematic.doc.stripShaftDocExtension
+import com.android.shaftschematic.model.ShaftSpec
+import com.android.shaftschematic.model.coverageEndMm
+import com.android.shaftschematic.model.maxOuterDiaMm
+import com.android.shaftschematic.pdf.formatDiaWithUnit
+import com.android.shaftschematic.pdf.formatLenWithUnit
+import com.android.shaftschematic.util.UnitSystem
+
+/**
+ * TemplateDescriptor — the one-line summary a template card and a template's suggested name are
+ * built from.
+ *
+ * Two templates can share a bucket, a size and a liner count and still be different shafts: the
+ * liners sit in different PLACES. `Ø8 liners × 3` twice over is exactly the case a browser has to
+ * disambiguate without leaning on whatever the user happened to type in the name field, so the
+ * descriptor carries a **liner zone string** — each liner's centre mapped into the aft / middle /
+ * forward third of the shaft, read AFT→FWD ("A·M·F", "A·A·F").
+ *
+ * Everything here is DERIVED from the stored spec, never stored — the `TemplateBuckets` rule, for
+ * the same reason: an edited template re-describes itself and no index can fall out of sync.
+ *
+ * Pure Kotlin (the formatters it borrows from `pdf/UnitFormat.kt` are themselves Android-free), so
+ * the whole thing is unit-testable.
+ */
+
+/** Zone marks, aft → forward. Single letters so three of them still fit a card's caption. */
+const val TEMPLATE_ZONE_AFT = "A"
+const val TEMPLATE_ZONE_MID = "M"
+const val TEMPLATE_ZONE_FWD = "F"
+
+/** Reads as a separator without reading as a minus sign or a decimal point. */
+const val TEMPLATE_ZONE_SEPARATOR = "·"
+
+/** The same separator for a FILENAME — `·` is legal on most filesystems but ugly in a picker. */
+const val TEMPLATE_ZONE_NAME_SEPARATOR = "-"
+
+/**
+ * Where each liner sits along the shaft, AFT→FWD, e.g. `"A·M·F"` (one per third) or `"A·A·F"`
+ * (two aft, one forward).
+ *
+ * A liner is placed by its **centre** rather than either edge: an edge sits in a neighbouring third
+ * as often as not, and a shop describes a liner by where it is, not where it starts.
+ *
+ * The span is the shaft's overall length, falling back to [coverageEndMm] when OAL is unset — the
+ * same order the drawing uses. Returns null when there is nothing to describe: no finished liners,
+ * or no span to measure against (a spec with neither is not yet a shaft).
+ */
+fun linerZoneString(spec: ShaftSpec): String? {
+    val centers = spec.liners
+        .filter { it.odMm > 0f }
+        .map { it.startFromAftMm + it.lengthMm / 2f }
+    if (centers.isEmpty()) return null
+
+    val spanMm = spec.overallLengthMm.takeIf { it > 0f }
+        ?: spec.coverageEndMm().takeIf { it > 0f }
+        ?: return null
+
+    return centers.sorted().joinToString(TEMPLATE_ZONE_SEPARATOR) { zoneMark(it, spanMm) }
+}
+
+/**
+ * The third [centerMm] falls in. Boundaries belong to the FORWARD side (a centre exactly on the
+ * one-third mark reads M, not A) so the three zones tile the shaft with no gap and no overlap.
+ */
+private fun zoneMark(centerMm: Float, spanMm: Float): String {
+    val frac = (centerMm / spanMm).coerceIn(0f, 1f)
+    return when {
+        frac < 1f / 3f -> TEMPLATE_ZONE_AFT
+        frac < 2f / 3f -> TEMPLATE_ZONE_MID
+        else -> TEMPLATE_ZONE_FWD
+    }
+}
+
+/**
+ * `94 1/2" OAL · Ø6" max · 3 liners (A·M·F)` — the template card's caption.
+ *
+ * Formatted in the app's ACTIVE [unit], not the template's authored one, so the caption reads in
+ * the units the user is working in right now; the shop label formatters (`formatLenWithUnit` /
+ * `formatDiaWithUnit`) are the ones the drawings and footers already use, so a caption and a sheet
+ * never disagree about how six inches is written.
+ *
+ * The max Ø comes from the canonical [maxOuterDiaMm], which sees threads and tapers too — a
+ * thread-dominated shaft used to advertise a smaller diameter than it has.
+ *
+ * A linerless shaft says "No liners" **once**: it has no zones to report, and the count label
+ * already carries the whole story.
+ */
+fun templateDescriptor(spec: ShaftSpec, unit: UnitSystem): String {
+    val parts = mutableListOf<String>()
+
+    if (spec.overallLengthMm > 0f) {
+        parts += "${formatLenWithUnit(spec.overallLengthMm.toDouble(), unit)} OAL"
+    }
+    val maxDia = spec.maxOuterDiaMm()
+    if (maxDia > 0f) parts += "Ø${formatDiaWithUnit(maxDia.toDouble(), unit)} max"
+
+    val count = templateLinerCount(spec)
+    val zones = if (count == TemplateLinerCount.NONE) null else linerZoneString(spec)
+    parts += if (zones == null) count.label else "${count.label} ($zones)"
+
+    return parts.joinToString(" · ")
+}
+
+/**
+ * "Files under: …" — the bucket path a template will be filed at.
+ *
+ * A linerless shaft buckets as `None` on BOTH axes, which spelled out longhand reads
+ * "No liners · No liners". It is one fact, so it is said once.
+ */
+fun templateBucketPath(spec: ShaftSpec): String {
+    val size = templateSizeBucket(spec)
+    val count = templateLinerCount(spec)
+    if (size is TemplateSizeBucket.None && count == TemplateLinerCount.NONE) return count.label
+    return "${size.label} · ${count.label}"
+}
+
+/**
+ * Names a new template after what it IS — its liner size, count and layout — rather than after the
+ * job it came from, since job identity is exactly what a template drops. Falls back to the document
+ * name the user was already typing when the shaft has no liners to describe.
+ *
+ * The zones use [TEMPLATE_ZONE_NAME_SEPARATOR], so the seed is a filename first and a caption
+ * second: `6in 3 liners A-M-F`.
+ */
+fun suggestedTemplateName(spec: ShaftSpec, documentName: String): String {
+    val size = templateSizeBucket(spec)
+    val count = templateLinerCount(spec)
+    return when {
+        size is TemplateSizeBucket.Inches -> {
+            val zones = linerZoneString(spec)
+                ?.replace(TEMPLATE_ZONE_SEPARATOR, TEMPLATE_ZONE_NAME_SEPARATOR)
+            listOfNotNull("${size.inches}in ${count.label.lowercase()}", zones).joinToString(" ")
+        }
+        count == TemplateLinerCount.NONE ->
+            stripShaftDocExtension(documentName.trim()).ifBlank { "Straight shaft" }
+        else -> stripShaftDocExtension(documentName.trim()).ifBlank { "Shaft template" }
+    }
+}
+
+/**
+ * `base`, or the first `base (n)` that no template already claims.
+ *
+ * A derived seed describes a SHAPE, so two templates of the same shape naturally seed the same
+ * name — and the save dialog would then open pre-loaded with a name whose only outcome is an
+ * overwrite prompt. Ordinals are compared case-insensitively and against the base names (extension
+ * stripped) for the same reason the store's collision check is: one browser row must never fork
+ * into two case-variant files.
+ */
+fun dedupeTemplateName(base: String, existingFilenames: Collection<String>): String {
+    val taken = existingFilenames.map { stripShaftDocExtension(it).lowercase() }.toSet()
+    if (base.lowercase() !in taken) return base
+    var n = 2
+    while ("$base ($n)".lowercase() in taken) n++
+    return "$base ($n)"
+}

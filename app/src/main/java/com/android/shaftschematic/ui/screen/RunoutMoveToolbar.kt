@@ -1,1 +1,72 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5zY3JlZW4KCi8qKgogKiBSdW5vdXRNb3ZlVG9vbGJhciDigJQgdGhlIHN0cmlwIHVuZGVyIHRoZSBSdW5vdXQgdGFiJ3MgY2FudmFzIHdoaWxlIE1vdmUgbW9kZSBpcyBvbi4KICoKICogTmFtZXMgd2hhdCBpcyBzZWxlY3RlZCBhbmQgb2ZmZXJzIOKIki8rIG9uIHRoZSBzZWxlY3RlZCBjb21wb25lbnQsIHNvIGEgc3RhdGlvbiBjYW4gYmUgYWRkZWQKICogb3IgcmVtb3ZlZCB3aGlsZSBsb29raW5nIGF0IHRoZSBidWJibGUgaXQgYWZmZWN0cyByYXRoZXIgdGhhbiBzY3JvbGxpbmcgdG8gdGhlIHN0YXRpb24gcm93cwogKiBhdCB0aGUgZm9vdCBvZiB0aGUgcGFnZS4gVGhlIGJ1dHRvbnMgY2FsbCB0aGUgc3RhdGlvbiBlZGl0b3IncyBvd24gYWN0aW9ucyB3aXRoIHRoZSBlZGl0b3IncwogKiBvd24gY291bnQgKGBzdGF0aW9uQ291bnRGb3JgKSBhbmQg4oiSIHJ1bGUgKGBjYW5SZW1vdmVTdGF0aW9uYCksIHNvIHRoZSB0d28gc3VyZmFjZXMgY2Fubm90IGFjdAogKiBkaWZmZXJlbnRseS4gQSBzdGF0ZWxlc3MgdmlldyDigJQgdGhlIGhvc3Qgb3ducyB0aGUgc2VsZWN0aW9uIGFuZCB0aGUgVmlld01vZGVsIGNhbGxzLgogKi8KCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LlJvdwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5maWxsTWF4V2lkdGgKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwuaWNvbnMuSWNvbnMKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwuaWNvbnMuZmlsbGVkLkFkZAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbC5pY29ucy5maWxsZWQuUmVtb3ZlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5JY29uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5JY29uQnV0dG9uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5NYXRlcmlhbFRoZW1lCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9zYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5BbGlnbm1lbnQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuTW9kaWZpZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucGxhdGZvcm0udGVzdFRhZwoKLyoqCiAqIEBwYXJhbSBzZWxlY3Rpb25MYWJlbCBXaGF0IGlzIHNlbGVjdGVkIOKAlCBzZWUgW21vdmVTZWxlY3Rpb25MYWJlbF0uCiAqIEBwYXJhbSBoYXNTZWxlY3Rpb24gRmFsc2UgZGlzYWJsZXMgYm90aCBidXR0b25zOiDiiJIvKyBhY3Qgb24gYSBjb21wb25lbnQsIGFuZCBub25lIGlzIGNob3Nlbi4KICogQHBhcmFtIGNhblJlbW92ZSBUaGUgc3RhdGlvbiBlZGl0b3IncyDiiJIgcnVsZSBmb3IgdGhlIHNlbGVjdGVkIGNvbXBvbmVudCdzIGN1cnJlbnQgY291bnQuCiAqLwpAQ29tcG9zYWJsZQppbnRlcm5hbCBmdW4gUnVub3V0TW92ZVRvb2xiYXIoCiAgICBzZWxlY3Rpb25MYWJlbDogU3RyaW5nLAogICAgaGFzU2VsZWN0aW9uOiBCb29sZWFuLAogICAgY2FuUmVtb3ZlOiBCb29sZWFuLAogICAgb25SZW1vdmU6ICgpIC0+IFVuaXQsCiAgICBvbkFkZDogKCkgLT4gVW5pdCwKICAgIG1vZGlmaWVyOiBNb2RpZmllciA9IE1vZGlmaWVyLAopIHsKICAgIFJvdygKICAgICAgICBtb2RpZmllciA9IG1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpLAogICAgICAgIHZlcnRpY2FsQWxpZ25tZW50ID0gQWxpZ25tZW50LkNlbnRlclZlcnRpY2FsbHksCiAgICApIHsKICAgICAgICBUZXh0KAogICAgICAgICAgICB0ZXh0ID0gc2VsZWN0aW9uTGFiZWwsCiAgICAgICAgICAgIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmJvZHlNZWRpdW0sCiAgICAgICAgICAgIGNvbG9yID0gaWYgKGhhc1NlbGVjdGlvbikgewogICAgICAgICAgICAgICAgTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2UKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUub25TdXJmYWNlVmFyaWFudAogICAgICAgICAgICB9LAogICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyCiAgICAgICAgICAgICAgICAud2VpZ2h0KDFmKQogICAgICAgICAgICAgICAgLnRlc3RUYWcoInJ1bm91dF9tb3ZlX3NlbGVjdGlvbiIpLAogICAgICAgICkKICAgICAgICBJY29uQnV0dG9uKAogICAgICAgICAgICBvbkNsaWNrID0gb25SZW1vdmUsCiAgICAgICAgICAgIGVuYWJsZWQgPSBoYXNTZWxlY3Rpb24gJiYgY2FuUmVtb3ZlLAogICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLnRlc3RUYWcoInJ1bm91dF9tb3ZlX3JlbW92ZSIpLAogICAgICAgICkgewogICAgICAgICAgICBJY29uKEljb25zLkZpbGxlZC5SZW1vdmUsIGNvbnRlbnREZXNjcmlwdGlvbiA9ICJSZW1vdmUgc3RhdGlvbiIpCiAgICAgICAgfQogICAgICAgIEljb25CdXR0b24oCiAgICAgICAgICAgIG9uQ2xpY2sgPSBvbkFkZCwKICAgICAgICAgICAgZW5hYmxlZCA9IGhhc1NlbGVjdGlvbiwKICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci50ZXN0VGFnKCJydW5vdXRfbW92ZV9hZGQiKSwKICAgICAgICApIHsKICAgICAgICAgICAgSWNvbihJY29ucy5GaWxsZWQuQWRkLCBjb250ZW50RGVzY3JpcHRpb24gPSAiQWRkIHN0YXRpb24iKQogICAgICAgIH0KICAgIH0KfQo=
+package com.android.shaftschematic.ui.screen
+
+/**
+ * RunoutMoveToolbar — the strip under the Runout tab's canvas while Move mode is on.
+ *
+ * Names what is selected and offers −/+ on the selected component, so a station can be added
+ * or removed while looking at the bubble it affects rather than scrolling to the station rows
+ * at the foot of the page. The buttons call the station editor's own actions with the editor's
+ * own count (`stationCountFor`) and − rule (`canRemoveStation`), so the two surfaces cannot act
+ * differently. A stateless view — the host owns the selection and the ViewModel calls.
+ */
+
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Add
+import androidx.compose.material.icons.filled.Remove
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.testTag
+
+/**
+ * @param selectionLabel What is selected — see [moveSelectionLabel].
+ * @param hasSelection False disables both buttons: −/+ act on a component, and none is chosen.
+ * @param canRemove The station editor's − rule for the selected component's current count.
+ */
+@Composable
+internal fun RunoutMoveToolbar(
+    selectionLabel: String,
+    hasSelection: Boolean,
+    canRemove: Boolean,
+    onRemove: () -> Unit,
+    onAdd: () -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    Row(
+        modifier = modifier.fillMaxWidth(),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Text(
+            text = selectionLabel,
+            style = MaterialTheme.typography.bodyMedium,
+            color = if (hasSelection) {
+                MaterialTheme.colorScheme.onSurface
+            } else {
+                MaterialTheme.colorScheme.onSurfaceVariant
+            },
+            modifier = Modifier
+                .weight(1f)
+                .testTag("runout_move_selection"),
+        )
+        IconButton(
+            onClick = onRemove,
+            enabled = hasSelection && canRemove,
+            modifier = Modifier.testTag("runout_move_remove"),
+        ) {
+            Icon(Icons.Filled.Remove, contentDescription = "Remove station")
+        }
+        IconButton(
+            onClick = onAdd,
+            enabled = hasSelection,
+            modifier = Modifier.testTag("runout_move_add"),
+        ) {
+            Icon(Icons.Filled.Add, contentDescription = "Add station")
+        }
+    }
+}

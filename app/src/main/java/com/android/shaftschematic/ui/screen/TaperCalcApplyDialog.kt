@@ -1,1 +1,177 @@
-Ly8gZmlsZTogYXBwL3NyYy9tYWluL2phdmEvY29tL2FuZHJvaWQvc2hhZnRzY2hlbWF0aWMvdWkvc2NyZWVuL1RhcGVyQ2FsY0FwcGx5RGlhbG9nLmt0CnBhY2thZ2UgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudWkuc2NyZWVuCgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5BcnJhbmdlbWVudAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Db2x1bW4KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuUm93CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmZpbGxNYXhXaWR0aAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5wYWRkaW5nCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ucmVtZW1iZXJTY3JvbGxTdGF0ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnNlbGVjdGlvbi5zZWxlY3RhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24udmVydGljYWxTY3JvbGwKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkFsZXJ0RGlhbG9nCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5CdXR0b24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkhvcml6b250YWxEaXZpZGVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5NYXRlcmlhbFRoZW1lCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5SYWRpb0J1dHRvbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuVGV4dAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuVGV4dEJ1dHRvbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5nZXRWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLm11dGFibGVTdGF0ZU9mCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUucmVtZW1iZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5zYXZlYWJsZS5yZW1lbWJlclNhdmVhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuc2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuQWxpZ25tZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnBsYXRmb3JtLnRlc3RUYWcKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuc2VtYW50aWNzLlJvbGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5mb250LkZvbnRXZWlnaHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuU2hhZnRTcGVjCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5pbnB1dC5UYXBlckNhbGNWYWx1ZXMKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnVpLnV0aWwuYnVpbGRUYXBlclRpdGxlQnlJZAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudXRpbC5Vbml0U3lzdGVtCgppbnRlcm5hbCBjb25zdCB2YWwgVEFQRVJfQ0FMQ19BUFBMWV9ESUFMT0dfVEFHID0gInRhcGVyX2NhbGNfYXBwbHlfZGlhbG9nIgppbnRlcm5hbCBjb25zdCB2YWwgVEFQRVJfQ0FMQ19BUFBMWV9DT05GSVJNX1RBRyA9ICJ0YXBlcl9jYWxjX2FwcGx5X2NvbmZpcm0iCmludGVybmFsIGNvbnN0IHZhbCBUQVBFUl9DQUxDX0FQUExZX0JBQ0tfVEFHID0gInRhcGVyX2NhbGNfYXBwbHlfYmFjayIKCi8qKgogKiBBc2tzIHdoZXJlIGEgc29sdmVkIHRhcGVyIGdvZXMgYW5kIHNob3dzIHdoYXQgdGhlIHdyaXRlIHdvdWxkIGNoYW5nZSwgYmVmb3JlIGl0IGhhcHBlbnM6IGEKICogY2FsY3VsYXRvciB3cml0aW5nIGludG8gYSBqb2IgaXMgYSBuZXcgdGhpbmcgZm9yIGl0IHRvIGRvLCBzbyBub3RoaW5nIGxhbmRzIG9uIHRoZSBmaXJzdCB0YXAuCiAqIFRoZSBsaXN0IGlzIGV2ZXJ5IHRhcGVyIG9uIHRoZSBkcmF3aW5nIHBsdXMgYSBuZXcgdGFwZXIgYXQgZWFjaCBlbmQgdGhhdCBoYXMgbm9uZSwgc28gYSBzaGFmdAogKiB3aXRoIG5vIHRhcGVyIGlzIGFza2VkIG9ubHkgd2hpY2ggZW5kLiBCYWNrIHJldHVybnMgdG8gdGhlIGNhbGN1bGF0b3Igd2l0aCBpdHMgZW50cmllcyBpbnRhY3QuCiAqCiAqIEFsbCBjb250ZW50IGNvbWVzIGZyb20gdGhlIHB1cmUgcGxhbiBpbiBbcGxhblRhcGVyQ2FsY0FwcGx5XS4KICovCkBDb21wb3NhYmxlCmludGVybmFsIGZ1biBUYXBlckNhbGNBcHBseURpYWxvZygKICAgIHNwZWM6IFNoYWZ0U3BlYywKICAgIHZhbHVlczogVGFwZXJDYWxjVmFsdWVzLAogICAgZW50cnlVbml0OiBVbml0U3lzdGVtLAogICAgZG9jdW1lbnRVbml0OiBVbml0U3lzdGVtLAogICAgc2VsZWN0ZWRDb21wb25lbnRJZDogU3RyaW5nPywKICAgIC8qKiBOYW1lcyB0aGUgZHJhd2luZyB0aGUgd3JpdGUgbGFuZHMgb24sIG9uY2UgdGhlIGRvY3VtZW50IGhhcyB0d287IGBudWxsYCB3aGlsZSBpdCBoYXMgb25lLiAqLwogICAgZHJhd2luZ0xhYmVsOiBTdHJpbmc/LAogICAgb25Db25maXJtOiAoVGFwZXJDYWxjQ2hvaWNlKSAtPiBVbml0LAogICAgb25CYWNrOiAoKSAtPiBVbml0LAopIHsKICAgIHZhbCBjaG9pY2VzID0gcmVtZW1iZXIoc3BlYykgeyB0YXBlckNhbGNDaG9pY2VzKHNwZWMpIH0KICAgIHZhbCB0aXRsZXMgPSByZW1lbWJlcihzcGVjKSB7IGJ1aWxkVGFwZXJUaXRsZUJ5SWQoc3BlYykgfQogICAgdmFyIGNob3NlbktleSBieSByZW1lbWJlclNhdmVhYmxlIHsKICAgICAgICBtdXRhYmxlU3RhdGVPZihkZWZhdWx0VGFwZXJDYWxjQ2hvaWNlKGNob2ljZXMsIHNlbGVjdGVkQ29tcG9uZW50SWQpPy5rZXkpCiAgICB9CiAgICB2YWwgY2hvc2VuID0gY2hvaWNlcy5maXJzdE9yTnVsbCB7IGl0LmtleSA9PSBjaG9zZW5LZXkgfQogICAgdmFsIHBsYW4gPSByZW1lbWJlcihzcGVjLCBjaG9zZW4sIHZhbHVlcywgZW50cnlVbml0LCBkb2N1bWVudFVuaXQpIHsKICAgICAgICBjaG9zZW4/LmxldCB7IHBsYW5UYXBlckNhbGNBcHBseShzcGVjLCBpdCwgdmFsdWVzLCBlbnRyeVVuaXQsIGRvY3VtZW50VW5pdCkgfQogICAgfQogICAgdmFsIGhhc1RhcGVyID0gc3BlYy50YXBlcnMuaXNOb3RFbXB0eSgpCgogICAgQWxlcnREaWFsb2coCiAgICAgICAgb25EaXNtaXNzUmVxdWVzdCA9IG9uQmFjaywKICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLnRlc3RUYWcoVEFQRVJfQ0FMQ19BUFBMWV9ESUFMT0dfVEFHKSwKICAgICAgICB0aXRsZSA9IHsgVGV4dCgiQXBwbHkgdG8gc2hhZnQiKSB9LAogICAgICAgIHRleHQgPSB7CiAgICAgICAgICAgIENvbHVtbigKICAgICAgICAgICAgICAgIE1vZGlmaWVyLnZlcnRpY2FsU2Nyb2xsKHJlbWVtYmVyU2Nyb2xsU3RhdGUoKSksCiAgICAgICAgICAgICAgICB2ZXJ0aWNhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnkoOC5kcCksCiAgICAgICAgICAgICkgewogICAgICAgICAgICAgICAgZHJhd2luZ0xhYmVsPy5sZXQgewogICAgICAgICAgICAgICAgICAgIFRleHQoaXQsIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmxhYmVsTGFyZ2UpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBUZXh0KAogICAgICAgICAgICAgICAgICAgIGlmIChoYXNUYXBlcikgIldoaWNoIHRhcGVyIGdldHMgdGhlc2UgdmFsdWVzPyIKICAgICAgICAgICAgICAgICAgICBlbHNlICJUaGlzIHNoYWZ0IGhhcyBubyB0YXBlciB5ZXQuIEFkZCBvbmUgYXQgd2hpY2ggZW5kPyIsCiAgICAgICAgICAgICAgICAgICAgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkuYm9keU1lZGl1bSwKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIGlmIChzcGVjLm92ZXJhbGxMZW5ndGhNbSA8PSAwZikgewogICAgICAgICAgICAgICAgICAgIFRleHQoCiAgICAgICAgICAgICAgICAgICAgICAgICJFbnRlciB0aGUgb3ZlcmFsbCBsZW5ndGggdG8gYWRkIGEgdGFwZXIgYXQgdGhlIEZXRCBlbmQuIiwKICAgICAgICAgICAgICAgICAgICAgICAgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkuYm9keVNtYWxsLAogICAgICAgICAgICAgICAgICAgICAgICBjb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUub25TdXJmYWNlVmFyaWFudCwKICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBDb2x1bW4gewogICAgICAgICAgICAgICAgICAgIGNob2ljZXMuZm9yRWFjaCB7IGNob2ljZSAtPgogICAgICAgICAgICAgICAgICAgICAgICBDaG9pY2VSb3coCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBsYWJlbCA9IHdoZW4gKGNob2ljZSkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlzIFRhcGVyQ2FsY0Nob2ljZS5FeGlzdGluZyAtPiB0aXRsZXNbY2hvaWNlLnRhcGVySWRdID86ICJUYXBlciIKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBpcyBUYXBlckNhbGNDaG9pY2UuTmV3QXRFbmQgLT4gIk5ldyB0YXBlciBhdCB0aGUgJHtjaG9pY2Uuc2lkZS5uYW1lfSBlbmQiCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgc2VsZWN0ZWQgPSBjaG9pY2Uua2V5ID09IGNob3NlbktleSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRhZyA9ICJ0YXBlcl9jYWxjX2Nob2ljZV8ke2Nob2ljZS5rZXl9IiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIG9uU2VsZWN0ID0geyBjaG9zZW5LZXkgPSBjaG9pY2Uua2V5IH0sCiAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBwbGFuPy5sZXQgeyBwIC0+CiAgICAgICAgICAgICAgICAgICAgSG9yaXpvbnRhbERpdmlkZXIoKQogICAgICAgICAgICAgICAgICAgIHAucm93cy5mb3JFYWNoIHsgQ2hhbmdlUm93KGl0KSB9CiAgICAgICAgICAgICAgICAgICAgVGV4dCgKICAgICAgICAgICAgICAgICAgICAgICAgcC5ub3RlLAogICAgICAgICAgICAgICAgICAgICAgICBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5ib2R5U21hbGwsCiAgICAgICAgICAgICAgICAgICAgICAgIGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2VWYXJpYW50LAogICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICBwLndhcm5pbmdzLmZvckVhY2ggeyB3YXJuaW5nIC0+CiAgICAgICAgICAgICAgICAgICAgICAgIFRleHQoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB3YXJuaW5nLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkuYm9keVNtYWxsLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgY29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLmVycm9yLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci50ZXN0VGFnKCJ0YXBlcl9jYWxjX2FwcGx5X3dhcm5pbmciKSwKICAgICAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0sCiAgICAgICAgY29uZmlybUJ1dHRvbiA9IHsKICAgICAgICAgICAgQnV0dG9uKAogICAgICAgICAgICAgICAgb25DbGljayA9IHsgY2hvc2VuPy5sZXQob25Db25maXJtKSB9LAogICAgICAgICAgICAgICAgZW5hYmxlZCA9IHBsYW4gIT0gbnVsbCwKICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIudGVzdFRhZyhUQVBFUl9DQUxDX0FQUExZX0NPTkZJUk1fVEFHKSwKICAgICAgICAgICAgKSB7CiAgICAgICAgICAgICAgICBUZXh0KGlmIChjaG9zZW4gaXMgVGFwZXJDYWxjQ2hvaWNlLk5ld0F0RW5kKSAiQWRkIHRhcGVyIiBlbHNlICJBcHBseSIpCiAgICAgICAgICAgIH0KICAgICAgICB9LAogICAgICAgIGRpc21pc3NCdXR0b24gPSB7CiAgICAgICAgICAgIFRleHRCdXR0b24ob25DbGljayA9IG9uQmFjaywgbW9kaWZpZXIgPSBNb2RpZmllci50ZXN0VGFnKFRBUEVSX0NBTENfQVBQTFlfQkFDS19UQUcpKSB7CiAgICAgICAgICAgICAgICBUZXh0KCJCYWNrIikKICAgICAgICAgICAgfQogICAgICAgIH0sCiAgICApCn0KCkBDb21wb3NhYmxlCnByaXZhdGUgZnVuIENob2ljZVJvdyhsYWJlbDogU3RyaW5nLCBzZWxlY3RlZDogQm9vbGVhbiwgdGFnOiBTdHJpbmcsIG9uU2VsZWN0OiAoKSAtPiBVbml0KSB7CiAgICBSb3coCiAgICAgICAgTW9kaWZpZXIKICAgICAgICAgICAgLmZpbGxNYXhXaWR0aCgpCiAgICAgICAgICAgIC5zZWxlY3RhYmxlKHNlbGVjdGVkID0gc2VsZWN0ZWQsIHJvbGUgPSBSb2xlLlJhZGlvQnV0dG9uLCBvbkNsaWNrID0gb25TZWxlY3QpCiAgICAgICAgICAgIC50ZXN0VGFnKHRhZykKICAgICAgICAgICAgLnBhZGRpbmcodmVydGljYWwgPSA0LmRwKSwKICAgICAgICB2ZXJ0aWNhbEFsaWdubWVudCA9IEFsaWdubWVudC5DZW50ZXJWZXJ0aWNhbGx5LAogICAgICAgIGhvcml6b250YWxBcnJhbmdlbWVudCA9IEFycmFuZ2VtZW50LnNwYWNlZEJ5KDguZHApLAogICAgKSB7CiAgICAgICAgLy8gVGhlIHJvdyBvd25zIHRoZSBjbGljayBhbmQgdGhlIHNlbWFudGljcywgc28gdGhlIGJ1dHRvbiBpdHNlbGYgdGFrZXMgbmVpdGhlci4KICAgICAgICBSYWRpb0J1dHRvbihzZWxlY3RlZCA9IHNlbGVjdGVkLCBvbkNsaWNrID0gbnVsbCkKICAgICAgICBUZXh0KGxhYmVsLCBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5ib2R5TGFyZ2UpCiAgICB9Cn0KCi8qKiBgTGVuZ3RoIChpbikgICAxMSAxLzIg4oaSIDEyYDsgYSB2YWx1ZSB0aGUgd3JpdGUgZG9lcyBub3QgY2hhbmdlIHJlYWRzIG9uY2UsIG5vdCBhcyBgMTIg4oaSIDEyYC4gKi8KQENvbXBvc2FibGUKcHJpdmF0ZSBmdW4gQ2hhbmdlUm93KHJvdzogVGFwZXJDYWxjQ2hhbmdlUm93KSB7CiAgICB2YWwgY2hhbmdlZCA9IHJvdy5iZWZvcmUgIT0gbnVsbCAmJiByb3cuYmVmb3JlICE9IHJvdy5hZnRlcgogICAgUm93KE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpLCBob3Jpem9udGFsQXJyYW5nZW1lbnQgPSBBcnJhbmdlbWVudC5TcGFjZUJldHdlZW4pIHsKICAgICAgICBUZXh0KAogICAgICAgICAgICByb3cubGFiZWwsCiAgICAgICAgICAgIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmJvZHlNZWRpdW0sCiAgICAgICAgICAgIGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2VWYXJpYW50LAogICAgICAgICkKICAgICAgICBUZXh0KAogICAgICAgICAgICBpZiAoY2hhbmdlZCkgIiR7cm93LmJlZm9yZX0g4oaSICR7cm93LmFmdGVyfSIgZWxzZSByb3cuYWZ0ZXIsCiAgICAgICAgICAgIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmJvZHlNZWRpdW0sCiAgICAgICAgICAgIGZvbnRXZWlnaHQgPSBpZiAoY2hhbmdlZCkgRm9udFdlaWdodC5TZW1pQm9sZCBlbHNlIEZvbnRXZWlnaHQuTm9ybWFsLAogICAgICAgICkKICAgIH0KfQo=
+// file: app/src/main/java/com/android/shaftschematic/ui/screen/TaperCalcApplyDialog.kt
+package com.android.shaftschematic.ui.screen
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.selection.selectable
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.Button
+import androidx.compose.material3.HorizontalDivider
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.RadioButton
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
+import com.android.shaftschematic.model.ShaftSpec
+import com.android.shaftschematic.ui.input.TaperCalcValues
+import com.android.shaftschematic.ui.util.buildTaperTitleById
+import com.android.shaftschematic.util.UnitSystem
+
+internal const val TAPER_CALC_APPLY_DIALOG_TAG = "taper_calc_apply_dialog"
+internal const val TAPER_CALC_APPLY_CONFIRM_TAG = "taper_calc_apply_confirm"
+internal const val TAPER_CALC_APPLY_BACK_TAG = "taper_calc_apply_back"
+
+/**
+ * Asks where a solved taper goes and shows what the write would change, before it happens: a
+ * calculator writing into a job is a new thing for it to do, so nothing lands on the first tap.
+ * The list is every taper on the drawing plus a new taper at each end that has none, so a shaft
+ * with no taper is asked only which end. Back returns to the calculator with its entries intact.
+ *
+ * All content comes from the pure plan in [planTaperCalcApply].
+ */
+@Composable
+internal fun TaperCalcApplyDialog(
+    spec: ShaftSpec,
+    values: TaperCalcValues,
+    entryUnit: UnitSystem,
+    documentUnit: UnitSystem,
+    selectedComponentId: String?,
+    /** Names the drawing the write lands on, once the document has two; `null` while it has one. */
+    drawingLabel: String?,
+    onConfirm: (TaperCalcChoice) -> Unit,
+    onBack: () -> Unit,
+) {
+    val choices = remember(spec) { taperCalcChoices(spec) }
+    val titles = remember(spec) { buildTaperTitleById(spec) }
+    var chosenKey by rememberSaveable {
+        mutableStateOf(defaultTaperCalcChoice(choices, selectedComponentId)?.key)
+    }
+    val chosen = choices.firstOrNull { it.key == chosenKey }
+    val plan = remember(spec, chosen, values, entryUnit, documentUnit) {
+        chosen?.let { planTaperCalcApply(spec, it, values, entryUnit, documentUnit) }
+    }
+    val hasTaper = spec.tapers.isNotEmpty()
+
+    AlertDialog(
+        onDismissRequest = onBack,
+        modifier = Modifier.testTag(TAPER_CALC_APPLY_DIALOG_TAG),
+        title = { Text("Apply to shaft") },
+        text = {
+            Column(
+                Modifier.verticalScroll(rememberScrollState()),
+                verticalArrangement = Arrangement.spacedBy(8.dp),
+            ) {
+                drawingLabel?.let {
+                    Text(it, style = MaterialTheme.typography.labelLarge)
+                }
+                Text(
+                    if (hasTaper) "Which taper gets these values?"
+                    else "This shaft has no taper yet. Add one at which end?",
+                    style = MaterialTheme.typography.bodyMedium,
+                )
+                if (spec.overallLengthMm <= 0f) {
+                    Text(
+                        "Enter the overall length to add a taper at the FWD end.",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                }
+                Column {
+                    choices.forEach { choice ->
+                        ChoiceRow(
+                            label = when (choice) {
+                                is TaperCalcChoice.Existing -> titles[choice.taperId] ?: "Taper"
+                                is TaperCalcChoice.NewAtEnd -> "New taper at the ${choice.side.name} end"
+                            },
+                            selected = choice.key == chosenKey,
+                            tag = "taper_calc_choice_${choice.key}",
+                            onSelect = { chosenKey = choice.key },
+                        )
+                    }
+                }
+                plan?.let { p ->
+                    HorizontalDivider()
+                    p.rows.forEach { ChangeRow(it) }
+                    Text(
+                        p.note,
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                    p.warnings.forEach { warning ->
+                        Text(
+                            warning,
+                            style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.error,
+                            modifier = Modifier.testTag("taper_calc_apply_warning"),
+                        )
+                    }
+                }
+            }
+        },
+        confirmButton = {
+            Button(
+                onClick = { chosen?.let(onConfirm) },
+                enabled = plan != null,
+                modifier = Modifier.testTag(TAPER_CALC_APPLY_CONFIRM_TAG),
+            ) {
+                Text(if (chosen is TaperCalcChoice.NewAtEnd) "Add taper" else "Apply")
+            }
+        },
+        dismissButton = {
+            TextButton(onClick = onBack, modifier = Modifier.testTag(TAPER_CALC_APPLY_BACK_TAG)) {
+                Text("Back")
+            }
+        },
+    )
+}
+
+@Composable
+private fun ChoiceRow(label: String, selected: Boolean, tag: String, onSelect: () -> Unit) {
+    Row(
+        Modifier
+            .fillMaxWidth()
+            .selectable(selected = selected, role = Role.RadioButton, onClick = onSelect)
+            .testTag(tag)
+            .padding(vertical = 4.dp),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(8.dp),
+    ) {
+        // The row owns the click and the semantics, so the button itself takes neither.
+        RadioButton(selected = selected, onClick = null)
+        Text(label, style = MaterialTheme.typography.bodyLarge)
+    }
+}
+
+/** `Length (in)   11 1/2 → 12`; a value the write does not change reads once, not as `12 → 12`. */
+@Composable
+private fun ChangeRow(row: TaperCalcChangeRow) {
+    val changed = row.before != null && row.before != row.after
+    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
+        Text(
+            row.label,
+            style = MaterialTheme.typography.bodyMedium,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+        )
+        Text(
+            if (changed) "${row.before} → ${row.after}" else row.after,
+            style = MaterialTheme.typography.bodyMedium,
+            fontWeight = if (changed) FontWeight.SemiBold else FontWeight.Normal,
+        )
+    }
+}

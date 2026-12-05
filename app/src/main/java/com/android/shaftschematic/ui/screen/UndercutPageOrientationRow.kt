@@ -1,1 +1,78 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5zY3JlZW4KCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkFycmFuZ2VtZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkNvbHVtbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5maWxsTWF4V2lkdGgKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLk1hdGVyaWFsVGhlbWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlRleHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnBsYXRmb3JtLnRlc3RUYWcKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuVW5kZXJjdXRQYWdlT3JpZW50YXRpb24KaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnV0aWwuUGRmUGFnZU9yaWVudGF0aW9uCgovKioKICogVGhlIHVuZGVyY3V0IHNoZWV0J3MgcGVyLWpvYiAiUGFnZSIgY29udHJvbCDigJQgQXV0byB8IExhbmRzY2FwZSB8IFBvcnRyYWl0LCB3cml0aW5nCiAqIFtjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbC5VbmRlcmN1dFJlY29yZC5wYWdlT3JpZW50YXRpb25dLiBPTkUgY29tcG9zYWJsZSBiZWhpbmQgdGhlCiAqIHRhYidzIERyYXdpbmcgc2V0dGluZ3MgYW5kIHRoZSB1bmRlcmN1dCBvcHRpb25zIHBhbmVsLCBzbyB0aGUgdHdvIHJlYWQgYWxpa2UuCiAqCiAqIFtzdHJpcENvdW50XSBhbmQgW3Jlc29sdmVkXSBhcmUgd2hhdCB0aGUgcHJpbnQgcGF0aCBjb21wdXRlcyAoYHVuZGVyY3V0U2hlZXRTdHJpcENvdW50YCAvCiAqIGB1bmRlcmN1dFNoZWV0T3JpZW50YXRpb25gLCBibGFuayBkcmFmdCBpbmNsdWRlZCksIHNvIHRoZSBjYXB0aW9uIG5hbWVzIHRoZSBwYWdlIHRoYXQgd2lsbAogKiBhY3R1YWxseSBwcmludC4gSXQgaXMgYSBwZXItam9iIGNvbnRyb2wsIHNvIGl0cyBjYXB0aW9uIGVuZHMgIlNhdmVkIHdpdGggdGhpcyBqb2IuIiDigJQgdGhlCiAqIG1hcmtlciBldmVyeSBwZXItam9iIGNvbnRyb2wgY2FycmllcyBvbiBhIHNoZWV0IHdob3NlIG90aGVyIHJvd3MgYXJlIGFwcC13aWRlLgogKi8KQENvbXBvc2FibGUKaW50ZXJuYWwgZnVuIFVuZGVyY3V0UGFnZU9yaWVudGF0aW9uUm93KAogICAgY2hvaWNlOiBVbmRlcmN1dFBhZ2VPcmllbnRhdGlvbiwKICAgIHN0cmlwQ291bnQ6IEludCwKICAgIHJlc29sdmVkOiBQZGZQYWdlT3JpZW50YXRpb24sCiAgICBvbkNob29zZTogKFVuZGVyY3V0UGFnZU9yaWVudGF0aW9uKSAtPiBVbml0LAogICAgbW9kaWZpZXI6IE1vZGlmaWVyID0gTW9kaWZpZXIsCikgewogICAgQ29sdW1uKG1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpLCB2ZXJ0aWNhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnkoNC5kcCkpIHsKICAgICAgICBUZXh0KCJQYWdlIiwgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkuYm9keUxhcmdlKQogICAgICAgIENoaXBGbG93Um93IHsKICAgICAgICAgICAgVW5kZXJjdXRQYWdlT3JpZW50YXRpb24uZW50cmllcy5mb3JFYWNoIHsgbyAtPgogICAgICAgICAgICAgICAgV2VhckNoaXAoCiAgICAgICAgICAgICAgICAgICAgbGFiZWwgPSB1bmRlcmN1dFBhZ2VPcmllbnRhdGlvbkxhYmVsKG8pLAogICAgICAgICAgICAgICAgICAgIHNlbGVjdGVkID0gY2hvaWNlID09IG8sCiAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci50ZXN0VGFnKHVuZGVyY3V0UGFnZU9yaWVudGF0aW9uVGVzdFRhZyhvKSksCiAgICAgICAgICAgICAgICApIHsgb25DaG9vc2UobykgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIFRleHQoCiAgICAgICAgICAgIHVuZGVyY3V0UGFnZU9yaWVudGF0aW9uQ2FwdGlvbihjaG9pY2UsIHN0cmlwQ291bnQsIHJlc29sdmVkKSwKICAgICAgICAgICAgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkuYm9keVNtYWxsLAogICAgICAgICAgICBjb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUub25TdXJmYWNlVmFyaWFudCwKICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci50ZXN0VGFnKCJ1bmRlcmN1dF9wYWdlX2NhcHRpb24iKSwKICAgICAgICApCiAgICB9Cn0KCi8qKiBUaGUgY2hpcCBsYWJlbCBmb3IgW29dLiAqLwppbnRlcm5hbCBmdW4gdW5kZXJjdXRQYWdlT3JpZW50YXRpb25MYWJlbChvOiBVbmRlcmN1dFBhZ2VPcmllbnRhdGlvbik6IFN0cmluZyA9IHdoZW4gKG8pIHsKICAgIFVuZGVyY3V0UGFnZU9yaWVudGF0aW9uLkFVVE8gLT4gIkF1dG8iCiAgICBVbmRlcmN1dFBhZ2VPcmllbnRhdGlvbi5MQU5EU0NBUEUgLT4gIkxhbmRzY2FwZSIKICAgIFVuZGVyY3V0UGFnZU9yaWVudGF0aW9uLlBPUlRSQUlUIC0+ICJQb3J0cmFpdCIKfQoKLyoqIFRoZSBjaGlwJ3MgdGVzdCB0YWcgZm9yIFtvXTogYHVuZGVyY3V0X3BhZ2VfYXV0b2AgLyBgX2xhbmRzY2FwZWAgLyBgX3BvcnRyYWl0YC4gKi8KaW50ZXJuYWwgZnVuIHVuZGVyY3V0UGFnZU9yaWVudGF0aW9uVGVzdFRhZyhvOiBVbmRlcmN1dFBhZ2VPcmllbnRhdGlvbik6IFN0cmluZyA9CiAgICAidW5kZXJjdXRfcGFnZV8iICsgby5uYW1lLmxvd2VyY2FzZSgpCgovKioKICogVGhlIGNhcHRpb24gdW5kZXIgdGhlICJQYWdlIiBjaGlwcy4gQVVUTyBleHBsYWlucyB0aGUgcnVsZSBhbmQgbmFtZXMgdGhlIHBhZ2UgdGhpcyBzaGVldCBwcmludHMKICogd2l0aCBpdHMgc2VjdGlvbiBjb3VudDsgYSBmb3JjZWQgc2hhcGUgbmVlZHMgb25seSB0aGUgcGVyLWpvYiBtYXJrZXIuCiAqLwppbnRlcm5hbCBmdW4gdW5kZXJjdXRQYWdlT3JpZW50YXRpb25DYXB0aW9uKAogICAgY2hvaWNlOiBVbmRlcmN1dFBhZ2VPcmllbnRhdGlvbiwKICAgIHN0cmlwQ291bnQ6IEludCwKICAgIHJlc29sdmVkOiBQZGZQYWdlT3JpZW50YXRpb24sCik6IFN0cmluZyB7CiAgICBpZiAoY2hvaWNlICE9IFVuZGVyY3V0UGFnZU9yaWVudGF0aW9uLkFVVE8pIHJldHVybiAiU2F2ZWQgd2l0aCB0aGlzIGpvYi4iCiAgICB2YWwgcGFnZSA9IGlmIChyZXNvbHZlZCA9PSBQZGZQYWdlT3JpZW50YXRpb24uUE9SVFJBSVQpICJwb3J0cmFpdCIgZWxzZSAibGFuZHNjYXBlIgogICAgdmFsIHNlY3Rpb25zID0gaWYgKHN0cmlwQ291bnQgPT0gMSkgIjEgc2VjdGlvbiIgZWxzZSAiJHN0cmlwQ291bnQgc2VjdGlvbnMiCiAgICByZXR1cm4gIkF1dG86IG9uZSBvciB0d28gc2VjdGlvbnMgcHJpbnQgbGFuZHNjYXBlOyB0aHJlZSBvciBtb3JlIHN0YWNrIG9uIGEgcG9ydHJhaXQgcGFnZSDigJQgIiArCiAgICAgICAgInRoaXMgc2hlZXQgcHJpbnRzICRwYWdlICgkc2VjdGlvbnMpLiBTYXZlZCB3aXRoIHRoaXMgam9iLiIKfQo=
+package com.android.shaftschematic.ui.screen
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.unit.dp
+import com.android.shaftschematic.model.UndercutPageOrientation
+import com.android.shaftschematic.util.PdfPageOrientation
+
+/**
+ * The undercut sheet's per-job "Page" control — Auto | Landscape | Portrait, writing
+ * [com.android.shaftschematic.model.UndercutRecord.pageOrientation]. ONE composable behind the
+ * tab's Drawing settings and the undercut options panel, so the two read alike.
+ *
+ * [stripCount] and [resolved] are what the print path computes (`undercutSheetStripCount` /
+ * `undercutSheetOrientation`, blank draft included), so the caption names the page that will
+ * actually print. It is a per-job control, so its caption ends "Saved with this job." — the
+ * marker every per-job control carries on a sheet whose other rows are app-wide.
+ */
+@Composable
+internal fun UndercutPageOrientationRow(
+    choice: UndercutPageOrientation,
+    stripCount: Int,
+    resolved: PdfPageOrientation,
+    onChoose: (UndercutPageOrientation) -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    Column(modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+        Text("Page", style = MaterialTheme.typography.bodyLarge)
+        ChipFlowRow {
+            UndercutPageOrientation.entries.forEach { o ->
+                WearChip(
+                    label = undercutPageOrientationLabel(o),
+                    selected = choice == o,
+                    modifier = Modifier.testTag(undercutPageOrientationTestTag(o)),
+                ) { onChoose(o) }
+            }
+        }
+        Text(
+            undercutPageOrientationCaption(choice, stripCount, resolved),
+            style = MaterialTheme.typography.bodySmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+            modifier = Modifier.testTag("undercut_page_caption"),
+        )
+    }
+}
+
+/** The chip label for [o]. */
+internal fun undercutPageOrientationLabel(o: UndercutPageOrientation): String = when (o) {
+    UndercutPageOrientation.AUTO -> "Auto"
+    UndercutPageOrientation.LANDSCAPE -> "Landscape"
+    UndercutPageOrientation.PORTRAIT -> "Portrait"
+}
+
+/** The chip's test tag for [o]: `undercut_page_auto` / `_landscape` / `_portrait`. */
+internal fun undercutPageOrientationTestTag(o: UndercutPageOrientation): String =
+    "undercut_page_" + o.name.lowercase()
+
+/**
+ * The caption under the "Page" chips. AUTO explains the rule and names the page this sheet prints
+ * with its section count; a forced shape needs only the per-job marker.
+ */
+internal fun undercutPageOrientationCaption(
+    choice: UndercutPageOrientation,
+    stripCount: Int,
+    resolved: PdfPageOrientation,
+): String {
+    if (choice != UndercutPageOrientation.AUTO) return "Saved with this job."
+    val page = if (resolved == PdfPageOrientation.PORTRAIT) "portrait" else "landscape"
+    val sections = if (stripCount == 1) "1 section" else "$stripCount sections"
+    return "Auto: one or two sections print landscape; three or more stack on a portrait page — " +
+        "this sheet prints $page ($sections). Saved with this job."
+}

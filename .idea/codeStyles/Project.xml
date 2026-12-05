@@ -1,1 +1,158 @@
-PGNvbXBvbmVudCBuYW1lPSJQcm9qZWN0Q29kZVN0eWxlQ29uZmlndXJhdGlvbiI+CiAgPGNvZGVfc2NoZW1lIG5hbWU9IlByb2plY3QiIHZlcnNpb249IjE3MyI+CiAgICA8SmF2YUNvZGVTdHlsZVNldHRpbmdzPgogICAgICA8b3B0aW9uIG5hbWU9IklNUE9SVF9MQVlPVVRfVEFCTEUiPgogICAgICAgIDx2YWx1ZT4KICAgICAgICAgIDxwYWNrYWdlIG5hbWU9IiIgd2l0aFN1YnBhY2thZ2VzPSJ0cnVlIiBzdGF0aWM9ImZhbHNlIiBtb2R1bGU9InRydWUiIC8+CiAgICAgICAgICA8cGFja2FnZSBuYW1lPSJhbmRyb2lkIiB3aXRoU3VicGFja2FnZXM9InRydWUiIHN0YXRpYz0idHJ1ZSIgLz4KICAgICAgICAgIDxwYWNrYWdlIG5hbWU9ImFuZHJvaWR4IiB3aXRoU3VicGFja2FnZXM9InRydWUiIHN0YXRpYz0idHJ1ZSIgLz4KICAgICAgICAgIDxwYWNrYWdlIG5hbWU9ImNvbSIgd2l0aFN1YnBhY2thZ2VzPSJ0cnVlIiBzdGF0aWM9InRydWUiIC8+CiAgICAgICAgICA8cGFja2FnZSBuYW1lPSJqdW5pdCIgd2l0aFN1YnBhY2thZ2VzPSJ0cnVlIiBzdGF0aWM9InRydWUiIC8+CiAgICAgICAgICA8cGFja2FnZSBuYW1lPSJuZXQiIHdpdGhTdWJwYWNrYWdlcz0idHJ1ZSIgc3RhdGljPSJ0cnVlIiAvPgogICAgICAgICAgPHBhY2thZ2UgbmFtZT0ib3JnIiB3aXRoU3VicGFja2FnZXM9InRydWUiIHN0YXRpYz0idHJ1ZSIgLz4KICAgICAgICAgIDxwYWNrYWdlIG5hbWU9ImphdmEiIHdpdGhTdWJwYWNrYWdlcz0idHJ1ZSIgc3RhdGljPSJ0cnVlIiAvPgogICAgICAgICAgPHBhY2thZ2UgbmFtZT0iamF2YXgiIHdpdGhTdWJwYWNrYWdlcz0idHJ1ZSIgc3RhdGljPSJ0cnVlIiAvPgogICAgICAgICAgPHBhY2thZ2UgbmFtZT0iIiB3aXRoU3VicGFja2FnZXM9InRydWUiIHN0YXRpYz0idHJ1ZSIgLz4KICAgICAgICAgIDxlbXB0eUxpbmUgLz4KICAgICAgICAgIDxwYWNrYWdlIG5hbWU9ImFuZHJvaWQiIHdpdGhTdWJwYWNrYWdlcz0idHJ1ZSIgc3RhdGljPSJmYWxzZSIgLz4KICAgICAgICAgIDxlbXB0eUxpbmUgLz4KICAgICAgICAgIDxwYWNrYWdlIG5hbWU9ImFuZHJvaWR4IiB3aXRoU3VicGFja2FnZXM9InRydWUiIHN0YXRpYz0iZmFsc2UiIC8+CiAgICAgICAgICA8ZW1wdHlMaW5lIC8+CiAgICAgICAgICA8cGFja2FnZSBuYW1lPSJjb20iIHdpdGhTdWJwYWNrYWdlcz0idHJ1ZSIgc3RhdGljPSJmYWxzZSIgLz4KICAgICAgICAgIDxlbXB0eUxpbmUgLz4KICAgICAgICAgIDxwYWNrYWdlIG5hbWU9Imp1bml0IiB3aXRoU3VicGFja2FnZXM9InRydWUiIHN0YXRpYz0iZmFsc2UiIC8+CiAgICAgICAgICA8ZW1wdHlMaW5lIC8+CiAgICAgICAgICA8cGFja2FnZSBuYW1lPSJuZXQiIHdpdGhTdWJwYWNrYWdlcz0idHJ1ZSIgc3RhdGljPSJmYWxzZSIgLz4KICAgICAgICAgIDxlbXB0eUxpbmUgLz4KICAgICAgICAgIDxwYWNrYWdlIG5hbWU9Im9yZyIgd2l0aFN1YnBhY2thZ2VzPSJ0cnVlIiBzdGF0aWM9ImZhbHNlIiAvPgogICAgICAgICAgPGVtcHR5TGluZSAvPgogICAgICAgICAgPHBhY2thZ2UgbmFtZT0iamF2YSIgd2l0aFN1YnBhY2thZ2VzPSJ0cnVlIiBzdGF0aWM9ImZhbHNlIiAvPgogICAgICAgICAgPGVtcHR5TGluZSAvPgogICAgICAgICAgPHBhY2thZ2UgbmFtZT0iamF2YXgiIHdpdGhTdWJwYWNrYWdlcz0idHJ1ZSIgc3RhdGljPSJmYWxzZSIgLz4KICAgICAgICAgIDxlbXB0eUxpbmUgLz4KICAgICAgICAgIDxwYWNrYWdlIG5hbWU9IiIgd2l0aFN1YnBhY2thZ2VzPSJ0cnVlIiBzdGF0aWM9ImZhbHNlIiAvPgogICAgICAgICAgPGVtcHR5TGluZSAvPgogICAgICAgIDwvdmFsdWU+CiAgICAgIDwvb3B0aW9uPgogICAgPC9KYXZhQ29kZVN0eWxlU2V0dGluZ3M+CiAgICA8SmV0Q29kZVN0eWxlU2V0dGluZ3M+CiAgICAgIDxvcHRpb24gbmFtZT0iQ09ERV9TVFlMRV9ERUZBVUxUUyIgdmFsdWU9IktPVExJTl9PRkZJQ0lBTCIgLz4KICAgIDwvSmV0Q29kZVN0eWxlU2V0dGluZ3M+CiAgICA8Y29kZVN0eWxlU2V0dGluZ3MgbGFuZ3VhZ2U9IlhNTCI+CiAgICAgIDxvcHRpb24gbmFtZT0iRk9SQ0VfUkVBUlJBTkdFX01PREUiIHZhbHVlPSIxIiAvPgogICAgICA8aW5kZW50T3B0aW9ucz4KICAgICAgICA8b3B0aW9uIG5hbWU9IkNPTlRJTlVBVElPTl9JTkRFTlRfU0laRSIgdmFsdWU9IjQiIC8+CiAgICAgIDwvaW5kZW50T3B0aW9ucz4KICAgICAgPGFycmFuZ2VtZW50PgogICAgICAgIDxydWxlcz4KICAgICAgICAgIDxzZWN0aW9uPgogICAgICAgICAgICA8cnVsZT4KICAgICAgICAgICAgICA8bWF0Y2g+CiAgICAgICAgICAgICAgICA8QU5EPgogICAgICAgICAgICAgICAgICA8TkFNRT54bWxuczphbmRyb2lkPC9OQU1FPgogICAgICAgICAgICAgICAgICA8WE1MX0FUVFJJQlVURSAvPgogICAgICAgICAgICAgICAgICA8WE1MX05BTUVTUEFDRT5eJDwvWE1MX05BTUVTUEFDRT4KICAgICAgICAgICAgICAgIDwvQU5EPgogICAgICAgICAgICAgIDwvbWF0Y2g+CiAgICAgICAgICAgIDwvcnVsZT4KICAgICAgICAgIDwvc2VjdGlvbj4KICAgICAgICAgIDxzZWN0aW9uPgogICAgICAgICAgICA8cnVsZT4KICAgICAgICAgICAgICA8bWF0Y2g+CiAgICAgICAgICAgICAgICA8QU5EPgogICAgICAgICAgICAgICAgICA8TkFNRT54bWxuczouKjwvTkFNRT4KICAgICAgICAgICAgICAgICAgPFhNTF9BVFRSSUJVVEUgLz4KICAgICAgICAgICAgICAgICAgPFhNTF9OQU1FU1BBQ0U+XiQ8L1hNTF9OQU1FU1BBQ0U+CiAgICAgICAgICAgICAgICA8L0FORD4KICAgICAgICAgICAgICA8L21hdGNoPgogICAgICAgICAgICAgIDxvcmRlcj5CWV9OQU1FPC9vcmRlcj4KICAgICAgICAgICAgPC9ydWxlPgogICAgICAgICAgPC9zZWN0aW9uPgogICAgICAgICAgPHNlY3Rpb24+CiAgICAgICAgICAgIDxydWxlPgogICAgICAgICAgICAgIDxtYXRjaD4KICAgICAgICAgICAgICAgIDxBTkQ+CiAgICAgICAgICAgICAgICAgIDxOQU1FPi4qOmlkPC9OQU1FPgogICAgICAgICAgICAgICAgICA8WE1MX0FUVFJJQlVURSAvPgogICAgICAgICAgICAgICAgICA8WE1MX05BTUVTUEFDRT5odHRwOi8vc2NoZW1hcy5hbmRyb2lkLmNvbS9hcGsvcmVzL2FuZHJvaWQ8L1hNTF9OQU1FU1BBQ0U+CiAgICAgICAgICAgICAgICA8L0FORD4KICAgICAgICAgICAgICA8L21hdGNoPgogICAgICAgICAgICA8L3J1bGU+CiAgICAgICAgICA8L3NlY3Rpb24+CiAgICAgICAgICA8c2VjdGlvbj4KICAgICAgICAgICAgPHJ1bGU+CiAgICAgICAgICAgICAgPG1hdGNoPgogICAgICAgICAgICAgICAgPEFORD4KICAgICAgICAgICAgICAgICAgPE5BTUU+Lio6bmFtZTwvTkFNRT4KICAgICAgICAgICAgICAgICAgPFhNTF9BVFRSSUJVVEUgLz4KICAgICAgICAgICAgICAgICAgPFhNTF9OQU1FU1BBQ0U+aHR0cDovL3NjaGVtYXMuYW5kcm9pZC5jb20vYXBrL3Jlcy9hbmRyb2lkPC9YTUxfTkFNRVNQQUNFPgogICAgICAgICAgICAgICAgPC9BTkQ+CiAgICAgICAgICAgICAgPC9tYXRjaD4KICAgICAgICAgICAgPC9ydWxlPgogICAgICAgICAgPC9zZWN0aW9uPgogICAgICAgICAgPHNlY3Rpb24+CiAgICAgICAgICAgIDxydWxlPgogICAgICAgICAgICAgIDxtYXRjaD4KICAgICAgICAgICAgICAgIDxBTkQ+CiAgICAgICAgICAgICAgICAgIDxOQU1FPm5hbWU8L05BTUU+CiAgICAgICAgICAgICAgICAgIDxYTUxfQVRUUklCVVRFIC8+CiAgICAgICAgICAgICAgICAgIDxYTUxfTkFNRVNQQUNFPl4kPC9YTUxfTkFNRVNQQUNFPgogICAgICAgICAgICAgICAgPC9BTkQ+CiAgICAgICAgICAgICAgPC9tYXRjaD4KICAgICAgICAgICAgPC9ydWxlPgogICAgICAgICAgPC9zZWN0aW9uPgogICAgICAgICAgPHNlY3Rpb24+CiAgICAgICAgICAgIDxydWxlPgogICAgICAgICAgICAgIDxtYXRjaD4KICAgICAgICAgICAgICAgIDxBTkQ+CiAgICAgICAgICAgICAgICAgIDxOQU1FPnN0eWxlPC9OQU1FPgogICAgICAgICAgICAgICAgICA8WE1MX0FUVFJJQlVURSAvPgogICAgICAgICAgICAgICAgICA8WE1MX05BTUVTUEFDRT5eJDwvWE1MX05BTUVTUEFDRT4KICAgICAgICAgICAgICAgIDwvQU5EPgogICAgICAgICAgICAgIDwvbWF0Y2g+CiAgICAgICAgICAgIDwvcnVsZT4KICAgICAgICAgIDwvc2VjdGlvbj4KICAgICAgICAgIDxzZWN0aW9uPgogICAgICAgICAgICA8cnVsZT4KICAgICAgICAgICAgICA8bWF0Y2g+CiAgICAgICAgICAgICAgICA8QU5EPgogICAgICAgICAgICAgICAgICA8TkFNRT4uKjwvTkFNRT4KICAgICAgICAgICAgICAgICAgPFhNTF9BVFRSSUJVVEUgLz4KICAgICAgICAgICAgICAgICAgPFhNTF9OQU1FU1BBQ0U+XiQ8L1hNTF9OQU1FU1BBQ0U+CiAgICAgICAgICAgICAgICA8L0FORD4KICAgICAgICAgICAgICA8L21hdGNoPgogICAgICAgICAgICAgIDxvcmRlcj5CWV9OQU1FPC9vcmRlcj4KICAgICAgICAgICAgPC9ydWxlPgogICAgICAgICAgPC9zZWN0aW9uPgogICAgICAgICAgPHNlY3Rpb24+CiAgICAgICAgICAgIDxydWxlPgogICAgICAgICAgICAgIDxtYXRjaD4KICAgICAgICAgICAgICAgIDxBTkQ+CiAgICAgICAgICAgICAgICAgIDxOQU1FPi4qPC9OQU1FPgogICAgICAgICAgICAgICAgICA8WE1MX0FUVFJJQlVURSAvPgogICAgICAgICAgICAgICAgICA8WE1MX05BTUVTUEFDRT5odHRwOi8vc2NoZW1hcy5hbmRyb2lkLmNvbS9hcGsvcmVzL2FuZHJvaWQ8L1hNTF9OQU1FU1BBQ0U+CiAgICAgICAgICAgICAgICA8L0FORD4KICAgICAgICAgICAgICA8L21hdGNoPgogICAgICAgICAgICAgIDxvcmRlcj5BTkRST0lEX0FUVFJJQlVURV9PUkRFUjwvb3JkZXI+CiAgICAgICAgICAgIDwvcnVsZT4KICAgICAgICAgIDwvc2VjdGlvbj4KICAgICAgICAgIDxzZWN0aW9uPgogICAgICAgICAgICA8cnVsZT4KICAgICAgICAgICAgICA8bWF0Y2g+CiAgICAgICAgICAgICAgICA8QU5EPgogICAgICAgICAgICAgICAgICA8TkFNRT4uKjwvTkFNRT4KICAgICAgICAgICAgICAgICAgPFhNTF9BVFRSSUJVVEUgLz4KICAgICAgICAgICAgICAgICAgPFhNTF9OQU1FU1BBQ0U+Lio8L1hNTF9OQU1FU1BBQ0U+CiAgICAgICAgICAgICAgICA8L0FORD4KICAgICAgICAgICAgICA8L21hdGNoPgogICAgICAgICAgICAgIDxvcmRlcj5CWV9OQU1FPC9vcmRlcj4KICAgICAgICAgICAgPC9ydWxlPgogICAgICAgICAgPC9zZWN0aW9uPgogICAgICAgIDwvcnVsZXM+CiAgICAgIDwvYXJyYW5nZW1lbnQ+CiAgICA8L2NvZGVTdHlsZVNldHRpbmdzPgogICAgPGNvZGVTdHlsZVNldHRpbmdzIGxhbmd1YWdlPSJrb3RsaW4iPgogICAgICA8b3B0aW9uIG5hbWU9IkNPREVfU1RZTEVfREVGQVVMVFMiIHZhbHVlPSJLT1RMSU5fT0ZGSUNJQUwiIC8+CiAgICA8L2NvZGVTdHlsZVNldHRpbmdzPgogIDwvY29kZV9zY2hlbWU+CjwvY29tcG9uZW50Pg==
+<component name="ProjectCodeStyleConfiguration">
+  <code_scheme name="Project" version="173">
+    <JavaCodeStyleSettings>
+      <option name="IMPORT_LAYOUT_TABLE">
+        <value>
+          <package name="" withSubpackages="true" static="false" module="true" />
+          <package name="android" withSubpackages="true" static="true" />
+          <package name="androidx" withSubpackages="true" static="true" />
+          <package name="com" withSubpackages="true" static="true" />
+          <package name="junit" withSubpackages="true" static="true" />
+          <package name="net" withSubpackages="true" static="true" />
+          <package name="org" withSubpackages="true" static="true" />
+          <package name="java" withSubpackages="true" static="true" />
+          <package name="javax" withSubpackages="true" static="true" />
+          <package name="" withSubpackages="true" static="true" />
+          <emptyLine />
+          <package name="android" withSubpackages="true" static="false" />
+          <emptyLine />
+          <package name="androidx" withSubpackages="true" static="false" />
+          <emptyLine />
+          <package name="com" withSubpackages="true" static="false" />
+          <emptyLine />
+          <package name="junit" withSubpackages="true" static="false" />
+          <emptyLine />
+          <package name="net" withSubpackages="true" static="false" />
+          <emptyLine />
+          <package name="org" withSubpackages="true" static="false" />
+          <emptyLine />
+          <package name="java" withSubpackages="true" static="false" />
+          <emptyLine />
+          <package name="javax" withSubpackages="true" static="false" />
+          <emptyLine />
+          <package name="" withSubpackages="true" static="false" />
+          <emptyLine />
+        </value>
+      </option>
+    </JavaCodeStyleSettings>
+    <JetCodeStyleSettings>
+      <option name="CODE_STYLE_DEFAULTS" value="KOTLIN_OFFICIAL" />
+    </JetCodeStyleSettings>
+    <codeStyleSettings language="XML">
+      <option name="FORCE_REARRANGE_MODE" value="1" />
+      <indentOptions>
+        <option name="CONTINUATION_INDENT_SIZE" value="4" />
+      </indentOptions>
+      <arrangement>
+        <rules>
+          <section>
+            <rule>
+              <match>
+                <AND>
+                  <NAME>xmlns:android</NAME>
+                  <XML_ATTRIBUTE />
+                  <XML_NAMESPACE>^$</XML_NAMESPACE>
+                </AND>
+              </match>
+            </rule>
+          </section>
+          <section>
+            <rule>
+              <match>
+                <AND>
+                  <NAME>xmlns:.*</NAME>
+                  <XML_ATTRIBUTE />
+                  <XML_NAMESPACE>^$</XML_NAMESPACE>
+                </AND>
+              </match>
+              <order>BY_NAME</order>
+            </rule>
+          </section>
+          <section>
+            <rule>
+              <match>
+                <AND>
+                  <NAME>.*:id</NAME>
+                  <XML_ATTRIBUTE />
+                  <XML_NAMESPACE>http://schemas.android.com/apk/res/android</XML_NAMESPACE>
+                </AND>
+              </match>
+            </rule>
+          </section>
+          <section>
+            <rule>
+              <match>
+                <AND>
+                  <NAME>.*:name</NAME>
+                  <XML_ATTRIBUTE />
+                  <XML_NAMESPACE>http://schemas.android.com/apk/res/android</XML_NAMESPACE>
+                </AND>
+              </match>
+            </rule>
+          </section>
+          <section>
+            <rule>
+              <match>
+                <AND>
+                  <NAME>name</NAME>
+                  <XML_ATTRIBUTE />
+                  <XML_NAMESPACE>^$</XML_NAMESPACE>
+                </AND>
+              </match>
+            </rule>
+          </section>
+          <section>
+            <rule>
+              <match>
+                <AND>
+                  <NAME>style</NAME>
+                  <XML_ATTRIBUTE />
+                  <XML_NAMESPACE>^$</XML_NAMESPACE>
+                </AND>
+              </match>
+            </rule>
+          </section>
+          <section>
+            <rule>
+              <match>
+                <AND>
+                  <NAME>.*</NAME>
+                  <XML_ATTRIBUTE />
+                  <XML_NAMESPACE>^$</XML_NAMESPACE>
+                </AND>
+              </match>
+              <order>BY_NAME</order>
+            </rule>
+          </section>
+          <section>
+            <rule>
+              <match>
+                <AND>
+                  <NAME>.*</NAME>
+                  <XML_ATTRIBUTE />
+                  <XML_NAMESPACE>http://schemas.android.com/apk/res/android</XML_NAMESPACE>
+                </AND>
+              </match>
+              <order>ANDROID_ATTRIBUTE_ORDER</order>
+            </rule>
+          </section>
+          <section>
+            <rule>
+              <match>
+                <AND>
+                  <NAME>.*</NAME>
+                  <XML_ATTRIBUTE />
+                  <XML_NAMESPACE>.*</XML_NAMESPACE>
+                </AND>
+              </match>
+              <order>BY_NAME</order>
+            </rule>
+          </section>
+        </rules>
+      </arrangement>
+    </codeStyleSettings>
+    <codeStyleSettings language="kotlin">
+      <option name="CODE_STYLE_DEFAULTS" value="KOTLIN_OFFICIAL" />
+    </codeStyleSettings>
+  </code_scheme>
+</component>

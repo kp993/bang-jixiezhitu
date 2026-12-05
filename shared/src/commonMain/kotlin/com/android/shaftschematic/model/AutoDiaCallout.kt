@@ -1,1 +1,65 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbAoKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5TZXJpYWxpemFibGUKCi8qKgogKiBUaGUgw5gtY2FsbG91dCB2aXNpYmlsaXR5IG9mIE9ORSBhdXRvLWJvZHkgc3BhbiDigJQgYSBzZWN0aW9uIG9mIGJhcmUgc2hhZnQgc2hvd3Mgb3IgaGlkZXMgaXRzCiAqIGRpYW1ldGVyIG9uIHRoZSBzY2hlbWF0aWMgYnkgaXRzZWxmLCB3aXRob3V0IGJlaW5nIHByb21vdGVkIHRvIGFuIGV4cGxpY2l0IFtCb2R5XSBhbmQgc28KICogd2l0aG91dCBnaXZpbmcgdXAgaXRzIGRlcml2ZWQgZXh0ZW50LgogKgogKiBLZXllZCBpbiAqKnNoYWZ0LXNwYWNlKiogYnkgW2FuY2hvck1tXSwgdGhlIFtBdXRvRGlhT3ZlcnJpZGVdIHBvc3R1cmUgaW4gZXZlcnkgcmVzcGVjdDogdGhlCiAqIGF1dG8gc3BhbiB3aG9zZSBoYWxmLW9wZW4gZXh0ZW50IGBbc3RhcnRNbSwgZW5kTW0pYCBjb250YWlucyB0aGUgYW5jaG9yIHRha2VzIFtzaG93XTsgdGhlCiAqIGFmdC1tb3N0IGFuY2hvciBpbiBhIHNwYW4gd2luczsgYW4gYW5jaG9yIHVuZGVyIGEgY29tcG9uZW50IGlzIGRvcm1hbnQ7IG5vdGhpbmcgaXMgcHJ1bmVkIGF0CiAqIGRlY29kZTsgYW5kIGEgY29tcG9uZW50IGFkZCBvciByZW1vdmUgZHJvcHMgdGhlIGVudHJ5IHdpdGggaXRzIHNlY3Rpb24KICogKGB3aXRoQXV0b0RpYU92ZXJyaWRlc1N1cnZpdmluZ2ApLiBBIHNwYW4gd2l0aCBubyBhbmNob3IgZm9sbG93cyB0aGUgc2hhZnQtd2lkZSBkZWZhdWx0LAogKiBbU2hhZnRTcGVjLnNob3dBdXRvQm9keURpYV0uCiAqCiAqIERyYXctb25seTogaXQgZ2F0ZXMgb25lIGNhbGxvdXQgYW5kIG5vdGhpbmcgZWxzZSDigJQgbmV2ZXIgT0FMLCByZXNvbHZlLCBjb2xsaXNpb24sIG9yIHRoZQogKiBzcGFuJ3MgZGlhbWV0ZXIuIFthbmNob3JNbV0gaXMgc3lzdGVtLXBsYWNlZCBhdCB0aGUgbWlkcG9pbnQgb2YgdGhlIHNwYW4gdGhlIHN3aXRjaCB3YXMKICogdGhyb3duIG9uIGFuZCBjYXJyaWVzIG5vIGF1dGhvcmVkIG1lYW5pbmcuCiAqCiAqIFVuaXRzOiBtbS4KICovCkBTZXJpYWxpemFibGUKZGF0YSBjbGFzcyBBdXRvRGlhQ2FsbG91dCgKICAgIC8qKiBTaGFmdC1zcGFjZSBtbSBmcm9tIHRoZSBBRlQgZmFjZTsgdGhlIHNwYW4gY29udGFpbmluZyBpdCB0YWtlcyBbc2hvd10uICovCiAgICB2YWwgYW5jaG9yTW06IEZsb2F0ID0gMGYsCiAgICAvKiogV2hldGhlciB0aGF0IHNwYW4ncyDDmCBwcmludHMgYXMgYSBiZWxvdy1zaGFmdCBjYWxsb3V0LiAqLwogICAgdmFsIHNob3c6IEJvb2xlYW4gPSB0cnVlLAopCgovKioKICogV2hldGhlciB0aGUgYXV0byBzcGFuIGBbc3RhcnRNbSwgZW5kTW0pYCBwcmludHMgaXRzIMOYIGNhbGxvdXQ6IHRoZSBhZnQtbW9zdAogKiBbQXV0b0RpYUNhbGxvdXRdIGFuY2hvcmVkIGluc2lkZSBpdCwgZWxzZSB0aGUgc2hhZnQtd2lkZSBbU2hhZnRTcGVjLnNob3dBdXRvQm9keURpYV0uCiAqLwpmdW4gU2hhZnRTcGVjLnNob3dzQXV0b1NlY3Rpb25EaWEoc3RhcnRNbTogRmxvYXQsIGVuZE1tOiBGbG9hdCk6IEJvb2xlYW4gPQogICAgYXV0b0RpYUNhbGxvdXRzLmFzU2VxdWVuY2UoKQogICAgICAgIC5maWx0ZXIgeyBpdC5hbmNob3JNbSA+PSBzdGFydE1tICYmIGl0LmFuY2hvck1tIDwgZW5kTW0gfQogICAgICAgIC5taW5CeU9yTnVsbCB7IGl0LmFuY2hvck1tIH0KICAgICAgICA/LnNob3cKICAgICAgICA/OiBzaG93QXV0b0JvZHlEaWEKCi8qKgogKiBSZXR1cm5zIGEgY29weSBpbiB3aGljaCB0aGUgYXV0byBzcGFuIGBbc3BhblN0YXJ0TW0sIHNwYW5FbmRNbSlgIHNob3dzIChbc2hvd10pIG9yIGhpZGVzIGl0cwogKiDDmCBjYWxsb3V0LCBldmVyeSBvdGhlciBzZWN0aW9uIGtlZXBpbmcgaXRzIG93bi4KICoKICogVXBzZXJ0OiBldmVyeSBlbnRyeSBhbmNob3JlZCBpbnNpZGUgdGhlIHNwYW4gaXMgZHJvcHBlZCwgYW5kIG9uZSBpcyBzdG9yZWQgYXQgdGhlIHNwYW4KICogbWlkcG9pbnQgb25seSB3aGVuIFtzaG93XSBkaWZmZXJzIGZyb20gdGhlIHNoYWZ0LXdpZGUgZGVmYXVsdCDigJQgYSBzZWN0aW9uIHRoYXQgYWdyZWVzIHdpdGgKICogdGhlIGRlZmF1bHQgbmVlZHMgbm8gZW50cnkuIEVudHJpZXMgYW5jaG9yZWQgb3V0c2lkZSB0aGUgc3BhbiwgZG9ybWFudCBvbmVzIGluY2x1ZGVkLCBhcmUKICogbGVmdCBhbG9uZS4gUmV0dXJucyBgdGhpc2Agd2hlbiBub3RoaW5nIG1vdmVzLCBzbyBhIG5vLW9wIHNldCBuZXZlciBlbWl0cyBuZXcgc3RhdGUgb3IgbWFya3MKICogdGhlIGRvY3VtZW50IGRpcnR5LgogKi8KZnVuIFNoYWZ0U3BlYy53aXRoQXV0b1NlY3Rpb25TaG93RGlhKAogICAgc3BhblN0YXJ0TW06IEZsb2F0LAogICAgc3BhbkVuZE1tOiBGbG9hdCwKICAgIHNob3c6IEJvb2xlYW4sCik6IFNoYWZ0U3BlYyB7CiAgICB2YWwga2VwdCA9IGF1dG9EaWFDYWxsb3V0cy5maWx0ZXJOb3QgeyBpdC5hbmNob3JNbSA+PSBzcGFuU3RhcnRNbSAmJiBpdC5hbmNob3JNbSA8IHNwYW5FbmRNbSB9CiAgICB2YWwgbmV4dCA9CiAgICAgICAgaWYgKHNob3cgIT0gc2hvd0F1dG9Cb2R5RGlhKSBrZXB0ICsgQXV0b0RpYUNhbGxvdXQoCiAgICAgICAgICAgIGFuY2hvck1tID0gKHNwYW5TdGFydE1tICsgc3BhbkVuZE1tKSAvIDJmLAogICAgICAgICAgICBzaG93ID0gc2hvdywKICAgICAgICApCiAgICAgICAgZWxzZSBrZXB0CiAgICByZXR1cm4gaWYgKG5leHQgPT0gYXV0b0RpYUNhbGxvdXRzKSB0aGlzIGVsc2UgY29weShhdXRvRGlhQ2FsbG91dHMgPSBuZXh0KQp9Cg==
+package com.android.shaftschematic.model
+
+import kotlinx.serialization.Serializable
+
+/**
+ * The Ø-callout visibility of ONE auto-body span — a section of bare shaft shows or hides its
+ * diameter on the schematic by itself, without being promoted to an explicit [Body] and so
+ * without giving up its derived extent.
+ *
+ * Keyed in **shaft-space** by [anchorMm], the [AutoDiaOverride] posture in every respect: the
+ * auto span whose half-open extent `[startMm, endMm)` contains the anchor takes [show]; the
+ * aft-most anchor in a span wins; an anchor under a component is dormant; nothing is pruned at
+ * decode; and a component add or remove drops the entry with its section
+ * (`withAutoDiaOverridesSurviving`). A span with no anchor follows the shaft-wide default,
+ * [ShaftSpec.showAutoBodyDia].
+ *
+ * Draw-only: it gates one callout and nothing else — never OAL, resolve, collision, or the
+ * span's diameter. [anchorMm] is system-placed at the midpoint of the span the switch was
+ * thrown on and carries no authored meaning.
+ *
+ * Units: mm.
+ */
+@Serializable
+data class AutoDiaCallout(
+    /** Shaft-space mm from the AFT face; the span containing it takes [show]. */
+    val anchorMm: Float = 0f,
+    /** Whether that span's Ø prints as a below-shaft callout. */
+    val show: Boolean = true,
+)
+
+/**
+ * Whether the auto span `[startMm, endMm)` prints its Ø callout: the aft-most
+ * [AutoDiaCallout] anchored inside it, else the shaft-wide [ShaftSpec.showAutoBodyDia].
+ */
+fun ShaftSpec.showsAutoSectionDia(startMm: Float, endMm: Float): Boolean =
+    autoDiaCallouts.asSequence()
+        .filter { it.anchorMm >= startMm && it.anchorMm < endMm }
+        .minByOrNull { it.anchorMm }
+        ?.show
+        ?: showAutoBodyDia
+
+/**
+ * Returns a copy in which the auto span `[spanStartMm, spanEndMm)` shows ([show]) or hides its
+ * Ø callout, every other section keeping its own.
+ *
+ * Upsert: every entry anchored inside the span is dropped, and one is stored at the span
+ * midpoint only when [show] differs from the shaft-wide default — a section that agrees with
+ * the default needs no entry. Entries anchored outside the span, dormant ones included, are
+ * left alone. Returns `this` when nothing moves, so a no-op set never emits new state or marks
+ * the document dirty.
+ */
+fun ShaftSpec.withAutoSectionShowDia(
+    spanStartMm: Float,
+    spanEndMm: Float,
+    show: Boolean,
+): ShaftSpec {
+    val kept = autoDiaCallouts.filterNot { it.anchorMm >= spanStartMm && it.anchorMm < spanEndMm }
+    val next =
+        if (show != showAutoBodyDia) kept + AutoDiaCallout(
+            anchorMm = (spanStartMm + spanEndMm) / 2f,
+            show = show,
+        )
+        else kept
+    return if (next == autoDiaCallouts) this else copy(autoDiaCallouts = next)
+}

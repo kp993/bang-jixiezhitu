@@ -1,1 +1,261 @@
-Ly8gZmlsZTogc2hhcmVkL3NyYy9jb21tb25NYWluL2tvdGxpbi9jb20vYW5kcm9pZC9zaGFmdHNjaGVtYXRpYy9nZW9tL1N1cmZhY2VQcm9maWxlTWF0aC5rdApwYWNrYWdlIGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLmdlb20KCmltcG9ydCBrb3RsaW4ubWF0aC5tYXgKaW1wb3J0IGtvdGxpbi5tYXRoLm1pbgoKLyoqCiAqIE91dGVyLXN1cmZhY2UgcHJvZmlsZSBtYXRoIOKAlCB0aGUgbG9jYWwgc2hhZnQgc3VyZmFjZSBhcyBhIHBpZWNld2lzZS1saW5lYXIgw5ggZnVuY3Rpb24KICogb2Ygc2hhZnQtc3BhY2UgeCwgYW5kIHRoZSB1bmRlcmN1dCAqKm5vdGNoKiogZ2VvbWV0cnkgY3V0IGFnYWluc3QgaXQuCiAqCiAqIEFuIHVuZGVyY3V0IGlzIG5vdCB0aWVkIHRvIGEgY29tcG9uZW50OiBpdHMgc3BhbiBtYXkgY3Jvc3MgYSBsaW5lciBlZGdlLCBhIGJvZHkgw5gKICogc3RlcCwgb3IgcnVuIG9udG8gYSB0YXBlci4gVGhlIG5vdGNoIHJlbmRlcmVycyAoY2FudmFzIG92ZXJsYXkgYW5kIFBERiDigJQgdGhlIHR3byBtdXN0CiAqIHN0YXkgaW4gbG9ja3N0ZXApIHRoZXJlZm9yZSBuZWVkIHRoZSAqYWN0dWFsKiBsb2NhbCBvdXRlciBzdXJmYWNlIG92ZXIgdGhlIHNwYW4sIG5vdAogKiBvbmUgY29tcG9uZW50J3Mgw5guIFRoaXMgZmlsZSBjb21wdXRlcyBpdCBmcm9tIGEgbmV1dHJhbCBzZWdtZW50IGxpc3Qgc28gYGdlb21gIHN0YXlzCiAqIGZyZWUgb2YgYHVpYC9gcGRmYCBpbXBvcnRzOgogKgogKiAtIFtTdXJmYWNlU2VnXSDigJQgb25lIGNvbXBvbmVudCdzIG91dGVyIHN1cmZhY2UgY29udHJpYnV0aW9uLCBidWlsdCBhdCB0aGUgY2FsbCBzaXRlCiAqICAgZnJvbSByZXNvbHZlZCBjb21wb25lbnRzIChib2RpZXMvbGluZXJzL3RocmVhZHMgY29uc3RhbnQgw5gsIHRhcGVycyBsaW5lYXIpLgogKiAtIFtidWlsZFN1cmZhY2VFbnZlbG9wZV0g4oCUIHRoZSB1cHBlciBlbnZlbG9wZSAobWF4IMOYIHdpbnMgd2hlcmUgc2VnbWVudHMgb3ZlcmxhcDoKICogICBhIGxpbmVyIG92ZXIgYSBib2R5IElTIHRoZSBzdXJmYWNlIHRoZXJlKSwgYXMgbGluZWFyIHBpZWNlcy4KICogLSBbbm90Y2hQcm9maWxlc10g4oCUIHRoZSBkcmF3YWJsZSBub3RjaCByZWdpb24ocykgZm9yIGFuIHVuZGVyY3V0IHNwYW4gKyBmbG9vciDDmCwKICogICBlYWNoIHdpdGggaXRzIHN1cmZhY2UgcG9seWxpbmUgKGluY2x1ZGluZyBzdGVwIHBvaW50cyBhdCBlLmcuIGEgbGluZXIgZWRnZSwgc28gYQogKiAgIG5vdGNoIGNyb3NzaW5nIHRoZSBlZGdlIHNob3dzIHRoZSB0YWxsZXIgc2hvdWxkZXIgb24gdGhlIGxpbmVyIHNpZGUpLgogKgogKiBFdmVyeXRoaW5nIGlzIHB1cmUgYW5kIHVuaXQtdGVzdGVkIG9uIGEgcGxhaW4gSlZNIChgU3VyZmFjZVByb2ZpbGVNYXRoVGVzdGApLgogKi8KCnByaXZhdGUgY29uc3QgdmFsIFNVUkZBQ0VfRVBTX01NID0gMWUtM2YKCi8qKgogKiBPbmUgY29tcG9uZW50J3Mgb3V0ZXItc3VyZmFjZSBjb250cmlidXRpb246IGxpbmVhciDDmCBmcm9tIFtkaWFTdGFydE1tXSBhdCBbc3RhcnRNbV0gdG8KICogW2RpYUVuZE1tXSBhdCBbZW5kTW1dLiBDb25zdGFudC3DmCBjb21wb25lbnRzIHVzZSB0aGUgc2FtZSB2YWx1ZSBhdCBib3RoIGVuZHMuCiAqLwpkYXRhIGNsYXNzIFN1cmZhY2VTZWcoCiAgICB2YWwgc3RhcnRNbTogRmxvYXQsCiAgICB2YWwgZW5kTW06IEZsb2F0LAogICAgdmFsIGRpYVN0YXJ0TW06IEZsb2F0LAogICAgdmFsIGRpYUVuZE1tOiBGbG9hdCwKKSB7CiAgICAvKiogw5ggYXQgW3hNbV0sIGxpbmVhcmx5IGludGVycG9sYXRlZDsgY2FsbGVycyBjbGFtcCBbeE1tXSBpbnRvIHRoZSBzZWcncyBzcGFuLiAqLwogICAgZnVuIGRpYUF0KHhNbTogRmxvYXQpOiBGbG9hdCB7CiAgICAgICAgdmFsIGxlbiA9IGVuZE1tIC0gc3RhcnRNbQogICAgICAgIGlmIChsZW4gPD0gU1VSRkFDRV9FUFNfTU0pIHJldHVybiBtYXgoZGlhU3RhcnRNbSwgZGlhRW5kTW0pCiAgICAgICAgdmFsIHQgPSAoKHhNbSAtIHN0YXJ0TW0pIC8gbGVuKS5jb2VyY2VJbigwZiwgMWYpCiAgICAgICAgcmV0dXJuIGRpYVN0YXJ0TW0gKyB0ICogKGRpYUVuZE1tIC0gZGlhU3RhcnRNbSkKICAgIH0KfQoKLyoqCiAqIE9uZSBsaW5lYXIgcGllY2Ugb2YgdGhlIG91dGVyLXN1cmZhY2UgZW52ZWxvcGU6IMOYIHJ1bnMgW2RpYTBNbV0g4oaSIFtkaWExTW1dIG92ZXIKICogYFt4ME1tLCB4MU1tXWAuIFBpZWNlcyBmcm9tIFtidWlsZFN1cmZhY2VFbnZlbG9wZV0gYXJlIHNvcnRlZCBhZnQg4oaSIGZ3ZCBhbmQKICogbm9uLW92ZXJsYXBwaW5nOyBhZGphY2VudCBwaWVjZXMgc2hhcmluZyBhbiB4IHdpdGggZGlmZmVyZW50IMOYIHZhbHVlcyBlbmNvZGUgYQogKiBzdXJmYWNlICoqc3RlcCoqIChhIGxpbmVyIGVuZCBmYWNlLCBhIGJvZHkgw5ggY2hhbmdlKS4KICovCmRhdGEgY2xhc3MgRW52ZWxvcGVQaWVjZSh2YWwgeDBNbTogRmxvYXQsIHZhbCB4MU1tOiBGbG9hdCwgdmFsIGRpYTBNbTogRmxvYXQsIHZhbCBkaWExTW06IEZsb2F0KSB7CiAgICBmdW4gZGlhQXQoeE1tOiBGbG9hdCk6IEZsb2F0IHsKICAgICAgICB2YWwgbGVuID0geDFNbSAtIHgwTW0KICAgICAgICBpZiAobGVuIDw9IFNVUkZBQ0VfRVBTX01NKSByZXR1cm4gbWF4KGRpYTBNbSwgZGlhMU1tKQogICAgICAgIHZhbCB0ID0gKCh4TW0gLSB4ME1tKSAvIGxlbikuY29lcmNlSW4oMGYsIDFmKQogICAgICAgIHJldHVybiBkaWEwTW0gKyB0ICogKGRpYTFNbSAtIGRpYTBNbSkKICAgIH0KfQoKLyoqIE91dGVyIMOYIGF0IFt4TW1dOiB0aGUgbWF4IG92ZXIgYWxsIHNlZ3MgY292ZXJpbmcgaXQsIG9yIGAwYCB3aGVyZSBub3RoaW5nIGNvdmVycy4gKi8KZnVuIG91dGVyRGlhQXQoc2VnczogTGlzdDxTdXJmYWNlU2VnPiwgeE1tOiBGbG9hdCk6IEZsb2F0ID0KICAgIHNlZ3MuZmlsdGVyIHsgeE1tID49IGl0LnN0YXJ0TW0gLSBTVVJGQUNFX0VQU19NTSAmJiB4TW0gPD0gaXQuZW5kTW0gKyBTVVJGQUNFX0VQU19NTSB9CiAgICAgICAgLm1heE9mT3JOdWxsIHsgaXQuZGlhQXQoeE1tKSB9ID86IDBmCgovKioKICogVGhlIG91dGVyLXN1cmZhY2UgZW52ZWxvcGUgb3ZlciBgW3gwTW0sIHgxTW1dYDogd2hlcmUgc2VnbWVudHMgb3ZlcmxhcCwgdGhlIGxhcmdlc3Qgw5gKICogd2lucyAodGhlIG91dGVybW9zdCBtYXRlcmlhbCBpcyB0aGUgc3VyZmFjZSkuIFJldHVybnMgc29ydGVkLCBub24tb3ZlcmxhcHBpbmcgbGluZWFyCiAqIHBpZWNlcyBjb3ZlcmluZyBvbmx5IHRoZSB4IHJhbmdlcyBzb21lIHNlZ21lbnQgY292ZXJzIOKAlCB1bmNvdmVyZWQgZ2FwcyBwcm9kdWNlIG5vCiAqIHBpZWNlLiBXaXRoaW4gYW55IHJldHVybmVkIHBpZWNlIHRoZSB3aW5uaW5nIHNlZ21lbnQgaXMgdW5pcXVlLCBzbyB0aGUgcGllY2UgaXMKICogZXhhY3RseSBsaW5lYXI6IGNhbmRpZGF0ZSBib3VuZGFyaWVzIGFyZSBldmVyeSBjbGlwcGVkIHNlZ21lbnQgZWRnZSBwbHVzIGV2ZXJ5CiAqIHBhaXJ3aXNlIGNyb3NzaW5nIG9mIG92ZXJsYXBwaW5nIGxpbmVhciDDmCBmdW5jdGlvbnMuCiAqLwpmdW4gYnVpbGRTdXJmYWNlRW52ZWxvcGUoc2VnczogTGlzdDxTdXJmYWNlU2VnPiwgeDBNbTogRmxvYXQsIHgxTW06IEZsb2F0KTogTGlzdDxFbnZlbG9wZVBpZWNlPiB7CiAgICBpZiAoeDFNbSAtIHgwTW0gPD0gU1VSRkFDRV9FUFNfTU0pIHJldHVybiBlbXB0eUxpc3QoKQogICAgdmFsIGNsaXBwZWQgPSBzZWdzLm1hcE5vdE51bGwgeyBzIC0+CiAgICAgICAgdmFsIGEgPSBtYXgocy5zdGFydE1tLCB4ME1tKQogICAgICAgIHZhbCBiID0gbWluKHMuZW5kTW0sIHgxTW0pCiAgICAgICAgaWYgKGIgLSBhIDw9IFNVUkZBQ0VfRVBTX01NKSBudWxsIGVsc2UgU3VyZmFjZVNlZyhhLCBiLCBzLmRpYUF0KGEpLCBzLmRpYUF0KGIpKQogICAgfQogICAgaWYgKGNsaXBwZWQuaXNFbXB0eSgpKSByZXR1cm4gZW1wdHlMaXN0KCkKCiAgICAvLyBDdXQgcG9zaXRpb25zOiBldmVyeSBjbGlwcGVkIHNlZ21lbnQgZWRnZSwgZGVkdXBlZCB3aXRoaW4gZXBzaWxvbi4KICAgIHZhbCBjdXRzID0gbXV0YWJsZUxpc3RPZjxGbG9hdD4oKQogICAgZm9yIChzIGluIGNsaXBwZWQpIHsKICAgICAgICBjdXRzICs9IHMuc3RhcnRNbQogICAgICAgIGN1dHMgKz0gcy5lbmRNbQogICAgfQogICAgY3V0cy5zb3J0KCkKICAgIHZhbCB4cyA9IG11dGFibGVMaXN0T2Y8RmxvYXQ+KCkKICAgIGZvciAoYyBpbiBjdXRzKSBpZiAoeHMuaXNFbXB0eSgpIHx8IGMgLSB4cy5sYXN0KCkgPiBTVVJGQUNFX0VQU19NTSkgeHMgKz0gYwoKICAgIHZhbCBwaWVjZXMgPSBtdXRhYmxlTGlzdE9mPEVudmVsb3BlUGllY2U+KCkKICAgIGZvciAoaSBpbiAwIHVudGlsIHhzLnNpemUgLSAxKSB7CiAgICAgICAgdmFsIHhhID0geHNbaV0KICAgICAgICB2YWwgeGIgPSB4c1tpICsgMV0KICAgICAgICBpZiAoeGIgLSB4YSA8PSBTVVJGQUNFX0VQU19NTSkgY29udGludWUKICAgICAgICB2YWwgY292ZXJpbmcgPSBjbGlwcGVkLmZpbHRlciB7IGl0LnN0YXJ0TW0gPD0geGEgKyBTVVJGQUNFX0VQU19NTSAmJiBpdC5lbmRNbSA+PSB4YiAtIFNVUkZBQ0VfRVBTX01NIH0KICAgICAgICBpZiAoY292ZXJpbmcuaXNFbXB0eSgpKSBjb250aW51ZQoKICAgICAgICAvLyBSZWZpbmUgYnkgcGFpcndpc2UgY3Jvc3NpbmdzIHNvIGVhY2ggcmVmaW5lZCBpbnRlcnZhbCBoYXMgYSBzaW5nbGUgd2lubmVyLgogICAgICAgIHZhbCByZWZpbmVkID0gbXV0YWJsZUxpc3RPZih4YSwgeGIpCiAgICAgICAgZm9yIChwIGluIGNvdmVyaW5nLmluZGljZXMpIGZvciAocSBpbiBwICsgMSB1bnRpbCBjb3ZlcmluZy5zaXplKSB7CiAgICAgICAgICAgIHZhbCBmID0gY292ZXJpbmdbcF0KICAgICAgICAgICAgdmFsIGcgPSBjb3ZlcmluZ1txXQogICAgICAgICAgICB2YWwgZGEgPSBmLmRpYUF0KHhhKSAtIGcuZGlhQXQoeGEpCiAgICAgICAgICAgIHZhbCBkYiA9IGYuZGlhQXQoeGIpIC0gZy5kaWFBdCh4YikKICAgICAgICAgICAgaWYgKGRhICogZGIgPCAwZikgewogICAgICAgICAgICAgICAgdmFsIHhjID0geGEgKyAoeGIgLSB4YSkgKiAoZGEgLyAoZGEgLSBkYikpCiAgICAgICAgICAgICAgICBpZiAoeGMgPiB4YSArIFNVUkZBQ0VfRVBTX01NICYmIHhjIDwgeGIgLSBTVVJGQUNFX0VQU19NTSkgcmVmaW5lZCArPSB4YwogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHJlZmluZWQuc29ydCgpCiAgICAgICAgZm9yIChqIGluIDAgdW50aWwgcmVmaW5lZC5zaXplIC0gMSkgewogICAgICAgICAgICB2YWwgcmEgPSByZWZpbmVkW2pdCiAgICAgICAgICAgIHZhbCByYiA9IHJlZmluZWRbaiArIDFdCiAgICAgICAgICAgIGlmIChyYiAtIHJhIDw9IFNVUkZBQ0VfRVBTX01NKSBjb250aW51ZQogICAgICAgICAgICB2YWwgbWlkID0gKHJhICsgcmIpIC8gMmYKICAgICAgICAgICAgdmFsIGJlc3QgPSBjb3ZlcmluZy5tYXhCeU9yTnVsbCB7IGl0LmRpYUF0KG1pZCkgfSA/OiBjb250aW51ZQogICAgICAgICAgICBwaWVjZXMgKz0gRW52ZWxvcGVQaWVjZShyYSwgcmIsIGJlc3QuZGlhQXQocmEpLCBiZXN0LmRpYUF0KHJiKSkKICAgICAgICB9CiAgICB9CiAgICByZXR1cm4gcGllY2VzCn0KCi8qKiBTbWFsbGVzdCBlbnZlbG9wZSDDmCBvdmVyIGBbeDBNbSwgeDFNbV1gIChwaWVjZXdpc2UgbGluZWFyIOKHkiBleHRyZW1hIGF0IHBpZWNlIGVuZHMpOyBgMGAgd2hlbiBub3RoaW5nIGNvdmVycy4gKi8KZnVuIG1pbk91dGVyRGlhT3ZlcihzZWdzOiBMaXN0PFN1cmZhY2VTZWc+LCB4ME1tOiBGbG9hdCwgeDFNbTogRmxvYXQpOiBGbG9hdCB7CiAgICB2YWwgZW52ID0gYnVpbGRTdXJmYWNlRW52ZWxvcGUoc2VncywgeDBNbSwgeDFNbSkKICAgIGlmIChlbnYuaXNFbXB0eSgpKSByZXR1cm4gMGYKICAgIHJldHVybiBlbnYubWluT2YgeyBtaW4oaXQuZGlhME1tLCBpdC5kaWExTW0pIH0KfQoKLyoqIExhcmdlc3QgZW52ZWxvcGUgw5ggb3ZlciBgW3gwTW0sIHgxTW1dYDsgYDBgIHdoZW4gbm90aGluZyBjb3ZlcnMuICovCmZ1biBtYXhPdXRlckRpYU92ZXIoc2VnczogTGlzdDxTdXJmYWNlU2VnPiwgeDBNbTogRmxvYXQsIHgxTW06IEZsb2F0KTogRmxvYXQgewogICAgdmFsIGVudiA9IGJ1aWxkU3VyZmFjZUVudmVsb3BlKHNlZ3MsIHgwTW0sIHgxTW0pCiAgICBpZiAoZW52LmlzRW1wdHkoKSkgcmV0dXJuIDBmCiAgICByZXR1cm4gZW52Lm1heE9mIHsgbWF4KGl0LmRpYTBNbSwgaXQuZGlhMU1tKSB9Cn0KCi8qKiBPbmUgdmVydGV4IG9mIGEgbm90Y2gncyBzdXJmYWNlIHBvbHlsaW5lLiBUd28gY29uc2VjdXRpdmUgcG9pbnRzIHNoYXJpbmcgYW4geCBlbmNvZGUgYSBzdXJmYWNlIHN0ZXAgZmFjZS4gKi8KZGF0YSBjbGFzcyBTdXJmYWNlUG9pbnQodmFsIHhNbTogRmxvYXQsIHZhbCBkaWFNbTogRmxvYXQpCgovKioKICogT25lIGRyYXdhYmxlIG5vdGNoIHJlZ2lvbjogb3ZlciBgW3N0YXJ0TW0sIGVuZE1tXWAgdGhlIGxvY2FsIHN1cmZhY2Ugw5ggc3RyaWN0bHkKICogZXhjZWVkcyBbZmxvb3JEaWFNbV0sIHNvIG1hdGVyaWFsIGlzIHJlbW92ZWQgYmV0d2VlbiB0aGUgc3VyZmFjZSBhbmQgdGhlIGZsb29yLgogKgogKiBbc3VyZmFjZV0gaXMgdGhlIHN1cmZhY2UgcG9seWxpbmUgYWNyb3NzIHRoZSByZWdpb24sIGFmdCDihpIgZndkLCBpbmNsdWRpbmcgYm90aAogKiBlbmRwb2ludHMsIGV2ZXJ5IGVudmVsb3BlIGJyZWFrcG9pbnQsIGFuZCBkdXBsaWNhdGVkLXggc3RlcCBwb2ludHMuIFJlbmRlcmVycyBkcmF3OgogKiAtIHRoZSAqKnZvaWQgZmlsbCoqIOKAlCB0aGUgY2xvc2VkIHBvbHlnb24gYHN1cmZhY2UgKyAoZW5kTW0sIGZsb29yKSArIChzdGFydE1tLCBmbG9vcilgCiAqICAgKG1pcnJvcmVkIGFib3V0IHRoZSBjZW50ZXJsaW5lIGZvciB0aGUgYm90dG9tIGhhbGYpLCBwYWludGVkIGJhY2tncm91bmQvd2hpdGUgc28gdGhlCiAqICAgb3JpZ2luYWwgc3VyZmFjZSBzdHJva2UgYW5kIGZpbGxzIGFyZSBlcmFzZWQgaW5zaWRlIHRoZSBjdXQuIE5vdGhpbmcgcmVkcmF3cyBvdmVyIHRoZQogKiAgIG1vdXRoIOKAlCB0aGUgY3V0IGlzIE9QRU4gYXQgdGhlIHN1cmZhY2UsIGEgc3RlcCBpbiB0aGUgc2lsaG91ZXR0ZTsKICogLSB0aGUgKipvdXRsaW5lKiog4oCUIGEgZnVsbC1oZWlnaHQgKipzZWN0aW9uIGZhY2UqKiBhdCBbc3RhcnRNbV0gYW5kIFtlbmRNbV0gKG9uZQogKiAgIHZlcnRpY2FsIGZyb20gdG9wIHN1cmZhY2UgdG8gYm90dG9tIHN1cmZhY2UsIGxpa2UgYW55IG1hY2hpbmVkIGRpYW1ldGVyIHN0ZXAsIGRyYXduCiAqICAgb25seSB3aGVyZSB0aGF0IGVuZCdzIHN1cmZhY2Ugc3RhbmRzIGF0IGxlYXN0IFtOT1RDSF9GQUNFX01JTl9TVEVQX1BYXSBhYm92ZSB0aGUKICogICBmbG9vciBhdCBkcmF3IHNjYWxlKSwgYW5kIHRoZSBmbG9vciBsaW5lcyBhY3Jvc3MgdGhlIHNwYW4sIG1pcnJvcmVkLiBFYWNoIGN1dCB0aGVyZWJ5CiAqICAgcmVhZHMgYXMgaXRzIG93biByZWR1Y2VkLcOYIHJlY3RhbmdsZSBzZWN0aW9uIGJldHdlZW4gdHdvIGZhY2VzIOKAlCB0aGUgaGFuZC1za2V0Y2gKICogICBjb252ZW50aW9uLiBBIHJlZ2lvbiBib3VuZGFyeSBjYXVzZWQgYnkgdGhlIHN1cmZhY2UgKm1lZXRpbmcqIHRoZSBmbG9vciAoYSB0YXBlcgogKiAgIHJ1bm5pbmcgZG93biB0byB0aGUgdW5kZXJjdXQgw5gpIGRyYXdzIG5vIGZhY2UgdGhlcmUuCiAqLwpkYXRhIGNsYXNzIE5vdGNoUHJvZmlsZSgKICAgIHZhbCBzdGFydE1tOiBGbG9hdCwKICAgIHZhbCBlbmRNbTogRmxvYXQsCiAgICB2YWwgZmxvb3JEaWFNbTogRmxvYXQsCiAgICB2YWwgc3VyZmFjZTogTGlzdDxTdXJmYWNlUG9pbnQ+LAogICAgLyoqCiAgICAgKiBEcmF3IHRoZSBmYWNlIGF0IFtzdGFydE1tXSAvIFtlbmRNbV0gZXZlbiB3aGVuIHRoZSBzdGVwIHRoZXJlIGZhbGxzIHVuZGVyCiAgICAgKiBbTk9UQ0hfRkFDRV9NSU5fU1RFUF9QWF06IHRoZSBlbmQgaXMgYnV0dGVkIGFnYWluc3QgYSBjdXQgb2YgYSBkaWZmZXJlbnQgw5gsIGFuZCB0aGUgbGluZQogICAgICogYmV0d2VlbiB0aGUgdHdvIG11c3QgcHJpbnQgaG93ZXZlciBjbG9zZSB0aGUgZXhhZ2dlcmF0ZWQgZmxvb3JzIGxhbmQgKG9uLWRldmljZSByZXBvcnQpLgogICAgICovCiAgICB2YWwgc3RhcnRGYWNlQWx3YXlzOiBCb29sZWFuID0gZmFsc2UsCiAgICB2YWwgZW5kRmFjZUFsd2F5czogQm9vbGVhbiA9IGZhbHNlLAopCgovKioKICogTWluaW11bSBkcmF3biBzdGVwIChweCkgYmV0d2VlbiBhIG5vdGNoIHJlZ2lvbidzIGVuZCBzdXJmYWNlIGFuZCBpdHMgZmxvb3IgZm9yIHRoYXQgZW5kCiAqIHRvIGRyYXcgYSBzZWN0aW9uIGZhY2Ug4oCUIGJlbG93IHRoaXMgdGhlIHN1cmZhY2UgaGFzIGVmZmVjdGl2ZWx5IG1ldCB0aGUgZmxvb3IgKGEgdGFwZXIKICogcnVubmluZyBkb3duIGludG8gdGhlIGN1dCkgYW5kIGEgZnVsbC1oZWlnaHQgZmFjZSBsaW5lIHdvdWxkIGJlIHNwdXJpb3VzLiBQeC1zcGFjZSBzbwogKiBldmVyeSBkcmF3IHNpdGUgKGNhbnZhcyBvdmVybGF5cywgUERGLCBTVkcgcHJldmlldykgYXBwbGllcyB0aGUgaWRlbnRpY2FsIHZpc2liaWxpdHkKICogcnVsZSBhdCBpdHMgb3duIHNjYWxlLgogKi8KY29uc3QgdmFsIE5PVENIX0ZBQ0VfTUlOX1NURVBfUFggPSAwLjVmCgovKioKICogQWxwaGEgKGJsYWNrIG92ZXIgdGhlIHdoaXRlIHNoZWV0KSBmaWxsaW5nIGFuIHVuZGVyY3V0IHNlY3Rpb24ncyByZW1haW5pbmcgY29yZSDigJQgSEFMRgogKiB0aGUgbGluZXIgc2hhZGUncyA0MC8yNTUsIHNvIHRoZSBjdXQgc3BhbiByZWFkcyBvbmUgc3RlcCBsaWdodGVyIHRoYW4gdGhlIGxpbmVyIGFyb3VuZAogKiBpdCAob24tZGV2aWNlIHJlcXVlc3Q6IGNvbnRyYXN0IGJldHdlZW4gdGhlIHNlY3Rpb24gYW5kIHRoZSBsaW5lcikuIFRoZSBjb3JlIGlzIGVyYXNlZAogKiB0byB3aGl0ZSBmaXJzdCwgc28gdGhpcyBpcyB0aGUgc2VjdGlvbidzIGFic29sdXRlIHRvbmUsIG5vdCBhIGRhcmtlbmluZyBvdmVybGF5LiBTaGFyZWQKICogYnkgZXZlcnkgZHJhdyBzaXRlIChjYW52YXMgb3ZlcmxheXMsIFBERiwgU1ZHIHByZXZpZXcpIHNvIHNjcmVlbiBhbmQgcHJpbnQgYWdyZWUuCiAqLwpjb25zdCB2YWwgVU5ERVJDVVRfU0VDVElPTl9GSUxMX0FMUEhBID0gMjBmIC8gMjU1ZgoKLyoqCiAqIENvbXB1dGUgdGhlIGRyYXdhYmxlIG5vdGNoIHJlZ2lvbihzKSBmb3IgYW4gdW5kZXJjdXQgc3Bhbm5pbmcgYFt4ME1tLCB4MU1tXWAgd2l0aAogKiBmbG9vciDDmCBbZmxvb3JEaWFNbV0uIFBvcnRpb25zIHdoZXJlIHRoZSBzdXJmYWNlIMOYIGlzIGF0IG9yIGJlbG93IHRoZSBmbG9vciAobm8KICogbWF0ZXJpYWwgdG8gcmVtb3ZlIOKAlCBlLmcuIHRoZSBzcGFuIHJ1bnMgb2ZmIGEgbGluZXIgb250byBhIHNtYWxsZXIgYmFyZSBzaGFmdCwgb3IgYW4KICogaW1wbGF1c2libGUgZW50ZXJlZCDDmCkgeWllbGQgbm8gcmVnaW9uOiBub3RoaW5nIGlzIGRyYXduIHRoZXJlLCBhbmQgY2FsbGVycyBzdXJmYWNlCiAqIHRoZSBjb25kaXRpb24gYXMgYSBub24tYmxvY2tpbmcgd2FybmluZywgbmV2ZXIgYSBibG9ja2VkIG9yIHJld3JpdHRlbiB2YWx1ZS4KICogVW5jb3ZlcmVkIGdhcHMgaW4gdGhlIHN1cmZhY2UgbGlrZXdpc2Ugc3BsaXQgcmVnaW9ucy4KICovCmZ1biBub3RjaFByb2ZpbGVzKAogICAgc2VnczogTGlzdDxTdXJmYWNlU2VnPiwKICAgIHgwTW06IEZsb2F0LAogICAgeDFNbTogRmxvYXQsCiAgICBmbG9vckRpYU1tOiBGbG9hdCwKKTogTGlzdDxOb3RjaFByb2ZpbGU+IHsKICAgIHZhbCBlbnYgPSBidWlsZFN1cmZhY2VFbnZlbG9wZShzZWdzLCB4ME1tLCB4MU1tKQogICAgaWYgKGVudi5pc0VtcHR5KCkpIHJldHVybiBlbXB0eUxpc3QoKQoKICAgIHZhbCBwcm9maWxlcyA9IG11dGFibGVMaXN0T2Y8Tm90Y2hQcm9maWxlPigpCiAgICB2YXIgcnVuOiBNdXRhYmxlTGlzdDxTdXJmYWNlUG9pbnQ+PyA9IG51bGwKCiAgICBmdW4gZW5kUnVuKCkgewogICAgICAgIHZhbCByID0gcnVuCiAgICAgICAgaWYgKHIgIT0gbnVsbCAmJiByLnNpemUgPj0gMiAmJiByLmxhc3QoKS54TW0gLSByLmZpcnN0KCkueE1tID4gU1VSRkFDRV9FUFNfTU0pIHsKICAgICAgICAgICAgcHJvZmlsZXMgKz0gTm90Y2hQcm9maWxlKHIuZmlyc3QoKS54TW0sIHIubGFzdCgpLnhNbSwgZmxvb3JEaWFNbSwgci50b0xpc3QoKSkKICAgICAgICB9CiAgICAgICAgcnVuID0gbnVsbAogICAgfQoKICAgIGZvciAocGllY2UgaW4gZW52KSB7CiAgICAgICAgdmFsIGQwID0gcGllY2UuZGlhME1tIC0gZmxvb3JEaWFNbQogICAgICAgIHZhbCBkMSA9IHBpZWNlLmRpYTFNbSAtIGZsb29yRGlhTW0KCiAgICAgICAgLy8gRHJhd2FibGUgc3ViLWludGVydmFsIG9mIHRoaXMgcGllY2UgKHdoZXJlIHN1cmZhY2Ugw5ggPiBmbG9vciDDmCkuCiAgICAgICAgdmFsIHN1YjogVHJpcGxlPEZsb2F0LCBGbG9hdCwgUGFpcjxGbG9hdCwgRmxvYXQ+Pj8gPSB3aGVuIHsKICAgICAgICAgICAgZDAgPiBTVVJGQUNFX0VQU19NTSAmJiBkMSA+IFNVUkZBQ0VfRVBTX01NIC0+CiAgICAgICAgICAgICAgICBUcmlwbGUocGllY2UueDBNbSwgcGllY2UueDFNbSwgcGllY2UuZGlhME1tIHRvIHBpZWNlLmRpYTFNbSkKICAgICAgICAgICAgZDAgPD0gU1VSRkFDRV9FUFNfTU0gJiYgZDEgPD0gU1VSRkFDRV9FUFNfTU0gLT4gbnVsbAogICAgICAgICAgICBlbHNlIC0+IHsKICAgICAgICAgICAgICAgIHZhbCB4YyA9IHBpZWNlLngwTW0gKyAocGllY2UueDFNbSAtIHBpZWNlLngwTW0pICogKGQwIC8gKGQwIC0gZDEpKQogICAgICAgICAgICAgICAgaWYgKGQwID4gU1VSRkFDRV9FUFNfTU0pIFRyaXBsZShwaWVjZS54ME1tLCB4YywgcGllY2UuZGlhME1tIHRvIGZsb29yRGlhTW0pCiAgICAgICAgICAgICAgICBlbHNlIFRyaXBsZSh4YywgcGllY2UueDFNbSwgZmxvb3JEaWFNbSB0byBwaWVjZS5kaWExTW0pCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgaWYgKHN1YiA9PSBudWxsKSB7CiAgICAgICAgICAgIGVuZFJ1bigpCiAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgfQogICAgICAgIHZhbCAoc2EsIHNiLCBkaWFzKSA9IHN1YgogICAgICAgIHZhbCAoZGlhQSwgZGlhQikgPSBkaWFzCgogICAgICAgIHZhbCBjdXJyZW50ID0gcnVuCiAgICAgICAgdmFsIGNvbnRpbnVlcyA9IGN1cnJlbnQgIT0gbnVsbCAmJiBzYSAtIGN1cnJlbnQubGFzdCgpLnhNbSA8PSBTVVJGQUNFX0VQU19NTQogICAgICAgIGlmIChjb250aW51ZXMgJiYgY3VycmVudCAhPSBudWxsKSB7CiAgICAgICAgICAgIC8vIFN0ZXAgZmFjZTogc2FtZSB4LCBkaWZmZXJlbnQgw5gg4oCUIGtlZXAgYm90aCBwb2ludHMgc28gdGhlIHNob3VsZGVyIGRyYXdzLgogICAgICAgICAgICBpZiAoa290bGluLm1hdGguYWJzKGN1cnJlbnQubGFzdCgpLmRpYU1tIC0gZGlhQSkgPiBTVVJGQUNFX0VQU19NTSkgewogICAgICAgICAgICAgICAgY3VycmVudCArPSBTdXJmYWNlUG9pbnQoc2EsIGRpYUEpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgY3VycmVudCArPSBTdXJmYWNlUG9pbnQoc2IsIGRpYUIpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgZW5kUnVuKCkKICAgICAgICAgICAgcnVuID0gbXV0YWJsZUxpc3RPZihTdXJmYWNlUG9pbnQoc2EsIGRpYUEpLCBTdXJmYWNlUG9pbnQoc2IsIGRpYUIpKQogICAgICAgIH0KICAgIH0KICAgIGVuZFJ1bigpCiAgICByZXR1cm4gcHJvZmlsZXMKfQo=
+// file: shared/src/commonMain/kotlin/com/android/shaftschematic/geom/SurfaceProfileMath.kt
+package com.android.shaftschematic.geom
+
+import kotlin.math.max
+import kotlin.math.min
+
+/**
+ * Outer-surface profile math — the local shaft surface as a piecewise-linear Ø function
+ * of shaft-space x, and the undercut **notch** geometry cut against it.
+ *
+ * An undercut is not tied to a component: its span may cross a liner edge, a body Ø
+ * step, or run onto a taper. The notch renderers (canvas overlay and PDF — the two must
+ * stay in lockstep) therefore need the *actual* local outer surface over the span, not
+ * one component's Ø. This file computes it from a neutral segment list so `geom` stays
+ * free of `ui`/`pdf` imports:
+ *
+ * - [SurfaceSeg] — one component's outer surface contribution, built at the call site
+ *   from resolved components (bodies/liners/threads constant Ø, tapers linear).
+ * - [buildSurfaceEnvelope] — the upper envelope (max Ø wins where segments overlap:
+ *   a liner over a body IS the surface there), as linear pieces.
+ * - [notchProfiles] — the drawable notch region(s) for an undercut span + floor Ø,
+ *   each with its surface polyline (including step points at e.g. a liner edge, so a
+ *   notch crossing the edge shows the taller shoulder on the liner side).
+ *
+ * Everything is pure and unit-tested on a plain JVM (`SurfaceProfileMathTest`).
+ */
+
+private const val SURFACE_EPS_MM = 1e-3f
+
+/**
+ * One component's outer-surface contribution: linear Ø from [diaStartMm] at [startMm] to
+ * [diaEndMm] at [endMm]. Constant-Ø components use the same value at both ends.
+ */
+data class SurfaceSeg(
+    val startMm: Float,
+    val endMm: Float,
+    val diaStartMm: Float,
+    val diaEndMm: Float,
+) {
+    /** Ø at [xMm], linearly interpolated; callers clamp [xMm] into the seg's span. */
+    fun diaAt(xMm: Float): Float {
+        val len = endMm - startMm
+        if (len <= SURFACE_EPS_MM) return max(diaStartMm, diaEndMm)
+        val t = ((xMm - startMm) / len).coerceIn(0f, 1f)
+        return diaStartMm + t * (diaEndMm - diaStartMm)
+    }
+}
+
+/**
+ * One linear piece of the outer-surface envelope: Ø runs [dia0Mm] → [dia1Mm] over
+ * `[x0Mm, x1Mm]`. Pieces from [buildSurfaceEnvelope] are sorted aft → fwd and
+ * non-overlapping; adjacent pieces sharing an x with different Ø values encode a
+ * surface **step** (a liner end face, a body Ø change).
+ */
+data class EnvelopePiece(val x0Mm: Float, val x1Mm: Float, val dia0Mm: Float, val dia1Mm: Float) {
+    fun diaAt(xMm: Float): Float {
+        val len = x1Mm - x0Mm
+        if (len <= SURFACE_EPS_MM) return max(dia0Mm, dia1Mm)
+        val t = ((xMm - x0Mm) / len).coerceIn(0f, 1f)
+        return dia0Mm + t * (dia1Mm - dia0Mm)
+    }
+}
+
+/** Outer Ø at [xMm]: the max over all segs covering it, or `0` where nothing covers. */
+fun outerDiaAt(segs: List<SurfaceSeg>, xMm: Float): Float =
+    segs.filter { xMm >= it.startMm - SURFACE_EPS_MM && xMm <= it.endMm + SURFACE_EPS_MM }
+        .maxOfOrNull { it.diaAt(xMm) } ?: 0f
+
+/**
+ * The outer-surface envelope over `[x0Mm, x1Mm]`: where segments overlap, the largest Ø
+ * wins (the outermost material is the surface). Returns sorted, non-overlapping linear
+ * pieces covering only the x ranges some segment covers — uncovered gaps produce no
+ * piece. Within any returned piece the winning segment is unique, so the piece is
+ * exactly linear: candidate boundaries are every clipped segment edge plus every
+ * pairwise crossing of overlapping linear Ø functions.
+ */
+fun buildSurfaceEnvelope(segs: List<SurfaceSeg>, x0Mm: Float, x1Mm: Float): List<EnvelopePiece> {
+    if (x1Mm - x0Mm <= SURFACE_EPS_MM) return emptyList()
+    val clipped = segs.mapNotNull { s ->
+        val a = max(s.startMm, x0Mm)
+        val b = min(s.endMm, x1Mm)
+        if (b - a <= SURFACE_EPS_MM) null else SurfaceSeg(a, b, s.diaAt(a), s.diaAt(b))
+    }
+    if (clipped.isEmpty()) return emptyList()
+
+    // Cut positions: every clipped segment edge, deduped within epsilon.
+    val cuts = mutableListOf<Float>()
+    for (s in clipped) {
+        cuts += s.startMm
+        cuts += s.endMm
+    }
+    cuts.sort()
+    val xs = mutableListOf<Float>()
+    for (c in cuts) if (xs.isEmpty() || c - xs.last() > SURFACE_EPS_MM) xs += c
+
+    val pieces = mutableListOf<EnvelopePiece>()
+    for (i in 0 until xs.size - 1) {
+        val xa = xs[i]
+        val xb = xs[i + 1]
+        if (xb - xa <= SURFACE_EPS_MM) continue
+        val covering = clipped.filter { it.startMm <= xa + SURFACE_EPS_MM && it.endMm >= xb - SURFACE_EPS_MM }
+        if (covering.isEmpty()) continue
+
+        // Refine by pairwise crossings so each refined interval has a single winner.
+        val refined = mutableListOf(xa, xb)
+        for (p in covering.indices) for (q in p + 1 until covering.size) {
+            val f = covering[p]
+            val g = covering[q]
+            val da = f.diaAt(xa) - g.diaAt(xa)
+            val db = f.diaAt(xb) - g.diaAt(xb)
+            if (da * db < 0f) {
+                val xc = xa + (xb - xa) * (da / (da - db))
+                if (xc > xa + SURFACE_EPS_MM && xc < xb - SURFACE_EPS_MM) refined += xc
+            }
+        }
+        refined.sort()
+        for (j in 0 until refined.size - 1) {
+            val ra = refined[j]
+            val rb = refined[j + 1]
+            if (rb - ra <= SURFACE_EPS_MM) continue
+            val mid = (ra + rb) / 2f
+            val best = covering.maxByOrNull { it.diaAt(mid) } ?: continue
+            pieces += EnvelopePiece(ra, rb, best.diaAt(ra), best.diaAt(rb))
+        }
+    }
+    return pieces
+}
+
+/** Smallest envelope Ø over `[x0Mm, x1Mm]` (piecewise linear ⇒ extrema at piece ends); `0` when nothing covers. */
+fun minOuterDiaOver(segs: List<SurfaceSeg>, x0Mm: Float, x1Mm: Float): Float {
+    val env = buildSurfaceEnvelope(segs, x0Mm, x1Mm)
+    if (env.isEmpty()) return 0f
+    return env.minOf { min(it.dia0Mm, it.dia1Mm) }
+}
+
+/** Largest envelope Ø over `[x0Mm, x1Mm]`; `0` when nothing covers. */
+fun maxOuterDiaOver(segs: List<SurfaceSeg>, x0Mm: Float, x1Mm: Float): Float {
+    val env = buildSurfaceEnvelope(segs, x0Mm, x1Mm)
+    if (env.isEmpty()) return 0f
+    return env.maxOf { max(it.dia0Mm, it.dia1Mm) }
+}
+
+/** One vertex of a notch's surface polyline. Two consecutive points sharing an x encode a surface step face. */
+data class SurfacePoint(val xMm: Float, val diaMm: Float)
+
+/**
+ * One drawable notch region: over `[startMm, endMm]` the local surface Ø strictly
+ * exceeds [floorDiaMm], so material is removed between the surface and the floor.
+ *
+ * [surface] is the surface polyline across the region, aft → fwd, including both
+ * endpoints, every envelope breakpoint, and duplicated-x step points. Renderers draw:
+ * - the **void fill** — the closed polygon `surface + (endMm, floor) + (startMm, floor)`
+ *   (mirrored about the centerline for the bottom half), painted background/white so the
+ *   original surface stroke and fills are erased inside the cut. Nothing redraws over the
+ *   mouth — the cut is OPEN at the surface, a step in the silhouette;
+ * - the **outline** — a full-height **section face** at [startMm] and [endMm] (one
+ *   vertical from top surface to bottom surface, like any machined diameter step, drawn
+ *   only where that end's surface stands at least [NOTCH_FACE_MIN_STEP_PX] above the
+ *   floor at draw scale), and the floor lines across the span, mirrored. Each cut thereby
+ *   reads as its own reduced-Ø rectangle section between two faces — the hand-sketch
+ *   convention. A region boundary caused by the surface *meeting* the floor (a taper
+ *   running down to the undercut Ø) draws no face there.
+ */
+data class NotchProfile(
+    val startMm: Float,
+    val endMm: Float,
+    val floorDiaMm: Float,
+    val surface: List<SurfacePoint>,
+    /**
+     * Draw the face at [startMm] / [endMm] even when the step there falls under
+     * [NOTCH_FACE_MIN_STEP_PX]: the end is butted against a cut of a different Ø, and the line
+     * between the two must print however close the exaggerated floors land (on-device report).
+     */
+    val startFaceAlways: Boolean = false,
+    val endFaceAlways: Boolean = false,
+)
+
+/**
+ * Minimum drawn step (px) between a notch region's end surface and its floor for that end
+ * to draw a section face — below this the surface has effectively met the floor (a taper
+ * running down into the cut) and a full-height face line would be spurious. Px-space so
+ * every draw site (canvas overlays, PDF, SVG preview) applies the identical visibility
+ * rule at its own scale.
+ */
+const val NOTCH_FACE_MIN_STEP_PX = 0.5f
+
+/**
+ * Alpha (black over the white sheet) filling an undercut section's remaining core — HALF
+ * the liner shade's 40/255, so the cut span reads one step lighter than the liner around
+ * it (on-device request: contrast between the section and the liner). The core is erased
+ * to white first, so this is the section's absolute tone, not a darkening overlay. Shared
+ * by every draw site (canvas overlays, PDF, SVG preview) so screen and print agree.
+ */
+const val UNDERCUT_SECTION_FILL_ALPHA = 20f / 255f
+
+/**
+ * Compute the drawable notch region(s) for an undercut spanning `[x0Mm, x1Mm]` with
+ * floor Ø [floorDiaMm]. Portions where the surface Ø is at or below the floor (no
+ * material to remove — e.g. the span runs off a liner onto a smaller bare shaft, or an
+ * implausible entered Ø) yield no region: nothing is drawn there, and callers surface
+ * the condition as a non-blocking warning, never a blocked or rewritten value.
+ * Uncovered gaps in the surface likewise split regions.
+ */
+fun notchProfiles(
+    segs: List<SurfaceSeg>,
+    x0Mm: Float,
+    x1Mm: Float,
+    floorDiaMm: Float,
+): List<NotchProfile> {
+    val env = buildSurfaceEnvelope(segs, x0Mm, x1Mm)
+    if (env.isEmpty()) return emptyList()
+
+    val profiles = mutableListOf<NotchProfile>()
+    var run: MutableList<SurfacePoint>? = null
+
+    fun endRun() {
+        val r = run
+        if (r != null && r.size >= 2 && r.last().xMm - r.first().xMm > SURFACE_EPS_MM) {
+            profiles += NotchProfile(r.first().xMm, r.last().xMm, floorDiaMm, r.toList())
+        }
+        run = null
+    }
+
+    for (piece in env) {
+        val d0 = piece.dia0Mm - floorDiaMm
+        val d1 = piece.dia1Mm - floorDiaMm
+
+        // Drawable sub-interval of this piece (where surface Ø > floor Ø).
+        val sub: Triple<Float, Float, Pair<Float, Float>>? = when {
+            d0 > SURFACE_EPS_MM && d1 > SURFACE_EPS_MM ->
+                Triple(piece.x0Mm, piece.x1Mm, piece.dia0Mm to piece.dia1Mm)
+            d0 <= SURFACE_EPS_MM && d1 <= SURFACE_EPS_MM -> null
+            else -> {
+                val xc = piece.x0Mm + (piece.x1Mm - piece.x0Mm) * (d0 / (d0 - d1))
+                if (d0 > SURFACE_EPS_MM) Triple(piece.x0Mm, xc, piece.dia0Mm to floorDiaMm)
+                else Triple(xc, piece.x1Mm, floorDiaMm to piece.dia1Mm)
+            }
+        }
+        if (sub == null) {
+            endRun()
+            continue
+        }
+        val (sa, sb, dias) = sub
+        val (diaA, diaB) = dias
+
+        val current = run
+        val continues = current != null && sa - current.last().xMm <= SURFACE_EPS_MM
+        if (continues && current != null) {
+            // Step face: same x, different Ø — keep both points so the shoulder draws.
+            if (kotlin.math.abs(current.last().diaMm - diaA) > SURFACE_EPS_MM) {
+                current += SurfacePoint(sa, diaA)
+            }
+            current += SurfacePoint(sb, diaB)
+        } else {
+            endRun()
+            run = mutableListOf(SurfacePoint(sa, diaA), SurfacePoint(sb, diaB))
+        }
+    }
+    endRun()
+    return profiles
+}

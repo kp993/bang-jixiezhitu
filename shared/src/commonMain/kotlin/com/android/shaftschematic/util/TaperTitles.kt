@@ -1,1 +1,68 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsCgppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuU2hhZnRTcGVjCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbC5UYXBlcgoKcHJpdmF0ZSBlbnVtIGNsYXNzIFRhcGVyRGlyZWN0aW9uIHsgQUZULCBGV0QgfQoKLyoqCiAqIERldGVybWluaXN0aWMgZGlzcGxheSB0aXRsZXMgZm9yIHRhcGVycy4KICoKICogUnVsZXM6CiAqIC0gRGlyZWN0aW9uIGlzIGJhc2VkIG9uIGRpYW1ldGVyIHRyZW5kIGFsb25nIEFGVOKGkkZXRDoKICogICAtIHN0YXJ0RGlhIDwgZW5kRGlhID0+ICJBRlQgVGFwZXIiIChTRVTihpJMRVQgYWxvbmcgQUZU4oaSRldEKQogKiAgIC0gc3RhcnREaWEgPiBlbmREaWEgPT4gIkZXRCBUYXBlciIgKExFVOKGklNFVCBhbG9uZyBBRlTihpJGV0QpCiAqIC0gTnVtYmVyaW5nIGlzIHNob3duIG9ubHkgd2hlbiBtb3JlIHRoYW4gb25lIHRhcGVyIHNoYXJlcyB0aGUgc2FtZSBkaXJlY3Rpb24uCiAqIC0gT3JkZXJpbmcgaXMgc3RhYmxlOiBzb3J0IGJ5IHN0YXJ0TW0gKEFGVOKGkkZXRCksIHRpZS1icmVhayBieSBzdGFibGUgaWQuCiAqLwpmdW4gYnVpbGRUYXBlclRpdGxlQnlJZChzcGVjOiBTaGFmdFNwZWMpOiBNYXA8U3RyaW5nLCBTdHJpbmc+IHsKICAgIHZhbCB0YXBlcnMgPSBzcGVjLnRhcGVycwogICAgaWYgKHRhcGVycy5pc0VtcHR5KCkpIHJldHVybiBlbXB0eU1hcCgpCgogICAgZnVuIGRpcmVjdGlvbk9mKHQ6IFRhcGVyKTogVGFwZXJEaXJlY3Rpb24gPSBpZiAodC5zdGFydERpYU1tIDw9IHQuZW5kRGlhTW0pIHsKICAgICAgICBUYXBlckRpcmVjdGlvbi5BRlQKICAgIH0gZWxzZSB7CiAgICAgICAgVGFwZXJEaXJlY3Rpb24uRldECiAgICB9CgogICAgdmFsIHNvcnRlZCA9IHRhcGVycy5zb3J0ZWRXaXRoKGNvbXBhcmVCeTxUYXBlcj4oeyBpdC5zdGFydEZyb21BZnRNbSB9LCB7IGl0LmlkIH0pKQogICAgdmFsIGRpcmVjdGlvbkJ5SWQgPSBzb3J0ZWQuYXNzb2NpYXRlIHsgaXQuaWQgdG8gZGlyZWN0aW9uT2YoaXQpIH0KCiAgICB2YWwgY291bnRCeURpcmVjdGlvbjogTWFwPFRhcGVyRGlyZWN0aW9uLCBJbnQ+ID0gZGlyZWN0aW9uQnlJZC52YWx1ZXMKICAgICAgICAuZ3JvdXBpbmdCeSB7IGl0IH0KICAgICAgICAuZWFjaENvdW50KCkKCiAgICB2YWwgbkJ5SWQ6IE1hcDxTdHJpbmcsIEludD4gPSBidWlsZE1hcCB7CiAgICAgICAgVGFwZXJEaXJlY3Rpb24uZW50cmllcy5mb3JFYWNoIHsgZGlyIC0+CiAgICAgICAgICAgIHZhciBuID0gMAogICAgICAgICAgICBzb3J0ZWQuZm9yRWFjaCB7IHQgLT4KICAgICAgICAgICAgICAgIGlmIChkaXJlY3Rpb25CeUlkW3QuaWRdID09IGRpcikgewogICAgICAgICAgICAgICAgICAgIG4gKz0gMQogICAgICAgICAgICAgICAgICAgIHB1dCh0LmlkLCBuKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIGZ1biBwcmVmaXgoZGlyOiBUYXBlckRpcmVjdGlvbikgPSB3aGVuIChkaXIpIHsKICAgICAgICBUYXBlckRpcmVjdGlvbi5BRlQgLT4gIkFGVCIKICAgICAgICBUYXBlckRpcmVjdGlvbi5GV0QgLT4gIkZXRCIKICAgIH0KCiAgICByZXR1cm4gc29ydGVkLmFzc29jaWF0ZSB7IHQgLT4KICAgICAgICB2YWwgY3VzdG9tTGFiZWwgPSB0LmxhYmVsPy50cmltKCk/LnRha2VJZiB7IGl0LmlzTm90RW1wdHkoKSB9CiAgICAgICAgdmFsIHRpdGxlID0gaWYgKGN1c3RvbUxhYmVsICE9IG51bGwpIHsKICAgICAgICAgICAgY3VzdG9tTGFiZWwKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICB2YWwgZGlyID0gZGlyZWN0aW9uQnlJZFt0LmlkXSA/OiBUYXBlckRpcmVjdGlvbi5BRlQKICAgICAgICAgICAgdmFsIGNvdW50ID0gY291bnRCeURpcmVjdGlvbltkaXJdID86IDAKICAgICAgICAgICAgaWYgKGNvdW50IDw9IDEpIHsKICAgICAgICAgICAgICAgICIke3ByZWZpeChkaXIpfSBUYXBlciIKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIHZhbCBuID0gbkJ5SWRbdC5pZF0gPzogMAogICAgICAgICAgICAgICAgIiR7cHJlZml4KGRpcil9IFRhcGVyICMkbiIKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICB0LmlkIHRvIHRpdGxlCiAgICB9Cn0K
+package com.android.shaftschematic.util
+
+import com.android.shaftschematic.model.ShaftSpec
+import com.android.shaftschematic.model.Taper
+
+private enum class TaperDirection { AFT, FWD }
+
+/**
+ * Deterministic display titles for tapers.
+ *
+ * Rules:
+ * - Direction is based on diameter trend along AFT→FWD:
+ *   - startDia < endDia => "AFT Taper" (SET→LET along AFT→FWD)
+ *   - startDia > endDia => "FWD Taper" (LET→SET along AFT→FWD)
+ * - Numbering is shown only when more than one taper shares the same direction.
+ * - Ordering is stable: sort by startMm (AFT→FWD), tie-break by stable id.
+ */
+fun buildTaperTitleById(spec: ShaftSpec): Map<String, String> {
+    val tapers = spec.tapers
+    if (tapers.isEmpty()) return emptyMap()
+
+    fun directionOf(t: Taper): TaperDirection = if (t.startDiaMm <= t.endDiaMm) {
+        TaperDirection.AFT
+    } else {
+        TaperDirection.FWD
+    }
+
+    val sorted = tapers.sortedWith(compareBy<Taper>({ it.startFromAftMm }, { it.id }))
+    val directionById = sorted.associate { it.id to directionOf(it) }
+
+    val countByDirection: Map<TaperDirection, Int> = directionById.values
+        .groupingBy { it }
+        .eachCount()
+
+    val nById: Map<String, Int> = buildMap {
+        TaperDirection.entries.forEach { dir ->
+            var n = 0
+            sorted.forEach { t ->
+                if (directionById[t.id] == dir) {
+                    n += 1
+                    put(t.id, n)
+                }
+            }
+        }
+    }
+
+    fun prefix(dir: TaperDirection) = when (dir) {
+        TaperDirection.AFT -> "AFT"
+        TaperDirection.FWD -> "FWD"
+    }
+
+    return sorted.associate { t ->
+        val customLabel = t.label?.trim()?.takeIf { it.isNotEmpty() }
+        val title = if (customLabel != null) {
+            customLabel
+        } else {
+            val dir = directionById[t.id] ?: TaperDirection.AFT
+            val count = countByDirection[dir] ?: 0
+            if (count <= 1) {
+                "${prefix(dir)} Taper"
+            } else {
+                val n = nById[t.id] ?: 0
+                "${prefix(dir)} Taper #$n"
+            }
+        }
+        t.id to title
+    }
+}

@@ -1,1 +1,385 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5wZGYKCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZnguQU5USV9BTElBU19GTEFHCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZnguQ2FudmFzCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZnguQ29sb3IKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLmdmeC5QYWludAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2Z4LlBhaW50QWxpZ24KaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLmdmeC5QYWludFN0eWxlCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZnguUmVjdEYKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLmdmeC5sZWZ0CmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZngucmlnaHQKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLmdmeC50b3AKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLmdlb20uZHJhd25FeHRlbnRNbQppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2Z4LmNvbG9yCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZnguaXNGYWtlQm9sZFRleHQKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLmdmeC5zdHJva2VXaWR0aAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2Z4LnN0eWxlCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbC5Qcm9qZWN0SW5mbwppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuU2hhZnRTcGVjCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbC5hdXRvU2VjdGlvbkZpYmVyZ2xhc3MKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLmhpZGRlbktleXdheUhvc3RJZHMKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLmtleXdheUNsb2NraW5nCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbC5zZWNvbmRhcnlLZXl3YXlIb3N0SWRzCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5zZXR0aW5ncy5QZGZQcmVmcwppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudWkuZHJhd2luZy5yZW5kZXJTcGFuU3BlYwppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudWkucmVzb2x2ZWQuUmVzb2x2ZWRCb2R5CmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5yZXNvbHZlZC5SZXNvbHZlZENvbXBvbmVudAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudWkucmVzb2x2ZWQuUmVzb2x2ZWRDb21wb25lbnRTb3VyY2UKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnVpLnJlc29sdmVkLnJlc29sdmVDb21wb25lbnRzCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5yZXNvbHZlZC5yZXNvbHZlZEJvZHlCYXNlSWQKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnV0aWwuRGlzcGxheVVuaXRzCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsLlVuaXRTeXN0ZW0KaW1wb3J0IGtvdGxpbi5tYXRoLm1heAppbXBvcnQga290bGluLm1hdGgubWluCgovLyDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIAKLy8gVGhlIEZpbmFsIHRhYidzIEZVTEwgTEVOR1RIIHNoZWV0OiB0aGUgd2hvbGUgc2hhZnQgYXQgdHJ1ZSBsZW5ndGgsIHVuYnJva2VuLCB3aXRoIGV2ZXJ5Ci8vIGZpYmVyZ2xhc3Mtd3JhcHBlZCBzZWN0aW9uIGNvbG91cmVkIGFuZCBsYWJlbGxlZCwgYWJvdmUgdGhlIGZpbmFsIHNjaGVtYXRpYyAoYnJlYWtzLCByYWlscywKLy8gZm9vdGVyKSDigJQgb24tZGV2aWNlIHJlcXVlc3Q6ICJsaWtlIHRoZSB3ZWFyIGRyYXdpbmcsIHRoZSBmdWxsIGxlbmd0aCBzaGFmdCB3aWxsIHNob3cgd2l0aG91dAovLyBicmVha3MgYW5kIHRoZSBTY2hlbWF0aWMgdmlldyB3aXRoIGJyZWFrcyBhbmQgbWVhc3VyZW1lbnRzIHdpbGwgYXBwZWFyIGFib3ZlIG9yIGJlbG93IGl0Ii4KLy8KLy8gVGhlIHNjaGVtYXRpYyBiYW5kIGlzIHRoZSBPTkUgc2NoZW1hdGljIGNvbXBvc2VyIGRyYXduIGludG8gYSBbU2hlZXRCYW5kXSwgdGhlIGJlZm9yZS9hZnRlcgovLyBzaGVldCdzIG1lY2hhbmlzbSwgc28gaXQgcHJpbnRzIGV4YWN0bHkgYXMgdGhlIGZpbmFsIHNjaGVtYXRpYyBkb2VzLiBUaGUgZnVsbC1sZW5ndGggYmFuZCBpcwovLyB0aGUgT05FIHNpbXBsZSBwcm9maWxlIChbZHJhd1NpbXBsZVNoYWZ0UHJvZmlsZV0pIHdpdGggaXRzIGxvbmctcnVuIGJyZWFrcyBvZmYsIGF0IE9ORSBzY2FsZQovLyBmb3IgbGVuZ3RocyBhbmQgZGlhbWV0ZXJzIGFsaWtlLCBzbyB0aGUgc2hhZnQga2VlcHMgaXRzIHRydWUgcHJvcG9ydGlvbnMgKG9uLWRldmljZSByZXF1ZXN0IOKAlAovLyBhbiBlbmxhcmdlZCBkaWFtZXRlciBtYWRlIGEgMzAgZnQgc2hhZnQgcmVhZCBzdHViYnkpLiBJdCBjYXJyaWVzIHRoZSBrZXl3YXlzLCB0aHJvdWdoIHRoZQovLyBzY2hlbWF0aWMncyBvd24ga2V5d2F5IHBhc3MsIGFuZCBubyB2YWx1ZXMgYXQgYWxsOyB0aGUgc2NoZW1hdGljIGJlbG93IGNhcnJpZXMgdGhvc2UuCi8vCi8vIEJsYWNrLWFuZC13aGl0ZSBwcmludGVyczogdGhlIGZpYmVyZ2xhc3MgY29sb3VyIHByaW50cyBhcyBhIG1pZCBncmV5LCBkaXN0aW5jdCBmcm9tIHRoZSBsaWdodAovLyBjb21wb25lbnQgc2hhZGUsIHRoZSBjcm9zc2VkIHdpbmRpbmcgbGluZXMgc3Vydml2ZSBhbnkgcHJpbnRlciwgYW5kIGV2ZXJ5IHNlY3Rpb24gY2FycmllcyB0aGUKLy8gd29yZCBGSUJFUkdMQVNTIOKAlCBpbnNpZGUgaXQgd2hlbiBpdCBmaXRzLCBhYm92ZSBpdCBvbiBhIGxlYWRlciB3aGVuIGl0IGRvZXMgbm90IOKAlCBzbyB0aGUgc2hlZXQKLy8gcmVhZHMgdGhlIHNhbWUgd2l0aCBubyBjb2xvdXIgYXQgYWxsLgovLyDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIAKCi8qKgogKiBUaGUgRnVsbCBsZW5ndGggc2hlZXQgb250byBhbnkgW0NhbnZhc10gb2YgdGhlIGdpdmVuIHBhZ2Ugc2l6ZSDigJQgdGhlIHNlYW0gYSB0ZXN0IHB1dHMgYQogKiByZWNvcmRpbmcgY2FudmFzIHVuZGVyLCB3aGlsZSB0aGUgYXBwIGNvbWVzIGluIHRocm91Z2ggYGNvbXBvc2VGdWxsTGVuZ3RoUGRmYC4gW3Byb2plY3RdIGlzCiAqIGFscmVhZHkgbWFya2VkIHdpdGggdGhlICJGaW5hbCIgZHJhd2luZyBsYWJlbCBieSBldmVyeSBjYWxsZXIsIHNvIHRoZSBmb290ZXIgcHJpbnRzCiAqIGBEcmF3aW5nOiBGaW5hbGAgYW5kIHRoZSBGSU5BTCBiYWRnZSBhcyB0aGUgZmluYWwgc2NoZW1hdGljIGRvZXMuCiAqLwpmdW4gY29tcG9zZUZ1bGxMZW5ndGhQZGZPbkNhbnZhcygKICAgIGM6IENhbnZhcywKICAgIHBhZ2VXOiBGbG9hdCwKICAgIHBhZ2VIOiBGbG9hdCwKICAgIHNwZWM6IFNoYWZ0U3BlYywKICAgIHVuaXQ6IFVuaXRTeXN0ZW0sCiAgICBwcm9qZWN0OiBQcm9qZWN0SW5mbywKICAgIGFwcFZlcnNpb246IFN0cmluZywKICAgIGZpbGVuYW1lOiBTdHJpbmcsCiAgICBwZGZQcmVmczogUGRmUHJlZnMgPSBQZGZQcmVmcygpLAogICAgb3B0aW9uczogUGRmRXhwb3J0T3B0aW9ucyA9IFBkZkV4cG9ydE9wdGlvbnMoKSwKICAgIHJlc29sdmVkQ29tcG9uZW50czogTGlzdDxSZXNvbHZlZENvbXBvbmVudD4/ID0gbnVsbCwKICAgIGxpbmVUaGlja25lc3NTY2FsZTogRmxvYXQgPSAxZiwKICAgIGhlaWdodFNjYWxlOiBGbG9hdCA9IDFmLAogICAgbGluZXJNaW5GcmFjT2ZUcnVlOiBGbG9hdCA9IDBmLAogICAgZGlzcGxheVVuaXRzOiBEaXNwbGF5VW5pdHMgPSBEaXNwbGF5VW5pdHMuc2luZ2xlKHVuaXQpLAopIHsKICAgIC8vIFRoZSBwYWdlIGlzIHBhaW50ZWQgb25jZSBoZXJlOyB0aGUgc2NoZW1hdGljIGJhbmQgbmV2ZXIgcGFpbnRzLCBvciBpdCB3b3VsZCBlcmFzZSB0aGUgdG9wIGJhbmQuCiAgICBjLmRyYXdDb2xvcihDb2xvci5XSElURSkKCiAgICAvLyBUd28gZHJhd2luZ3Mgc2hhcmUgdGhlIHBhZ2U6IHRoZSBiZWZvcmUvYWZ0ZXIgc2hlZXQncyB0ZXh0IGNhcHMga2VlcCB0aGUgc2NoZW1hdGljIGJhbmQncwogICAgLy8gZm9vdGVyIGFuZCByYWlscyBpbnNpZGUgdGhlIHJvb20gbGVmdCB1bmRlciB0aGUgZnVsbC1sZW5ndGggYmFuZC4KICAgIHZhbCBwcmVmcyA9IGJlZm9yZUFmdGVyUHJlZnMocGRmUHJlZnMpCiAgICB2YWwgbGF5b3V0ID0gZnVsbExlbmd0aEJhbmRzKHBhZ2VXLCBwYWdlSCkKCiAgICBkcmF3RnVsbExlbmd0aEJhbmQoCiAgICAgICAgYywgc3BlYywgcmVzb2x2ZWRDb21wb25lbnRzID86IHJlc29sdmVDb21wb25lbnRzKHNwZWMpLCBsYXlvdXQuZnVsbExlbmd0aCwgcHJlZnMsIGxpbmVUaGlja25lc3NTY2FsZSwKICAgICkKCiAgICBjb21wb3NlU2hhZnRQZGZPbkNhbnZhcygKICAgICAgICBjLCBwYWdlVywgcGFnZUgsCiAgICAgICAgc3BlYyA9IHNwZWMsIHVuaXQgPSB1bml0LCBwcm9qZWN0ID0gcHJvamVjdCwgYXBwVmVyc2lvbiA9IGFwcFZlcnNpb24sIGZpbGVuYW1lID0gZmlsZW5hbWUsCiAgICAgICAgcGRmUHJlZnMgPSBwcmVmcywgb3B0aW9ucyA9IG9wdGlvbnMsIHJlc29sdmVkQ29tcG9uZW50cyA9IHJlc29sdmVkQ29tcG9uZW50cywKICAgICAgICBsaW5lVGhpY2tuZXNzU2NhbGUgPSBsaW5lVGhpY2tuZXNzU2NhbGUsIGhlaWdodFNjYWxlID0gaGVpZ2h0U2NhbGUsCiAgICAgICAgbGluZXJNaW5GcmFjT2ZUcnVlID0gbGluZXJNaW5GcmFjT2ZUcnVlLCBkaXNwbGF5VW5pdHMgPSBkaXNwbGF5VW5pdHMsCiAgICAgICAgYmFuZCA9IGxheW91dC5zY2hlbWF0aWMsCiAgICApCgogICAgLy8gVGhlIHJ1bGUgYmV0d2VlbiB0aGUgdHdvIGRyYXdpbmdzLCBsYXN0IHNvIG5vIGhhbG8gdGhlIHNjaGVtYXRpYyBwcmludGVkIGNhbiBjb3ZlciBpdC4KICAgIHZhbCBydWxlID0gUGFpbnQoQU5USV9BTElBU19GTEFHKS5hcHBseSB7CiAgICAgICAgc3R5bGUgPSBQYWludFN0eWxlLlNUUk9LRQogICAgICAgIHN0cm9rZVdpZHRoID0gRlVMTF9MRU5HVEhfRElWSURFUl9QVCAqIGxpbmVUaGlja25lc3NTY2FsZS5jb2VyY2VJbigwLjVmLCAyZikKICAgICAgICBjb2xvciA9IEZVTExfTEVOR1RIX0RJVklERVJfQ09MT1IKICAgIH0KICAgIGMuZHJhd0xpbmUoU0NIRU1BVElDX1BBR0VfTUFSR0lOX1BULCBsYXlvdXQuZGl2aWRlclksIHBhZ2VXIC0gU0NIRU1BVElDX1BBR0VfTUFSR0lOX1BULCBsYXlvdXQuZGl2aWRlclksIHJ1bGUpCn0KCi8qKiBUaGUgRnVsbCBsZW5ndGggc2hlZXQncyB0d28gcmVnaW9ucywgaW4gcGFnZSBwb2ludHMuICovCmNsYXNzIEZ1bGxMZW5ndGhCYW5kcyh2YWwgZnVsbExlbmd0aDogUmVjdEYsIHZhbCBzY2hlbWF0aWM6IFNoZWV0QmFuZCwgdmFsIGRpdmlkZXJZOiBGbG9hdCkKCi8qKgogKiBMYXlzIHRoZSBzaGVldCBvdXQ6IHRoZSBmdWxsLWxlbmd0aCBiYW5kIGFjcm9zcyB0aGUgdG9wIG9mIHRoZSBjb250ZW50IGFyZWEsCiAqIFtGVUxMX0xFTkdUSF9CQU5EX1BUXSB0YWxsLCBhbmQgdGhlIGZpbmFsIHNjaGVtYXRpYyBpbiBldmVyeXRoaW5nIHVuZGVyIGl0LCBob3N0aW5nIHRoZSBmb290ZXIuCiAqLwpmdW4gZnVsbExlbmd0aEJhbmRzKHBhZ2VXOiBGbG9hdCwgcGFnZUg6IEZsb2F0KTogRnVsbExlbmd0aEJhbmRzIHsKICAgIHZhbCB0b3AgPSBTQ0hFTUFUSUNfUEFHRV9NQVJHSU5fUFQKICAgIHZhbCBkaXZpZGVyWSA9IHRvcCArIEZVTExfTEVOR1RIX0JBTkRfUFQKICAgIHJldHVybiBGdWxsTGVuZ3RoQmFuZHMoCiAgICAgICAgZnVsbExlbmd0aCA9IFJlY3RGKFNDSEVNQVRJQ19QQUdFX01BUkdJTl9QVCwgdG9wLCBwYWdlVyAtIFNDSEVNQVRJQ19QQUdFX01BUkdJTl9QVCwgZGl2aWRlclkpLAogICAgICAgIHNjaGVtYXRpYyA9IFNoZWV0QmFuZChkaXZpZGVyWSwgcGFnZUggLSBTQ0hFTUFUSUNfUEFHRV9NQVJHSU5fUFQsIGJhZGdlID0gbnVsbCwgaG9zdHNGb290ZXIgPSB0cnVlKSwKICAgICAgICBkaXZpZGVyWSA9IGRpdmlkZXJZLAogICAgKQp9CgovKioKICogVGhlIGRyYXduIGJvZHkgcnVucyBvZiBbc3BlY10gdGhhdCBhcmUgd3JhcHBlZCBpbiBmaWJlcmdsYXNzLCBieSByZXNvbHZlZCBpZDogYW4gZXhwbGljaXQgcnVuCiAqIHJlYWRzIGl0cyBzdG9yZWQgYm9keSdzIFtjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbC5Cb2R5LmZpYmVyZ2xhc3NdIChldmVyeSBmcmFnbWVudCBvZiBhCiAqIHNwbGl0IGJvZHkgYWxpa2Ug4oCUIHRoZSBmcmFnbWVudCBzdWZmaXggaXMgc3RyaXBwZWQpLCBhIGJhcmUtc2hhZnQgcnVuIGl0cyBvd24gc2VjdGlvbiBhbmNob3IKICogKFthdXRvU2VjdGlvbkZpYmVyZ2xhc3NdKS4gQSB3cmFwcGVkIGJvZHkgdHJpbW1lZCBhcm91bmQgYSBsaW5lciBvciB0YXBlciBpcyB3cmFwcGVkIG9ubHkgd2hlcmUKICogaXQgaXMgZHJhd24sIHdoaWNoIGlzIHdoZXJlIHRoZSBzaGFmdCBpcyBiYXJlLgogKi8KZnVuIGZpYmVyZ2xhc3NCb2R5UnVucyhzcGVjOiBTaGFmdFNwZWMsIHJlc29sdmVkOiBMaXN0PFJlc29sdmVkQ29tcG9uZW50Pik6IExpc3Q8UmVzb2x2ZWRCb2R5PiA9CiAgICByZXNvbHZlZC5maWx0ZXJJc0luc3RhbmNlPFJlc29sdmVkQm9keT4oKS5maWx0ZXIgeyBiIC0+CiAgICAgICAgYi5lbmRNbVBoeXNpY2FsID4gYi5zdGFydE1tUGh5c2ljYWwgJiYgYi5kaWFNbSA+IDBmICYmIHdoZW4gKGIuc291cmNlKSB7CiAgICAgICAgICAgIFJlc29sdmVkQ29tcG9uZW50U291cmNlLkFVVE8gLT4gc3BlYy5hdXRvU2VjdGlvbkZpYmVyZ2xhc3MoYi5zdGFydE1tUGh5c2ljYWwsIGIuZW5kTW1QaHlzaWNhbCkKICAgICAgICAgICAgZWxzZSAtPiBzcGVjLmJvZGllcy5maXJzdE9yTnVsbCB7IGl0LmlkID09IHJlc29sdmVkQm9keUJhc2VJZChiLmlkKSB9Py5maWJlcmdsYXNzID09IHRydWUKICAgICAgICB9CiAgICB9CgovKioKICogRHJhd3MgdGhlIGZ1bGwtbGVuZ3RoIGJhbmQgaW50byBbcmVjdF06IGl0cyB0aXRsZSByb3cgYW5kICh3aGVuIGFueSBzZWN0aW9uIGlzIHdyYXBwZWQpIHRoZQogKiBmaWJlcmdsYXNzIGxlZ2VuZCwgdGhlbiB0aGUgd2hvbGUgc2hhZnQgYXQgYSBsaW5lYXIgeCBtYXAgd2l0aCBubyBicmVha3MsIGZpYmVyZ2xhc3Mgc2VjdGlvbnMKICogZmlsbGVkIGFuZCB3b3VuZCB1bmRlciB0aGUgb3V0bGluZXMsIGFuZCBlYWNoIHNlY3Rpb24ncyBGSUJFUkdMQVNTIGxhYmVsIGxhc3QuCiAqLwppbnRlcm5hbCBmdW4gZHJhd0Z1bGxMZW5ndGhCYW5kKAogICAgYzogQ2FudmFzLAogICAgc3BlYzogU2hhZnRTcGVjLAogICAgcmVzb2x2ZWQ6IExpc3Q8UmVzb2x2ZWRDb21wb25lbnQ+LAogICAgcmVjdDogUmVjdEYsCiAgICBwcmVmczogUGRmUHJlZnMsCiAgICBsaW5lVGhpY2tuZXNzU2NhbGU6IEZsb2F0LAopIHsKICAgIHZhbCB0aGlja25lc3MgPSBsaW5lVGhpY2tuZXNzU2NhbGUuY29lcmNlSW4oMC41ZiwgMmYpCiAgICB2YWwgdGl0bGUgPSBzaGVldFRleHRQYWludChGVUxMX0xFTkdUSF9USVRMRV9QVCkuYXBwbHkgeyBpc0Zha2VCb2xkVGV4dCA9IHRydWUgfQogICAgdmFsIG5vdGUgPSBzaGVldFRleHRQYWludChGVUxMX0xFTkdUSF9OT1RFX1BUKQogICAgdmFsIHRpdGxlQmFzZWxpbmUgPSByZWN0LnRvcCArIEZVTExfTEVOR1RIX1RJVExFX1BUCiAgICBjLmRyYXdUZXh0KEZVTExfTEVOR1RIX1RJVExFLCByZWN0LmxlZnQsIHRpdGxlQmFzZWxpbmUsIHRpdGxlKQogICAgYy5kcmF3VGV4dCgKICAgICAgICBGVUxMX0xFTkdUSF9TQ0FMRV9OT1RFLAogICAgICAgIHJlY3QubGVmdCArIHRpdGxlLm1lYXN1cmVUZXh0KEZVTExfTEVOR1RIX1RJVExFKSArIDhmLCB0aXRsZUJhc2VsaW5lLCBub3RlLAogICAgKQoKICAgIHZhbCBkb2NTcGVjID0gc3BlYy53aXRoUmVzb2x2ZWRCb2RpZXMocmVzb2x2ZWQpCiAgICB2YWwgc3BhblNwZWMgPSBzcGVjLnJlbmRlclNwYW5TcGVjKCkKICAgIGlmIChzcGFuU3BlYy5vdmVyYWxsTGVuZ3RoTW0gPD0gMGYpIHJldHVybgogICAgLy8gVGhlIGRyYXduIGV4dGVudCwgbm90IHRoZSBPQUw6IGEgdGhyZWFkIGV4Y2x1ZGVkIGZyb20gdGhlIG92ZXJhbGwgbGVuZ3RoIHNpdHMgb3V0c2lkZQogICAgLy8gMC4uT0FMLCBhbmQgYSBtYXAgZml0dGVkIHRvIHRoZSBPQUwgYWxvbmUgd291bGQgZHJhdyBpdCBvZmYgdGhlIGJhbmQncyBlbmQuCiAgICB2YWwgZXh0ZW50ID0gc3BhblNwZWMuZHJhd25FeHRlbnRNbSgpCiAgICB2YWwgbWF4RGlhTW0gPSBsaXN0T2ZOb3ROdWxsKAogICAgICAgIGRvY1NwZWMuYm9kaWVzLm1heE9mT3JOdWxsIHsgaXQuZGlhTW0gfSwKICAgICAgICBkb2NTcGVjLmxpbmVycy5tYXhPZk9yTnVsbCB7IGl0Lm9kTW0gfSwKICAgICAgICBkb2NTcGVjLnRhcGVycy5tYXhPZk9yTnVsbCB7IG1heChpdC5zdGFydERpYU1tLCBpdC5lbmREaWFNbSkgfSwKICAgICAgICBkb2NTcGVjLnRocmVhZHMubWF4T2ZPck51bGwgeyBpdC5tYWpvckRpYU1tIH0sCiAgICApLm1heE9yTnVsbCgpPy50YWtlSWYgeyBpdCA+IDBmIH0gPzogcmV0dXJuCgogICAgLy8gT05FIHNjYWxlIGZvciBib3RoIGF4ZXMuIEEgc2hhZnQgdG9vIHN0dWJieSBmb3IgdGhlIGJhbmQncyBoZWlnaHQgZHJhd3MgbmFycm93ZXIgdGhhbiB0aGUKICAgIC8vIGJhbmQsIGNlbnRyZWQsIHJhdGhlciB0aGFuIHNxdWFzaGVkLgogICAgdmFsIHB0UGVyTW0gPSBmdWxsTGVuZ3RoUHRQZXJNbShleHRlbnQuc3Bhbk1tLCBtYXhEaWFNbSwgcmVjdC53aWR0aCgpKQogICAgdmFsIHhMZWZ0ID0gcmVjdC5sZWZ0ICsgKHJlY3Qud2lkdGgoKSAtIGV4dGVudC5zcGFuTW0gKiBwdFBlck1tKSAvIDJmCiAgICB2YWwgeEF0OiAoRmxvYXQpIC0+IEZsb2F0ID0geyBtbSAtPiB4TGVmdCArIChtbSAtIGV4dGVudC5zdGFydE1tKSAqIHB0UGVyTW0gfQogICAgdmFsIGRyYXduTWF4RGlhUHQgPSBtYXhEaWFNbSAqIHB0UGVyTW0KICAgIHZhbCByUGVyTW0gPSBwdFBlck1tIC8gMmYKICAgIHZhbCByUHg6IChGbG9hdCkgLT4gRmxvYXQgPSB7IGRpYSAtPiBkaWEgKiByUGVyTW0gfQogICAgdmFsIHNoYWZ0VG9wID0gcmVjdC50b3AgKyBGVUxMX0xFTkdUSF9USVRMRV9ST1dfUFQgKyAyZiAqIEZVTExfTEVOR1RIX0xBQkVMX1JPV19QVAogICAgdmFsIGN5ID0gc2hhZnRUb3AgKyBkcmF3bk1heERpYVB0IC8gMmYKCiAgICB2YWwgb3V0bGluZSA9IFBhaW50KEFOVElfQUxJQVNfRkxBRykuYXBwbHkgewogICAgICAgIHN0eWxlID0gUGFpbnRTdHlsZS5TVFJPS0U7IHN0cm9rZVdpZHRoID0gRlVMTF9MRU5HVEhfT1VUTElORV9QVCAqIHRoaWNrbmVzczsgY29sb3IgPSBDb2xvci5CTEFDSwogICAgfQogICAgZnVuIHNoYWRlKCkgPSBQYWludChBTlRJX0FMSUFTX0ZMQUcpLmFwcGx5IHsgc3R5bGUgPSBQYWludFN0eWxlLkZJTEw7IGNvbG9yID0gQ29sb3IuYXJnYig0MCwgMCwgMCwgMCkgfQoKICAgIHZhbCB3cmFwcGVkID0gZmliZXJnbGFzc0JvZHlSdW5zKHNwZWMsIHJlc29sdmVkKQogICAgdmFsIGZpbGwgPSBQYWludChBTlRJX0FMSUFTX0ZMQUcpLmFwcGx5IHsgc3R5bGUgPSBQYWludFN0eWxlLkZJTEw7IGNvbG9yID0gRklCRVJHTEFTU19GSUxMX0NPTE9SIH0KICAgIHZhbCB3aW5kaW5nID0gUGFpbnQoQU5USV9BTElBU19GTEFHKS5hcHBseSB7CiAgICAgICAgc3R5bGUgPSBQYWludFN0eWxlLlNUUk9LRTsgc3Ryb2tlV2lkdGggPSBGSUJFUkdMQVNTX1dJTkRJTkdfUFQ7IGNvbG9yID0gRklCRVJHTEFTU19XSU5ESU5HX0NPTE9SCiAgICB9CiAgICB3cmFwcGVkLmZvckVhY2ggeyBiIC0+CiAgICAgICAgdmFsIHgwID0geEF0KGIuc3RhcnRNbVBoeXNpY2FsKTsgdmFsIHgxID0geEF0KGIuZW5kTW1QaHlzaWNhbCk7IHZhbCByID0gclB4KGIuZGlhTW0pCiAgICAgICAgYy5kcmF3UmVjdCh4MCwgY3kgLSByLCB4MSwgY3kgKyByLCBmaWxsKQogICAgICAgIGRyYXdGaWJlcmdsYXNzV2luZGluZyhjLCB4MCwgeDEsIGN5IC0gciwgY3kgKyByLCB3aW5kaW5nKQogICAgfQoKICAgIGRyYXdTaW1wbGVTaGFmdFByb2ZpbGUoCiAgICAgICAgYywgZG9jU3BlYywgY3ksIG91dGxpbmUsIHJlY3QsIHhBdCwgclB4LAogICAgICAgIGJvZHlGaWxsID0gaWYgKHByZWZzLnNoYWRlZEJvZGllcykgc2hhZGUoKSBlbHNlIG51bGwsCiAgICAgICAgdGFwZXJGaWxsID0gaWYgKHByZWZzLnNoYWRlZFRhcGVycykgc2hhZGUoKSBlbHNlIG51bGwsCiAgICAgICAgbGluZXJGaWxsID0gaWYgKHByZWZzLnNoYWRlZExpbmVycykgc2hhZGUoKSBlbHNlIG51bGwsCiAgICAgICAgZGltU3Ryb2tlV2lkdGhQdCA9IEZVTExfTEVOR1RIX0RJTV9QVCAqIHRoaWNrbmVzcywKICAgICAgICBicmVha0xvbmdSdW5zID0gZmFsc2UsCiAgICAgICAgdW5maWxsZWRCb2R5SWRzID0gd3JhcHBlZC5tYXBUbyhtdXRhYmxlU2V0T2YoKSkgeyBpdC5pZCB9LAogICAgKQoKICAgIC8vIEtleXdheXMsIGZyb20gdGhlIHNjaGVtYXRpYydzIG93biBwYXNzIGFuZCBvZmYgdGhlIFNUT1JFRCBzcGVjIChhIHJlc29sdmVkIGJvZHkgY2FycmllcyBubwogICAgLy8ga2V5d2F5IGZpZWxkcyksIHdpdGggdGhlIHNjaGVtYXRpYydzIGNsb2NraW5nIGRlY2lzaW9uLCBzbyB0aGUgdHdvIGRyYXdpbmdzIG9uIHRoaXMgcGFnZQogICAgLy8gc2hvdyB0aGUgc2FtZSBzbG90cy4KICAgIHZhbCBjbG9ja2luZyA9IHNwZWMua2V5d2F5Q2xvY2tpbmcoKQogICAgdmFsIGhpZGRlbktleXdheUlkcyA9IHNwZWMuaGlkZGVuS2V5d2F5SG9zdElkcygpCiAgICB2YWwgc2Vjb25kYXJ5S2V5d2F5SWRzID0gc3BlYy5zZWNvbmRhcnlLZXl3YXlIb3N0SWRzKCkKICAgIGRyYXdCb2R5S2V5d2F5c1BkZihjLCBzcGVjLmJvZGllcywgeEF0LCBjeSwgcHRQZXJNbSwgb3V0bGluZSwgY2xvY2tpbmcsIGhpZGRlbktleXdheUlkcywgc2Vjb25kYXJ5S2V5d2F5SWRzKQogICAgc3BlYy50YXBlcnMuZmlsdGVyIHsgaXQua2V5d2F5V2lkdGhNbSA+IDBmICYmIGl0LmtleXdheUxlbmd0aE1tID4gMGYgfS5mb3JFYWNoIHsgdCAtPgogICAgICAgIGRyYXdUYXBlcktleXdheVBkZigKICAgICAgICAgICAgYywgdCwgeEF0KHQuc3RhcnRGcm9tQWZ0TW0pLCB4QXQodC5zdGFydEZyb21BZnRNbSArIHQubGVuZ3RoTW0pLAogICAgICAgICAgICB0b3AwID0gY3kgLSByUHgodC5zdGFydERpYU1tKSwgdG9wMSA9IGN5IC0gclB4KHQuZW5kRGlhTW0pLAogICAgICAgICAgICB4QXQgPSB4QXQsIGN5ID0gY3ksIGRpYVB0UGVyTW0gPSBwdFBlck1tLCBvdXRsaW5lID0gb3V0bGluZSwKICAgICAgICAgICAgY2xvY2tpbmcgPSBjbG9ja2luZywgaGlkZGVuS2V5d2F5SWRzID0gaGlkZGVuS2V5d2F5SWRzLCBzZWNvbmRhcnlLZXl3YXlJZHMgPSBzZWNvbmRhcnlLZXl3YXlJZHMsCiAgICAgICAgKQogICAgfQoKICAgIGlmICh3cmFwcGVkLmlzRW1wdHkoKSkgcmV0dXJuCiAgICBkcmF3RmliZXJnbGFzc0xlZ2VuZChjLCByZWN0LnJpZ2h0LCB0aXRsZUJhc2VsaW5lLCBvdXRsaW5lLCBmaWxsLCB3aW5kaW5nKQogICAgdmFsIGxhYmVsID0gc2hlZXRUZXh0UGFpbnQoRklCRVJHTEFTU19MQUJFTF9QVCwgUGFpbnRBbGlnbi5DRU5URVIpLmFwcGx5IHsgaXNGYWtlQm9sZFRleHQgPSB0cnVlIH0KICAgIHZhbCBwbGFjZW1lbnRzID0gcGxhbkZpYmVyZ2xhc3NMYWJlbHMoCiAgICAgICAgd3JhcHBlZC5tYXAgeyBiIC0+IEZpYmVyZ2xhc3NMYWJlbFJ1bih4QXQoYi5zdGFydE1tUGh5c2ljYWwpLCB4QXQoYi5lbmRNbVBoeXNpY2FsKSwgMmYgKiByUHgoYi5kaWFNbSkpIH0sCiAgICAgICAgbGFiZWxXaWR0aFB0ID0gbGFiZWwubWVhc3VyZVRleHQoRklCRVJHTEFTU19MQUJFTCksCiAgICAgICAgbGFiZWxIZWlnaHRQdCA9IEZJQkVSR0xBU1NfTEFCRUxfUFQsCiAgICAgICAgcm93Q291bnQgPSAyLAogICAgICAgIGNvbnRlbnRMZWZ0ID0gcmVjdC5sZWZ0LAogICAgICAgIGNvbnRlbnRSaWdodCA9IHJlY3QucmlnaHQsCiAgICApCiAgICB2YWwgbGVhZGVyID0gUGFpbnQob3V0bGluZSkuYXBwbHkgeyBzdHJva2VXaWR0aCA9IEZVTExfTEVOR1RIX0RJTV9QVCAqIHRoaWNrbmVzcyB9CiAgICB2YWwgaGFsbyA9IFBhaW50KEFOVElfQUxJQVNfRkxBRykuYXBwbHkgeyBzdHlsZSA9IFBhaW50U3R5bGUuRklMTDsgY29sb3IgPSBDb2xvci5XSElURSB9CiAgICB2YWwgbGFiZWxIYWxmID0gbGFiZWwubWVhc3VyZVRleHQoRklCRVJHTEFTU19MQUJFTCkgLyAyZgogICAgZnVuIGFib3ZlQmFzZWxpbmUocm93OiBJbnQpID0gc2hhZnRUb3AgLSAzZiAtIHJvdyAqIEZVTExfTEVOR1RIX0xBQkVMX1JPV19QVAogICAgLy8gRXZlcnkgbGVhZGVyIGZpcnN0LCB0aGVuIGV2ZXJ5IGxhYmVsIG9uIGEgc2hlZXQtd2hpdGUga25vY2tvdXQ6IGEgbGVhZGVyIGRyb3BwaW5nIGZyb20gdGhlCiAgICAvLyB1cHBlciByb3cgcGFzc2VzIHRocm91Z2ggdGhlIGxvd2VyIHJvdywgYW5kIGRyYXduIGxhYmVsIGJ5IGxhYmVsIGl0IHdvdWxkIHN0cmlrZSB0aHJvdWdoCiAgICAvLyBhIHdvcmQgYWxyZWFkeSBwcmludGVkIHRoZXJlLgogICAgcGxhY2VtZW50cy5mb3JFYWNoSW5kZXhlZCB7IGksIHAgLT4KICAgICAgICBpZiAocC5yb3cgPCAwKSByZXR1cm5AZm9yRWFjaEluZGV4ZWQKICAgICAgICB2YWwgYiA9IHdyYXBwZWRbaV0KICAgICAgICB2YWwgcnVuTWlkID0gKHhBdChiLnN0YXJ0TW1QaHlzaWNhbCkgKyB4QXQoYi5lbmRNbVBoeXNpY2FsKSkgLyAyZgogICAgICAgIGMuZHJhd0xpbmUocC5jZW50ZXJYLCBhYm92ZUJhc2VsaW5lKHAucm93KSArIDJmLCBydW5NaWQsIGN5IC0gclB4KGIuZGlhTW0pLCBsZWFkZXIpCiAgICB9CiAgICBwbGFjZW1lbnRzLmZvckVhY2ggeyBwIC0+CiAgICAgICAgaWYgKHAucm93IDwgMCkgewogICAgICAgICAgICAvLyBJbnNpZGU6IG9uIGEga25vY2tvdXQgb2YgdGhlIHBsYWluIGZpYmVyZ2xhc3MgY29sb3VyLCBzbyB0aGUgd2luZGluZyBsaW5lcyBuZXZlcgogICAgICAgICAgICAvLyBydW4gdGhyb3VnaCB0aGUgbGV0dGVycy4KICAgICAgICAgICAgdmFsIGhhbGYgPSBsYWJlbEhhbGYgKyBGSUJFUkdMQVNTX0xBQkVMX1BBRF9QVAogICAgICAgICAgICBjLmRyYXdSZWN0KHAuY2VudGVyWCAtIGhhbGYsIGN5IC0gRklCRVJHTEFTU19MQUJFTF9QVCAqIDAuNmYsIHAuY2VudGVyWCArIGhhbGYsIGN5ICsgRklCRVJHTEFTU19MQUJFTF9QVCAqIDAuNmYsIGZpbGwpCiAgICAgICAgICAgIGMuZHJhd1RleHQoRklCRVJHTEFTU19MQUJFTCwgcC5jZW50ZXJYLCBjeSArIEZJQkVSR0xBU1NfTEFCRUxfUFQgKiAwLjM1ZiwgbGFiZWwpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgdmFsIGJhc2VsaW5lID0gYWJvdmVCYXNlbGluZShwLnJvdykKICAgICAgICAgICAgYy5kcmF3UmVjdCgKICAgICAgICAgICAgICAgIHAuY2VudGVyWCAtIGxhYmVsSGFsZiAtIDFmLCBiYXNlbGluZSAtIEZJQkVSR0xBU1NfTEFCRUxfUFQsCiAgICAgICAgICAgICAgICBwLmNlbnRlclggKyBsYWJlbEhhbGYgKyAxZiwgYmFzZWxpbmUgKyAxLjVmLCBoYWxvLAogICAgICAgICAgICApCiAgICAgICAgICAgIGMuZHJhd1RleHQoRklCRVJHTEFTU19MQUJFTCwgcC5jZW50ZXJYLCBiYXNlbGluZSwgbGFiZWwpCiAgICAgICAgfQogICAgfQp9CgovKioKICogVGhlIGZ1bGwtbGVuZ3RoIGJhbmQncyBPTkUgc2NhbGUsIGluIHBvaW50cyBwZXIgbW0sIGZvciBsZW5ndGhzIGFuZCBkaWFtZXRlcnMgYWxpa2U6IHRoZSBzaGFmdAogKiBmaWxscyB0aGUgYmFuZCdzIHdpZHRoLCB1bmxlc3MgaXRzIGxhcmdlc3Qgw5ggd291bGQgdGhlbiBzdGFuZCB0YWxsZXIgdGhhbgogKiBbRlVMTF9MRU5HVEhfU0hBRlRfTUFYX1BUXSDigJQgdGhlIGJhbmQncyByb29tIOKAlCBpbiB3aGljaCBjYXNlIHRoZSB3aG9sZSBkcmF3aW5nIHNocmlua3MgdG8gdGhhdAogKiBoZWlnaHQuIE5laXRoZXIgYXhpcyBpcyBldmVyIHN0cmV0Y2hlZCBhZ2FpbnN0IHRoZSBvdGhlci4KICovCmZ1biBmdWxsTGVuZ3RoUHRQZXJNbShzcGFuTW06IEZsb2F0LCBtYXhEaWFNbTogRmxvYXQsIHdpZHRoUHQ6IEZsb2F0KTogRmxvYXQgPQogICAgbWluKHdpZHRoUHQgLyBzcGFuTW0sIEZVTExfTEVOR1RIX1NIQUZUX01BWF9QVCAvIG1heERpYU1tKQoKLyoqIENyb3NzZWQgd2luZGluZyBsaW5lcyBvdmVyIG9uZSB3cmFwcGVkIHNlY3Rpb24g4oCUIHRoZSBmaWxhbWVudC13b3VuZCBsb29rLCBsZWdpYmxlIGluIGdyZXkuICovCnByaXZhdGUgZnVuIGRyYXdGaWJlcmdsYXNzV2luZGluZyhjOiBDYW52YXMsIHgwOiBGbG9hdCwgeDE6IEZsb2F0LCB0b3A6IEZsb2F0LCBib3Q6IEZsb2F0LCBwYWludDogUGFpbnQpIHsKICAgIGlmICh4MSA8PSB4MCB8fCBib3QgPD0gdG9wKSByZXR1cm4KICAgIHZhbCBydW4gPSAoYm90IC0gdG9wKSAqIEZJQkVSR0xBU1NfV0lORElOR19MRUFOCiAgICBkcmF3VGhyZWFkSGF0Y2hTdHJva2VzKGMsIHgwLCB4MSwgdG9wLCBib3QsIHBhaW50LCBGSUJFUkdMQVNTX1dJTkRJTkdfU1BBQ0lOR19QVCwgRklCRVJHTEFTU19XSU5ESU5HX0xFQU4pCiAgICAvLyBUaGUgb3Bwb3NpdGUgaGFuZDogbWlycm9yZWQgYWJvdXQgdGhlIHNlY3Rpb24ncyBvd24gY2VudHJlLgogICAgdmFsIHNhdmVkID0gYy5zYXZlKCkKICAgIGMuY2xpcFJlY3QoeDAsIHRvcCwgeDEsIGJvdCkKICAgIHZhciBoeCA9IHgwIC0gcnVuCiAgICB3aGlsZSAoaHggPD0geDEgKyBydW4pIHsKICAgICAgICBjLmRyYXdMaW5lKGh4LCB0b3AsIGh4ICsgcnVuLCBib3QsIHBhaW50KQogICAgICAgIGh4ICs9IEZJQkVSR0xBU1NfV0lORElOR19TUEFDSU5HX1BUCiAgICB9CiAgICBjLnJlc3RvcmVUb0NvdW50KHNhdmVkKQp9CgovKiogVGhlIGxlZ2VuZCBhdCB0aGUgYmFuZCdzIHRvcCByaWdodDogYSB3cmFwcGVkIHN3YXRjaCBhbmQgdGhlIHdvcmQgIkZpYmVyZ2xhc3MiLiAqLwpwcml2YXRlIGZ1biBkcmF3RmliZXJnbGFzc0xlZ2VuZChjOiBDYW52YXMsIHJpZ2h0OiBGbG9hdCwgYmFzZWxpbmU6IEZsb2F0LCBvdXRsaW5lOiBQYWludCwgZmlsbDogUGFpbnQsIHdpbmRpbmc6IFBhaW50KSB7CiAgICB2YWwgdGV4dCA9IHNoZWV0VGV4dFBhaW50KEZVTExfTEVOR1RIX05PVEVfUFQsIFBhaW50QWxpZ24uUklHSFQpCiAgICB2YWwgdGV4dFcgPSB0ZXh0Lm1lYXN1cmVUZXh0KEZJQkVSR0xBU1NfTEVHRU5EKQogICAgdmFsIHN3UmlnaHQgPSByaWdodCAtIHRleHRXIC0gNWYKICAgIHZhbCBzd0xlZnQgPSBzd1JpZ2h0IC0gRklCRVJHTEFTU19TV0FUQ0hfV19QVAogICAgdmFsIHN3VG9wID0gYmFzZWxpbmUgLSBGSUJFUkdMQVNTX1NXQVRDSF9IX1BUCiAgICBjLmRyYXdSZWN0KHN3TGVmdCwgc3dUb3AsIHN3UmlnaHQsIGJhc2VsaW5lLCBmaWxsKQogICAgZHJhd0ZpYmVyZ2xhc3NXaW5kaW5nKGMsIHN3TGVmdCwgc3dSaWdodCwgc3dUb3AsIGJhc2VsaW5lLCB3aW5kaW5nKQogICAgYy5kcmF3UmVjdChzd0xlZnQsIHN3VG9wLCBzd1JpZ2h0LCBiYXNlbGluZSwgUGFpbnQob3V0bGluZSkuYXBwbHkgeyBzdHJva2VXaWR0aCA9IDAuNmYgfSkKICAgIGMuZHJhd1RleHQoRklCRVJHTEFTU19MRUdFTkQsIHJpZ2h0LCBiYXNlbGluZSwgdGV4dCkKfQoKLyoqIE9uZSB3cmFwcGVkIHNlY3Rpb24gYXMgdGhlIGxhYmVsIHBsYW5uZXIgc2VlcyBpdDogaXRzIGRyYXduIHggZXh0ZW50IGFuZCBkcmF3biBoZWlnaHQuICovCmRhdGEgY2xhc3MgRmliZXJnbGFzc0xhYmVsUnVuKHZhbCB4MDogRmxvYXQsIHZhbCB4MTogRmxvYXQsIHZhbCBoZWlnaHRQdDogRmxvYXQpCgovKiogV2hlcmUgb25lIHNlY3Rpb24ncyBsYWJlbCBnb2VzOiBbcm93XSDiiJIxID0gaW5zaWRlIHRoZSBzZWN0aW9uLCBlbHNlIHRoYXQgcm93IGFib3ZlIHRoZSBzaGFmdC4gKi8KZGF0YSBjbGFzcyBGaWJlcmdsYXNzTGFiZWxQbGFjZW1lbnQodmFsIGNlbnRlclg6IEZsb2F0LCB2YWwgcm93OiBJbnQpCgovKioKICogUGxhY2VzIGVhY2ggd3JhcHBlZCBzZWN0aW9uJ3MgRklCRVJHTEFTUyBsYWJlbDogSU5TSURFIHRoZSBzZWN0aW9uIHdoZW4gdGhlIHdvcmQgYW5kIGl0cyBwYWQKICogZml0IGJvdGggaXRzIGRyYXduIHdpZHRoIGFuZCBoZWlnaHQsIGVsc2UgY2VudHJlZCBvdmVyIGl0IGluIHRoZSBmaXJzdCBvZiBbcm93Q291bnRdIHJvd3MgYWJvdmUKICogdGhlIHNoYWZ0IHdoZXJlIGl0IG92ZXJsYXBzIG5vIGxhYmVsIGFscmVhZHkgdGhlcmUgKGtlcHQgaW5zaWRlIHRoZSBjb250ZW50KS4gV2l0aCBldmVyeSByb3cKICogdGFrZW4gaXQgdGFrZXMgdGhlIGxhc3Qgcm93IGFueXdheSDigJQgYSBsYWJlbCBpcyBuZXZlciBkcm9wcGVkLCB0aGUgc2hlZXQncyBvbmx5IGZpYmVyZ2xhc3MgY3VlCiAqIG9uIGEgYmxhY2stYW5kLXdoaXRlIHByaW50ZXIuCiAqLwpmdW4gcGxhbkZpYmVyZ2xhc3NMYWJlbHMoCiAgICBydW5zOiBMaXN0PEZpYmVyZ2xhc3NMYWJlbFJ1bj4sCiAgICBsYWJlbFdpZHRoUHQ6IEZsb2F0LAogICAgbGFiZWxIZWlnaHRQdDogRmxvYXQsCiAgICByb3dDb3VudDogSW50LAogICAgY29udGVudExlZnQ6IEZsb2F0LAogICAgY29udGVudFJpZ2h0OiBGbG9hdCwKKTogTGlzdDxGaWJlcmdsYXNzTGFiZWxQbGFjZW1lbnQ+IHsKICAgIHZhbCB0YWtlbiA9IExpc3Qocm93Q291bnQpIHsgbXV0YWJsZUxpc3RPZjxDbG9zZWRGbG9hdGluZ1BvaW50UmFuZ2U8RmxvYXQ+PigpIH0KICAgIHZhbCBoYWxmID0gbGFiZWxXaWR0aFB0IC8gMmYKICAgIHJldHVybiBydW5zLm1hcCB7IHJ1biAtPgogICAgICAgIHZhbCBtaWQgPSAocnVuLngwICsgcnVuLngxKSAvIDJmCiAgICAgICAgdmFsIGZpdHNJbnNpZGUgPSAocnVuLngxIC0gcnVuLngwKSA+PSBsYWJlbFdpZHRoUHQgKyAyZiAqIEZJQkVSR0xBU1NfTEFCRUxfUEFEX1BUICsgMmYgJiYKICAgICAgICAgICAgcnVuLmhlaWdodFB0ID49IGxhYmVsSGVpZ2h0UHQgKiAxLjNmCiAgICAgICAgaWYgKGZpdHNJbnNpZGUpIHJldHVybkBtYXAgRmliZXJnbGFzc0xhYmVsUGxhY2VtZW50KG1pZCwgLTEpCiAgICAgICAgdmFsIGN4ID0gbWlkLmNvZXJjZUluKGNvbnRlbnRMZWZ0ICsgaGFsZiwgbWF4KGNvbnRlbnRMZWZ0ICsgaGFsZiwgY29udGVudFJpZ2h0IC0gaGFsZikpCiAgICAgICAgdmFsIHNwYW4gPSAoY3ggLSBoYWxmIC0gRklCRVJHTEFTU19MQUJFTF9HQVBfUFQpLi4oY3ggKyBoYWxmICsgRklCRVJHTEFTU19MQUJFTF9HQVBfUFQpCiAgICAgICAgdmFsIHJvdyA9ICgwIHVudGlsIHJvd0NvdW50KS5maXJzdE9yTnVsbCB7IHIgLT4KICAgICAgICAgICAgdGFrZW5bcl0ubm9uZSB7IGl0LnN0YXJ0IDwgc3Bhbi5lbmRJbmNsdXNpdmUgJiYgc3Bhbi5zdGFydCA8IGl0LmVuZEluY2x1c2l2ZSB9CiAgICAgICAgfSA/OiAocm93Q291bnQgLSAxKQogICAgICAgIHRha2VuW3Jvd10gKz0gc3BhbgogICAgICAgIEZpYmVyZ2xhc3NMYWJlbFBsYWNlbWVudChjeCwgcm93KQogICAgfQp9CgovKioKICogVGhlIGZpYmVyZ2xhc3MgZmlsbCDigJQgdGhlIHBhbGUgc2FnZSBvZiB0aGUgd291bmQgd3JhcCBpbiB0aGUgc2hvcCBwaG90b2dyYXBocy4gSXQgcHJpbnRzIGFzIGEKICogbWlkIGdyZXkgKOKJiCA3MCUgbHVtaW5hbmNlKSBvbiBhIGJsYWNrLWFuZC13aGl0ZSBwcmludGVyLCBjbGVhcmx5IGRhcmtlciB0aGFuIHRoZSAxNiUgY29tcG9uZW50CiAqIHNoYWRlIGFyb3VuZCBpdC4KICovCmNvbnN0IHZhbCBGSUJFUkdMQVNTX0ZJTExfQ09MT1I6IEludCA9IDB4RkZBRUI3OEYudG9JbnQoKQoKLyoqIFRoZSB3aW5kaW5nIGxpbmVzIG92ZXIgYSB3cmFwcGVkIHNlY3Rpb246IGEgZGFyayBvbGl2ZSwgdGhpbiwgY3Jvc3NlZC4gKi8KY29uc3QgdmFsIEZJQkVSR0xBU1NfV0lORElOR19DT0xPUjogSW50ID0gMHhGRjVGNkE0MC50b0ludCgpCgovKiogVGhlIHdvcmQgZXZlcnkgd3JhcHBlZCBzZWN0aW9uIGNhcnJpZXMg4oCUIHRoZSBjdWUgdGhhdCBzdXJ2aXZlcyBhIHByaW50ZXIgd2l0aCBubyBjb2xvdXIuICovCmNvbnN0IHZhbCBGSUJFUkdMQVNTX0xBQkVMID0gIkZJQkVSR0xBU1MiCgpwcml2YXRlIGNvbnN0IHZhbCBGSUJFUkdMQVNTX0xFR0VORCA9ICJGaWJlcmdsYXNzIgpwcml2YXRlIGNvbnN0IHZhbCBGVUxMX0xFTkdUSF9USVRMRSA9ICJGVUxMIExFTkdUSCIKcHJpdmF0ZSBjb25zdCB2YWwgRlVMTF9MRU5HVEhfU0NBTEVfTk9URSA9ICJ0byBzY2FsZSIKCi8qKiBUaGUgZnVsbC1sZW5ndGggYmFuZCdzIGhlaWdodCBvbiB0aGUgcGFnZSwgdGl0bGUgcm93IHRvIHRoZSBydWxlIHVuZGVyIGl0LiAqLwpjb25zdCB2YWwgRlVMTF9MRU5HVEhfQkFORF9QVCA9IDk2Zgpwcml2YXRlIGNvbnN0IHZhbCBGVUxMX0xFTkdUSF9USVRMRV9QVCA9IDEwZgpwcml2YXRlIGNvbnN0IHZhbCBGVUxMX0xFTkdUSF9OT1RFX1BUID0gOGYKcHJpdmF0ZSBjb25zdCB2YWwgRlVMTF9MRU5HVEhfVElUTEVfUk9XX1BUID0gMTZmCnByaXZhdGUgY29uc3QgdmFsIEZVTExfTEVOR1RIX0xBQkVMX1JPV19QVCA9IDExZgoKLyoqIFRoZSBsYXJnZXN0IMOYIG9uIHRoZSBiYW5kIG5ldmVyIGRyYXdzIHRhbGxlciB0aGFuIHRoaXMsIHRoZSByb29tIHVuZGVyIGl0cyBsYWJlbCByb3dzLiAqLwpjb25zdCB2YWwgRlVMTF9MRU5HVEhfU0hBRlRfTUFYX1BUID0gNDRmCgpwcml2YXRlIGNvbnN0IHZhbCBGVUxMX0xFTkdUSF9PVVRMSU5FX1BUID0gMS4wZgpwcml2YXRlIGNvbnN0IHZhbCBGVUxMX0xFTkdUSF9ESU1fUFQgPSAwLjZmCnByaXZhdGUgY29uc3QgdmFsIEZJQkVSR0xBU1NfTEFCRUxfUFQgPSA3Zgpwcml2YXRlIGNvbnN0IHZhbCBGSUJFUkdMQVNTX0xBQkVMX1BBRF9QVCA9IDJmCnByaXZhdGUgY29uc3QgdmFsIEZJQkVSR0xBU1NfTEFCRUxfR0FQX1BUID0gNGYKcHJpdmF0ZSBjb25zdCB2YWwgRklCRVJHTEFTU19XSU5ESU5HX1BUID0gMC4zNWYKcHJpdmF0ZSBjb25zdCB2YWwgRklCRVJHTEFTU19XSU5ESU5HX1NQQUNJTkdfUFQgPSA2Zgpwcml2YXRlIGNvbnN0IHZhbCBGSUJFUkdMQVNTX1dJTkRJTkdfTEVBTiA9IDAuNTVmCnByaXZhdGUgY29uc3QgdmFsIEZJQkVSR0xBU1NfU1dBVENIX1dfUFQgPSAxOGYKcHJpdmF0ZSBjb25zdCB2YWwgRklCRVJHTEFTU19TV0FUQ0hfSF9QVCA9IDdmCnByaXZhdGUgY29uc3QgdmFsIEZVTExfTEVOR1RIX0RJVklERVJfUFQgPSAwLjVmCnByaXZhdGUgY29uc3QgdmFsIEZVTExfTEVOR1RIX0RJVklERVJfQ09MT1IgPSAweEZGODA4MDgwLnRvSW50KCkK
+package com.android.shaftschematic.pdf
+
+import com.android.shaftschematic.gfx.ANTI_ALIAS_FLAG
+import com.android.shaftschematic.gfx.Canvas
+import com.android.shaftschematic.gfx.Color
+import com.android.shaftschematic.gfx.Paint
+import com.android.shaftschematic.gfx.PaintAlign
+import com.android.shaftschematic.gfx.PaintStyle
+import com.android.shaftschematic.gfx.RectF
+import com.android.shaftschematic.gfx.left
+import com.android.shaftschematic.gfx.right
+import com.android.shaftschematic.gfx.top
+import com.android.shaftschematic.geom.drawnExtentMm
+import com.android.shaftschematic.gfx.color
+import com.android.shaftschematic.gfx.isFakeBoldText
+import com.android.shaftschematic.gfx.strokeWidth
+import com.android.shaftschematic.gfx.style
+import com.android.shaftschematic.model.ProjectInfo
+import com.android.shaftschematic.model.ShaftSpec
+import com.android.shaftschematic.model.autoSectionFiberglass
+import com.android.shaftschematic.model.hiddenKeywayHostIds
+import com.android.shaftschematic.model.keywayClocking
+import com.android.shaftschematic.model.secondaryKeywayHostIds
+import com.android.shaftschematic.settings.PdfPrefs
+import com.android.shaftschematic.ui.drawing.renderSpanSpec
+import com.android.shaftschematic.ui.resolved.ResolvedBody
+import com.android.shaftschematic.ui.resolved.ResolvedComponent
+import com.android.shaftschematic.ui.resolved.ResolvedComponentSource
+import com.android.shaftschematic.ui.resolved.resolveComponents
+import com.android.shaftschematic.ui.resolved.resolvedBodyBaseId
+import com.android.shaftschematic.util.DisplayUnits
+import com.android.shaftschematic.util.UnitSystem
+import kotlin.math.max
+import kotlin.math.min
+
+// ──────────────────────────────────────────────────────────────────────────────
+// The Final tab's FULL LENGTH sheet: the whole shaft at true length, unbroken, with every
+// fiberglass-wrapped section coloured and labelled, above the final schematic (breaks, rails,
+// footer) — on-device request: "like the wear drawing, the full length shaft will show without
+// breaks and the Schematic view with breaks and measurements will appear above or below it".
+//
+// The schematic band is the ONE schematic composer drawn into a [SheetBand], the before/after
+// sheet's mechanism, so it prints exactly as the final schematic does. The full-length band is
+// the ONE simple profile ([drawSimpleShaftProfile]) with its long-run breaks off, at ONE scale
+// for lengths and diameters alike, so the shaft keeps its true proportions (on-device request —
+// an enlarged diameter made a 30 ft shaft read stubby). It carries the keyways, through the
+// schematic's own keyway pass, and no values at all; the schematic below carries those.
+//
+// Black-and-white printers: the fiberglass colour prints as a mid grey, distinct from the light
+// component shade, the crossed winding lines survive any printer, and every section carries the
+// word FIBERGLASS — inside it when it fits, above it on a leader when it does not — so the sheet
+// reads the same with no colour at all.
+// ──────────────────────────────────────────────────────────────────────────────
+
+/**
+ * The Full length sheet onto any [Canvas] of the given page size — the seam a test puts a
+ * recording canvas under, while the app comes in through `composeFullLengthPdf`. [project] is
+ * already marked with the "Final" drawing label by every caller, so the footer prints
+ * `Drawing: Final` and the FINAL badge as the final schematic does.
+ */
+fun composeFullLengthPdfOnCanvas(
+    c: Canvas,
+    pageW: Float,
+    pageH: Float,
+    spec: ShaftSpec,
+    unit: UnitSystem,
+    project: ProjectInfo,
+    appVersion: String,
+    filename: String,
+    pdfPrefs: PdfPrefs = PdfPrefs(),
+    options: PdfExportOptions = PdfExportOptions(),
+    resolvedComponents: List<ResolvedComponent>? = null,
+    lineThicknessScale: Float = 1f,
+    heightScale: Float = 1f,
+    linerMinFracOfTrue: Float = 0f,
+    displayUnits: DisplayUnits = DisplayUnits.single(unit),
+) {
+    // The page is painted once here; the schematic band never paints, or it would erase the top band.
+    c.drawColor(Color.WHITE)
+
+    // Two drawings share the page: the before/after sheet's text caps keep the schematic band's
+    // footer and rails inside the room left under the full-length band.
+    val prefs = beforeAfterPrefs(pdfPrefs)
+    val layout = fullLengthBands(pageW, pageH)
+
+    drawFullLengthBand(
+        c, spec, resolvedComponents ?: resolveComponents(spec), layout.fullLength, prefs, lineThicknessScale,
+    )
+
+    composeShaftPdfOnCanvas(
+        c, pageW, pageH,
+        spec = spec, unit = unit, project = project, appVersion = appVersion, filename = filename,
+        pdfPrefs = prefs, options = options, resolvedComponents = resolvedComponents,
+        lineThicknessScale = lineThicknessScale, heightScale = heightScale,
+        linerMinFracOfTrue = linerMinFracOfTrue, displayUnits = displayUnits,
+        band = layout.schematic,
+    )
+
+    // The rule between the two drawings, last so no halo the schematic printed can cover it.
+    val rule = Paint(ANTI_ALIAS_FLAG).apply {
+        style = PaintStyle.STROKE
+        strokeWidth = FULL_LENGTH_DIVIDER_PT * lineThicknessScale.coerceIn(0.5f, 2f)
+        color = FULL_LENGTH_DIVIDER_COLOR
+    }
+    c.drawLine(SCHEMATIC_PAGE_MARGIN_PT, layout.dividerY, pageW - SCHEMATIC_PAGE_MARGIN_PT, layout.dividerY, rule)
+}
+
+/** The Full length sheet's two regions, in page points. */
+class FullLengthBands(val fullLength: RectF, val schematic: SheetBand, val dividerY: Float)
+
+/**
+ * Lays the sheet out: the full-length band across the top of the content area,
+ * [FULL_LENGTH_BAND_PT] tall, and the final schematic in everything under it, hosting the footer.
+ */
+fun fullLengthBands(pageW: Float, pageH: Float): FullLengthBands {
+    val top = SCHEMATIC_PAGE_MARGIN_PT
+    val dividerY = top + FULL_LENGTH_BAND_PT
+    return FullLengthBands(
+        fullLength = RectF(SCHEMATIC_PAGE_MARGIN_PT, top, pageW - SCHEMATIC_PAGE_MARGIN_PT, dividerY),
+        schematic = SheetBand(dividerY, pageH - SCHEMATIC_PAGE_MARGIN_PT, badge = null, hostsFooter = true),
+        dividerY = dividerY,
+    )
+}
+
+/**
+ * The drawn body runs of [spec] that are wrapped in fiberglass, by resolved id: an explicit run
+ * reads its stored body's [com.android.shaftschematic.model.Body.fiberglass] (every fragment of a
+ * split body alike — the fragment suffix is stripped), a bare-shaft run its own section anchor
+ * ([autoSectionFiberglass]). A wrapped body trimmed around a liner or taper is wrapped only where
+ * it is drawn, which is where the shaft is bare.
+ */
+fun fiberglassBodyRuns(spec: ShaftSpec, resolved: List<ResolvedComponent>): List<ResolvedBody> =
+    resolved.filterIsInstance<ResolvedBody>().filter { b ->
+        b.endMmPhysical > b.startMmPhysical && b.diaMm > 0f && when (b.source) {
+            ResolvedComponentSource.AUTO -> spec.autoSectionFiberglass(b.startMmPhysical, b.endMmPhysical)
+            else -> spec.bodies.firstOrNull { it.id == resolvedBodyBaseId(b.id) }?.fiberglass == true
+        }
+    }
+
+/**
+ * Draws the full-length band into [rect]: its title row and (when any section is wrapped) the
+ * fiberglass legend, then the whole shaft at a linear x map with no breaks, fiberglass sections
+ * filled and wound under the outlines, and each section's FIBERGLASS label last.
+ */
+internal fun drawFullLengthBand(
+    c: Canvas,
+    spec: ShaftSpec,
+    resolved: List<ResolvedComponent>,
+    rect: RectF,
+    prefs: PdfPrefs,
+    lineThicknessScale: Float,
+) {
+    val thickness = lineThicknessScale.coerceIn(0.5f, 2f)
+    val title = sheetTextPaint(FULL_LENGTH_TITLE_PT).apply { isFakeBoldText = true }
+    val note = sheetTextPaint(FULL_LENGTH_NOTE_PT)
+    val titleBaseline = rect.top + FULL_LENGTH_TITLE_PT
+    c.drawText(FULL_LENGTH_TITLE, rect.left, titleBaseline, title)
+    c.drawText(
+        FULL_LENGTH_SCALE_NOTE,
+        rect.left + title.measureText(FULL_LENGTH_TITLE) + 8f, titleBaseline, note,
+    )
+
+    val docSpec = spec.withResolvedBodies(resolved)
+    val spanSpec = spec.renderSpanSpec()
+    if (spanSpec.overallLengthMm <= 0f) return
+    // The drawn extent, not the OAL: a thread excluded from the overall length sits outside
+    // 0..OAL, and a map fitted to the OAL alone would draw it off the band's end.
+    val extent = spanSpec.drawnExtentMm()
+    val maxDiaMm = listOfNotNull(
+        docSpec.bodies.maxOfOrNull { it.diaMm },
+        docSpec.liners.maxOfOrNull { it.odMm },
+        docSpec.tapers.maxOfOrNull { max(it.startDiaMm, it.endDiaMm) },
+        docSpec.threads.maxOfOrNull { it.majorDiaMm },
+    ).maxOrNull()?.takeIf { it > 0f } ?: return
+
+    // ONE scale for both axes. A shaft too stubby for the band's height draws narrower than the
+    // band, centred, rather than squashed.
+    val ptPerMm = fullLengthPtPerMm(extent.spanMm, maxDiaMm, rect.width())
+    val xLeft = rect.left + (rect.width() - extent.spanMm * ptPerMm) / 2f
+    val xAt: (Float) -> Float = { mm -> xLeft + (mm - extent.startMm) * ptPerMm }
+    val drawnMaxDiaPt = maxDiaMm * ptPerMm
+    val rPerMm = ptPerMm / 2f
+    val rPx: (Float) -> Float = { dia -> dia * rPerMm }
+    val shaftTop = rect.top + FULL_LENGTH_TITLE_ROW_PT + 2f * FULL_LENGTH_LABEL_ROW_PT
+    val cy = shaftTop + drawnMaxDiaPt / 2f
+
+    val outline = Paint(ANTI_ALIAS_FLAG).apply {
+        style = PaintStyle.STROKE; strokeWidth = FULL_LENGTH_OUTLINE_PT * thickness; color = Color.BLACK
+    }
+    fun shade() = Paint(ANTI_ALIAS_FLAG).apply { style = PaintStyle.FILL; color = Color.argb(40, 0, 0, 0) }
+
+    val wrapped = fiberglassBodyRuns(spec, resolved)
+    val fill = Paint(ANTI_ALIAS_FLAG).apply { style = PaintStyle.FILL; color = FIBERGLASS_FILL_COLOR }
+    val winding = Paint(ANTI_ALIAS_FLAG).apply {
+        style = PaintStyle.STROKE; strokeWidth = FIBERGLASS_WINDING_PT; color = FIBERGLASS_WINDING_COLOR
+    }
+    wrapped.forEach { b ->
+        val x0 = xAt(b.startMmPhysical); val x1 = xAt(b.endMmPhysical); val r = rPx(b.diaMm)
+        c.drawRect(x0, cy - r, x1, cy + r, fill)
+        drawFiberglassWinding(c, x0, x1, cy - r, cy + r, winding)
+    }
+
+    drawSimpleShaftProfile(
+        c, docSpec, cy, outline, rect, xAt, rPx,
+        bodyFill = if (prefs.shadedBodies) shade() else null,
+        taperFill = if (prefs.shadedTapers) shade() else null,
+        linerFill = if (prefs.shadedLiners) shade() else null,
+        dimStrokeWidthPt = FULL_LENGTH_DIM_PT * thickness,
+        breakLongRuns = false,
+        unfilledBodyIds = wrapped.mapTo(mutableSetOf()) { it.id },
+    )
+
+    // Keyways, from the schematic's own pass and off the STORED spec (a resolved body carries no
+    // keyway fields), with the schematic's clocking decision, so the two drawings on this page
+    // show the same slots.
+    val clocking = spec.keywayClocking()
+    val hiddenKeywayIds = spec.hiddenKeywayHostIds()
+    val secondaryKeywayIds = spec.secondaryKeywayHostIds()
+    drawBodyKeywaysPdf(c, spec.bodies, xAt, cy, ptPerMm, outline, clocking, hiddenKeywayIds, secondaryKeywayIds)
+    spec.tapers.filter { it.keywayWidthMm > 0f && it.keywayLengthMm > 0f }.forEach { t ->
+        drawTaperKeywayPdf(
+            c, t, xAt(t.startFromAftMm), xAt(t.startFromAftMm + t.lengthMm),
+            top0 = cy - rPx(t.startDiaMm), top1 = cy - rPx(t.endDiaMm),
+            xAt = xAt, cy = cy, diaPtPerMm = ptPerMm, outline = outline,
+            clocking = clocking, hiddenKeywayIds = hiddenKeywayIds, secondaryKeywayIds = secondaryKeywayIds,
+        )
+    }
+
+    if (wrapped.isEmpty()) return
+    drawFiberglassLegend(c, rect.right, titleBaseline, outline, fill, winding)
+    val label = sheetTextPaint(FIBERGLASS_LABEL_PT, PaintAlign.CENTER).apply { isFakeBoldText = true }
+    val placements = planFiberglassLabels(
+        wrapped.map { b -> FiberglassLabelRun(xAt(b.startMmPhysical), xAt(b.endMmPhysical), 2f * rPx(b.diaMm)) },
+        labelWidthPt = label.measureText(FIBERGLASS_LABEL),
+        labelHeightPt = FIBERGLASS_LABEL_PT,
+        rowCount = 2,
+        contentLeft = rect.left,
+        contentRight = rect.right,
+    )
+    val leader = Paint(outline).apply { strokeWidth = FULL_LENGTH_DIM_PT * thickness }
+    val halo = Paint(ANTI_ALIAS_FLAG).apply { style = PaintStyle.FILL; color = Color.WHITE }
+    val labelHalf = label.measureText(FIBERGLASS_LABEL) / 2f
+    fun aboveBaseline(row: Int) = shaftTop - 3f - row * FULL_LENGTH_LABEL_ROW_PT
+    // Every leader first, then every label on a sheet-white knockout: a leader dropping from the
+    // upper row passes through the lower row, and drawn label by label it would strike through
+    // a word already printed there.
+    placements.forEachIndexed { i, p ->
+        if (p.row < 0) return@forEachIndexed
+        val b = wrapped[i]
+        val runMid = (xAt(b.startMmPhysical) + xAt(b.endMmPhysical)) / 2f
+        c.drawLine(p.centerX, aboveBaseline(p.row) + 2f, runMid, cy - rPx(b.diaMm), leader)
+    }
+    placements.forEach { p ->
+        if (p.row < 0) {
+            // Inside: on a knockout of the plain fiberglass colour, so the winding lines never
+            // run through the letters.
+            val half = labelHalf + FIBERGLASS_LABEL_PAD_PT
+            c.drawRect(p.centerX - half, cy - FIBERGLASS_LABEL_PT * 0.6f, p.centerX + half, cy + FIBERGLASS_LABEL_PT * 0.6f, fill)
+            c.drawText(FIBERGLASS_LABEL, p.centerX, cy + FIBERGLASS_LABEL_PT * 0.35f, label)
+        } else {
+            val baseline = aboveBaseline(p.row)
+            c.drawRect(
+                p.centerX - labelHalf - 1f, baseline - FIBERGLASS_LABEL_PT,
+                p.centerX + labelHalf + 1f, baseline + 1.5f, halo,
+            )
+            c.drawText(FIBERGLASS_LABEL, p.centerX, baseline, label)
+        }
+    }
+}
+
+/**
+ * The full-length band's ONE scale, in points per mm, for lengths and diameters alike: the shaft
+ * fills the band's width, unless its largest Ø would then stand taller than
+ * [FULL_LENGTH_SHAFT_MAX_PT] — the band's room — in which case the whole drawing shrinks to that
+ * height. Neither axis is ever stretched against the other.
+ */
+fun fullLengthPtPerMm(spanMm: Float, maxDiaMm: Float, widthPt: Float): Float =
+    min(widthPt / spanMm, FULL_LENGTH_SHAFT_MAX_PT / maxDiaMm)
+
+/** Crossed winding lines over one wrapped section — the filament-wound look, legible in grey. */
+private fun drawFiberglassWinding(c: Canvas, x0: Float, x1: Float, top: Float, bot: Float, paint: Paint) {
+    if (x1 <= x0 || bot <= top) return
+    val run = (bot - top) * FIBERGLASS_WINDING_LEAN
+    drawThreadHatchStrokes(c, x0, x1, top, bot, paint, FIBERGLASS_WINDING_SPACING_PT, FIBERGLASS_WINDING_LEAN)
+    // The opposite hand: mirrored about the section's own centre.
+    val saved = c.save()
+    c.clipRect(x0, top, x1, bot)
+    var hx = x0 - run
+    while (hx <= x1 + run) {
+        c.drawLine(hx, top, hx + run, bot, paint)
+        hx += FIBERGLASS_WINDING_SPACING_PT
+    }
+    c.restoreToCount(saved)
+}
+
+/** The legend at the band's top right: a wrapped swatch and the word "Fiberglass". */
+private fun drawFiberglassLegend(c: Canvas, right: Float, baseline: Float, outline: Paint, fill: Paint, winding: Paint) {
+    val text = sheetTextPaint(FULL_LENGTH_NOTE_PT, PaintAlign.RIGHT)
+    val textW = text.measureText(FIBERGLASS_LEGEND)
+    val swRight = right - textW - 5f
+    val swLeft = swRight - FIBERGLASS_SWATCH_W_PT
+    val swTop = baseline - FIBERGLASS_SWATCH_H_PT
+    c.drawRect(swLeft, swTop, swRight, baseline, fill)
+    drawFiberglassWinding(c, swLeft, swRight, swTop, baseline, winding)
+    c.drawRect(swLeft, swTop, swRight, baseline, Paint(outline).apply { strokeWidth = 0.6f })
+    c.drawText(FIBERGLASS_LEGEND, right, baseline, text)
+}
+
+/** One wrapped section as the label planner sees it: its drawn x extent and drawn height. */
+data class FiberglassLabelRun(val x0: Float, val x1: Float, val heightPt: Float)
+
+/** Where one section's label goes: [row] −1 = inside the section, else that row above the shaft. */
+data class FiberglassLabelPlacement(val centerX: Float, val row: Int)
+
+/**
+ * Places each wrapped section's FIBERGLASS label: INSIDE the section when the word and its pad
+ * fit both its drawn width and height, else centred over it in the first of [rowCount] rows above
+ * the shaft where it overlaps no label already there (kept inside the content). With every row
+ * taken it takes the last row anyway — a label is never dropped, the sheet's only fiberglass cue
+ * on a black-and-white printer.
+ */
+fun planFiberglassLabels(
+    runs: List<FiberglassLabelRun>,
+    labelWidthPt: Float,
+    labelHeightPt: Float,
+    rowCount: Int,
+    contentLeft: Float,
+    contentRight: Float,
+): List<FiberglassLabelPlacement> {
+    val taken = List(rowCount) { mutableListOf<ClosedFloatingPointRange<Float>>() }
+    val half = labelWidthPt / 2f
+    return runs.map { run ->
+        val mid = (run.x0 + run.x1) / 2f
+        val fitsInside = (run.x1 - run.x0) >= labelWidthPt + 2f * FIBERGLASS_LABEL_PAD_PT + 2f &&
+            run.heightPt >= labelHeightPt * 1.3f
+        if (fitsInside) return@map FiberglassLabelPlacement(mid, -1)
+        val cx = mid.coerceIn(contentLeft + half, max(contentLeft + half, contentRight - half))
+        val span = (cx - half - FIBERGLASS_LABEL_GAP_PT)..(cx + half + FIBERGLASS_LABEL_GAP_PT)
+        val row = (0 until rowCount).firstOrNull { r ->
+            taken[r].none { it.start < span.endInclusive && span.start < it.endInclusive }
+        } ?: (rowCount - 1)
+        taken[row] += span
+        FiberglassLabelPlacement(cx, row)
+    }
+}
+
+/**
+ * The fiberglass fill — the pale sage of the wound wrap in the shop photographs. It prints as a
+ * mid grey (≈ 70% luminance) on a black-and-white printer, clearly darker than the 16% component
+ * shade around it.
+ */
+const val FIBERGLASS_FILL_COLOR: Int = 0xFFAEB78F.toInt()
+
+/** The winding lines over a wrapped section: a dark olive, thin, crossed. */
+const val FIBERGLASS_WINDING_COLOR: Int = 0xFF5F6A40.toInt()
+
+/** The word every wrapped section carries — the cue that survives a printer with no colour. */
+const val FIBERGLASS_LABEL = "FIBERGLASS"
+
+private const val FIBERGLASS_LEGEND = "Fiberglass"
+private const val FULL_LENGTH_TITLE = "FULL LENGTH"
+private const val FULL_LENGTH_SCALE_NOTE = "to scale"
+
+/** The full-length band's height on the page, title row to the rule under it. */
+const val FULL_LENGTH_BAND_PT = 96f
+private const val FULL_LENGTH_TITLE_PT = 10f
+private const val FULL_LENGTH_NOTE_PT = 8f
+private const val FULL_LENGTH_TITLE_ROW_PT = 16f
+private const val FULL_LENGTH_LABEL_ROW_PT = 11f
+
+/** The largest Ø on the band never draws taller than this, the room under its label rows. */
+const val FULL_LENGTH_SHAFT_MAX_PT = 44f
+
+private const val FULL_LENGTH_OUTLINE_PT = 1.0f
+private const val FULL_LENGTH_DIM_PT = 0.6f
+private const val FIBERGLASS_LABEL_PT = 7f
+private const val FIBERGLASS_LABEL_PAD_PT = 2f
+private const val FIBERGLASS_LABEL_GAP_PT = 4f
+private const val FIBERGLASS_WINDING_PT = 0.35f
+private const val FIBERGLASS_WINDING_SPACING_PT = 6f
+private const val FIBERGLASS_WINDING_LEAN = 0.55f
+private const val FIBERGLASS_SWATCH_W_PT = 18f
+private const val FIBERGLASS_SWATCH_H_PT = 7f
+private const val FULL_LENGTH_DIVIDER_PT = 0.5f
+private const val FULL_LENGTH_DIVIDER_COLOR = 0xFF808080.toInt()

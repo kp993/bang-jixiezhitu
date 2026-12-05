@@ -1,1 +1,93 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5kYXRhCgovKioKICogRmlsZTogRHJhZnRSaW5nLmt0CiAqIExheWVyOiBkYXRhIChwdXJlLCBBbmRyb2lkLWZyZWUpCiAqCiAqIFB1cmUgcmluZy9ldmljdGlvbiBsb2dpYyBmb3IgdGhlIGF1dG9zYXZlIGRyYWZ0IGhpc3RvcnkgcGx1cyB0aGUgZGlydHktZ2F0ZSBwcmVkaWNhdGUuCiAqIEtlcHQgb3V0IG9mIFtBdXRvc2F2ZU1hbmFnZXJdIHNvIGl0IGlzIHVuaXQtdGVzdGFibGUgd2l0aG91dCBhIGBDb250ZXh0YC9EYXRhU3RvcmUuCiAqCiAqIEEgZHJhZnQgcmluZyBpcyBhIG5ld2VzdC1maXJzdCBsaXN0IG9mIFtEcmFmdEVudHJ5XSBjYXBwZWQgYXQgW0RFRkFVTFRfRFJBRlRfUklOR19NQVhdLgogKiBTZWUgZG9jcy9hcmNoaXZlL0F1dG9zYXZlX0luY2lkZW50XzIwMjYtMDctMjUubWQuCiAqLwoKLyoqIERlZmF1bHQgbWF4aW11bSBudW1iZXIgb2YgZGlzdGluY3QgdW5zYXZlZC1zZXNzaW9uIGRyYWZ0cyByZXRhaW5lZC4gKi8KY29uc3QgdmFsIERFRkFVTFRfRFJBRlRfUklOR19NQVggPSAzCgovKioKICogVXBzZXJ0IFtlbnRyeV0gaW50byBbbGlzdF0gKGFzc3VtZWQgbmV3ZXN0LWZpcnN0KSBhbmQgcmV0dXJuIHRoZSBuZXcgbmV3ZXN0LWZpcnN0IGxpc3QuCiAqCiAqIFJ1bGVzOgogKiAgLSBJZiBhbiBlbnRyeSB3aXRoIHRoZSBzYW1lIFtEcmFmdEVudHJ5LmRyYWZ0SWRdIGV4aXN0cyBpdCBpcyAqcmVwbGFjZWQqIGJ5IFtlbnRyeV0gYW5kCiAqICAgIG1vdmVkIHRvIHRoZSBmcm9udCAoYSBzZXNzaW9uIHVwc2VydGluZyBpdHMgb3duIGRyYWZ0IG5ldmVyIGdyb3dzIHRoZSByaW5nKS4KICogIC0gT3RoZXJ3aXNlIFtlbnRyeV0gaXMgaW5zZXJ0ZWQgYXQgdGhlIGZyb250LgogKiAgLSBJZiB0aGUgcmVzdWx0IGV4Y2VlZHMgW21heF0sIHRoZSBzdHJpY3RseSAqKm9sZGVzdCoqIGVudHJpZXMgYnkKICogICAgW0RyYWZ0RW50cnkudXBkYXRlZEF0RXBvY2hNc10gYXJlIGV2aWN0ZWQgKHRpbWVzdGFtcCBvcmRlciwgbm90IGxpc3QgcG9zaXRpb24pIHVudGlsIHRoZQogKiAgICByaW5nIGlzIGJhY2sgd2l0aGluIFttYXhdLgogKi8KZnVuIHVwc2VydERyYWZ0KAogICAgbGlzdDogTGlzdDxBdXRvc2F2ZU1hbmFnZXIuRHJhZnRFbnRyeT4sCiAgICBlbnRyeTogQXV0b3NhdmVNYW5hZ2VyLkRyYWZ0RW50cnksCiAgICBtYXg6IEludCA9IERFRkFVTFRfRFJBRlRfUklOR19NQVgsCik6IExpc3Q8QXV0b3NhdmVNYW5hZ2VyLkRyYWZ0RW50cnk+IHsKICAgIHZhbCB3aXRob3V0ID0gbGlzdC5maWx0ZXJOb3QgeyBpdC5kcmFmdElkID09IGVudHJ5LmRyYWZ0SWQgfQogICAgdmFsIGNvbWJpbmVkID0gbGlzdE9mKGVudHJ5KSArIHdpdGhvdXQKICAgIGlmIChjb21iaW5lZC5zaXplIDw9IG1heCkgcmV0dXJuIGNvbWJpbmVkCgogICAgdmFsIHRvRXZpY3QgPSBjb21iaW5lZC5zaXplIC0gbWF4CiAgICAvLyBFdmljdCB0aGUgb2xkZXN0LWJ5LXRpbWVzdGFtcCBlbnRyaWVzIHJlZ2FyZGxlc3Mgb2YgdGhlaXIgbGlzdCBwb3NpdGlvbi4KICAgIHZhbCBldmljdElkcyA9IGNvbWJpbmVkCiAgICAgICAgLnNvcnRlZEJ5IHsgaXQudXBkYXRlZEF0RXBvY2hNcyB9CiAgICAgICAgLnRha2UodG9FdmljdCkKICAgICAgICAubWFwIHsgaXQuZHJhZnRJZCB9CiAgICAgICAgLnRvU2V0KCkKICAgIHJldHVybiBjb21iaW5lZC5maWx0ZXJOb3QgeyBpdC5kcmFmdElkIGluIGV2aWN0SWRzIH0KfQoKLyoqCiAqIFRoZSBhdXRvc2F2ZSBkaXJ0eSBnYXRlOiBhIGRyYWZ0IHNob3VsZCBiZSB3cml0dGVuIG9ubHkgd2hlbiB0aGUgbGl2ZSBzZXNzaW9uIFtjdXJyZW50XQogKiBkaWZmZXJzIGZyb20gdGhlIGxhc3Qgc2F2ZWQvbG9hZGVkIFtzYXZlZF0gc25hcHNob3QuIEEgZnJlc2hseS1vcGVuZWQsIHVudG91Y2hlZCBkb2N1bWVudAogKiAod2hvc2UgW3NhdmVkXSB3YXMgc2VlZGVkIG9uIGxvYWQpIGNhbiBuZXZlciBvdmVyd3JpdGUgYW55dGhpbmcuIGBzYXZlZCA9PSBudWxsYCBtZWFucyAibm8KICogYmFzZWxpbmUgY2FwdHVyZWQgeWV0Iiwgd2hpY2ggY291bnRzIGFzIGRpcnR5LgogKi8KZnVuIHNob3VsZFdyaXRlRHJhZnQoCiAgICBjdXJyZW50OiBBdXRvc2F2ZU1hbmFnZXIuU2Vzc2lvblNuYXBzaG90LAogICAgc2F2ZWQ6IEF1dG9zYXZlTWFuYWdlci5TZXNzaW9uU25hcHNob3Q/LAopOiBCb29sZWFuID0gY3VycmVudCAhPSBzYXZlZAoKLyoqCiAqIFRydWUgd2hlbiB0aGUgc25hcHNob3QgaXMgYSBmYWN0b3J5LWRlZmF1bHQgc2Vzc2lvbjogZW1wdHkgc3BlYyBhbmQgYmxhbmsgcHJvamVjdAogKiBtZXRhZGF0YS4gRGVsaWJlcmF0ZWx5IGlnbm9yZXMgdW5pdCwgdW5pdC1sb2NrLCBPQUwgbW9kZSwgYW5kIHJ1bm91dCBjb25maWcg4oCUIHRob3NlIGNhbgogKiBkaWZmZXIgZnJvbSBmaWVsZCBkZWZhdWx0cyB3aXRob3V0IGFueSB1c2VyLWF1dGhvcmVkIGNvbnRlbnQgKHRoZSBhc3luYyBzZXR0aW5ncyByZXN0b3JlCiAqIGZsaXBzIHRoZSB1bml0IHByZWZlcmVuY2Ugb24gZXZlcnkgbGF1bmNoKS4gQSBkZWZhdWx0IHNlc3Npb24gaG9sZHMgbm90aGluZyB3b3J0aCBhCiAqIGRyYWZ0LCBzbyB0aGUgYXV0b3NhdmUgb2JzZXJ2ZXIgbXVzdCBuZXZlciBwZXJzaXN0IG9uZTogYSBzZXR0aW5ncyByZXN0b3JlIGFsb25lIChlLmcuIGEKICogdW5pdC1wcmVmZXJlbmNlIGZsaXAgYXQgbGF1bmNoKSBjYW4gZGlydHkgdGhlIGJhc2VsaW5lLCB3aGljaCB3b3VsZCBvdGhlcndpc2Ugd3JpdGUgYQogKiBwaGFudG9tIGJsYW5rICJVbnRpdGxlZCBkcmFmdCIgdG8gdGhlIFN0YXJ0U2NyZWVuLgogKgogKiBBIHN0YXJ0ZWQgZmluYWwgZHJhd2luZyBpcyBhdXRob3JlZCBjb250ZW50LCBub3QgYSByZXN0b3JlZCBwcmVmZXJlbmNlLCBzbyBhIHNlc3Npb24KICogY2Fycnlpbmcgb25lIGlzIG5ldmVyICJkZWZhdWx0IiDigJQgY2xhc3NpZnlpbmcgaXQgdGhhdCB3YXkgd291bGQgc3VwcHJlc3MgaXRzIGRyYWZ0IGFuZCBsZXQKICogdGhlIHNlY29uZCBkcmF3aW5nIGRpZSB3aXRoIHRoZSBwcm9jZXNzLgogKi8KZnVuIEF1dG9zYXZlTWFuYWdlci5TZXNzaW9uU25hcHNob3QuaXNEZWZhdWx0U2Vzc2lvbigpOiBCb29sZWFuIHsKICAgIHZhbCBzcGVjRW1wdHkgPQogICAgICAgIHNoYWZ0U3BlYy5vdmVyYWxsTGVuZ3RoTW0gPT0gMGYgJiYKICAgICAgICBzaGFmdFNwZWMuYm9kaWVzLmlzRW1wdHkoKSAmJgogICAgICAgIHNoYWZ0U3BlYy50YXBlcnMuaXNFbXB0eSgpICYmCiAgICAgICAgc2hhZnRTcGVjLnRocmVhZHMuaXNFbXB0eSgpICYmCiAgICAgICAgc2hhZnRTcGVjLmxpbmVycy5pc0VtcHR5KCkgJiYKICAgICAgICBzaGFmdFNwZWMuY291cGxlckJvbHRTbG90cy5pc0VtcHR5KCkKCiAgICByZXR1cm4gc3BlY0VtcHR5ICYmCiAgICAgICAgZmluYWxTcGVjID09IG51bGwgJiYKICAgICAgICBzaGFmdFBvc2l0aW9uID09IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLlNoYWZ0UG9zaXRpb24uT1RIRVIgJiYKICAgICAgICBjdXN0b21lci5pc0JsYW5rKCkgJiYKICAgICAgICB2ZXNzZWwuaXNCbGFuaygpICYmCiAgICAgICAgam9iTnVtYmVyLmlzQmxhbmsoKSAmJgogICAgICAgIGl0ZW0uaXNCbGFuaygpICYmCiAgICAgICAgc2hlZXREYXRlTW9kZSA9PSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbC5TaGVldERhdGVNb2RlLlRPREFZICYmCiAgICAgICAgc2hlZXREYXRlVGV4dC5pc0JsYW5rKCkgJiYKICAgICAgICBzaGVldERhdGVTaGVldHMuaXNFbXB0eSgpICYmCiAgICAgICAgc2hlZXROb3Rlc1NoZWV0cy5pc0VtcHR5KCkgJiYKICAgICAgICBzaGVldFNlY3Rpb25zLmlzRW1wdHkoKSAmJgogICAgICAgIG5vdGVzLmlzQmxhbmsoKQp9Cg==
+package com.android.shaftschematic.data
+
+/**
+ * File: DraftRing.kt
+ * Layer: data (pure, Android-free)
+ *
+ * Pure ring/eviction logic for the autosave draft history plus the dirty-gate predicate.
+ * Kept out of [AutosaveManager] so it is unit-testable without a `Context`/DataStore.
+ *
+ * A draft ring is a newest-first list of [DraftEntry] capped at [DEFAULT_DRAFT_RING_MAX].
+ * See docs/archive/Autosave_Incident_2026-07-25.md.
+ */
+
+/** Default maximum number of distinct unsaved-session drafts retained. */
+const val DEFAULT_DRAFT_RING_MAX = 3
+
+/**
+ * Upsert [entry] into [list] (assumed newest-first) and return the new newest-first list.
+ *
+ * Rules:
+ *  - If an entry with the same [DraftEntry.draftId] exists it is *replaced* by [entry] and
+ *    moved to the front (a session upserting its own draft never grows the ring).
+ *  - Otherwise [entry] is inserted at the front.
+ *  - If the result exceeds [max], the strictly **oldest** entries by
+ *    [DraftEntry.updatedAtEpochMs] are evicted (timestamp order, not list position) until the
+ *    ring is back within [max].
+ */
+fun upsertDraft(
+    list: List<AutosaveManager.DraftEntry>,
+    entry: AutosaveManager.DraftEntry,
+    max: Int = DEFAULT_DRAFT_RING_MAX,
+): List<AutosaveManager.DraftEntry> {
+    val without = list.filterNot { it.draftId == entry.draftId }
+    val combined = listOf(entry) + without
+    if (combined.size <= max) return combined
+
+    val toEvict = combined.size - max
+    // Evict the oldest-by-timestamp entries regardless of their list position.
+    val evictIds = combined
+        .sortedBy { it.updatedAtEpochMs }
+        .take(toEvict)
+        .map { it.draftId }
+        .toSet()
+    return combined.filterNot { it.draftId in evictIds }
+}
+
+/**
+ * The autosave dirty gate: a draft should be written only when the live session [current]
+ * differs from the last saved/loaded [saved] snapshot. A freshly-opened, untouched document
+ * (whose [saved] was seeded on load) can never overwrite anything. `saved == null` means "no
+ * baseline captured yet", which counts as dirty.
+ */
+fun shouldWriteDraft(
+    current: AutosaveManager.SessionSnapshot,
+    saved: AutosaveManager.SessionSnapshot?,
+): Boolean = current != saved
+
+/**
+ * True when the snapshot is a factory-default session: empty spec and blank project
+ * metadata. Deliberately ignores unit, unit-lock, OAL mode, and runout config — those can
+ * differ from field defaults without any user-authored content (the async settings restore
+ * flips the unit preference on every launch). A default session holds nothing worth a
+ * draft, so the autosave observer must never persist one: a settings restore alone (e.g. a
+ * unit-preference flip at launch) can dirty the baseline, which would otherwise write a
+ * phantom blank "Untitled draft" to the StartScreen.
+ *
+ * A started final drawing is authored content, not a restored preference, so a session
+ * carrying one is never "default" — classifying it that way would suppress its draft and let
+ * the second drawing die with the process.
+ */
+fun AutosaveManager.SessionSnapshot.isDefaultSession(): Boolean {
+    val specEmpty =
+        shaftSpec.overallLengthMm == 0f &&
+        shaftSpec.bodies.isEmpty() &&
+        shaftSpec.tapers.isEmpty() &&
+        shaftSpec.threads.isEmpty() &&
+        shaftSpec.liners.isEmpty() &&
+        shaftSpec.couplerBoltSlots.isEmpty()
+
+    return specEmpty &&
+        finalSpec == null &&
+        shaftPosition == com.android.shaftschematic.model.ShaftPosition.OTHER &&
+        customer.isBlank() &&
+        vessel.isBlank() &&
+        jobNumber.isBlank() &&
+        item.isBlank() &&
+        sheetDateMode == com.android.shaftschematic.model.SheetDateMode.TODAY &&
+        sheetDateText.isBlank() &&
+        sheetDateSheets.isEmpty() &&
+        sheetNotesSheets.isEmpty() &&
+        sheetSections.isEmpty() &&
+        notes.isBlank()
+}

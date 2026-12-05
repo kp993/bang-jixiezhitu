@@ -1,1 +1,29 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5pbnB1dAoKLyoqCiAqIEZpbGU6IEJsdXJDb21taXRQb2xpY3kua3QKICogTGF5ZXI6IFVJIOKGkiBJbnB1dAogKgogKiBUaGUgY29tbWl0LW9uLWJsdXIgZGVjaXNpb24gZm9yIFtOdW1lcmljSW5wdXRGaWVsZF0sIGV4dHJhY3RlZCBzbyBpdCBjYW4gYmUgdW5pdC10ZXN0ZWQKICogd2l0aG91dCBhIENvbXBvc2UgaGFybmVzcy4gU2VlIGBkb2NzL2NvbnRyYWN0cy9OdW1iZXJGaWVsZC5tZGAuCiAqLwoKLyoqCiAqIFdoZXRoZXIgYW4gdW5mb2N1c2VkLXN0YXRlIGNhbGxiYWNrIHNob3VsZCB0cmlnZ2VyIGEgY29tbWl0LgogKgogKiBBIHRhcC1hbmQtbGVhdmUgd2l0aCBubyBlZGl0IG11c3QgYmUgYSBuby1vcDogYG9uQ29tbWl0YCBoYXMgc2lkZSBlZmZlY3RzIGRvd25zdHJlYW0KICogKFZpZXdNb2RlbCB3cml0ZXMsIGByZW1lbWJlckJvZHlEZWZhdWx0c2ApLCBzbyByZS1jb21taXR0aW5nIGFuIHVuY2hhbmdlZAogKiB2YWx1ZSBpcyBub3QgbWVyZWx5IHdhc3RlZnVsLgogKgogKiBDb21taXRzIHJlcXVpcmUgYSBmb2N1cyBiYXNlbGluZSB0byBjb21wYXJlIGFnYWluc3QuIEEgbnVsbCBiYXNlbGluZSBtZWFucyBmb2N1cyB3YXMgbmV2ZXIKICogZ2FpbmVkLCBzbyB0aGVyZSBpcyBubyBlZGl0IHRvIGNvbW1pdCDigJQgbW9zdCBpbXBvcnRhbnRseSB0aGlzIGNvdmVycyB0aGUgaW5pdGlhbAogKiBgb25Gb2N1c0NoYW5nZWRgIGNhbGxiYWNrIHRoYXQgQ29tcG9zZSBkZWxpdmVycyB3aXRoIGBpc0ZvY3VzZWQgPSBmYWxzZWAgd2hlbiB0aGUgbW9kaWZpZXIKICogZmlyc3QgYXR0YWNoZXMuIFRyZWF0aW5nIHRoYXQgYXMgYSBjb21taXQgZmlyZWQgYG9uQ29tbWl0YCBvbiBldmVyeSBjb21wb3NpdGlvbiwgd2hpY2gKICogc2lsZW50bHkgcmV3cm90ZSB0aGUgYWRkLWRlZmF1bHRzIGp1c3QgZnJvbSBzY3JvbGxpbmcgdGhlIGNhcm91c2VsLgogKgogKiBAcGFyYW0gY2FwdHVyZWRPbkZvY3VzIHRleHQgYXMgaXQgc3Rvb2Qgd2hlbiBmb2N1cyB3YXMgZ2FpbmVkOyBudWxsIGlmIGZvY3VzIHdhcyBuZXZlcgogKiAgIGdhaW5lZCwgb3IgaWYgYSBzZWNvbmQgdW5mb2N1c2VkIGNhbGxiYWNrIGFycml2ZXMgYWZ0ZXIgdGhlIGJhc2VsaW5lIHdhcyBjbGVhcmVkLgogKiBAcGFyYW0gY3VycmVudFRleHQgdGV4dCBhdCB0aGUgbW9tZW50IG9mIGJsdXIuCiAqLwpmdW4gc2hvdWxkQ29tbWl0T25CbHVyKGNhcHR1cmVkT25Gb2N1czogU3RyaW5nPywgY3VycmVudFRleHQ6IFN0cmluZyk6IEJvb2xlYW4gPQogICAgY2FwdHVyZWRPbkZvY3VzICE9IG51bGwgJiYgY3VycmVudFRleHQgIT0gY2FwdHVyZWRPbkZvY3VzCg==
+package com.android.shaftschematic.ui.input
+
+/**
+ * File: BlurCommitPolicy.kt
+ * Layer: UI → Input
+ *
+ * The commit-on-blur decision for [NumericInputField], extracted so it can be unit-tested
+ * without a Compose harness. See `docs/contracts/NumberField.md`.
+ */
+
+/**
+ * Whether an unfocused-state callback should trigger a commit.
+ *
+ * A tap-and-leave with no edit must be a no-op: `onCommit` has side effects downstream
+ * (ViewModel writes, `rememberBodyDefaults`), so re-committing an unchanged
+ * value is not merely wasteful.
+ *
+ * Commits require a focus baseline to compare against. A null baseline means focus was never
+ * gained, so there is no edit to commit — most importantly this covers the initial
+ * `onFocusChanged` callback that Compose delivers with `isFocused = false` when the modifier
+ * first attaches. Treating that as a commit fired `onCommit` on every composition, which
+ * silently rewrote the add-defaults just from scrolling the carousel.
+ *
+ * @param capturedOnFocus text as it stood when focus was gained; null if focus was never
+ *   gained, or if a second unfocused callback arrives after the baseline was cleared.
+ * @param currentText text at the moment of blur.
+ */
+fun shouldCommitOnBlur(capturedOnFocus: String?, currentText: String): Boolean =
+    capturedOnFocus != null && currentText != capturedOnFocus

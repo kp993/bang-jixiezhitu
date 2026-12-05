@@ -1,1 +1,81 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5jb25maWcKCi8qKgogKiBDZW50cmFsLCBhcHAtd2lkZSBkZWZhdWx0cyBmb3IgbmV3IGNvbXBvbmVudHMuCiAqCiAqIENvbnRyYWN0OgogKiAg4oCiIEluY2ggcHJlc2V0cyBhcmUgYXV0aG9yaXRhdGl2ZSBmb3IgdXNlciBpbnRlbnQ7IHJlYWwgZGVmYXVsdGluZyBjb252ZXJ0cyB0aGVtCiAqICAgIHRvIG1tIGluIFtjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS52aWV3bW9kZWwuU2Vzc2lvbkFkZERlZmF1bHRzLmluaXRpYWxdLgogKiAg4oCiIFVzZXItZmFjaW5nIGludGVudCBmb3IgdGhyZWFkcyBpcyBleHByZXNzZWQgaW4gaW4vVFBJLCB0aGVuIGNvbnZlcnRlZCB0byBtbS4KICovCm9iamVjdCBBZGREZWZhdWx0c0NvbmZpZyB7CiAgICAvLyAtLS0tIEluY2ggcHJlc2V0cyAoYXV0aG9yaXRhdGl2ZSBmb3IgdXNlciBpbnRlbnQpIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQogICAgY29uc3QgdmFsIEJPRFlfTEVOX0lOICAgPSAxNmYKICAgIGNvbnN0IHZhbCBMSU5FUl9MRU5fSU4gID0gMTZmCiAgICBjb25zdCB2YWwgVEFQRVJfTEVOX0lOICA9IDEyZgoKICAgIGNvbnN0IHZhbCBCT0RZX0RJQV9JTiAgID0gN2YKICAgIGNvbnN0IHZhbCBMSU5FUl9PRF9JTiAgID0gOGYKICAgIGNvbnN0IHZhbCBUQVBFUl9TRVRfSU4gID0gNmYKICAgIGNvbnN0IHZhbCBUQVBFUl9MRVRfSU4gID0gN2YKCiAgICAvLyBUaHJlYWQgZGVmYXVsdHMgcGVyIHNwZWM6IDYiIGxlbmd0aCwgNSIgbWFqb3IsIDQgVFBJCiAgICBjb25zdCB2YWwgVEhSRUFEX0xFTl9JTiAgICAgID0gNmYKICAgIGNvbnN0IHZhbCBUSFJFQURfTUFKX0RJQV9JTiAgPSA1ZgogICAgY29uc3QgdmFsIFRIUkVBRF9UUElfSU4gICAgICA9IDRmCgogICAgLyoqIEZhbGxiYWNrIGJhcmUtc2hhZnQgw5ggKDcgaW4pIHdoZW4gYW4gYXV0by1ib2R5IGhhcyBubyBuZWlnaGJvciB0byBkZXJpdmUgZnJvbS4gKi8KICAgIGNvbnN0IHZhbCBCT0RZX0RJQV9NTSAgICAgICAgPSAxNzcuOGYKCiAgICAvLyAtLS0tIENvdXBsZXIgYm9sdCBzbG90IGRlZmF1bHRzIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQogICAgLy8gMC41IiBob2xlLCAyIGN1dG91dHMsIDIiIHBpdGNoLCAwLjI1IiBibGluZCBkZXB0aC4KICAgIGNvbnN0IHZhbCBTTE9UX0hPTEVfRElBX0lOICAgPSAwLjVmCiAgICBjb25zdCB2YWwgU0xPVF9TUEFDSU5HX0lOICAgID0gMmYKICAgIGNvbnN0IHZhbCBTTE9UX0RFUFRIX0lOICAgICAgPSAwLjI1ZgogICAgY29uc3QgdmFsIFNMT1RfQ09VTlRfREVGQVVMVCA9IDIKCiAgICAvKioKICAgICAqIERpc3RhbmNlIGZyb20gdGhlIG1lYXN1cmVkIGZhY2UgdG8gdGhlIG5lYXJlc3QgaG9sZSBjZW50ZXIgYSBuZXcgY291cGxlciBib2x0IHJvdyBvcGVucwogICAgICogd2l0aCAoMSBpbjsgbmV2ZXIgbGVzcyB0aGFuIG9uZSBob2xlIMOYKSDigJQgc28gdGhlIGRpYWxvZyBvcGVucyBvbiBhIHJvdyB0aGF0IHNpdHMgb24gdGhlCiAgICAgKiBzaGFmdC4gQSBzdGFydGluZyB2YWx1ZSB0aGUgdXNlciB0eXBlcyBvdmVyLCBuZXZlciBhIGRlcml2YXRpb24uCiAgICAgKi8KICAgIGNvbnN0IHZhbCBTTE9UX0ZST01fRU5EX0lOID0gMWYKCiAgICAvLyAtLS0tIEJsZW5kIGRlZmF1bHRzIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KICAgIC8qKgogICAgICogQXhpYWwgbGVuZ3RoIGEgZmFjZSB0YWtlcyB3aGVuIGl0cyBibGVuZCBpcyBmaXJzdCBzd2l0Y2hlZCBvbiAoMiBpbikuIEEgYmxlbmQgaXMgYQogICAgICogY291cGxlIG9mIGluY2hlcyBvZiBoYW5kLXdvcmtlZCB0cmFuc2l0aW9uLCBub3QgYSBkaW1lbnNpb25lZCBzZWN0aW9uOyB0aGlzIGlzIGEKICAgICAqIHN0YXJ0aW5nIHZhbHVlIHRoZSB1c2VyIHR5cGVzIG92ZXIsIG5ldmVyIGEgZGVyaXZhdGlvbi4KICAgICAqLwogICAgY29uc3QgdmFsIEJMRU5EX0xFTl9JTiA9IDJmCgogICAgLyoqCiAgICAgKiBBeGlhbCBsZW5ndGggYSBmYWNlJ3Mgc2VhbCBhcmVhIHRha2VzIHdoZW4gaXQgaXMgZmlyc3Qgc3dpdGNoZWQgb24gKDQgaW4pIOKAlCB0aGUgZ3Jvb3ZlZAogICAgICogc3BhbiwgbWVhc3VyZWQgZnJvbSB0aGUgZmFjZSwgdGhhdCB0aGUgZmliZXJnbGFzcyBzZWF0cyBpbnRvLiBBIHN0YXJ0aW5nIHZhbHVlIHRoZSB1c2VyCiAgICAgKiB0eXBlcyBvdmVyLCBuZXZlciBhIGRlcml2YXRpb24uCiAgICAgKi8KICAgIGNvbnN0IHZhbCBTRUFMX0xFTl9JTiA9IDRmCgogICAgLy8gLS0tLSBLZXl3YXkgZGVmYXVsdHMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCiAgICAvKioKICAgICAqIEluc2V0IGEga2V5d2F5IHRha2VzIHdoZW4gIkNhcHR1cmVkIGtleXdheSIgaXMgZmlyc3Qgc3dpdGNoZWQgb24gd2l0aCBubyBpbnNldCB0eXBlZAogICAgICogKDAuNSBpbikg4oCUIHRoZSBkaXN0YW5jZSBmcm9tIHRoZSBTLkUuVC4gKHRhcGVyKSBvciB0aGUgcmVmZXJlbmNlZCBlbmQgZmFjZSAoYm9keSkgdG8gdGhlCiAgICAgKiBzbG90LiBBIHN0YXJ0aW5nIHZhbHVlIHRoZSB1c2VyIHR5cGVzIG92ZXIsIG5ldmVyIGEgZGVyaXZhdGlvbi4KICAgICAqLwogICAgY29uc3QgdmFsIEtFWVdBWV9JTlNFVF9JTiA9IDAuNWYKCiAgICAvLyAtLS0tIFRocmVhZCByZWxpZWYgZGVmYXVsdHMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KICAgIC8qKgogICAgICogUmVsaWVmIGxlbmd0aCwgaW4gcGl0Y2hlcywgYSB0aHJlYWQgcmVsaWVmIHRha2VzIHdoZW4gaXQgaXMgZmlyc3Qgc3dpdGNoZWQgb24gd2l0aCBub3RoaW5nCiAgICAgKiB0eXBlZCDigJQgdGhlIHNob3AgY29udmVudGlvbiBvZiAxwr3igJMyIHBpdGNoZXMgKDQgVFBJIOKGkiAwLjM3NSBpbikuIEEgc3RhcnRpbmcgdmFsdWUgdGhlIHVzZXIKICAgICAqIHR5cGVzIG92ZXIsIG5ldmVyIGEgZGVyaXZhdGlvbi4KICAgICAqLwogICAgY29uc3QgdmFsIFRIUkVBRF9SRUxJRUZfTEVOX1BJVENIRVMgPSAxLjVmCgogICAgLyoqCiAgICAgKiBIb3cgZmFyIGJlbG93IHRoZSBtYWpvciDDmCwgaW4gcGl0Y2hlcywgYSBuZXcgdGhyZWFkIHJlbGllZidzIMOYIHN0YXJ0cyAobWFqb3Ig4oiSIDEuMyBwKToganVzdAogICAgICogdW5kZXIgYSA2MMKwIHRocmVhZCdzIHJvb3QsIHdoaWNoIHNpdHMg4omIIDEuMDggcCBiZWxvdyB0aGUgbWFqb3IuIEEgc3RhcnRpbmcgdmFsdWUgdGhlIHVzZXIKICAgICAqIHR5cGVzIG92ZXIsIG5ldmVyIGEgZGVyaXZhdGlvbi4KICAgICAqLwogICAgY29uc3QgdmFsIFRIUkVBRF9SRUxJRUZfRElBX0JFTE9XX01BSk9SX1BJVENIRVMgPSAxLjNmCn0K
+package com.android.shaftschematic.ui.config
+
+/**
+ * Central, app-wide defaults for new components.
+ *
+ * Contract:
+ *  • Inch presets are authoritative for user intent; real defaulting converts them
+ *    to mm in [com.android.shaftschematic.ui.viewmodel.SessionAddDefaults.initial].
+ *  • User-facing intent for threads is expressed in in/TPI, then converted to mm.
+ */
+object AddDefaultsConfig {
+    // ---- Inch presets (authoritative for user intent) ------------------------
+    const val BODY_LEN_IN   = 16f
+    const val LINER_LEN_IN  = 16f
+    const val TAPER_LEN_IN  = 12f
+
+    const val BODY_DIA_IN   = 7f
+    const val LINER_OD_IN   = 8f
+    const val TAPER_SET_IN  = 6f
+    const val TAPER_LET_IN  = 7f
+
+    // Thread defaults per spec: 6" length, 5" major, 4 TPI
+    const val THREAD_LEN_IN      = 6f
+    const val THREAD_MAJ_DIA_IN  = 5f
+    const val THREAD_TPI_IN      = 4f
+
+    /** Fallback bare-shaft Ø (7 in) when an auto-body has no neighbor to derive from. */
+    const val BODY_DIA_MM        = 177.8f
+
+    // ---- Coupler bolt slot defaults ------------------------------------------
+    // 0.5" hole, 2 cutouts, 2" pitch, 0.25" blind depth.
+    const val SLOT_HOLE_DIA_IN   = 0.5f
+    const val SLOT_SPACING_IN    = 2f
+    const val SLOT_DEPTH_IN      = 0.25f
+    const val SLOT_COUNT_DEFAULT = 2
+
+    /**
+     * Distance from the measured face to the nearest hole center a new coupler bolt row opens
+     * with (1 in; never less than one hole Ø) — so the dialog opens on a row that sits on the
+     * shaft. A starting value the user types over, never a derivation.
+     */
+    const val SLOT_FROM_END_IN = 1f
+
+    // ---- Blend defaults -------------------------------------------------------
+    /**
+     * Axial length a face takes when its blend is first switched on (2 in). A blend is a
+     * couple of inches of hand-worked transition, not a dimensioned section; this is a
+     * starting value the user types over, never a derivation.
+     */
+    const val BLEND_LEN_IN = 2f
+
+    /**
+     * Axial length a face's seal area takes when it is first switched on (4 in) — the grooved
+     * span, measured from the face, that the fiberglass seats into. A starting value the user
+     * types over, never a derivation.
+     */
+    const val SEAL_LEN_IN = 4f
+
+    // ---- Keyway defaults ------------------------------------------------------
+    /**
+     * Inset a keyway takes when "Captured keyway" is first switched on with no inset typed
+     * (0.5 in) — the distance from the S.E.T. (taper) or the referenced end face (body) to the
+     * slot. A starting value the user types over, never a derivation.
+     */
+    const val KEYWAY_INSET_IN = 0.5f
+
+    // ---- Thread relief defaults -----------------------------------------------
+    /**
+     * Relief length, in pitches, a thread relief takes when it is first switched on with nothing
+     * typed — the shop convention of 1½–2 pitches (4 TPI → 0.375 in). A starting value the user
+     * types over, never a derivation.
+     */
+    const val THREAD_RELIEF_LEN_PITCHES = 1.5f
+
+    /**
+     * How far below the major Ø, in pitches, a new thread relief's Ø starts (major − 1.3 p): just
+     * under a 60° thread's root, which sits ≈ 1.08 p below the major. A starting value the user
+     * types over, never a derivation.
+     */
+    const val THREAD_RELIEF_DIA_BELOW_MAJOR_PITCHES = 1.3f
+}

@@ -1,1 +1,16 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS51dGlsCgppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuU2hhZnRTcGVjCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsLmJ1aWxkVGhyZWFkVGl0bGVCeUlkIGFzIGJ1aWxkVGhyZWFkVGl0bGVCeUlkU2hhcmVkCgovKioKICogRGV0ZXJtaW5pc3RpYyBkaXNwbGF5IHRpdGxlcyBmb3IgdGhyZWFkcy4KICoKICogUnVsZXM6CiAqIC0gVGhyZWFkcyBhcmUgZ3JvdXBlZCBpbnRvIEFGVCB2cyBGV0QgYnkgcGh5c2ljYWwgcG9zaXRpb24gYWxvbmcgdGhlIHNoYWZ0LgogKiAtIE51bWJlcmluZyBpcyBzaG93biBvbmx5IHdoZW4gbW9yZSB0aGFuIG9uZSB0aHJlYWQgc2hhcmVzIHRoZSBzYW1lIGVuZC4KICogLSBPcmRlcmluZyBpcyBzdGFibGU6IHNvcnQgYnkgc3RhcnRNbSAoQUZU4oaSRldEKSwgdGllLWJyZWFrIGJ5IHN0YWJsZSBpZC4KICovCmZ1biBidWlsZFRocmVhZFRpdGxlQnlJZChzcGVjOiBTaGFmdFNwZWMpOiBNYXA8U3RyaW5nLCBTdHJpbmc+IHsKICAgIHJldHVybiBidWlsZFRocmVhZFRpdGxlQnlJZFNoYXJlZChzcGVjKQp9Cg==
+package com.android.shaftschematic.ui.util
+
+import com.android.shaftschematic.model.ShaftSpec
+import com.android.shaftschematic.util.buildThreadTitleById as buildThreadTitleByIdShared
+
+/**
+ * Deterministic display titles for threads.
+ *
+ * Rules:
+ * - Threads are grouped into AFT vs FWD by physical position along the shaft.
+ * - Numbering is shown only when more than one thread shares the same end.
+ * - Ordering is stable: sort by startMm (AFT→FWD), tie-break by stable id.
+ */
+fun buildThreadTitleById(spec: ShaftSpec): Map<String, String> {
+    return buildThreadTitleByIdShared(spec)
+}

@@ -1,1 +1,54 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5zY3JlZW4KCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsLmljb25zLkljb25zCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsLmljb25zLmF1dG9taXJyb3JlZC5maWxsZWQuUmVkbwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbC5pY29ucy5hdXRvbWlycm9yZWQuZmlsbGVkLlVuZG8KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkljb24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkljb25CdXR0b24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuY29sbGVjdEFzU3RhdGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5nZXRWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5wbGF0Zm9ybS50ZXN0VGFnCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS52aWV3bW9kZWwuU2hhZnRWaWV3TW9kZWwKCi8qKgogKiBUaGUgVW5kbyAvIFJlZG8gcGFpciBvdmVyIHRoZSBkb2N1bWVudCdzIE9ORSBoaXN0b3J5IChgU2hhZnRWaWV3TW9kZWwuY2FuVW5kb2AvYHVuZG9FZGl0YCksCiAqIGFzIHRoZSBzaGVldCB0YWJzIGFuZCB0aGVpciBkZXRhaWwgcGFnZXMgY2FycnkgaXQgaW4gdGhlaXIgdG9wIGJhcnMuIEV2ZXJ5IHRhYidzIGVkaXRzIOKAlAogKiBydW5vdXQg4oiSLysgYW5kIGRyYWdzLCByZWFkaW5ncywgcGl0cywgd2VhciBhcmVhcywgw5ggcmVhZGluZ3MsIHdvcm4gc2VjdGlvbnMsIHVuZGVyY3V0cyDigJQgYXJlCiAqIHN0ZXBzIGluIHRoYXQgc2FtZSBoaXN0b3J5LCBzbyBlYWNoIHRhYiByZWFjaGVzIHRoZW0gd2hlcmUgdGhleSB3ZXJlIG1hZGUgcmF0aGVyIHRoYW4gb25seQogKiBmcm9tIHRoZSBTY2hlbWF0aWMgdGFiJ3MgSGlzdG9yeSBtZW51IChlbXVsYXRvciBRQTogdHdvIHJvdW5kIHRyaXBzIHRvIHVuZG8gdHdvICLiiJIiIHRhcHMpLgogKgogKiBUYWdzIGFyZSBgPHRhZ1ByZWZpeD5fdW5kb2AgLyBgPHRhZ1ByZWZpeD5fcmVkb2AuCiAqLwpAQ29tcG9zYWJsZQppbnRlcm5hbCBmdW4gVW5kb1JlZG9CdXR0b25zKAogICAgY2FuVW5kbzogQm9vbGVhbiwKICAgIGNhblJlZG86IEJvb2xlYW4sCiAgICBvblVuZG86ICgpIC0+IFVuaXQsCiAgICBvblJlZG86ICgpIC0+IFVuaXQsCiAgICB0YWdQcmVmaXg6IFN0cmluZywKKSB7CiAgICBJY29uQnV0dG9uKAogICAgICAgIG9uQ2xpY2sgPSBvblVuZG8sCiAgICAgICAgZW5hYmxlZCA9IGNhblVuZG8sCiAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci50ZXN0VGFnKCIke3RhZ1ByZWZpeH1fdW5kbyIpLAogICAgKSB7CiAgICAgICAgSWNvbihJY29ucy5BdXRvTWlycm9yZWQuRmlsbGVkLlVuZG8sIGNvbnRlbnREZXNjcmlwdGlvbiA9ICJVbmRvIikKICAgIH0KICAgIEljb25CdXR0b24oCiAgICAgICAgb25DbGljayA9IG9uUmVkbywKICAgICAgICBlbmFibGVkID0gY2FuUmVkbywKICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLnRlc3RUYWcoIiR7dGFnUHJlZml4fV9yZWRvIiksCiAgICApIHsKICAgICAgICBJY29uKEljb25zLkF1dG9NaXJyb3JlZC5GaWxsZWQuUmVkbywgY29udGVudERlc2NyaXB0aW9uID0gIlJlZG8iKQogICAgfQp9CgovKiogW1VuZG9SZWRvQnV0dG9uc10gYm91bmQgdG8gW3ZtXSdzIGhpc3RvcnkuICovCkBDb21wb3NhYmxlCmludGVybmFsIGZ1biBVbmRvUmVkb0J1dHRvbnModm06IFNoYWZ0Vmlld01vZGVsLCB0YWdQcmVmaXg6IFN0cmluZykgewogICAgdmFsIGNhblVuZG8gYnkgdm0uY2FuVW5kby5jb2xsZWN0QXNTdGF0ZSgpCiAgICB2YWwgY2FuUmVkbyBieSB2bS5jYW5SZWRvLmNvbGxlY3RBc1N0YXRlKCkKICAgIFVuZG9SZWRvQnV0dG9ucyhjYW5VbmRvLCBjYW5SZWRvLCB2bTo6dW5kb0VkaXQsIHZtOjpyZWRvRWRpdCwgdGFnUHJlZml4KQp9Cg==
+package com.android.shaftschematic.ui.screen
+
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.Redo
+import androidx.compose.material.icons.automirrored.filled.Undo
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.testTag
+import com.android.shaftschematic.ui.viewmodel.ShaftViewModel
+
+/**
+ * The Undo / Redo pair over the document's ONE history (`ShaftViewModel.canUndo`/`undoEdit`),
+ * as the sheet tabs and their detail pages carry it in their top bars. Every tab's edits —
+ * runout −/+ and drags, readings, pits, wear areas, Ø readings, worn sections, undercuts — are
+ * steps in that same history, so each tab reaches them where they were made rather than only
+ * from the Schematic tab's History menu (emulator QA: two round trips to undo two "−" taps).
+ *
+ * Tags are `<tagPrefix>_undo` / `<tagPrefix>_redo`.
+ */
+@Composable
+internal fun UndoRedoButtons(
+    canUndo: Boolean,
+    canRedo: Boolean,
+    onUndo: () -> Unit,
+    onRedo: () -> Unit,
+    tagPrefix: String,
+) {
+    IconButton(
+        onClick = onUndo,
+        enabled = canUndo,
+        modifier = Modifier.testTag("${tagPrefix}_undo"),
+    ) {
+        Icon(Icons.AutoMirrored.Filled.Undo, contentDescription = "Undo")
+    }
+    IconButton(
+        onClick = onRedo,
+        enabled = canRedo,
+        modifier = Modifier.testTag("${tagPrefix}_redo"),
+    ) {
+        Icon(Icons.AutoMirrored.Filled.Redo, contentDescription = "Redo")
+    }
+}
+
+/** [UndoRedoButtons] bound to [vm]'s history. */
+@Composable
+internal fun UndoRedoButtons(vm: ShaftViewModel, tagPrefix: String) {
+    val canUndo by vm.canUndo.collectAsState()
+    val canRedo by vm.canRedo.collectAsState()
+    UndoRedoButtons(canUndo, canRedo, vm::undoEdit, vm::redoEdit, tagPrefix)
+}

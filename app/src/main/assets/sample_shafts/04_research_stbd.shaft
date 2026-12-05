@@ -1,1 +1,78 @@
-ewogICJ2ZXJzaW9uIjogMSwKICAicHJlZmVycmVkX3VuaXQiOiAiSU5DSEVTIiwKICAidW5pdF9sb2NrZWQiOiB0cnVlLAogICJqb2JfbnVtYmVyIjogIjgxNDU1MiIsCiAgImN1c3RvbWVyIjogIk5vcnRoU291bmQgTWFyaW5lIiwKICAidmVzc2VsIjogIlJWIEJsdWUgSGVyb24iLAogICJzaGFmdF9wb3NpdGlvbiI6ICJTVEJEIiwKICAibm90ZXMiOiAiW1NBTVBMRV0gUmVzZWFyY2ggU1RCRDogNFwiIHRocmVhZHMg4oaSIHRhcGVyIHcvIGtleXdheSDihpIgNVwiIGJvZHkg4oaSIHR3byBzaG9ydCBsaW5lcnMg4oaSIGZvcndhcmQgdGFwZXIuIiwKICAic3BlYyI6IHsKICAgICJvdmVyYWxsTGVuZ3RoTW0iOiAyNjAwLjAsCiAgICAiYm9kaWVzIjogWwogICAgICB7CiAgICAgICAgImlkIjogImIxIiwKICAgICAgICAic3RhcnRGcm9tQWZ0TW0iOiA0MDYuNCwKICAgICAgICAibGVuZ3RoTW0iOiA0OTMuNiwKICAgICAgICAiZGlhTW0iOiAxMjcuMAogICAgICB9LAogICAgICB7CiAgICAgICAgImlkIjogImIyIiwKICAgICAgICAic3RhcnRGcm9tQWZ0TW0iOiAxNjAwLjAsCiAgICAgICAgImxlbmd0aE1tIjogNTkzLjYsCiAgICAgICAgImRpYU1tIjogMTI3LjAKICAgICAgfQogICAgXSwKICAgICJ0YXBlcnMiOiBbCiAgICAgIHsKICAgICAgICAiaWQiOiAidDEiLAogICAgICAgICJzdGFydEZyb21BZnRNbSI6IDEwMS42LAogICAgICAgICJsZW5ndGhNbSI6IDMwNC44LAogICAgICAgICJzdGFydERpYU1tIjogMTAxLjYsCiAgICAgICAgImVuZERpYU1tIjogMTI3LjAsCiAgICAgICAgImtleXdheVdpZHRoTW0iOiAyNS40LAogICAgICAgICJrZXl3YXlEZXB0aE1tIjogNy45Mzc1LAogICAgICAgICJrZXl3YXlMZW5ndGhNbSI6IDIyOC42LAogICAgICAgICJrZXl3YXlTcG9vbmVkIjogZmFsc2UKICAgICAgfSwKICAgICAgewogICAgICAgICJpZCI6ICJ0MiIsCiAgICAgICAgInN0YXJ0RnJvbUFmdE1tIjogMjE5My42LAogICAgICAgICJsZW5ndGhNbSI6IDQwNi40LAogICAgICAgICJzdGFydERpYU1tIjogMTI3LjAsCiAgICAgICAgImVuZERpYU1tIjogMTAxLjYsCiAgICAgICAgImtleXdheVdpZHRoTW0iOiAyNS40LAogICAgICAgICJrZXl3YXlEZXB0aE1tIjogNy45Mzc1LAogICAgICAgICJrZXl3YXlMZW5ndGhNbSI6IDMwNC44LAogICAgICAgICJrZXl3YXlTcG9vbmVkIjogZmFsc2UKICAgICAgfQogICAgXSwKICAgICJ0aHJlYWRzIjogWwogICAgICB7CiAgICAgICAgImlkIjogInRoMSIsCiAgICAgICAgInN0YXJ0RnJvbUFmdE1tIjogMC4wLAogICAgICAgICJtYWpvckRpYU1tIjogMTAxLjYsCiAgICAgICAgInBpdGNoTW0iOiA2LjM1LAogICAgICAgICJsZW5ndGhNbSI6IDEwMS42LAogICAgICAgICJleGNsdWRlRnJvbU9BTCI6IHRydWUsCiAgICAgICAgInRwaSI6IDQuMAogICAgICB9CiAgICBdLAogICAgImxpbmVycyI6IFsKICAgICAgewogICAgICAgICJpZCI6ICJsMSIsCiAgICAgICAgInN0YXJ0RnJvbUFmdE1tIjogOTAwLjAsCiAgICAgICAgImxlbmd0aE1tIjogMzUwLjAsCiAgICAgICAgIm9kTW0iOiAxMzYuMCwKICAgICAgICAibGFiZWwiOiAiU2VhbCBzbGVldmUiCiAgICAgIH0sCiAgICAgIHsKICAgICAgICAiaWQiOiAibDIiLAogICAgICAgICJzdGFydEZyb21BZnRNbSI6IDEyNTAuMCwKICAgICAgICAibGVuZ3RoTW0iOiAzNTAuMCwKICAgICAgICAib2RNbSI6IDEzNS4wLAogICAgICAgICJsYWJlbCI6ICJDdXRsZXNzIgogICAgICB9CiAgICBdCiAgfQp9Cg==
+{
+  "version": 1,
+  "preferred_unit": "INCHES",
+  "unit_locked": true,
+  "job_number": "814552",
+  "customer": "NorthSound Marine",
+  "vessel": "RV Blue Heron",
+  "shaft_position": "STBD",
+  "notes": "[SAMPLE] Research STBD: 4\" threads → taper w/ keyway → 5\" body → two short liners → forward taper.",
+  "spec": {
+    "overallLengthMm": 2600.0,
+    "bodies": [
+      {
+        "id": "b1",
+        "startFromAftMm": 406.4,
+        "lengthMm": 493.6,
+        "diaMm": 127.0
+      },
+      {
+        "id": "b2",
+        "startFromAftMm": 1600.0,
+        "lengthMm": 593.6,
+        "diaMm": 127.0
+      }
+    ],
+    "tapers": [
+      {
+        "id": "t1",
+        "startFromAftMm": 101.6,
+        "lengthMm": 304.8,
+        "startDiaMm": 101.6,
+        "endDiaMm": 127.0,
+        "keywayWidthMm": 25.4,
+        "keywayDepthMm": 7.9375,
+        "keywayLengthMm": 228.6,
+        "keywaySpooned": false
+      },
+      {
+        "id": "t2",
+        "startFromAftMm": 2193.6,
+        "lengthMm": 406.4,
+        "startDiaMm": 127.0,
+        "endDiaMm": 101.6,
+        "keywayWidthMm": 25.4,
+        "keywayDepthMm": 7.9375,
+        "keywayLengthMm": 304.8,
+        "keywaySpooned": false
+      }
+    ],
+    "threads": [
+      {
+        "id": "th1",
+        "startFromAftMm": 0.0,
+        "majorDiaMm": 101.6,
+        "pitchMm": 6.35,
+        "lengthMm": 101.6,
+        "excludeFromOAL": true,
+        "tpi": 4.0
+      }
+    ],
+    "liners": [
+      {
+        "id": "l1",
+        "startFromAftMm": 900.0,
+        "lengthMm": 350.0,
+        "odMm": 136.0,
+        "label": "Seal sleeve"
+      },
+      {
+        "id": "l2",
+        "startFromAftMm": 1250.0,
+        "lengthMm": 350.0,
+        "odMm": 135.0,
+        "label": "Cutless"
+      }
+    ]
+  }
+}

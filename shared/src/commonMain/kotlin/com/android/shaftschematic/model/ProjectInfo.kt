@@ -1,1 +1,160 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbAoKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5LU2VyaWFsaXplcgppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLlNlcmlhbGl6YWJsZQppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmRlc2NyaXB0b3JzLlByaW1pdGl2ZUtpbmQKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5kZXNjcmlwdG9ycy5QcmltaXRpdmVTZXJpYWxEZXNjcmlwdG9yCmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uZGVzY3JpcHRvcnMuU2VyaWFsRGVzY3JpcHRvcgppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmVuY29kaW5nLkRlY29kZXIKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5lbmNvZGluZy5FbmNvZGVyCgovKioKICogTWluaW1hbCBwcm9qZWN0IG1ldGFkYXRhIHVzZWQgYnkgdGhlIFBERiBmb290ZXIuCiAqIEtlZXAgZmllbGRzIGdlbmVyaWMgc28gcm91dGVzIGNhbiBhZGFwdCBlYXNpbHkuCiAqLwpkYXRhIGNsYXNzIFByb2plY3RJbmZvKAogICAgdmFsIGN1c3RvbWVyOiBTdHJpbmcgPSAiIiwKICAgIHZhbCB2ZXNzZWw6IFN0cmluZyA9ICIiLAogICAgdmFsIHNpZGU6IFNoYWZ0UG9zaXRpb24gPSBTaGFmdFBvc2l0aW9uLk9USEVSLAogICAgdmFsIGpvYk51bWJlcjogU3RyaW5nID0gIiIsCiAgICAvKioKICAgICAqIE9wdGlvbmFsIHNoYWZ0IGRlc2lnbmF0aW9uICgiVGFpbCBzaGFmdCIsICJMaW5lIHNoYWZ0Iiwg4oCmKS4gQmxhbmsgYnkgZGVmYXVsdCBhbmQKICAgICAqIHNraXBwZWQgZW50aXJlbHkgaW4gcHJpbnRlZCBoZWFkZXJzL2Zvb3RlcnMgd2hlbiBibGFuayDigJQgYW4gb3B0aW9uYWwgZmllbGQgbXVzdCBub3QKICAgICAqIHByaW50IGFuIG9ycGhhbiBsYWJlbC4gQmxhbmstZHJhZnQgKHdyaXRlLWluKSBzaGVldHMgYWx3YXlzIHJ1bGUgYSBsaW5lIGZvciBpdC4KICAgICAqLwogICAgdmFsIGl0ZW06IFN0cmluZyA9ICIiLAogICAgLyoqCiAgICAgKiBPcHRpb25hbCBsYWJlbCBuYW1pbmcgV0hJQ0ggZHJhd2luZyBvZiB0aGUgZG9jdW1lbnQgdGhpcyBzaGVldCBpcyAoIkZpbmFsIiBmb3IgdGhlCiAgICAgKiBmaW5hbCBzY2hlbWF0aWMgLyBmaW5hbCBydW5vdXQgc2hlZXQpLiBCbGFuayBieSBkZWZhdWx0IOKAlCBldmVyeSBleGlzdGluZyBjYWxsZXIg4oCUIGFuZAogICAgICogcHJpbnRzIG5vdGhpbmcgYW55d2hlcmUsIHNvIHVudG91Y2hlZCBvdXRwdXQgc3RheXMgYnl0ZS1pZGVudGljYWwuIFNldCwgaXQgcHJpbnRzIGEKICAgICAqICJEcmF3aW5nOiA8bGFiZWw+IiBsaW5lIGluIHRoZSBmb290ZXIgam9iIGJsb2NrIGFuZCB0aGUgc2hlZXQgaGVhZGVyJ3Mgam9iLWluZm8gbGluZSwKICAgICAqIHBsdXMgYSBib2xkIGJhZGdlIGJlc2lkZSB0aGUgU2lkZSBiYWRnZSBvbiB0aGUgc2NoZW1hdGljIGZvb3Rlciwgc28gYSBzaGVldCBmcm9tIGEKICAgICAqIG5vbi1vcmlnaW5hbCBkcmF3aW5nIGNhbiBuZXZlciBiZSBtaXN0YWtlbiBmb3Igb25lLgogICAgICovCiAgICB2YWwgZHJhd2luZ0xhYmVsOiBTdHJpbmcgPSAiIiwKICAgIC8qKgogICAgICogV2hpY2ggZGF0ZSB0aGUgc2hlZXQgcHJpbnRzIOKAlCBzZWUgW1NoZWV0RGF0ZU1vZGVdLiBObyBwcmludCBzaXRlIHJlYWRzIGl0IGRpcmVjdGx5OiBldmVyeQogICAgICogc2l0ZSBhc2tzIFtwcmludGVkRGF0ZU9yTnVsbF0sIHNvIHRoZSBoZWFkZXIsIHRoZSBydW5vdXQgaGVhZGVyIGFuZCB0aGUgZm9vdGVyIGpvYiBibG9jawogICAgICogY2Fubm90IGRpc2FncmVlLgogICAgICovCiAgICB2YWwgZGF0ZU1vZGU6IFNoZWV0RGF0ZU1vZGUgPSBTaGVldERhdGVNb2RlLlRPREFZLAogICAgLyoqIFRoZSB0eXBlZCBkYXRlIHVuZGVyIFtTaGVldERhdGVNb2RlLkNVU1RPTV0sIHByaW50ZWQgdmVyYmF0aW07IHRoZSBvdGhlciBtb2RlcyBpZ25vcmUgaXQuICovCiAgICB2YWwgZGF0ZVRleHQ6IFN0cmluZyA9ICIiLAogICAgLyoqCiAgICAgKiBUaGUgam9iJ3Mgbm90ZXMgYXMgVEhJUyBzaGVldCBwcmludHMgdGhlbSwgdmVyYmF0aW0gKGdvbGRlbiBydWxlIOKAlCBsaW5lIGJyZWFrcyBrZXB0KSwgdW5kZXIKICAgICAqIHRoZSBmb290ZXIncyBqb2IgYmxvY2suIEJsYW5rIHByaW50cyBub3RoaW5nOyBbZm9yU2hlZXRdIGJsYW5rcyBpdCBvbiBhIHNoZWV0IHdob3NlICJOb3RlcyBvbgogICAgICogdGhpcyBzaGVldCIgc3dpdGNoIGlzIG9mZiwgc28gYSBjb21wb3NlciBuZXZlciBkZWNpZGVzIG9uIGl0cyBvd24gd2hldGhlciBub3RlcyBwcmludC4KICAgICAqLwogICAgdmFsIG5vdGVzOiBTdHJpbmcgPSAiIiwKKQoKLyoqCiAqIFRoZSBkYXRlIGEgcHJpbnRlZCBzaGVldCBjYXJyaWVzLCBjaG9zZW4gcGVyIGRvY3VtZW50IG9uIHRoZSBzdGFydCBjYXJkIChvbi1kZXZpY2UgcmVxdWVzdDogdGhlCiAqIGRheSBhIHNoZWV0IGlzIG1hZGUgaXMgbm90IGFsd2F5cyB0aGUgZGF5IHRoZSB3b3JrIHdhcyBkb25lKS4KICogLSBbVE9EQVldOiB0aGUgZGF5IHRoZSBzaGVldCBpcyBjb21wb3NlZCDigJQgZXZlcnkgZG9jdW1lbnQgc2F2ZWQgYmVmb3JlIHRoZSBjaG9pY2UgZXhpc3RlZC4KICogLSBbQ1VTVE9NXTogdGhlIHVzZXIncyBvd24gdGV4dCwgcHJpbnRlZCBleGFjdGx5IGFzIHR5cGVkIChnb2xkZW4gcnVsZSDigJQgbmV2ZXIgcGFyc2VkIG9yCiAqICAgcmVmb3JtYXR0ZWQpOyBhIGJsYW5rIHRleHQgcHJpbnRzIHRvZGF5J3MgZGF0ZSByYXRoZXIgdGhhbiBhbiBlbXB0eSAiRGF0ZToiLgogKiAtIFtOT05FXTogbm8gZGF0ZSBhdCBhbGwg4oCUIHRoZSAiRGF0ZToiIHBpZWNlIGlzIGxlZnQgb2ZmIHRoZSBoZWFkZXIgbGluZSBhbmQgdGhlIGZvb3RlciBibG9jay4KICoKICogQmxhbmsgZHJhZnRzICh3cml0ZS1pbiBzaGVldHMpIHJ1bGUgYSAiRGF0ZToiIGxpbmUgd2hhdGV2ZXIgdGhlIG1vZGU6IHRoZSBkcmFmdCBpcyBmaWxsZWQgaW4gYnkKICogaGFuZC4gU2VyaWFsaXplZCBieSBOQU1FIHRocm91Z2ggW1NoZWV0RGF0ZU1vZGVTZXJpYWxpemVyXSwgd2hpY2ggZGVjb2RlcyBhbiB1bmtub3duIG5hbWUgdG8KICogW1RPREFZXS4KICovCkBTZXJpYWxpemFibGUod2l0aCA9IFNoZWV0RGF0ZU1vZGVTZXJpYWxpemVyOjpjbGFzcykKZW51bSBjbGFzcyBTaGVldERhdGVNb2RlIHsKICAgIFRPREFZLCBDVVNUT00sIE5PTkU7CgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgLyoqIFRvbGVyYW50IGRlY29kZSBmb3IgYSBwZXJzaXN0ZWQgbmFtZTsgYW4gdW5rbm93biBvciBibGFuayB2YWx1ZSBpcyBbVE9EQVldLiAqLwogICAgICAgIGZ1biBmcm9tTmFtZShyYXc6IFN0cmluZz8pOiBTaGVldERhdGVNb2RlID0KICAgICAgICAgICAgaWYgKHJhdy5pc051bGxPckJsYW5rKCkpIFRPREFZCiAgICAgICAgICAgIGVsc2UgcnVuQ2F0Y2hpbmcgeyB2YWx1ZU9mKHJhdykgfS5nZXRPckRlZmF1bHQoVE9EQVkpCiAgICB9Cn0KCi8qKiBOYW1lLXN0cmluZyBzZXJpYWxpemVyIGZvciBbU2hlZXREYXRlTW9kZV0gd2l0aCBbU2hlZXREYXRlTW9kZS5mcm9tTmFtZV0ncyBmYWxsYmFjay4gKi8Kb2JqZWN0IFNoZWV0RGF0ZU1vZGVTZXJpYWxpemVyIDogS1NlcmlhbGl6ZXI8U2hlZXREYXRlTW9kZT4gewogICAgb3ZlcnJpZGUgdmFsIGRlc2NyaXB0b3I6IFNlcmlhbERlc2NyaXB0b3IgPQogICAgICAgIFByaW1pdGl2ZVNlcmlhbERlc2NyaXB0b3IoImNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLlNoZWV0RGF0ZU1vZGUiLCBQcmltaXRpdmVLaW5kLlNUUklORykKCiAgICBvdmVycmlkZSBmdW4gc2VyaWFsaXplKGVuY29kZXI6IEVuY29kZXIsIHZhbHVlOiBTaGVldERhdGVNb2RlKSB7CiAgICAgICAgZW5jb2Rlci5lbmNvZGVTdHJpbmcodmFsdWUubmFtZSkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gZGVzZXJpYWxpemUoZGVjb2RlcjogRGVjb2Rlcik6IFNoZWV0RGF0ZU1vZGUgPQogICAgICAgIFNoZWV0RGF0ZU1vZGUuZnJvbU5hbWUoZGVjb2Rlci5kZWNvZGVTdHJpbmcoKSkKfQoKLyoqCiAqIFRoZSBkYXRlIHN0cmluZyBhIHByaW50ZWQgKG5vbi1ibGFuaykgc2hlZXQgY2Fycmllcywgb3IgbnVsbCB3aGVuIGl0IGNhcnJpZXMgbm9uZS4KICoKICogVGhlIE9ORSByZXNvbHV0aW9uIGJlaGluZCBldmVyeSBwcmludCBzaXRlIOKAlCB0aGUgd2Vhci91bmRlcmN1dCBoZWFkZXIgKGBkcmF3U2hlZXRIZWFkZXJgKSwgdGhlCiAqIGNsYXNzaWMgcnVub3V0IGhlYWRlciAoYGRyYXdSdW5vdXRIZWFkZXJgKSBhbmQgdGhlIHNjaGVtYXRpYy9jb25zb2xpZGF0ZWQgZm9vdGVyIGpvYiBibG9jawogKiAoYHBsYW5Gb290ZXJgKS4gW3RvZGF5XSBpcyB0aGUgY29tcG9zaW5nIGRheSdzIHN0cmluZywgc3VwcGxpZWQgYnkgdGhlIGNhbGxlciBzbyB0aGlzIHN0YXlzIHB1cmUuCiAqLwpmdW4gUHJvamVjdEluZm8ucHJpbnRlZERhdGVPck51bGwodG9kYXk6IFN0cmluZyk6IFN0cmluZz8gPSB3aGVuIChkYXRlTW9kZSkgewogICAgU2hlZXREYXRlTW9kZS5UT0RBWSAtPiB0b2RheQogICAgU2hlZXREYXRlTW9kZS5DVVNUT00gLT4gZGF0ZVRleHQudGFrZUlmIHsgaXQuaXNOb3RCbGFuaygpIH0gPzogdG9kYXkKICAgIFNoZWV0RGF0ZU1vZGUuTk9ORSAtPiBudWxsCn0KCi8qKgogKiBUaGUgcHJpbnRlZCBzaGVldHMgYSBqb2IncyBkYXRlIGNhbiBiZSBzd2l0Y2hlZCBvbiBvciBvZmYgZm9yLCBvbmUgc3dpdGNoIGVhY2ggKG9uLWRldmljZQogKiByZXF1ZXN0OiB0aGUgc2NoZW1hdGljIGFuZCB0aGUgY29uc29saWRhdGVkIHNoZWV0IGNhcnJ5IHRoZSBkYXRlOyB0aGUgcnVub3V0LCB3ZWFyIGFuZCB1bmRlcmN1dAogKiBzaGVldHMgYXJlIHdvcmtpbmcgcGFwZXJzIGFuZCB1c3VhbGx5IGRvIG5vdCkuIFtGSU5BTF0gY292ZXJzIGV2ZXJ5IHNoZWV0IHRoZSBGaW5hbCB0YWIgbWFrZXMg4oCUCiAqIHRoZSBmaW5hbCBzY2hlbWF0aWMsIHRoZSBPcmlnaW5hbCArIEZpbmFsIHNoZWV0IGFuZCB0aGUgZmluYWwgYmxhbmsgcnVub3V0IHNoZWV0LCB3aXRoIG9yCiAqIHdpdGhvdXQgYnViYmxlcy4KICoKICogW3ByaW50c0RhdGVCeURlZmF1bHRdIGlzIHRoZSBPTkUgZGVmYXVsdHMgdGFibGUuIEEgam9iIHN0b3JlcyBvbmx5IGl0cyBvd24gY2hvaWNlcywga2V5ZWQgYnkKICogZW51bSBOQU1FIChgc2hlZXRfZGF0ZV9zaGVldHNgIGluIHRoZSBlbnZlbG9wZSk7IGEgc2hlZXQgd2l0aCBubyBlbnRyeSBmb2xsb3dzIHRoaXMgdGFibGUuCiAqLwplbnVtIGNsYXNzIFNoZWV0RGF0ZVNoZWV0KHZhbCBwcmludHNEYXRlQnlEZWZhdWx0OiBCb29sZWFuKSB7CiAgICBTQ0hFTUFUSUModHJ1ZSksCiAgICBDT05TT0xJREFURUQodHJ1ZSksCiAgICBSVU5PVVQoZmFsc2UpLAogICAgV0VBUihmYWxzZSksCiAgICBVTkRFUkNVVChmYWxzZSksCiAgICBGSU5BTCh0cnVlKSwKfQoKLyoqCiAqIFdoZXRoZXIgW3NoZWV0XSBwcmludHMgdGhlIGpvYidzIGRhdGU6IHRoZSBqb2IncyBvd24gY2hvaWNlIGluIFtvdmVycmlkZXNdIChrZXllZCBieSBlbnVtIG5hbWUpCiAqIHdoZW4gaXQgaGFzIG9uZSwgZWxzZSB0aGUgc2hpcHBlZCBkZWZhdWx0LiBUaGUgT05FIHJlc29sdXRpb24g4oCUIGEgbmFtZSBbb3ZlcnJpZGVzXSBjYXJyaWVzIHRoYXQKICogaXMgbm8gc2hlZXQgb2YgdGhpcyBidWlsZCBpcyBzaW1wbHkgbmV2ZXIgYXNrZWQgZm9yLgogKi8KZnVuIHNoZWV0UHJpbnRzRGF0ZShzaGVldDogU2hlZXREYXRlU2hlZXQsIG92ZXJyaWRlczogTWFwPFN0cmluZywgQm9vbGVhbj4pOiBCb29sZWFuID0KICAgIG92ZXJyaWRlc1tzaGVldC5uYW1lXSA/OiBzaGVldC5wcmludHNEYXRlQnlEZWZhdWx0CgovKioKICogVGhlIHByb2plY3QgaW5mb3JtYXRpb24gYSBjb21wb3NlciBvZiBbc2hlZXRdIGlzIGhhbmRlZDogdGhpcyBvbmUgd2hpbGUgdGhhdCBzaGVldCdzICJEYXRlIG9uCiAqIHRoaXMgc2hlZXQiIHN3aXRjaCBpcyBvbiwgYW5kIGEgY29weSB3aXRoIHRoZSBkYXRlIG9mZiAoW1NoZWV0RGF0ZU1vZGUuTk9ORV0pIHdoaWxlIGl0IGlzIG9mZiwKICogc28gW3ByaW50ZWREYXRlT3JOdWxsXSBzdGF5cyB0aGUgc2luZ2xlIHRoaW5nIGEgcHJpbnQgc2l0ZSByZWFkcy4gRXZlcnkgcHJpbnQsIHByZXZpZXcgYW5kCiAqIGV4cG9ydCBzaXRlIGJ1aWxkcyBpdHMgY29tcG9zZXIncyBgUHJvamVjdEluZm9gIHRocm91Z2ggdGhpcy4gQSBibGFuayBkcmFmdCBydWxlcyBpdHMgIkRhdGU6IgogKiBsaW5lIGVpdGhlciB3YXkuCiAqLwpmdW4gUHJvamVjdEluZm8uZm9yU2hlZXQoCiAgICBzaGVldDogU2hlZXREYXRlU2hlZXQsCiAgICBvdmVycmlkZXM6IE1hcDxTdHJpbmcsIEJvb2xlYW4+LAogICAgbm90ZXNPdmVycmlkZXM6IE1hcDxTdHJpbmcsIEJvb2xlYW4+ID0gZW1wdHlNYXAoKSwKKTogUHJvamVjdEluZm8gewogICAgdmFsIGRhdGVkID0gaWYgKHNoZWV0UHJpbnRzRGF0ZShzaGVldCwgb3ZlcnJpZGVzKSkgdGhpcyBlbHNlIGNvcHkoZGF0ZU1vZGUgPSBTaGVldERhdGVNb2RlLk5PTkUpCiAgICByZXR1cm4gaWYgKHNoZWV0UHJpbnRzTm90ZXMoc2hlZXQsIG5vdGVzT3ZlcnJpZGVzKSB8fCBkYXRlZC5ub3Rlcy5pc0VtcHR5KCkpIGRhdGVkIGVsc2UgZGF0ZWQuY29weShub3RlcyA9ICIiKQp9CgovKioKICogVGhlIHNoZWV0cyB0aGF0IGNhbiBwcmludCB0aGUgam9iJ3Mgbm90ZXM6IHRoZSBvbmVzIHRoYXQgY2FycnkgdGhlIHRocmVlLWNvbHVtbiBmb290ZXIgKHRoZQogKiBzY2hlbWF0aWMsIHRoZSBjb25zb2xpZGF0ZWQgc2hlZXQgYW5kIHRoZSBGaW5hbCB0YWIncyBzY2hlbWF0aWMgc2hlZXRzKSwgd2hlcmUgdGhlIG5vdGVzIGdvIHVuZGVyCiAqIHRoZSBqb2IgYmxvY2sgKG9uLWRldmljZSByZXF1ZXN0OiB0aGUgZm9yZW1hbidzIGhhbmQgbm90ZXMg4oCUICJwYXJ0aWFsbHkgY2xhZCB0YXBlciIsIHdoZXJlIHRoZQogKiBmaWJlcmdsYXNzIHdhcyDigJQgYmVsb25nIG9uIHRoZSBwcmludGVkIHNoZWV0KS4gVGhlIHJ1bm91dCwgd2VhciBhbmQgdW5kZXJjdXQgc2hlZXRzIGhhdmUgbm8gc3VjaAogKiBmb290ZXI7IHRoZSB3ZWFyIGFuZCB1bmRlcmN1dCBzaGVldHMga2VlcCB0aGVpciBvd24gaGFuZC13cml0dGVuIE5vdGVzIHJ1bGUuCiAqLwp2YWwgU2hlZXREYXRlU2hlZXQuY2FuUHJpbnROb3RlczogQm9vbGVhbgogICAgZ2V0KCkgPSB0aGlzID09IFNoZWV0RGF0ZVNoZWV0LlNDSEVNQVRJQyB8fCB0aGlzID09IFNoZWV0RGF0ZVNoZWV0LkNPTlNPTElEQVRFRCB8fCB0aGlzID09IFNoZWV0RGF0ZVNoZWV0LkZJTkFMCgovKioKICogV2hldGhlciBbc2hlZXRdIHByaW50cyB0aGUgam9iJ3Mgbm90ZXM6IHRoZSBqb2IncyBvd24gIk5vdGVzIG9uIHRoaXMgc2hlZXQiIGNob2ljZSBpbgogKiBbb3ZlcnJpZGVzXSAoa2V5ZWQgYnkgZW51bSBuYW1lKSwgT0ZGIHdoZW4gaXQgaGFzIG5vbmUg4oCUIHByaW50ZWQgY29udGVudCBpcyBvcHQtaW4uIEEgc2hlZXQgdGhhdAogKiBjYW5ub3QgcHJpbnQgbm90ZXMgKFtjYW5QcmludE5vdGVzXSkgbmV2ZXIgZG9lcy4gVGhlIE9ORSByZXNvbHV0aW9uIGJlaGluZCBbZm9yU2hlZXRdLgogKi8KZnVuIHNoZWV0UHJpbnRzTm90ZXMoc2hlZXQ6IFNoZWV0RGF0ZVNoZWV0LCBvdmVycmlkZXM6IE1hcDxTdHJpbmcsIEJvb2xlYW4+KTogQm9vbGVhbiA9CiAgICBzaGVldC5jYW5QcmludE5vdGVzICYmIG92ZXJyaWRlc1tzaGVldC5uYW1lXSA9PSB0cnVlCg==
+package com.android.shaftschematic.model
+
+import kotlinx.serialization.KSerializer
+import kotlinx.serialization.Serializable
+import kotlinx.serialization.descriptors.PrimitiveKind
+import kotlinx.serialization.descriptors.PrimitiveSerialDescriptor
+import kotlinx.serialization.descriptors.SerialDescriptor
+import kotlinx.serialization.encoding.Decoder
+import kotlinx.serialization.encoding.Encoder
+
+/**
+ * Minimal project metadata used by the PDF footer.
+ * Keep fields generic so routes can adapt easily.
+ */
+data class ProjectInfo(
+    val customer: String = "",
+    val vessel: String = "",
+    val side: ShaftPosition = ShaftPosition.OTHER,
+    val jobNumber: String = "",
+    /**
+     * Optional shaft designation ("Tail shaft", "Line shaft", …). Blank by default and
+     * skipped entirely in printed headers/footers when blank — an optional field must not
+     * print an orphan label. Blank-draft (write-in) sheets always rule a line for it.
+     */
+    val item: String = "",
+    /**
+     * Optional label naming WHICH drawing of the document this sheet is ("Final" for the
+     * final schematic / final runout sheet). Blank by default — every existing caller — and
+     * prints nothing anywhere, so untouched output stays byte-identical. Set, it prints a
+     * "Drawing: <label>" line in the footer job block and the sheet header's job-info line,
+     * plus a bold badge beside the Side badge on the schematic footer, so a sheet from a
+     * non-original drawing can never be mistaken for one.
+     */
+    val drawingLabel: String = "",
+    /**
+     * Which date the sheet prints — see [SheetDateMode]. No print site reads it directly: every
+     * site asks [printedDateOrNull], so the header, the runout header and the footer job block
+     * cannot disagree.
+     */
+    val dateMode: SheetDateMode = SheetDateMode.TODAY,
+    /** The typed date under [SheetDateMode.CUSTOM], printed verbatim; the other modes ignore it. */
+    val dateText: String = "",
+    /**
+     * The job's notes as THIS sheet prints them, verbatim (golden rule — line breaks kept), under
+     * the footer's job block. Blank prints nothing; [forSheet] blanks it on a sheet whose "Notes on
+     * this sheet" switch is off, so a composer never decides on its own whether notes print.
+     */
+    val notes: String = "",
+)
+
+/**
+ * The date a printed sheet carries, chosen per document on the start card (on-device request: the
+ * day a sheet is made is not always the day the work was done).
+ * - [TODAY]: the day the sheet is composed — every document saved before the choice existed.
+ * - [CUSTOM]: the user's own text, printed exactly as typed (golden rule — never parsed or
+ *   reformatted); a blank text prints today's date rather than an empty "Date:".
+ * - [NONE]: no date at all — the "Date:" piece is left off the header line and the footer block.
+ *
+ * Blank drafts (write-in sheets) rule a "Date:" line whatever the mode: the draft is filled in by
+ * hand. Serialized by NAME through [SheetDateModeSerializer], which decodes an unknown name to
+ * [TODAY].
+ */
+@Serializable(with = SheetDateModeSerializer::class)
+enum class SheetDateMode {
+    TODAY, CUSTOM, NONE;
+
+    companion object {
+        /** Tolerant decode for a persisted name; an unknown or blank value is [TODAY]. */
+        fun fromName(raw: String?): SheetDateMode =
+            if (raw.isNullOrBlank()) TODAY
+            else runCatching { valueOf(raw) }.getOrDefault(TODAY)
+    }
+}
+
+/** Name-string serializer for [SheetDateMode] with [SheetDateMode.fromName]'s fallback. */
+object SheetDateModeSerializer : KSerializer<SheetDateMode> {
+    override val descriptor: SerialDescriptor =
+        PrimitiveSerialDescriptor("com.android.shaftschematic.model.SheetDateMode", PrimitiveKind.STRING)
+
+    override fun serialize(encoder: Encoder, value: SheetDateMode) {
+        encoder.encodeString(value.name)
+    }
+
+    override fun deserialize(decoder: Decoder): SheetDateMode =
+        SheetDateMode.fromName(decoder.decodeString())
+}
+
+/**
+ * The date string a printed (non-blank) sheet carries, or null when it carries none.
+ *
+ * The ONE resolution behind every print site — the wear/undercut header (`drawSheetHeader`), the
+ * classic runout header (`drawRunoutHeader`) and the schematic/consolidated footer job block
+ * (`planFooter`). [today] is the composing day's string, supplied by the caller so this stays pure.
+ */
+fun ProjectInfo.printedDateOrNull(today: String): String? = when (dateMode) {
+    SheetDateMode.TODAY -> today
+    SheetDateMode.CUSTOM -> dateText.takeIf { it.isNotBlank() } ?: today
+    SheetDateMode.NONE -> null
+}
+
+/**
+ * The printed sheets a job's date can be switched on or off for, one switch each (on-device
+ * request: the schematic and the consolidated sheet carry the date; the runout, wear and undercut
+ * sheets are working papers and usually do not). [FINAL] covers every sheet the Final tab makes —
+ * the final schematic, the Original + Final sheet and the final blank runout sheet, with or
+ * without bubbles.
+ *
+ * [printsDateByDefault] is the ONE defaults table. A job stores only its own choices, keyed by
+ * enum NAME (`sheet_date_sheets` in the envelope); a sheet with no entry follows this table.
+ */
+enum class SheetDateSheet(val printsDateByDefault: Boolean) {
+    SCHEMATIC(true),
+    CONSOLIDATED(true),
+    RUNOUT(false),
+    WEAR(false),
+    UNDERCUT(false),
+    FINAL(true),
+}
+
+/**
+ * Whether [sheet] prints the job's date: the job's own choice in [overrides] (keyed by enum name)
+ * when it has one, else the shipped default. The ONE resolution — a name [overrides] carries that
+ * is no sheet of this build is simply never asked for.
+ */
+fun sheetPrintsDate(sheet: SheetDateSheet, overrides: Map<String, Boolean>): Boolean =
+    overrides[sheet.name] ?: sheet.printsDateByDefault
+
+/**
+ * The project information a composer of [sheet] is handed: this one while that sheet's "Date on
+ * this sheet" switch is on, and a copy with the date off ([SheetDateMode.NONE]) while it is off,
+ * so [printedDateOrNull] stays the single thing a print site reads. Every print, preview and
+ * export site builds its composer's `ProjectInfo` through this. A blank draft rules its "Date:"
+ * line either way.
+ */
+fun ProjectInfo.forSheet(
+    sheet: SheetDateSheet,
+    overrides: Map<String, Boolean>,
+    notesOverrides: Map<String, Boolean> = emptyMap(),
+): ProjectInfo {
+    val dated = if (sheetPrintsDate(sheet, overrides)) this else copy(dateMode = SheetDateMode.NONE)
+    return if (sheetPrintsNotes(sheet, notesOverrides) || dated.notes.isEmpty()) dated else dated.copy(notes = "")
+}
+
+/**
+ * The sheets that can print the job's notes: the ones that carry the three-column footer (the
+ * schematic, the consolidated sheet and the Final tab's schematic sheets), where the notes go under
+ * the job block (on-device request: the foreman's hand notes — "partially clad taper", where the
+ * fiberglass was — belong on the printed sheet). The runout, wear and undercut sheets have no such
+ * footer; the wear and undercut sheets keep their own hand-written Notes rule.
+ */
+val SheetDateSheet.canPrintNotes: Boolean
+    get() = this == SheetDateSheet.SCHEMATIC || this == SheetDateSheet.CONSOLIDATED || this == SheetDateSheet.FINAL
+
+/**
+ * Whether [sheet] prints the job's notes: the job's own "Notes on this sheet" choice in
+ * [overrides] (keyed by enum name), OFF when it has none — printed content is opt-in. A sheet that
+ * cannot print notes ([canPrintNotes]) never does. The ONE resolution behind [forSheet].
+ */
+fun sheetPrintsNotes(sheet: SheetDateSheet, overrides: Map<String, Boolean>): Boolean =
+    sheet.canPrintNotes && overrides[sheet.name] == true

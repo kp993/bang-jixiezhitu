@@ -1,1 +1,26 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS52aWV3bW9kZWwKCmltcG9ydCBhbmRyb2lkLmFwcC5BcHBsaWNhdGlvbgppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLlZpZXdNb2RlbAppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLlZpZXdNb2RlbFByb3ZpZGVyCmltcG9ydCBhbmRyb2lkeC5saWZlY3ljbGUudmlld21vZGVsLkNyZWF0aW9uRXh0cmFzCgovKioKICogU2hhZnRWaWV3TW9kZWxGYWN0b3J5CiAqCiAqIFB1cnBvc2UKICogUHJvdmlkZSB0aGUgQXBwbGljYXRpb24gaW5zdGFuY2UgdG8gU2hhZnRWaWV3TW9kZWwoQW5kcm9pZFZpZXdNb2RlbCkuCiAqIEtlZXBzIGEgc2luZ2xlIGNvbnN0cnVjdGlvbiBwYXRoIGFuZCBpcyBlYXN5IHRvIG1vY2sgaW4gdGVzdHMuCiAqLwpvYmplY3QgU2hhZnRWaWV3TW9kZWxGYWN0b3J5IDogVmlld01vZGVsUHJvdmlkZXIuRmFjdG9yeSB7CgogICAgQFN1cHByZXNzKCJVTkNIRUNLRURfQ0FTVCIpCiAgICBvdmVycmlkZSBmdW4gPFQgOiBWaWV3TW9kZWw+IGNyZWF0ZShtb2RlbENsYXNzOiBDbGFzczxUPiwgZXh0cmFzOiBDcmVhdGlvbkV4dHJhcyk6IFQgewogICAgICAgIHJlcXVpcmUobW9kZWxDbGFzcy5pc0Fzc2lnbmFibGVGcm9tKFNoYWZ0Vmlld01vZGVsOjpjbGFzcy5qYXZhKSkgewogICAgICAgICAgICAiVW5zdXBwb3J0ZWQgVmlld01vZGVsIHR5cGU6ICRtb2RlbENsYXNzIgogICAgICAgIH0KICAgICAgICB2YWwgYXBwID0gZXh0cmFzW1ZpZXdNb2RlbFByb3ZpZGVyLkFuZHJvaWRWaWV3TW9kZWxGYWN0b3J5LkFQUExJQ0FUSU9OX0tFWV0KICAgICAgICAgICAgPzogZXJyb3IoIkFwcGxpY2F0aW9uIHdhcyBub3QgcHJvdmlkZWQgaW4gQ3JlYXRpb25FeHRyYXMiKQogICAgICAgIHJldHVybiBTaGFmdFZpZXdNb2RlbChhcHAgYXMgQXBwbGljYXRpb24pIGFzIFQKICAgIH0KfQo=
+package com.android.shaftschematic.ui.viewmodel
+
+import android.app.Application
+import androidx.lifecycle.ViewModel
+import androidx.lifecycle.ViewModelProvider
+import androidx.lifecycle.viewmodel.CreationExtras
+
+/**
+ * ShaftViewModelFactory
+ *
+ * Purpose
+ * Provide the Application instance to ShaftViewModel(AndroidViewModel).
+ * Keeps a single construction path and is easy to mock in tests.
+ */
+object ShaftViewModelFactory : ViewModelProvider.Factory {
+
+    @Suppress("UNCHECKED_CAST")
+    override fun <T : ViewModel> create(modelClass: Class<T>, extras: CreationExtras): T {
+        require(modelClass.isAssignableFrom(ShaftViewModel::class.java)) {
+            "Unsupported ViewModel type: $modelClass"
+        }
+        val app = extras[ViewModelProvider.AndroidViewModelFactory.APPLICATION_KEY]
+            ?: error("Application was not provided in CreationExtras")
+        return ShaftViewModel(app as Application) as T
+    }
+}

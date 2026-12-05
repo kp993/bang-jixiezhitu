@@ -1,1 +1,159 @@
-Ly8gZmlsZTogYXBwL3NyYy9tYWluL2phdmEvY29tL2FuZHJvaWQvc2hhZnRzY2hlbWF0aWMvdWkvc2NyZWVuL0RpYWxvZ0Rpc2NhcmRHdWFyZC5rdApwYWNrYWdlIGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnVpLnNjcmVlbgoKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkFsZXJ0RGlhbG9nCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5Td2l0Y2gKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlRleHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlRleHRCdXR0b24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9zaXRpb25Mb2NhbFByb3ZpZGVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuU3RhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuZ2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5tdXRhYmxlU3RhdGVPZgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnJlbWVtYmVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuc2F2ZWFibGUuU2F2ZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5zYXZlYWJsZS5yZW1lbWJlclNhdmVhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuc2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5zdGF0aWNDb21wb3NpdGlvbkxvY2FsT2YKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuTW9kaWZpZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucGxhdGZvcm0udGVzdFRhZwoKLyoqCiAqIFdoZXRoZXIgdGhlIHVzZXIgaGFzIGNoYW5nZWQgYW55dGhpbmcgaW4gYW4gZW50cnkgZGlhbG9nIHNpbmNlIGl0IG9wZW5lZCDigJQgYSBrZXlzdHJva2UgaW4gYW55CiAqIGZpZWxkIChjb21taXR0ZWQgb3Igc3RpbGwgYmVpbmcgdHlwZWQpLCBhIGNoaXAgbW92ZWQgdG8gYW5vdGhlciBvcHRpb24sIGEgc3dpdGNoIG9yIGNoZWNrYm94CiAqIGZsaXBwZWQuIEEgZGlhbG9nIHRoYXQgaXMgW2VkaXRlZF0gYXNrcyBiZWZvcmUgQmFjayBvciBhIHRhcCBvdXRzaWRlIHRocm93cyB0aGUgZW50cnkgYXdheQogKiAoW0Rpc2NhcmRHdWFyZGVkRGlhbG9nXSk7IGFuIHVudG91Y2hlZCBvbmUgY2xvc2VzIGFzIGl0IGFsd2F5cyBkaWQuCiAqCiAqIFRoZSBmbGFnIGlzIFJBSVNFRCBCWSBUSEUgQ09OVFJPTFMsIG5vdCBsaXN0ZWQgYnkgZWFjaCBkaWFsb2c6IHRoZSBBZGQgZGlhbG9ncycgc2hhcmVkIGJ1aWxkaW5nCiAqIGJsb2NrcyAoW0xvY2FsRGlhbG9nRWRpdHNdIOKAlCB0aGUgbnVtYmVyIGZpZWxkLCB0aGUgQUZUL0ZXRC1zdHlsZSBjaGlwLCBbRGlhbG9nU3dpdGNoXSwgdGhlCiAqIGNhcHR1cmVkLWtleXdheSByb3csIGFuZCB0aGUgc2hhcmVkIHNlY3Rpb25zJyBsZWFmIGNvbnRyb2xzOiBbS2V5d2F5R2F0ZVJvd10sCiAqIFtUaHJlYWRSZWxpZWZTd2l0Y2hSb3ddLCBbQ2hpcFJvd10sIHRoZSBzZWFsLWFyZWEgY2hlY2tib3hlcywgdGhlIHNob3VsZGVyIHJhZGl1cyBwaWNrZXIpIG1hcmsgaXQKICogdGhlbXNlbHZlcywgc28gYSBmaWVsZCBvciBjaGlwIGFkZGVkIHRvIGEgZGlhbG9nIGZyb20gdGhvc2UgcGllY2VzIGlzIGNvdmVyZWQgd2l0aG91dCB0aGUgZGlhbG9nCiAqIGhhdmluZyB0byByZW1lbWJlciBpdC4gQSByYXcgTWF0ZXJpYWwgY29udHJvbCBwbGFjZWQgc3RyYWlnaHQgaW50byBhIGd1YXJkZWQgZGlhbG9nIGlzIHRoZSBvbmUKICogd2F5IHRvIGJ5cGFzcyBpdCDigJQgYnVpbGQgZnJvbSB0aGUgc2hhcmVkIHBpZWNlcywgb3IgY2FsbCBbbWFya10gaW4gaXRzIGNhbGxiYWNrLgogKgogKiBBIGNvbnRyb2wgbWFya3Mgb25seSBvbiBhIENIQU5HRTogcmUtdGFwcGluZyB0aGUgc2VsZWN0ZWQgY2hpcCBvciBhIGJsdXIgdGhhdCBoYW5kcyB0aGUgdGV4dAogKiBiYWNrIHVuY2hhbmdlZCBpcyBub3QgYW4gZWRpdC4gU2VlZGluZyBhIGZpZWxkIHdoZW4gYSBzZWN0aW9uIG9wZW5zIGlzIHBhcnQgb2YgdGhlIGNvbnRyb2wKICogY2hhbmdlIHRoYXQgb3BlbmVkIGl0IGFuZCBhZGRzIG5vdGhpbmcgb2YgaXRzIG93bi4KICovCkBTdGFibGUKaW50ZXJuYWwgY2xhc3MgRGlhbG9nRWRpdHMoZWRpdGVkOiBCb29sZWFuID0gZmFsc2UpIHsKICAgIHZhciBlZGl0ZWQ6IEJvb2xlYW4gYnkgbXV0YWJsZVN0YXRlT2YoZWRpdGVkKQogICAgICAgIHByaXZhdGUgc2V0CgogICAgZnVuIG1hcmsoKSB7CiAgICAgICAgZWRpdGVkID0gdHJ1ZQogICAgfQoKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIHZhbCBTYXZlcjogU2F2ZXI8RGlhbG9nRWRpdHMsIEJvb2xlYW4+ID0gU2F2ZXIoc2F2ZSA9IHsgaXQuZWRpdGVkIH0sIHJlc3RvcmUgPSB7IERpYWxvZ0VkaXRzKGl0KSB9KQogICAgfQp9CgovKioKICogVGhlIFtEaWFsb2dFZGl0c10gb2YgdGhlIGd1YXJkZWQgZGlhbG9nIGEgY29udHJvbCBzaXRzIGluOyBudWxsIGV2ZXJ5d2hlcmUgZWxzZSDigJQgdGhlIGNhcm91c2VsCiAqIGNhcmRzIHNoYXJlIHNldmVyYWwgb2YgdGhlIHNhbWUgY29udHJvbHMsIGFuZCB0aGVyZSBtYXJraW5nIGlzIGEgbm8tb3AuCiAqLwppbnRlcm5hbCB2YWwgTG9jYWxEaWFsb2dFZGl0cyA9IHN0YXRpY0NvbXBvc2l0aW9uTG9jYWxPZjxEaWFsb2dFZGl0cz8+IHsgbnVsbCB9CgovKiogQSBbRGlhbG9nRWRpdHNdIGZvciBhIGRpYWxvZyB3aG9zZSBmaWVsZHMgcmVzZXQgd2l0aCBpdCBvbiBhIGNvbmZpZ3VyYXRpb24gY2hhbmdlLiAqLwpAQ29tcG9zYWJsZQppbnRlcm5hbCBmdW4gcmVtZW1iZXJEaWFsb2dFZGl0cyh2YXJhcmcga2V5czogQW55Pyk6IERpYWxvZ0VkaXRzID0gcmVtZW1iZXIoKmtleXMpIHsgRGlhbG9nRWRpdHMoKSB9CgovKiogQSBbRGlhbG9nRWRpdHNdIGZvciBhIGRpYWxvZyB3aG9zZSBmaWVsZHMgc3Vydml2ZSBhIGNvbmZpZ3VyYXRpb24gY2hhbmdlIChgcmVtZW1iZXJTYXZlYWJsZWApLiAqLwpAQ29tcG9zYWJsZQppbnRlcm5hbCBmdW4gcmVtZW1iZXJTYXZlYWJsZURpYWxvZ0VkaXRzKCk6IERpYWxvZ0VkaXRzID0KICAgIHJlbWVtYmVyU2F2ZWFibGUoc2F2ZXIgPSBEaWFsb2dFZGl0cy5TYXZlcikgeyBEaWFsb2dFZGl0cygpIH0KCi8qKgogKiBbSW1lUmVzaXppbmdBbGVydERpYWxvZ10gd2l0aCBhIGRpc2NhcmQgZ3VhcmQgb24gaXRzIGRpc21pc3M6IEJhY2sgb3IgYSB0YXAgb3V0c2lkZSBjbG9zZXMgYW4KICogdW50b3VjaGVkIGRpYWxvZyBhdCBvbmNlIChbb25EaXNtaXNzXSksIGFuZCBvbiBhbiBbZWRpdHNdLW1hcmtlZCBvbmUgb3BlbnMKICogW0Rpc2NhcmRFbnRyeUNvbmZpcm1EaWFsb2ddIGluc3RlYWQg4oCUICJLZWVwIGVkaXRpbmciIHJldHVybnMgdG8gdGhlIGRpYWxvZyB3aXRoIGV2ZXJ5dGhpbmcKICogaW50YWN0LCAiRGlzY2FyZCIgY2xvc2VzIGl0IHRocm91Z2ggW29uRGlzbWlzc10uIEFuIGV4cGxpY2l0IENhbmNlbCBidXR0b24gdGhlIGhvc3QgcHV0cyBpbgogKiBbZGlzbWlzc0J1dHRvbl0gc3RheXMgYSBkaXJlY3QgZGlzY2FyZDogaXQgaXMgYSBkZWxpYmVyYXRlIGNob2ljZSwgYSBzdHJheSBzd2lwZSBvciB0YXAgaXMgbm90CiAqIChvbi1kZXZpY2UgcnVsaW5nOiBhIGZpbGxlZCBBZGQgZGlhbG9nIGxvc3QgdG8gQmFjayAic2hvdWxkIGFzayB0byBiZSBzYWZlIikuCiAqCiAqIFRoZSBndWFyZCByaWRlcyB0aGUgZGlhbG9nJ3MgYG9uRGlzbWlzc1JlcXVlc3RgIG9ubHksIHNvIHRoZSBJTUUgcGFkZGluZyBhbmQgd2luZG93IHNpemluZyBvZgogKiBbSW1lUmVzaXppbmdBbGVydERpYWxvZ10gYXJlIHVudG91Y2hlZC4gW2VkaXRzXSBpcyBwcm92aWRlZCB0byB0aGUgZGlhbG9nJ3MgY29udGVudCB0aHJvdWdoCiAqIFtMb2NhbERpYWxvZ0VkaXRzXSwgd2hpY2ggaXMgaG93IHRoZSBzaGFyZWQgY29udHJvbHMgbWFyayBpdC4KICovCkBDb21wb3NhYmxlCmludGVybmFsIGZ1biBEaXNjYXJkR3VhcmRlZERpYWxvZygKICAgIGRpc2NhcmRUaXRsZTogU3RyaW5nLAogICAgb25EaXNtaXNzOiAoKSAtPiBVbml0LAogICAgZWRpdHM6IERpYWxvZ0VkaXRzID0gcmVtZW1iZXJEaWFsb2dFZGl0cygpLAogICAgdGl0bGU6IChAQ29tcG9zYWJsZSAoKSAtPiBVbml0KT8gPSBudWxsLAogICAgdGV4dDogQENvbXBvc2FibGUgKCkgLT4gVW5pdCwKICAgIGNvbmZpcm1CdXR0b246IEBDb21wb3NhYmxlICgpIC0+IFVuaXQsCiAgICBkaXNtaXNzQnV0dG9uOiAoQENvbXBvc2FibGUgKCkgLT4gVW5pdCk/ID0gbnVsbCwKKSB7CiAgICB2YXIgY29uZmlybU9wZW4gYnkgcmVtZW1iZXJTYXZlYWJsZSB7IG11dGFibGVTdGF0ZU9mKGZhbHNlKSB9CiAgICBDb21wb3NpdGlvbkxvY2FsUHJvdmlkZXIoTG9jYWxEaWFsb2dFZGl0cyBwcm92aWRlcyBlZGl0cykgewogICAgICAgIEltZVJlc2l6aW5nQWxlcnREaWFsb2coCiAgICAgICAgICAgIG9uRGlzbWlzc1JlcXVlc3QgPSB7IGlmIChlZGl0cy5lZGl0ZWQpIGNvbmZpcm1PcGVuID0gdHJ1ZSBlbHNlIG9uRGlzbWlzcygpIH0sCiAgICAgICAgICAgIHRpdGxlID0gdGl0bGUsCiAgICAgICAgICAgIHRleHQgPSB0ZXh0LAogICAgICAgICAgICBjb25maXJtQnV0dG9uID0gY29uZmlybUJ1dHRvbiwKICAgICAgICAgICAgZGlzbWlzc0J1dHRvbiA9IGRpc21pc3NCdXR0b24sCiAgICAgICAgKQogICAgfQogICAgaWYgKGNvbmZpcm1PcGVuKSB7CiAgICAgICAgRGlzY2FyZEVudHJ5Q29uZmlybURpYWxvZygKICAgICAgICAgICAgdGl0bGUgPSBkaXNjYXJkVGl0bGUsCiAgICAgICAgICAgIG9uS2VlcEVkaXRpbmcgPSB7IGNvbmZpcm1PcGVuID0gZmFsc2UgfSwKICAgICAgICAgICAgb25EaXNjYXJkID0gewogICAgICAgICAgICAgICAgY29uZmlybU9wZW4gPSBmYWxzZQogICAgICAgICAgICAgICAgb25EaXNtaXNzKCkKICAgICAgICAgICAgfSwKICAgICAgICApCiAgICB9Cn0KCi8qKgogKiAiRGlzY2FyZCB0aGlzIOKApj8iIOKAlCB0aGUgcXVlc3Rpb24gYSBkaXNtaXNzZWQsIGZpbGxlZCBlbnRyeSBkaWFsb2cgYXNrcy4gTGFpZCBvdXQgbGlrZSB0aGUKICogdW5kZXJjdXQgc2NyZWVucycgbGVhdmUgcHJvbXB0OiAiS2VlcCBlZGl0aW5nIiBpcyB0aGUgY29uZmlybSBhbmQgYWxzbyB3aGF0IGRpc21pc3NpbmcgdGhpcwogKiBwcm9tcHQgbWVhbnMgKEJhY2sgb3IgYSB0YXAgb3V0c2lkZSBuZXZlciBkaXNjYXJkcyksICJEaXNjYXJkIiBpcyB0aGUgb25seSB3YXkgdG8gbG9zZSB0aGUgZW50cnkuCiAqLwpAQ29tcG9zYWJsZQppbnRlcm5hbCBmdW4gRGlzY2FyZEVudHJ5Q29uZmlybURpYWxvZygKICAgIHRpdGxlOiBTdHJpbmcsCiAgICBvbktlZXBFZGl0aW5nOiAoKSAtPiBVbml0LAogICAgb25EaXNjYXJkOiAoKSAtPiBVbml0LAopIHsKICAgIEFsZXJ0RGlhbG9nKAogICAgICAgIG9uRGlzbWlzc1JlcXVlc3QgPSBvbktlZXBFZGl0aW5nLAogICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIudGVzdFRhZygiYWRkX2RpYWxvZ19kaXNjYXJkX2NvbmZpcm0iKSwKICAgICAgICB0aXRsZSA9IHsgVGV4dCh0aXRsZSkgfSwKICAgICAgICB0ZXh0ID0geyBUZXh0KCJXaGF0IHlvdSB0eXBlZCB3aWxsIGJlIGxvc3QuIikgfSwKICAgICAgICBjb25maXJtQnV0dG9uID0gewogICAgICAgICAgICBUZXh0QnV0dG9uKG9uQ2xpY2sgPSBvbktlZXBFZGl0aW5nLCBtb2RpZmllciA9IE1vZGlmaWVyLnRlc3RUYWcoImFkZF9kaWFsb2dfa2VlcF9lZGl0aW5nIikpIHsKICAgICAgICAgICAgICAgIFRleHQoIktlZXAgZWRpdGluZyIpCiAgICAgICAgICAgIH0KICAgICAgICB9LAogICAgICAgIGRpc21pc3NCdXR0b24gPSB7CiAgICAgICAgICAgIFRleHRCdXR0b24ob25DbGljayA9IG9uRGlzY2FyZCwgbW9kaWZpZXIgPSBNb2RpZmllci50ZXN0VGFnKCJhZGRfZGlhbG9nX2Rpc2NhcmQiKSkgewogICAgICAgICAgICAgICAgVGV4dCgiRGlzY2FyZCIpCiAgICAgICAgICAgIH0KICAgICAgICB9LAogICAgKQp9CgovKiogQSBbU3dpdGNoXSB0aGF0IG1hcmtzIHRoZSBlbmNsb3NpbmcgZ3VhcmRlZCBkaWFsb2cgZWRpdGVkIHdoZW4gdGhlIHVzZXIgZmxpcHMgaXQuICovCkBDb21wb3NhYmxlCmludGVybmFsIGZ1biBEaWFsb2dTd2l0Y2goCiAgICBjaGVja2VkOiBCb29sZWFuLAogICAgb25DaGVja2VkQ2hhbmdlOiAoQm9vbGVhbikgLT4gVW5pdCwKICAgIG1vZGlmaWVyOiBNb2RpZmllciA9IE1vZGlmaWVyLAogICAgZW5hYmxlZDogQm9vbGVhbiA9IHRydWUsCikgewogICAgdmFsIGVkaXRzID0gTG9jYWxEaWFsb2dFZGl0cy5jdXJyZW50CiAgICBTd2l0Y2goCiAgICAgICAgY2hlY2tlZCA9IGNoZWNrZWQsCiAgICAgICAgb25DaGVja2VkQ2hhbmdlID0geyBvbiAtPgogICAgICAgICAgICBpZiAob24gIT0gY2hlY2tlZCkgZWRpdHM/Lm1hcmsoKQogICAgICAgICAgICBvbkNoZWNrZWRDaGFuZ2Uob24pCiAgICAgICAgfSwKICAgICAgICBtb2RpZmllciA9IG1vZGlmaWVyLAogICAgICAgIGVuYWJsZWQgPSBlbmFibGVkLAogICAgKQp9Cg==
+// file: app/src/main/java/com/android/shaftschematic/ui/screen/DialogDiscardGuard.kt
+package com.android.shaftschematic.ui.screen
+
+import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.Switch
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.Stable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.Saver
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
+import androidx.compose.runtime.staticCompositionLocalOf
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.testTag
+
+/**
+ * Whether the user has changed anything in an entry dialog since it opened — a keystroke in any
+ * field (committed or still being typed), a chip moved to another option, a switch or checkbox
+ * flipped. A dialog that is [edited] asks before Back or a tap outside throws the entry away
+ * ([DiscardGuardedDialog]); an untouched one closes as it always did.
+ *
+ * The flag is RAISED BY THE CONTROLS, not listed by each dialog: the Add dialogs' shared building
+ * blocks ([LocalDialogEdits] — the number field, the AFT/FWD-style chip, [DialogSwitch], the
+ * captured-keyway row, and the shared sections' leaf controls: [KeywayGateRow],
+ * [ThreadReliefSwitchRow], [ChipRow], the seal-area checkboxes, the shoulder radius picker) mark it
+ * themselves, so a field or chip added to a dialog from those pieces is covered without the dialog
+ * having to remember it. A raw Material control placed straight into a guarded dialog is the one
+ * way to bypass it — build from the shared pieces, or call [mark] in its callback.
+ *
+ * A control marks only on a CHANGE: re-tapping the selected chip or a blur that hands the text
+ * back unchanged is not an edit. Seeding a field when a section opens is part of the control
+ * change that opened it and adds nothing of its own.
+ */
+@Stable
+internal class DialogEdits(edited: Boolean = false) {
+    var edited: Boolean by mutableStateOf(edited)
+        private set
+
+    fun mark() {
+        edited = true
+    }
+
+    companion object {
+        val Saver: Saver<DialogEdits, Boolean> = Saver(save = { it.edited }, restore = { DialogEdits(it) })
+    }
+}
+
+/**
+ * The [DialogEdits] of the guarded dialog a control sits in; null everywhere else — the carousel
+ * cards share several of the same controls, and there marking is a no-op.
+ */
+internal val LocalDialogEdits = staticCompositionLocalOf<DialogEdits?> { null }
+
+/** A [DialogEdits] for a dialog whose fields reset with it on a configuration change. */
+@Composable
+internal fun rememberDialogEdits(vararg keys: Any?): DialogEdits = remember(*keys) { DialogEdits() }
+
+/** A [DialogEdits] for a dialog whose fields survive a configuration change (`rememberSaveable`). */
+@Composable
+internal fun rememberSaveableDialogEdits(): DialogEdits =
+    rememberSaveable(saver = DialogEdits.Saver) { DialogEdits() }
+
+/**
+ * [ImeResizingAlertDialog] with a discard guard on its dismiss: Back or a tap outside closes an
+ * untouched dialog at once ([onDismiss]), and on an [edits]-marked one opens
+ * [DiscardEntryConfirmDialog] instead — "Keep editing" returns to the dialog with everything
+ * intact, "Discard" closes it through [onDismiss]. An explicit Cancel button the host puts in
+ * [dismissButton] stays a direct discard: it is a deliberate choice, a stray swipe or tap is not
+ * (on-device ruling: a filled Add dialog lost to Back "should ask to be safe").
+ *
+ * The guard rides the dialog's `onDismissRequest` only, so the IME padding and window sizing of
+ * [ImeResizingAlertDialog] are untouched. [edits] is provided to the dialog's content through
+ * [LocalDialogEdits], which is how the shared controls mark it.
+ */
+@Composable
+internal fun DiscardGuardedDialog(
+    discardTitle: String,
+    onDismiss: () -> Unit,
+    edits: DialogEdits = rememberDialogEdits(),
+    title: (@Composable () -> Unit)? = null,
+    text: @Composable () -> Unit,
+    confirmButton: @Composable () -> Unit,
+    dismissButton: (@Composable () -> Unit)? = null,
+) {
+    var confirmOpen by rememberSaveable { mutableStateOf(false) }
+    CompositionLocalProvider(LocalDialogEdits provides edits) {
+        ImeResizingAlertDialog(
+            onDismissRequest = { if (edits.edited) confirmOpen = true else onDismiss() },
+            title = title,
+            text = text,
+            confirmButton = confirmButton,
+            dismissButton = dismissButton,
+        )
+    }
+    if (confirmOpen) {
+        DiscardEntryConfirmDialog(
+            title = discardTitle,
+            onKeepEditing = { confirmOpen = false },
+            onDiscard = {
+                confirmOpen = false
+                onDismiss()
+            },
+        )
+    }
+}
+
+/**
+ * "Discard this …?" — the question a dismissed, filled entry dialog asks. Laid out like the
+ * undercut screens' leave prompt: "Keep editing" is the confirm and also what dismissing this
+ * prompt means (Back or a tap outside never discards), "Discard" is the only way to lose the entry.
+ */
+@Composable
+internal fun DiscardEntryConfirmDialog(
+    title: String,
+    onKeepEditing: () -> Unit,
+    onDiscard: () -> Unit,
+) {
+    AlertDialog(
+        onDismissRequest = onKeepEditing,
+        modifier = Modifier.testTag("add_dialog_discard_confirm"),
+        title = { Text(title) },
+        text = { Text("What you typed will be lost.") },
+        confirmButton = {
+            TextButton(onClick = onKeepEditing, modifier = Modifier.testTag("add_dialog_keep_editing")) {
+                Text("Keep editing")
+            }
+        },
+        dismissButton = {
+            TextButton(onClick = onDiscard, modifier = Modifier.testTag("add_dialog_discard")) {
+                Text("Discard")
+            }
+        },
+    )
+}
+
+/** A [Switch] that marks the enclosing guarded dialog edited when the user flips it. */
+@Composable
+internal fun DialogSwitch(
+    checked: Boolean,
+    onCheckedChange: (Boolean) -> Unit,
+    modifier: Modifier = Modifier,
+    enabled: Boolean = true,
+) {
+    val edits = LocalDialogEdits.current
+    Switch(
+        checked = checked,
+        onCheckedChange = { on ->
+            if (on != checked) edits?.mark()
+            onCheckedChange(on)
+        },
+        modifier = modifier,
+        enabled = enabled,
+    )
+}

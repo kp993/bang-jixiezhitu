@@ -1,1 +1,325 @@
-Ly8gZmlsZTogc2hhcmVkL3NyYy9jb21tb25NYWluL2tvdGxpbi9jb20vYW5kcm9pZC9zaGFmdHNjaGVtYXRpYy9nZW9tL1J1bm91dFN0YXRpb25QbGFjZW1lbnRNYXRoLmt0CnBhY2thZ2UgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2VvbQoKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnNldHRpbmdzLlJ1bm91dENvbmZpZwppbXBvcnQga290bGluLm1hdGgubWF4CmltcG9ydCBrb3RsaW4ubWF0aC5taW4KCi8qKgogKiBBdXRob3JlZCBydW5vdXQtc3RhdGlvbiBwbGFjZW1lbnQg4oCUIHRoZSBwdXJlIG1hdGggYmVoaW5kIGRyYWdnaW5nIGEgYnViYmxlIGFsb25nIGl0cwogKiBjb21wb25lbnQgYW5kIGJlaGluZCBhZGRpbmcvcmVtb3ZpbmcgYSBzdGF0aW9uIG9uY2UgcG9zaXRpb25zIGFyZSBhdXRob3JlZC4KICoKICogRGVwZW5kZW5jeS1mcmVlIHRvcC1sZXZlbCBmdW5jdGlvbnMgKG5vIENvbXBvc2UvQW5kcm9pZCBpbXBvcnRzLCBgZ2VvbWAgcGFja2FnZSkgc28gdGhlCiAqIGNsYW1waW5nLCBpbnNlcnRpb24sIGFuZCBsb2NhbOKGlHNoYWZ0IGNvbnZlcnNpb24gcnVsZXMgYXJlIHVuaXQtdGVzdGFibGUgaW4gYSBwbGFpbiBKVk0gdGVzdAogKiDigJQgdGhlIHNhbWUgcG9zdHVyZSBhcyBgZ2VvbS9XZWFyUGl0TWF0aC5rdGAgYW5kIGBnZW9tL1J1bm91dFJlYWRpbmdNYXRoLmt0YC4KICoKICogUG9zaXRpb25zIGhlcmUgYXJlICoqY29tcG9uZW50LWxvY2FsIG1tKiogbWVhc3VyZWQgZnJvbSB0aGUgQUZUIGVkZ2Ugb2YgdGhlIGNvbXBvbmVudCdzCiAqIGFmdC1tb3N0IGRyYXduIHJ1biwgbWF0Y2hpbmcgYGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLlJ1bm91dFN0YXRpb25QbGFjZW1lbnQuYXhpYWxNbWAuCiAqIE5vdGhpbmcgaW4gdGhpcyBmaWxlIGtub3dzIGFib3V0IG91dHB1dCB1bml0cyDigJQgYGNvbGxlY3RSdW5vdXRTdGF0aW9uc2AgbWFwcyB0aGUgcmVzb2x2ZWQKICogc2hhZnQgbW0gdGhyb3VnaCB0aGUgY2FsbGVyJ3MgYHhBdE1tYCwgc28gdGhlIHNhbWUgYXV0aG9yZWQgcG9zaXRpb24gbGFuZHMgY29ycmVjdGx5IG9uIGJvdGgKICogdGhlIGxpbmVhciBjYW52YXMgYW5kIHRoZSBjb21wcmVzc2VkIFBERiBwcm9maWxlLgogKi8KCi8qKgogKiBTbWFsbGVzdCBheGlhbCBzZXBhcmF0aW9uIGEgZHJhZyBtYXkgbGVhdmUgYmV0d2VlbiB0d28gYWRqYWNlbnQgYXV0aG9yZWQgc3RhdGlvbnMuCiAqCiAqIEhhbGYgYW4gaW5jaC4gQnViYmxlLXZzLWJ1YmJsZSBvdmVybGFwIGlzIGFscmVhZHkgaW1wb3NzaWJsZSAoW3BsYW5SdW5vdXRCdWJibGVzXSBlbmZvcmNlcwogKiBoYXJkIHBpdGNoIGZsb29ycyksIHNvIHRoaXMgaXMgbm90IGEgY29sbGlzaW9uIGd1YXJkIOKAlCBpdCBzdG9wcyB0d28gc3RhdGlvbnMgZnJvbSBsYW5kaW5nIG9uCiAqIGVmZmVjdGl2ZWx5IHRoZSBzYW1lIHNwb3QsIHdoZXJlIGJvdGggbGVhZGVycyB3b3VsZCBwb2ludCBpbnRvIG9uZSBwbGFjZSBhbmQgdGhlIHNoZWV0IGNvdWxkCiAqIG5vdCBzYXkgd2hpY2ggcmVhZGluZyB3YXMgdGFrZW4gd2hlcmUuIFNocmlua3Mgb24gYSBzaG9ydCBjb21wb25lbnQgc28gaXRzIHN0YXRpb25zIG5ldmVyCiAqIGxvY2sgKFtlZmZlY3RpdmVTdGF0aW9uR2FwTW1dKS4KICovCmNvbnN0IHZhbCBSVU5PVVRfTUlOX1NUQVRJT05fR0FQX01NID0gMTIuN2YKCi8qKgogKiBUaGUgdXNhYmxlIHNlcGFyYXRpb24gZm9yIGEgY29tcG9uZW50IGhvbGRpbmcgW2NvdW50XSBzdGF0aW9ucyBhY3Jvc3MgW3NwYW5NbV06IHRoZSBub21pbmFsCiAqIFtSVU5PVVRfTUlOX1NUQVRJT05fR0FQX01NXSwgcmVkdWNlZCBzbyBgY291bnRgIHN0YXRpb25zIGFsd2F5cyBmaXQuIFdpdGhvdXQgdGhlIHJlZHVjdGlvbiBhCiAqIHNob3J0IGxpbmVyIHdpdGggc2V2ZXJhbCBzdGF0aW9ucyB3b3VsZCBjbGFtcCBldmVyeSBvbmUgb2YgdGhlbSB0byBpdHMgY3VycmVudCBzcG90LgogKi8KZnVuIGVmZmVjdGl2ZVN0YXRpb25HYXBNbSgKICAgIHNwYW5NbTogRmxvYXQsCiAgICBjb3VudDogSW50LAogICAgbWluR2FwTW06IEZsb2F0ID0gUlVOT1VUX01JTl9TVEFUSU9OX0dBUF9NTSwKKTogRmxvYXQgewogICAgaWYgKHNwYW5NbSA8PSAwZiB8fCBjb3VudCA8PSAxKSByZXR1cm4gMGYKICAgIHJldHVybiBtaW4obWluR2FwTW0sIHNwYW5NbSAvIChjb3VudCArIDEpKQp9CgovKioKICogQXhpYWwgc3BhbiBhIGNvbXBvbmVudCdzIHN0YXRpb25zIG1heSBvY2N1cHk6IGFmdC1tb3N0IHJ1biBzdGFydCB0byBmd2QtbW9zdCBydW4gZW5kLgogKgogKiBEZWxpYmVyYXRlbHkgTk9UIHRoZSBzdW1tZWQgcnVuIGxlbmd0aCDigJQgYSBib2R5IGN1dCBieSBhIGxpbmVyIG1lYXN1cmVzIGxvY2FsIGRpc3RhbmNlIGluCiAqIHNoYWZ0IHNwYWNlICoqYWNyb3NzKiogdGhlIGdhcCwgc28gb25lIHNjYWxhciBrZWVwcyBhZGRyZXNzaW5nIGV2ZXJ5IHJ1bi4gU3RhdGlvbnMgc3RyYW5kZWQKICogaW4gYSBnYXAgYXJlIHB1bGxlZCBvbnRvIG1ldGFsIGJ5IFtyZXNvbHZlU3RhdGlvblNoYWZ0TW1dLgogKi8KZnVuIHJ1bm91dENvbXBvbmVudFNwYW5NbShydW5zOiBMaXN0PFJ1bm91dENvbXBvbmVudFNwYW4+KTogRmxvYXQgewogICAgaWYgKHJ1bnMuaXNFbXB0eSgpKSByZXR1cm4gMGYKICAgIHZhbCBzdGFydCA9IHJ1bnMubWluT2YgeyBpdC5zdGFydE1tIH0KICAgIHZhbCBlbmQgPSBydW5zLm1heE9mIHsgaXQuc3RhcnRNbSArIGl0Lmxlbmd0aE1tIH0KICAgIHJldHVybiAoZW5kIC0gc3RhcnQpLmNvZXJjZUF0TGVhc3QoMGYpCn0KCi8qKiBTaGFmdC1zcGFjZSBtbSBvZiBhIGNvbXBvbmVudCdzIEFGVCBlZGdlIOKAlCB0aGUgb3JpZ2luIGV2ZXJ5IGxvY2FsIHBvc2l0aW9uIGlzIG1lYXN1cmVkIGZyb20uICovCmZ1biBydW5vdXRDb21wb25lbnRPcmlnaW5NbShydW5zOiBMaXN0PFJ1bm91dENvbXBvbmVudFNwYW4+KTogRmxvYXQgPQogICAgcnVucy5taW5PZk9yTnVsbCB7IGl0LnN0YXJ0TW0gfSA/OiAwZgoKLyoqCiAqIENvbnZlcnQgYSBjb21wb25lbnQtbG9jYWwgYXV0aG9yZWQgcG9zaXRpb24gdG8gc2hhZnQtc3BhY2UgbW0sIHB1bGxlZCBvbnRvIHRoZSBuZWFyZXN0IGRyYXduCiAqIHJ1biB3aGVuIGl0IGxhbmRzIGluIGEgZ2FwIGJldHdlZW4gcnVucy4KICoKICogVGhlIGNsYW1wIGlzIGEgKipyZW5kZXItbGF5ZXIqKiByZXBhaXIsIG5ldmVyIGEgcmV3cml0ZSBvZiBzdG9yYWdlOiBhZGRpbmcgYSBsaW5lciBvdmVyIGEKICogZHJhZ2dlZCBib2R5IHN0YXRpb24gbXVzdCBub3Qgc2lsZW50bHkgZWRpdCB0aGUgcG9zaXRpb24gdGhlIHVzZXIgYXV0aG9yZWQsIGJ1dCB0aGUgYnViYmxlCiAqIHN0aWxsIGhhcyB0byBwb2ludCBhdCBtZXRhbCDigJQgYSBsZWFkZXIgbGFuZGluZyBvbiBhIGxpbmVyIHdoaWxlIGxhYmVsbGVkIHdpdGggdGhlIGJvZHkncyBuYW1lCiAqIHJlYWRzIGFzIHRoZSB3cm9uZyBjb21wb25lbnQuIFJlbW92aW5nIHRoZSBsaW5lciByZXN0b3JlcyB0aGUgYXV0aG9yZWQgc3BvdCBleGFjdGx5LiBTYW1lCiAqIHBvc3R1cmUgYXMgdGhlIG9ycGhhbiBydWxlcyBmb3IgcmVhZGluZ3MgYW5kIHBpdHMuCiAqCiAqIEEgcG9zaXRpb24gZXhhY3RseSBtaWR3YXkgYmV0d2VlbiB0d28gcnVucyB0YWtlcyB0aGUgYWZ0IG9uZSwgbWF0Y2hpbmcgdGhlIGFmdC1maXJzdAogKiB0aWUtYnJlYWsgW2FwcG9ydGlvblN0YXRpb25zXSBhbHJlYWR5IHVzZXMuCiAqLwpmdW4gcmVzb2x2ZVN0YXRpb25TaGFmdE1tKHJ1bnM6IExpc3Q8UnVub3V0Q29tcG9uZW50U3Bhbj4sIGxvY2FsTW06IEZsb2F0KTogRmxvYXQgewogICAgaWYgKHJ1bnMuaXNFbXB0eSgpKSByZXR1cm4gbG9jYWxNbQogICAgdmFsIG9yZGVyZWQgPSBydW5zLnNvcnRlZEJ5IHsgaXQuc3RhcnRNbSB9CiAgICB2YWwgdGFyZ2V0ID0gcnVub3V0Q29tcG9uZW50T3JpZ2luTW0ob3JkZXJlZCkgKyBsb2NhbE1tCgogICAgdmFyIGJlc3RNbSA9IG9yZGVyZWQuZmlyc3QoKS5zdGFydE1tCiAgICB2YXIgYmVzdERpc3QgPSBGbG9hdC5NQVhfVkFMVUUKICAgIGZvciAocnVuIGluIG9yZGVyZWQpIHsKICAgICAgICB2YWwgbG8gPSBydW4uc3RhcnRNbQogICAgICAgIHZhbCBoaSA9IHJ1bi5zdGFydE1tICsgcnVuLmxlbmd0aE1tCiAgICAgICAgaWYgKHRhcmdldCBpbiBsby4uaGkpIHJldHVybiB0YXJnZXQKICAgICAgICB2YWwgbmVhcmVzdCA9IHRhcmdldC5jb2VyY2VJbihsbywgaGkpCiAgICAgICAgdmFsIGRpc3QgPSBrb3RsaW4ubWF0aC5hYnModGFyZ2V0IC0gbmVhcmVzdCkKICAgICAgICBpZiAoZGlzdCA8IGJlc3REaXN0KSB7CiAgICAgICAgICAgIGJlc3REaXN0ID0gZGlzdAogICAgICAgICAgICBiZXN0TW0gPSBuZWFyZXN0CiAgICAgICAgfQogICAgfQogICAgcmV0dXJuIGJlc3RNbQp9CgovKioKICogQ29tcG9uZW50LWxvY2FsIHBvc2l0aW9ucyBvZiBhIGNvbXBvbmVudCdzIGN1cnJlbnRseSBkcmF3biBzdGF0aW9ucywgaW4gc3RhdGlvbi1pbmRleCBvcmRlci4KICoKICogUmVhZGluZyBmcm9tIHRoZSBEUkFXTiBzdGF0aW9ucyByYXRoZXIgdGhhbiByZS1kZXJpdmluZyBrZWVwcyBvbmUgc291cmNlIG9mIHRydXRoOiB3aGF0ZXZlcgogKiBgY29sbGVjdFJ1bm91dFN0YXRpb25zYCBqdXN0IHBsYWNlZCBpcyBleGFjdGx5IHdoYXQgdGhlIHVzZXIgaXMgbG9va2luZyBhdCBhbmQgcmVhY2hpbmcgZm9yLgogKiBUaGUgZHJhZyBoYW5kbGVyIGJ1aWxkcyBpdHMgbmVpZ2hib3VyLWNsYW1wIHNldCB0aGlzIHdheS4KICovCmZ1biBsb2NhbFN0YXRpb25Qb3NpdGlvbnMoCiAgICBydW5zOiBMaXN0PFJ1bm91dENvbXBvbmVudFNwYW4+LAogICAgc3RhdGlvbnM6IExpc3Q8UnVub3V0U3RhdGlvblg+LAopOiBMaXN0PEZsb2F0PiB7CiAgICB2YWwgb3JpZ2luID0gcnVub3V0Q29tcG9uZW50T3JpZ2luTW0ocnVucykKICAgIHZhbCBzcGFuID0gcnVub3V0Q29tcG9uZW50U3Bhbk1tKHJ1bnMpCiAgICByZXR1cm4gc3RhdGlvbnMuc29ydGVkQnkgeyBpdC5zdGF0aW9uSW5kZXggfQogICAgICAgIC5tYXAgeyAoaXQuc3RhdGlvbk1tIC0gb3JpZ2luKS5jb2VyY2VJbigwZiwgc3BhbikgfQp9CgovKioKICogVGhlIGNvbXBvbmVudCdzIGNvbXBsZXRlIGN1cnJlbnQgc3RhdGlvbiBzZXQgaW4gY29tcG9uZW50LWxvY2FsIG1tOiBkZXJpdmVkIHBoeXNpY2FsCiAqIHBvc2l0aW9ucyBmb3IgW2NvdW50XSBzdGF0aW9ucyBhY3Jvc3MgW3J1bnNdLCB3aXRoIHRoZSB1c2VyJ3MgcGlucyBmcm9tIFthdXRob3JlZEJ5SW5kZXhdCiAqIG92ZXJsYWlkIHZlcmJhdGltIOKAlCB3aGF0IGEgY291bnQgZWRpdCAoKy/iiJIpIHBsYW5zIGFnYWluc3QgYW5kIHRoZW4gZnJlZXplcyB3aG9sZXNhbGUuCiAqCiAqIERlcml2ZWQgdmFsdWVzIGFyZSB0aGUgUEhZU0lDQUwgY29udmVudGlvbiAoZXF1YWwgYm9keSBnYXBzIC8gZWRnZSBpbnNldHMsIGlkZW50aWNhbCB0byB3aGF0CiAqIHRoZSBsaW5lYXIgbGl2ZSBjYW52YXMgZHJhd3MpOyBhIHBpbiBpcyBzdG9yZWQgKip2ZXJiYXRpbSoqLCBuZXZlciBjb2VyY2VkIOKAlCBhIHBpbiBsZWZ0CiAqIGJleW9uZCB0aGUgY29tcG9uZW50IGJ5IGEgbGF0ZXIgc2hyaW5rIHN0YXlzIGF1dGhvcmVkIChnb2xkZW4gcnVsZSksIGFuZAogKiBbcGxhblN0YXRpb25JbnNlcnRpb25dIGFscmVhZHkgd2lkZW5zIGl0cyBiYW5kIGFyb3VuZCBvdXRsaWVycy4gQSBkZXJpdmVkIHZhbHVlIHRoYXQgbGFuZHMKICogb3V0IG9mIGluZGV4IG9yZGVyIGFnYWluc3QgYSBwaW4gKGEgZ2VvbWV0cnkgZWRpdCBtb3ZlZCBpdCkgaXMgY2xhbXBlZCB0byB0aGUgcGluIOKAlCB0aGUKICogZGVyaXZlZCBvbmUgeWllbGRzLCBtYXRjaGluZyBgY29sbGVjdFJ1bm91dFN0YXRpb25zYCcgb3JkZXIgcmVwYWlyIOKAlCBzbyBpbnNlcnRpb24gaW5kaWNlcwogKiBhbHdheXMgcmVhZCBBRlTihpJGV0QuCiAqLwpmdW4gY3VycmVudExvY2FsU3RhdGlvblBvc2l0aW9ucygKICAgIHJ1bnM6IExpc3Q8UnVub3V0Q29tcG9uZW50U3Bhbj4sCiAgICBjb3VudDogSW50LAogICAgYXV0aG9yZWRCeUluZGV4OiBNYXA8SW50LCBGbG9hdD4sCik6IExpc3Q8RmxvYXQ+IHsKICAgIGlmIChydW5zLmlzRW1wdHkoKSB8fCBjb3VudCA8PSAwKSByZXR1cm4gZW1wdHlMaXN0KCkKICAgIHZhbCBvcmRlcmVkID0gcnVucy5zb3J0ZWRCeSB7IGl0LnN0YXJ0TW0gfQogICAgdmFsIGtpbmQgPSBvcmRlcmVkLmZpcnN0KCkua2luZAogICAgdmFsIHBlclJ1biA9IGFwcG9ydGlvblN0YXRpb25zKG9yZGVyZWQubWFwIHsgaXQubGVuZ3RoTW0gfSwgY291bnQpCiAgICB2YWwgb3JpZ2luID0gcnVub3V0Q29tcG9uZW50T3JpZ2luTW0ob3JkZXJlZCkKICAgIHZhbCBzcGFuID0gcnVub3V0Q29tcG9uZW50U3Bhbk1tKG9yZGVyZWQpCgogICAgdmFsIG91dCA9IEFycmF5TGlzdDxGbG9hdD4oY291bnQpCiAgICB2YXIgaW5kZXggPSAwCiAgICBvcmRlcmVkLmZvckVhY2hJbmRleGVkIHsgcnVuSWR4LCBydW4gLT4KICAgICAgICBydW5vdXRTdGF0aW9uUG9zaXRpb25zTW0oCiAgICAgICAgICAgIHN0YXJ0TW0gPSBydW4uc3RhcnRNbSwKICAgICAgICAgICAgbGVuZ3RoTW0gPSBydW4ubGVuZ3RoTW0sCiAgICAgICAgICAgIGNvdW50ID0gcGVyUnVuW3J1bklkeF0sCiAgICAgICAgICAgIHVzZUVkZ2VJbnNldCA9IGtpbmQgIT0gUnVub3V0Q29tcG9uZW50S2luZC5CT0RZLAogICAgICAgICkuZm9yRWFjaCB7IG1tIC0+CiAgICAgICAgICAgIG91dC5hZGQoYXV0aG9yZWRCeUluZGV4W2luZGV4XSA/OiAobW0gLSBvcmlnaW4pLmNvZXJjZUluKDBmLCBzcGFuKSkKICAgICAgICAgICAgaW5kZXgrKwogICAgICAgIH0KICAgIH0KCiAgICBmb3IgKGkgaW4gMSB1bnRpbCBvdXQuc2l6ZSkgewogICAgICAgIGlmIChpICFpbiBhdXRob3JlZEJ5SW5kZXggJiYgb3V0W2ldIDwgb3V0W2kgLSAxXSkgb3V0W2ldID0gb3V0W2kgLSAxXQogICAgfQogICAgZm9yIChpIGluIG91dC5zaXplIC0gMiBkb3duVG8gMCkgewogICAgICAgIGlmIChpICFpbiBhdXRob3JlZEJ5SW5kZXggJiYgb3V0W2ldID4gb3V0W2kgKyAxXSkgb3V0W2ldID0gb3V0W2kgKyAxXQogICAgfQogICAgcmV0dXJuIG91dAp9CgovKioKICogV2hlcmUgYSBkcmFnZ2VkIHN0YXRpb24gbWF5IGFjdHVhbGx5IGxhbmQ6IFt0YXJnZXRNbV0gaGVsZCBpbnNpZGUgdGhlIGNvbXBvbmVudCBhbmQga2VwdAogKiBbbWluR2FwTW1dIGNsZWFyIG9mIHRoZSBzdGF0aW9ucyBlaXRoZXIgc2lkZSBvZiBpdC4KICoKICogTmVpZ2hib3VyIGNsYW1waW5nIGlzIHdoYXQga2VlcHMgc3RhdGlvbiBudW1iZXJpbmcgcmVhZGFibGUgQUZU4oaSRldEIG9uIHRoZSBwcmludGVkIHNoZWV0IGFuZAogKiBrZWVwcyBhIHR5cGVkIFRJUiBvbiBpdHMgb3duIGJ1YmJsZSDigJQgYSBzdGF0aW9uIGFsbG93ZWQgdG8gY3Jvc3MgaXRzIG5laWdoYm91ciB3b3VsZCBlaXRoZXIKICogcmVudW1iZXIgdW5kZXIgdGhlIHJlYWRpbmdzIG9yIHByaW50IHN0YXRpb24gMyB0byB0aGUgbGVmdCBvZiBzdGF0aW9uIDIuCiAqCiAqIEBwYXJhbSBwb3NpdGlvbnNNbSBBbGwgb2YgdGhlIGNvbXBvbmVudCdzIGF1dGhvcmVkIHBvc2l0aW9ucywgQUZU4oaSRldELgogKiBAcGFyYW0gaW5kZXggV2hpY2ggb2YgdGhlbSBpcyBiZWluZyBkcmFnZ2VkLgogKi8KZnVuIGNsYW1wRHJhZ2dlZFN0YXRpb25NbSgKICAgIHBvc2l0aW9uc01tOiBMaXN0PEZsb2F0PiwKICAgIGluZGV4OiBJbnQsCiAgICB0YXJnZXRNbTogRmxvYXQsCiAgICBzcGFuTW06IEZsb2F0LAogICAgbWluR2FwTW06IEZsb2F0ID0gUlVOT1VUX01JTl9TVEFUSU9OX0dBUF9NTSwKKTogRmxvYXQgewogICAgaWYgKGluZGV4ICFpbiBwb3NpdGlvbnNNbS5pbmRpY2VzKSByZXR1cm4gdGFyZ2V0TW0uY29lcmNlSW4oMGYsIG1heChzcGFuTW0sIDBmKSkKICAgIHZhbCBnYXAgPSBlZmZlY3RpdmVTdGF0aW9uR2FwTW0oc3Bhbk1tLCBwb3NpdGlvbnNNbS5zaXplLCBtaW5HYXBNbSkKICAgIHZhbCBsbyA9IGlmIChpbmRleCA+IDApIHBvc2l0aW9uc01tW2luZGV4IC0gMV0gKyBnYXAgZWxzZSAwZgogICAgdmFsIGhpID0gaWYgKGluZGV4IDwgcG9zaXRpb25zTW0uc2l6ZSAtIDEpIHBvc2l0aW9uc01tW2luZGV4ICsgMV0gLSBnYXAgZWxzZSBzcGFuTW0KICAgIC8vIEEgY29tcG9uZW50IHRvbyB0aWdodCB0byBob25vdXIgdGhlIGdhcCBjb2xsYXBzZXMgdG8gdGhlIG9uZSBwb2ludCBiZXR3ZWVuIGl0cwogICAgLy8gbmVpZ2hib3VycyByYXRoZXIgdGhhbiByZWZ1c2luZyB0aGUgZHJhZyBvdXRyaWdodC4KICAgIGlmIChsbyA+IGhpKSByZXR1cm4gKGxvICsgaGkpICogMC41ZgogICAgcmV0dXJuIHRhcmdldE1tLmNvZXJjZUluKGxvLCBoaSkKfQoKLyoqIFdoZXJlIGEgbmV3bHkgYWRkZWQgc3RhdGlvbiBsYW5kcyBhbW9uZyBhIGNvbXBvbmVudCdzIGF1dGhvcmVkIHBvc2l0aW9ucy4gKi8KZGF0YSBjbGFzcyBSdW5vdXRTdGF0aW9uSW5zZXJ0aW9uKAogICAgLyoqIFN0YXRpb24gaW5kZXggdGhlIG5ldyBzdGF0aW9uIHRha2VzOyBldmVyeXRoaW5nIGZyb20gaGVyZSB1cCBzaGlmdHMgb25lIGhpZ2hlci4gKi8KICAgIHZhbCBpbmRleDogSW50LAogICAgLyoqIENvbXBvbmVudC1sb2NhbCBwb3NpdGlvbiwgbW0gZnJvbSB0aGUgQUZUIGVkZ2UuICovCiAgICB2YWwgYXhpYWxNbTogRmxvYXQsCikKCi8qKgogKiBQbGFjZSBvbmUgbW9yZSBzdGF0aW9uIGFtb25nIFtwb3NpdGlvbnNNbV0gKG9uLWRldmljZSByZXF1ZXN0KToKICoKICogLSAqKk5vIHN0YXRpb25zIHlldCoqIOKAlCB0aGUgY29tcG9uZW50J3MgbWlkcG9pbnQsIG1hdGNoaW5nIHRoZSBzaW5nbGUtc3RhdGlvbiBkZWZhdWx0LgogKiAtICoqRXhhY3RseSBvbmUqKiDigJQgd2hpY2hldmVyIG9mIHRoZSB0d28tc3RhdGlvbiBkZWZhdWx0IHBvc2l0aW9ucyBpcyBmYXJ0aGVyIGZyb20gdGhlIG9uZQogKiAgIGFscmVhZHkgcGxhY2VkLCBpLmUuICJ0aGUgbm9ybWFsIGxvY2F0aW9uIGEgc2Vjb25kIGJ1YmJsZSB3b3VsZCBiZSBhZGRlZCIuIFRoZSBleGlzdGluZwogKiAgIHN0YXRpb24gbmV2ZXIgbW92ZXMgdG8gbWVldCBpdDogaXQgaXMgYXV0aG9yZWQuCiAqIC0gKipUd28gb3IgbW9yZSoqIOKAlCB0aGUgbWlkcG9pbnQgb2YgdGhlIHdpZGVzdCBnYXAuIEdhcHMgcnVuIG5laWdoYm91ci10by1uZWlnaGJvdXIgcGx1cyBlYWNoCiAqICAgZW5kIG9mIHRoZSB1c2FibGUgYmFuZCB0byBpdHMgbmVhcmVzdCBzdGF0aW9uLCBzbyB0aGUgb3JkaW5hcnkgY2FzZSAoZGVmYXVsdCBzdGF0aW9ucyBhdAogKiAgIHRoZSB0d28gZW5kcykgaW5zZXJ0cyBiZXR3ZWVuIHRoZW0sIHdoaWxlIHN0YXRpb25zIGNsdXN0ZXJlZCBhdCBvbmUgZW5kIG1ha2UgdGhlIGVtcHR5IGVuZAogKiAgIHRoZSB3aWRlc3QgZ2FwIGluc3RlYWQgb2Ygc3F1ZWV6aW5nIGFub3RoZXIgYnViYmxlIGludG8gdGhlIGNsdXN0ZXIuCiAqCiAqIFRoZSB1c2FibGUgYmFuZCBpcyB0aGUgZWRnZS1pbnNldCBiYW5kIGZvciB0YXBlcnMvbGluZXJzIGFuZCB0aGUgZnVsbCBzcGFuIGZvciBib2RpZXMg4oCUCiAqIFtydW5vdXRTdGF0aW9uUG9zaXRpb25zTW1dJ3Mgb3duIGNvbnZlbnRpb24g4oCUIHdpZGVuZWQgd2hlcmUgbmVlZGVkIHRvIGNvbnRhaW4gcG9zaXRpb25zIHRoZQogKiB1c2VyIGhhcyBhbHJlYWR5IGRyYWdnZWQgb3V0c2lkZSBpdC4KICovCmZ1biBwbGFuU3RhdGlvbkluc2VydGlvbigKICAgIHBvc2l0aW9uc01tOiBMaXN0PEZsb2F0PiwKICAgIHNwYW5NbTogRmxvYXQsCiAgICB1c2VFZGdlSW5zZXQ6IEJvb2xlYW4sCiAgICBlZGdlSW5zZXRNbTogRmxvYXQgPSBSdW5vdXRDb25maWcuUlVOT1VUX0VER0VfSU5TRVRfTU0sCik6IFJ1bm91dFN0YXRpb25JbnNlcnRpb24gewogICAgdmFsIHNwYW4gPSBzcGFuTW0uY29lcmNlQXRMZWFzdCgwZikKICAgIGlmIChwb3NpdGlvbnNNbS5pc0VtcHR5KCkpIHJldHVybiBSdW5vdXRTdGF0aW9uSW5zZXJ0aW9uKDAsIHNwYW4gKiAwLjVmKQoKICAgIHZhbCBzb3J0ZWQgPSBwb3NpdGlvbnNNbS5zb3J0ZWQoKQoKICAgIGlmIChzb3J0ZWQuc2l6ZSA9PSAxKSB7CiAgICAgICAgdmFsIGV4aXN0aW5nID0gc29ydGVkWzBdCiAgICAgICAgdmFsIGRlZmF1bHRzID0gcnVub3V0U3RhdGlvblBvc2l0aW9uc01tKAogICAgICAgICAgICBzdGFydE1tID0gMGYsIGxlbmd0aE1tID0gc3BhbiwgY291bnQgPSAyLAogICAgICAgICAgICB1c2VFZGdlSW5zZXQgPSB1c2VFZGdlSW5zZXQsIGVkZ2VJbnNldE1tID0gZWRnZUluc2V0TW0sCiAgICAgICAgKQogICAgICAgIHZhbCBwaWNrID0gZGVmYXVsdHMubWF4QnlPck51bGwgeyBrb3RsaW4ubWF0aC5hYnMoaXQgLSBleGlzdGluZykgfSA/OiAoc3BhbiAqIDAuNWYpCiAgICAgICAgcmV0dXJuIFJ1bm91dFN0YXRpb25JbnNlcnRpb24oaW5kZXggPSBpZiAocGljayA8IGV4aXN0aW5nKSAwIGVsc2UgMSwgYXhpYWxNbSA9IHBpY2spCiAgICB9CgogICAgdmFsIGluc2V0ID0gaWYgKHVzZUVkZ2VJbnNldCkgbWluKGVkZ2VJbnNldE1tLCBzcGFuICogUlVOT1VUX0VER0VfSU5TRVRfTUFYX0ZSQUNUSU9OKSBlbHNlIDBmCiAgICB2YWwgYmFuZExvID0gbWluKGluc2V0LCBzb3J0ZWQuZmlyc3QoKSkKICAgIHZhbCBiYW5kSGkgPSBtYXgoc3BhbiAtIGluc2V0LCBzb3J0ZWQubGFzdCgpKQoKICAgIHZhciBiZXN0V2lkdGggPSBiYW5kTG8ubGV0IHsgc29ydGVkLmZpcnN0KCkgLSBpdCB9CiAgICB2YXIgYmVzdCA9IFJ1bm91dFN0YXRpb25JbnNlcnRpb24oMCwgKGJhbmRMbyArIHNvcnRlZC5maXJzdCgpKSAqIDAuNWYpCiAgICBmb3IgKGkgaW4gMCB1bnRpbCBzb3J0ZWQuc2l6ZSAtIDEpIHsKICAgICAgICB2YWwgd2lkdGggPSBzb3J0ZWRbaSArIDFdIC0gc29ydGVkW2ldCiAgICAgICAgaWYgKHdpZHRoID4gYmVzdFdpZHRoKSB7CiAgICAgICAgICAgIGJlc3RXaWR0aCA9IHdpZHRoCiAgICAgICAgICAgIGJlc3QgPSBSdW5vdXRTdGF0aW9uSW5zZXJ0aW9uKGkgKyAxLCAoc29ydGVkW2ldICsgc29ydGVkW2kgKyAxXSkgKiAwLjVmKQogICAgICAgIH0KICAgIH0KICAgIHZhbCB0YWlsV2lkdGggPSBiYW5kSGkgLSBzb3J0ZWQubGFzdCgpCiAgICBpZiAodGFpbFdpZHRoID4gYmVzdFdpZHRoKSB7CiAgICAgICAgYmVzdCA9IFJ1bm91dFN0YXRpb25JbnNlcnRpb24oc29ydGVkLnNpemUsIChzb3J0ZWQubGFzdCgpICsgYmFuZEhpKSAqIDAuNWYpCiAgICB9CiAgICByZXR1cm4gYmVzdAp9CgovKiogQXBwbHkgW2luc2VydGlvbl0gdG8gYSBjb21wb25lbnQncyBhdXRob3JlZCBwb3NpdGlvbnMsIGtlZXBpbmcgdGhlbSBBRlTihpJGV0QuICovCmZ1biBpbnNlcnRTdGF0aW9uUG9zaXRpb24oCiAgICBwb3NpdGlvbnNNbTogTGlzdDxGbG9hdD4sCiAgICBpbnNlcnRpb246IFJ1bm91dFN0YXRpb25JbnNlcnRpb24sCik6IExpc3Q8RmxvYXQ+IHsKICAgIHZhbCBvdXQgPSBwb3NpdGlvbnNNbS50b011dGFibGVMaXN0KCkKICAgIG91dC5hZGQoaW5zZXJ0aW9uLmluZGV4LmNvZXJjZUluKDAsIG91dC5zaXplKSwgaW5zZXJ0aW9uLmF4aWFsTW0pCiAgICByZXR1cm4gb3V0Cn0KCi8qKgogKiBXaGljaCBzdGF0aW9uICLiiJIiIHJlbW92ZXMgZnJvbSBhbiBBVVRIT1JFRCBjb21wb25lbnQg4oCUIHRoZSBnZW9tZXRyaWMgaW52ZXJzZSBvZgogKiBbcGxhblN0YXRpb25JbnNlcnRpb25dLgogKgogKiBUd28gcnVsZXMsIGluIG9yZGVyOgogKiAxLiAqKlByZWZlciBhbiB1bm1lYXN1cmVkIHN0YXRpb24uKiogQSBjb21wb25lbnQgd2l0aCBhIGJsYW5rIGJ1YmJsZSBvbiBpdCBoYXMgc29tZXRoaW5nIHRvCiAqICAgIGdpdmUgdXA7IGRlbGV0aW5nIGEgdHlwZWQgVElSIHdoaWxlIG9uZSBzaXRzIHRoZXJlIHdvdWxkIHRocm93IGF3YXkgYSBtZWFzdXJlbWVudCBmb3Igbm8KICogICAgcmVhc29uLiBPbmx5IHdoZW4gZXZlcnkgc3RhdGlvbiBoYXMgYmVlbiByZWFkIGRvZXMgb25lIG9mIHRoZW0gaGF2ZSB0byBnby4KICogMi4gKipBbW9uZyB0aG9zZSwgdGFrZSB0aGUgbW9zdCByZWR1bmRhbnQqKiDigJQgdGhlIHN0YXRpb24gc2l0dGluZyBjbG9zZXN0IHRvIHRoZSBtaWRwb2ludAogKiAgICBiZXR3ZWVuIGl0cyB0d28gbmVpZ2hib3VycyAodGhlIHVzYWJsZSBiYW5kJ3MgZWRnZSBzdGFuZGluZyBpbiBmb3IgYSBtaXNzaW5nIG5laWdoYm91cikuCiAqICAgIEEgc3RhdGlvbiBleGFjdGx5IGF0IHRoYXQgbWlkcG9pbnQgYWRkcyBub3RoaW5nIGl0cyBuZWlnaGJvdXJzIGRvIG5vdCBhbHJlYWR5IGNvdmVyLCB3aGljaAogKiAgICBpcyBwcmVjaXNlbHkgdGhlIHN0YXRpb24gW3BsYW5TdGF0aW9uSW5zZXJ0aW9uXSB3b3VsZCBoYXZlIHB1dCB0aGVyZS4gU28gIuKIkiIgdW5kb2VzICIrIjoKICogICAgYWRkIGEgc3RhdGlvbiBiZXR3ZWVuIHR3byBkcmFnZ2VkIGJ1YmJsZXMsIGNoYW5nZSB5b3VyIG1pbmQsIGFuZCB0aGUgcGFpciB5b3UgcGxhY2VkIGNvbWUKICogICAgYmFjayB1bnRvdWNoZWQuIFRpZXMgdGFrZSB0aGUgRldELW1vc3QsIHRoZSBhZnQtYXV0aG9yZWQtZmlyc3QgY29udmVudGlvbi4KICoKICogRGVyaXZlZCBjb21wb25lbnRzIGtlZXAgdGhlIHBsYWluICJkcm9wIHRoZSBoaWdoZXN0IGluZGV4IiBydWxlIOKAlCB0aGVpciBwb3NpdGlvbnMgYWxsIHJlLXNwYWNlCiAqIG9uIGFueSBjb3VudCBjaGFuZ2UsIHNvIHdoaWNoIGluZGV4IGdvZXMgaXMgbm90IHNvbWV0aGluZyB0aGUgdXNlciBjYW4gc2VlLgogKgogKiBSZXR1cm5zIGAtMWAgd2hlbiB0aGVyZSBpcyBub3RoaW5nIHRvIHJlbW92ZS4KICovCmZ1biBhdXRob3JlZFN0YXRpb25JbmRleFRvUmVtb3ZlKAogICAgcG9zaXRpb25zTW06IExpc3Q8RmxvYXQ+LAogICAgc3Bhbk1tOiBGbG9hdCwKICAgIHVzZUVkZ2VJbnNldDogQm9vbGVhbiwKICAgIGVkZ2VJbnNldE1tOiBGbG9hdCA9IFJ1bm91dENvbmZpZy5SVU5PVVRfRURHRV9JTlNFVF9NTSwKICAgIGhhc1JlYWRpbmc6IChJbnQpIC0+IEJvb2xlYW4sCik6IEludCB7CiAgICB2YWwgbiA9IHBvc2l0aW9uc01tLnNpemUKICAgIGlmIChuID09IDApIHJldHVybiAtMQogICAgaWYgKG4gPT0gMSkgcmV0dXJuIDAKCiAgICB2YWwgdW5tZWFzdXJlZCA9IHBvc2l0aW9uc01tLmluZGljZXMuZmlsdGVyIHsgIWhhc1JlYWRpbmcoaXQpIH0KICAgIHZhbCBjYW5kaWRhdGVzID0gaWYgKHVubWVhc3VyZWQuaXNFbXB0eSgpKSBwb3NpdGlvbnNNbS5pbmRpY2VzLnRvTGlzdCgpIGVsc2UgdW5tZWFzdXJlZAoKICAgIHZhbCBzcGFuID0gc3Bhbk1tLmNvZXJjZUF0TGVhc3QoMGYpCiAgICB2YWwgaW5zZXQgPSBpZiAodXNlRWRnZUluc2V0KSBtaW4oZWRnZUluc2V0TW0sIHNwYW4gKiBSVU5PVVRfRURHRV9JTlNFVF9NQVhfRlJBQ1RJT04pIGVsc2UgMGYKICAgIHZhbCBiYW5kTG8gPSBtaW4oaW5zZXQsIHBvc2l0aW9uc01tLmZpcnN0KCkpCiAgICB2YWwgYmFuZEhpID0gbWF4KHNwYW4gLSBpbnNldCwgcG9zaXRpb25zTW0ubGFzdCgpKQoKICAgIHZhciBiZXN0ID0gY2FuZGlkYXRlcy5maXJzdCgpCiAgICB2YXIgYmVzdFJlZHVuZGFuY3kgPSBGbG9hdC5NQVhfVkFMVUUKICAgIGZvciAoaSBpbiBjYW5kaWRhdGVzKSB7CiAgICAgICAgdmFsIHByZXYgPSBpZiAoaSA+IDApIHBvc2l0aW9uc01tW2kgLSAxXSBlbHNlIGJhbmRMbwogICAgICAgIHZhbCBuZXh0ID0gaWYgKGkgPCBuIC0gMSkgcG9zaXRpb25zTW1baSArIDFdIGVsc2UgYmFuZEhpCiAgICAgICAgdmFsIHJlZHVuZGFuY3kgPSBrb3RsaW4ubWF0aC5hYnMocG9zaXRpb25zTW1baV0gLSAocHJldiArIG5leHQpICogMC41ZikKICAgICAgICBpZiAocmVkdW5kYW5jeSA8PSBiZXN0UmVkdW5kYW5jeSkgewogICAgICAgICAgICBiZXN0UmVkdW5kYW5jeSA9IHJlZHVuZGFuY3kKICAgICAgICAgICAgYmVzdCA9IGkKICAgICAgICB9CiAgICB9CiAgICByZXR1cm4gYmVzdAp9CgovKiogUmVtb3ZlIG9uZSBzdGF0aW9uIGZyb20gYSBjb21wb25lbnQncyBhdXRob3JlZCBwb3NpdGlvbnMsIGtlZXBpbmcgdGhlIHJlc3QgQUZU4oaSRldELiAqLwpmdW4gcmVtb3ZlU3RhdGlvblBvc2l0aW9uKHBvc2l0aW9uc01tOiBMaXN0PEZsb2F0PiwgaW5kZXg6IEludCk6IExpc3Q8RmxvYXQ+IHsKICAgIGlmIChpbmRleCAhaW4gcG9zaXRpb25zTW0uaW5kaWNlcykgcmV0dXJuIHBvc2l0aW9uc01tCiAgICByZXR1cm4gcG9zaXRpb25zTW0udG9NdXRhYmxlTGlzdCgpLmFwcGx5IHsgcmVtb3ZlQXQoaW5kZXgpIH0KfQo=
+// file: shared/src/commonMain/kotlin/com/android/shaftschematic/geom/RunoutStationPlacementMath.kt
+package com.android.shaftschematic.geom
+
+import com.android.shaftschematic.settings.RunoutConfig
+import kotlin.math.max
+import kotlin.math.min
+
+/**
+ * Authored runout-station placement — the pure math behind dragging a bubble along its
+ * component and behind adding/removing a station once positions are authored.
+ *
+ * Dependency-free top-level functions (no Compose/Android imports, `geom` package) so the
+ * clamping, insertion, and local↔shaft conversion rules are unit-testable in a plain JVM test
+ * — the same posture as `geom/WearPitMath.kt` and `geom/RunoutReadingMath.kt`.
+ *
+ * Positions here are **component-local mm** measured from the AFT edge of the component's
+ * aft-most drawn run, matching `com.android.shaftschematic.model.RunoutStationPlacement.axialMm`.
+ * Nothing in this file knows about output units — `collectRunoutStations` maps the resolved
+ * shaft mm through the caller's `xAtMm`, so the same authored position lands correctly on both
+ * the linear canvas and the compressed PDF profile.
+ */
+
+/**
+ * Smallest axial separation a drag may leave between two adjacent authored stations.
+ *
+ * Half an inch. Bubble-vs-bubble overlap is already impossible ([planRunoutBubbles] enforces
+ * hard pitch floors), so this is not a collision guard — it stops two stations from landing on
+ * effectively the same spot, where both leaders would point into one place and the sheet could
+ * not say which reading was taken where. Shrinks on a short component so its stations never
+ * lock ([effectiveStationGapMm]).
+ */
+const val RUNOUT_MIN_STATION_GAP_MM = 12.7f
+
+/**
+ * The usable separation for a component holding [count] stations across [spanMm]: the nominal
+ * [RUNOUT_MIN_STATION_GAP_MM], reduced so `count` stations always fit. Without the reduction a
+ * short liner with several stations would clamp every one of them to its current spot.
+ */
+fun effectiveStationGapMm(
+    spanMm: Float,
+    count: Int,
+    minGapMm: Float = RUNOUT_MIN_STATION_GAP_MM,
+): Float {
+    if (spanMm <= 0f || count <= 1) return 0f
+    return min(minGapMm, spanMm / (count + 1))
+}
+
+/**
+ * Axial span a component's stations may occupy: aft-most run start to fwd-most run end.
+ *
+ * Deliberately NOT the summed run length — a body cut by a liner measures local distance in
+ * shaft space **across** the gap, so one scalar keeps addressing every run. Stations stranded
+ * in a gap are pulled onto metal by [resolveStationShaftMm].
+ */
+fun runoutComponentSpanMm(runs: List<RunoutComponentSpan>): Float {
+    if (runs.isEmpty()) return 0f
+    val start = runs.minOf { it.startMm }
+    val end = runs.maxOf { it.startMm + it.lengthMm }
+    return (end - start).coerceAtLeast(0f)
+}
+
+/** Shaft-space mm of a component's AFT edge — the origin every local position is measured from. */
+fun runoutComponentOriginMm(runs: List<RunoutComponentSpan>): Float =
+    runs.minOfOrNull { it.startMm } ?: 0f
+
+/**
+ * Convert a component-local authored position to shaft-space mm, pulled onto the nearest drawn
+ * run when it lands in a gap between runs.
+ *
+ * The clamp is a **render-layer** repair, never a rewrite of storage: adding a liner over a
+ * dragged body station must not silently edit the position the user authored, but the bubble
+ * still has to point at metal — a leader landing on a liner while labelled with the body's name
+ * reads as the wrong component. Removing the liner restores the authored spot exactly. Same
+ * posture as the orphan rules for readings and pits.
+ *
+ * A position exactly midway between two runs takes the aft one, matching the aft-first
+ * tie-break [apportionStations] already uses.
+ */
+fun resolveStationShaftMm(runs: List<RunoutComponentSpan>, localMm: Float): Float {
+    if (runs.isEmpty()) return localMm
+    val ordered = runs.sortedBy { it.startMm }
+    val target = runoutComponentOriginMm(ordered) + localMm
+
+    var bestMm = ordered.first().startMm
+    var bestDist = Float.MAX_VALUE
+    for (run in ordered) {
+        val lo = run.startMm
+        val hi = run.startMm + run.lengthMm
+        if (target in lo..hi) return target
+        val nearest = target.coerceIn(lo, hi)
+        val dist = kotlin.math.abs(target - nearest)
+        if (dist < bestDist) {
+            bestDist = dist
+            bestMm = nearest
+        }
+    }
+    return bestMm
+}
+
+/**
+ * Component-local positions of a component's currently drawn stations, in station-index order.
+ *
+ * Reading from the DRAWN stations rather than re-deriving keeps one source of truth: whatever
+ * `collectRunoutStations` just placed is exactly what the user is looking at and reaching for.
+ * The drag handler builds its neighbour-clamp set this way.
+ */
+fun localStationPositions(
+    runs: List<RunoutComponentSpan>,
+    stations: List<RunoutStationX>,
+): List<Float> {
+    val origin = runoutComponentOriginMm(runs)
+    val span = runoutComponentSpanMm(runs)
+    return stations.sortedBy { it.stationIndex }
+        .map { (it.stationMm - origin).coerceIn(0f, span) }
+}
+
+/**
+ * The component's complete current station set in component-local mm: derived physical
+ * positions for [count] stations across [runs], with the user's pins from [authoredByIndex]
+ * overlaid verbatim — what a count edit (+/−) plans against and then freezes wholesale.
+ *
+ * Derived values are the PHYSICAL convention (equal body gaps / edge insets, identical to what
+ * the linear live canvas draws); a pin is stored **verbatim**, never coerced — a pin left
+ * beyond the component by a later shrink stays authored (golden rule), and
+ * [planStationInsertion] already widens its band around outliers. A derived value that lands
+ * out of index order against a pin (a geometry edit moved it) is clamped to the pin — the
+ * derived one yields, matching `collectRunoutStations`' order repair — so insertion indices
+ * always read AFT→FWD.
+ */
+fun currentLocalStationPositions(
+    runs: List<RunoutComponentSpan>,
+    count: Int,
+    authoredByIndex: Map<Int, Float>,
+): List<Float> {
+    if (runs.isEmpty() || count <= 0) return emptyList()
+    val ordered = runs.sortedBy { it.startMm }
+    val kind = ordered.first().kind
+    val perRun = apportionStations(ordered.map { it.lengthMm }, count)
+    val origin = runoutComponentOriginMm(ordered)
+    val span = runoutComponentSpanMm(ordered)
+
+    val out = ArrayList<Float>(count)
+    var index = 0
+    ordered.forEachIndexed { runIdx, run ->
+        runoutStationPositionsMm(
+            startMm = run.startMm,
+            lengthMm = run.lengthMm,
+            count = perRun[runIdx],
+            useEdgeInset = kind != RunoutComponentKind.BODY,
+        ).forEach { mm ->
+            out.add(authoredByIndex[index] ?: (mm - origin).coerceIn(0f, span))
+            index++
+        }
+    }
+
+    for (i in 1 until out.size) {
+        if (i !in authoredByIndex && out[i] < out[i - 1]) out[i] = out[i - 1]
+    }
+    for (i in out.size - 2 downTo 0) {
+        if (i !in authoredByIndex && out[i] > out[i + 1]) out[i] = out[i + 1]
+    }
+    return out
+}
+
+/**
+ * Where a dragged station may actually land: [targetMm] held inside the component and kept
+ * [minGapMm] clear of the stations either side of it.
+ *
+ * Neighbour clamping is what keeps station numbering readable AFT→FWD on the printed sheet and
+ * keeps a typed TIR on its own bubble — a station allowed to cross its neighbour would either
+ * renumber under the readings or print station 3 to the left of station 2.
+ *
+ * @param positionsMm All of the component's authored positions, AFT→FWD.
+ * @param index Which of them is being dragged.
+ */
+fun clampDraggedStationMm(
+    positionsMm: List<Float>,
+    index: Int,
+    targetMm: Float,
+    spanMm: Float,
+    minGapMm: Float = RUNOUT_MIN_STATION_GAP_MM,
+): Float {
+    if (index !in positionsMm.indices) return targetMm.coerceIn(0f, max(spanMm, 0f))
+    val gap = effectiveStationGapMm(spanMm, positionsMm.size, minGapMm)
+    val lo = if (index > 0) positionsMm[index - 1] + gap else 0f
+    val hi = if (index < positionsMm.size - 1) positionsMm[index + 1] - gap else spanMm
+    // A component too tight to honour the gap collapses to the one point between its
+    // neighbours rather than refusing the drag outright.
+    if (lo > hi) return (lo + hi) * 0.5f
+    return targetMm.coerceIn(lo, hi)
+}
+
+/** Where a newly added station lands among a component's authored positions. */
+data class RunoutStationInsertion(
+    /** Station index the new station takes; everything from here up shifts one higher. */
+    val index: Int,
+    /** Component-local position, mm from the AFT edge. */
+    val axialMm: Float,
+)
+
+/**
+ * Place one more station among [positionsMm] (on-device request):
+ *
+ * - **No stations yet** — the component's midpoint, matching the single-station default.
+ * - **Exactly one** — whichever of the two-station default positions is farther from the one
+ *   already placed, i.e. "the normal location a second bubble would be added". The existing
+ *   station never moves to meet it: it is authored.
+ * - **Two or more** — the midpoint of the widest gap. Gaps run neighbour-to-neighbour plus each
+ *   end of the usable band to its nearest station, so the ordinary case (default stations at
+ *   the two ends) inserts between them, while stations clustered at one end make the empty end
+ *   the widest gap instead of squeezing another bubble into the cluster.
+ *
+ * The usable band is the edge-inset band for tapers/liners and the full span for bodies —
+ * [runoutStationPositionsMm]'s own convention — widened where needed to contain positions the
+ * user has already dragged outside it.
+ */
+fun planStationInsertion(
+    positionsMm: List<Float>,
+    spanMm: Float,
+    useEdgeInset: Boolean,
+    edgeInsetMm: Float = RunoutConfig.RUNOUT_EDGE_INSET_MM,
+): RunoutStationInsertion {
+    val span = spanMm.coerceAtLeast(0f)
+    if (positionsMm.isEmpty()) return RunoutStationInsertion(0, span * 0.5f)
+
+    val sorted = positionsMm.sorted()
+
+    if (sorted.size == 1) {
+        val existing = sorted[0]
+        val defaults = runoutStationPositionsMm(
+            startMm = 0f, lengthMm = span, count = 2,
+            useEdgeInset = useEdgeInset, edgeInsetMm = edgeInsetMm,
+        )
+        val pick = defaults.maxByOrNull { kotlin.math.abs(it - existing) } ?: (span * 0.5f)
+        return RunoutStationInsertion(index = if (pick < existing) 0 else 1, axialMm = pick)
+    }
+
+    val inset = if (useEdgeInset) min(edgeInsetMm, span * RUNOUT_EDGE_INSET_MAX_FRACTION) else 0f
+    val bandLo = min(inset, sorted.first())
+    val bandHi = max(span - inset, sorted.last())
+
+    var bestWidth = bandLo.let { sorted.first() - it }
+    var best = RunoutStationInsertion(0, (bandLo + sorted.first()) * 0.5f)
+    for (i in 0 until sorted.size - 1) {
+        val width = sorted[i + 1] - sorted[i]
+        if (width > bestWidth) {
+            bestWidth = width
+            best = RunoutStationInsertion(i + 1, (sorted[i] + sorted[i + 1]) * 0.5f)
+        }
+    }
+    val tailWidth = bandHi - sorted.last()
+    if (tailWidth > bestWidth) {
+        best = RunoutStationInsertion(sorted.size, (sorted.last() + bandHi) * 0.5f)
+    }
+    return best
+}
+
+/** Apply [insertion] to a component's authored positions, keeping them AFT→FWD. */
+fun insertStationPosition(
+    positionsMm: List<Float>,
+    insertion: RunoutStationInsertion,
+): List<Float> {
+    val out = positionsMm.toMutableList()
+    out.add(insertion.index.coerceIn(0, out.size), insertion.axialMm)
+    return out
+}
+
+/**
+ * Which station "−" removes from an AUTHORED component — the geometric inverse of
+ * [planStationInsertion].
+ *
+ * Two rules, in order:
+ * 1. **Prefer an unmeasured station.** A component with a blank bubble on it has something to
+ *    give up; deleting a typed TIR while one sits there would throw away a measurement for no
+ *    reason. Only when every station has been read does one of them have to go.
+ * 2. **Among those, take the most redundant** — the station sitting closest to the midpoint
+ *    between its two neighbours (the usable band's edge standing in for a missing neighbour).
+ *    A station exactly at that midpoint adds nothing its neighbours do not already cover, which
+ *    is precisely the station [planStationInsertion] would have put there. So "−" undoes "+":
+ *    add a station between two dragged bubbles, change your mind, and the pair you placed come
+ *    back untouched. Ties take the FWD-most, the aft-authored-first convention.
+ *
+ * Derived components keep the plain "drop the highest index" rule — their positions all re-space
+ * on any count change, so which index goes is not something the user can see.
+ *
+ * Returns `-1` when there is nothing to remove.
+ */
+fun authoredStationIndexToRemove(
+    positionsMm: List<Float>,
+    spanMm: Float,
+    useEdgeInset: Boolean,
+    edgeInsetMm: Float = RunoutConfig.RUNOUT_EDGE_INSET_MM,
+    hasReading: (Int) -> Boolean,
+): Int {
+    val n = positionsMm.size
+    if (n == 0) return -1
+    if (n == 1) return 0
+
+    val unmeasured = positionsMm.indices.filter { !hasReading(it) }
+    val candidates = if (unmeasured.isEmpty()) positionsMm.indices.toList() else unmeasured
+
+    val span = spanMm.coerceAtLeast(0f)
+    val inset = if (useEdgeInset) min(edgeInsetMm, span * RUNOUT_EDGE_INSET_MAX_FRACTION) else 0f
+    val bandLo = min(inset, positionsMm.first())
+    val bandHi = max(span - inset, positionsMm.last())
+
+    var best = candidates.first()
+    var bestRedundancy = Float.MAX_VALUE
+    for (i in candidates) {
+        val prev = if (i > 0) positionsMm[i - 1] else bandLo
+        val next = if (i < n - 1) positionsMm[i + 1] else bandHi
+        val redundancy = kotlin.math.abs(positionsMm[i] - (prev + next) * 0.5f)
+        if (redundancy <= bestRedundancy) {
+            bestRedundancy = redundancy
+            best = i
+        }
+    }
+    return best
+}
+
+/** Remove one station from a component's authored positions, keeping the rest AFT→FWD. */
+fun removeStationPosition(positionsMm: List<Float>, index: Int): List<Float> {
+    if (index !in positionsMm.indices) return positionsMm
+    return positionsMm.toMutableList().apply { removeAt(index) }
+}

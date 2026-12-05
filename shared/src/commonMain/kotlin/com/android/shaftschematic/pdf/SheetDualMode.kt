@@ -1,1 +1,63 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5wZGYKCi8qKgogKiBIb3cgYSBjb25zb2xpZGF0ZWQgc2hlZXQgcHJpbnRzIGl0cyBkaW1lbnNpb24gYW5kIGZvb3RlciB2YWx1ZXM6IFtTVEFDS0VEXSBkdWFsICh0d28tbGluZQogKiB2YWx1ZXMsIHRoZSB0YWxsZXN0IHJhaWwgbGFuZXMpLCBbSU5MSU5FXSBkdWFsIChgcHJpbWFyeSBbc2Vjb25kYXJ5XWAgb24gb25lIGxpbmUsIHRoZSB3aWRlc3QKICogZm9vdGVyIGxpbmVzKSwgW1NJTkdMRV0gKHRoZSBkb2N1bWVudCdzIHByaW1hcnkgdW5pdCBvbmx5IOKAlCBubyBzZWNvbmRhcnkgdGVybSBhbnl3aGVyZSBvbiB0aGUKICogc2hlZXQpLgogKgogKiBUaGUgY2hvaWNlIGlzIG1hZGUgT05DRSBwZXIgc2hlZXQsIG5ldmVyIHBlciBsYWJlbCAoYGRvY3MvRHVhbFVuaXRTdGFja2luZ19QTEFOLm1kYCDCpzcpOiBhIHBhZ2UKICogd2l0aCBzb21lIHR3by1saW5lIGFuZCBzb21lIG9uZS1saW5lIHZhbHVlcywgb3Igc29tZSBkdWFsIGFuZCBzb21lIHNpbmdsZSB2YWx1ZXMsIHJlYWRzIGFzIGEKICogbWlzdGFrZS4KICovCmVudW0gY2xhc3MgU2hlZXREdWFsTW9kZSB7CiAgICBTVEFDS0VELAogICAgSU5MSU5FLAogICAgU0lOR0xFOwoKICAgIHZhbCBkdWFsOiBCb29sZWFuIGdldCgpID0gdGhpcyAhPSBTSU5HTEUKICAgIHZhbCBzdGFja2VkOiBCb29sZWFuIGdldCgpID0gdGhpcyA9PSBTVEFDS0VECgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgLyoqIFRoZSBtb2RlIGEgc2hlZXQgQVNLUyBmb3I6IHRoZSBkb2N1bWVudCdzIGR1YWwgZmxhZyBhbmQgdGhlIGR1YWwtdW5pdCBsYXlvdXQgcHJlZi4gKi8KICAgICAgICBmdW4gd2FudGVkKGR1YWw6IEJvb2xlYW4sIHN0YWNrZWQ6IEJvb2xlYW4pOiBTaGVldER1YWxNb2RlID0gd2hlbiB7CiAgICAgICAgICAgICFkdWFsIC0+IFNJTkdMRQogICAgICAgICAgICBzdGFja2VkIC0+IFNUQUNLRUQKICAgICAgICAgICAgZWxzZSAtPiBJTkxJTkUKICAgICAgICB9CiAgICB9Cn0KCi8qKgogKiBPbmUgc3RlcCBvZiB0aGUgY29uc29saWRhdGVkIHNoZWV0J3MgZ2l2ZS1iYWNrIG9yZGVyLCBlYWNoIHN0ZXAgZ2l2aW5nIG1vcmUgaGVpZ2h0IHRvIHRoZSBkcmF3bgogKiBzaGFmdCB0aGFuIHRoZSBvbmUgYmVmb3JlOiBbbW9kZV0gaXMgaG93IHRoZSBzaGVldCBwcmludHMgaXRzIHVuaXRzLCBbdGlnaHRGb290ZXJdIHdoZXRoZXIgdGhlCiAqIGZvb3RlciBtYXkgY2xvc2UgaXRzIGxpbmUgcGl0Y2ggdG8gYGZvb3RlckJsb2NrTWluSGVpZ2h0UHRgIHRvIG1ha2UgdGhlIHJvb20uCiAqCiAqIFRoZSBmb290ZXIgcGl0Y2ggZ2l2ZXMgQkVGT1JFIHRoZSBzZWNvbmRhcnkgdW5pdCBkb2VzOiBhIGR1YWwgZG9jdW1lbnQgcHJpbnRpbmcgb25lIHVuaXQgZGVwYXJ0cwogKiBmdXJ0aGVyIGZyb20gd2hhdCB3YXMgYXNrZWQgdGhhbiBhIHRpZ2h0ZXIgZm9vdGVyIGRvZXMuIFN0YWNraW5nIGlzIGdpdmVuIHVwIGJlZm9yZSBlaXRoZXIuCiAqLwplbnVtIGNsYXNzIFNoZWV0RmFsbGJhY2sodmFsIG1vZGU6IFNoZWV0RHVhbE1vZGUsIHZhbCB0aWdodEZvb3RlcjogQm9vbGVhbikgewogICAgU1RBQ0tFRChTaGVldER1YWxNb2RlLlNUQUNLRUQsIHRpZ2h0Rm9vdGVyID0gZmFsc2UpLAogICAgSU5MSU5FKFNoZWV0RHVhbE1vZGUuSU5MSU5FLCB0aWdodEZvb3RlciA9IGZhbHNlKSwKICAgIElOTElORV9USUdIVF9GT09URVIoU2hlZXREdWFsTW9kZS5JTkxJTkUsIHRpZ2h0Rm9vdGVyID0gdHJ1ZSksCiAgICBTSU5HTEUoU2hlZXREdWFsTW9kZS5TSU5HTEUsIHRpZ2h0Rm9vdGVyID0gdHJ1ZSksCn0KCi8qKgogKiBUaGUgc3RlcHMgYSBzaGVldCB0aGF0IHdhbnRzIFt3YW50ZWRdIG1heSBwcmludCBhdCwgaW4gZ2l2ZS1iYWNrIG9yZGVyIOKAlCBbd2FudGVkXSB1bnRpZ2h0ZW5lZAogKiBmaXJzdC4gQSBzaGVldCBuZXZlciBtb3ZlcyB0byBhIG1vZGUgcmljaGVyIHRoYW4gaXQgYXNrZWQgZm9yOyBhIHNpbmdsZS11bml0IHNoZWV0IGhhcyBvbmx5CiAqIFtTaGVldEZhbGxiYWNrLlNJTkdMRV0uCiAqLwpmdW4gc2hlZXRGYWxsYmFja3Mod2FudGVkOiBTaGVldER1YWxNb2RlKTogTGlzdDxTaGVldEZhbGxiYWNrPiA9CiAgICBTaGVldEZhbGxiYWNrLmVudHJpZXMuZmlsdGVyIHsgaXQubW9kZS5vcmRpbmFsID49IHdhbnRlZC5vcmRpbmFsIH0KCi8qKgogKiBUaGUgZmlyc3Qgc3RlcCBhdCBvciBhZnRlciBbd2FudGVkXSB3aG9zZSBsYXlvdXQgW2ZpdHNdIOKAlCBvbiB0aGUgY29uc29saWRhdGVkIHNoZWV0LCB0aGUgb25lIHRoYXQKICogc3RpbGwgYWZmb3JkcyB0aGUgZHJhd24gc2hhZnQgaXRzIGhlaWdodCBmbG9vci4gVGhlIGxhc3Qgc3RlcCBpcyB0YWtlbiB1bmFza2VkIHdoZW4gbm90aGluZwogKiBlYXJsaWVyIGZpdHMgKGl0IGdpdmVzIHRoZSBtb3N0IHJvb20gdGhlcmUgaXMpLCBzbyBbZml0c10gaXMgbmV2ZXIgY29uc3VsdGVkIGZvciBpdCBhbmQgYSBzaGVldAogKiB0aGF0IHdhbnRzIFtTaGVldER1YWxNb2RlLlNJTkdMRV0gZGVjaWRlcyBub3RoaW5nLiBUaGUgYGZpdHRlZFRleHRTY2FsZWAgcG9zdHVyZS4KICovCmZ1biBmaXR0ZWRTaGVldEZhbGxiYWNrKHdhbnRlZDogU2hlZXREdWFsTW9kZSwgZml0czogKFNoZWV0RmFsbGJhY2spIC0+IEJvb2xlYW4pOiBTaGVldEZhbGxiYWNrIHsKICAgIHZhbCBzdGVwcyA9IHNoZWV0RmFsbGJhY2tzKHdhbnRlZCkKICAgIHJldHVybiBzdGVwcy5maXJzdCB7IGl0ID09IHN0ZXBzLmxhc3QoKSB8fCBmaXRzKGl0KSB9Cn0K
+package com.android.shaftschematic.pdf
+
+/**
+ * How a consolidated sheet prints its dimension and footer values: [STACKED] dual (two-line
+ * values, the tallest rail lanes), [INLINE] dual (`primary [secondary]` on one line, the widest
+ * footer lines), [SINGLE] (the document's primary unit only — no secondary term anywhere on the
+ * sheet).
+ *
+ * The choice is made ONCE per sheet, never per label (`docs/DualUnitStacking_PLAN.md` §7): a page
+ * with some two-line and some one-line values, or some dual and some single values, reads as a
+ * mistake.
+ */
+enum class SheetDualMode {
+    STACKED,
+    INLINE,
+    SINGLE;
+
+    val dual: Boolean get() = this != SINGLE
+    val stacked: Boolean get() = this == STACKED
+
+    companion object {
+        /** The mode a sheet ASKS for: the document's dual flag and the dual-unit layout pref. */
+        fun wanted(dual: Boolean, stacked: Boolean): SheetDualMode = when {
+            !dual -> SINGLE
+            stacked -> STACKED
+            else -> INLINE
+        }
+    }
+}
+
+/**
+ * One step of the consolidated sheet's give-back order, each step giving more height to the drawn
+ * shaft than the one before: [mode] is how the sheet prints its units, [tightFooter] whether the
+ * footer may close its line pitch to `footerBlockMinHeightPt` to make the room.
+ *
+ * The footer pitch gives BEFORE the secondary unit does: a dual document printing one unit departs
+ * further from what was asked than a tighter footer does. Stacking is given up before either.
+ */
+enum class SheetFallback(val mode: SheetDualMode, val tightFooter: Boolean) {
+    STACKED(SheetDualMode.STACKED, tightFooter = false),
+    INLINE(SheetDualMode.INLINE, tightFooter = false),
+    INLINE_TIGHT_FOOTER(SheetDualMode.INLINE, tightFooter = true),
+    SINGLE(SheetDualMode.SINGLE, tightFooter = true),
+}
+
+/**
+ * The steps a sheet that wants [wanted] may print at, in give-back order — [wanted] untightened
+ * first. A sheet never moves to a mode richer than it asked for; a single-unit sheet has only
+ * [SheetFallback.SINGLE].
+ */
+fun sheetFallbacks(wanted: SheetDualMode): List<SheetFallback> =
+    SheetFallback.entries.filter { it.mode.ordinal >= wanted.ordinal }
+
+/**
+ * The first step at or after [wanted] whose layout [fits] — on the consolidated sheet, the one that
+ * still affords the drawn shaft its height floor. The last step is taken unasked when nothing
+ * earlier fits (it gives the most room there is), so [fits] is never consulted for it and a sheet
+ * that wants [SheetDualMode.SINGLE] decides nothing. The `fittedTextScale` posture.
+ */
+fun fittedSheetFallback(wanted: SheetDualMode, fits: (SheetFallback) -> Boolean): SheetFallback {
+    val steps = sheetFallbacks(wanted)
+    return steps.first { it == steps.last() || fits(it) }
+}

@@ -1,1 +1,86 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsCgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuQ29sb3JTY2hlbWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MuQ29sb3IKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MubGVycAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5sdW1pbmFuY2UKCi8qKgogKiBVc2VyLWZyaWVuZGx5IHByZXNldHMgZm9yIHByZXZpZXcgY29tcG9uZW50IGNvbG9ycy4KICoKICogSW1wb3J0YW50OiBUaGVzZSByZXNvbHZlIHRvIHRoZW1lIGNvbG9ycyAobm8gaGFyZC1jb2RlZCBwYWxldHRlKS4KICoKICogRGFyayBncm91bmQ6IGEgdHJhbnNsdWNlbnQgZmlsbCB0aGF0IHJlYWRzIG9uIGEgd2hpdGUgZ3JvdW5kIGFsbCBidXQgZGlzYXBwZWFycyBvbiBhIGRhcmsgb25lLAogKiBzbyBvbiBhIGRhcmsgZ3JvdW5kIChbaXNEYXJrUHJldmlld0dyb3VuZF0pIHRoZSBuZXV0cmFsIGdyZXlzIHNpdCBuZWFyZXIgdGhlIGZvcmVncm91bmQgYW5kCiAqIGV2ZXJ5IGZpbGwgYWxwaGEgcm91Z2hseSBkb3VibGVzIChbZmlsbEFscGhhXSkuIEEgbGlnaHQgZ3JvdW5kIHJlc29sdmVzIGV4YWN0bHkgYXMgaXQgYWx3YXlzCiAqIGhhcy4gVGhlIGRlY2lzaW9uIGtleXMgb24gdGhlIHNjaGVtZSdzIG93biBgc3VyZmFjZWAsIG5ldmVyIG9uIGEgdGhlbWUgZmxhZywgc28gdGhlCiAqIGhpZ2gtY29udHJhc3QgZGFyayBzY2hlbWUgdGFrZXMgaXQgdG9vLgogKi8KZW51bSBjbGFzcyBQcmV2aWV3Q29sb3JQcmVzZXQgewogICAgVFJBTlNQQVJFTlQsCiAgICBTVEFJTkxFU1MsCiAgICBTVEVFTCwKICAgIEJST05aRSwKICAgIENVU1RPTTsKCiAgICBmdW4gdWlMYWJlbCgpOiBTdHJpbmcgPSB3aGVuICh0aGlzKSB7CiAgICAgICAgVFJBTlNQQVJFTlQgLT4gIlRyYW5zcGFyZW50IgogICAgICAgIFNUQUlOTEVTUyAtPiAiU3RhaW5sZXNzIgogICAgICAgIFNURUVMIC0+ICJTdGVlbCIKICAgICAgICBCUk9OWkUgLT4gIkJyb256ZSIKICAgICAgICBDVVNUT00gLT4gIkN1c3RvbSIKICAgIH0KCiAgICBmdW4gcmVzb2x2ZShzY2hlbWU6IENvbG9yU2NoZW1lLCBjdXN0b21Sb2xlOiBQcmV2aWV3Q29sb3JSb2xlKTogQ29sb3IgewogICAgICAgIHZhbCBkYXJrID0gc2NoZW1lLmlzRGFya1ByZXZpZXdHcm91bmQoKQogICAgICAgIHJldHVybiB3aGVuICh0aGlzKSB7CiAgICAgICAgICAgIFRSQU5TUEFSRU5UIC0+IENvbG9yLlRyYW5zcGFyZW50CiAgICAgICAgICAgIC8vIE5ldXRyYWwgZ3JleXMgKHRoZW1lLWF3YXJlKTogaW50ZXJwb2xhdGUgYmV0d2VlbiBncm91bmQgYW5kIGZvcmVncm91bmQuCiAgICAgICAgICAgIFNUQUlOTEVTUyAtPiBsZXJwKHNjaGVtZS5zdXJmYWNlLCBzY2hlbWUub25TdXJmYWNlLCBpZiAoZGFyaykgU1RBSU5MRVNTX0xFUlBfREFSSyBlbHNlIFNUQUlOTEVTU19MRVJQX0xJR0hUKQogICAgICAgICAgICBTVEVFTCAtPiBsZXJwKHNjaGVtZS5zdXJmYWNlLCBzY2hlbWUub25TdXJmYWNlLCBpZiAoZGFyaykgU1RFRUxfTEVSUF9EQVJLIGVsc2UgU1RFRUxfTEVSUF9MSUdIVCkKICAgICAgICAgICAgLy8gV2FybSB0aW50OiB0ZXJ0aWFyeSBpcyB0aGUgc2NoZW1lJ3MgYnJvbnplLgogICAgICAgICAgICBCUk9OWkUgLT4gc2NoZW1lLnRlcnRpYXJ5CiAgICAgICAgICAgIENVU1RPTSAtPiBjdXN0b21Sb2xlLnJlc29sdmUoc2NoZW1lKQogICAgICAgIH0KICAgIH0KCiAgICAvKioKICAgICAqIFRoZSBhbHBoYSBhIGNvbXBvbmVudCBmaWxsIG9mIHRoaXMgcHJlc2V0IHRha2VzIGluIHRoZSBwcmV2aWV3IGFuZCB0aGUgdGVtcGxhdGUKICAgICAqIHRodW1ibmFpbHMg4oCUIHRoZSBPTkUgdGFibGUgYm90aCBjYWxsIHNpdGVzIHJlYWQuIFtmYWxsYmFja10gaXMgdGhlIHBlci1raW5kIGFscGhhIGEKICAgICAqIFtDVVNUT01dIGZpbGwgdGFrZXMgb24gYSBsaWdodCBncm91bmQ7IG9uIGEgZGFyayBncm91bmQgaXQgZG91YmxlcywgY2FwcGVkIGF0CiAgICAgKiBbQ1VTVE9NX0FMUEhBX0RBUktfTUFYXS4KICAgICAqLwogICAgZnVuIGZpbGxBbHBoYShkYXJrR3JvdW5kOiBCb29sZWFuLCBmYWxsYmFjazogRmxvYXQpOiBGbG9hdCA9IHdoZW4gKHRoaXMpIHsKICAgICAgICBUUkFOU1BBUkVOVCAtPiAwZgogICAgICAgIFNURUVMIC0+IGlmIChkYXJrR3JvdW5kKSAwLjM0ZiBlbHNlIDAuMThmCiAgICAgICAgU1RBSU5MRVNTIC0+IGlmIChkYXJrR3JvdW5kKSAwLjI4ZiBlbHNlIDAuMTRmCiAgICAgICAgLy8gRGFyazogbGFpZCBvdmVyIHRoZSBzaGFmdCBncmV5LCBhIHRoaW5uZXIgYnJvbnplIG1peGVkIGRvd24gdG8ga2hha2kuCiAgICAgICAgQlJPTlpFIC0+IGlmIChkYXJrR3JvdW5kKSBCUk9OWkVfQUxQSEFfREFSSyBlbHNlIDAuMTZmCiAgICAgICAgQ1VTVE9NIC0+IGlmIChkYXJrR3JvdW5kKSAoZmFsbGJhY2sgKiAyZikuY29lcmNlQXRNb3N0KENVU1RPTV9BTFBIQV9EQVJLX01BWCkgZWxzZSBmYWxsYmFjawogICAgfQoKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIGNvbnN0IHZhbCBTVEFJTkxFU1NfTEVSUF9MSUdIVCA9IDAuNTBmCiAgICAgICAgY29uc3QgdmFsIFNURUVMX0xFUlBfTElHSFQgPSAwLjc1ZgogICAgICAgIGNvbnN0IHZhbCBTVEFJTkxFU1NfTEVSUF9EQVJLID0gMC42OGYKICAgICAgICBjb25zdCB2YWwgU1RFRUxfTEVSUF9EQVJLID0gMC45MGYKICAgICAgICBjb25zdCB2YWwgQ1VTVE9NX0FMUEhBX0RBUktfTUFYID0gMC40NWYKICAgICAgICBjb25zdCB2YWwgQlJPTlpFX0FMUEhBX0RBUksgPSAwLjU2ZgogICAgfQp9CgovKioKICogVGhlIG9wYXF1ZSBncmV5IHRoZSBzaGFmdCBpdHNlbGYgdGFrZXMgaW4gdGhlIHByZXZpZXcgb24gYSBkYXJrIGdyb3VuZCwgb3IgYG51bGxgIG9uIGEgbGlnaHQKICogb25lLiBPbiBhIGxpZ2h0IGdyb3VuZCBhbiB1bnNoYWRlZCBjb21wb25lbnQgaXMgYW4gZW1wdHkgb3V0bGluZSDigJQgdGhlIGdyb3VuZCBzaG93cyB0aHJvdWdoIGFuZAogKiByZWFkcyBhcyBwYXBlci4gT24gYSBkYXJrIGdyb3VuZCB0aGUgc2FtZSBlbXB0eSBvdXRsaW5lIHJlYWRzIGFzIGEgaG9sZSBpbiB0aGUgYXBwIGJhY2tncm91bmQsCiAqIHNvIGV2ZXJ5IGNvbXBvbmVudCBzdGFuZHMgb24gdGhpcyBncmV5IGFuZCBhIHNoYWRlZCBvbmUgbGF5cyBpdHMga2luZCBmaWxsIG92ZXIgaXQKICogKG9uLWRldmljZSByZXBvcnQ6IHRoZSBzaGFmdCBibGVuZGVkIGludG8gdGhlIGRhcmsgYmFja2dyb3VuZCkuCiAqLwpmdW4gQ29sb3JTY2hlbWUucHJldmlld1NoYWZ0R3JleSgpOiBDb2xvcj8gPQogICAgaWYgKGlzRGFya1ByZXZpZXdHcm91bmQoKSkgbGVycChzdXJmYWNlLCBvblN1cmZhY2UsIFNIQUZUX0dSRVlfTEVSUF9EQVJLKSBlbHNlIG51bGwKCi8qKiBIb3cgZmFyIGZyb20gdGhlIGRhcmsgZ3JvdW5kIHRvd2FyZCB0aGUgZm9yZWdyb3VuZCB0aGUgcHJldmlldydzIHNoYWZ0IGdyZXkgc2l0cy4gKi8KY29uc3QgdmFsIFNIQUZUX0dSRVlfTEVSUF9EQVJLID0gMC4zOGYKCi8qKiBXaGV0aGVyIHRoaXMgc2NoZW1lJ3MgcHJldmlldyBncm91bmQgaXMgZGFyayDigJQgdGhlIHN3aXRjaCBmb3IgdGhlIGRhcmstZ3JvdW5kIHByZXNldCBydWxlLiAqLwpmdW4gQ29sb3JTY2hlbWUuaXNEYXJrUHJldmlld0dyb3VuZCgpOiBCb29sZWFuID0gc3VyZmFjZS5sdW1pbmFuY2UoKSA8IDAuNWYK
+package com.android.shaftschematic.util
+
+import androidx.compose.material3.ColorScheme
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.lerp
+import androidx.compose.ui.graphics.luminance
+
+/**
+ * User-friendly presets for preview component colors.
+ *
+ * Important: These resolve to theme colors (no hard-coded palette).
+ *
+ * Dark ground: a translucent fill that reads on a white ground all but disappears on a dark one,
+ * so on a dark ground ([isDarkPreviewGround]) the neutral greys sit nearer the foreground and
+ * every fill alpha roughly doubles ([fillAlpha]). A light ground resolves exactly as it always
+ * has. The decision keys on the scheme's own `surface`, never on a theme flag, so the
+ * high-contrast dark scheme takes it too.
+ */
+enum class PreviewColorPreset {
+    TRANSPARENT,
+    STAINLESS,
+    STEEL,
+    BRONZE,
+    CUSTOM;
+
+    fun uiLabel(): String = when (this) {
+        TRANSPARENT -> "Transparent"
+        STAINLESS -> "Stainless"
+        STEEL -> "Steel"
+        BRONZE -> "Bronze"
+        CUSTOM -> "Custom"
+    }
+
+    fun resolve(scheme: ColorScheme, customRole: PreviewColorRole): Color {
+        val dark = scheme.isDarkPreviewGround()
+        return when (this) {
+            TRANSPARENT -> Color.Transparent
+            // Neutral greys (theme-aware): interpolate between ground and foreground.
+            STAINLESS -> lerp(scheme.surface, scheme.onSurface, if (dark) STAINLESS_LERP_DARK else STAINLESS_LERP_LIGHT)
+            STEEL -> lerp(scheme.surface, scheme.onSurface, if (dark) STEEL_LERP_DARK else STEEL_LERP_LIGHT)
+            // Warm tint: tertiary is the scheme's bronze.
+            BRONZE -> scheme.tertiary
+            CUSTOM -> customRole.resolve(scheme)
+        }
+    }
+
+    /**
+     * The alpha a component fill of this preset takes in the preview and the template
+     * thumbnails — the ONE table both call sites read. [fallback] is the per-kind alpha a
+     * [CUSTOM] fill takes on a light ground; on a dark ground it doubles, capped at
+     * [CUSTOM_ALPHA_DARK_MAX].
+     */
+    fun fillAlpha(darkGround: Boolean, fallback: Float): Float = when (this) {
+        TRANSPARENT -> 0f
+        STEEL -> if (darkGround) 0.34f else 0.18f
+        STAINLESS -> if (darkGround) 0.28f else 0.14f
+        // Dark: laid over the shaft grey, a thinner bronze mixed down to khaki.
+        BRONZE -> if (darkGround) BRONZE_ALPHA_DARK else 0.16f
+        CUSTOM -> if (darkGround) (fallback * 2f).coerceAtMost(CUSTOM_ALPHA_DARK_MAX) else fallback
+    }
+
+    companion object {
+        const val STAINLESS_LERP_LIGHT = 0.50f
+        const val STEEL_LERP_LIGHT = 0.75f
+        const val STAINLESS_LERP_DARK = 0.68f
+        const val STEEL_LERP_DARK = 0.90f
+        const val CUSTOM_ALPHA_DARK_MAX = 0.45f
+        const val BRONZE_ALPHA_DARK = 0.56f
+    }
+}
+
+/**
+ * The opaque grey the shaft itself takes in the preview on a dark ground, or `null` on a light
+ * one. On a light ground an unshaded component is an empty outline — the ground shows through and
+ * reads as paper. On a dark ground the same empty outline reads as a hole in the app background,
+ * so every component stands on this grey and a shaded one lays its kind fill over it
+ * (on-device report: the shaft blended into the dark background).
+ */
+fun ColorScheme.previewShaftGrey(): Color? =
+    if (isDarkPreviewGround()) lerp(surface, onSurface, SHAFT_GREY_LERP_DARK) else null
+
+/** How far from the dark ground toward the foreground the preview's shaft grey sits. */
+const val SHAFT_GREY_LERP_DARK = 0.38f
+
+/** Whether this scheme's preview ground is dark — the switch for the dark-ground preset rule. */
+fun ColorScheme.isDarkPreviewGround(): Boolean = surface.luminance() < 0.5f

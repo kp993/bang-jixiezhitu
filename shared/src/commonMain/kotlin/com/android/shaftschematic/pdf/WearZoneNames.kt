@@ -1,1 +1,99 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5wZGYKCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZW9tLkJlbG93U2hhZnRMYWJlbExheW91dAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2VvbS5XZWFyQXJlYVNwYW4KaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLldlYXJTcG90CmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbC5pc05hbWVkWm9uZQoKLyoqCiAqIFdoZXJlIHRoZSB3ZWFyIHNoZWV0IHByaW50cyBhIHdlYXIgem9uZSdzIG5hbWUgKGBXZWFyU3BvdC5sYWJlbGAg4oCUIG9uLWRldmljZSByZXF1ZXN0OiB3ZWFyIG9uCiAqIHBhY2tpbmcgb3IgYSBncm91bmRpbmcgc3RyYXAsIHdoZXJlIHRoZXJlIGlzIG5vIGxpbmVyKS4gVHdvIHBsYWNlcywgYm90aCBvbiB0aGUgV0VBUiBzaGVldCBvbmx5OgogKiAgLSBhZnRlciBpdHMgaG9zdCdzIG5hbWUgaW4gdGhlIGRldGFpbCBzdHJpcCB0aXRsZSDigJQgIkJhcmUgc2hhZnQgKFBhY2tpbmcpIiDigJQgdGhyb3VnaAogKiAgICBbd2l0aFdlYXJab25lTmFtZXNdLCBzbyB0aGUgc3RyaXAgc2F5cyB3aGF0IHRoZSB6b25lIGlzOwogKiAgLSBmb3IgYSB6b25lIG9uIGEgQk9EWSwgdW5kZXIgaXRzIGJhbmQgb24gdGhlIG1haW4gcHJvZmlsZSwgaW4gdGhlIGxpbmVyLW5hbWVzIHJvdyDigJQKICogICAgW3BsYWNlV2VhclpvbmVOYW1lc10sIHRocm91Z2ggdGhlIHNjaGVtYXRpYydzIG93biBiZWxvdy1zaGFmdCBjb2xsaXNpb24gZW5naW5lCiAqICAgIChbQmVsb3dTaGFmdExhYmVsTGF5b3V0XSksIHNsaWRpbmcgYWxvbmcgaXRzIGhvc3QgcGFydCBjbGVhciBvZiB0aGUgbGluZXIgbmFtZXMgYW5kIG9mIHRoZQogKiAgICDDmCBjYWxsb3V0IGxlYWRlcnMgdGhhdCBkcm9wIHRocm91Z2ggdGhhdCByb3cuIEEgTElORVIncyB6b25lIHByaW50cyBvbmx5IGluIGl0cyBzdHJpcCB0aXRsZToKICogICAgdGhlIGxpbmVyJ3Mgb3duIG5hbWUgaG9sZHMgdGhhdCBzcG90IG9uIHRoZSBwcm9maWxlLCBhbmQgdGhlIGxpbmVyIGFsd2F5cyBoYXMgYSBzdHJpcC4KICogQW4gdW5uYW1lZCBhcmVhIHByaW50cyBleGFjdGx5IGFzIGJlZm9yZSwgYW5kIGEgc2hlZXQgd2l0aCBubyBuYW1lZCBhcmVhIGlzIGJ5dGUtaWRlbnRpY2FsLgogKi8KCi8qKgogKiBbdGl0bGVzXSB3aXRoIGVhY2ggaG9zdCdzIHpvbmUgbmFtZXMgYXBwZW5kZWQgaW4gcGFyZW50aGVzZXMg4oCUICJCYXJlIHNoYWZ0IChQYWNraW5nKSIsIG9yCiAqICJBRlQgTGluZXIgKFNlYWwsIEdyb3VuZGluZyBzdHJhcCkiIGZvciBzZXZlcmFsIOKAlCBpbiByZWNvcmQgb3JkZXIsIGVhY2ggZGlzdGluY3QgbmFtZSBvbmNlLiBBCiAqIGhvc3Qgd2l0aCBubyBuYW1lZCBhcmVhIGtlZXBzIGl0cyB0aXRsZSB1bmNoYW5nZWQuCiAqLwpmdW4gd2l0aFdlYXJab25lTmFtZXModGl0bGVzOiBNYXA8U3RyaW5nLCBTdHJpbmc+LCBzcG90czogTGlzdDxXZWFyU3BvdD4pOiBNYXA8U3RyaW5nLCBTdHJpbmc+IHsKICAgIHZhbCBuYW1lc0J5SG9zdCA9IHNwb3RzLmZpbHRlciB7IGl0LmlzTmFtZWRab25lIH0KICAgICAgICAuZ3JvdXBCeSB7IGl0LmxpbmVySWQgfQogICAgICAgIC5tYXBWYWx1ZXMgeyAoXywgcykgLT4gcy5tYXAgeyBpdC5sYWJlbC50cmltKCkgfS5kaXN0aW5jdCgpIH0KICAgIGlmIChuYW1lc0J5SG9zdC5pc0VtcHR5KCkpIHJldHVybiB0aXRsZXMKICAgIHJldHVybiB0aXRsZXMubWFwVmFsdWVzIHsgKGlkLCB0aXRsZSkgLT4KICAgICAgICB2YWwgbmFtZXMgPSBuYW1lc0J5SG9zdFtpZF0gPzogcmV0dXJuQG1hcFZhbHVlcyB0aXRsZQogICAgICAgICIkdGl0bGUgKCR7bmFtZXMuam9pblRvU3RyaW5nKCIsICIpfSkiCiAgICB9Cn0KCi8qKgogKiBPbmUgem9uZSBuYW1lIHRvIHBsYWNlIHVuZGVyIHRoZSBtYWluIHByb2ZpbGU6IGl0cyB0ZXh0LCBtZWFzdXJlZCB3aWR0aCwgZHJhd24gYmFuZCB4IChpdCBpcwogKiBjZW50cmVkIHVuZGVyIHRoZSBiYW5kKSBhbmQgdGhlIHggaXQgbWF5IHNsaWRlIHdpdGhpbiDigJQgaXRzIGhvc3QgcGFydCdzIGRyYXduIHNwYW4uCiAqLwpkYXRhIGNsYXNzIFdlYXJab25lTmFtZVJlcXVlc3QoCiAgICB2YWwgdGV4dDogU3RyaW5nLAogICAgdmFsIHdpZHRoOiBGbG9hdCwKICAgIHZhbCBiYW5kTGVmdFg6IEZsb2F0LAogICAgdmFsIGJhbmRSaWdodFg6IEZsb2F0LAogICAgdmFsIHNsaWRlTGVmdFg6IEZsb2F0ID0gYmFuZExlZnRYLAogICAgdmFsIHNsaWRlUmlnaHRYOiBGbG9hdCA9IGJhbmRSaWdodFgsCikKCi8qKiBXaGVyZSBhIHpvbmUgbmFtZSBsYW5kZWQ6IGl0cyBsZWZ0IGVkZ2U7IFtmaXR0ZWRdIGZhbHNlIHdoZW4gaXQgb3ZlcmxhcHMgd2hhdCBpdCBjb3VsZCBub3QgY2xlYXIuICovCmRhdGEgY2xhc3MgV2VhclpvbmVOYW1lUGxhY2VtZW50KHZhbCB0ZXh0OiBTdHJpbmcsIHZhbCBsZWZ0OiBGbG9hdCwgdmFsIGZpdHRlZDogQm9vbGVhbikKCi8qKgogKiBUaGUgem9uZSBuYW1lcycgbGVmdCBlZGdlcyBpbiB0aGUgT05FIG5hbWVzIHJvdzogZWFjaCBjZW50cmVkIHVuZGVyIGl0cyBiYW5kLCBmcmVlIHRvIHNsaWRlCiAqIGFsb25nIGl0cyBob3N0IHBhcnQgKHdpZGVuZWQgdG8gaG9sZCB0aGUgY2VudHJlZCBuYW1lKSB0byBjbGVhciBbb2NjdXBpZWRYXSDigJQgdGhlIGxpbmVyIG5hbWVzCiAqIGFscmVhZHkgaW4gdGhlIHJvdyBhbmQgdGhlIMOYIGxlYWRlcnMgY3Jvc3NpbmcgaXQg4oCUIGFuZCBlYWNoIG90aGVyLCBoZWxkIGluc2lkZSBgW2xvWCwgaGlYXWAKICogKGNsZWFyIG9mIHRoZSAi4oaQIEFGVCIgLyAiRldEIOKGkiIgbWFya3MpLgogKiBBIG5hbWUgdGhhdCBmaXRzIG5vd2hlcmUga2VlcHMgaXRzIGNlbnRyZWQgc3BvdCAodGhlIGVuZ2luZSdzIGxlYXN0LWJhZCBydWxlKSDigJQgbmV2ZXIgZHJvcHBlZC4KICovCmZ1biBwbGFjZVdlYXJab25lTmFtZXMoCiAgICByZXF1ZXN0czogTGlzdDxXZWFyWm9uZU5hbWVSZXF1ZXN0PiwKICAgIG9jY3VwaWVkWDogTGlzdDxDbG9zZWRGbG9hdGluZ1BvaW50UmFuZ2U8RmxvYXQ+PiwKICAgIGxvWDogRmxvYXQsCiAgICBoaVg6IEZsb2F0LAopOiBMaXN0PFdlYXJab25lTmFtZVBsYWNlbWVudD4gewogICAgaWYgKHJlcXVlc3RzLmlzRW1wdHkoKSkgcmV0dXJuIGVtcHR5TGlzdCgpCiAgICB2YWwgcm93ID0gQmVsb3dTaGFmdExhYmVsTGF5b3V0LlJvd0JhbmQodG9wID0gMGYsIGJvdHRvbSA9IDFmKQogICAgdmFsIGVuZ2luZVJlcXVlc3RzID0gcmVxdWVzdHMubWFwIHsgciAtPgogICAgICAgIHZhbCBjZW50cmVkTGVmdCA9IHdlYXJQcm9maWxlTmFtZUNlbnRlclgoKHIuYmFuZExlZnRYICsgci5iYW5kUmlnaHRYKSAqIDAuNWYsIHIud2lkdGgsIGxvWCwgaGlYKSAtIHIud2lkdGggKiAwLjVmCiAgICAgICAgQmVsb3dTaGFmdExhYmVsTGF5b3V0LlJlcXVlc3QoCiAgICAgICAgICAgIHdpZHRoID0gci53aWR0aCwKICAgICAgICAgICAgcHJlZmVycmVkTGVmdCA9IGNlbnRyZWRMZWZ0LAogICAgICAgICAgICBtaW5MZWZ0ID0gbWluT2Yoci5zbGlkZUxlZnRYLCBjZW50cmVkTGVmdCkuY29lcmNlQXRMZWFzdChsb1gpLAogICAgICAgICAgICBtYXhSaWdodCA9IG1heE9mKHIuc2xpZGVSaWdodFgsIGNlbnRyZWRMZWZ0ICsgci53aWR0aCkuY29lcmNlQXRNb3N0KGhpWCksCiAgICAgICAgKQogICAgfQogICAgdmFsIG9ic3RhY2xlcyA9IG9jY3VwaWVkWC5tYXAgeyBCZWxvd1NoYWZ0TGFiZWxMYXlvdXQuQm94KGl0LnN0YXJ0LCBpdC5lbmRJbmNsdXNpdmUsIHJvdy50b3AsIHJvdy5ib3R0b20pIH0KICAgIHZhbCBwbGFjZWQgPSBCZWxvd1NoYWZ0TGFiZWxMYXlvdXQucGxhY2UoZW5naW5lUmVxdWVzdHMsIG9ic3RhY2xlcywgbGlzdE9mKHJvdykpCiAgICByZXR1cm4gcmVxdWVzdHMuaW5kaWNlcy5tYXAgeyBpIC0+IFdlYXJab25lTmFtZVBsYWNlbWVudChyZXF1ZXN0c1tpXS50ZXh0LCBwbGFjZWRbaV0ubGVmdCwgcGxhY2VkW2ldLmZpdHRlZCkgfQp9CgovKiogVGhlIG5hbWVkIFtzcGFuc10gb24gQk9ESUVTIGFzIHJlcXVlc3RzLCBpbiByZWNvcmQgb3JkZXIgKFtzcG90c10gaG9sZHMgZWFjaCBzcGFuJ3MgYXJlYSkuICovCmZ1biB3ZWFyWm9uZU5hbWVSZXF1ZXN0cygKICAgIHNwYW5zOiBMaXN0PFdlYXJBcmVhU3Bhbj4sCiAgICBzcG90czogTGlzdDxXZWFyU3BvdD4sCiAgICB4QXQ6IChGbG9hdCkgLT4gRmxvYXQsCiAgICBtZWFzdXJlOiAoU3RyaW5nKSAtPiBGbG9hdCwKKTogTGlzdDxXZWFyWm9uZU5hbWVSZXF1ZXN0PiB7CiAgICB2YWwgYnlJZCA9IHNwb3RzLmFzc29jaWF0ZUJ5IHsgaXQuaWQgfQogICAgcmV0dXJuIHNwYW5zLm1hcE5vdE51bGwgeyBzcGFuIC0+CiAgICAgICAgdmFsIHNwb3QgPSBieUlkW3NwYW4uc3BvdElkXSA/OiByZXR1cm5AbWFwTm90TnVsbCBudWxsCiAgICAgICAgaWYgKCFzcG90LmlzTmFtZWRab25lIHx8IHNwYW4uaG9zdC5pc0xpbmVyKSByZXR1cm5AbWFwTm90TnVsbCBudWxsCiAgICAgICAgdmFsIHRleHQgPSBzcG90LmxhYmVsLnRyaW0oKQogICAgICAgIFdlYXJab25lTmFtZVJlcXVlc3QoCiAgICAgICAgICAgIHRleHQsIG1lYXN1cmUodGV4dCksIHhBdChzcGFuLnN0YXJ0TW0pLCB4QXQoc3Bhbi5lbmRNbSksCiAgICAgICAgICAgIHNsaWRlTGVmdFggPSB4QXQoc3Bhbi5ob3N0LnN0YXJ0TW0pLCBzbGlkZVJpZ2h0WCA9IHhBdChzcGFuLmhvc3Quc3RhcnRNbSArIHNwYW4uaG9zdC5sZW5ndGhNbSksCiAgICAgICAgKQogICAgfQp9Cg==
+package com.android.shaftschematic.pdf
+
+import com.android.shaftschematic.geom.BelowShaftLabelLayout
+import com.android.shaftschematic.geom.WearAreaSpan
+import com.android.shaftschematic.model.WearSpot
+import com.android.shaftschematic.model.isNamedZone
+
+/**
+ * Where the wear sheet prints a wear zone's name (`WearSpot.label` — on-device request: wear on
+ * packing or a grounding strap, where there is no liner). Two places, both on the WEAR sheet only:
+ *  - after its host's name in the detail strip title — "Bare shaft (Packing)" — through
+ *    [withWearZoneNames], so the strip says what the zone is;
+ *  - for a zone on a BODY, under its band on the main profile, in the liner-names row —
+ *    [placeWearZoneNames], through the schematic's own below-shaft collision engine
+ *    ([BelowShaftLabelLayout]), sliding along its host part clear of the liner names and of the
+ *    Ø callout leaders that drop through that row. A LINER's zone prints only in its strip title:
+ *    the liner's own name holds that spot on the profile, and the liner always has a strip.
+ * An unnamed area prints exactly as before, and a sheet with no named area is byte-identical.
+ */
+
+/**
+ * [titles] with each host's zone names appended in parentheses — "Bare shaft (Packing)", or
+ * "AFT Liner (Seal, Grounding strap)" for several — in record order, each distinct name once. A
+ * host with no named area keeps its title unchanged.
+ */
+fun withWearZoneNames(titles: Map<String, String>, spots: List<WearSpot>): Map<String, String> {
+    val namesByHost = spots.filter { it.isNamedZone }
+        .groupBy { it.linerId }
+        .mapValues { (_, s) -> s.map { it.label.trim() }.distinct() }
+    if (namesByHost.isEmpty()) return titles
+    return titles.mapValues { (id, title) ->
+        val names = namesByHost[id] ?: return@mapValues title
+        "$title (${names.joinToString(", ")})"
+    }
+}
+
+/**
+ * One zone name to place under the main profile: its text, measured width, drawn band x (it is
+ * centred under the band) and the x it may slide within — its host part's drawn span.
+ */
+data class WearZoneNameRequest(
+    val text: String,
+    val width: Float,
+    val bandLeftX: Float,
+    val bandRightX: Float,
+    val slideLeftX: Float = bandLeftX,
+    val slideRightX: Float = bandRightX,
+)
+
+/** Where a zone name landed: its left edge; [fitted] false when it overlaps what it could not clear. */
+data class WearZoneNamePlacement(val text: String, val left: Float, val fitted: Boolean)
+
+/**
+ * The zone names' left edges in the ONE names row: each centred under its band, free to slide
+ * along its host part (widened to hold the centred name) to clear [occupiedX] — the liner names
+ * already in the row and the Ø leaders crossing it — and each other, held inside `[loX, hiX]`
+ * (clear of the "← AFT" / "FWD →" marks).
+ * A name that fits nowhere keeps its centred spot (the engine's least-bad rule) — never dropped.
+ */
+fun placeWearZoneNames(
+    requests: List<WearZoneNameRequest>,
+    occupiedX: List<ClosedFloatingPointRange<Float>>,
+    loX: Float,
+    hiX: Float,
+): List<WearZoneNamePlacement> {
+    if (requests.isEmpty()) return emptyList()
+    val row = BelowShaftLabelLayout.RowBand(top = 0f, bottom = 1f)
+    val engineRequests = requests.map { r ->
+        val centredLeft = wearProfileNameCenterX((r.bandLeftX + r.bandRightX) * 0.5f, r.width, loX, hiX) - r.width * 0.5f
+        BelowShaftLabelLayout.Request(
+            width = r.width,
+            preferredLeft = centredLeft,
+            minLeft = minOf(r.slideLeftX, centredLeft).coerceAtLeast(loX),
+            maxRight = maxOf(r.slideRightX, centredLeft + r.width).coerceAtMost(hiX),
+        )
+    }
+    val obstacles = occupiedX.map { BelowShaftLabelLayout.Box(it.start, it.endInclusive, row.top, row.bottom) }
+    val placed = BelowShaftLabelLayout.place(engineRequests, obstacles, listOf(row))
+    return requests.indices.map { i -> WearZoneNamePlacement(requests[i].text, placed[i].left, placed[i].fitted) }
+}
+
+/** The named [spans] on BODIES as requests, in record order ([spots] holds each span's area). */
+fun wearZoneNameRequests(
+    spans: List<WearAreaSpan>,
+    spots: List<WearSpot>,
+    xAt: (Float) -> Float,
+    measure: (String) -> Float,
+): List<WearZoneNameRequest> {
+    val byId = spots.associateBy { it.id }
+    return spans.mapNotNull { span ->
+        val spot = byId[span.spotId] ?: return@mapNotNull null
+        if (!spot.isNamedZone || span.host.isLiner) return@mapNotNull null
+        val text = spot.label.trim()
+        WearZoneNameRequest(
+            text, measure(text), xAt(span.startMm), xAt(span.endMm),
+            slideLeftX = xAt(span.host.startMm), slideRightX = xAt(span.host.startMm + span.host.lengthMm),
+        )
+    }
+}

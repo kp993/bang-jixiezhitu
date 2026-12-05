@@ -1,1 +1,191 @@
-Ly8gZmlsZTogc2hhcmVkL3NyYy9jb21tb25NYWluL2tvdGxpbi9jb20vYW5kcm9pZC9zaGFmdHNjaGVtYXRpYy91aS9yZXNvbHZlZC9TdXJmYWNlU2Vncy5rdApwYWNrYWdlIGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnVpLnJlc29sdmVkCgppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2VvbS5TdXJmYWNlUG9pbnQKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLmdlb20uU3VyZmFjZVNlZwppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2VvbS5VTkRFUkNVVF9UT1VDSF9FUFNfTU0KaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLmdlb20uVW5kZXJjdXRCbGVuZEN1cnZlCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZW9tLmJsZW5kUG9seWxpbmUKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLmdlb20udGhyZWFkU3VyZmFjZVNlZ3MKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLkxpbmVyQXV0aG9yZWRSZWZlcmVuY2UKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLkxpbmVyU2hvdWxkZXIKaW1wb3J0IGtvdGxpbi5tYXRoLmFicwoKLyoqCiAqIE1hcCByZXNvbHZlZCBjb21wb25lbnRzIHRvIHRoZWlyIG91dGVyLXN1cmZhY2UgY29udHJpYnV0aW9ucwogKiAoYGdlb20vU3VyZmFjZVByb2ZpbGVNYXRoLmt0YCdzIFtTdXJmYWNlU2VnXSkgZm9yIHN1cmZhY2UtZW52ZWxvcGUgbWF0aCDigJQgdGhlIHNpbmdsZQogKiBzaGFyZWQgbWFwcGluZyB1c2VkIGJ5IGV2ZXJ5IHVuZGVyY3V0IGRyYXcgc2l0ZSAoY2FudmFzIG92ZXJsYXkgYW5kIFBERiksIHNvIHRoZSB0d28KICogY29tcHV0ZSB0aGUgaWRlbnRpY2FsIGxvY2FsIHN1cmZhY2UgYnkgY29uc3RydWN0aW9uLgogKgogKiAtIEJvZGllcyBjb250cmlidXRlIGEgY29uc3RhbnQgw5g7IHdoZXJlIGEgbGluZXIgb3ZlcmxhcHMgYSBib2R5IHRoZSBlbnZlbG9wZSdzIG1heC13aW5zCiAqICAgcnVsZSBtYWtlcyB0aGUgbGluZXIgdGhlIHN1cmZhY2UsIG1hdGNoaW5nIHRoZSBkcmF3biBwcm9maWxlLgogKiAtIExpbmVycyBjb250cmlidXRlIGEgY29uc3RhbnQgw5gsIG9yIHRoZSBzdGVwcGVkIHJ1biBvZiBbbGluZXJTdXJmYWNlU2Vnc10gd2hlbiBzaG91bGRlcmVkLgogKiAtIFRhcGVycyBjb250cmlidXRlIHRoZWlyIGxpbmVhciDDmCBydW4uCiAqIC0gVGhyZWFkcyBjb250cmlidXRlIHRoZWlyIG1ham9yLcOYIGVudmVsb3BlICh0aGUgZHJhd24gaGF0Y2hlZCBvdXRsaW5lKSwgYW5kIGEgcmVsaWV2ZWQKICogICB0aHJlYWQgaXRzIGdyb292ZSBhdCB0aGUgcmVsaWVmIMOYIGJlc2lkZXMg4oCUIFt0aHJlYWRTdXJmYWNlU2Vnc10sIGF0IFRSVUUgc3RvcmVkIG1tLCBjbGFtcGVkCiAqICAgZXhhY3RseSBhcyBkcmF3bi4KICogLSBDb3VwbGVyIGJvbHQgc2xvdHMgYXJlIHJhZGlhbCBjdXRvdXRzLCBub3Qgc3VyZmFjZSBtYXRlcmlhbCDigJQgc2tpcHBlZC4KICoKICogW2JsZW5kc10gcmVmaW5lcyBhIGJsZW5kZWQgYm9keSBmYWNlIGludG8gaXRzIGN1cnZlIGluc3RlYWQgb2YgYSBzcXVhcmUgc3RlcCwgc28gYSBjdXQgb3IgYQogKiByZWFkaW5nIHRoYXQgbGFuZHMgaW4gdGhlIHRyYW5zaXRpb24gc2VlcyB0aGUgZGlhbWV0ZXIgYWN0dWFsbHkgdGhlcmUuIFRoZSBjdXJ2ZSBpcyBzYW1wbGVkCiAqIGF0IGl0cyBUUlVFIG1tIHNwYW4g4oCUIHRoZSBkcmF3bi13aWR0aCBmbG9vciB0aGF0IGtlZXBzIGEgc2hvcnQgYmxlbmQgdmlzaWJsZSBvbiBwYXBlciBpcyBhCiAqIGRyYXdpbmcgZXhhZ2dlcmF0aW9uIGFuZCBtdXN0IG5ldmVyIHJlYWNoIGdlb21ldHJ5LiBQYXNzaW5nIG5vbmUgKHRoZSBkZWZhdWx0KSB5aWVsZHMgc3F1YXJlCiAqIGZhY2VzLCB3aGljaCBpcyB3aGF0IFtib2R5QmxlbmRzXSBpdHNlbGYgbmVlZHMgd2hlbiBpdCBsb29rcyB1cCB3aGF0IGVhY2ggZmFjZSBzdGVwcyB0by4KICovCmZ1biBzdXJmYWNlU2Vnc0Zyb20oCiAgICBjb21wb25lbnRzOiBMaXN0PFJlc29sdmVkQ29tcG9uZW50PiwKICAgIGJsZW5kczogTGlzdDxCb2R5QmxlbmQ+ID0gZW1wdHlMaXN0KCksCik6IExpc3Q8U3VyZmFjZVNlZz4gPQogICAgY29tcG9uZW50cy5mbGF0TWFwIHsgYyAtPgogICAgICAgIHdoZW4gKGMpIHsKICAgICAgICAgICAgaXMgUmVzb2x2ZWRCb2R5IC0+IGJsZW5kZWRCb2R5U2VncyhjLCBibGVuZHMpCiAgICAgICAgICAgIGlzIFJlc29sdmVkTGluZXIgLT4KICAgICAgICAgICAgICAgIGxpbmVyU3VyZmFjZVNlZ3MoYy5zdGFydE1tUGh5c2ljYWwsIGMuZW5kTW1QaHlzaWNhbCwgYy5vZE1tLCBjLnNob3VsZGVyQWZ0LCBjLnNob3VsZGVyRndkKQogICAgICAgICAgICBpcyBSZXNvbHZlZFRhcGVyIC0+IGxpc3RPZihTdXJmYWNlU2VnKGMuc3RhcnRNbVBoeXNpY2FsLCBjLmVuZE1tUGh5c2ljYWwsIGMuc3RhcnREaWFNbSwgYy5lbmREaWFNbSkpCiAgICAgICAgICAgIGlzIFJlc29sdmVkVGhyZWFkIC0+IHRocmVhZFN1cmZhY2VTZWdzKAogICAgICAgICAgICAgICAgYy5zdGFydE1tUGh5c2ljYWwsIGMuZW5kTW1QaHlzaWNhbCAtIGMuc3RhcnRNbVBoeXNpY2FsLCBjLm1ham9yRGlhTW0sCiAgICAgICAgICAgICAgICBjLnJlbGllZkxlbk1tLCBjLnJlbGllZkRpYU1tLCBjLnJlbGllZkF0QWZ0LAogICAgICAgICAgICApCiAgICAgICAgICAgIGlzIFJlc29sdmVkQ291cGxlckJvbHRTbG90IC0+IGVtcHR5TGlzdCgpCiAgICAgICAgfQogICAgfS5maWx0ZXIgeyBpdC5lbmRNbSA+IGl0LnN0YXJ0TW0gJiYgKGl0LmRpYVN0YXJ0TW0gPiAwZiB8fCBpdC5kaWFFbmRNbSA+IDBmKSB9CgovKioKICogT25lIGxpbmVyJ3Mgb3V0ZXIgc3VyZmFjZTogYSBzaW5nbGUgY29uc3RhbnQtw5ggc2VnLCBvciB1cCB0byB0aHJlZSB3aGVuIHRoZSBsaW5lciBjYXJyaWVzCiAqIHNob3VsZGVycyDigJQgdGhlIHJlZHVjZWQgT0Qgb3ZlciBlYWNoIHNob3VsZGVyZWQgZW5kIGFuZCB0aGUgZnVsbCBPRCBhY3Jvc3MgdGhlIG1pZGRsZS4KICoKICogU3BhbnMgYXJlIHRoZSBTVE9SRUQgbW0gdmFsdWVzOiB0aGUgZHJhd24td2lkdGggZmxvb3IgdGhhdCBrZWVwcyBhIHNob3J0IHNob3VsZGVyIHZpc2libGUgb24KICogcGFwZXIgaXMgYSBkcmF3aW5nIGV4YWdnZXJhdGlvbiBhbmQgbXVzdCBuZXZlciByZWFjaCBnZW9tZXRyeSwgZXhhY3RseSBhcyBmb3IgYSBibGVuZC4KICoKICogVGhlIHN0ZXAgaXMgbW9kZWxsZWQgKipzcXVhcmUqKi4gVGhlIGRyYXduIGZpbGxldCBpcyBhIGNvcm5lciB0cmVhdG1lbnQgb24gdGhlIHN0ZXAgZmFjZSwgbm90CiAqIGEgZGlhbWV0ZXIgdGhlIHNoYWZ0IGhvbGRzIG92ZXIgYW4gYXhpYWwgc3Bhbiwgc28gaXQgaXMgbm90IHNhbXBsZWQgaW50byB0aGUgZW52ZWxvcGUg4oCUIGEKICogcmVhZGluZyBsYW5kaW5nIGluIHRoZSBmaWxsZXQgcmVhZHMgdGhlIGZ1bGwgT0QsIHdoaWNoIGlzIHRoZSBkaWFtZXRlciB0aGF0IGVuZCBvZiB0aGUgc3RlcAogKiBydW5zIGF0LgogKgogKiBEZWdlbmVyYXRlIGF1dGhvcmluZyBpcyBjbGFtcGVkLCBuZXZlciByZXdyaXR0ZW46IGEgc2hvdWxkZXIgT0QgYXQgb3IgYWJvdmUgdGhlIGxpbmVyIE9EIGhhcwogKiBubyBzdGVwIHRvIGNvbnRyaWJ1dGUgKG1hdGNoaW5nIGBzaG91bGRlckRyYXdTcGVjYCdzIG51bGwpLCBhbmQgc2hvdWxkZXIgbGVuZ3RocyB0aGF0IG1lZXQgb3IKICogY3Jvc3MgYXJlIGNsYW1wZWQgc28gdGhlIHNlZ3MgbmV2ZXIgb3ZlcmxhcCBvciBpbnZlcnQg4oCUICoqYWZ0IHdpbnMqKiwgdGhlIGNvZGViYXNlJ3MKICogYWZ0LWF1dGhvcmVkLWZpcnN0IHBvc3R1cmUuIFRoZSBtaWRkbGUgc2ltcGx5IGRpc2FwcGVhcnMgd2hlbiB0aGUgdHdvIHNob3VsZGVycyBmaWxsIHRoZSBydW4uCiAqLwpmdW4gbGluZXJTdXJmYWNlU2VncygKICAgIHN0YXJ0TW06IEZsb2F0LAogICAgZW5kTW06IEZsb2F0LAogICAgb2RNbTogRmxvYXQsCiAgICBhZnQ6IExpbmVyU2hvdWxkZXI/LAogICAgZndkOiBMaW5lclNob3VsZGVyPywKKTogTGlzdDxTdXJmYWNlU2VnPiB7CiAgICB2YWwgZnVsbCA9IFN1cmZhY2VTZWcoc3RhcnRNbSwgZW5kTW0sIG9kTW0sIG9kTW0pCiAgICB2YWwgcnVuTW0gPSBlbmRNbSAtIHN0YXJ0TW0KICAgIGlmIChydW5NbSA8PSAwZikgcmV0dXJuIGxpc3RPZihmdWxsKQoKICAgIC8vIEEgc2hvdWxkZXIgYXQgb3IgYWJvdmUgdGhlIGxpbmVyIE9EIGlzIG5vIHN0ZXA7IHRoZSB2YWx1ZXMgc3RheSBzdG9yZWQgZWl0aGVyIHdheS4KICAgIHZhbCBhID0gYWZ0Py50YWtlSWYgeyBpdC5sZW5NbSA+IDBmICYmIGl0Lm9kTW0gPCBvZE1tIH0KICAgIHZhbCBmID0gZndkPy50YWtlSWYgeyBpdC5sZW5NbSA+IDBmICYmIGl0Lm9kTW0gPCBvZE1tIH0KICAgIGlmIChhID09IG51bGwgJiYgZiA9PSBudWxsKSByZXR1cm4gbGlzdE9mKGZ1bGwpCgogICAgdmFsIGFmdExlbiA9IChhPy5sZW5NbSA/OiAwZikuY29lcmNlSW4oMGYsIHJ1bk1tKQogICAgdmFsIGZ3ZExlbiA9IChmPy5sZW5NbSA/OiAwZikuY29lcmNlSW4oMGYsIHJ1bk1tIC0gYWZ0TGVuKQoKICAgIHJldHVybiBidWlsZExpc3QgewogICAgICAgIGlmIChhZnRMZW4gPiAwZiAmJiBhICE9IG51bGwpIGFkZChTdXJmYWNlU2VnKHN0YXJ0TW0sIHN0YXJ0TW0gKyBhZnRMZW4sIGEub2RNbSwgYS5vZE1tKSkKICAgICAgICB2YWwgbWlkU3RhcnQgPSBzdGFydE1tICsgYWZ0TGVuCiAgICAgICAgdmFsIG1pZEVuZCA9IGVuZE1tIC0gZndkTGVuCiAgICAgICAgaWYgKG1pZEVuZCA+IG1pZFN0YXJ0KSBhZGQoU3VyZmFjZVNlZyhtaWRTdGFydCwgbWlkRW5kLCBvZE1tLCBvZE1tKSkKICAgICAgICBpZiAoZndkTGVuID4gMGYgJiYgZiAhPSBudWxsKSBhZGQoU3VyZmFjZVNlZyhlbmRNbSAtIGZ3ZExlbiwgZW5kTW0sIGYub2RNbSwgZi5vZE1tKSkKICAgIH0KfQoKLyoqCiAqIE9uZSBib2R5J3Mgc3VyZmFjZTogdGhlIGZsYXQgcnVuLCB3aXRoIGVhY2ggYmxlbmRlZCBmYWNlIHJlcGxhY2VkIGJ5IHRoZSBzYW1wbGVkIGN1cnZlLgogKiBBbiB1bmJsZW5kZWQgYm9keSB5aWVsZHMgdGhlIHNpbmdsZSBjb25zdGFudC3DmCBzZWcgaXQgYWx3YXlzIGRpZCwgYW5kIHNvIGRvZXMgYSBzZWFsLW9ubHkgZmFjZQogKiAoYGxlbmd0aE1tID0gMGApOiB0aGUgc2VhbCBncm9vdmVzIGFyZSBhIGRyYXduIGN1ZSwgbm90IGEgZGlhbWV0ZXIgY2hhbmdlLgogKi8KcHJpdmF0ZSBmdW4gYmxlbmRlZEJvZHlTZWdzKGI6IFJlc29sdmVkQm9keSwgYmxlbmRzOiBMaXN0PEJvZHlCbGVuZD4pOiBMaXN0PFN1cmZhY2VTZWc+IHsKICAgIHZhbCBjdXJ2ZXMgPSBib2R5QmxlbmRDdXJ2ZXMoYiwgYmxlbmRzKQogICAgdmFsIGZsYXQwID0gY3VydmVzLmZpcnN0T3JOdWxsIHsgaXQuYXRBZnRGYWNlIH0/LmVuZE1tID86IGIuc3RhcnRNbVBoeXNpY2FsCiAgICB2YWwgZmxhdDEgPSBjdXJ2ZXMuZmlyc3RPck51bGwgeyAhaXQuYXRBZnRGYWNlIH0/LnN0YXJ0TW0gPzogYi5lbmRNbVBoeXNpY2FsCiAgICB2YWwgb3V0ID0gbXV0YWJsZUxpc3RPZjxTdXJmYWNlU2VnPigpCiAgICBjdXJ2ZXMuZm9yRWFjaCB7IGMgLT4KICAgICAgICBmb3IgKGkgaW4gMSB1bnRpbCBjLnBvaW50cy5zaXplKSB7CiAgICAgICAgICAgIG91dCArPSBTdXJmYWNlU2VnKGMucG9pbnRzW2kgLSAxXS54TW0sIGMucG9pbnRzW2ldLnhNbSwgYy5wb2ludHNbaSAtIDFdLmRpYU1tLCBjLnBvaW50c1tpXS5kaWFNbSkKICAgICAgICB9CiAgICB9CiAgICBpZiAoZmxhdDEgPiBmbGF0MCkgb3V0ICs9IFN1cmZhY2VTZWcoZmxhdDAsIGZsYXQxLCBiLmRpYU1tLCBiLmRpYU1tKQogICAgcmV0dXJuIG91dAp9CgovKioKICogVGhlIHJhbXBzIG9uIFtiXSdzIGJsZW5kZWQgZmFjZXMgYXQgdGhlaXIgVFJVRSBtbSBzcGFuLCBBRlQgZmFjZSBmaXJzdCDigJQgdGhlIE9ORSBzYW1wbGluZwogKiBiZWhpbmQgdGhlIHN1cmZhY2UgZW52ZWxvcGUgKFtzdXJmYWNlU2Vnc0Zyb21dKSBhbmQgdGhlIHJhbXBzIHRoZSB1bmRlcmN1dCBkcmF3aW5ncyBkcmF3CiAqIChbdW5kZXJjdXRCbGVuZEN1cnZlc10pLiBFbXB0eSBmb3IgYW4gdW5ibGVuZGVkIGJvZHkgYW5kIGZvciBhIHNlYWwtb25seSBmYWNlLgogKi8KcHJpdmF0ZSBmdW4gYm9keUJsZW5kQ3VydmVzKGI6IFJlc29sdmVkQm9keSwgYmxlbmRzOiBMaXN0PEJvZHlCbGVuZD4pOiBMaXN0PFVuZGVyY3V0QmxlbmRDdXJ2ZT4gewogICAgdmFsIG1pbmUgPSBibGVuZHMuZmlsdGVyIHsgaXQuYm9keUlkID09IGIuaWQgfQogICAgaWYgKG1pbmUuaXNFbXB0eSgpKSByZXR1cm4gZW1wdHlMaXN0KCkKICAgIHZhbCBhZnQgPSBtaW5lLmZpcnN0T3JOdWxsIHsgaXQuZW5kID09IExpbmVyQXV0aG9yZWRSZWZlcmVuY2UuQUZUIH0KICAgIHZhbCBmd2QgPSBtaW5lLmZpcnN0T3JOdWxsIHsgaXQuZW5kID09IExpbmVyQXV0aG9yZWRSZWZlcmVuY2UuRldEIH0KICAgIHZhciBmbGF0MCA9IGIuc3RhcnRNbVBoeXNpY2FsCiAgICB2YXIgYWZ0Q3VydmU6IFVuZGVyY3V0QmxlbmRDdXJ2ZT8gPSBudWxsCiAgICB2YXIgZndkQ3VydmU6IFVuZGVyY3V0QmxlbmRDdXJ2ZT8gPSBudWxsCgogICAgZnVuIGN1cnZlKHgwOiBGbG9hdCwgeDE6IEZsb2F0LCBkaWEwOiBGbG9hdCwgZGlhMTogRmxvYXQsIGJsZW5kOiBCb2R5QmxlbmQsIGF0QWZ0OiBCb29sZWFuKSA9CiAgICAgICAgVW5kZXJjdXRCbGVuZEN1cnZlKAogICAgICAgICAgICBhdEFmdCwgYmxlbmRQb2x5bGluZSh4MCwgeDEsIGRpYTAgLyAyZiwgZGlhMSAvIDJmLCBibGVuZC5wcm9maWxlLCBjaGFtZmVyID0gYmxlbmQuY2hhbWZlcigpKSwKICAgICAgICApCgogICAgaWYgKGFmdCAhPSBudWxsKSB7CiAgICAgICAgdmFsIGVuZCA9IChiLnN0YXJ0TW1QaHlzaWNhbCArIGFmdC5sZW5ndGhNbSkuY29lcmNlQXRNb3N0KGIuZW5kTW1QaHlzaWNhbCkKICAgICAgICBpZiAoZW5kID4gYi5zdGFydE1tUGh5c2ljYWwpIHsgYWZ0Q3VydmUgPSBjdXJ2ZShiLnN0YXJ0TW1QaHlzaWNhbCwgZW5kLCBhZnQubmVpZ2hib3VyRGlhTW0sIGIuZGlhTW0sIGFmdCwgdHJ1ZSk7IGZsYXQwID0gZW5kIH0KICAgIH0KICAgIHZhciBmbGF0MSA9IGIuZW5kTW1QaHlzaWNhbAogICAgaWYgKGZ3ZCAhPSBudWxsKSB7CiAgICAgICAgdmFsIHN0YXJ0ID0gKGIuZW5kTW1QaHlzaWNhbCAtIGZ3ZC5sZW5ndGhNbSkuY29lcmNlQXRMZWFzdChmbGF0MCkKICAgICAgICBpZiAoYi5lbmRNbVBoeXNpY2FsID4gc3RhcnQpIHsgZndkQ3VydmUgPSBjdXJ2ZShzdGFydCwgYi5lbmRNbVBoeXNpY2FsLCBiLmRpYU1tLCBmd2QubmVpZ2hib3VyRGlhTW0sIGZ3ZCwgZmFsc2UpOyBmbGF0MSA9IHN0YXJ0IH0KICAgIH0KICAgIC8vIFRoZSBmbGF0IHJ1biBiZXR3ZWVuIHRoZSByYW1wczogZWFjaCByYW1wJ3MgcmV0cmFjZSBtYXkgcnVuIG9uIGFsb25nIGl0LCB0byB0aGUgYm9keSdzIGZhcgogICAgLy8gZmFjZSwgb3IgdG8gdGhlIG1pZGRsZSB3aGVuIGJvdGggZmFjZXMgYXJlIGJsZW5kZWQsIHNvIHRoZSB0d28gbmV2ZXIgcmV0cmFjZSBvbmUgc3RyZXRjaCB0d2ljZS4KICAgIHZhbCBtaWQgPSBpZiAoYWZ0Q3VydmUgIT0gbnVsbCAmJiBmd2RDdXJ2ZSAhPSBudWxsKSAoZmxhdDAgKyBmbGF0MSkgLyAyZiBlbHNlIG51bGwKICAgIHJldHVybiBsaXN0T2ZOb3ROdWxsKAogICAgICAgIGFmdEN1cnZlPy5jb3B5KGZsYXRUb01tID0gbWlkID86IGZsYXQxKSwKICAgICAgICBmd2RDdXJ2ZT8uY29weShmbGF0VG9NbSA9IG1pZCA/OiBmbGF0MCksCiAgICApCn0KCi8qKgogKiBFdmVyeSBibGVuZGVkIGJvZHkgZmFjZSdzIHJhbXAsIGFmdCDihpIgZndkIOKAlCB0aGUgdW5kZXJjdXQgZHJhd2luZ3MnIGJsZW5kIGlucHV0IOKAlCBwbHVzIGEgc3F1YXJlCiAqIHNvdXJjZSAoW1VuZGVyY3V0QmxlbmRDdXJ2ZS5zcXVhcmVdKSBmb3IgZWFjaCB1bmJsZW5kZWQgYm9keSBmYWNlIHRoYXQgYnV0dHMgYSBsaW5lciwgc28gYSBjdXQKICogb3ZlciB0aGUgbGluZXIncyBlZGdlIHJldHJhY2VzIHRoZSBib2R5J3Mgc3VyZmFjZSBiZXNpZGUgaXQgdG9vIChvbi1kZXZpY2UgcmVxdWVzdCkuIFRoZSBmbGF0CiAqIHJ1biBiZXR3ZWVuIGEgYm9keSdzIHR3byBzb3VyY2VzIHNwbGl0cyBhdCBpdHMgbWlkZGxlLCBzbyBubyBzdHJldGNoIGlzIHJldHJhY2VkIHR3aWNlLgogKi8KZnVuIHVuZGVyY3V0QmxlbmRDdXJ2ZXMoCiAgICBjb21wb25lbnRzOiBMaXN0PFJlc29sdmVkQ29tcG9uZW50PiwKICAgIGJsZW5kczogTGlzdDxCb2R5QmxlbmQ+LAogICAgZXBzTW06IEZsb2F0ID0gVU5ERVJDVVRfVE9VQ0hfRVBTX01NLAopOiBMaXN0PFVuZGVyY3V0QmxlbmRDdXJ2ZT4gewogICAgdmFsIGxpbmVycyA9IGNvbXBvbmVudHMuZmlsdGVySXNJbnN0YW5jZTxSZXNvbHZlZExpbmVyPigpCiAgICByZXR1cm4gY29tcG9uZW50cy5maWx0ZXJJc0luc3RhbmNlPFJlc29sdmVkQm9keT4oKQogICAgICAgIC5zb3J0ZWRCeSB7IGl0LnN0YXJ0TW1QaHlzaWNhbCB9CiAgICAgICAgLmZsYXRNYXAgeyBiIC0+CiAgICAgICAgICAgIHZhbCByYW1wcyA9IGJvZHlCbGVuZEN1cnZlcyhiLCBibGVuZHMpCiAgICAgICAgICAgIHZhbCBhZnRSYW1wID0gcmFtcHMuZmlyc3RPck51bGwgeyBpdC5hdEFmdEZhY2UgfQogICAgICAgICAgICB2YWwgZndkUmFtcCA9IHJhbXBzLmZpcnN0T3JOdWxsIHsgIWl0LmF0QWZ0RmFjZSB9CiAgICAgICAgICAgIHZhbCBzID0gYi5zdGFydE1tUGh5c2ljYWwKICAgICAgICAgICAgdmFsIGUgPSBiLmVuZE1tUGh5c2ljYWwKICAgICAgICAgICAgZnVuIHNxdWFyZUF0KHg6IEZsb2F0LCBhdEFmdDogQm9vbGVhbikgPSBVbmRlcmN1dEJsZW5kQ3VydmUoCiAgICAgICAgICAgICAgICBhdEFmdEZhY2UgPSBhdEFmdCwKICAgICAgICAgICAgICAgIHBvaW50cyA9IGxpc3RPZihTdXJmYWNlUG9pbnQoeCwgYi5kaWFNbSksIFN1cmZhY2VQb2ludCh4LCBiLmRpYU1tKSksCiAgICAgICAgICAgICAgICBzcXVhcmUgPSB0cnVlLAogICAgICAgICAgICApCiAgICAgICAgICAgIHZhbCBhZnQgPSBhZnRSYW1wID86IHNxdWFyZUF0KHMsIHRydWUpCiAgICAgICAgICAgICAgICAudGFrZUlmIHsgbGluZXJzLmFueSB7IGwgLT4gYWJzKGwuZW5kTW1QaHlzaWNhbCAtIHMpIDw9IGVwc01tIH0gfQogICAgICAgICAgICB2YWwgZndkID0gZndkUmFtcCA/OiBzcXVhcmVBdChlLCBmYWxzZSkKICAgICAgICAgICAgICAgIC50YWtlSWYgeyBsaW5lcnMuYW55IHsgbCAtPiBhYnMobC5zdGFydE1tUGh5c2ljYWwgLSBlKSA8PSBlcHNNbSB9IH0KICAgICAgICAgICAgdmFsIGZsYXQwID0gYWZ0UmFtcD8uZW5kTW0gPzogcwogICAgICAgICAgICB2YWwgZmxhdDEgPSBmd2RSYW1wPy5zdGFydE1tID86IGUKICAgICAgICAgICAgdmFsIG1pZCA9IGlmIChhZnQgIT0gbnVsbCAmJiBmd2QgIT0gbnVsbCkgKGZsYXQwICsgZmxhdDEpIC8gMmYgZWxzZSBudWxsCiAgICAgICAgICAgIGxpc3RPZk5vdE51bGwoCiAgICAgICAgICAgICAgICBhZnQ/LmNvcHkoZmxhdFRvTW0gPSBtaWQgPzogZmxhdDEpLAogICAgICAgICAgICAgICAgZndkPy5jb3B5KGZsYXRUb01tID0gbWlkID86IGZsYXQwKSwKICAgICAgICAgICAgKQogICAgICAgIH0KfQo=
+// file: shared/src/commonMain/kotlin/com/android/shaftschematic/ui/resolved/SurfaceSegs.kt
+package com.android.shaftschematic.ui.resolved
+
+import com.android.shaftschematic.geom.SurfacePoint
+import com.android.shaftschematic.geom.SurfaceSeg
+import com.android.shaftschematic.geom.UNDERCUT_TOUCH_EPS_MM
+import com.android.shaftschematic.geom.UndercutBlendCurve
+import com.android.shaftschematic.geom.blendPolyline
+import com.android.shaftschematic.geom.threadSurfaceSegs
+import com.android.shaftschematic.model.LinerAuthoredReference
+import com.android.shaftschematic.model.LinerShoulder
+import kotlin.math.abs
+
+/**
+ * Map resolved components to their outer-surface contributions
+ * (`geom/SurfaceProfileMath.kt`'s [SurfaceSeg]) for surface-envelope math — the single
+ * shared mapping used by every undercut draw site (canvas overlay and PDF), so the two
+ * compute the identical local surface by construction.
+ *
+ * - Bodies contribute a constant Ø; where a liner overlaps a body the envelope's max-wins
+ *   rule makes the liner the surface, matching the drawn profile.
+ * - Liners contribute a constant Ø, or the stepped run of [linerSurfaceSegs] when shouldered.
+ * - Tapers contribute their linear Ø run.
+ * - Threads contribute their major-Ø envelope (the drawn hatched outline), and a relieved
+ *   thread its groove at the relief Ø besides — [threadSurfaceSegs], at TRUE stored mm, clamped
+ *   exactly as drawn.
+ * - Coupler bolt slots are radial cutouts, not surface material — skipped.
+ *
+ * [blends] refines a blended body face into its curve instead of a square step, so a cut or a
+ * reading that lands in the transition sees the diameter actually there. The curve is sampled
+ * at its TRUE mm span — the drawn-width floor that keeps a short blend visible on paper is a
+ * drawing exaggeration and must never reach geometry. Passing none (the default) yields square
+ * faces, which is what [bodyBlends] itself needs when it looks up what each face steps to.
+ */
+fun surfaceSegsFrom(
+    components: List<ResolvedComponent>,
+    blends: List<BodyBlend> = emptyList(),
+): List<SurfaceSeg> =
+    components.flatMap { c ->
+        when (c) {
+            is ResolvedBody -> blendedBodySegs(c, blends)
+            is ResolvedLiner ->
+                linerSurfaceSegs(c.startMmPhysical, c.endMmPhysical, c.odMm, c.shoulderAft, c.shoulderFwd)
+            is ResolvedTaper -> listOf(SurfaceSeg(c.startMmPhysical, c.endMmPhysical, c.startDiaMm, c.endDiaMm))
+            is ResolvedThread -> threadSurfaceSegs(
+                c.startMmPhysical, c.endMmPhysical - c.startMmPhysical, c.majorDiaMm,
+                c.reliefLenMm, c.reliefDiaMm, c.reliefAtAft,
+            )
+            is ResolvedCouplerBoltSlot -> emptyList()
+        }
+    }.filter { it.endMm > it.startMm && (it.diaStartMm > 0f || it.diaEndMm > 0f) }
+
+/**
+ * One liner's outer surface: a single constant-Ø seg, or up to three when the liner carries
+ * shoulders — the reduced OD over each shouldered end and the full OD across the middle.
+ *
+ * Spans are the STORED mm values: the drawn-width floor that keeps a short shoulder visible on
+ * paper is a drawing exaggeration and must never reach geometry, exactly as for a blend.
+ *
+ * The step is modelled **square**. The drawn fillet is a corner treatment on the step face, not
+ * a diameter the shaft holds over an axial span, so it is not sampled into the envelope — a
+ * reading landing in the fillet reads the full OD, which is the diameter that end of the step
+ * runs at.
+ *
+ * Degenerate authoring is clamped, never rewritten: a shoulder OD at or above the liner OD has
+ * no step to contribute (matching `shoulderDrawSpec`'s null), and shoulder lengths that meet or
+ * cross are clamped so the segs never overlap or invert — **aft wins**, the codebase's
+ * aft-authored-first posture. The middle simply disappears when the two shoulders fill the run.
+ */
+fun linerSurfaceSegs(
+    startMm: Float,
+    endMm: Float,
+    odMm: Float,
+    aft: LinerShoulder?,
+    fwd: LinerShoulder?,
+): List<SurfaceSeg> {
+    val full = SurfaceSeg(startMm, endMm, odMm, odMm)
+    val runMm = endMm - startMm
+    if (runMm <= 0f) return listOf(full)
+
+    // A shoulder at or above the liner OD is no step; the values stay stored either way.
+    val a = aft?.takeIf { it.lenMm > 0f && it.odMm < odMm }
+    val f = fwd?.takeIf { it.lenMm > 0f && it.odMm < odMm }
+    if (a == null && f == null) return listOf(full)
+
+    val aftLen = (a?.lenMm ?: 0f).coerceIn(0f, runMm)
+    val fwdLen = (f?.lenMm ?: 0f).coerceIn(0f, runMm - aftLen)
+
+    return buildList {
+        if (aftLen > 0f && a != null) add(SurfaceSeg(startMm, startMm + aftLen, a.odMm, a.odMm))
+        val midStart = startMm + aftLen
+        val midEnd = endMm - fwdLen
+        if (midEnd > midStart) add(SurfaceSeg(midStart, midEnd, odMm, odMm))
+        if (fwdLen > 0f && f != null) add(SurfaceSeg(endMm - fwdLen, endMm, f.odMm, f.odMm))
+    }
+}
+
+/**
+ * One body's surface: the flat run, with each blended face replaced by the sampled curve.
+ * An unblended body yields the single constant-Ø seg it always did, and so does a seal-only face
+ * (`lengthMm = 0`): the seal grooves are a drawn cue, not a diameter change.
+ */
+private fun blendedBodySegs(b: ResolvedBody, blends: List<BodyBlend>): List<SurfaceSeg> {
+    val curves = bodyBlendCurves(b, blends)
+    val flat0 = curves.firstOrNull { it.atAftFace }?.endMm ?: b.startMmPhysical
+    val flat1 = curves.firstOrNull { !it.atAftFace }?.startMm ?: b.endMmPhysical
+    val out = mutableListOf<SurfaceSeg>()
+    curves.forEach { c ->
+        for (i in 1 until c.points.size) {
+            out += SurfaceSeg(c.points[i - 1].xMm, c.points[i].xMm, c.points[i - 1].diaMm, c.points[i].diaMm)
+        }
+    }
+    if (flat1 > flat0) out += SurfaceSeg(flat0, flat1, b.diaMm, b.diaMm)
+    return out
+}
+
+/**
+ * The ramps on [b]'s blended faces at their TRUE mm span, AFT face first — the ONE sampling
+ * behind the surface envelope ([surfaceSegsFrom]) and the ramps the undercut drawings draw
+ * ([undercutBlendCurves]). Empty for an unblended body and for a seal-only face.
+ */
+private fun bodyBlendCurves(b: ResolvedBody, blends: List<BodyBlend>): List<UndercutBlendCurve> {
+    val mine = blends.filter { it.bodyId == b.id }
+    if (mine.isEmpty()) return emptyList()
+    val aft = mine.firstOrNull { it.end == LinerAuthoredReference.AFT }
+    val fwd = mine.firstOrNull { it.end == LinerAuthoredReference.FWD }
+    var flat0 = b.startMmPhysical
+    var aftCurve: UndercutBlendCurve? = null
+    var fwdCurve: UndercutBlendCurve? = null
+
+    fun curve(x0: Float, x1: Float, dia0: Float, dia1: Float, blend: BodyBlend, atAft: Boolean) =
+        UndercutBlendCurve(
+            atAft, blendPolyline(x0, x1, dia0 / 2f, dia1 / 2f, blend.profile, chamfer = blend.chamfer()),
+        )
+
+    if (aft != null) {
+        val end = (b.startMmPhysical + aft.lengthMm).coerceAtMost(b.endMmPhysical)
+        if (end > b.startMmPhysical) { aftCurve = curve(b.startMmPhysical, end, aft.neighbourDiaMm, b.diaMm, aft, true); flat0 = end }
+    }
+    var flat1 = b.endMmPhysical
+    if (fwd != null) {
+        val start = (b.endMmPhysical - fwd.lengthMm).coerceAtLeast(flat0)
+        if (b.endMmPhysical > start) { fwdCurve = curve(start, b.endMmPhysical, b.diaMm, fwd.neighbourDiaMm, fwd, false); flat1 = start }
+    }
+    // The flat run between the ramps: each ramp's retrace may run on along it, to the body's far
+    // face, or to the middle when both faces are blended, so the two never retrace one stretch twice.
+    val mid = if (aftCurve != null && fwdCurve != null) (flat0 + flat1) / 2f else null
+    return listOfNotNull(
+        aftCurve?.copy(flatToMm = mid ?: flat1),
+        fwdCurve?.copy(flatToMm = mid ?: flat0),
+    )
+}
+
+/**
+ * Every blended body face's ramp, aft → fwd — the undercut drawings' blend input — plus a square
+ * source ([UndercutBlendCurve.square]) for each unblended body face that butts a liner, so a cut
+ * over the liner's edge retraces the body's surface beside it too (on-device request). The flat
+ * run between a body's two sources splits at its middle, so no stretch is retraced twice.
+ */
+fun undercutBlendCurves(
+    components: List<ResolvedComponent>,
+    blends: List<BodyBlend>,
+    epsMm: Float = UNDERCUT_TOUCH_EPS_MM,
+): List<UndercutBlendCurve> {
+    val liners = components.filterIsInstance<ResolvedLiner>()
+    return components.filterIsInstance<ResolvedBody>()
+        .sortedBy { it.startMmPhysical }
+        .flatMap { b ->
+            val ramps = bodyBlendCurves(b, blends)
+            val aftRamp = ramps.firstOrNull { it.atAftFace }
+            val fwdRamp = ramps.firstOrNull { !it.atAftFace }
+            val s = b.startMmPhysical
+            val e = b.endMmPhysical
+            fun squareAt(x: Float, atAft: Boolean) = UndercutBlendCurve(
+                atAftFace = atAft,
+                points = listOf(SurfacePoint(x, b.diaMm), SurfacePoint(x, b.diaMm)),
+                square = true,
+            )
+            val aft = aftRamp ?: squareAt(s, true)
+                .takeIf { liners.any { l -> abs(l.endMmPhysical - s) <= epsMm } }
+            val fwd = fwdRamp ?: squareAt(e, false)
+                .takeIf { liners.any { l -> abs(l.startMmPhysical - e) <= epsMm } }
+            val flat0 = aftRamp?.endMm ?: s
+            val flat1 = fwdRamp?.startMm ?: e
+            val mid = if (aft != null && fwd != null) (flat0 + flat1) / 2f else null
+            listOfNotNull(
+                aft?.copy(flatToMm = mid ?: flat1),
+                fwd?.copy(flatToMm = mid ?: flat0),
+            )
+        }
+}

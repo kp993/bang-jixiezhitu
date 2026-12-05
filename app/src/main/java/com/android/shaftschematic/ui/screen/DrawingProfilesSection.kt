@@ -1,1 +1,259 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5zY3JlZW4KCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkFycmFuZ2VtZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkJveAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Db2x1bW4KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuUm93CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmZpbGxNYXhXaWR0aAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbC5pY29ucy5JY29ucwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbC5pY29ucy5maWxsZWQuTW9yZVZlcnQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkFsZXJ0RGlhbG9nCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5CdXR0b24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkRyb3Bkb3duTWVudQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuRHJvcGRvd25NZW51SXRlbQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuSG9yaXpvbnRhbERpdmlkZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkljb24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkljb25CdXR0b24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLk1hdGVyaWFsVGhlbWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLk91dGxpbmVkQnV0dG9uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5PdXRsaW5lZFRleHRGaWVsZAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuVGV4dAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuVGV4dEJ1dHRvbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5nZXRWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLm11dGFibGVTdGF0ZU9mCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUucmVtZW1iZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5zYXZlYWJsZS5yZW1lbWJlclNhdmVhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuc2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuQWxpZ25tZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnBsYXRmb3JtLnRlc3RUYWcKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuc2V0dGluZ3MuRFJBV0lOR19QUk9GSUxFX01BWF9DT1VOVAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuc2V0dGluZ3MuRFJBV0lOR19QUk9GSUxFX05BTUVfTUFYX0NIQVJTCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5zZXR0aW5ncy5EcmF3aW5nUHJvZmlsZQppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudWkuaW5wdXQubmFtZUtleWJvYXJkCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5pbnB1dC5yYWlzZUtub3duQ29kZXMKCi8qKgogKiBTZXR0aW5ncyDihpIgRHJhd2luZyDihpIgIlByb2ZpbGVzIjogc2F2ZSB0aGUgY3VycmVudCBkcmF3aW5nIGxvb2sgdW5kZXIgYSBuYW1lLCBhcHBseSBhIHNhdmVkIG9uZSwKICogcmVuYW1lIG9yIGRlbGV0ZSBpdCwgYW5kIHJlc3RvcmUgdGhlIHdob2xlIHNlY3Rpb24gdG8gaXRzIGZyZXNoLWluc3RhbGwgZGVmYXVsdHMuCiAqCiAqIFRoZXJlIGlzIGRlbGliZXJhdGVseSBubyAiYWN0aXZlIHByb2ZpbGUiIHJlYWRvdXQuIEEgcHJvZmlsZSBpcyBhICoqb25lLXNob3QgY29weSoqIGludG8gdGhlCiAqIGRldmljZSdzIHByZWZlcmVuY2VzIOKAlCBub3RoaW5nIHRyYWNrcyB3aGljaCBvbmUgd2FzIGFwcGxpZWQsIGFuZCBubyBkb2N1bWVudCByZW1lbWJlcnMgdGhlCiAqIHByb2ZpbGUgdGhhdCBkcmV3IGl0LCBzbyBhIGhpZ2hsaWdodGVkIHJvdyB3b3VsZCBzdGFydCBseWluZyB0aGUgbW9tZW50IGFueSBzaW5nbGUgY29udHJvbCBpcwogKiBhZGp1c3RlZCBhZnRlcndhcmRzLgogKgogKiBSZXN0b3JpbmcgZGVmYXVsdHMgdGFrZXMgYSBjb25maXJtYXRpb24gYmVjYXVzZSBpdCBkaXNjYXJkcyB0dW5pbmcgdGhhdCBjYW4gcmVwcmVzZW50IGEgbG9uZwogKiBzZXNzaW9uIG9mIGFkanVzdG1lbnQ7IGFwcGx5aW5nIGEgcHJvZmlsZSBkb2VzIG5vdCwgYmVjYXVzZSB0aGUgbG9vayBpdCByZXBsYWNlcyBjYW4gYmUgc2F2ZWQKICogYXMgYSBwcm9maWxlIGZpcnN0LgogKi8KQENvbXBvc2FibGUKaW50ZXJuYWwgZnVuIERyYXdpbmdQcm9maWxlc1NlY3Rpb24oCiAgICBwcm9maWxlczogTWFwPFN0cmluZywgRHJhd2luZ1Byb2ZpbGU+LAogICAgb25TYXZlOiAoU3RyaW5nKSAtPiBVbml0LAogICAgb25BcHBseTogKERyYXdpbmdQcm9maWxlKSAtPiBVbml0LAogICAgb25SZW5hbWU6IChTdHJpbmcsIFN0cmluZykgLT4gVW5pdCwKICAgIG9uRGVsZXRlOiAoU3RyaW5nKSAtPiBVbml0LAogICAgb25SZXN0b3JlRGVmYXVsdHM6ICgpIC0+IFVuaXQsCiAgICBtb2RpZmllcjogTW9kaWZpZXIgPSBNb2RpZmllciwKKSB7CiAgICB2YXIgbmFtZVRleHQgYnkgcmVtZW1iZXJTYXZlYWJsZSB7IG11dGFibGVTdGF0ZU9mKCIiKSB9CiAgICB2YXIgcGVuZGluZ0RlbGV0ZSBieSByZW1lbWJlciB7IG11dGFibGVTdGF0ZU9mPFN0cmluZz8+KG51bGwpIH0KICAgIHZhciBwZW5kaW5nUmVuYW1lIGJ5IHJlbWVtYmVyIHsgbXV0YWJsZVN0YXRlT2Y8U3RyaW5nPz4obnVsbCkgfQogICAgdmFyIGNvbmZpcm1SZXN0b3JlIGJ5IHJlbWVtYmVyU2F2ZWFibGUgeyBtdXRhYmxlU3RhdGVPZihmYWxzZSkgfQoKICAgIHZhbCBuYW1lcyA9IHJlbWVtYmVyKHByb2ZpbGVzKSB7IHByb2ZpbGVzLmtleXMuc29ydGVkQnkgeyBpdC5sb3dlcmNhc2UoKSB9IH0KICAgIC8vIFRoZSBuYW1lIFNhdmUgc3RvcmVzOiBhIGNvZGUgdHlwZWQgbGFzdCAoInNrZiIpIGlzIHJhaXNlZCBhcyB3ZWxsLgogICAgdmFsIHR5cGVkTmFtZSA9IHJhaXNlS25vd25Db2RlcyhuYW1lVGV4dCwgZmluaXNoZWQgPSB0cnVlKS50cmltKCkKICAgIHZhbCByZXBsYWNlc0V4aXN0aW5nID0gdHlwZWROYW1lLmlzTm90RW1wdHkoKSAmJiBwcm9maWxlcy5jb250YWluc0tleSh0eXBlZE5hbWUpCiAgICB2YWwgYXRDYXAgPSAhcmVwbGFjZXNFeGlzdGluZyAmJiBwcm9maWxlcy5zaXplID49IERSQVdJTkdfUFJPRklMRV9NQVhfQ09VTlQKCiAgICBDb2x1bW4obW9kaWZpZXIgPSBtb2RpZmllciwgdmVydGljYWxBcnJhbmdlbWVudCA9IEFycmFuZ2VtZW50LnNwYWNlZEJ5KDguZHApKSB7CiAgICAgICAgVGV4dCgiUHJvZmlsZXMiLCBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS50aXRsZVNtYWxsKQogICAgICAgIFRleHQoCiAgICAgICAgICAgICJBIHByb2ZpbGUgc3RvcmVzIHRoZSB3aG9sZSBkcmF3aW5nIGxvb2s6IGV2ZXJ5dGhpbmcgaW4gdGhpcyBzZWN0aW9uLCB0aGUgbGluZSAiICsKICAgICAgICAgICAgICAgICJ0aGlja25lc3MsIHRoZSBQREYgRXhwb3J0IHBhZ2UncyBzaGFkaW5nLCBjb21wb25lbnQgdGl0bGVzLCBtZWFzdXJlbWVudCAiICsKICAgICAgICAgICAgICAgICJyZWZlcmVuY2UgYW5kIHVuZGVyY3V0IGxpbmUtYXJ0IHByaW50IHNldHRpbmcsIGFuZCB0aGUgcnVub3V0IHNoZWV0cycgYnViYmxlICIgKwogICAgICAgICAgICAgICAgInNpemUgYW5kIGhlaWdodC4gSXQgYXBwbGllcyB0byBldmVyeSBzaGFmdCB5b3UgZHJhdyDigJQgYSBkcmF3aW5nIG5ldmVyICIgKwogICAgICAgICAgICAgICAgInJlbWVtYmVycyB3aGljaCBwcm9maWxlIG1hZGUgaXQuIiwKICAgICAgICAgICAgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkuYm9keVNtYWxsLAogICAgICAgICAgICBjb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUub25TdXJmYWNlVmFyaWFudCwKICAgICAgICApCgogICAgICAgIFJvdygKICAgICAgICAgICAgdmVydGljYWxBbGlnbm1lbnQgPSBBbGlnbm1lbnQuQ2VudGVyVmVydGljYWxseSwKICAgICAgICAgICAgaG9yaXpvbnRhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnkoOC5kcCksCiAgICAgICAgKSB7CiAgICAgICAgICAgIE91dGxpbmVkVGV4dEZpZWxkKAogICAgICAgICAgICAgICAgdmFsdWUgPSBuYW1lVGV4dCwKICAgICAgICAgICAgICAgIG9uVmFsdWVDaGFuZ2UgPSB7IHJhdyAtPgogICAgICAgICAgICAgICAgICAgIGlmIChyYXcubGVuZ3RoIDw9IERSQVdJTkdfUFJPRklMRV9OQU1FX01BWF9DSEFSUykgbmFtZVRleHQgPSByYWlzZUtub3duQ29kZXMocmF3KQogICAgICAgICAgICAgICAgfSwKICAgICAgICAgICAgICAgIGxhYmVsID0geyBUZXh0KCJQcm9maWxlIG5hbWUiKSB9LAogICAgICAgICAgICAgICAga2V5Ym9hcmRPcHRpb25zID0gbmFtZUtleWJvYXJkKCksCiAgICAgICAgICAgICAgICBzaW5nbGVMaW5lID0gdHJ1ZSwKICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIKICAgICAgICAgICAgICAgICAgICAud2VpZ2h0KDFmKQogICAgICAgICAgICAgICAgICAgIC50ZXN0VGFnKCJkcmF3aW5nX3Byb2ZpbGVfbmFtZSIpLAogICAgICAgICAgICApCiAgICAgICAgICAgIEJ1dHRvbigKICAgICAgICAgICAgICAgIG9uQ2xpY2sgPSB7CiAgICAgICAgICAgICAgICAgICAgb25TYXZlKHR5cGVkTmFtZSkKICAgICAgICAgICAgICAgICAgICBuYW1lVGV4dCA9ICIiCiAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgZW5hYmxlZCA9IHR5cGVkTmFtZS5pc05vdEVtcHR5KCkgJiYgIWF0Q2FwLAogICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci50ZXN0VGFnKCJkcmF3aW5nX3Byb2ZpbGVfc2F2ZSIpLAogICAgICAgICAgICApIHsgVGV4dChpZiAocmVwbGFjZXNFeGlzdGluZykgIlVwZGF0ZSIgZWxzZSAiU2F2ZSIpIH0KICAgICAgICB9CiAgICAgICAgaWYgKGF0Q2FwKSB7CiAgICAgICAgICAgIFRleHQoCiAgICAgICAgICAgICAgICAiU2F2ZWQgcHJvZmlsZSBsaW1pdCByZWFjaGVkICgkRFJBV0lOR19QUk9GSUxFX01BWF9DT1VOVCkuIERlbGV0ZSBvbmUgdG8gc2F2ZSBhbm90aGVyLiIsCiAgICAgICAgICAgICAgICBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5ib2R5U21hbGwsCiAgICAgICAgICAgICAgICBjb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUuZXJyb3IsCiAgICAgICAgICAgICkKICAgICAgICB9CgogICAgICAgIGlmIChuYW1lcy5pc0VtcHR5KCkpIHsKICAgICAgICAgICAgVGV4dCgKICAgICAgICAgICAgICAgICJObyBzYXZlZCBwcm9maWxlcyB5ZXQuIFNldCB0aGUgZHJhd2luZyB1cCB0aGUgd2F5IHlvdSB3YW50IGl0LCB0aGVuIHNhdmUgaXQgIiArCiAgICAgICAgICAgICAgICAgICAgInVuZGVyIGEgbmFtZS4iLAogICAgICAgICAgICAgICAgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkuYm9keVNtYWxsLAogICAgICAgICAgICAgICAgY29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm9uU3VyZmFjZVZhcmlhbnQsCiAgICAgICAgICAgICkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBuYW1lcy5mb3JFYWNoIHsgbmFtZSAtPgogICAgICAgICAgICAgICAgUm93KAogICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIuZmlsbE1heFdpZHRoKCksCiAgICAgICAgICAgICAgICAgICAgdmVydGljYWxBbGlnbm1lbnQgPSBBbGlnbm1lbnQuQ2VudGVyVmVydGljYWxseSwKICAgICAgICAgICAgICAgICkgewogICAgICAgICAgICAgICAgICAgIFRleHQoCiAgICAgICAgICAgICAgICAgICAgICAgIG5hbWUsCiAgICAgICAgICAgICAgICAgICAgICAgIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmJvZHlNZWRpdW0sCiAgICAgICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIud2VpZ2h0KDFmKSwKICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgVGV4dEJ1dHRvbigKICAgICAgICAgICAgICAgICAgICAgICAgb25DbGljayA9IHsgcHJvZmlsZXNbbmFtZV0/LmxldChvbkFwcGx5KSB9LAogICAgICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLnRlc3RUYWcoImRyYXdpbmdfcHJvZmlsZV9hcHBseV8kbmFtZSIpLAogICAgICAgICAgICAgICAgICAgICkgeyBUZXh0KCJBcHBseSIpIH0KICAgICAgICAgICAgICAgICAgICBCb3ggewogICAgICAgICAgICAgICAgICAgICAgICB2YXIgbWVudU9wZW4gYnkgcmVtZW1iZXIobmFtZSkgeyBtdXRhYmxlU3RhdGVPZihmYWxzZSkgfQogICAgICAgICAgICAgICAgICAgICAgICBJY29uQnV0dG9uKG9uQ2xpY2sgPSB7IG1lbnVPcGVuID0gdHJ1ZSB9KSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBJY29uKEljb25zLkZpbGxlZC5Nb3JlVmVydCwgY29udGVudERlc2NyaXB0aW9uID0gIlByb2ZpbGUgb3B0aW9ucyIpCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgRHJvcGRvd25NZW51KAogICAgICAgICAgICAgICAgICAgICAgICAgICAgZXhwYW5kZWQgPSBtZW51T3BlbiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIG9uRGlzbWlzc1JlcXVlc3QgPSB7IG1lbnVPcGVuID0gZmFsc2UgfSwKICAgICAgICAgICAgICAgICAgICAgICAgKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBEcm9wZG93bk1lbnVJdGVtKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRleHQgPSB7IFRleHQoIlJlbmFtZeKApiIpIH0sCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgb25DbGljayA9IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgbWVudU9wZW4gPSBmYWxzZQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBwZW5kaW5nUmVuYW1lID0gbmFtZQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBEcm9wZG93bk1lbnVJdGVtKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRleHQgPSB7IFRleHQoIkRlbGV0ZeKApiIpIH0sCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgb25DbGljayA9IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgbWVudU9wZW4gPSBmYWxzZQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBwZW5kaW5nRGVsZXRlID0gbmFtZQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIEhvcml6b250YWxEaXZpZGVyKCkKICAgICAgICBPdXRsaW5lZEJ1dHRvbigKICAgICAgICAgICAgb25DbGljayA9IHsgY29uZmlybVJlc3RvcmUgPSB0cnVlIH0sCiAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIudGVzdFRhZygiZHJhd2luZ19yZXN0b3JlX2RlZmF1bHRzIiksCiAgICAgICAgKSB7IFRleHQoIlJlc3RvcmUgRHJhd2luZyBkZWZhdWx0cyIpIH0KICAgICAgICBUZXh0KAogICAgICAgICAgICAiUHV0cyB0aGUgd2hvbGUgZHJhd2luZyBsb29rIGJhY2sgdG8gd2hhdCBhIG5ldyBpbnN0YWxsIHN0YXJ0cyB3aXRoIOKAlCB0aGUgc2FtZSAiICsKICAgICAgICAgICAgICAgICJzZXR0aW5ncyBhIHByb2ZpbGUgc3RvcmVzLiBTYXZlZCBwcm9maWxlcywgdGhlIHRoZW1lIGFuZCB0aGUgcHJldmlldyBjb2xvcnMgIiArCiAgICAgICAgICAgICAgICAiYXJlIGFsbCBrZXB0LiIsCiAgICAgICAgICAgIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmJvZHlTbWFsbCwKICAgICAgICAgICAgY29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm9uU3VyZmFjZVZhcmlhbnQsCiAgICAgICAgKQogICAgfQoKICAgIGlmIChjb25maXJtUmVzdG9yZSkgewogICAgICAgIEFsZXJ0RGlhbG9nKAogICAgICAgICAgICBvbkRpc21pc3NSZXF1ZXN0ID0geyBjb25maXJtUmVzdG9yZSA9IGZhbHNlIH0sCiAgICAgICAgICAgIHRpdGxlID0geyBUZXh0KCJSZXN0b3JlIERyYXdpbmcgZGVmYXVsdHM/IikgfSwKICAgICAgICAgICAgdGV4dCA9IHsKICAgICAgICAgICAgICAgIFRleHQoCiAgICAgICAgICAgICAgICAgICAgIkV2ZXJ5IGRyYXdpbmctbG9vayBzZXR0aW5nIGdvZXMgYmFjayB0byBpdHMgb3JpZ2luYWwgdmFsdWUg4oCUIHRoaXMgIiArCiAgICAgICAgICAgICAgICAgICAgICAgICJzZWN0aW9uLCB0aGUgbGluZSB0aGlja25lc3MsIHRoZSBQREYgRXhwb3J0IHBhZ2UncyBzaGFkaW5nLCB0aXRsZXMsICIgKwogICAgICAgICAgICAgICAgICAgICAgICAibWVhc3VyZW1lbnQgcmVmZXJlbmNlIGFuZCB1bmRlcmN1dCBsaW5lIGFydCwgYW5kIHRoZSBydW5vdXQgYnViYmxlICIgKwogICAgICAgICAgICAgICAgICAgICAgICAic2l6ZSBhbmQgaGVpZ2h0LiBZb3VyIHNhdmVkIHByb2ZpbGVzIGFyZSBub3QgYWZmZWN0ZWQuIgogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9LAogICAgICAgICAgICBjb25maXJtQnV0dG9uID0gewogICAgICAgICAgICAgICAgVGV4dEJ1dHRvbigKICAgICAgICAgICAgICAgICAgICBvbkNsaWNrID0gewogICAgICAgICAgICAgICAgICAgICAgICBjb25maXJtUmVzdG9yZSA9IGZhbHNlCiAgICAgICAgICAgICAgICAgICAgICAgIG9uUmVzdG9yZURlZmF1bHRzKCkKICAgICAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIudGVzdFRhZygiZHJhd2luZ19yZXN0b3JlX2NvbmZpcm0iKSwKICAgICAgICAgICAgICAgICkgeyBUZXh0KCJSZXN0b3JlIikgfQogICAgICAgICAgICB9LAogICAgICAgICAgICBkaXNtaXNzQnV0dG9uID0gewogICAgICAgICAgICAgICAgVGV4dEJ1dHRvbihvbkNsaWNrID0geyBjb25maXJtUmVzdG9yZSA9IGZhbHNlIH0pIHsgVGV4dCgiQ2FuY2VsIikgfQogICAgICAgICAgICB9LAogICAgICAgICkKICAgIH0KCiAgICBwZW5kaW5nRGVsZXRlPy5sZXQgeyB0YXJnZXQgLT4KICAgICAgICBBbGVydERpYWxvZygKICAgICAgICAgICAgb25EaXNtaXNzUmVxdWVzdCA9IHsgcGVuZGluZ0RlbGV0ZSA9IG51bGwgfSwKICAgICAgICAgICAgdGl0bGUgPSB7IFRleHQoIkRlbGV0ZSB0aGlzIHByb2ZpbGU/IikgfSwKICAgICAgICAgICAgdGV4dCA9IHsKICAgICAgICAgICAgICAgIFRleHQoIuKAmCR0YXJnZXTigJkgd2lsbCBiZSByZW1vdmVkLiBUaGUgY3VycmVudCBkcmF3aW5nIHNldHRpbmdzIHN0YXkgYXMgdGhleSBhcmUuIikKICAgICAgICAgICAgfSwKICAgICAgICAgICAgY29uZmlybUJ1dHRvbiA9IHsKICAgICAgICAgICAgICAgIFRleHRCdXR0b24ob25DbGljayA9IHsKICAgICAgICAgICAgICAgICAgICBwZW5kaW5nRGVsZXRlID0gbnVsbAogICAgICAgICAgICAgICAgICAgIG9uRGVsZXRlKHRhcmdldCkKICAgICAgICAgICAgICAgIH0pIHsgVGV4dCgiRGVsZXRlIikgfQogICAgICAgICAgICB9LAogICAgICAgICAgICBkaXNtaXNzQnV0dG9uID0gewogICAgICAgICAgICAgICAgVGV4dEJ1dHRvbihvbkNsaWNrID0geyBwZW5kaW5nRGVsZXRlID0gbnVsbCB9KSB7IFRleHQoIkNhbmNlbCIpIH0KICAgICAgICAgICAgfSwKICAgICAgICApCiAgICB9CgogICAgcGVuZGluZ1JlbmFtZT8ubGV0IHsgdGFyZ2V0IC0+CiAgICAgICAgdmFyIHRleHQgYnkgcmVtZW1iZXIodGFyZ2V0KSB7IG11dGFibGVTdGF0ZU9mKHRhcmdldCkgfQogICAgICAgIEFsZXJ0RGlhbG9nKAogICAgICAgICAgICBvbkRpc21pc3NSZXF1ZXN0ID0geyBwZW5kaW5nUmVuYW1lID0gbnVsbCB9LAogICAgICAgICAgICB0aXRsZSA9IHsgVGV4dCgiUmVuYW1lIHByb2ZpbGUiKSB9LAogICAgICAgICAgICB0ZXh0ID0gewogICAgICAgICAgICAgICAgT3V0bGluZWRUZXh0RmllbGQoCiAgICAgICAgICAgICAgICAgICAgdmFsdWUgPSB0ZXh0LAogICAgICAgICAgICAgICAgICAgIG9uVmFsdWVDaGFuZ2UgPSB7IHJhdyAtPgogICAgICAgICAgICAgICAgICAgICAgICBpZiAocmF3Lmxlbmd0aCA8PSBEUkFXSU5HX1BST0ZJTEVfTkFNRV9NQVhfQ0hBUlMpIHRleHQgPSByYWlzZUtub3duQ29kZXMocmF3KQogICAgICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICAgICAgbGFiZWwgPSB7IFRleHQoIlByb2ZpbGUgbmFtZSIpIH0sCiAgICAgICAgICAgICAgICAgICAga2V5Ym9hcmRPcHRpb25zID0gbmFtZUtleWJvYXJkKCksCiAgICAgICAgICAgICAgICAgICAgc2luZ2xlTGluZSA9IHRydWUsCiAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5maWxsTWF4V2lkdGgoKSwKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgfSwKICAgICAgICAgICAgY29uZmlybUJ1dHRvbiA9IHsKICAgICAgICAgICAgICAgIFRleHRCdXR0b24oCiAgICAgICAgICAgICAgICAgICAgZW5hYmxlZCA9IHRleHQuaXNOb3RCbGFuaygpLAogICAgICAgICAgICAgICAgICAgIG9uQ2xpY2sgPSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHBlbmRpbmdSZW5hbWUgPSBudWxsCiAgICAgICAgICAgICAgICAgICAgICAgIG9uUmVuYW1lKHRhcmdldCwgcmFpc2VLbm93bkNvZGVzKHRleHQsIGZpbmlzaGVkID0gdHJ1ZSkpCiAgICAgICAgICAgICAgICAgICAgfSwKICAgICAgICAgICAgICAgICkgeyBUZXh0KCJSZW5hbWUiKSB9CiAgICAgICAgICAgIH0sCiAgICAgICAgICAgIGRpc21pc3NCdXR0b24gPSB7CiAgICAgICAgICAgICAgICBUZXh0QnV0dG9uKG9uQ2xpY2sgPSB7IHBlbmRpbmdSZW5hbWUgPSBudWxsIH0pIHsgVGV4dCgiQ2FuY2VsIikgfQogICAgICAgICAgICB9LAogICAgICAgICkKICAgIH0KfQo=
+package com.android.shaftschematic.ui.screen
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.MoreVert
+import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.Button
+import androidx.compose.material3.DropdownMenu
+import androidx.compose.material3.DropdownMenuItem
+import androidx.compose.material3.HorizontalDivider
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.unit.dp
+import com.android.shaftschematic.settings.DRAWING_PROFILE_MAX_COUNT
+import com.android.shaftschematic.settings.DRAWING_PROFILE_NAME_MAX_CHARS
+import com.android.shaftschematic.settings.DrawingProfile
+import com.android.shaftschematic.ui.input.nameKeyboard
+import com.android.shaftschematic.ui.input.raiseKnownCodes
+
+/**
+ * Settings → Drawing → "Profiles": save the current drawing look under a name, apply a saved one,
+ * rename or delete it, and restore the whole section to its fresh-install defaults.
+ *
+ * There is deliberately no "active profile" readout. A profile is a **one-shot copy** into the
+ * device's preferences — nothing tracks which one was applied, and no document remembers the
+ * profile that drew it, so a highlighted row would start lying the moment any single control is
+ * adjusted afterwards.
+ *
+ * Restoring defaults takes a confirmation because it discards tuning that can represent a long
+ * session of adjustment; applying a profile does not, because the look it replaces can be saved
+ * as a profile first.
+ */
+@Composable
+internal fun DrawingProfilesSection(
+    profiles: Map<String, DrawingProfile>,
+    onSave: (String) -> Unit,
+    onApply: (DrawingProfile) -> Unit,
+    onRename: (String, String) -> Unit,
+    onDelete: (String) -> Unit,
+    onRestoreDefaults: () -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    var nameText by rememberSaveable { mutableStateOf("") }
+    var pendingDelete by remember { mutableStateOf<String?>(null) }
+    var pendingRename by remember { mutableStateOf<String?>(null) }
+    var confirmRestore by rememberSaveable { mutableStateOf(false) }
+
+    val names = remember(profiles) { profiles.keys.sortedBy { it.lowercase() } }
+    // The name Save stores: a code typed last ("skf") is raised as well.
+    val typedName = raiseKnownCodes(nameText, finished = true).trim()
+    val replacesExisting = typedName.isNotEmpty() && profiles.containsKey(typedName)
+    val atCap = !replacesExisting && profiles.size >= DRAWING_PROFILE_MAX_COUNT
+
+    Column(modifier = modifier, verticalArrangement = Arrangement.spacedBy(8.dp)) {
+        Text("Profiles", style = MaterialTheme.typography.titleSmall)
+        Text(
+            "A profile stores the whole drawing look: everything in this section, the line " +
+                "thickness, the PDF Export page's shading, component titles, measurement " +
+                "reference and undercut line-art print setting, and the runout sheets' bubble " +
+                "size and height. It applies to every shaft you draw — a drawing never " +
+                "remembers which profile made it.",
+            style = MaterialTheme.typography.bodySmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+        )
+
+        Row(
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(8.dp),
+        ) {
+            OutlinedTextField(
+                value = nameText,
+                onValueChange = { raw ->
+                    if (raw.length <= DRAWING_PROFILE_NAME_MAX_CHARS) nameText = raiseKnownCodes(raw)
+                },
+                label = { Text("Profile name") },
+                keyboardOptions = nameKeyboard(),
+                singleLine = true,
+                modifier = Modifier
+                    .weight(1f)
+                    .testTag("drawing_profile_name"),
+            )
+            Button(
+                onClick = {
+                    onSave(typedName)
+                    nameText = ""
+                },
+                enabled = typedName.isNotEmpty() && !atCap,
+                modifier = Modifier.testTag("drawing_profile_save"),
+            ) { Text(if (replacesExisting) "Update" else "Save") }
+        }
+        if (atCap) {
+            Text(
+                "Saved profile limit reached ($DRAWING_PROFILE_MAX_COUNT). Delete one to save another.",
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.error,
+            )
+        }
+
+        if (names.isEmpty()) {
+            Text(
+                "No saved profiles yet. Set the drawing up the way you want it, then save it " +
+                    "under a name.",
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+        } else {
+            names.forEach { name ->
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    verticalAlignment = Alignment.CenterVertically,
+                ) {
+                    Text(
+                        name,
+                        style = MaterialTheme.typography.bodyMedium,
+                        modifier = Modifier.weight(1f),
+                    )
+                    TextButton(
+                        onClick = { profiles[name]?.let(onApply) },
+                        modifier = Modifier.testTag("drawing_profile_apply_$name"),
+                    ) { Text("Apply") }
+                    Box {
+                        var menuOpen by remember(name) { mutableStateOf(false) }
+                        IconButton(onClick = { menuOpen = true }) {
+                            Icon(Icons.Filled.MoreVert, contentDescription = "Profile options")
+                        }
+                        DropdownMenu(
+                            expanded = menuOpen,
+                            onDismissRequest = { menuOpen = false },
+                        ) {
+                            DropdownMenuItem(
+                                text = { Text("Rename…") },
+                                onClick = {
+                                    menuOpen = false
+                                    pendingRename = name
+                                },
+                            )
+                            DropdownMenuItem(
+                                text = { Text("Delete…") },
+                                onClick = {
+                                    menuOpen = false
+                                    pendingDelete = name
+                                },
+                            )
+                        }
+                    }
+                }
+            }
+        }
+
+        HorizontalDivider()
+        OutlinedButton(
+            onClick = { confirmRestore = true },
+            modifier = Modifier.testTag("drawing_restore_defaults"),
+        ) { Text("Restore Drawing defaults") }
+        Text(
+            "Puts the whole drawing look back to what a new install starts with — the same " +
+                "settings a profile stores. Saved profiles, the theme and the preview colors " +
+                "are all kept.",
+            style = MaterialTheme.typography.bodySmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+        )
+    }
+
+    if (confirmRestore) {
+        AlertDialog(
+            onDismissRequest = { confirmRestore = false },
+            title = { Text("Restore Drawing defaults?") },
+            text = {
+                Text(
+                    "Every drawing-look setting goes back to its original value — this " +
+                        "section, the line thickness, the PDF Export page's shading, titles, " +
+                        "measurement reference and undercut line art, and the runout bubble " +
+                        "size and height. Your saved profiles are not affected."
+                )
+            },
+            confirmButton = {
+                TextButton(
+                    onClick = {
+                        confirmRestore = false
+                        onRestoreDefaults()
+                    },
+                    modifier = Modifier.testTag("drawing_restore_confirm"),
+                ) { Text("Restore") }
+            },
+            dismissButton = {
+                TextButton(onClick = { confirmRestore = false }) { Text("Cancel") }
+            },
+        )
+    }
+
+    pendingDelete?.let { target ->
+        AlertDialog(
+            onDismissRequest = { pendingDelete = null },
+            title = { Text("Delete this profile?") },
+            text = {
+                Text("‘$target’ will be removed. The current drawing settings stay as they are.")
+            },
+            confirmButton = {
+                TextButton(onClick = {
+                    pendingDelete = null
+                    onDelete(target)
+                }) { Text("Delete") }
+            },
+            dismissButton = {
+                TextButton(onClick = { pendingDelete = null }) { Text("Cancel") }
+            },
+        )
+    }
+
+    pendingRename?.let { target ->
+        var text by remember(target) { mutableStateOf(target) }
+        AlertDialog(
+            onDismissRequest = { pendingRename = null },
+            title = { Text("Rename profile") },
+            text = {
+                OutlinedTextField(
+                    value = text,
+                    onValueChange = { raw ->
+                        if (raw.length <= DRAWING_PROFILE_NAME_MAX_CHARS) text = raiseKnownCodes(raw)
+                    },
+                    label = { Text("Profile name") },
+                    keyboardOptions = nameKeyboard(),
+                    singleLine = true,
+                    modifier = Modifier.fillMaxWidth(),
+                )
+            },
+            confirmButton = {
+                TextButton(
+                    enabled = text.isNotBlank(),
+                    onClick = {
+                        pendingRename = null
+                        onRename(target, raiseKnownCodes(text, finished = true))
+                    },
+                ) { Text("Rename") }
+            },
+            dismissButton = {
+                TextButton(onClick = { pendingRename = null }) { Text("Cancel") }
+            },
+        )
+    }
+}

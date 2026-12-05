@@ -1,1 +1,338 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5pbnB1dAoKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi50ZXh0LktleWJvYXJkQWN0aW9ucwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnRleHQuS2V5Ym9hcmRPcHRpb25zCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5NYXRlcmlhbFRoZW1lCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5PdXRsaW5lZFRleHRGaWVsZAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuT3V0bGluZWRUZXh0RmllbGREZWZhdWx0cwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuVGV4dEZpZWxkQ29sb3JzCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9zYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkRpc3Bvc2FibGVFZmZlY3QKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5MYXVuY2hlZEVmZmVjdAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLmdldFZhbHVlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUubXV0YWJsZVN0YXRlT2YKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5yZW1lbWJlcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnJlbWVtYmVyVXBkYXRlZFN0YXRlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuc2F2ZWFibGUucmVtZW1iZXJTYXZlYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnNldFZhbHVlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmZvY3VzLm9uRm9jdXNDaGFuZ2VkCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnBsYXRmb3JtLkxvY2FsRm9jdXNNYW5hZ2VyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnRleHQuVGV4dFJhbmdlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnRleHQuaW5wdXQuSW1lQWN0aW9uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnRleHQuaW5wdXQuS2V5Ym9hcmRUeXBlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnRleHQuaW5wdXQuVGV4dEZpZWxkVmFsdWUKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnVpLnRoZW1lLmlzRGFya0Nocm9tZQppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudXRpbC5maWx0ZXJOdW1lcmljSW5wdXQKCi8qKgogKiBTaGFyZWQgbnVtZXJpYyBpbnB1dCB3aXRoIGZpbHRlcmluZywgc2V0dGxlZC12YWx1ZSB0cmFja2luZywgYW5kIGNvbW1pdC9yZXZlcnQgYmVoYXZpb3IuCiAqCiAqIE5PVEU6CiAqIC0gTnVtZXJpYyBpbnB1dCBpcyBmaWx0ZXJlZCBhbmQgcmV2ZXJ0ZWQgYXQgdGhlIFVJIGJvdW5kYXJ5LgogKiAtIEZ1dHVyZSBudW1lcmljIGZpZWxkcyBtdXN0IHVzZSB0aGlzIGNvbXBvc2FibGUgKGZpbHRlciArIHBhcnNlcikgYmVmb3JlIGNvbW1pdHRpbmcuCiAqCiAqICoqQSByZWplY3RlZCB2YWx1ZSBpcyBuZXZlciBzd2FwcGVkIG91dCBzaWxlbnRseS4qKiBXaGVuIGEgY29tbWl0IGZhaWxzIOKAlCB0aGUgdGV4dCBkb2VzIG5vdAogKiBwYXJzZSwgb3IgW3ZhbGlkYXRvcl0gcmV0dXJucyBhIHJlYXNvbiDigJQgdGhlIGJveCBnb2VzIGJhY2sgdG8gdGhlIHZhbHVlIHRoZSBjYWxsZXIgc3RpbGwgaG9sZHMKICogKHRoZSBsYXN0IGNvbW1pdHRlZCB0ZXh0LCBvciB0aGUgaW5jb21pbmcgW2luaXRpYWxUZXh0XSkgYW5kIHRoZSBmaWVsZCBzdGF0ZXMgd2hhdCBpdCB0aHJldwogKiBhd2F5OiBgIjx0eXBlZD4gbm90IGFwcGxpZWQg4oCUIDxyZWFzb24+ImAgYXMgZXJyb3Igc3VwcG9ydGluZyB0ZXh0LCB1bnRpbCB0aGUgdGV4dCBpbiB0aGUgYm94IGlzCiAqIEVESVRFRC4gRm9jdXMgZG9lcyBub3QgY2xlYXIgaXQ6IGEgZm9jdXMgY2hhbmdlIGNhbiBhcnJpdmUgd2l0aG91dCB0aGUgbWFjaGluaXN0IHRvdWNoaW5nIHRoZQogKiBmaWVsZCAoYSBjbGVhcmVkIGZvY3VzIGlzIGhhbmRlZCBzdHJhaWdodCBiYWNrIHRvIHRoZSBmaXJzdCBmb2N1c2FibGUgaW4gbm9uLXRvdWNoIG1vZGUg4oCUCiAqIGhhcmR3YXJlIGtleWJvYXJkcywgQ2hyb21lT1MpLCBhbmQgYSBub3RpY2Ugd2lwZWQgdGhhdCB3YXkgaXMgYSBub3RpY2UgbmV2ZXIgcmVhZC4gQSByZXZlcnQgd2l0aG91dCB0aGF0IG5vdGljZSB3b3VsZCBsZWF2ZSB0aGUgb2xkIHZhbHVlIGluIHRoZSBib3ggdW5kZXIgYW4KICogZXJyb3IgbmFtaW5nIHRoZSBydWxlIGJ1dCBub3QgdGhlIHZhbHVlLCB3aGljaCByZWFkcyBhcyBpZiB0aGUgT0xEIHZhbHVlIHdlcmUgYXQgZmF1bHQg4oCUIGEKICogdHlwZWQgdmFsdWUgZ29uZSB3aXRoIG5vIHdvcmQgb2YgaXQgKG9uLWRldmljZSByZXBvcnQpLiBBCiAqIGNhbGxlciB0aGF0IHdhbnRzIGEgdmFsdWUgdG8gc3Vydml2ZSBhbiBlcnJvciBtdXN0IG5vdCByZWplY3QgaXQgaGVyZTogbGV0IGl0IGNvbW1pdCBhbmQKICogZ2F0ZSBpdCBkb3duc3RyZWFtIGluc3RlYWQuCiAqCiAqIFtvbkRpcnR5Q2hhbmdlXSByZXBvcnRzIHdoZXRoZXIgdGhlIGZpZWxkIGN1cnJlbnRseSBob2xkcyBhbiAqKnVuY29tbWl0dGVkKiogZWRpdCDigJQgaXRzIHRleHQKICogYWdhaW5zdCB0aGUgYmFzZWxpbmUgYSBibHVyLXdpdGgtbm8tZWRpdCB3b3VsZCBrZWVwLiBJdCBmaXJlcyBgdHJ1ZWAgdGhlIG1vbWVudCB0aGUgdGV4dAogKiBkaXZlcmdlcyBhbmQgYGZhbHNlYCBhZ2FpbiBvbiBhIHN1Y2Nlc3NmdWwgY29tbWl0LCBvbiBhIHJldmVydCwgYW5kIHdoZW4gYW4gZXh0ZXJuYWwgbW9kZWwKICogdXBkYXRlIHJlZnJlc2hlcyB0aGUgdGV4dDsgaXQgaXMgZWRnZS10cmlnZ2VyZWQsIHNvIHR5cGluZyBkb2VzIG5vdCBzcGFtIGl0LiBJdCByZXBvcnRzCiAqIHN0YXRlIGFuZCBuZXZlciBkcml2ZXMgYSBjb21taXQg4oCUIHRoZSBibHVyL0lNRSBwaXBlbGluZSBhYm92ZSBpcyBzdGlsbCB0aGUgb25seSB3cml0ZXIuCiAqCiAqIFtvblBlbmRpbmdFZGl0XSBoYW5kcyB0aGUgaG9zdCBhIFtGaWVsZEVkaXRIYW5kbGVdIHdoaWxlIHRoZSBmaWVsZCBob2xkcyBhbiB1bmNvbW1pdHRlZCBlZGl0IOKAlAogKiB0aGUgc2FtZSBjb25kaXRpb24gW29uRGlydHlDaGFuZ2VdIHJlcG9ydHMg4oCUIGFuZCBudWxsIG9uY2UgaXQgc2V0dGxlcyBvciBsZWF2ZXMgY29tcG9zaXRpb24uCiAqIFRoZSBoYW5kbGUgaXMgd2hhdCB0aGUgZWRpdG9yJ3MgY2FyZCBTYXZlIC8gQ2FuY2VsIGJhciBhbmQgdGhlIGNhcmQtY2hhbmdlIHByb21wdCBhY3Qgb246CiAqIGBhY2NlcHRgIHJ1bnMgdGhlIElNRSBEb25lIGNvbW1pdCBhbmQgcmVsZWFzZXMgZm9jdXMgd2hlbiBpdCBsYW5kcyAoYSByZWplY3Rpb24ga2VlcHMgZm9jdXMKICogd2l0aCBpdHMgbm90aWNlKSwgYGNhbmNlbGAgcHV0cyB0aGUgc2V0dGxlZCB0ZXh0IGJhY2sgd2l0aG91dCBjb21taXR0aW5nIGFueXRoaW5nIGFuZCByZWxlYXNlcwogKiBmb2N1cy4gQm90aCBtb3ZlIHRoZSBmb2N1cyBiYXNlbGluZSB0byB0aGUgc2V0dGxlZCB0ZXh0IGZpcnN0LCBzbyB0aGUgYmx1ciB0aGF0IGZvbGxvd3MgY2Fubm90CiAqIGNvbW1pdCBhZ2Fpbi4KICoKICogW3BsYWNlaG9sZGVyXSBzaG93cyBpbnNpZGUgYW4gZW1wdHkgYm94IChhbiBleGFtcGxlIG9mIHdoYXQgdG8gdHlwZSk7IFtoaW50XSBpcyBzdXBwb3J0aW5nCiAqIHRleHQgc2hvd24gb25seSB3aGlsZSB0aGUgZmllbGQgaGFzIG5vdGhpbmcgdG8gcmVwb3J0IOKAlCBhIHJlamVjdGlvbiBub3RpY2Ugb3IgYW4KICogW2V4dGVybmFsSXNzdWVUZXh0XSBhbHdheXMgdGFrZXMgdGhlIGxpbmUgaW5zdGVhZCwgc2luY2UgYW4gZXJyb3Igb3V0cmFua3MgYSB0aXAuIEJvdGgKICogZGVmYXVsdCBudWxsLCB3aGljaCBsZWF2ZXMgdGhlIGZpZWxkIGV4YWN0bHkgYXMgaXQgd2FzIHdpdGhvdXQgdGhlbS4KICoKICogW3Jlc2VydmVTdXBwb3J0aW5nTGluZV0ga2VlcHMgdGhlIHN1cHBvcnRpbmctdGV4dCBsaW5lIHVuZGVyIHRoZSBib3ggd2hpbGUgaXQgaGFzIG5vdGhpbmcgdG8KICogc2F5ICh0aGUgZGVmYXVsdCksIHNvIGEgbm90aWNlIGFwcGVhcmluZyBuZXZlciBtb3ZlcyB3aGF0IHNpdHMgYmVsb3cuIEZhbHNlIGRyb3BzIHRoZSBlbXB0eQogKiBsaW5lIOKAlCB0aGUgZWRpdG9yJ3MgY29tcG9uZW50IGNhcmRzIHBhc3MgaXQsIHNpbmNlIGEgcmVzZXJ2ZWQgbGluZSB1bmRlciBldmVyeSBmaWVsZCBzdGFja2VkCiAqIHdpdGggdGhlIGNhcmQncyBvd24gcm93IGdhcCBpbnRvIG1vc3Qgb2YgYSBmaWVsZCdzIGhlaWdodCBvZiBibGFuayBzcGFjZSAob24tZGV2aWNlIHJlcG9ydCk7CiAqIHRoZSBjYXJkIGdyb3dzIGJ5IHRoZSBsaW5lIG9ubHkgd2hpbGUgYSBub3RpY2Ugc2hvd3MuCiAqCiAqIFtpbnB1dEZpbHRlcl0sIHdoZW4gZ2l2ZW4sIHJlcGxhY2VzIHRoZSBudW1lcmljIGtleXN0cm9rZSBmaWx0ZXIgZm9yIGEgZmllbGQgd2hvc2UgYWNjZXB0ZWQKICogc3BlbGxpbmdzIGFyZSBub3QgcGxhaW4gbnVtYmVycyAodGhlIHRhcGVyIHJhdGUncyBgMy80Ii9mdGApOyBudWxsIGtlZXBzIFtmaWx0ZXJOdW1lcmljSW5wdXRdCiAqIHdpdGggdGhlIGFsbG93LWZsYWdzIGFib3ZlLgogKgogKiBbZnJhY3Rpb25LZXldIGdhdGVzIHRoZSBpbi1maWVsZCAiLyIga2V5IChbRnJhY3Rpb25LZXldKTogc2hvd24gb25seSBvbiBhIGZyYWN0aW9uLWNhcGFibGUgZmllbGQKICogKFthbGxvd0ZyYWN0aW9uXSkgdGhhdCBhc2tzIGZvciB0aGUgbnVtYmVyIHBhZCAoW0tleWJvYXJkVHlwZS5EZWNpbWFsXSksIHdoaWxlIGl0IGlzIGVuYWJsZWQgYW5kCiAqIGZvY3VzZWQgaW4gYW4gaW5jaCBkb2N1bWVudC4gQSB0ZXh0LWtleWJvYXJkIGZpZWxkIGFscmVhZHkgaGFzIGAvYCwgYW5kIGEgd2hvbGUtbnVtYmVyIGZpZWxkCiAqIChhIGJvbHQgQ291bnQpIHBhc3NlcyBmYWxzZS4KICoKICogW2xhbmRSZXN0b3JlZEVkaXRdIGlzIGZvciBhIGNhbGxlciB3aG9zZSBjb21taXRzIGxhbmQgaW4gc3RhdGUgdGhhdCBkb2VzIE5PVCBvdXRsaXZlIGFuCiAqIGFjdGl2aXR5IHJlY3JlYXRpb24ncyB0ZWFyZG93bi4gVGhlIHN0YXRlIGlzIHNhdmVkIEJFRk9SRSB0aGUgdGVhcmRvd24sIHNvIHRoZSB0ZWFyZG93bidzIG93bgogKiBibHVyIGNvbW1pdHMgaW50byB0aGUgY29tcG9zaXRpb24gYmVpbmcgdGhyb3duIGF3YXksIGFuZCB0aGUgcmVzdG9yZWQgZmllbGQgdGhlbiBzaG93cyBhIHR5cGVkCiAqIHZhbHVlIGl0cyBjYWxsZXIgbmV2ZXIgcmVjZWl2ZWQg4oCUIHVuZm9jdXNlZCwgc28gbm90aGluZyBsZWF2ZXMgaXQgb24gdGhlIG5leHQgbGVhdmUgKG9uLWRldmljZQogKiByZXBvcnQ6IGFuIHVuZGVyY3V0IGNhcmQncyB0eXBlZCDDmCwgc2hvd24gYWZ0ZXIgYSByb3RhdGlvbiwgZHJvcHBlZCBvbiBCYWNrKS4gV2hlbiB0cnVlLCBhIGZpZWxkCiAqIHJlc3RvcmVkIGhvbGRpbmcgc3VjaCBhbiBlZGl0IGNvbW1pdHMgaXQgb25jZSwgYXMgdGhhdCBibHVyIHdvdWxkIGhhdmU7IGEgcmVqZWN0ZWQgb25lIHJldmVydHMKICogd2l0aCBpdHMgbm90aWNlLCBhcyBhIGJsdXIncyB3b3VsZC4gRmFsc2UgKHRoZSBkZWZhdWx0KSBsZWF2ZXMgYSByZXN0b3JlZCBlZGl0IHVuY29tbWl0dGVkIHVudGlsCiAqIHRoZSBuZXh0IGJsdXIg4oCUIHJpZ2h0IGZvciBhIGNhbGxlciB3aG9zZSBzdGF0ZSB0aGUgdGVhcmRvd24gYmx1ciBhbHJlYWR5IHJlYWNoZWQgKHRoZQogKiBWaWV3TW9kZWwpLCB3aGVyZSB0aGUgcmVzdG9yZSBmaW5kcyB0aGUgbW92ZWQgdmFsdWUgYW5kIHNob3dzIGl0IGNsZWFuLgogKi8KQENvbXBvc2FibGUKZnVuIE51bWVyaWNJbnB1dEZpZWxkKAogICAgbGFiZWw6IFN0cmluZywKICAgIGluaXRpYWxUZXh0OiBTdHJpbmcsCiAgICBtb2RpZmllcjogTW9kaWZpZXIgPSBNb2RpZmllciwKICAgIGVuYWJsZWQ6IEJvb2xlYW4gPSB0cnVlLAogICAgZXh0ZXJuYWxJc3N1ZVRleHQ6IFN0cmluZz8gPSBudWxsLAogICAgYWxsb3dOZWdhdGl2ZTogQm9vbGVhbiA9IGZhbHNlLAogICAgYWxsb3dGcmFjdGlvbjogQm9vbGVhbiA9IHRydWUsCiAgICBhbGxvd0NvbG9uOiBCb29sZWFuID0gZmFsc2UsCiAgICBpbnB1dEZpbHRlcjogKChTdHJpbmcpIC0+IFN0cmluZyk/ID0gbnVsbCwKICAgIHNpbmdsZUxpbmU6IEJvb2xlYW4gPSB0cnVlLAogICAgbWF4TGluZXM6IEludCA9IGlmIChzaW5nbGVMaW5lKSAxIGVsc2UgNSwKICAgIGtleWJvYXJkVHlwZTogS2V5Ym9hcmRUeXBlID0gS2V5Ym9hcmRUeXBlLkRlY2ltYWwsCiAgICBmcmFjdGlvbktleTogQm9vbGVhbiA9IHRydWUsCiAgICB2YWxpZGF0b3I6ICgoU3RyaW5nKSAtPiBTdHJpbmc/KT8gPSBudWxsLAogICAgb25EaXJ0eUNoYW5nZTogKChCb29sZWFuKSAtPiBVbml0KT8gPSBudWxsLAogICAgb25QZW5kaW5nRWRpdDogKChGaWVsZEVkaXRIYW5kbGU/KSAtPiBVbml0KT8gPSBudWxsLAogICAgcGxhY2Vob2xkZXI6IFN0cmluZz8gPSBudWxsLAogICAgaGludDogU3RyaW5nPyA9IG51bGwsCiAgICBsYW5kUmVzdG9yZWRFZGl0OiBCb29sZWFuID0gZmFsc2UsCiAgICByZXNlcnZlU3VwcG9ydGluZ0xpbmU6IEJvb2xlYW4gPSB0cnVlLAogICAgcGFyc2VWYWxpZDogKFN0cmluZykgLT4gQm9vbGVhbiwKICAgIG9uQ29tbWl0OiAoU3RyaW5nKSAtPiBVbml0CikgewogICAgLy8gVGhlIGJveCdzIHRleHQsIHRoZSBzZXR0bGVkIHRleHQgYW5kIHRoZSBub3RpY2UgYXJlIFNBVkVBQkxFLCBrZXllZCBvbiBbaW5pdGlhbFRleHRdIGxpa2UKICAgIC8vIHRoZSBwbGFpbiBzdGF0ZSB0aGV5IHJlcGxhY2U6IGEgdHlwZWQgdmFsdWUgbm9ib2R5IGhhcyBjb21taXR0ZWQgeWV0IHN1cnZpdmVzIGFuIGFjdGl2aXR5CiAgICAvLyByZWNyZWF0aW9uIChhIHRhYmxldCByb3RhdGlvbikgaW5zdGVhZCBvZiBjb21pbmcgYmFjayBibGFuayAob24tZGV2aWNlIHJlcG9ydCDigJQgYSB0eXBlZAogICAgLy8gdW5kZXJjdXQgw5ggbG9zdCBvbiByb3RhdGlvbikuIEEgcmVzdG9yZSBjb21taXRzIG5vdGhpbmcgdW5sZXNzIHRoZSBjYWxsZXIgYXNrcyBmb3IgaXQKICAgIC8vIChbbGFuZFJlc3RvcmVkRWRpdF0pOiB0aGUgZm9jdXMgYmFzZWxpbmUgYmVsb3cgc3RheXMgcGxhaW4gc3RhdGUsIHNvIHRoZSBhdHRhY2gtdGltZQogICAgLy8gdW5mb2N1c2VkIGNhbGxiYWNrIHN0aWxsIGZpbmRzIG5vIGJhc2VsaW5lLgogICAgdmFyIHRleHQgYnkgcmVtZW1iZXJTYXZlYWJsZShpbml0aWFsVGV4dCwgc3RhdGVTYXZlciA9IFRleHRGaWVsZFZhbHVlLlNhdmVyKSB7CiAgICAgICAgbXV0YWJsZVN0YXRlT2YoVGV4dEZpZWxkVmFsdWUoaW5pdGlhbFRleHQpKQogICAgfQoKICAgIC8vIFdoeSB0aGUgbGFzdCBjb21taXQgd2FzIHJlZnVzZWQsIG5hbWluZyB0aGUgdmFsdWUgdGhhdCB3YXMgbm90IGFwcGxpZWQ7IG51bGwgd2hlbiB0aGVyZSBpcwogICAgLy8gbm90aGluZyB0byByZXBvcnQuIENsZWFyZWQgb25seSBieSBhbiBlZGl0IHRvIHRoZSB0ZXh0LCBuZXZlciBieSBmb2N1cy4KICAgIHZhciByZWplY3RlZE5vdGljZSBieSByZW1lbWJlclNhdmVhYmxlKGluaXRpYWxUZXh0KSB7IG11dGFibGVTdGF0ZU9mPFN0cmluZz8+KG51bGwpIH0KCiAgICAvKiogVGhlIHJlYXNvbiBbcmF3XSBjYW5ub3QgYmUgY29tbWl0dGVkLCBvciBudWxsIHdoZW4gaXQgY2FuLiAqLwogICAgZnVuIHJlamVjdGlvblJlYXNvbihyYXc6IFN0cmluZyk6IFN0cmluZz8gPQogICAgICAgIGlmICghcGFyc2VWYWxpZChyYXcpKSBOT1RfQV9OVU1CRVJfUkVBU09OIGVsc2UgdmFsaWRhdG9yPy5pbnZva2UocmF3KQoKICAgIC8vIE51bGwgd2hlbiBub3QgZm9jdXNlZDsgc2V0IG9uIGVhY2ggZm9jdXMgZ2FpbiB0byB0aGUgU0VUVExFRCB0ZXh0IChiZWxvdyksIHRoZSB2YWx1ZSBhCiAgICAvLyBibHVyIHdpdGggbm8gZWRpdCBsZWF2ZXMgaW4gcGxhY2UuIFVzZWQgdG8gc2tpcCBjb21taXRzIHdoZW4gdGhlIHVzZXIgdGFwcGVkIGEgZmllbGQgYnV0CiAgICAvLyBkaWRuJ3QgY2hhbmdlIGl0cyB2YWx1ZS4gRGVsaWJlcmF0ZWx5IG5vdCBzYXZlYWJsZTogZm9jdXMgZG9lcyBub3Qgc3Vydml2ZSBhIHJlY3JlYXRpb24uCiAgICAvLyBOb3Qga2V5ZWQgb24gW2luaXRpYWxUZXh0XTogYSBjb21taXQgaGFuZHMgdGhlIGNhbGxlciB0aGUgdmFsdWUgYW5kIHRoZSBjYWxsZXIgaGFuZHMgaXQKICAgIC8vIGJhY2sgYXMgdGhlIG5ldyBzZWVkIHdoaWxlIHRoZSBmaWVsZCBzdGlsbCBob2xkcyBmb2N1cyAoSU1FIERvbmUpLCBhbmQgYSBiYXNlbGluZSByZS1rZXllZAogICAgLy8gdG8gbnVsbCB0aGVyZSB3b3VsZCByZWFkIHRoZSBuZXh0IGJsdXIgYXMgIm5vIGZvY3VzIGdhaW4sIG5vdGhpbmcgdG8gY29tbWl0IiDigJQgdGhlCiAgICAvLyByZS1zZWVkIGJlbG93IG1vdmVzIGl0IHRvIHRoZSBuZXcgc2VlZCBpbnN0ZWFkLgogICAgdmFyIHRleHRXaGVuRm9jdXNlZCBieSByZW1lbWJlciB7IG11dGFibGVTdGF0ZU9mPFN0cmluZz8+KG51bGwpIH0KCiAgICAvLyBUaGUgdGV4dCB0aGUgZmllbGQgd291bGQgYmUgbGVmdCBob2xkaW5nIGlmIHRoZSB1c2VyIHdhbGtlZCBhd2F5IHJpZ2h0IG5vdzogdGhlCiAgICAvLyBpbmNvbWluZyB2YWx1ZSwgdGhlbiB3aGF0ZXZlciBhIGNvbW1pdCBvciBhIHJldmVydCBzZXR0bGVkIG9uLiBBbnl0aGluZyBlbHNlIGluIHRoZQogICAgLy8gYm94IGlzIGFuIGVkaXQgdGhhdCBoYXMgbm90IGxhbmRlZCB5ZXQuIEl0IGlzIGFsc28gdGhlIHJldmVydCB0YXJnZXQ6IHRoZSB2YWx1ZSB0aGUKICAgIC8vIGNhbGxlciBhY3R1YWxseSBob2xkcywgbmV2ZXIgYW4gaW50ZXJtZWRpYXRlIHRoZSBjYWxsZXIgd2FzIG5ldmVyIGhhbmRlZC4KICAgIHZhciBzZXR0bGVkVGV4dCBieSByZW1lbWJlclNhdmVhYmxlKGluaXRpYWxUZXh0KSB7IG11dGFibGVTdGF0ZU9mKGluaXRpYWxUZXh0KSB9CgogICAgLy8gVGhlIFtpbml0aWFsVGV4dF0gdGhlIHNhdmVkIHN0YXRlIGFib3ZlIHdhcyBzZWVkZWQgZnJvbS4gUmVzdG9yYXRpb24gZG9lcyBub3QgY29tcGFyZQogICAgLy8gYHJlbWVtYmVyU2F2ZWFibGVgIGlucHV0cywgc28gYSByZXN0b3JlIG92ZXIgYSBtb2RlbCB2YWx1ZSB0aGF0IG1vdmVkIG1lYW53aGlsZSAoYSBibHVyCiAgICAvLyBkdXJpbmcgdGhlIHRlYXJkb3duIGNvbW1pdHRlZCB0aGUgZWRpdCkgd291bGQgYnJpbmcgYmFjayB0ZXh0IGFuZCBhIHNldHRsZWQgdmFsdWUgZm9yIHRoZQogICAgLy8gT0xEIG1vZGVsIHZhbHVlIGFuZCByZXBvcnQgYSBwaGFudG9tIGRpcnR5IGVkaXQ7IHRoZSBzdGFsZSBzdGF0ZSBpcyBkcm9wcGVkIGluc3RlYWQuCiAgICB2YXIgc2VlZGVkRnJvbSBieSByZW1lbWJlclNhdmVhYmxlKGluaXRpYWxUZXh0KSB7IG11dGFibGVTdGF0ZU9mKGluaXRpYWxUZXh0KSB9CiAgICBpZiAoc2VlZGVkRnJvbSAhPSBpbml0aWFsVGV4dCkgewogICAgICAgIHNlZWRlZEZyb20gPSBpbml0aWFsVGV4dAogICAgICAgIHRleHQgPSBUZXh0RmllbGRWYWx1ZShpbml0aWFsVGV4dCkKICAgICAgICBzZXR0bGVkVGV4dCA9IGluaXRpYWxUZXh0CiAgICAgICAgcmVqZWN0ZWROb3RpY2UgPSBudWxsCiAgICAgICAgLy8gU3RpbGwgZm9jdXNlZDogdGhlIG5ldyBzZWVkIGlzIHdoYXQgYSB3YWxrLWF3YXkgd291bGQgbm93IGxlYXZlLCBzbyBpdCBpcyB0aGUgYmFzZWxpbmUuCiAgICAgICAgaWYgKHRleHRXaGVuRm9jdXNlZCAhPSBudWxsKSB0ZXh0V2hlbkZvY3VzZWQgPSBpbml0aWFsVGV4dAogICAgfQoKICAgIGZ1biBjb21taXRPclJldmVydCgpIHsKICAgICAgICB2YWwgdHlwZWQgPSB0ZXh0LnRleHQKICAgICAgICB2YWwgcmVhc29uID0gcmVqZWN0aW9uUmVhc29uKHR5cGVkKQogICAgICAgIGlmIChyZWFzb24gPT0gbnVsbCkgewogICAgICAgICAgICByZWplY3RlZE5vdGljZSA9IG51bGwKICAgICAgICAgICAgc2V0dGxlZFRleHQgPSB0eXBlZAogICAgICAgICAgICBvbkNvbW1pdCh0eXBlZCkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICByZWplY3RlZE5vdGljZSA9IHJlamVjdGVkVmFsdWVOb3RpY2UodHlwZWQsIHJlYXNvbikKICAgICAgICAgICAgdGV4dCA9IFRleHRGaWVsZFZhbHVlKHNldHRsZWRUZXh0KQogICAgICAgIH0KICAgIH0KCiAgICAvLyBFZGdlLXRyaWdnZXJlZDogTGF1bmNoZWRFZmZlY3Qgb25seSByZS1ydW5zIHdoZW4gdGhlIGZsYWcgaXRzZWxmIGZsaXBzLCBzbyBhIHJ1biBvZgogICAgLy8ga2V5c3Ryb2tlcyBwYXN0IHRoZSBmaXJzdCByZXBvcnRzIG5vdGhpbmcuIFRoZSBsaXN0ZW5lciBpcyByZWFkIHRocm91Z2gKICAgIC8vIHJlbWVtYmVyVXBkYXRlZFN0YXRlIHNvIGEgY2FsbGVyIHRoYXQgaGFuZHMgb3ZlciBhIGZyZXNoIGxhbWJkYSAob3IgYSBmcmVzaCBkaXJ0eQogICAgLy8gcmVnaXN0cnkpIGlzIG5vdCBsZWZ0IHdyaXRpbmcgaW50byB0aGUgcHJldmlvdXMgb25lLgogICAgdmFsIGRpcnR5TGlzdGVuZXIgYnkgcmVtZW1iZXJVcGRhdGVkU3RhdGUob25EaXJ0eUNoYW5nZSkKICAgIHZhbCBpc0RpcnR5ID0gdGV4dC50ZXh0ICE9IHNldHRsZWRUZXh0CiAgICBMYXVuY2hlZEVmZmVjdChpc0RpcnR5KSB7IGRpcnR5TGlzdGVuZXI/Lmludm9rZShpc0RpcnR5KSB9CgogICAgLy8gQSBmaWVsZCBlbnRlcnMgY29tcG9zaXRpb24gZGlydHkgb25seSB3aGVuIHJlc3RvcmVkIGhvbGRpbmcgYW4gZWRpdCB0aGF0IG5ldmVyIGxhbmRlZCDigJQKICAgIC8vIGEgZnJlc2ggZmllbGQncyB0ZXh0IElTIGl0cyBzZXR0bGVkIHRleHQuIFJ1biBvbmNlLCBhZnRlciB0aGUgY29tcG9zaXRpb24gdGhhdCByZXN0b3JlZCBpdCwKICAgIC8vIHNvIHRoZSBjYWxsZXIncyBvd24gcmVzdG9yZWQgc3RhdGUgaXMgaW4gcGxhY2UgdG8gdGFrZSB0aGUgY29tbWl0LiBTZWUgW2xhbmRSZXN0b3JlZEVkaXRdLgogICAgaWYgKGxhbmRSZXN0b3JlZEVkaXQpIHsKICAgICAgICBMYXVuY2hlZEVmZmVjdChVbml0KSB7CiAgICAgICAgICAgIGlmICh0ZXh0V2hlbkZvY3VzZWQgPT0gbnVsbCAmJiB0ZXh0LnRleHQgIT0gc2V0dGxlZFRleHQpIGNvbW1pdE9yUmV2ZXJ0KCkKICAgICAgICB9CiAgICB9CgogICAgZnVuIGFwcGx5RWRpdChyYXc6IFRleHRGaWVsZFZhbHVlKSB7CiAgICAgICAgdmFsIGZpbHRlcmVkID0gaW5wdXRGaWx0ZXI/Lmludm9rZShyYXcudGV4dCkgPzogZmlsdGVyTnVtZXJpY0lucHV0KAogICAgICAgICAgICByYXcgPSByYXcudGV4dCwKICAgICAgICAgICAgYWxsb3dOZWdhdGl2ZSA9IGFsbG93TmVnYXRpdmUsCiAgICAgICAgICAgIGFsbG93RnJhY3Rpb24gPSBhbGxvd0ZyYWN0aW9uLAogICAgICAgICAgICBhbGxvd0NvbG9uID0gYWxsb3dDb2xvbgogICAgICAgICkKICAgICAgICAvLyBBIG5ldyBlZGl0IHN1cGVyc2VkZXMgdGhlIHJlcG9ydCBhYm91dCB0aGUgb2xkIG9uZTsgYSBjdXJzb3IgbW92ZSBpcyBub3QgYW4gZWRpdC4KICAgICAgICBpZiAoZmlsdGVyZWQgIT0gdGV4dC50ZXh0KSByZWplY3RlZE5vdGljZSA9IG51bGwKICAgICAgICB0ZXh0ID0gaWYgKGZpbHRlcmVkID09IHJhdy50ZXh0KSByYXcgZWxzZSByYXcuY29weSh0ZXh0ID0gZmlsdGVyZWQpCiAgICB9CgogICAgLy8gU2hvd24gb25seSB3aGlsZSB0aGUgZmllbGQgaXMgZm9jdXNlZCwgc28gYW4gaWRsZSBmaWVsZCBrZWVwcyBpdHMgZnVsbCB3aWR0aC4KICAgIHZhciBpc0ZvY3VzZWQgYnkgcmVtZW1iZXIgeyBtdXRhYmxlU3RhdGVPZihmYWxzZSkgfQogICAgdmFsIHNob3dGcmFjdGlvbktleSA9IGZyYWN0aW9uS2V5ICYmIGFsbG93RnJhY3Rpb24gJiYga2V5Ym9hcmRUeXBlID09IEtleWJvYXJkVHlwZS5EZWNpbWFsICYmCiAgICAgICAgZW5hYmxlZCAmJiBpc0ZvY3VzZWQgJiYgTG9jYWxGcmFjdGlvbktleUVuYWJsZWQuY3VycmVudAoKICAgIHZhbCBmb2N1c01hbmFnZXIgPSBMb2NhbEZvY3VzTWFuYWdlci5jdXJyZW50CgogICAgLyoqIFRoZSDinJM6IGNvbW1pdHMsIGFuZCByZWxlYXNlcyBmb2N1cyB3aGVuIHRoZSB2YWx1ZSBsYW5kZWQuIEZhbHNlIHdoZW4gaXQgd2FzIHJlZnVzZWQg4oCUIHRoZQogICAgICogIG5vdGljZSBuYW1lcyBpdCBhbmQgZm9jdXMgc3RheXMsIHNvIGEgY2FsbGVyIGNoYW5naW5nIGNhcmRzIG9uIFNhdmUgc3RheXMgb24gdGhpcyBvbmUuICovCiAgICBmdW4gYWNjZXB0RWRpdCgpOiBCb29sZWFuIHsKICAgICAgICBjb21taXRPclJldmVydCgpCiAgICAgICAgdmFsIGxhbmRlZCA9IHJlamVjdGVkTm90aWNlID09IG51bGwKICAgICAgICBpZiAobGFuZGVkKSB7CiAgICAgICAgICAgIHRleHRXaGVuRm9jdXNlZCA9IHNldHRsZWRUZXh0CiAgICAgICAgICAgIGZvY3VzTWFuYWdlci5jbGVhckZvY3VzKCkKICAgICAgICB9CiAgICAgICAgcmV0dXJuIGxhbmRlZAogICAgfQoKICAgIGZ1biBjYW5jZWxFZGl0KCkgewogICAgICAgIHJlamVjdGVkTm90aWNlID0gbnVsbAogICAgICAgIHRleHQgPSBUZXh0RmllbGRWYWx1ZShzZXR0bGVkVGV4dCkKICAgICAgICB0ZXh0V2hlbkZvY3VzZWQgPSBzZXR0bGVkVGV4dAogICAgICAgIGZvY3VzTWFuYWdlci5jbGVhckZvY3VzKCkKICAgIH0KCiAgICB2YWwgcGVuZGluZ0xpc3RlbmVyIGJ5IHJlbWVtYmVyVXBkYXRlZFN0YXRlKG9uUGVuZGluZ0VkaXQpCiAgICBEaXNwb3NhYmxlRWZmZWN0KGlzRGlydHkpIHsKICAgICAgICBwZW5kaW5nTGlzdGVuZXI/Lmludm9rZSgKICAgICAgICAgICAgaWYgKGlzRGlydHkpIEZpZWxkRWRpdEhhbmRsZShhY2NlcHQgPSB7IGFjY2VwdEVkaXQoKSB9LCBjYW5jZWwgPSB7IGNhbmNlbEVkaXQoKSB9KSBlbHNlIG51bGwKICAgICAgICApCiAgICAgICAgb25EaXNwb3NlIHsgaWYgKGlzRGlydHkpIHBlbmRpbmdMaXN0ZW5lcj8uaW52b2tlKG51bGwpIH0KICAgIH0KCiAgICBPdXRsaW5lZFRleHRGaWVsZCgKICAgICAgICB2YWx1ZSA9IHRleHQsCiAgICAgICAgb25WYWx1ZUNoYW5nZSA9IHsgcmF3IC0+IGFwcGx5RWRpdChyYXcpIH0sCiAgICAgICAgdHJhaWxpbmdJY29uID0gaWYgKHNob3dGcmFjdGlvbktleSkgewogICAgICAgICAgICB7IEZyYWN0aW9uS2V5KG9uQ2xpY2sgPSB7IGFwcGx5RWRpdCh0ZXh0Lmluc2VydEF0Q3Vyc29yKCIvIikpIH0pIH0KICAgICAgICB9IGVsc2UgbnVsbCwKICAgICAgICBsYWJlbCA9IHsgVGV4dChsYWJlbCkgfSwKICAgICAgICBwbGFjZWhvbGRlciA9IHBsYWNlaG9sZGVyPy5sZXQgeyBwIC0+IHsgVGV4dChwKSB9IH0sCiAgICAgICAgZW5hYmxlZCA9IGVuYWJsZWQsCiAgICAgICAgY29sb3JzID0gbnVtZXJpY0ZpZWxkQ29sb3JzKCksCiAgICAgICAgaXNFcnJvciA9IHJlamVjdGVkTm90aWNlICE9IG51bGwgfHwgZXh0ZXJuYWxJc3N1ZVRleHQgIT0gbnVsbCwKICAgICAgICBzdXBwb3J0aW5nVGV4dCA9IGlmICgKICAgICAgICAgICAgcmVzZXJ2ZVN1cHBvcnRpbmdMaW5lIHx8IHJlamVjdGVkTm90aWNlICE9IG51bGwgfHwgZXh0ZXJuYWxJc3N1ZVRleHQgIT0gbnVsbCB8fCBoaW50ICE9IG51bGwKICAgICAgICApIHsKICAgICAgICAgICAgewogICAgICAgICAgICAgICAgdmFsIG5vdGljZSA9IHJlamVjdGVkTm90aWNlCiAgICAgICAgICAgICAgICBpZiAobm90aWNlICE9IG51bGwpIHsKICAgICAgICAgICAgICAgICAgICBUZXh0KG5vdGljZSkKICAgICAgICAgICAgICAgIH0gZWxzZSBpZiAoZXh0ZXJuYWxJc3N1ZVRleHQgIT0gbnVsbCkgewogICAgICAgICAgICAgICAgICAgIFRleHQoZXh0ZXJuYWxJc3N1ZVRleHQpCiAgICAgICAgICAgICAgICB9IGVsc2UgaWYgKGhpbnQgIT0gbnVsbCkgewogICAgICAgICAgICAgICAgICAgIFRleHQoaGludCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0gZWxzZSBudWxsLAogICAgICAgIHNpbmdsZUxpbmUgPSBzaW5nbGVMaW5lLAogICAgICAgIG1heExpbmVzID0gbWF4TGluZXMsCiAgICAgICAga2V5Ym9hcmRPcHRpb25zID0gS2V5Ym9hcmRPcHRpb25zKGtleWJvYXJkVHlwZSA9IGtleWJvYXJkVHlwZSwgaW1lQWN0aW9uID0gSW1lQWN0aW9uLkRvbmUpLAogICAgICAgIC8vIERvbmUgbGFuZHMgdGhlIHZhbHVlIGFuZCBrZWVwcyB0aGUgZmllbGQgZm9jdXNlZDsgdGhlIGJhc2VsaW5lIG1vdmVzIHdpdGggaXQsIG9yIGEKICAgICAgICAvLyBsYXRlciBibHVyIHdvdWxkIHJlYWQgdGhlIHByZS1Eb25lIHRleHQgYXMgdGhlIGZpZWxkJ3Mgc2V0dGxlZCB2YWx1ZSBhbmQgc2tpcCBhCiAgICAgICAgLy8gY29tbWl0IG9mIGV4YWN0bHkgdGhhdCB0ZXh0IChvbi1kZXZpY2UgcmVwb3J0OiBEb25lLCByZXR5cGUgdGhlIG9sZCB2YWx1ZSwgbW92ZSBvbiDigJQKICAgICAgICAvLyB0aGUgbW9kZWwga2VwdCB0aGUgRG9uZSB2YWx1ZSB3aGlsZSB0aGUgYm94IHNob3dlZCB0aGUgb2xkIG9uZSkuCiAgICAgICAga2V5Ym9hcmRBY3Rpb25zID0gS2V5Ym9hcmRBY3Rpb25zKG9uRG9uZSA9IHsKICAgICAgICAgICAgY29tbWl0T3JSZXZlcnQoKQogICAgICAgICAgICB0ZXh0V2hlbkZvY3VzZWQgPSBzZXR0bGVkVGV4dAogICAgICAgIH0pLAogICAgICAgIG1vZGlmaWVyID0gbW9kaWZpZXIub25Gb2N1c0NoYW5nZWQgeyBmIC0+CiAgICAgICAgICAgIGlzRm9jdXNlZCA9IGYuaXNGb2N1c2VkCiAgICAgICAgICAgIGlmIChmLmlzRm9jdXNlZCkgewogICAgICAgICAgICAgICAgLy8gVGhlIHNldHRsZWQgdGV4dCBlcXVhbHMgdGhlIGJveCdzIHRleHQgb24gZXZlcnkgZm9jdXMgZ2FpbiBidXQgb25lOiBhIHJlc3RvcmVkCiAgICAgICAgICAgICAgICAvLyBlZGl0IHRoYXQgbmV2ZXIgbGFuZGVkLiBBZ2FpbnN0IHRoZSBzZXR0bGVkIHRleHQgYSBibHVyIGxhbmRzIHRoYXQgZWRpdCwgd2hlcmUKICAgICAgICAgICAgICAgIC8vIHRoZSBib3gncyBvd24gdGV4dCB3b3VsZCByZWFkIGl0IGFzIHVuY2hhbmdlZCBhbmQgbGVhdmUgaXQgb24gc2NyZWVuLCB1bmFwcGxpZWQuCiAgICAgICAgICAgICAgICB0ZXh0V2hlbkZvY3VzZWQgPSBzZXR0bGVkVGV4dAogICAgICAgICAgICAgICAgdGV4dCA9IHRleHQuY29weShzZWxlY3Rpb24gPSBUZXh0UmFuZ2UoMCwgdGV4dC50ZXh0Lmxlbmd0aCkpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgKCFmLmlzRm9jdXNlZCkgewogICAgICAgICAgICAgICAgdmFsIGNhcHR1cmVkID0gdGV4dFdoZW5Gb2N1c2VkCiAgICAgICAgICAgICAgICB0ZXh0V2hlbkZvY3VzZWQgPSBudWxsCiAgICAgICAgICAgICAgICBpZiAoc2hvdWxkQ29tbWl0T25CbHVyKGNhcHR1cmVkLCB0ZXh0LnRleHQpKSB7CiAgICAgICAgICAgICAgICAgICAgY29tbWl0T3JSZXZlcnQoKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgKQp9CgovKioKICogVGhlIHNhdmUgYW5kIGNhbmNlbCBhbnN3ZXJzIHRvIGEgZmllbGQncyB1bmNvbW1pdHRlZCBlZGl0LCBoYW5kZWQgb3V0IHRocm91Z2ggYG9uUGVuZGluZ0VkaXRgLgogKiBbYWNjZXB0XSByZXR1cm5zIHdoZXRoZXIgdGhlIHZhbHVlIGxhbmRlZDsgZmFsc2UgbWVhbnMgaXQgd2FzIHJlZnVzZWQgYW5kIHRoZSBmaWVsZCBzdGlsbCBzaG93cwogKiBpdCB3aXRoIGl0cyBub3RpY2UuCiAqLwpjbGFzcyBGaWVsZEVkaXRIYW5kbGUodmFsIGFjY2VwdDogKCkgLT4gQm9vbGVhbiwgdmFsIGNhbmNlbDogKCkgLT4gVW5pdCkKCi8qKiBUaGUgcmVhc29uIGEgW051bWVyaWNJbnB1dEZpZWxkXSBub3RpY2UgZ2l2ZXMgZm9yIHRleHQgdGhhdCBkb2VzIG5vdCBwYXJzZS4gKi8KaW50ZXJuYWwgY29uc3QgdmFsIE5PVF9BX05VTUJFUl9SRUFTT04gPSAibm90IGEgbnVtYmVyIgoKLyoqCiAqIFRoZSBzdXBwb3J0aW5nIHRleHQgYSBbTnVtZXJpY0lucHV0RmllbGRdIHNob3dzIGFmdGVyIHJlZnVzaW5nIFt0eXBlZF0gZm9yIFtyZWFzb25dIOKAlCB0aGUKICogdmFsdWUgdGhhdCB3YXMgTk9UIGFwcGxpZWQsIHRoZW4gd2h5LiBBIGJsYW5rIGVudHJ5IGlzIG5hbWVkIGFzIHN1Y2gsIHNpbmNlIGFuIGVtcHR5IHF1b3RlCiAqIHNheXMgbm90aGluZy4KICovCmludGVybmFsIGZ1biByZWplY3RlZFZhbHVlTm90aWNlKHR5cGVkOiBTdHJpbmcsIHJlYXNvbjogU3RyaW5nKTogU3RyaW5nIHsKICAgIHZhbCBzaG93biA9IHR5cGVkLnRyaW0oKS5pZkVtcHR5IHsgIkJsYW5rIGVudHJ5IiB9CiAgICByZXR1cm4gIiRzaG93biBub3QgYXBwbGllZCDigJQgJHJlYXNvbiIKfQoKLyoqCiAqIFRoZSBmaWVsZCdzIGNvbG91cnM6IE1hdGVyaWFsJ3Mgb3duIG9uIGEgbGlnaHQgZ3JvdW5kLiBPbiBhIGRhcmsgb25lIGEgZGlzYWJsZWQgZmllbGQg4oCUIGEKICogZGVyaXZlZCB2YWx1ZSBzdWNoIGFzIGFuIGF1dG8tYm9keSdzIFN0YXJ0L0xlbmd0aCBvciBhbiBBdXRvIHRhcGVyIHJhdGUsIHdoaWNoIHRoZSBzaG9wIHN0aWxsCiAqIHJlYWRzIOKAlCBrZWVwcyBpdHMgdmFsdWUgYXQgNS42OjEgYW5kIGl0cyBsYWJlbCBhdCA0LjU6MSBvbiB0aGUgY2FyZCBpbnN0ZWFkIG9mIE1hdGVyaWFsJ3MKICogMzglICgyLjc6MSk7IHRoZSBkaW1tZWQgYm9yZGVyIHN0aWxsIG1hcmtzIGl0IGFzIG5vdCBlZGl0YWJsZS4KICovCkBDb21wb3NhYmxlCmludGVybmFsIGZ1biBudW1lcmljRmllbGRDb2xvcnMoKTogVGV4dEZpZWxkQ29sb3JzIHsKICAgIGlmICghaXNEYXJrQ2hyb21lKCkpIHJldHVybiBPdXRsaW5lZFRleHRGaWVsZERlZmF1bHRzLmNvbG9ycygpCiAgICB2YWwgc2NoZW1lID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZQogICAgcmV0dXJuIE91dGxpbmVkVGV4dEZpZWxkRGVmYXVsdHMuY29sb3JzKAogICAgICAgIGRpc2FibGVkVGV4dENvbG9yID0gc2NoZW1lLm9uU3VyZmFjZS5jb3B5KGFscGhhID0gREFSS19ESVNBQkxFRF9WQUxVRV9BTFBIQSksCiAgICAgICAgZGlzYWJsZWRMYWJlbENvbG9yID0gc2NoZW1lLm9uU3VyZmFjZVZhcmlhbnQuY29weShhbHBoYSA9IERBUktfRElTQUJMRURfTEFCRUxfQUxQSEEpLAogICAgICAgIGRpc2FibGVkU3VwcG9ydGluZ1RleHRDb2xvciA9IHNjaGVtZS5vblN1cmZhY2VWYXJpYW50LmNvcHkoYWxwaGEgPSBEQVJLX0RJU0FCTEVEX0xBQkVMX0FMUEhBKSwKICAgICAgICBkaXNhYmxlZFBsYWNlaG9sZGVyQ29sb3IgPSBzY2hlbWUub25TdXJmYWNlVmFyaWFudC5jb3B5KGFscGhhID0gREFSS19ESVNBQkxFRF9MQUJFTF9BTFBIQSksCiAgICApCn0KCi8qKiBBIGRpc2FibGVkIGZpZWxkJ3MgdmFsdWUgb24gYSBkYXJrIGdyb3VuZDogNS42OjEgb24gdGhlIGNhcm91c2VsIGNhcmQuICovCmludGVybmFsIGNvbnN0IHZhbCBEQVJLX0RJU0FCTEVEX1ZBTFVFX0FMUEhBID0gMC43MmYKCi8qKiBBIGRpc2FibGVkIGZpZWxkJ3MgbGFiZWwgb24gYSBkYXJrIGdyb3VuZDogNC41OjEgb24gdGhlIGNhcm91c2VsIGNhcmQuICovCmludGVybmFsIGNvbnN0IHZhbCBEQVJLX0RJU0FCTEVEX0xBQkVMX0FMUEhBID0gMC43MmYK
+package com.android.shaftschematic.ui.input
+
+import androidx.compose.foundation.text.KeyboardActions
+import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.OutlinedTextFieldDefaults
+import androidx.compose.material3.TextFieldColors
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.DisposableEffect
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberUpdatedState
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.focus.onFocusChanged
+import androidx.compose.ui.platform.LocalFocusManager
+import androidx.compose.ui.text.TextRange
+import androidx.compose.ui.text.input.ImeAction
+import androidx.compose.ui.text.input.KeyboardType
+import androidx.compose.ui.text.input.TextFieldValue
+import com.android.shaftschematic.ui.theme.isDarkChrome
+import com.android.shaftschematic.util.filterNumericInput
+
+/**
+ * Shared numeric input with filtering, settled-value tracking, and commit/revert behavior.
+ *
+ * NOTE:
+ * - Numeric input is filtered and reverted at the UI boundary.
+ * - Future numeric fields must use this composable (filter + parser) before committing.
+ *
+ * **A rejected value is never swapped out silently.** When a commit fails — the text does not
+ * parse, or [validator] returns a reason — the box goes back to the value the caller still holds
+ * (the last committed text, or the incoming [initialText]) and the field states what it threw
+ * away: `"<typed> not applied — <reason>"` as error supporting text, until the text in the box is
+ * EDITED. Focus does not clear it: a focus change can arrive without the machinist touching the
+ * field (a cleared focus is handed straight back to the first focusable in non-touch mode —
+ * hardware keyboards, ChromeOS), and a notice wiped that way is a notice never read. A revert without that notice would leave the old value in the box under an
+ * error naming the rule but not the value, which reads as if the OLD value were at fault — a
+ * typed value gone with no word of it (on-device report). A
+ * caller that wants a value to survive an error must not reject it here: let it commit and
+ * gate it downstream instead.
+ *
+ * [onDirtyChange] reports whether the field currently holds an **uncommitted** edit — its text
+ * against the baseline a blur-with-no-edit would keep. It fires `true` the moment the text
+ * diverges and `false` again on a successful commit, on a revert, and when an external model
+ * update refreshes the text; it is edge-triggered, so typing does not spam it. It reports
+ * state and never drives a commit — the blur/IME pipeline above is still the only writer.
+ *
+ * [onPendingEdit] hands the host a [FieldEditHandle] while the field holds an uncommitted edit —
+ * the same condition [onDirtyChange] reports — and null once it settles or leaves composition.
+ * The handle is what the editor's card Save / Cancel bar and the card-change prompt act on:
+ * `accept` runs the IME Done commit and releases focus when it lands (a rejection keeps focus
+ * with its notice), `cancel` puts the settled text back without committing anything and releases
+ * focus. Both move the focus baseline to the settled text first, so the blur that follows cannot
+ * commit again.
+ *
+ * [placeholder] shows inside an empty box (an example of what to type); [hint] is supporting
+ * text shown only while the field has nothing to report — a rejection notice or an
+ * [externalIssueText] always takes the line instead, since an error outranks a tip. Both
+ * default null, which leaves the field exactly as it was without them.
+ *
+ * [reserveSupportingLine] keeps the supporting-text line under the box while it has nothing to
+ * say (the default), so a notice appearing never moves what sits below. False drops the empty
+ * line — the editor's component cards pass it, since a reserved line under every field stacked
+ * with the card's own row gap into most of a field's height of blank space (on-device report);
+ * the card grows by the line only while a notice shows.
+ *
+ * [inputFilter], when given, replaces the numeric keystroke filter for a field whose accepted
+ * spellings are not plain numbers (the taper rate's `3/4"/ft`); null keeps [filterNumericInput]
+ * with the allow-flags above.
+ *
+ * [fractionKey] gates the in-field "/" key ([FractionKey]): shown only on a fraction-capable field
+ * ([allowFraction]) that asks for the number pad ([KeyboardType.Decimal]), while it is enabled and
+ * focused in an inch document. A text-keyboard field already has `/`, and a whole-number field
+ * (a bolt Count) passes false.
+ *
+ * [landRestoredEdit] is for a caller whose commits land in state that does NOT outlive an
+ * activity recreation's teardown. The state is saved BEFORE the teardown, so the teardown's own
+ * blur commits into the composition being thrown away, and the restored field then shows a typed
+ * value its caller never received — unfocused, so nothing leaves it on the next leave (on-device
+ * report: an undercut card's typed Ø, shown after a rotation, dropped on Back). When true, a field
+ * restored holding such an edit commits it once, as that blur would have; a rejected one reverts
+ * with its notice, as a blur's would. False (the default) leaves a restored edit uncommitted until
+ * the next blur — right for a caller whose state the teardown blur already reached (the
+ * ViewModel), where the restore finds the moved value and shows it clean.
+ */
+@Composable
+fun NumericInputField(
+    label: String,
+    initialText: String,
+    modifier: Modifier = Modifier,
+    enabled: Boolean = true,
+    externalIssueText: String? = null,
+    allowNegative: Boolean = false,
+    allowFraction: Boolean = true,
+    allowColon: Boolean = false,
+    inputFilter: ((String) -> String)? = null,
+    singleLine: Boolean = true,
+    maxLines: Int = if (singleLine) 1 else 5,
+    keyboardType: KeyboardType = KeyboardType.Decimal,
+    fractionKey: Boolean = true,
+    validator: ((String) -> String?)? = null,
+    onDirtyChange: ((Boolean) -> Unit)? = null,
+    onPendingEdit: ((FieldEditHandle?) -> Unit)? = null,
+    placeholder: String? = null,
+    hint: String? = null,
+    landRestoredEdit: Boolean = false,
+    reserveSupportingLine: Boolean = true,
+    parseValid: (String) -> Boolean,
+    onCommit: (String) -> Unit
+) {
+    // The box's text, the settled text and the notice are SAVEABLE, keyed on [initialText] like
+    // the plain state they replace: a typed value nobody has committed yet survives an activity
+    // recreation (a tablet rotation) instead of coming back blank (on-device report — a typed
+    // undercut Ø lost on rotation). A restore commits nothing unless the caller asks for it
+    // ([landRestoredEdit]): the focus baseline below stays plain state, so the attach-time
+    // unfocused callback still finds no baseline.
+    var text by rememberSaveable(initialText, stateSaver = TextFieldValue.Saver) {
+        mutableStateOf(TextFieldValue(initialText))
+    }
+
+    // Why the last commit was refused, naming the value that was not applied; null when there is
+    // nothing to report. Cleared only by an edit to the text, never by focus.
+    var rejectedNotice by rememberSaveable(initialText) { mutableStateOf<String?>(null) }
+
+    /** The reason [raw] cannot be committed, or null when it can. */
+    fun rejectionReason(raw: String): String? =
+        if (!parseValid(raw)) NOT_A_NUMBER_REASON else validator?.invoke(raw)
+
+    // Null when not focused; set on each focus gain to the SETTLED text (below), the value a
+    // blur with no edit leaves in place. Used to skip commits when the user tapped a field but
+    // didn't change its value. Deliberately not saveable: focus does not survive a recreation.
+    // Not keyed on [initialText]: a commit hands the caller the value and the caller hands it
+    // back as the new seed while the field still holds focus (IME Done), and a baseline re-keyed
+    // to null there would read the next blur as "no focus gain, nothing to commit" — the
+    // re-seed below moves it to the new seed instead.
+    var textWhenFocused by remember { mutableStateOf<String?>(null) }
+
+    // The text the field would be left holding if the user walked away right now: the
+    // incoming value, then whatever a commit or a revert settled on. Anything else in the
+    // box is an edit that has not landed yet. It is also the revert target: the value the
+    // caller actually holds, never an intermediate the caller was never handed.
+    var settledText by rememberSaveable(initialText) { mutableStateOf(initialText) }
+
+    // The [initialText] the saved state above was seeded from. Restoration does not compare
+    // `rememberSaveable` inputs, so a restore over a model value that moved meanwhile (a blur
+    // during the teardown committed the edit) would bring back text and a settled value for the
+    // OLD model value and report a phantom dirty edit; the stale state is dropped instead.
+    var seededFrom by rememberSaveable(initialText) { mutableStateOf(initialText) }
+    if (seededFrom != initialText) {
+        seededFrom = initialText
+        text = TextFieldValue(initialText)
+        settledText = initialText
+        rejectedNotice = null
+        // Still focused: the new seed is what a walk-away would now leave, so it is the baseline.
+        if (textWhenFocused != null) textWhenFocused = initialText
+    }
+
+    fun commitOrRevert() {
+        val typed = text.text
+        val reason = rejectionReason(typed)
+        if (reason == null) {
+            rejectedNotice = null
+            settledText = typed
+            onCommit(typed)
+        } else {
+            rejectedNotice = rejectedValueNotice(typed, reason)
+            text = TextFieldValue(settledText)
+        }
+    }
+
+    // Edge-triggered: LaunchedEffect only re-runs when the flag itself flips, so a run of
+    // keystrokes past the first reports nothing. The listener is read through
+    // rememberUpdatedState so a caller that hands over a fresh lambda (or a fresh dirty
+    // registry) is not left writing into the previous one.
+    val dirtyListener by rememberUpdatedState(onDirtyChange)
+    val isDirty = text.text != settledText
+    LaunchedEffect(isDirty) { dirtyListener?.invoke(isDirty) }
+
+    // A field enters composition dirty only when restored holding an edit that never landed —
+    // a fresh field's text IS its settled text. Run once, after the composition that restored it,
+    // so the caller's own restored state is in place to take the commit. See [landRestoredEdit].
+    if (landRestoredEdit) {
+        LaunchedEffect(Unit) {
+            if (textWhenFocused == null && text.text != settledText) commitOrRevert()
+        }
+    }
+
+    fun applyEdit(raw: TextFieldValue) {
+        val filtered = inputFilter?.invoke(raw.text) ?: filterNumericInput(
+            raw = raw.text,
+            allowNegative = allowNegative,
+            allowFraction = allowFraction,
+            allowColon = allowColon
+        )
+        // A new edit supersedes the report about the old one; a cursor move is not an edit.
+        if (filtered != text.text) rejectedNotice = null
+        text = if (filtered == raw.text) raw else raw.copy(text = filtered)
+    }
+
+    // Shown only while the field is focused, so an idle field keeps its full width.
+    var isFocused by remember { mutableStateOf(false) }
+    val showFractionKey = fractionKey && allowFraction && keyboardType == KeyboardType.Decimal &&
+        enabled && isFocused && LocalFractionKeyEnabled.current
+
+    val focusManager = LocalFocusManager.current
+
+    /** The ✓: commits, and releases focus when the value landed. False when it was refused — the
+     *  notice names it and focus stays, so a caller changing cards on Save stays on this one. */
+    fun acceptEdit(): Boolean {
+        commitOrRevert()
+        val landed = rejectedNotice == null
+        if (landed) {
+            textWhenFocused = settledText
+            focusManager.clearFocus()
+        }
+        return landed
+    }
+
+    fun cancelEdit() {
+        rejectedNotice = null
+        text = TextFieldValue(settledText)
+        textWhenFocused = settledText
+        focusManager.clearFocus()
+    }
+
+    val pendingListener by rememberUpdatedState(onPendingEdit)
+    DisposableEffect(isDirty) {
+        pendingListener?.invoke(
+            if (isDirty) FieldEditHandle(accept = { acceptEdit() }, cancel = { cancelEdit() }) else null
+        )
+        onDispose { if (isDirty) pendingListener?.invoke(null) }
+    }
+
+    OutlinedTextField(
+        value = text,
+        onValueChange = { raw -> applyEdit(raw) },
+        trailingIcon = if (showFractionKey) {
+            { FractionKey(onClick = { applyEdit(text.insertAtCursor("/")) }) }
+        } else null,
+        label = { Text(label) },
+        placeholder = placeholder?.let { p -> { Text(p) } },
+        enabled = enabled,
+        colors = numericFieldColors(),
+        isError = rejectedNotice != null || externalIssueText != null,
+        supportingText = if (
+            reserveSupportingLine || rejectedNotice != null || externalIssueText != null || hint != null
+        ) {
+            {
+                val notice = rejectedNotice
+                if (notice != null) {
+                    Text(notice)
+                } else if (externalIssueText != null) {
+                    Text(externalIssueText)
+                } else if (hint != null) {
+                    Text(hint)
+                }
+            }
+        } else null,
+        singleLine = singleLine,
+        maxLines = maxLines,
+        keyboardOptions = KeyboardOptions(keyboardType = keyboardType, imeAction = ImeAction.Done),
+        // Done lands the value and keeps the field focused; the baseline moves with it, or a
+        // later blur would read the pre-Done text as the field's settled value and skip a
+        // commit of exactly that text (on-device report: Done, retype the old value, move on —
+        // the model kept the Done value while the box showed the old one).
+        keyboardActions = KeyboardActions(onDone = {
+            commitOrRevert()
+            textWhenFocused = settledText
+        }),
+        modifier = modifier.onFocusChanged { f ->
+            isFocused = f.isFocused
+            if (f.isFocused) {
+                // The settled text equals the box's text on every focus gain but one: a restored
+                // edit that never landed. Against the settled text a blur lands that edit, where
+                // the box's own text would read it as unchanged and leave it on screen, unapplied.
+                textWhenFocused = settledText
+                text = text.copy(selection = TextRange(0, text.text.length))
+            }
+            if (!f.isFocused) {
+                val captured = textWhenFocused
+                textWhenFocused = null
+                if (shouldCommitOnBlur(captured, text.text)) {
+                    commitOrRevert()
+                }
+            }
+        }
+    )
+}
+
+/**
+ * The save and cancel answers to a field's uncommitted edit, handed out through `onPendingEdit`.
+ * [accept] returns whether the value landed; false means it was refused and the field still shows
+ * it with its notice.
+ */
+class FieldEditHandle(val accept: () -> Boolean, val cancel: () -> Unit)
+
+/** The reason a [NumericInputField] notice gives for text that does not parse. */
+internal const val NOT_A_NUMBER_REASON = "not a number"
+
+/**
+ * The supporting text a [NumericInputField] shows after refusing [typed] for [reason] — the
+ * value that was NOT applied, then why. A blank entry is named as such, since an empty quote
+ * says nothing.
+ */
+internal fun rejectedValueNotice(typed: String, reason: String): String {
+    val shown = typed.trim().ifEmpty { "Blank entry" }
+    return "$shown not applied — $reason"
+}
+
+/**
+ * The field's colours: Material's own on a light ground. On a dark one a disabled field — a
+ * derived value such as an auto-body's Start/Length or an Auto taper rate, which the shop still
+ * reads — keeps its value at 5.6:1 and its label at 4.5:1 on the card instead of Material's
+ * 38% (2.7:1); the dimmed border still marks it as not editable.
+ */
+@Composable
+internal fun numericFieldColors(): TextFieldColors {
+    if (!isDarkChrome()) return OutlinedTextFieldDefaults.colors()
+    val scheme = MaterialTheme.colorScheme
+    return OutlinedTextFieldDefaults.colors(
+        disabledTextColor = scheme.onSurface.copy(alpha = DARK_DISABLED_VALUE_ALPHA),
+        disabledLabelColor = scheme.onSurfaceVariant.copy(alpha = DARK_DISABLED_LABEL_ALPHA),
+        disabledSupportingTextColor = scheme.onSurfaceVariant.copy(alpha = DARK_DISABLED_LABEL_ALPHA),
+        disabledPlaceholderColor = scheme.onSurfaceVariant.copy(alpha = DARK_DISABLED_LABEL_ALPHA),
+    )
+}
+
+/** A disabled field's value on a dark ground: 5.6:1 on the carousel card. */
+internal const val DARK_DISABLED_VALUE_ALPHA = 0.72f
+
+/** A disabled field's label on a dark ground: 4.5:1 on the carousel card. */
+internal const val DARK_DISABLED_LABEL_ALPHA = 0.72f

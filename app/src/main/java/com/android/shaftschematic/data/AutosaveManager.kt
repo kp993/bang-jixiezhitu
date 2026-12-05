@@ -1,1 +1,213 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5kYXRhCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWR4LmRhdGFzdG9yZS5jb3JlLmhhbmRsZXJzLlJlcGxhY2VGaWxlQ29ycnVwdGlvbkhhbmRsZXIKaW1wb3J0IGFuZHJvaWR4LmRhdGFzdG9yZS5wcmVmZXJlbmNlcy5jb3JlLmVkaXQKaW1wb3J0IGFuZHJvaWR4LmRhdGFzdG9yZS5wcmVmZXJlbmNlcy5jb3JlLmVtcHR5UHJlZmVyZW5jZXMKaW1wb3J0IGFuZHJvaWR4LmRhdGFzdG9yZS5wcmVmZXJlbmNlcy5jb3JlLnN0cmluZ1ByZWZlcmVuY2VzS2V5CmltcG9ydCBhbmRyb2lkeC5kYXRhc3RvcmUucHJlZmVyZW5jZXMucHJlZmVyZW5jZXNEYXRhU3RvcmUKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLlJ1bm91dFJlYWRpbmdzCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbC5SdW5vdXRTdGF0aW9uUGxhY2VtZW50cwppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuU2hhZnRTcGVjCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbC5TaGFmdFBvc2l0aW9uCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbC5TaGVldERhdGVNb2RlCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbC5VbmRlcmN1dFJlY29yZAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuV2VhclJlY29yZAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuc2V0dGluZ3MuUnVub3V0Q29uZmlnCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsLkFwcExvZwppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudXRpbC5Vbml0U3lzdGVtCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuQ2FuY2VsbGF0aW9uRXhjZXB0aW9uCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5maXJzdAppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLlNlcmlhbGl6YWJsZQppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmVuY29kZVRvU3RyaW5nCmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uanNvbi5Kc29uCgovKioKICogVGhlIGRyYWZ0IHJpbmcncyBvd24gc3RvcmUsIHNlcGFyYXRlIGZyb20gYHNldHRpbmdzRGF0YVN0b3JlYCBzbyBhIHByZWZlcmVuY2VzIHByb2JsZW0gYW5kIGEKICogZHJhZnQgcHJvYmxlbSBjYW5ub3QgdGFrZSBlYWNoIG90aGVyIGRvd24uCiAqCiAqIFRoZSBjb3JydXB0aW9uIGhhbmRsZXIgbWF0dGVycyBtb3JlIGhlcmUgdGhhbiBhbnl3aGVyZSBlbHNlIGluIHRoZSBhcHA6IHRoaXMgZmlsZSBpcyByZXdyaXR0ZW4KICogZXZlcnkgMS41IHMgb2YgZWRpdGluZywgc28gaXQgaXMgdGhlIG9uZSBtb3N0IGxpa2VseSB0byBiZSBtaWQtd3JpdGUgd2hlbiBhIHRhYmxldCBsb3NlcyBwb3dlciwKICogYW5kIFtsb2FkRHJhZnRzXSBydW5zIGZyb20gdGhlIFZpZXdNb2RlbCdzIGBpbml0YCDigJQgYW4gdW5oYW5kbGVkIGBDb3JydXB0aW9uRXhjZXB0aW9uYCB0aGVyZQogKiBlc2NhcGVzIGB2aWV3TW9kZWxTY29wZWAgd2l0aCBubyBoYW5kbGVyIGFib3ZlIGl0IGFuZCBjcmFzaGVzIHRoZSBhcHAgb24gZXZlcnkgbGF1bmNoLiBMb3NpbmcKICogdGhlIGRyYWZ0cyBpcyB0aGUgcHJpY2U7IHRoZSBzYXZlZCBkb2N1bWVudHMgYXJlIGluIGBmaWxlc0Rpci9zaGFmdHNgIGFuZCBhcmUgdW50b3VjaGVkLgogKi8KcHJpdmF0ZSB2YWwgQ29udGV4dC5kYXRhU3RvcmUgYnkgcHJlZmVyZW5jZXNEYXRhU3RvcmUoCiAgICBuYW1lID0gImF1dG9zYXZlX2RhdGFzdG9yZSIsCiAgICBjb3JydXB0aW9uSGFuZGxlciA9IFJlcGxhY2VGaWxlQ29ycnVwdGlvbkhhbmRsZXIgeyBlbXB0eVByZWZlcmVuY2VzKCkgfSwKKQoKLyoqCiAqIEF1dG9zYXZlTWFuYWdlciDigJQgZHJhZnQgaGlzdG9yeSAodjIpLgogKgogKiBEcmFmdHMgbGl2ZSBpbiBhIHJpbmcgb2YgdXAgdG8gW0RFRkFVTFRfRFJBRlRfUklOR19NQVhdIFtEcmFmdEVudHJ5XSByZWNvcmRzIHVuZGVyCiAqIFtEUkFGVFNfS0VZXS4gRWFjaCBlZGl0aW5nIHNlc3Npb24gb3ducyBhIHN0YWJsZSBgZHJhZnRJZGAsIHNvIG9wZW5pbmcvY3JlYXRpbmcgYSBkb2N1bWVudAogKiB1cHNlcnRzIG9ubHkgKml0cyogZW50cnkgYW5kIGNhbiBuZXZlciBjbG9iYmVyIGFub3RoZXIgZG9jdW1lbnQncyBkcmFmdC4gTGVnYWN5CiAqIHNpbmdsZS1zbG90IGRyYWZ0cyAoYGF1dG9zYXZlX2xhc3Rfc2Vzc2lvbmApIG1pZ3JhdGUgaW50byB0aGUgcmluZyBvbiBmaXJzdCBbbG9hZERyYWZ0c10uCiAqIFNlZSBkb2NzL2FyY2hpdmUvQXV0b3NhdmVfSW5jaWRlbnRfMjAyNi0wNy0yNS5tZC4KICovCm9iamVjdCBBdXRvc2F2ZU1hbmFnZXIgewogICAgcHJpdmF0ZSB2YWwganNvbiA9IEpzb24gewogICAgICAgIGlnbm9yZVVua25vd25LZXlzID0gdHJ1ZQogICAgICAgIGVuY29kZURlZmF1bHRzID0gdHJ1ZQogICAgfQoKICAgIC8vIExlZ2FjeSBzaW5nbGUtc2xvdCBrZXkuIFJldGFpbmVkIG9ubHkgc28gW2xvYWREcmFmdHNdIGNhbiBtaWdyYXRlIHRoZW4gZGVsZXRlIGl0LgogICAgcHJpdmF0ZSB2YWwgQVVUT1NBVkVfS0VZID0gc3RyaW5nUHJlZmVyZW5jZXNLZXkoImF1dG9zYXZlX2xhc3Rfc2Vzc2lvbiIpCiAgICAvLyBOZXcga2V5OiBhIEpTT04gbGlzdCBvZiBEcmFmdEVudHJ5LCBuZXdlc3QtZmlyc3QuCiAgICBwcml2YXRlIHZhbCBEUkFGVFNfS0VZID0gc3RyaW5nUHJlZmVyZW5jZXNLZXkoImF1dG9zYXZlX2RyYWZ0cyIpCgogICAgLyoqIGRyYWZ0SWQgdXNlZCB3aGVuIHdyYXBwaW5nIGEgbWlncmF0ZWQgbGVnYWN5IHNpbmdsZS1zbG90IHNuYXBzaG90LiAqLwogICAgY29uc3QgdmFsIExFR0FDWV9EUkFGVF9JRCA9ICJsZWdhY3ktbWlncmF0ZWQiCgogICAgQFNlcmlhbGl6YWJsZQogICAgZGF0YSBjbGFzcyBTZXNzaW9uU25hcHNob3QoCiAgICAgICAgdmFsIHNoYWZ0U3BlYzogU2hhZnRTcGVjLAogICAgICAgIHZhbCB1bml0U3lzdGVtOiBVbml0U3lzdGVtLAogICAgICAgIHZhbCBzaGFmdFBvc2l0aW9uOiBTaGFmdFBvc2l0aW9uLAogICAgICAgIHZhbCBjdXN0b21lcjogU3RyaW5nLAogICAgICAgIHZhbCB2ZXNzZWw6IFN0cmluZywKICAgICAgICB2YWwgam9iTnVtYmVyOiBTdHJpbmcsCiAgICAgICAgdmFsIG5vdGVzOiBTdHJpbmcsCiAgICAgICAgLy8gQWJzZW50IGluIG9sZGVyIGRyYWZ0czsgZGVmYXVsdHMga2VlcCB0aGVtIGRlY29kYWJsZS4KICAgICAgICB2YWwgcnVub3V0Q29uZmlnOiBSdW5vdXRDb25maWcgPSBSdW5vdXRDb25maWcoKSwKICAgICAgICB2YWwgdW5pdExvY2tlZDogQm9vbGVhbiA9IGZhbHNlLAogICAgICAgIC8vIEFkZGVkIChsaW5lciB3ZWFyIGFyZWFzIFBoYXNlIDEpOiBhYnNlbnQgaW4gb2xkZXIgZHJhZnRzOyBkZWZhdWx0CiAgICAgICAgLy8gZW1wdHkgcmVjb3JkIGtlZXBzIHRoZW0gZGVjb2RhYmxlLgogICAgICAgIHZhbCB3ZWFyUmVjb3JkOiBXZWFyUmVjb3JkID0gV2VhclJlY29yZCgpLAogICAgICAgIC8vIEFkZGVkIChydW5vdXQgYnViYmxlIGVkaXRvcik6IHBlci1zdGF0aW9uIFRJUiB2YWx1ZSArIGhpZ2gtc3BvdCBtYXJrZXIuCiAgICAgICAgLy8gQWJzZW50IGluIG9sZGVyIGRyYWZ0czsgZGVmYXVsdCBlbXB0eSBzZXQga2VlcHMgdGhlbSBkZWNvZGFibGUuCiAgICAgICAgdmFsIHJ1bm91dFJlYWRpbmdzOiBSdW5vdXRSZWFkaW5ncyA9IFJ1bm91dFJlYWRpbmdzKCksCiAgICAgICAgLy8gQWRkZWQgKHVuZGVyY3V0IGRyYXdpbmcgUGhhc2UgMSk6IHJlY29yZGVkIHVuZGVyY3V0IHNlY3Rpb25zLiBBYnNlbnQgaW4gb2xkZXIKICAgICAgICAvLyBkcmFmdHM7IGRlZmF1bHQgZW1wdHkgcmVjb3JkIGtlZXBzIHRoZW0gZGVjb2RhYmxlLgogICAgICAgIHZhbCB1bmRlcmN1dFJlY29yZDogVW5kZXJjdXRSZWNvcmQgPSBVbmRlcmN1dFJlY29yZCgpLAogICAgICAgIC8vIEFkZGVkIChkcmFnZ2FibGUgcnVub3V0IGJ1YmJsZXMpOiBhdXRob3JlZCBzdGF0aW9uIHBvc2l0aW9ucy4gQWJzZW50IGluIG9sZGVyCiAgICAgICAgLy8gZHJhZnRzOyBkZWZhdWx0IGVtcHR5IHNldCBkZXJpdmVzIGV2ZXJ5IHN0YXRpb24gYXMgYmVmb3JlLgogICAgICAgIHZhbCBydW5vdXRTdGF0aW9uUGxhY2VtZW50czogUnVub3V0U3RhdGlvblBsYWNlbWVudHMgPSBSdW5vdXRTdGF0aW9uUGxhY2VtZW50cygpLAogICAgICAgIC8vIEFkZGVkIChtaXhlZCB1bml0cyArIGR1YWwgZGlzcGxheSk6IHBlci1jb21wb25lbnQgZGlzcGxheS11bml0IG92ZXJyaWRlcyBhbmQgdGhlCiAgICAgICAgLy8gc2hlZXQtd2lkZSBkdWFsIGZsYWcuIEFic2VudCBpbiBvbGRlciBkcmFmdHM7IGRlZmF1bHRzIHJlcHJvZHVjZSBzaW5nbGUtdW5pdCBvdXRwdXQuCiAgICAgICAgdmFsIHVuaXRPdmVycmlkZXM6IE1hcDxTdHJpbmcsIFVuaXRTeXN0ZW0+ID0gZW1wdHlNYXAoKSwKICAgICAgICB2YWwgZHVhbFVuaXRzOiBCb29sZWFuID0gZmFsc2UsCiAgICAgICAgLy8gQWRkZWQgKEl0ZW0gcHJvamVjdCBmaWVsZCk6IG9wdGlvbmFsIHNoYWZ0IGRlc2lnbmF0aW9uLiBBYnNlbnQgaW4gb2xkZXIgZHJhZnRzOwogICAgICAgIC8vIGJsYW5rIHByaW50cyBub3RoaW5nIGFueXdoZXJlLgogICAgICAgIHZhbCBpdGVtOiBTdHJpbmcgPSAiIiwKICAgICAgICAvLyBBZGRlZCAoZmluYWwgc2NoZW1hdGljKTogdGhlIGRvY3VtZW50J3MgU0VDT05EIGdlb21ldHJ5IOKAlCB0aGUgc2hhZnQgYXMgaXQgbGVhdmVzIOKAlAogICAgICAgIC8vIG9yIG51bGwgZm9yICJubyBmaW5hbCBkcmF3aW5nIHlldCIuIEFic2VudCBpbiBvbGRlciBkcmFmdHM7IG51bGwgcmVwcm9kdWNlcyB0aGUKICAgICAgICAvLyBwcmV2aW91cyBiZWhhdmlvdXIgZXhhY3RseS4gQSB3aG9sZSBzcGVjLCBub3QgYSByZWZlcmVuY2UgbWFyazogYSBzZXNzaW9uIHRoYXQgaGFzCiAgICAgICAgLy8gb25lIGFuZCBsb3NlcyBpdCBvbiByZXN0b3JlIGhhcyBsb3N0IGRyYXdpbmcgd29yay4KICAgICAgICB2YWwgZmluYWxTcGVjOiBTaGFmdFNwZWM/ID0gbnVsbCwKICAgICAgICAvLyBBZGRlZCAoc2hlZXQgZGF0ZSk6IHdoaWNoIGRhdGUgdGhlIHByaW50ZWQgc2hlZXRzIGNhcnJ5IGFuZCB0aGUgdHlwZWQgQ3VzdG9tIGRhdGUuCiAgICAgICAgLy8gQWJzZW50IGluIG9sZGVyIGRyYWZ0czsgVE9EQVkgKyBibGFuayBwcmludCB0aGUgY29tcG9zaW5nIGRheSBhcyBiZWZvcmUuCiAgICAgICAgdmFsIHNoZWV0RGF0ZU1vZGU6IFNoZWV0RGF0ZU1vZGUgPSBTaGVldERhdGVNb2RlLlRPREFZLAogICAgICAgIHZhbCBzaGVldERhdGVUZXh0OiBTdHJpbmcgPSAiIiwKICAgICAgICAvLyBBZGRlZCAoZGF0ZSBwZXIgc2hlZXQpOiB0aGUgam9iJ3MgIkRhdGUgb24gdGhpcyBzaGVldCIgY2hvaWNlcywga2V5ZWQgYnkKICAgICAgICAvLyBTaGVldERhdGVTaGVldCBuYW1lLiBBYnNlbnQgaW4gb2xkZXIgZHJhZnRzOyBlbXB0eSBmb2xsb3dzIHRoZSBzaGlwcGVkIGRlZmF1bHRzLgogICAgICAgIHZhbCBzaGVldERhdGVTaGVldHM6IE1hcDxTdHJpbmcsIEJvb2xlYW4+ID0gZW1wdHlNYXAoKSwKICAgICAgICAvLyBBZGRlZCAobm90ZXMgb24gc2hlZXRzKTogdGhlIGpvYidzICJOb3RlcyBvbiB0aGlzIHNoZWV0IiBjaG9pY2VzLCBrZXllZCBieQogICAgICAgIC8vIFNoZWV0RGF0ZVNoZWV0IG5hbWUuIEFic2VudCBpbiBvbGRlciBkcmFmdHM7IGVtcHR5IHByaW50cyBub3RlcyBvbiBubyBzaGVldC4KICAgICAgICB2YWwgc2hlZXROb3Rlc1NoZWV0czogTWFwPFN0cmluZywgQm9vbGVhbj4gPSBlbXB0eU1hcCgpLAogICAgICAgIC8vIEFkZGVkIChzZWN0aW9uIHNoZWV0cyk6IHRoZSBqb2IncyBzZWN0aW9uIHNoZWV0cy4gQWJzZW50IGluIG9sZGVyIGRyYWZ0czsgbm9uZS4KICAgICAgICB2YWwgc2hlZXRTZWN0aW9uczogTGlzdDxjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbC5TY2hlbWF0aWNTZWN0aW9uPiA9IGVtcHR5TGlzdCgpLAogICAgKQoKICAgIC8qKgogICAgICogT25lIHVuc2F2ZWQgZWRpdGluZyBzZXNzaW9uJ3MgYXV0b3NhdmVkIHN0YXRlLCBrZXllZCBieSBbZHJhZnRJZF0gKGEgcGVyLXNlc3Npb24KICAgICAqIGlkZW50aXR5IG1pbnRlZCBvbiBuZXcvb3BlbikuIFtkb2N1bWVudE5hbWVdIGlzIHRoZSBmaWxlIG5hbWUgd2hlbiB0aGUgc2Vzc2lvbiB3YXMKICAgICAqIG9wZW5lZCBmcm9tIGEgc2F2ZWQgZG9jIChudWxsIGZvciBhIGJyYW5kLW5ldyBkcmF3aW5nKS4gW3VwZGF0ZWRBdEVwb2NoTXNdIGRyaXZlcyByaW5nCiAgICAgKiBldmljdGlvbiAob2xkZXN0LWZpcnN0KS4gVGhlIFtzbmFwc2hvdF0gaXMgdGhlIGV4YWN0IHNlc3Npb24gc3RhdGUuCiAgICAgKi8KICAgIEBTZXJpYWxpemFibGUKICAgIGRhdGEgY2xhc3MgRHJhZnRFbnRyeSgKICAgICAgICB2YWwgZHJhZnRJZDogU3RyaW5nLAogICAgICAgIHZhbCBkb2N1bWVudE5hbWU6IFN0cmluZz8gPSBudWxsLAogICAgICAgIHZhbCB1cGRhdGVkQXRFcG9jaE1zOiBMb25nLAogICAgICAgIHZhbCBzbmFwc2hvdDogU2Vzc2lvblNuYXBzaG90LAogICAgKQoKICAgIHByaXZhdGUgZnVuIGRlY29kZURyYWZ0cyhyYXc6IFN0cmluZz8pOiBMaXN0PERyYWZ0RW50cnk+ID0KICAgICAgICBpZiAocmF3LmlzTnVsbE9yQmxhbmsoKSkgZW1wdHlMaXN0KCkKICAgICAgICBlbHNlIHJ1bkNhdGNoaW5nIHsganNvbi5kZWNvZGVGcm9tU3RyaW5nPExpc3Q8RHJhZnRFbnRyeT4+KHJhdykgfS5nZXRPckVsc2UgeyBlbXB0eUxpc3QoKSB9CgogICAgLyoqCiAgICAgKiBSZWFkIHRoZSBkcmFmdCByaW5nIChuZXdlc3QtZmlyc3QpLiBEZWNvZGUgZmFpbHVyZXMgeWllbGQgYW4gZW1wdHkgbGlzdCByYXRoZXIgdGhhbgogICAgICogdGhyb3dpbmcuIE9uIHRoZSBmaXJzdCByZWFkIGFmdGVyIHVwZ3JhZGluZyBmcm9tIHRoZSBzaW5nbGUtc2xvdCBmb3JtYXQsIGFueSBkZWNvZGFibGUKICAgICAqIGxlZ2FjeSBzbmFwc2hvdCBpcyB3cmFwcGVkIGFzIGEgW0RyYWZ0RW50cnldIChbTEVHQUNZX0RSQUZUX0lEXSksIG1lcmdlZCBpbnRvIHRoZSByaW5nLAogICAgICogcGVyc2lzdGVkLCBhbmQgdGhlIGxlZ2FjeSBrZXkgcmVtb3ZlZC4KICAgICAqLwogICAgc3VzcGVuZCBmdW4gbG9hZERyYWZ0cyhjb250ZXh0OiBDb250ZXh0KTogTGlzdDxEcmFmdEVudHJ5PiA9IGd1YXJkZWQoImxvYWQiLCBlbXB0eUxpc3QoKSkgewogICAgICAgIHZhbCBwcmVmcyA9IGNvbnRleHQuZGF0YVN0b3JlLmRhdGEuZmlyc3QoKQogICAgICAgIHZhciBkcmFmdHMgPSBkZWNvZGVEcmFmdHMocHJlZnNbRFJBRlRTX0tFWV0pCgogICAgICAgIHZhbCBsZWdhY3lSYXcgPSBwcmVmc1tBVVRPU0FWRV9LRVldCiAgICAgICAgaWYgKCFsZWdhY3lSYXcuaXNOdWxsT3JCbGFuaygpKSB7CiAgICAgICAgICAgIHZhbCBsZWdhY3lTbmFwID0gcnVuQ2F0Y2hpbmcgeyBqc29uLmRlY29kZUZyb21TdHJpbmc8U2Vzc2lvblNuYXBzaG90PihsZWdhY3lSYXcpIH0uZ2V0T3JOdWxsKCkKICAgICAgICAgICAgaWYgKGxlZ2FjeVNuYXAgIT0gbnVsbCkgewogICAgICAgICAgICAgICAgaWYgKGRyYWZ0cy5ub25lIHsgaXQuZHJhZnRJZCA9PSBMRUdBQ1lfRFJBRlRfSUQgfSkgewogICAgICAgICAgICAgICAgICAgIGRyYWZ0cyA9IHVwc2VydERyYWZ0KAogICAgICAgICAgICAgICAgICAgICAgICBkcmFmdHMsCiAgICAgICAgICAgICAgICAgICAgICAgIERyYWZ0RW50cnkoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBkcmFmdElkID0gTEVHQUNZX0RSQUZUX0lELAogICAgICAgICAgICAgICAgICAgICAgICAgICAgZG9jdW1lbnROYW1lID0gbnVsbCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHVwZGF0ZWRBdEVwb2NoTXMgPSBTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHNuYXBzaG90ID0gbGVnYWN5U25hcCwKICAgICAgICAgICAgICAgICAgICAgICAgKSwKICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB2YWwgcGVyc2lzdGVkID0gZHJhZnRzCiAgICAgICAgICAgICAgICBjb250ZXh0LmRhdGFTdG9yZS5lZGl0IHsgcCAtPgogICAgICAgICAgICAgICAgICAgIHBbRFJBRlRTX0tFWV0gPSBqc29uLmVuY29kZVRvU3RyaW5nKHBlcnNpc3RlZCkKICAgICAgICAgICAgICAgICAgICBwLnJlbW92ZShBVVRPU0FWRV9LRVkpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIGRyYWZ0cwogICAgfQoKICAgIC8qKiBSZWFkLW1vZGlmeS13cml0ZSB1cHNlcnQgb2YgW2VudHJ5XSBpbnRvIHRoZSByaW5nIChuZXdlc3QtZmlyc3QsIGNhcHBlZCkuICovCiAgICBzdXNwZW5kIGZ1biBzYXZlRHJhZnQoY29udGV4dDogQ29udGV4dCwgZW50cnk6IERyYWZ0RW50cnkpID0gZ3VhcmRlZCgic2F2ZSIsIFVuaXQpIHsKICAgICAgICBjb250ZXh0LmRhdGFTdG9yZS5lZGl0IHsgcHJlZnMgLT4KICAgICAgICAgICAgdmFsIG5leHQgPSB1cHNlcnREcmFmdChkZWNvZGVEcmFmdHMocHJlZnNbRFJBRlRTX0tFWV0pLCBlbnRyeSkKICAgICAgICAgICAgcHJlZnNbRFJBRlRTX0tFWV0gPSBqc29uLmVuY29kZVRvU3RyaW5nKG5leHQpCiAgICAgICAgfQogICAgICAgIFVuaXQKICAgIH0KCiAgICAvKiogUmVtb3ZlIGV4YWN0bHkgdGhlIGVudHJ5IHdpdGggW2RyYWZ0SWRdLiBOby1vcCBpZiBhYnNlbnQuICovCiAgICBzdXNwZW5kIGZ1biByZW1vdmVEcmFmdChjb250ZXh0OiBDb250ZXh0LCBkcmFmdElkOiBTdHJpbmcpID0gZ3VhcmRlZCgicmVtb3ZlIiwgVW5pdCkgewogICAgICAgIGNvbnRleHQuZGF0YVN0b3JlLmVkaXQgeyBwcmVmcyAtPgogICAgICAgICAgICB2YWwgbmV4dCA9IGRlY29kZURyYWZ0cyhwcmVmc1tEUkFGVFNfS0VZXSkuZmlsdGVyTm90IHsgaXQuZHJhZnRJZCA9PSBkcmFmdElkIH0KICAgICAgICAgICAgcHJlZnNbRFJBRlRTX0tFWV0gPSBqc29uLmVuY29kZVRvU3RyaW5nKG5leHQpCiAgICAgICAgfQogICAgICAgIFVuaXQKICAgIH0KCiAgICAvKiogV2lwZSB0aGUgd2hvbGUgcmluZyAoYW5kIGFueSBsaW5nZXJpbmcgbGVnYWN5IHNsb3QpLiAqLwogICAgc3VzcGVuZCBmdW4gY2xlYXJBbGxEcmFmdHMoY29udGV4dDogQ29udGV4dCkgPSBndWFyZGVkKCJjbGVhciIsIFVuaXQpIHsKICAgICAgICBjb250ZXh0LmRhdGFTdG9yZS5lZGl0IHsgcHJlZnMgLT4KICAgICAgICAgICAgcHJlZnMucmVtb3ZlKERSQUZUU19LRVkpCiAgICAgICAgICAgIHByZWZzLnJlbW92ZShBVVRPU0FWRV9LRVkpCiAgICAgICAgfQogICAgICAgIFVuaXQKICAgIH0KCiAgICAvKioKICAgICAqIEV2ZXJ5IHN0b3JlIGFjY2VzcyBnb2VzIHRocm91Z2ggaGVyZTogYSBkcmFmdCBpcyBhIHNhZmV0eSBuZXQsIGFuZCBhIHNhZmV0eSBuZXQgdGhhdAogICAgICogY3Jhc2hlcyB0aGUgYXBwIGlzIHdvcnNlIHRoYW4gbm8gc2FmZXR5IG5ldCBhdCBhbGwg4oCUIFtBcHBMb2ddJ3MgcG9zdHVyZSwgZm9yIHRoZSBzYW1lCiAgICAgKiByZWFzb24uIENhbGxlcnMgcnVuIGZyb20gYHZpZXdNb2RlbFNjb3BlYCB3aXRoIG5vIGhhbmRsZXIgYWJvdmUgdGhlbSwgc28gYSB0aHJvdyBlc2NhcGluZwogICAgICogdGhpcyBvYmplY3QgcmVhY2hlcyB0aGUgcHJvY2VzcydzIGNyYXNoIGhhbmRsZXI7IHRoZSByaW5nIGdvaW5nIGVtcHR5IGlzIHJlY292ZXJhYmxlIGFuZAogICAgICogdGhhdCBpcyBub3QuCiAgICAgKgogICAgICogYENhbmNlbGxhdGlvbkV4Y2VwdGlvbmAgaXMgcmV0aHJvd24sIG5ldmVyIHN3YWxsb3dlZDogdGhlIGF1dG9zYXZlIG9ic2VydmVyIGlzIGEKICAgICAqIGBjb2xsZWN0TGF0ZXN0YCB0aGF0IGNhbmNlbHMgdGhlIGluLWZsaWdodCB3cml0ZSBvbiBldmVyeSBuZXdlciBzbmFwc2hvdCwgYW5kIGVhdGluZyB0aGF0CiAgICAgKiB3b3VsZCBicmVhayB0aGUgc3RydWN0dXJlZCBjb25jdXJyZW5jeSB0aGUgZGVib3VuY2UgZGVwZW5kcyBvbi4KICAgICAqLwogICAgcHJpdmF0ZSBpbmxpbmUgZnVuIDxUPiBndWFyZGVkKHdoYXQ6IFN0cmluZywgZmFsbGJhY2s6IFQsIGJsb2NrOiAoKSAtPiBUKTogVCA9CiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgYmxvY2soKQogICAgICAgIH0gY2F0Y2ggKGM6IENhbmNlbGxhdGlvbkV4Y2VwdGlvbikgewogICAgICAgICAgICB0aHJvdyBjCiAgICAgICAgfSBjYXRjaCAodDogVGhyb3dhYmxlKSB7CiAgICAgICAgICAgIEFwcExvZy5lKCJBdXRvc2F2ZSIsICJkcmFmdCAkd2hhdCBmYWlsZWQiLCB0KQogICAgICAgICAgICBmYWxsYmFjawogICAgICAgIH0KfQo=
+package com.android.shaftschematic.data
+
+import android.content.Context
+import androidx.datastore.core.handlers.ReplaceFileCorruptionHandler
+import androidx.datastore.preferences.core.edit
+import androidx.datastore.preferences.core.emptyPreferences
+import androidx.datastore.preferences.core.stringPreferencesKey
+import androidx.datastore.preferences.preferencesDataStore
+import com.android.shaftschematic.model.RunoutReadings
+import com.android.shaftschematic.model.RunoutStationPlacements
+import com.android.shaftschematic.model.ShaftSpec
+import com.android.shaftschematic.model.ShaftPosition
+import com.android.shaftschematic.model.SheetDateMode
+import com.android.shaftschematic.model.UndercutRecord
+import com.android.shaftschematic.model.WearRecord
+import com.android.shaftschematic.settings.RunoutConfig
+import com.android.shaftschematic.util.AppLog
+import com.android.shaftschematic.util.UnitSystem
+import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.flow.first
+import kotlinx.serialization.Serializable
+import kotlinx.serialization.encodeToString
+import kotlinx.serialization.json.Json
+
+/**
+ * The draft ring's own store, separate from `settingsDataStore` so a preferences problem and a
+ * draft problem cannot take each other down.
+ *
+ * The corruption handler matters more here than anywhere else in the app: this file is rewritten
+ * every 1.5 s of editing, so it is the one most likely to be mid-write when a tablet loses power,
+ * and [loadDrafts] runs from the ViewModel's `init` — an unhandled `CorruptionException` there
+ * escapes `viewModelScope` with no handler above it and crashes the app on every launch. Losing
+ * the drafts is the price; the saved documents are in `filesDir/shafts` and are untouched.
+ */
+private val Context.dataStore by preferencesDataStore(
+    name = "autosave_datastore",
+    corruptionHandler = ReplaceFileCorruptionHandler { emptyPreferences() },
+)
+
+/**
+ * AutosaveManager — draft history (v2).
+ *
+ * Drafts live in a ring of up to [DEFAULT_DRAFT_RING_MAX] [DraftEntry] records under
+ * [DRAFTS_KEY]. Each editing session owns a stable `draftId`, so opening/creating a document
+ * upserts only *its* entry and can never clobber another document's draft. Legacy
+ * single-slot drafts (`autosave_last_session`) migrate into the ring on first [loadDrafts].
+ * See docs/archive/Autosave_Incident_2026-07-25.md.
+ */
+object AutosaveManager {
+    private val json = Json {
+        ignoreUnknownKeys = true
+        encodeDefaults = true
+    }
+
+    // Legacy single-slot key. Retained only so [loadDrafts] can migrate then delete it.
+    private val AUTOSAVE_KEY = stringPreferencesKey("autosave_last_session")
+    // New key: a JSON list of DraftEntry, newest-first.
+    private val DRAFTS_KEY = stringPreferencesKey("autosave_drafts")
+
+    /** draftId used when wrapping a migrated legacy single-slot snapshot. */
+    const val LEGACY_DRAFT_ID = "legacy-migrated"
+
+    @Serializable
+    data class SessionSnapshot(
+        val shaftSpec: ShaftSpec,
+        val unitSystem: UnitSystem,
+        val shaftPosition: ShaftPosition,
+        val customer: String,
+        val vessel: String,
+        val jobNumber: String,
+        val notes: String,
+        // Absent in older drafts; defaults keep them decodable.
+        val runoutConfig: RunoutConfig = RunoutConfig(),
+        val unitLocked: Boolean = false,
+        // Added (liner wear areas Phase 1): absent in older drafts; default
+        // empty record keeps them decodable.
+        val wearRecord: WearRecord = WearRecord(),
+        // Added (runout bubble editor): per-station TIR value + high-spot marker.
+        // Absent in older drafts; default empty set keeps them decodable.
+        val runoutReadings: RunoutReadings = RunoutReadings(),
+        // Added (undercut drawing Phase 1): recorded undercut sections. Absent in older
+        // drafts; default empty record keeps them decodable.
+        val undercutRecord: UndercutRecord = UndercutRecord(),
+        // Added (draggable runout bubbles): authored station positions. Absent in older
+        // drafts; default empty set derives every station as before.
+        val runoutStationPlacements: RunoutStationPlacements = RunoutStationPlacements(),
+        // Added (mixed units + dual display): per-component display-unit overrides and the
+        // sheet-wide dual flag. Absent in older drafts; defaults reproduce single-unit output.
+        val unitOverrides: Map<String, UnitSystem> = emptyMap(),
+        val dualUnits: Boolean = false,
+        // Added (Item project field): optional shaft designation. Absent in older drafts;
+        // blank prints nothing anywhere.
+        val item: String = "",
+        // Added (final schematic): the document's SECOND geometry — the shaft as it leaves —
+        // or null for "no final drawing yet". Absent in older drafts; null reproduces the
+        // previous behaviour exactly. A whole spec, not a reference mark: a session that has
+        // one and loses it on restore has lost drawing work.
+        val finalSpec: ShaftSpec? = null,
+        // Added (sheet date): which date the printed sheets carry and the typed Custom date.
+        // Absent in older drafts; TODAY + blank print the composing day as before.
+        val sheetDateMode: SheetDateMode = SheetDateMode.TODAY,
+        val sheetDateText: String = "",
+        // Added (date per sheet): the job's "Date on this sheet" choices, keyed by
+        // SheetDateSheet name. Absent in older drafts; empty follows the shipped defaults.
+        val sheetDateSheets: Map<String, Boolean> = emptyMap(),
+        // Added (notes on sheets): the job's "Notes on this sheet" choices, keyed by
+        // SheetDateSheet name. Absent in older drafts; empty prints notes on no sheet.
+        val sheetNotesSheets: Map<String, Boolean> = emptyMap(),
+        // Added (section sheets): the job's section sheets. Absent in older drafts; none.
+        val sheetSections: List<com.android.shaftschematic.model.SchematicSection> = emptyList(),
+    )
+
+    /**
+     * One unsaved editing session's autosaved state, keyed by [draftId] (a per-session
+     * identity minted on new/open). [documentName] is the file name when the session was
+     * opened from a saved doc (null for a brand-new drawing). [updatedAtEpochMs] drives ring
+     * eviction (oldest-first). The [snapshot] is the exact session state.
+     */
+    @Serializable
+    data class DraftEntry(
+        val draftId: String,
+        val documentName: String? = null,
+        val updatedAtEpochMs: Long,
+        val snapshot: SessionSnapshot,
+    )
+
+    private fun decodeDrafts(raw: String?): List<DraftEntry> =
+        if (raw.isNullOrBlank()) emptyList()
+        else runCatching { json.decodeFromString<List<DraftEntry>>(raw) }.getOrElse { emptyList() }
+
+    /**
+     * Read the draft ring (newest-first). Decode failures yield an empty list rather than
+     * throwing. On the first read after upgrading from the single-slot format, any decodable
+     * legacy snapshot is wrapped as a [DraftEntry] ([LEGACY_DRAFT_ID]), merged into the ring,
+     * persisted, and the legacy key removed.
+     */
+    suspend fun loadDrafts(context: Context): List<DraftEntry> = guarded("load", emptyList()) {
+        val prefs = context.dataStore.data.first()
+        var drafts = decodeDrafts(prefs[DRAFTS_KEY])
+
+        val legacyRaw = prefs[AUTOSAVE_KEY]
+        if (!legacyRaw.isNullOrBlank()) {
+            val legacySnap = runCatching { json.decodeFromString<SessionSnapshot>(legacyRaw) }.getOrNull()
+            if (legacySnap != null) {
+                if (drafts.none { it.draftId == LEGACY_DRAFT_ID }) {
+                    drafts = upsertDraft(
+                        drafts,
+                        DraftEntry(
+                            draftId = LEGACY_DRAFT_ID,
+                            documentName = null,
+                            updatedAtEpochMs = System.currentTimeMillis(),
+                            snapshot = legacySnap,
+                        ),
+                    )
+                }
+                val persisted = drafts
+                context.dataStore.edit { p ->
+                    p[DRAFTS_KEY] = json.encodeToString(persisted)
+                    p.remove(AUTOSAVE_KEY)
+                }
+            }
+        }
+        return drafts
+    }
+
+    /** Read-modify-write upsert of [entry] into the ring (newest-first, capped). */
+    suspend fun saveDraft(context: Context, entry: DraftEntry) = guarded("save", Unit) {
+        context.dataStore.edit { prefs ->
+            val next = upsertDraft(decodeDrafts(prefs[DRAFTS_KEY]), entry)
+            prefs[DRAFTS_KEY] = json.encodeToString(next)
+        }
+        Unit
+    }
+
+    /** Remove exactly the entry with [draftId]. No-op if absent. */
+    suspend fun removeDraft(context: Context, draftId: String) = guarded("remove", Unit) {
+        context.dataStore.edit { prefs ->
+            val next = decodeDrafts(prefs[DRAFTS_KEY]).filterNot { it.draftId == draftId }
+            prefs[DRAFTS_KEY] = json.encodeToString(next)
+        }
+        Unit
+    }
+
+    /** Wipe the whole ring (and any lingering legacy slot). */
+    suspend fun clearAllDrafts(context: Context) = guarded("clear", Unit) {
+        context.dataStore.edit { prefs ->
+            prefs.remove(DRAFTS_KEY)
+            prefs.remove(AUTOSAVE_KEY)
+        }
+        Unit
+    }
+
+    /**
+     * Every store access goes through here: a draft is a safety net, and a safety net that
+     * crashes the app is worse than no safety net at all — [AppLog]'s posture, for the same
+     * reason. Callers run from `viewModelScope` with no handler above them, so a throw escaping
+     * this object reaches the process's crash handler; the ring going empty is recoverable and
+     * that is not.
+     *
+     * `CancellationException` is rethrown, never swallowed: the autosave observer is a
+     * `collectLatest` that cancels the in-flight write on every newer snapshot, and eating that
+     * would break the structured concurrency the debounce depends on.
+     */
+    private inline fun <T> guarded(what: String, fallback: T, block: () -> T): T =
+        try {
+            block()
+        } catch (c: CancellationException) {
+            throw c
+        } catch (t: Throwable) {
+            AppLog.e("Autosave", "draft $what failed", t)
+            fallback
+        }
+}

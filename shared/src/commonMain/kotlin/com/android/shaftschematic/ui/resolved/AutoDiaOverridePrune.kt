@@ -1,1 +1,209 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5yZXNvbHZlZAoKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLkJvZHkKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLlNoYWZ0U3BlYwppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuc2hvd3NBdXRvU2VjdGlvbkRpYQppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwud2l0aEF1dG9TZWN0aW9uU2hvd0RpYQppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuYXV0b1NlY3Rpb25GaWJlcmdsYXNzCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbC53aXRoQXV0b1NlY3Rpb25GaWJlcmdsYXNzCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbC5BdXRvQmxlbmQKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLkxpbmVyQXV0aG9yZWRSZWZlcmVuY2UKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLmF1dG9CbGVuZEZvcgppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuYmxlbmRBbmdsZURlZ09uCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbC5ibGVuZE1tT24KaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLmJsZW5kUmFkaXVzTW1PbgppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuYmxlbmRTZWFsTGVuTW1PbgppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuYmxlbmRTZWFsT24KaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLmJsZW5kVG9MaW5lck9kT24KaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLndpdGhBdXRvQmxlbmQKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLndpdGhBdXRvQmxlbmRBbmdsZQppbXBvcnQga290bGluLm1hdGguYWJzCgovKiogU2xvcCBvbiB0aGUgc3Bhbi1zdGFydCBjb21wYXJpc29uIOKAlCB0aGUgcmVzb2x2ZSBsYXllcidzIG93biBib2R5IGVwc2lsb24uICovCnByaXZhdGUgY29uc3QgdmFsIFBSVU5FX1NQQU5fRVBTX01NID0gMWUtM2YKCi8qKgogKiBBbiBhdXRvLXNlY3Rpb24gw5ggb3ZlcnJpZGUgZGllcyB3aXRoIGl0cyBzZWN0aW9uOiByZXR1cm5zIGEgY29weSBvZiB0aGlzIHNwZWMgKHRoZSByZXN1bHQgb2YKICogT05FIGNvbXBvbmVudCBhZGQgb3IgcmVtb3ZlIGFwcGxpZWQgdG8gW2JlZm9yZV0pIGtlZXBpbmcgb25seSB0aGUKICogW1NoYWZ0U3BlYy5hdXRvRGlhT3ZlcnJpZGVzXSB3aG9zZSBzZWN0aW9uIHN1cnZpdmVkIHRoZSBlZGl0LgogKgogKiBQZXIgb3ZlcnJpZGUsIGBiZWZvcmVTcGFuYCBpcyB0aGUgQVVUTyBydW4gb2YgW2JlZm9yZV0gd2hvc2UgYFtzdGFydCwgZW5kKWAgY29udGFpbnMgdGhlCiAqIGFuY2hvciBhbmQgYGFmdGVyU3BhbmAgdGhlIEFVVE8gcnVuIG9mIHRoaXMgc3BlYyB0aGF0IGRvZXMuIFRoZSBvdmVycmlkZSBpcyBLRVBUIGlmZiBib3RoCiAqIGV4aXN0IEFORCBgYWZ0ZXJTcGFuLnN0YXJ0ID49IGJlZm9yZVNwYW4uc3RhcnRgICh3aXRoaW4gW1BSVU5FX1NQQU5fRVBTX01NXSk7IGV2ZXJ5dGhpbmcKICogZWxzZSBpcyBkcm9wcGVkOgogKiAtIHJlbW92aW5nIHRoZSBjb21wb25lbnQgQUZUIG9mIGEgc2VjdGlvbiBtZXJnZXMgdGhlIHNlY3Rpb24gaW50byBpdHMgQUZUIG5laWdoYm91ciDigJQgdGhlCiAqICAgc3BhbiBzdGFydCBtb3ZlcyBBRlQtd2FyZCwgc28gdGhlIEZXRCBzZWN0aW9uIGlzIHRoZSBvbmUgdGhhdCAiZ290IGRlbGV0ZWQiIGFuZCBpdHMgw5ggZ29lcwogKiAgIChhZnQgaXMgYXV0aG9yZWQgZmlyc3QsIG1hdGNoaW5nIHRoZSBhZnQtbW9zdC13aW5zIG1lcmdlIHJ1bGUgb2YKICogICBbY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuYXV0b1NlY3Rpb25EaWFNbUZvcl0pOwogKiAtIHJlbW92aW5nIHRoZSBjb21wb25lbnQgRldEIG9mIGEgc2VjdGlvbiBsZWF2ZXMgaXRzIHN0YXJ0IGFsb25lLCBzbyBpdCBrZWVwcyBpdHMgw5g7CiAqIC0gYSBjb21wb25lbnQgYWRkZWQgdXBzdHJlYW0gaW5zaWRlIHRoZSBzYW1lIHNwYW4gdHJpbXMgdGhlIHNlY3Rpb24gKHN0YXJ0IG1vdmVzIEZXRC13YXJkKSwKICogICBzbyBpdCBrZWVwcyBpdHMgw5g7CiAqIC0gYSBjb21wb25lbnQgYWRkZWQgT1ZFUiB0aGUgYW5jaG9yLCBvciBhbiBlZGl0IHRoYXQgbGVhdmVzIG5vIGF1dG8gcnVuIGF0IHRoZSBhbmNob3IsCiAqICAgZHJvcHMgaXQ7CiAqIC0gYW4gb3ZlcnJpZGUgYWxyZWFkeSBkb3JtYW50IGJlZm9yZSB0aGUgZWRpdCBpcyBkcm9wcGVkLCBzbyBpdCBuZXZlciByZXN1cnJlY3RzIHRocm91Z2gKICogICBhbiBhZGQgb3IgcmVtb3ZlLgogKgogKiBPbi1kZXZpY2UgcnVsaW5nOiBhIGRlbGV0ZWQgc2VjdGlvbiB0aGF0IGNvbWVzIGJhY2sgd2l0aG91dCBVbmRvIHRha2VzIHRoZSBzaGFmdCdzIMOYIHJhdGhlcgogKiB0aGFuIGl0cyBvbGQgdmFsdWUuIFVuZG8gc3RpbGwgcmVzdG9yZXMgaXQg4oCUIHRoZSBoaXN0b3J5IGhvbGRzIHRoZSB3aG9sZSBzcGVjLgogKgogKiBBcHBsaWVkIE9OTFkgYnkgdGhlIFZpZXdNb2RlbCdzIGNvbXBvbmVudCBhZGQvcmVtb3ZlIG11dGF0b3JzLiBBIHJlc2l6ZSwgT0FMIGNoYW5nZSwgb3IgYW55CiAqIG90aGVyIGVkaXQgbmV2ZXIgcHJ1bmVzOiBhbiBhbmNob3IgYSBzbGlwcGVkIG5laWdoYm91ciBsZW5ndGggc3RyYW5kcyBzdGF5cyBkb3JtYW50IGFuZAogKiBhcHBsaWVzIGFnYWluIHdoZW4gdGhlIGdlb21ldHJ5IGdpdmVzIHRoZSBzcGFuIGJhY2suCiAqCiAqIEEgc2VjdGlvbidzIMOYLWNhbGxvdXQgdmlzaWJpbGl0eSAoW1NoYWZ0U3BlYy5hdXRvRGlhQ2FsbG91dHNdKSBpcyBhbmNob3JlZCB0aGUgc2FtZSB3YXkgYW5kCiAqIGRpZXMgYnkgdGhlIHNhbWUgcnVsZSBpbiB0aGUgc2FtZSBwYXNzIOKAlCBhIHJlLWNyZWF0ZWQgc2VjdGlvbiBmb2xsb3dzIHRoZSBzaGFmdCdzIGRlZmF1bHQKICogcmF0aGVyIHRoYW4gYSBzd2l0Y2ggdGhyb3duIG9uIHRoZSBzZWN0aW9uIHRoYXQgd2FzIGRlbGV0ZWQuCiAqCiAqIFJldHVybnMgYHRoaXNgIHdoZW4gbm90aGluZyBpcyBkcm9wcGVkIChhbmQgZm9yIGFuIHVuY2hhbmdlZCBzcGVjLCBzbyBhIG5vLW9wIGFkZC9yZW1vdmUKICogbmV2ZXIgZHJvcHMgYW4gb3ZlcnJpZGUpLgogKi8KZnVuIFNoYWZ0U3BlYy53aXRoQXV0b0RpYU92ZXJyaWRlc1N1cnZpdmluZyhiZWZvcmU6IFNoYWZ0U3BlYyk6IFNoYWZ0U3BlYyB7CiAgICBpZiAoKGF1dG9EaWFPdmVycmlkZXMuaXNFbXB0eSgpICYmIGF1dG9EaWFDYWxsb3V0cy5pc0VtcHR5KCkpIHx8IHRoaXMgPT0gYmVmb3JlKSByZXR1cm4gdGhpcwogICAgdmFsIGJlZm9yZUF1dG9zID0gYXV0b1J1bnMoYmVmb3JlKQogICAgdmFsIGFmdGVyQXV0b3MgPSBhdXRvUnVucyh0aGlzKQogICAgdmFsIGtlcHQgPSBhdXRvRGlhT3ZlcnJpZGVzLmZpbHRlciB7IG8gLT4gc3Vydml2ZXMoby5hbmNob3JNbSwgYmVmb3JlQXV0b3MsIGFmdGVyQXV0b3MpIH0KICAgIHZhbCBrZXB0Q2FsbG91dHMgPSBhdXRvRGlhQ2FsbG91dHMuZmlsdGVyIHsgYyAtPiBzdXJ2aXZlcyhjLmFuY2hvck1tLCBiZWZvcmVBdXRvcywgYWZ0ZXJBdXRvcykgfQogICAgcmV0dXJuIGlmIChrZXB0LnNpemUgPT0gYXV0b0RpYU92ZXJyaWRlcy5zaXplICYmIGtlcHRDYWxsb3V0cy5zaXplID09IGF1dG9EaWFDYWxsb3V0cy5zaXplKSB0aGlzCiAgICBlbHNlIGNvcHkoYXV0b0RpYU92ZXJyaWRlcyA9IGtlcHQsIGF1dG9EaWFDYWxsb3V0cyA9IGtlcHRDYWxsb3V0cykKfQoKcHJpdmF0ZSBmdW4gYXV0b1J1bnMoc3BlYzogU2hhZnRTcGVjKTogTGlzdDxSZXNvbHZlZEJvZHk+ID0KICAgIHJlc29sdmVDb21wb25lbnRzKHNwZWMpCiAgICAgICAgLmZpbHRlcklzSW5zdGFuY2U8UmVzb2x2ZWRCb2R5PigpCiAgICAgICAgLmZpbHRlciB7IGl0LnNvdXJjZSA9PSBSZXNvbHZlZENvbXBvbmVudFNvdXJjZS5BVVRPIH0KCnByaXZhdGUgZnVuIExpc3Q8UmVzb2x2ZWRCb2R5Pi5ydW5Db250YWluaW5nKGFuY2hvck1tOiBGbG9hdCk6IFJlc29sdmVkQm9keT8gPQogICAgZmlyc3RPck51bGwgeyBhbmNob3JNbSA+PSBpdC5zdGFydE1tUGh5c2ljYWwgJiYgYW5jaG9yTW0gPCBpdC5lbmRNbVBoeXNpY2FsIH0KCnByaXZhdGUgZnVuIHN1cnZpdmVzKAogICAgYW5jaG9yTW06IEZsb2F0LAogICAgYmVmb3JlQXV0b3M6IExpc3Q8UmVzb2x2ZWRCb2R5PiwKICAgIGFmdGVyQXV0b3M6IExpc3Q8UmVzb2x2ZWRCb2R5PiwKKTogQm9vbGVhbiB7CiAgICB2YWwgYmVmb3JlU3BhbiA9IGJlZm9yZUF1dG9zLnJ1bkNvbnRhaW5pbmcoYW5jaG9yTW0pID86IHJldHVybiBmYWxzZQogICAgdmFsIGFmdGVyU3BhbiA9IGFmdGVyQXV0b3MucnVuQ29udGFpbmluZyhhbmNob3JNbSkgPzogcmV0dXJuIGZhbHNlCiAgICByZXR1cm4gYWZ0ZXJTcGFuLnN0YXJ0TW1QaHlzaWNhbCA+PSBiZWZvcmVTcGFuLnN0YXJ0TW1QaHlzaWNhbCAtIFBSVU5FX1NQQU5fRVBTX01NCn0KCi8qKiBUaGUgQVVUTyBydW4gb2YgdGhpcyBzcGVjIGx5aW5nIG9uIGV4YWN0bHkgYFtzdGFydE1tLCBlbmRNbV1gLCBvciBudWxsLiAqLwpwcml2YXRlIGZ1biBTaGFmdFNwZWMuYXV0b1J1bk9uKHN0YXJ0TW06IEZsb2F0LCBlbmRNbTogRmxvYXQpOiBSZXNvbHZlZEJvZHk/ID0KICAgIGF1dG9SdW5zKHRoaXMpLmZpcnN0T3JOdWxsIHsKICAgICAgICBhYnMoaXQuc3RhcnRNbVBoeXNpY2FsIC0gc3RhcnRNbSkgPD0gUFJVTkVfU1BBTl9FUFNfTU0gJiYKICAgICAgICAgICAgYWJzKGl0LmVuZE1tUGh5c2ljYWwgLSBlbmRNbSkgPD0gUFJVTkVfU1BBTl9FUFNfTU0KICAgIH0KCi8qKgogKiBXaGV0aGVyIGEgYmFyZS1zaGFmdCBzZWN0aW9uIGxpZXMgb24gZXhhY3RseSBgW3N0YXJ0TW0sIGVuZE1tXWAgQU5EIHByaW50cyBpdHMgw5ggY2FsbG91dCDigJQKICogdGhlIHF1ZXN0aW9uIGEgYm9keSBjcmVhdGVkIG9uIHRoYXQgc3BhbiBhc2tzLCBzbyBwcm9tb3RpbmcgYSBzZWN0aW9uICgiRXhwbGljaXQgYm9keSIpCiAqIGNhcnJpZXMgaXRzIGNhbGxvdXQgb250byB0aGUgc3RvcmVkIGJvZHkuIEEgc3BhbiBubyBhdXRvIHJ1biBmaWxscyBleGFjdGx5IGlzIGZhbHNlOiBhIGJvZHkKICogYWRkZWQgYW55d2hlcmUgZWxzZSBzdGFydHMgaGlkZGVuLCB0aGUgb3B0LWluIGRlZmF1bHQuCiAqLwpmdW4gU2hhZnRTcGVjLmF1dG9TZWN0aW9uU2hvd3NEaWFPbihzdGFydE1tOiBGbG9hdCwgZW5kTW06IEZsb2F0KTogQm9vbGVhbiB7CiAgICBpZiAoIXNob3dBdXRvQm9keURpYSAmJiBhdXRvRGlhQ2FsbG91dHMuaXNFbXB0eSgpKSByZXR1cm4gZmFsc2UKICAgIHZhbCBydW4gPSBhdXRvUnVuT24oc3RhcnRNbSwgZW5kTW0pID86IHJldHVybiBmYWxzZQogICAgcmV0dXJuIHNob3dzQXV0b1NlY3Rpb25EaWEocnVuLnN0YXJ0TW1QaHlzaWNhbCwgcnVuLmVuZE1tUGh5c2ljYWwpCn0KCi8qKgogKiBUaGUgaW52ZXJzZSBjYXJyeTogdGhpcyBzcGVjIGlzIHRoZSByZXN1bHQgb2YgcmVtb3ZpbmcgW3JlbW92ZWRdLCBhbmQgd2hlbiBhIGJhcmUtc2hhZnQKICogc2VjdGlvbiBub3cgZmlsbHMgZXhhY3RseSB0aGUgYm9keSdzIHN0b3JlZCBzcGFuIChhIGRlbW90aW9uIOKAlCAiRXhwbGljaXQgYm9keSIgdW50aWNrZWQpCiAqIHRoYXQgc2VjdGlvbiB0YWtlcyB0aGUgYm9keSdzIMOYLWNhbGxvdXQgdmlzaWJpbGl0eS4gQSByZW1vdmFsIHdob3NlIGdhcCBtZXJnZXMgaW50byBhCiAqIG5laWdoYm91cmluZyBzZWN0aW9uLCBvciBpcyB0cmltbWVkIGJ5IGEgY29tcG9uZW50IG92ZXIgaXQsIGNhcnJpZXMgbm90aGluZy4KICoKICogQXBwbGllZCBBRlRFUiBbd2l0aEF1dG9EaWFPdmVycmlkZXNTdXJ2aXZpbmddLCB3aGljaCB3b3VsZCBvdGhlcndpc2UgZHJvcCB0aGUgZnJlc2ggYW5jaG9yCiAqIGFzIG9uZSB0aGF0IGhhZCBubyBzZWN0aW9uIGJlZm9yZSB0aGUgZWRpdC4KICovCmZ1biBTaGFmdFNwZWMud2l0aERlbW90ZWRCb2R5RGlhQ2FsbG91dChyZW1vdmVkOiBCb2R5KTogU2hhZnRTcGVjIHsKICAgIHZhbCBydW4gPSBhdXRvUnVuT24ocmVtb3ZlZC5zdGFydEZyb21BZnRNbSwgcmVtb3ZlZC5zdGFydEZyb21BZnRNbSArIHJlbW92ZWQubGVuZ3RoTW0pCiAgICAgICAgPzogcmV0dXJuIHRoaXMKICAgIHJldHVybiB3aXRoQXV0b1NlY3Rpb25TaG93RGlhKHJ1bi5zdGFydE1tUGh5c2ljYWwsIHJ1bi5lbmRNbVBoeXNpY2FsLCByZW1vdmVkLnNob3dEaWFPbkRyYXdpbmcpCn0KCi8qKgogKiBXaGV0aGVyIGEgYmFyZS1zaGFmdCBzZWN0aW9uIGxpZXMgb24gZXhhY3RseSBgW3N0YXJ0TW0sIGVuZE1tXWAgQU5EIGlzIHdyYXBwZWQgaW4gZmliZXJnbGFzcyDigJQKICogdGhlIFthdXRvU2VjdGlvblNob3dzRGlhT25dIHF1ZXN0aW9uIGZvciB0aGUgd3JhcCwgc28gcHJvbW90aW5nIGEgd3JhcHBlZCBzZWN0aW9uICgiRXhwbGljaXQKICogYm9keSIpIGtlZXBzIGl0IHdyYXBwZWQuIFRoZSBzZWN0aW9uJ3Mgb3duIGFuY2hvciBnb2VzIGRvcm1hbnQgdW5kZXIgdGhlIG5ldyBib2R5OyBpdCBpcyBub3QKICogcHJ1bmVkICh0aGUgW2NvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLkF1dG9GaWJlcmdsYXNzXSBwb3N0dXJlKS4KICovCmZ1biBTaGFmdFNwZWMuYXV0b1NlY3Rpb25GaWJlcmdsYXNzT24oc3RhcnRNbTogRmxvYXQsIGVuZE1tOiBGbG9hdCk6IEJvb2xlYW4gewogICAgaWYgKGF1dG9GaWJlcmdsYXNzLmlzRW1wdHkoKSkgcmV0dXJuIGZhbHNlCiAgICB2YWwgcnVuID0gYXV0b1J1bk9uKHN0YXJ0TW0sIGVuZE1tKSA/OiByZXR1cm4gZmFsc2UKICAgIHJldHVybiBhdXRvU2VjdGlvbkZpYmVyZ2xhc3MocnVuLnN0YXJ0TW1QaHlzaWNhbCwgcnVuLmVuZE1tUGh5c2ljYWwpCn0KCi8qKgogKiBUaGUgaW52ZXJzZSBjYXJyeTogdGhpcyBzcGVjIGlzIHRoZSByZXN1bHQgb2YgcmVtb3ZpbmcgW3JlbW92ZWRdLCBhbmQgd2hlbiBhIGJhcmUtc2hhZnQgc2VjdGlvbgogKiBub3cgZmlsbHMgZXhhY3RseSB0aGUgYm9keSdzIHN0b3JlZCBzcGFuIChhIGRlbW90aW9uKSB0aGF0IHNlY3Rpb24gdGFrZXMgdGhlIGJvZHkncyB3cmFwIOKAlCB0aGUKICogW3dpdGhEZW1vdGVkQm9keURpYUNhbGxvdXRdIHJ1bGUuIEEgcmVtb3ZhbCB3aG9zZSBnYXAgbWVyZ2VzIGludG8gYSBuZWlnaGJvdXJpbmcgc2VjdGlvbiBjYXJyaWVzCiAqIG5vdGhpbmcuCiAqLwpmdW4gU2hhZnRTcGVjLndpdGhEZW1vdGVkQm9keUZpYmVyZ2xhc3MocmVtb3ZlZDogQm9keSk6IFNoYWZ0U3BlYyB7CiAgICB2YWwgcnVuID0gYXV0b1J1bk9uKHJlbW92ZWQuc3RhcnRGcm9tQWZ0TW0sIHJlbW92ZWQuc3RhcnRGcm9tQWZ0TW0gKyByZW1vdmVkLmxlbmd0aE1tKQogICAgICAgID86IHJldHVybiB0aGlzCiAgICByZXR1cm4gd2l0aEF1dG9TZWN0aW9uRmliZXJnbGFzcyhydW4uc3RhcnRNbVBoeXNpY2FsLCBydW4uZW5kTW1QaHlzaWNhbCwgcmVtb3ZlZC5maWJlcmdsYXNzKQp9CgovKioKICogVGhlIGJsZW5kIGFuY2hvcnMgb2YgdGhlIGJhcmUtc2hhZnQgc2VjdGlvbiBseWluZyBvbiBleGFjdGx5IGBbc3RhcnRNbSwgZW5kTW1dYCDigJQgaXRzIEFGVCBhbmQKICogRldEIGZhY2VzJyBbY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuQXV0b0JsZW5kXXMgKGBudWxsYCBwZXIgZmFjZSB3aXRoIG5vbmUpIOKAlCB0aGUKICogcXVlc3Rpb24gYSBib2R5IHByb21vdGVkIGZyb20gdGhhdCBzZWN0aW9uICgiRXhwbGljaXQgYm9keSIpIGFza3MsIHNvIGV2ZXJ5IGZhY2UgY2hvaWNlIG9uIHRoZQogKiBhdXRvIGNhcmQgY2FycmllcyBvdmVyOiBTcXVhcmUgfCBCbGVuZCBhbmQgaXRzIGxlbmd0aCwgTGVuZ3RoIHwgQW5nbGUgd2l0aCB0aGUgYW5nbGUgYW5kIGNvcm5lcgogKiByYWRpdXMsICJBdCBhIGxpbmVyIiwgYW5kIHRoZSBzZWFsIGFyZWFzIHdpdGggdGhlaXIgbGVuZ3RocyAob24tZGV2aWNlIHJ1bGluZzogImFsbCBjaGVja2JveGVzCiAqIG11c3QgY2Fycnkgb3ZlciIpLiBBIHNwYW4gbm8gYXV0byBydW4gZmlsbHMgZXhhY3RseSBjYXJyaWVzIG5vdGhpbmcuCiAqLwpmdW4gU2hhZnRTcGVjLmF1dG9TZWN0aW9uRmFjZXNPbihzdGFydE1tOiBGbG9hdCwgZW5kTW06IEZsb2F0KTogUGFpcjxBdXRvQmxlbmQ/LCBBdXRvQmxlbmQ/PiB7CiAgICBpZiAoYXV0b0JsZW5kcy5pc0VtcHR5KCkpIHJldHVybiBudWxsIHRvIG51bGwKICAgIHZhbCBydW4gPSBhdXRvUnVuT24oc3RhcnRNbSwgZW5kTW0pID86IHJldHVybiBudWxsIHRvIG51bGwKICAgIHJldHVybiBhdXRvQmxlbmRzLmF1dG9CbGVuZEZvcihydW4uc3RhcnRNbVBoeXNpY2FsLCBydW4uZW5kTW1QaHlzaWNhbCwgTGluZXJBdXRob3JlZFJlZmVyZW5jZS5BRlQpIHRvCiAgICAgICAgYXV0b0JsZW5kcy5hdXRvQmxlbmRGb3IocnVuLnN0YXJ0TW1QaHlzaWNhbCwgcnVuLmVuZE1tUGh5c2ljYWwsIExpbmVyQXV0aG9yZWRSZWZlcmVuY2UuRldEKQp9CgovKioKICogW3RoaXNdIGJvZHkgd2l0aCBhIGJhcmUtc2hhZnQgc2VjdGlvbidzIGZhY2UgYW5jaG9ycyAoW2F1dG9TZWN0aW9uRmFjZXNPbl0pIHdyaXR0ZW4gb250byBpdHMKICogc3RvcmVkIGJsZW5kIGZpZWxkcywgdmVyYmF0aW06IGVhY2ggZmFjZSdzIGJsZW5kIGxlbmd0aCwgQW5nbGUgZW50cnkgYW5kIGNvcm5lciByYWRpdXMsIGxpbmVyCiAqIHRhcmdldCwgc2VhbCBmbGFnIGFuZCBzZWFsIGxlbmd0aCwgYW5kIHRoZSBhbmNob3JzJyBwcm9maWxlLiBBIGZhY2Ugd2l0aCBubyBhbmNob3IgaXMgc3F1YXJlCiAqIHdpdGggbm8gc2VhbCBhcmVhLgogKi8KZnVuIEJvZHkud2l0aEF1dG9TZWN0aW9uRmFjZXMoYWZ0OiBBdXRvQmxlbmQ/LCBmd2Q6IEF1dG9CbGVuZD8pOiBCb2R5ID0gY29weSgKICAgIGJsZW5kQWZ0TW0gPSBhZnQ/Lmxlbmd0aE1tID86IDBmLAogICAgYmxlbmRBZnRBbmdsZURlZyA9IGFmdD8uYW5nbGVEZWcsCiAgICBibGVuZEFmdFJhZGl1c01tID0gYWZ0Py5yYWRpdXNNbSA/OiAwZiwKICAgIGJsZW5kQWZ0VG9MaW5lck9kID0gYWZ0Py50b0xpbmVyT2QgPzogZmFsc2UsCiAgICBibGVuZEFmdFNlYWwgPSBhZnQ/LnNlYWwgPzogZmFsc2UsCiAgICBibGVuZEFmdFNlYWxMZW5NbSA9IGFmdD8uc2VhbExlbk1tID86IDBmLAogICAgYmxlbmRGd2RNbSA9IGZ3ZD8ubGVuZ3RoTW0gPzogMGYsCiAgICBibGVuZEZ3ZEFuZ2xlRGVnID0gZndkPy5hbmdsZURlZywKICAgIGJsZW5kRndkUmFkaXVzTW0gPSBmd2Q/LnJhZGl1c01tID86IDBmLAogICAgYmxlbmRGd2RUb0xpbmVyT2QgPSBmd2Q/LnRvTGluZXJPZCA/OiBmYWxzZSwKICAgIGJsZW5kRndkU2VhbCA9IGZ3ZD8uc2VhbCA/OiBmYWxzZSwKICAgIGJsZW5kRndkU2VhbExlbk1tID0gZndkPy5zZWFsTGVuTW0gPzogMGYsCiAgICBibGVuZFByb2ZpbGUgPSBhZnQ/LnByb2ZpbGUgPzogZndkPy5wcm9maWxlID86IGJsZW5kUHJvZmlsZSwKKQoKLyoqCiAqIFRoZSBpbnZlcnNlIGNhcnJ5OiB0aGlzIHNwZWMgaXMgdGhlIHJlc3VsdCBvZiByZW1vdmluZyBbcmVtb3ZlZF0sIGFuZCB3aGVuIGEgYmFyZS1zaGFmdCBzZWN0aW9uCiAqIG5vdyBmaWxscyBleGFjdGx5IHRoZSBib2R5J3Mgc3RvcmVkIHNwYW4gKGEgZGVtb3Rpb24pIGVhY2ggb2YgdGhhdCBzZWN0aW9uJ3MgZmFjZXMgdGFrZXMgdGhlCiAqIGJvZHkncyBmYWNlIOKAlCBibGVuZCBsZW5ndGggYW5kIHByb2ZpbGUsIHNlYWwgcGFpciwgbGluZXIgdGFyZ2V0LCB0aGVuIHRoZSBBbmdsZSBlbnRyeSDigJQgcmVwbGFjaW5nCiAqIGFueSBhbmNob3IgbGVmdCBkb3JtYW50IHVuZGVyIHRoZSBib2R5IHNpbmNlIGl0cyBwcm9tb3Rpb24sIHNvIHRoZSBzZWN0aW9uIHNob3dzIHdoYXQgdGhlIGJvZHkKICogaGFkLCBub3Qgd2hhdCB0aGUgc2VjdGlvbiBoYWQgYmVmb3JlLiBBIHNxdWFyZSBmYWNlIHdpdGggbm8gc2VhbCBjbGVhcnMgdGhlIGZhY2UuIEEgcmVtb3ZhbCB3aG9zZQogKiBnYXAgbWVyZ2VzIGludG8gYSBuZWlnaGJvdXJpbmcgc2VjdGlvbiBjYXJyaWVzIG5vdGhpbmcuCiAqLwpmdW4gU2hhZnRTcGVjLndpdGhEZW1vdGVkQm9keUZhY2VzKHJlbW92ZWQ6IEJvZHkpOiBTaGFmdFNwZWMgewogICAgdmFsIHJ1biA9IGF1dG9SdW5PbihyZW1vdmVkLnN0YXJ0RnJvbUFmdE1tLCByZW1vdmVkLnN0YXJ0RnJvbUFmdE1tICsgcmVtb3ZlZC5sZW5ndGhNbSkKICAgICAgICA/OiByZXR1cm4gdGhpcwogICAgdmFsIHMwID0gcnVuLnN0YXJ0TW1QaHlzaWNhbAogICAgdmFsIHMxID0gcnVuLmVuZE1tUGh5c2ljYWwKICAgIHZhciBzID0gdGhpcwogICAgZm9yIChlbmQgaW4gbGlzdE9mKExpbmVyQXV0aG9yZWRSZWZlcmVuY2UuQUZULCBMaW5lckF1dGhvcmVkUmVmZXJlbmNlLkZXRCkpIHsKICAgICAgICBzID0gcy53aXRoQXV0b0JsZW5kKAogICAgICAgICAgICBzMCwgczEsIGVuZCwKICAgICAgICAgICAgbGVuZ3RoTW0gPSByZW1vdmVkLmJsZW5kTW1PbihlbmQpLAogICAgICAgICAgICBwcm9maWxlID0gcmVtb3ZlZC5ibGVuZFByb2ZpbGUsCiAgICAgICAgICAgIHNlYWwgPSByZW1vdmVkLmJsZW5kU2VhbE9uKGVuZCksCiAgICAgICAgICAgIHNlYWxMZW5NbSA9IHJlbW92ZWQuYmxlbmRTZWFsTGVuTW1PbihlbmQpLAogICAgICAgICAgICB0b0xpbmVyT2QgPSByZW1vdmVkLmJsZW5kVG9MaW5lck9kT24oZW5kKSwKICAgICAgICApCiAgICAgICAgcyA9IHMud2l0aEF1dG9CbGVuZEFuZ2xlKHMwLCBzMSwgZW5kLCByZW1vdmVkLmJsZW5kQW5nbGVEZWdPbihlbmQpLCByZW1vdmVkLmJsZW5kUmFkaXVzTW1PbihlbmQpKQogICAgfQogICAgcmV0dXJuIHMKfQo=
+package com.android.shaftschematic.ui.resolved
+
+import com.android.shaftschematic.model.Body
+import com.android.shaftschematic.model.ShaftSpec
+import com.android.shaftschematic.model.showsAutoSectionDia
+import com.android.shaftschematic.model.withAutoSectionShowDia
+import com.android.shaftschematic.model.autoSectionFiberglass
+import com.android.shaftschematic.model.withAutoSectionFiberglass
+import com.android.shaftschematic.model.AutoBlend
+import com.android.shaftschematic.model.LinerAuthoredReference
+import com.android.shaftschematic.model.autoBlendFor
+import com.android.shaftschematic.model.blendAngleDegOn
+import com.android.shaftschematic.model.blendMmOn
+import com.android.shaftschematic.model.blendRadiusMmOn
+import com.android.shaftschematic.model.blendSealLenMmOn
+import com.android.shaftschematic.model.blendSealOn
+import com.android.shaftschematic.model.blendToLinerOdOn
+import com.android.shaftschematic.model.withAutoBlend
+import com.android.shaftschematic.model.withAutoBlendAngle
+import kotlin.math.abs
+
+/** Slop on the span-start comparison — the resolve layer's own body epsilon. */
+private const val PRUNE_SPAN_EPS_MM = 1e-3f
+
+/**
+ * An auto-section Ø override dies with its section: returns a copy of this spec (the result of
+ * ONE component add or remove applied to [before]) keeping only the
+ * [ShaftSpec.autoDiaOverrides] whose section survived the edit.
+ *
+ * Per override, `beforeSpan` is the AUTO run of [before] whose `[start, end)` contains the
+ * anchor and `afterSpan` the AUTO run of this spec that does. The override is KEPT iff both
+ * exist AND `afterSpan.start >= beforeSpan.start` (within [PRUNE_SPAN_EPS_MM]); everything
+ * else is dropped:
+ * - removing the component AFT of a section merges the section into its AFT neighbour — the
+ *   span start moves AFT-ward, so the FWD section is the one that "got deleted" and its Ø goes
+ *   (aft is authored first, matching the aft-most-wins merge rule of
+ *   [com.android.shaftschematic.model.autoSectionDiaMmFor]);
+ * - removing the component FWD of a section leaves its start alone, so it keeps its Ø;
+ * - a component added upstream inside the same span trims the section (start moves FWD-ward),
+ *   so it keeps its Ø;
+ * - a component added OVER the anchor, or an edit that leaves no auto run at the anchor,
+ *   drops it;
+ * - an override already dormant before the edit is dropped, so it never resurrects through
+ *   an add or remove.
+ *
+ * On-device ruling: a deleted section that comes back without Undo takes the shaft's Ø rather
+ * than its old value. Undo still restores it — the history holds the whole spec.
+ *
+ * Applied ONLY by the ViewModel's component add/remove mutators. A resize, OAL change, or any
+ * other edit never prunes: an anchor a slipped neighbour length strands stays dormant and
+ * applies again when the geometry gives the span back.
+ *
+ * A section's Ø-callout visibility ([ShaftSpec.autoDiaCallouts]) is anchored the same way and
+ * dies by the same rule in the same pass — a re-created section follows the shaft's default
+ * rather than a switch thrown on the section that was deleted.
+ *
+ * Returns `this` when nothing is dropped (and for an unchanged spec, so a no-op add/remove
+ * never drops an override).
+ */
+fun ShaftSpec.withAutoDiaOverridesSurviving(before: ShaftSpec): ShaftSpec {
+    if ((autoDiaOverrides.isEmpty() && autoDiaCallouts.isEmpty()) || this == before) return this
+    val beforeAutos = autoRuns(before)
+    val afterAutos = autoRuns(this)
+    val kept = autoDiaOverrides.filter { o -> survives(o.anchorMm, beforeAutos, afterAutos) }
+    val keptCallouts = autoDiaCallouts.filter { c -> survives(c.anchorMm, beforeAutos, afterAutos) }
+    return if (kept.size == autoDiaOverrides.size && keptCallouts.size == autoDiaCallouts.size) this
+    else copy(autoDiaOverrides = kept, autoDiaCallouts = keptCallouts)
+}
+
+private fun autoRuns(spec: ShaftSpec): List<ResolvedBody> =
+    resolveComponents(spec)
+        .filterIsInstance<ResolvedBody>()
+        .filter { it.source == ResolvedComponentSource.AUTO }
+
+private fun List<ResolvedBody>.runContaining(anchorMm: Float): ResolvedBody? =
+    firstOrNull { anchorMm >= it.startMmPhysical && anchorMm < it.endMmPhysical }
+
+private fun survives(
+    anchorMm: Float,
+    beforeAutos: List<ResolvedBody>,
+    afterAutos: List<ResolvedBody>,
+): Boolean {
+    val beforeSpan = beforeAutos.runContaining(anchorMm) ?: return false
+    val afterSpan = afterAutos.runContaining(anchorMm) ?: return false
+    return afterSpan.startMmPhysical >= beforeSpan.startMmPhysical - PRUNE_SPAN_EPS_MM
+}
+
+/** The AUTO run of this spec lying on exactly `[startMm, endMm]`, or null. */
+private fun ShaftSpec.autoRunOn(startMm: Float, endMm: Float): ResolvedBody? =
+    autoRuns(this).firstOrNull {
+        abs(it.startMmPhysical - startMm) <= PRUNE_SPAN_EPS_MM &&
+            abs(it.endMmPhysical - endMm) <= PRUNE_SPAN_EPS_MM
+    }
+
+/**
+ * Whether a bare-shaft section lies on exactly `[startMm, endMm]` AND prints its Ø callout —
+ * the question a body created on that span asks, so promoting a section ("Explicit body")
+ * carries its callout onto the stored body. A span no auto run fills exactly is false: a body
+ * added anywhere else starts hidden, the opt-in default.
+ */
+fun ShaftSpec.autoSectionShowsDiaOn(startMm: Float, endMm: Float): Boolean {
+    if (!showAutoBodyDia && autoDiaCallouts.isEmpty()) return false
+    val run = autoRunOn(startMm, endMm) ?: return false
+    return showsAutoSectionDia(run.startMmPhysical, run.endMmPhysical)
+}
+
+/**
+ * The inverse carry: this spec is the result of removing [removed], and when a bare-shaft
+ * section now fills exactly the body's stored span (a demotion — "Explicit body" unticked)
+ * that section takes the body's Ø-callout visibility. A removal whose gap merges into a
+ * neighbouring section, or is trimmed by a component over it, carries nothing.
+ *
+ * Applied AFTER [withAutoDiaOverridesSurviving], which would otherwise drop the fresh anchor
+ * as one that had no section before the edit.
+ */
+fun ShaftSpec.withDemotedBodyDiaCallout(removed: Body): ShaftSpec {
+    val run = autoRunOn(removed.startFromAftMm, removed.startFromAftMm + removed.lengthMm)
+        ?: return this
+    return withAutoSectionShowDia(run.startMmPhysical, run.endMmPhysical, removed.showDiaOnDrawing)
+}
+
+/**
+ * Whether a bare-shaft section lies on exactly `[startMm, endMm]` AND is wrapped in fiberglass —
+ * the [autoSectionShowsDiaOn] question for the wrap, so promoting a wrapped section ("Explicit
+ * body") keeps it wrapped. The section's own anchor goes dormant under the new body; it is not
+ * pruned (the [com.android.shaftschematic.model.AutoFiberglass] posture).
+ */
+fun ShaftSpec.autoSectionFiberglassOn(startMm: Float, endMm: Float): Boolean {
+    if (autoFiberglass.isEmpty()) return false
+    val run = autoRunOn(startMm, endMm) ?: return false
+    return autoSectionFiberglass(run.startMmPhysical, run.endMmPhysical)
+}
+
+/**
+ * The inverse carry: this spec is the result of removing [removed], and when a bare-shaft section
+ * now fills exactly the body's stored span (a demotion) that section takes the body's wrap — the
+ * [withDemotedBodyDiaCallout] rule. A removal whose gap merges into a neighbouring section carries
+ * nothing.
+ */
+fun ShaftSpec.withDemotedBodyFiberglass(removed: Body): ShaftSpec {
+    val run = autoRunOn(removed.startFromAftMm, removed.startFromAftMm + removed.lengthMm)
+        ?: return this
+    return withAutoSectionFiberglass(run.startMmPhysical, run.endMmPhysical, removed.fiberglass)
+}
+
+/**
+ * The blend anchors of the bare-shaft section lying on exactly `[startMm, endMm]` — its AFT and
+ * FWD faces' [com.android.shaftschematic.model.AutoBlend]s (`null` per face with none) — the
+ * question a body promoted from that section ("Explicit body") asks, so every face choice on the
+ * auto card carries over: Square | Blend and its length, Length | Angle with the angle and corner
+ * radius, "At a liner", and the seal areas with their lengths (on-device ruling: "all checkboxes
+ * must carry over"). A span no auto run fills exactly carries nothing.
+ */
+fun ShaftSpec.autoSectionFacesOn(startMm: Float, endMm: Float): Pair<AutoBlend?, AutoBlend?> {
+    if (autoBlends.isEmpty()) return null to null
+    val run = autoRunOn(startMm, endMm) ?: return null to null
+    return autoBlends.autoBlendFor(run.startMmPhysical, run.endMmPhysical, LinerAuthoredReference.AFT) to
+        autoBlends.autoBlendFor(run.startMmPhysical, run.endMmPhysical, LinerAuthoredReference.FWD)
+}
+
+/**
+ * [this] body with a bare-shaft section's face anchors ([autoSectionFacesOn]) written onto its
+ * stored blend fields, verbatim: each face's blend length, Angle entry and corner radius, liner
+ * target, seal flag and seal length, and the anchors' profile. A face with no anchor is square
+ * with no seal area.
+ */
+fun Body.withAutoSectionFaces(aft: AutoBlend?, fwd: AutoBlend?): Body = copy(
+    blendAftMm = aft?.lengthMm ?: 0f,
+    blendAftAngleDeg = aft?.angleDeg,
+    blendAftRadiusMm = aft?.radiusMm ?: 0f,
+    blendAftToLinerOd = aft?.toLinerOd ?: false,
+    blendAftSeal = aft?.seal ?: false,
+    blendAftSealLenMm = aft?.sealLenMm ?: 0f,
+    blendFwdMm = fwd?.lengthMm ?: 0f,
+    blendFwdAngleDeg = fwd?.angleDeg,
+    blendFwdRadiusMm = fwd?.radiusMm ?: 0f,
+    blendFwdToLinerOd = fwd?.toLinerOd ?: false,
+    blendFwdSeal = fwd?.seal ?: false,
+    blendFwdSealLenMm = fwd?.sealLenMm ?: 0f,
+    blendProfile = aft?.profile ?: fwd?.profile ?: blendProfile,
+)
+
+/**
+ * The inverse carry: this spec is the result of removing [removed], and when a bare-shaft section
+ * now fills exactly the body's stored span (a demotion) each of that section's faces takes the
+ * body's face — blend length and profile, seal pair, liner target, then the Angle entry — replacing
+ * any anchor left dormant under the body since its promotion, so the section shows what the body
+ * had, not what the section had before. A square face with no seal clears the face. A removal whose
+ * gap merges into a neighbouring section carries nothing.
+ */
+fun ShaftSpec.withDemotedBodyFaces(removed: Body): ShaftSpec {
+    val run = autoRunOn(removed.startFromAftMm, removed.startFromAftMm + removed.lengthMm)
+        ?: return this
+    val s0 = run.startMmPhysical
+    val s1 = run.endMmPhysical
+    var s = this
+    for (end in listOf(LinerAuthoredReference.AFT, LinerAuthoredReference.FWD)) {
+        s = s.withAutoBlend(
+            s0, s1, end,
+            lengthMm = removed.blendMmOn(end),
+            profile = removed.blendProfile,
+            seal = removed.blendSealOn(end),
+            sealLenMm = removed.blendSealLenMmOn(end),
+            toLinerOd = removed.blendToLinerOdOn(end),
+        )
+        s = s.withAutoBlendAngle(s0, s1, end, removed.blendAngleDegOn(end), removed.blendRadiusMmOn(end))
+    }
+    return s
+}

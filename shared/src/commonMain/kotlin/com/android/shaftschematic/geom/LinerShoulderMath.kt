@@ -1,1 +1,152 @@
-Ly8gZmlsZTogc2hhcmVkL3NyYy9jb21tb25NYWluL2tvdGxpbi9jb20vYW5kcm9pZC9zaGFmdHNjaGVtYXRpYy9nZW9tL0xpbmVyU2hvdWxkZXJNYXRoLmt0CnBhY2thZ2UgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2VvbQoKaW1wb3J0IGtvdGxpbi5tYXRoLlBJCmltcG9ydCBrb3RsaW4ubWF0aC5jb3MKaW1wb3J0IGtvdGxpbi5tYXRoLm1pbgppbXBvcnQga290bGluLm1hdGguc2luCgovKioKICogTGluZXJTaG91bGRlck1hdGgg4oCUIHRoZSBkcmF3biBzaWxob3VldHRlIG9mIGEgbGluZXIgd2l0aCBzdGVwcGVkIHNob3VsZGVycywgc2hhcmVkIGJ5IGV2ZXJ5CiAqIGRyYXcgc2l0ZSAocHJldmlldyBjYW52YXMgKyBzY2hlbWF0aWMgUERGKSwgdGhlIGBLZXl3YXlTaWxob3VldHRlTWF0aGAgKHgsIHJhZGl1cykgY29udmVudGlvbi4KICoKICogQSBzaG91bGRlciBpcyBtYWNoaW5lZCBJTlRPIHRoZSBsaW5lciBlbmQ6IG92ZXIgdGhlIG91dGVybW9zdCBzaG91bGRlciBsZW5ndGggdGhlIE9EIGRyb3BzIHRvCiAqIGEgcmVkdWNlZCBkaWFtZXRlciwgd2l0aCBhIGZ1bGwtaGVpZ2h0IHN0ZXAgZmFjZSBhdCB0aGUgaW5uZXIgYm91bmRhcnkgYW5kIGEgZmlsbGV0IHdoZXJlIHRoZQogKiBmYWNlIG1lZXRzIHRoZSBsaW5lciBPRC4gRXZlcnl0aGluZyBoZXJlIGlzIGRyYXduLXVuaXQgZ2VvbWV0cnk7IHRoZSBjYWxsZXJzIG1hcCBtbSB0aHJvdWdoCiAqIHRoZWlyIG93biB4QXQvckF0LiBUaGUgc3RvcmVkIHZhbHVlcyBhcmUgbmV2ZXIgcmV3cml0dGVuIOKAlCBhIHNob3VsZGVyIGxvbmdlciB0aGFuIHRoZSBsaW5lcgogKiBhY2NvbW1vZGF0ZXMgaXMgY2xhbXBlZCB3aGVyZSBpdCBpcyBEUkFXTiwgdGhlIGJsZW5kLXdpZHRoIHBvc3R1cmUsIGFuZCB0aGF0IGV4YWdnZXJhdGlvbi8KICogY2xhbXBpbmcgaXMgc2FmZSBiZWNhdXNlIG5vIHNob3VsZGVyIG51bWJlciBwcmludHMgb24gYSByYWlsICh0aGUgcmFkaXVzIHJlYWNoZXMgcGFwZXIgb25seQogKiBhcyBhIGZvb3RlciBub3RlKS4KICoKICogVGhlIGZpbGxldCBpcyBhIHRydWUgY2lyY3VsYXIgcXVhcnRlci1yb3VuZCAoYXhpYWwgc3BhbiA9IHJhZGlhbCBkcm9wID0gcmFkaXVzKSwgbm90IGFuIGVhc2UKICogY3VydmUg4oCUIHdoaWNoIGlzIHdoeSBpdCBkb2VzIG5vdCBnbyB0aHJvdWdoIGBCbGVuZFByb2ZpbGVNYXRoLmJsZW5kUmFkaXVzRnJhY2A6IHRoYXQgcHJpbWl0aXZlCiAqIGpvaW5zIHR3byBkaWFtZXRlcnMgb3ZlciBhbiBJTkRFUEVOREVOVCBheGlhbCBzcGFuLCBhbmQgYSBtYWNoaW5lZCBjb3JuZXIgcmFkaXVzIGhhcyBubwogKiBpbmRlcGVuZGVudCBzcGFuIHRvIGdpdmUgaXQuCiAqLwoKLyoqIE9uZSB2ZXJ0ZXggb2YgdGhlIGxpbmVyJ3MgZHJhd24gVE9QIHNpbGhvdWV0dGU6IHggYW5kIFJBRElVUyBmcm9tIHRoZSBjZW50ZXJsaW5lLiAqLwpkYXRhIGNsYXNzIFNob3VsZGVyUG9pbnQodmFsIHhQeDogRmxvYXQsIHZhbCByUHg6IEZsb2F0KQoKLyoqCiAqIFN0YW5kYXJkIHNob3VsZGVyLWVkZ2UgcmFkaWkgb2ZmZXJlZCBieSB0aGUgcGlja2VyLCBpbiBJTkNIRVMgKDAgPSBzaGFycCBjb3JuZXIpLgogKiBQcm92aXNpb25hbCBzZXQgY2hvc2VuIHdpdGhvdXQgc2hvcCBpbnB1dCDigJQgdGhlIHdhcm5pbmctdGhyZXNob2xkIHBvc3R1cmU7IGFkanVzdCBmcmVlbHkuCiAqIFRoZSBVSSBjb252ZXJ0cyB0byBjYW5vbmljYWwgbW0gb24gc2VsZWN0aW9uIChnb2xkZW4gcnVsZTogdGhlIHN0b3JlZCBtbSBpcyBleGFjdCkuCiAqLwp2YWwgTElORVJfU0hPVUxERVJfU1REX1JBRElJX0lOOiBMaXN0PEZsb2F0PiA9CiAgICBsaXN0T2YoMGYsIDFmIC8gMTZmLCAxZiAvIDhmLCAzZiAvIDE2ZiwgMWYgLyA0ZiwgM2YgLyA4ZiwgMWYgLyAyZikKCi8qKiBTYW1wbGUgY291bnQgZm9yIHRoZSBmaWxsZXQgcXVhcnRlci1hcmMuICovCmNvbnN0IHZhbCBTSE9VTERFUl9BUkNfU1RFUFMgPSA4CgovKiogVGhlIGRyYXduIGZpbGxldCBrZWVwcyB0aGlzIGZyYWN0aW9uIG9mIHRoZSBzdGVwIGhlaWdodCBhcyBpdHMgY2VpbGluZy4gKi8KY29uc3QgdmFsIFNIT1VMREVSX0ZJTExFVF9NQVhfRlJBQ19PRl9TVEVQID0gMC45ZgoKLyoqIOKApmFuZCB0aGlzIGZyYWN0aW9uIG9mIHRoZSBydW4ncyBkcmF3biB3aWR0aCwgc28gYSBiaWcgcmFkaXVzIGNhbid0IGVhdCBhIHNob3J0IGxpbmVyLiAqLwpjb25zdCB2YWwgU0hPVUxERVJfRklMTEVUX01BWF9GUkFDX09GX1JVTiA9IDAuMWYKCi8qKiBPbmUgZW5kJ3Mgc2hvdWxkZXIgaW4gZHJhd24gdW5pdHMsIGFscmVhZHkgZmxvb3JlZC9jbGFtcGVkIOKAlCBpbnB1dCB0byBbbGluZXJUb3BTaWxob3VldHRlXS4gKi8KZGF0YSBjbGFzcyBTaG91bGRlckRyYXdTcGVjKAogICAgdmFsIGxlblB4OiBGbG9hdCwKICAgIHZhbCBvZFJQeDogRmxvYXQsCiAgICB2YWwgZmlsbGV0UlB4OiBGbG9hdCwKKQoKLyoqCiAqIFJlc29sdmUgb25lIGVuZCdzIHNob3VsZGVyIGludG8gZHJhd24gdW5pdHMsIG9yIG51bGwgd2hlbiBpdCBkcmF3cyBhcyBubyBzdGVwIGF0IGFsbCDigJQKICogYSByZWR1Y2VkIE9EIGF0IG9yIGFib3ZlIHRoZSBsaW5lciBPRCBoYXMgbm8gc3RlcCB0byBzaG93IChub3QgYW4gZXJyb3I7IHRoZSB2YWx1ZXMgYXJlCiAqIGtlcHQgc3RvcmVkLCB0aGUgZHJhd2luZyBzaW1wbHkgY2Fubm90IGV4cHJlc3MgdGhlbSkuCiAqCiAqIFt0cnVlTGVuUHhdIGlzIHRoZSBzaG91bGRlciBsZW5ndGggdGhyb3VnaCB0aGUgc2l0ZSdzIG93biB4IG1hcDsgdGhlIGRyYXduIGxlbmd0aCB0YWtlcyB0aGUKICogc2FtZSB2aXNpYmlsaXR5IGZsb29yIEFORCBob3N0LWZyYWN0aW9uIGNhcCBhcyBhIGJsZW5kIChbZHJhd25CbGVuZFdpZHRoUHhdIHdpdGgKICogW21pbldpZHRoUHhdIOKAlCBpdHMgW01BWF9CTEVORF9GUkFDX09GX0hPU1RdIGNhcCBpcyBwZXIgZW5kLCBzbyB0d28gc2hvdWxkZXJzIGNhbiBuZXZlcgogKiBtZWV0KSwgdGhlbiB0aGUgZmlsbGV0IGlzIGNhcHBlZCBhZ2FpbnN0IHRoZSBzdGVwIGhlaWdodCBhbmQgdGhlIHJ1biB3aWR0aC4KICovCmZ1biBzaG91bGRlckRyYXdTcGVjKAogICAgdHJ1ZUxlblB4OiBGbG9hdCwKICAgIHJ1bldpZHRoUHg6IEZsb2F0LAogICAgbGluZXJSUHg6IEZsb2F0LAogICAgc2hvdWxkZXJSUHg6IEZsb2F0LAogICAgZmlsbGV0UlB4OiBGbG9hdCwKICAgIG1pbldpZHRoUHg6IEZsb2F0LAopOiBTaG91bGRlckRyYXdTcGVjPyB7CiAgICBpZiAocnVuV2lkdGhQeCA8PSAwZiB8fCB0cnVlTGVuUHggPD0gMGYpIHJldHVybiBudWxsCiAgICBpZiAoc2hvdWxkZXJSUHggPj0gbGluZXJSUHgpIHJldHVybiBudWxsCiAgICB2YWwgbGVuID0gZHJhd25CbGVuZFdpZHRoUHgodHJ1ZUxlblB4LCBydW5XaWR0aFB4LCBtaW5XaWR0aFB4KQogICAgaWYgKGxlbiA8PSAwZikgcmV0dXJuIG51bGwKICAgIHZhbCBzdGVwID0gbGluZXJSUHggLSBzaG91bGRlclJQeAogICAgdmFsIGZpbGxldCA9IG1pbigKICAgICAgICBmaWxsZXRSUHguY29lcmNlQXRMZWFzdCgwZiksCiAgICAgICAgbWluKHN0ZXAgKiBTSE9VTERFUl9GSUxMRVRfTUFYX0ZSQUNfT0ZfU1RFUCwgcnVuV2lkdGhQeCAqIFNIT1VMREVSX0ZJTExFVF9NQVhfRlJBQ19PRl9SVU4pLAogICAgKQogICAgcmV0dXJuIFNob3VsZGVyRHJhd1NwZWMobGVuUHggPSBsZW4sIG9kUlB4ID0gc2hvdWxkZXJSUHgsIGZpbGxldFJQeCA9IGZpbGxldCkKfQoKLyoqCiAqIFRoZSBsaW5lcidzIFRPUCBzaWxob3VldHRlIGZyb20gYWZ0IGNhcCB0byBmd2QgY2FwLCBzaG91bGRlcnMgYW5kIGZpbGxldHMgaW5jbHVkZWQuCiAqIEEgZHJhdyBzaXRlIHN0cm9rZXMgY29uc2VjdXRpdmUgcG9pbnRzIGF0IGBjeSDiiJIgcmAsIG1pcnJvcnMgdGhlbSBhdCBgY3kgKyByYCwgY2xvc2VzIHRoZQogKiBlbmQgY2FwcyB2ZXJ0aWNhbGx5IGF0IHRoZSBGSVJTVCBhbmQgTEFTVCBwb2ludHMnIHJhZGlpLCBhbmQgYnVpbGRzIGl0cyBmaWxsIHBvbHlnb24gZnJvbQogKiB0aGUgc2FtZSBsaXN0IOKAlCBmaWxsIGFuZCBzdHJva2UgY2FuIG5ldmVyIGRpc2FncmVlLgogKi8KZnVuIGxpbmVyVG9wU2lsaG91ZXR0ZSgKICAgIHgwOiBGbG9hdCwKICAgIHgxOiBGbG9hdCwKICAgIGxpbmVyUlB4OiBGbG9hdCwKICAgIGFmdDogU2hvdWxkZXJEcmF3U3BlYz8sCiAgICBmd2Q6IFNob3VsZGVyRHJhd1NwZWM/LAogICAgYXJjU3RlcHM6IEludCA9IFNIT1VMREVSX0FSQ19TVEVQUywKKTogTGlzdDxTaG91bGRlclBvaW50PiA9IGJ1aWxkTGlzdCB7CiAgICBpZiAoYWZ0ICE9IG51bGwpIHsKICAgICAgICB2YWwgeFN0ZXAgPSB4MCArIGFmdC5sZW5QeAogICAgICAgIGFkZChTaG91bGRlclBvaW50KHgwLCBhZnQub2RSUHgpKQogICAgICAgIGFkZChTaG91bGRlclBvaW50KHhTdGVwLCBhZnQub2RSUHgpKQogICAgICAgIGlmIChhZnQuZmlsbGV0UlB4ID4gMGYpIHsKICAgICAgICAgICAgLy8gRmFjZSByaXNlcyB0byB0aGUgYXJjJ3Mgc3ByaW5nIHBvaW50OyB0aGUgcXVhcnRlci1yb3VuZCBjYXJyaWVzIGl0IHRvIHRoZSBPRC4KICAgICAgICAgICAgYWRkKFNob3VsZGVyUG9pbnQoeFN0ZXAsIGxpbmVyUlB4IC0gYWZ0LmZpbGxldFJQeCkpCiAgICAgICAgICAgIGFkZEFsbChmaWxsZXRBcmMoeFN0ZXAsIGxpbmVyUlB4LCBhZnQuZmlsbGV0UlB4LCBhcmNTdGVwcywgaW50b1J1biA9IHRydWUpKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIGFkZChTaG91bGRlclBvaW50KHhTdGVwLCBsaW5lclJQeCkpCiAgICAgICAgfQogICAgfSBlbHNlIHsKICAgICAgICBhZGQoU2hvdWxkZXJQb2ludCh4MCwgbGluZXJSUHgpKQogICAgfQoKICAgIGlmIChmd2QgIT0gbnVsbCkgewogICAgICAgIHZhbCB4U3RlcCA9IHgxIC0gZndkLmxlblB4CiAgICAgICAgaWYgKGZ3ZC5maWxsZXRSUHggPiAwZikgewogICAgICAgICAgICBhZGRBbGwoZmlsbGV0QXJjKHhTdGVwLCBsaW5lclJQeCwgZndkLmZpbGxldFJQeCwgYXJjU3RlcHMsIGludG9SdW4gPSBmYWxzZSkpCiAgICAgICAgICAgIGFkZChTaG91bGRlclBvaW50KHhTdGVwLCBsaW5lclJQeCAtIGZ3ZC5maWxsZXRSUHgpKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIGFkZChTaG91bGRlclBvaW50KHhTdGVwLCBsaW5lclJQeCkpCiAgICAgICAgfQogICAgICAgIGFkZChTaG91bGRlclBvaW50KHhTdGVwLCBmd2Qub2RSUHgpKQogICAgICAgIGFkZChTaG91bGRlclBvaW50KHgxLCBmd2Qub2RSUHgpKQogICAgfSBlbHNlIHsKICAgICAgICBhZGQoU2hvdWxkZXJQb2ludCh4MSwgbGluZXJSUHgpKQogICAgfQp9CgovKioKICogUXVhcnRlci1yb3VuZCBmaWxsZXQgYXQgYSBzdGVwIGNvcm5lci4gW3hGYWNlXSBpcyB0aGUgc3RlcCBmYWNlJ3MgeDsgdGhlIGFyYyBzcHJpbmdzIGZyb20KICogYCh4RmFjZSwgbGluZXJSIOKIkiByKWAgYW5kIGxhbmRzIHRhbmdlbnQgb24gdGhlIE9EIG9uZSByYWRpdXMgSU5UTyB0aGUgcnVuIOKAlAogKiBhZnQtd2FyZCAoW2ludG9SdW5dIGZhbHNlKSBvciBmd2Qtd2FyZCAodHJ1ZSkuIFBvaW50cyBhcmUgZW1pdHRlZCB0cmF2ZWxsaW5nIGFmdCDihpIgZndkLAogKiBtYXRjaGluZyBbbGluZXJUb3BTaWxob3VldHRlXSdzIGRpcmVjdGlvbi4KICovCmludGVybmFsIGZ1biBmaWxsZXRBcmMoCiAgICB4RmFjZTogRmxvYXQsCiAgICBsaW5lclJQeDogRmxvYXQsCiAgICByOiBGbG9hdCwKICAgIHN0ZXBzOiBJbnQsCiAgICBpbnRvUnVuOiBCb29sZWFuLAopOiBMaXN0PFNob3VsZGVyUG9pbnQ+IHsKICAgIHZhbCBjeCA9IGlmIChpbnRvUnVuKSB4RmFjZSArIHIgZWxzZSB4RmFjZSAtIHIKICAgIHZhbCBjciA9IGxpbmVyUlB4IC0gcgogICAgcmV0dXJuICgxLi5zdGVwcykubWFwIHsgaSAtPgogICAgICAgIHZhbCB0ID0gKFBJIC8gMikgKiBpIC8gc3RlcHMKICAgICAgICB2YWwgZHggPSAociAqIGNvcyh0KSkudG9GbG9hdCgpCiAgICAgICAgdmFsIGRyID0gKHIgKiBzaW4odCkpLnRvRmxvYXQoKQogICAgICAgIFNob3VsZGVyUG9pbnQoCiAgICAgICAgICAgIHhQeCA9IGlmIChpbnRvUnVuKSBjeCAtIGR4IGVsc2UgY3ggKyBkeCwKICAgICAgICAgICAgclB4ID0gY3IgKyBkciwKICAgICAgICApCiAgICB9LmxldCB7IGlmIChpbnRvUnVuKSBpdCBlbHNlIGl0LnJldmVyc2VkKCkgfQp9Cg==
+// file: shared/src/commonMain/kotlin/com/android/shaftschematic/geom/LinerShoulderMath.kt
+package com.android.shaftschematic.geom
+
+import kotlin.math.PI
+import kotlin.math.cos
+import kotlin.math.min
+import kotlin.math.sin
+
+/**
+ * LinerShoulderMath — the drawn silhouette of a liner with stepped shoulders, shared by every
+ * draw site (preview canvas + schematic PDF), the `KeywaySilhouetteMath` (x, radius) convention.
+ *
+ * A shoulder is machined INTO the liner end: over the outermost shoulder length the OD drops to
+ * a reduced diameter, with a full-height step face at the inner boundary and a fillet where the
+ * face meets the liner OD. Everything here is drawn-unit geometry; the callers map mm through
+ * their own xAt/rAt. The stored values are never rewritten — a shoulder longer than the liner
+ * accommodates is clamped where it is DRAWN, the blend-width posture, and that exaggeration/
+ * clamping is safe because no shoulder number prints on a rail (the radius reaches paper only
+ * as a footer note).
+ *
+ * The fillet is a true circular quarter-round (axial span = radial drop = radius), not an ease
+ * curve — which is why it does not go through `BlendProfileMath.blendRadiusFrac`: that primitive
+ * joins two diameters over an INDEPENDENT axial span, and a machined corner radius has no
+ * independent span to give it.
+ */
+
+/** One vertex of the liner's drawn TOP silhouette: x and RADIUS from the centerline. */
+data class ShoulderPoint(val xPx: Float, val rPx: Float)
+
+/**
+ * Standard shoulder-edge radii offered by the picker, in INCHES (0 = sharp corner).
+ * Provisional set chosen without shop input — the warning-threshold posture; adjust freely.
+ * The UI converts to canonical mm on selection (golden rule: the stored mm is exact).
+ */
+val LINER_SHOULDER_STD_RADII_IN: List<Float> =
+    listOf(0f, 1f / 16f, 1f / 8f, 3f / 16f, 1f / 4f, 3f / 8f, 1f / 2f)
+
+/** Sample count for the fillet quarter-arc. */
+const val SHOULDER_ARC_STEPS = 8
+
+/** The drawn fillet keeps this fraction of the step height as its ceiling. */
+const val SHOULDER_FILLET_MAX_FRAC_OF_STEP = 0.9f
+
+/** …and this fraction of the run's drawn width, so a big radius can't eat a short liner. */
+const val SHOULDER_FILLET_MAX_FRAC_OF_RUN = 0.1f
+
+/** One end's shoulder in drawn units, already floored/clamped — input to [linerTopSilhouette]. */
+data class ShoulderDrawSpec(
+    val lenPx: Float,
+    val odRPx: Float,
+    val filletRPx: Float,
+)
+
+/**
+ * Resolve one end's shoulder into drawn units, or null when it draws as no step at all —
+ * a reduced OD at or above the liner OD has no step to show (not an error; the values are
+ * kept stored, the drawing simply cannot express them).
+ *
+ * [trueLenPx] is the shoulder length through the site's own x map; the drawn length takes the
+ * same visibility floor AND host-fraction cap as a blend ([drawnBlendWidthPx] with
+ * [minWidthPx] — its [MAX_BLEND_FRAC_OF_HOST] cap is per end, so two shoulders can never
+ * meet), then the fillet is capped against the step height and the run width.
+ */
+fun shoulderDrawSpec(
+    trueLenPx: Float,
+    runWidthPx: Float,
+    linerRPx: Float,
+    shoulderRPx: Float,
+    filletRPx: Float,
+    minWidthPx: Float,
+): ShoulderDrawSpec? {
+    if (runWidthPx <= 0f || trueLenPx <= 0f) return null
+    if (shoulderRPx >= linerRPx) return null
+    val len = drawnBlendWidthPx(trueLenPx, runWidthPx, minWidthPx)
+    if (len <= 0f) return null
+    val step = linerRPx - shoulderRPx
+    val fillet = min(
+        filletRPx.coerceAtLeast(0f),
+        min(step * SHOULDER_FILLET_MAX_FRAC_OF_STEP, runWidthPx * SHOULDER_FILLET_MAX_FRAC_OF_RUN),
+    )
+    return ShoulderDrawSpec(lenPx = len, odRPx = shoulderRPx, filletRPx = fillet)
+}
+
+/**
+ * The liner's TOP silhouette from aft cap to fwd cap, shoulders and fillets included.
+ * A draw site strokes consecutive points at `cy − r`, mirrors them at `cy + r`, closes the
+ * end caps vertically at the FIRST and LAST points' radii, and builds its fill polygon from
+ * the same list — fill and stroke can never disagree.
+ */
+fun linerTopSilhouette(
+    x0: Float,
+    x1: Float,
+    linerRPx: Float,
+    aft: ShoulderDrawSpec?,
+    fwd: ShoulderDrawSpec?,
+    arcSteps: Int = SHOULDER_ARC_STEPS,
+): List<ShoulderPoint> = buildList {
+    if (aft != null) {
+        val xStep = x0 + aft.lenPx
+        add(ShoulderPoint(x0, aft.odRPx))
+        add(ShoulderPoint(xStep, aft.odRPx))
+        if (aft.filletRPx > 0f) {
+            // Face rises to the arc's spring point; the quarter-round carries it to the OD.
+            add(ShoulderPoint(xStep, linerRPx - aft.filletRPx))
+            addAll(filletArc(xStep, linerRPx, aft.filletRPx, arcSteps, intoRun = true))
+        } else {
+            add(ShoulderPoint(xStep, linerRPx))
+        }
+    } else {
+        add(ShoulderPoint(x0, linerRPx))
+    }
+
+    if (fwd != null) {
+        val xStep = x1 - fwd.lenPx
+        if (fwd.filletRPx > 0f) {
+            addAll(filletArc(xStep, linerRPx, fwd.filletRPx, arcSteps, intoRun = false))
+            add(ShoulderPoint(xStep, linerRPx - fwd.filletRPx))
+        } else {
+            add(ShoulderPoint(xStep, linerRPx))
+        }
+        add(ShoulderPoint(xStep, fwd.odRPx))
+        add(ShoulderPoint(x1, fwd.odRPx))
+    } else {
+        add(ShoulderPoint(x1, linerRPx))
+    }
+}
+
+/**
+ * Quarter-round fillet at a step corner. [xFace] is the step face's x; the arc springs from
+ * `(xFace, linerR − r)` and lands tangent on the OD one radius INTO the run —
+ * aft-ward ([intoRun] false) or fwd-ward (true). Points are emitted travelling aft → fwd,
+ * matching [linerTopSilhouette]'s direction.
+ */
+internal fun filletArc(
+    xFace: Float,
+    linerRPx: Float,
+    r: Float,
+    steps: Int,
+    intoRun: Boolean,
+): List<ShoulderPoint> {
+    val cx = if (intoRun) xFace + r else xFace - r
+    val cr = linerRPx - r
+    return (1..steps).map { i ->
+        val t = (PI / 2) * i / steps
+        val dx = (r * cos(t)).toFloat()
+        val dr = (r * sin(t)).toFloat()
+        ShoulderPoint(
+            xPx = if (intoRun) cx - dx else cx + dx,
+            rPx = cr + dr,
+        )
+    }.let { if (intoRun) it else it.reversed() }
+}

@@ -1,1 +1,37 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5yZXNvbHZlZAoKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLkJvZHkKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLlNoYWZ0U3BlYwppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudWkuZHJhd2luZy5yZW5kZXJTcGFuU3BlYwppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudWkudXRpbC5CT1VORFNfRVBTX01NCmltcG9ydCBrb3RsaW4ubWF0aC5hYnMKCi8vIOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgAovLyBCb2R5IGxlbmd0aCByYWlsIOKAlCBPTkUgZGVjaXNpb24gYmVoaW5kIHRoZSBjYXJkIGFuZCBib3RoIGRpbWVuc2lvbmVkIHNoZWV0cwovLyDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIAKCi8qKgogKiBUcnVlIHdoZW4gW2JvZHldJ3MgU1RPUkVEIHNwYW4gdG91Y2hlcyBhIHNoYWZ0IGVuZCBmYWNlOiBpdHMgc3RhcnQgaXMgdGhlIEFGVCBmYWNlICgwKSBvciBpdHMKICogZW5kIGlzIHRoZSBGV0QgZmFjZSDigJQgdGhlIHR5cGVkIE9BTCwgb3IsIHdoaWxlIG5vIE9BTCBpcyB0eXBlZCwgdGhlIGNvdmVyYWdlIGVuZCB0aGUgcmVuZGVyZXIKICogZHJhd3MgdG8gKFtyZW5kZXJTcGFuU3BlY10sIHRoZSBvbmUgMC1PQUwgZmFsbGJhY2spLiBCb3RoIGNvbXBhcmlzb25zIHRha2UgdGhlIHNoYWZ0LXNwYW4KICogYm91bmRzIHNsb3AgW0JPVU5EU19FUFNfTU1dLCBzbyBgRmxvYXRgIG5vaXNlIG9uIGEgbG9uZyBzaGFmdCBuZXZlciBtb3ZlcyBhIGJvZHkgb2ZmIGl0cyBlbmQuCiAqCiAqIEFuIGVuZCBib2R5IGlzIHdoZXJlIGEgY291cGxpbmcgZ29lcywgc28gaXRzIG93biBsZW5ndGggaXMgYSBudW1iZXIgdGhlIHNob3AgbmVlZHM7IGEKICogbWlkLXNoYWZ0IGJvZHkncyBsZW5ndGggaXMgdXN1YWxseSBpbXBsaWVkIGJ5IGl0cyBuZWlnaGJvdXJzJyByYWlscy4gQSB6ZXJvLWxlbmd0aCBib2R5IGlzCiAqIG5ldmVyIGF0IGFuIGVuZCDigJQgaXQgaGFzIG5vIHNwYW4gdG8gZGltZW5zaW9uLgogKi8KZnVuIGJvZHlBdFNoYWZ0RW5kKGJvZHk6IEJvZHksIHNwZWM6IFNoYWZ0U3BlYyk6IEJvb2xlYW4gewogICAgaWYgKGJvZHkubGVuZ3RoTW0gPD0gMGYpIHJldHVybiBmYWxzZQogICAgaWYgKGFicyhib2R5LnN0YXJ0RnJvbUFmdE1tKSA8PSBCT1VORFNfRVBTX01NKSByZXR1cm4gdHJ1ZQogICAgdmFsIHNoYWZ0RW5kTW0gPSBzcGVjLnJlbmRlclNwYW5TcGVjKCkub3ZlcmFsbExlbmd0aE1tCiAgICByZXR1cm4gc2hhZnRFbmRNbSA+IDBmICYmIGFicyhib2R5LnN0YXJ0RnJvbUFmdE1tICsgYm9keS5sZW5ndGhNbSAtIHNoYWZ0RW5kTW0pIDw9IEJPVU5EU19FUFNfTU0KfQoKLyoqCiAqIFdoZXRoZXIgW2JvZHldJ3MgbGVuZ3RoIHByaW50cyBhcyBhIGRpbWVuc2lvbiBzcGFuOiB0aGUgYXV0aG9yZWQKICogW0JvZHkuc2hvd0RpbWVuc2lvblJhaWxdIHdoZW4gc2V0LCBlbHNlIHRoZSBwb3NpdGlvbiBkZWZhdWx0IOKAlCBvbiBhdCBhIHNoYWZ0IGVuZCwgb2ZmCiAqIG1pZC1zaGFmdCAoW2JvZHlBdFNoYWZ0RW5kXSkuIEV4cGxpY2l0IGJvZGllcyBvbmx5OiBhbiBhdXRvIHNwYW4gaGFzIG5vIHN0b3JlZCBib2R5IHRvIGNhcnJ5CiAqIHRoZSBmbGFnIGFuZCBuZXZlciBnZXRzIHRoZSByYWlsLgogKi8KZnVuIGVmZmVjdGl2ZUJvZHlEaW1lbnNpb25SYWlsKGJvZHk6IEJvZHksIHNwZWM6IFNoYWZ0U3BlYyk6IEJvb2xlYW4gPQogICAgYm9keS5zaG93RGltZW5zaW9uUmFpbCA/OiBib2R5QXRTaGFmdEVuZChib2R5LCBzcGVjKQo=
+package com.android.shaftschematic.ui.resolved
+
+import com.android.shaftschematic.model.Body
+import com.android.shaftschematic.model.ShaftSpec
+import com.android.shaftschematic.ui.drawing.renderSpanSpec
+import com.android.shaftschematic.ui.util.BOUNDS_EPS_MM
+import kotlin.math.abs
+
+// ─────────────────────────────────────────────────────────────────────────────
+// Body length rail — ONE decision behind the card and both dimensioned sheets
+// ─────────────────────────────────────────────────────────────────────────────
+
+/**
+ * True when [body]'s STORED span touches a shaft end face: its start is the AFT face (0) or its
+ * end is the FWD face — the typed OAL, or, while no OAL is typed, the coverage end the renderer
+ * draws to ([renderSpanSpec], the one 0-OAL fallback). Both comparisons take the shaft-span
+ * bounds slop [BOUNDS_EPS_MM], so `Float` noise on a long shaft never moves a body off its end.
+ *
+ * An end body is where a coupling goes, so its own length is a number the shop needs; a
+ * mid-shaft body's length is usually implied by its neighbours' rails. A zero-length body is
+ * never at an end — it has no span to dimension.
+ */
+fun bodyAtShaftEnd(body: Body, spec: ShaftSpec): Boolean {
+    if (body.lengthMm <= 0f) return false
+    if (abs(body.startFromAftMm) <= BOUNDS_EPS_MM) return true
+    val shaftEndMm = spec.renderSpanSpec().overallLengthMm
+    return shaftEndMm > 0f && abs(body.startFromAftMm + body.lengthMm - shaftEndMm) <= BOUNDS_EPS_MM
+}
+
+/**
+ * Whether [body]'s length prints as a dimension span: the authored
+ * [Body.showDimensionRail] when set, else the position default — on at a shaft end, off
+ * mid-shaft ([bodyAtShaftEnd]). Explicit bodies only: an auto span has no stored body to carry
+ * the flag and never gets the rail.
+ */
+fun effectiveBodyDimensionRail(body: Body, spec: ShaftSpec): Boolean =
+    body.showDimensionRail ?: bodyAtShaftEnd(body, spec)

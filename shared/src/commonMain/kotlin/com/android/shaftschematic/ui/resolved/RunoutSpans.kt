@@ -1,1 +1,72 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5yZXNvbHZlZAoKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLmdlb20uQXV0b0JvZHlSdW4KaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLmdlb20uUnVub3V0Q29tcG9uZW50S2luZAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2VvbS5SdW5vdXRDb21wb25lbnRTcGFuCgovKioKICogUnVub3V0U3BhbnMg4oCUIHRoZSBPTkUgbWFwcGluZyBmcm9tIHJlc29sdmVkIGNvbXBvbmVudHMgdG8gcnVub3V0IHN0YXRpb24gc3BhbnMuCiAqCiAqIEJvdGggZHJhdyBzaXRlcyBnbyB0aHJvdWdoIHRoaXM6IGBSdW5vdXRQZGZDb21wb3NlcmAgKHBhcGVyKSBhbmQgYFJ1bm91dFJvdXRlYCAodGhlIGxpdmUKICogY2FudmFzKS4gVGhleSB1c2VkIHRvIGJ1aWxkIHNwYW5zIGluZGVwZW5kZW50bHkgYW5kIGRpc2FncmVlZCBhYm91dCBpZGVudGl0eSDigJQgdGhlIGNhbnZhcwogKiBrZXllZCBib2RpZXMgYnkgdGhlaXIgQkFTRSBpZCB3aGlsZSB0aGUgUERGIGtlcHQgdGhlIHJlc29sdmVkIEZSQUdNRU5UIGlkIChgIjxpZD4jMiJgKS4KICogT24gYSBib2R5IHNwbGl0IGJ5IGEgbGluZXIgdGhhdCBtZWFudCB0aGUgcHJpbnRlZCBzaGVldCBtaXNzZWQgdGhlIHVzZXIncyBzdGF0aW9uLWNvdW50CiAqIG92ZXJyaWRlIChgb3ZlcnJpZGVzWyJYIl1gIHZzIGEgbG9va3VwIGZvciBgIlgjMiJgKSBhbmQgY291bGQgbm90IGZpbmQgaGFuZC1lbnRlcmVkIFRJUgogKiByZWFkaW5ncyAoc3RvcmVkIGFzIGAoIlgiLCAxKWAsIGxvb2tlZCB1cCBhcyBgKCJYIzIiLCAxKWApLCBzbyB0aGUgdmFsdWUgc3RheWVkIGluIHRoZSBmaWxlCiAqIGFuZCBuZXZlciByZWFjaGVkIHRoZSBwYXBlci4gSW52aXNpYmxlIG9uIGFuIHVuZnJhZ21lbnRlZCBib2R5LCB3aGVyZSB0aGUgdHdvIGlkcyBhcmUgZXF1YWwuCiAqCiAqIFJ1bGU6ICoqc3BhbnMgYXJlIGFsd2F5cyBrZXllZCBieSB0aGUgY29tcG9uZW50IHRoZSB1c2VyIG5hbWVzKiog4oCUIHRoZSBiYXNlIGJvZHkgaWQsIHRoZQogKiB0YXBlci9saW5lciBpZCDigJQgYW5kIGV2ZXJ5IGRyYXduIHJ1biBvZiB0aGF0IGNvbXBvbmVudCBjYXJyaWVzIHRoYXQgc2FtZSBrZXkuCiAqIGBjb2xsZWN0UnVub3V0U3RhdGlvbnNgIHRoZW4gZGVyaXZlcyBvbmUgY291bnQgZm9yIHRoZSBjb21wb25lbnQgYW5kIGFwcG9ydGlvbnMgaXQgYWNyb3NzCiAqIHRoZSBydW5zLiBUaHJlYWRzIGFyZSBub3QgbWVhc3VyZWQgZm9yIHJ1bm91dCBhbmQgbmV2ZXIgcHJvZHVjZSBzcGFucy4KICovCmZ1biBydW5vdXRDb21wb25lbnRTcGFucyhyZXNvbHZlZDogTGlzdDxSZXNvbHZlZENvbXBvbmVudD4pOiBMaXN0PFJ1bm91dENvbXBvbmVudFNwYW4+ID0KICAgIHJlc29sdmVkLm1hcE5vdE51bGwgeyByYyAtPgogICAgICAgIHZhbCBsZW5ndGhNbSA9IHJjLmVuZE1tUGh5c2ljYWwgLSByYy5zdGFydE1tUGh5c2ljYWwKICAgICAgICBpZiAobGVuZ3RoTW0gPD0gMGYpIHJldHVybkBtYXBOb3ROdWxsIG51bGwKICAgICAgICB3aGVuIChyYykgewogICAgICAgICAgICBpcyBSZXNvbHZlZEJvZHkgLT4gUnVub3V0Q29tcG9uZW50U3BhbigKICAgICAgICAgICAgICAgIGlkID0gcmVzb2x2ZWRCb2R5QmFzZUlkKHJjLmlkKSwKICAgICAgICAgICAgICAgIGtpbmQgPSBSdW5vdXRDb21wb25lbnRLaW5kLkJPRFksCiAgICAgICAgICAgICAgICBzdGFydE1tID0gcmMuc3RhcnRNbVBoeXNpY2FsLAogICAgICAgICAgICAgICAgbGVuZ3RoTW0gPSBsZW5ndGhNbSwKICAgICAgICAgICAgKQogICAgICAgICAgICBpcyBSZXNvbHZlZFRhcGVyIC0+IFJ1bm91dENvbXBvbmVudFNwYW4oCiAgICAgICAgICAgICAgICBpZCA9IHJjLmlkLAogICAgICAgICAgICAgICAga2luZCA9IFJ1bm91dENvbXBvbmVudEtpbmQuVEFQRVIsCiAgICAgICAgICAgICAgICBzdGFydE1tID0gcmMuc3RhcnRNbVBoeXNpY2FsLAogICAgICAgICAgICAgICAgbGVuZ3RoTW0gPSBsZW5ndGhNbSwKICAgICAgICAgICAgKQogICAgICAgICAgICBpcyBSZXNvbHZlZExpbmVyIC0+IFJ1bm91dENvbXBvbmVudFNwYW4oCiAgICAgICAgICAgICAgICBpZCA9IHJjLmlkLAogICAgICAgICAgICAgICAga2luZCA9IFJ1bm91dENvbXBvbmVudEtpbmQuTElORVIsCiAgICAgICAgICAgICAgICBzdGFydE1tID0gcmMuc3RhcnRNbVBoeXNpY2FsLAogICAgICAgICAgICAgICAgbGVuZ3RoTW0gPSBsZW5ndGhNbSwKICAgICAgICAgICAgKQogICAgICAgICAgICBlbHNlIC0+IG51bGwKICAgICAgICB9CiAgICB9CgovKioKICogVGhlIGJhcmUtc2hhZnQgKGF1dG8pIGJvZGllcyBhbW9uZyBbcmVzb2x2ZWRdLCBhcyB0aGUgcnVub3V0IGxheWVyIG1lYXN1cmVzIHRoZW0g4oCUIHRoZSBzYW1lCiAqIFtydW5vdXRDb21wb25lbnRTcGFuc10gYmFzZSBpZHMgYW5kIGxlbmd0aHMgYGNvbGxlY3RSdW5vdXRTdGF0aW9uc2AgZGVyaXZlcyBjb3VudHMgZnJvbSwgb25lCiAqIFtBdXRvQm9keVJ1bl0gcGVyIGlkIChzdGFydCBvZiBpdHMgYWZ0LW1vc3QgcnVuLCBlbmQgb2YgaXRzIGZ3ZC1tb3N0LCBzdW1tZWQgbGVuZ3RoKS4gSW5wdXQgdG8KICogYGF1dG9Cb2R5U3VjY2Vzc29yc2AsIHdoaWNoIHBhaXJzIHRoZSBydW5zIGFuIGVkaXQgcmUtaWRlbnRpZmllZC4KICovCmZ1biBhdXRvQm9keVJ1bnMocmVzb2x2ZWQ6IExpc3Q8UmVzb2x2ZWRDb21wb25lbnQ+KTogTGlzdDxBdXRvQm9keVJ1bj4gewogICAgdmFsIGF1dG9JZHMgPSByZXNvbHZlZAogICAgICAgIC5maWx0ZXIgeyBpdCBpcyBSZXNvbHZlZEJvZHkgJiYgaXQuc291cmNlID09IFJlc29sdmVkQ29tcG9uZW50U291cmNlLkFVVE8gfQogICAgICAgIC5tYXBUbyhIYXNoU2V0KCkpIHsgcmVzb2x2ZWRCb2R5QmFzZUlkKGl0LmlkKSB9CiAgICBpZiAoYXV0b0lkcy5pc0VtcHR5KCkpIHJldHVybiBlbXB0eUxpc3QoKQogICAgcmV0dXJuIHJ1bm91dENvbXBvbmVudFNwYW5zKHJlc29sdmVkKQogICAgICAgIC5maWx0ZXIgeyBpdC5pZCBpbiBhdXRvSWRzIH0KICAgICAgICAuZ3JvdXBCeSB7IGl0LmlkIH0KICAgICAgICAubWFwIHsgKGlkLCBzcGFucykgLT4KICAgICAgICAgICAgQXV0b0JvZHlSdW4oCiAgICAgICAgICAgICAgICBpZCA9IGlkLAogICAgICAgICAgICAgICAgc3RhcnRNbSA9IHNwYW5zLm1pbk9mIHsgaXQuc3RhcnRNbSB9LAogICAgICAgICAgICAgICAgZW5kTW0gPSBzcGFucy5tYXhPZiB7IGl0LnN0YXJ0TW0gKyBpdC5sZW5ndGhNbSB9LAogICAgICAgICAgICAgICAgbGVuZ3RoTW0gPSBzcGFucy5mb2xkKDBmKSB7IGFjYywgc3AgLT4gYWNjICsgc3AubGVuZ3RoTW0gfSwKICAgICAgICAgICAgKQogICAgICAgIH0KfQo=
+package com.android.shaftschematic.ui.resolved
+
+import com.android.shaftschematic.geom.AutoBodyRun
+import com.android.shaftschematic.geom.RunoutComponentKind
+import com.android.shaftschematic.geom.RunoutComponentSpan
+
+/**
+ * RunoutSpans — the ONE mapping from resolved components to runout station spans.
+ *
+ * Both draw sites go through this: `RunoutPdfComposer` (paper) and `RunoutRoute` (the live
+ * canvas). They used to build spans independently and disagreed about identity — the canvas
+ * keyed bodies by their BASE id while the PDF kept the resolved FRAGMENT id (`"<id>#2"`).
+ * On a body split by a liner that meant the printed sheet missed the user's station-count
+ * override (`overrides["X"]` vs a lookup for `"X#2"`) and could not find hand-entered TIR
+ * readings (stored as `("X", 1)`, looked up as `("X#2", 1)`), so the value stayed in the file
+ * and never reached the paper. Invisible on an unfragmented body, where the two ids are equal.
+ *
+ * Rule: **spans are always keyed by the component the user names** — the base body id, the
+ * taper/liner id — and every drawn run of that component carries that same key.
+ * `collectRunoutStations` then derives one count for the component and apportions it across
+ * the runs. Threads are not measured for runout and never produce spans.
+ */
+fun runoutComponentSpans(resolved: List<ResolvedComponent>): List<RunoutComponentSpan> =
+    resolved.mapNotNull { rc ->
+        val lengthMm = rc.endMmPhysical - rc.startMmPhysical
+        if (lengthMm <= 0f) return@mapNotNull null
+        when (rc) {
+            is ResolvedBody -> RunoutComponentSpan(
+                id = resolvedBodyBaseId(rc.id),
+                kind = RunoutComponentKind.BODY,
+                startMm = rc.startMmPhysical,
+                lengthMm = lengthMm,
+            )
+            is ResolvedTaper -> RunoutComponentSpan(
+                id = rc.id,
+                kind = RunoutComponentKind.TAPER,
+                startMm = rc.startMmPhysical,
+                lengthMm = lengthMm,
+            )
+            is ResolvedLiner -> RunoutComponentSpan(
+                id = rc.id,
+                kind = RunoutComponentKind.LINER,
+                startMm = rc.startMmPhysical,
+                lengthMm = lengthMm,
+            )
+            else -> null
+        }
+    }
+
+/**
+ * The bare-shaft (auto) bodies among [resolved], as the runout layer measures them — the same
+ * [runoutComponentSpans] base ids and lengths `collectRunoutStations` derives counts from, one
+ * [AutoBodyRun] per id (start of its aft-most run, end of its fwd-most, summed length). Input to
+ * `autoBodySuccessors`, which pairs the runs an edit re-identified.
+ */
+fun autoBodyRuns(resolved: List<ResolvedComponent>): List<AutoBodyRun> {
+    val autoIds = resolved
+        .filter { it is ResolvedBody && it.source == ResolvedComponentSource.AUTO }
+        .mapTo(HashSet()) { resolvedBodyBaseId(it.id) }
+    if (autoIds.isEmpty()) return emptyList()
+    return runoutComponentSpans(resolved)
+        .filter { it.id in autoIds }
+        .groupBy { it.id }
+        .map { (id, spans) ->
+            AutoBodyRun(
+                id = id,
+                startMm = spans.minOf { it.startMm },
+                endMm = spans.maxOf { it.startMm + it.lengthMm },
+                lengthMm = spans.fold(0f) { acc, sp -> acc + sp.lengthMm },
+            )
+        }
+}

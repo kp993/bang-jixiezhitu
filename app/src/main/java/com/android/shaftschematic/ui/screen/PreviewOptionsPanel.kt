@@ -1,1 +1,135 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5zY3JlZW4KCmltcG9ydCBhbmRyb2lkeC5hY3Rpdml0eS5jb21wb3NlLkJhY2tIYW5kbGVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkJveAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Db2x1bW4KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuUm93CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmZpbGxNYXhTaXplCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmZpbGxNYXhXaWR0aAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5oZWlnaHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuaGVpZ2h0SW4KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQucGFkZGluZwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5zaXplCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uc2hhcGUuUm91bmRlZENvcm5lclNoYXBlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsLmljb25zLkljb25zCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsLmljb25zLmZpbGxlZC5DbG9zZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuQ2lyY3VsYXJQcm9ncmVzc0luZGljYXRvcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuSWNvbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuSWNvbkJ1dHRvbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuTWF0ZXJpYWxUaGVtZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuU3VyZmFjZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuVGV4dAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuQWxpZ25tZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmlucHV0LnBvaW50ZXIucG9pbnRlcklucHV0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnBsYXRmb3JtLnRlc3RUYWcKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5EcAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LmRwCgovKioKICogVGhlIHNtYWxsIGNvcm5lciBpbmRpY2F0b3IgYm90aCBwcmV2aWV3IGhvc3RzIHNob3cgd2hpbGUgYSBwYWdlIHJlLXJlbmRlcnMgQkVISU5EIGEgcGFnZQogKiBhbHJlYWR5IG9uIHNjcmVlbiDigJQgYSBzaGFycCBwYXNzIGFmdGVyIGEgY29tbWl0LW9uLXJlbGVhc2UgY29udHJvbC4gVGhlIHBhZ2UgaXRzZWxmIHN0YXlzCiAqIHB1dCAoYW5kIHNvIGRvZXMgdGhlIHpvb20gb24gaXQpOyBvbmx5IHRoaXMgc2F5cyBhIG5ldyBvbmUgaXMgY29taW5nLgogKi8KQENvbXBvc2FibGUKaW50ZXJuYWwgZnVuIFByZXZpZXdSZXJlbmRlckluZGljYXRvcihtb2RpZmllcjogTW9kaWZpZXIgPSBNb2RpZmllcikgewogICAgQ2lyY3VsYXJQcm9ncmVzc0luZGljYXRvcigKICAgICAgICBtb2RpZmllciA9IG1vZGlmaWVyCiAgICAgICAgICAgIC5wYWRkaW5nKDEyLmRwKQogICAgICAgICAgICAuc2l6ZSgyMC5kcCkKICAgICAgICAgICAgLnRlc3RUYWcoInByZXZpZXdfcmVyZW5kZXJfaW5kaWNhdG9yIiksCiAgICAgICAgc3Ryb2tlV2lkdGggPSAyLmRwLAogICAgKQp9CgovKioKICogUHJldmlld09wdGlvbnNQYW5lbCDigJQgdGhlIFBERiBvcHRpb25zIGNvbnRyb2xzIG9mIGFuIG9wZW4gcHJldmlldywgYXMgYSBOT04tbW9kYWwgcGFuZWwgaW4KICogdGhlIHByZXZpZXcncyBvd24gbGF5b3V0LgogKgogKiBCb3RoIHByZXZpZXcgc3VyZmFjZXMgaG9zdCBpdCDigJQgdGhlIHNjaGVtYXRpYyAvIEZpbmFsIGBQZGZQcmV2aWV3U2NyZWVuYCBhbmQgdGhlIHNoYXJlZAogKiBgUGRmUHJldmlld092ZXJsYXlgIGJlaGluZCB0aGUgT3V0cHV0LCBSdW5vdXQsIFdlYXIgYW5kIFVuZGVyY3V0IHRhYnMg4oCUIGZyb20gT05FIGNhbGwgc2l0ZQogKiBlYWNoLCBjb21wb3NlZCBBRlRFUiB0aGUgcGFnZSBzbyBpdCBzaXRzIGFib3ZlIHRoZSBwYWdlIGluIHotb3JkZXIuIEF0IENPTVBBQ1QgYW5kIE1FRElVTSBpdCBpcwogKiBwbGFjZWQgYXQgYEFsaWdubWVudC5Cb3R0b21DZW50ZXJgIG9mIHRoZSBwcmV2aWV3IEJveDsgYXQgRVhQQU5ERUQgdGhlIGhvc3QgcGFzc2VzIFtkb2NrZWRdIGFuZAogKiBhIHJpZ2h0LWhhbmQgY29sdW1uJ3Mgd2lkdGgsIGFuZCBpdCBydW5zIHRoZSBmdWxsIGhlaWdodCBiZXNpZGUgdGhlIHBhZ2UKICogKFtQcmV2aWV3UGFnZUxheW91dC5ET0NLRURdKS4gQmVpbmcgaW4tbGF5b3V0IHJhdGhlciB0aGFuIGEgc2VwYXJhdGUgd2luZG93IGlzIHRoZSBwb2ludDogdGhlCiAqIHBhZ2Uga2VlcHMgcmVjZWl2aW5nIHBpbmNoZXMgYW5kIGRyYWdzIHdoaWxlIHRoZSBwYW5lbCBpcyB1cCwgc28gYSBzbGlkZXIncyBlZmZlY3QgY2FuIGJlCiAqIHpvb21lZCBpbiBvbiBhbmQgd2F0Y2hlZCAob24tZGV2aWNlIHJlcXVlc3Q6IHpvb20gb24gdGhlIHRocmVhZHMgd2hpbGUgbW92aW5nIHRoZSB0aHJlYWQKICogc2xpZGVycyDigJQgYSBtb2RhbCBzaGVldCB0b29rIGV2ZXJ5IHRvdWNoIG91dHNpZGUgaXQgYXMgYSBkaXNtaXNzKS4gVGhlcmUgaXMgbm8gc2NyaW0gYW5kIG5vCiAqIHRhcC1vdXRzaWRlIGRpc21pc3NhbDsgdGhlIHBhbmVsIGNsb3NlcyBieSBpdHMgY2xvc2UgYnV0dG9uIG9yIGJ5IEJhY2suCiAqCiAqIExheW91dCBjb250cmFjdCB3aXRoIGBQcmV2aWV3VHVuaW5nLmt0YDogdGhlIGhlYWRlciByb3cgaXMgaGVsZCB0byBleGFjdGx5CiAqIFtUVU5JTkdfU0hFRVRfQ0hST01FX0RQXSwgYW5kIHRoZSBjb250ZW50IHNsb3QgYmVsb3cgaXQgaXMgY2FwcGVkIGF0IFttYXhIZWlnaHREcF0g4oCUIHRoZQogKiBwYW5lbCBpcyB0aGUgT05FIG93bmVyIG9mIHRoYXQgY2FwLiBUaGUgaG9zdHMgYnVkZ2V0IHRoZSBwYWdlIHN0cmlwIGZyb20gdGhlIHNhbWUgdHdvCiAqIG51bWJlcnMsIHNvIHRoZSBwYW5lbCBjYW4gbmV2ZXIgZ3JvdyBvdmVyIHRoZSBzdHJpcC4gRG9ja2VkLCB0aGVyZSBpcyBubyBzdHJpcCB0byBzdGF5IGNsZWFyCiAqIG9mOiB0aGUgY29udGVudCBzbG90IHRha2VzIHRoZSBjb2x1bW4ncyBoZWlnaHQgYmVsb3cgdGhlIGhlYWRlciBhbmQgW21heEhlaWdodERwXSBpcyB1bnVzZWQuCiAqCiAqIENvbXBvc2UgY2hyb21lLCBub3Qgc2hlZXQgaW5rOiB0aGUgcGFuZWwgdGFrZXMgdGhlbWUgY29sb3JzLgogKgogKiBAcGFyYW0gb25DbG9zZSAgICAgQ2xvc2VzIHRoZSBwYW5lbCDigJQgdGhlIGNsb3NlIGJ1dHRvbiBhbmQgQmFjayBib3RoIGNhbGwgaXQuCiAqIEBwYXJhbSBtYXhIZWlnaHREcCBDYXAgZm9yIHRoZSBjb250ZW50IHNsb3QgKHRoZSBoZWFkZXIgc2l0cyBvdXRzaWRlIGl0KTsgdW51c2VkIHdoaWxlIFtkb2NrZWRdLgogKiBAcGFyYW0gZG9ja2VkICAgICAgVGhlIHBhbmVsIGlzIGEgZnVsbC1oZWlnaHQgY29sdW1uIGJlc2lkZSB0aGUgcGFnZSByYXRoZXIgdGhhbiBhIHNoZWV0CiAqICAgICAgICAgICAgICAgICAgICBhbG9uZyB0aGUgYm90dG9tIG9mIGl0LgogKiBAcGFyYW0gY29udGVudCAgICAgVGhlIG9wdGlvbnMgc2hlZXQgY29sdW1uOyBpdCBzY3JvbGxzIGludGVybmFsbHkgd2hlbiB0YWxsZXIgdGhhbiBpdHMgc2xvdC4KICovCkBDb21wb3NhYmxlCmludGVybmFsIGZ1biBQcmV2aWV3T3B0aW9uc1BhbmVsKAogICAgb25DbG9zZTogKCkgLT4gVW5pdCwKICAgIG1heEhlaWdodERwOiBEcCwKICAgIG1vZGlmaWVyOiBNb2RpZmllciA9IE1vZGlmaWVyLAogICAgZG9ja2VkOiBCb29sZWFuID0gZmFsc2UsCiAgICBjb250ZW50OiBAQ29tcG9zYWJsZSAoKSAtPiBVbml0LAopIHsKICAgIC8vIFJlZ2lzdGVyZWQgYWZ0ZXIgdGhlIGhvc3QncyBvd24gQmFjayBoYW5kbGluZyDigJQgbmF2aWdhdGlvbiBmb3IgdGhlIHNjaGVtYXRpYyBwcmV2aWV3LAogICAgLy8gdGhlIHJvdXRlJ3MgcHJldmlldy1jbG9zaW5nIGhhbmRsZXIgZm9yIHRoZSBvdmVybGF5LCBib3RoIGNvbXBvc2VkIGJlZm9yZSB0aGlzIHBhbmVsIOKAlAogICAgLy8gc28gd2hpbGUgdGhlIHBhbmVsIGlzIG9wZW4gQmFjayBjbG9zZXMgdGhlIHBhbmVsIGZpcnN0IGFuZCBsZWF2ZXMgdGhlIHByZXZpZXcgdXAuCiAgICBCYWNrSGFuZGxlciB7IG9uQ2xvc2UoKSB9CgogICAgU3VyZmFjZSgKICAgICAgICBtb2RpZmllciA9IG1vZGlmaWVyCiAgICAgICAgICAgIC5maWxsTWF4V2lkdGgoKQogICAgICAgICAgICAudGVzdFRhZygicHJldmlld19vcHRpb25zX3BhbmVsIikKICAgICAgICAgICAgLy8gQW4gZW1wdHkgcG9pbnRlci1pbnB1dCBub2RlIG1ha2VzIHRoZSBwYW5lbCBhIGhpdC10ZXN0IHRhcmdldCBhY3Jvc3MgaXRzIHdob2xlCiAgICAgICAgICAgIC8vIGFyZWEuIENvbXBvc2UgZGlzcGF0Y2hlcyBhIHRvdWNoIG9ubHkgYWxvbmcgdGhlIHRvcG1vc3QgaGl0IHBhdGgsIGFuZCBhIHN1YnRyZWUKICAgICAgICAgICAgLy8gd2l0aCBubyBwb2ludGVyLWlucHV0IG5vZGUgYXQgdGhlIHRvdWNoIHBvaW50IGlzIHNraXBwZWQg4oCUIHNvIHdpdGhvdXQgdGhpcywgYQogICAgICAgICAgICAvLyBmaW5nZXIgbGFuZGluZyBvbiBhbiBlbXB0eSBwYXJ0IG9mIHRoZSBwYW5lbCAocGFkZGluZywgYSBjYXB0aW9uKSB3b3VsZCBmYWxsCiAgICAgICAgICAgIC8vIHRocm91Z2ggdG8gdGhlIHBhZ2UgY2FudmFzIHVuZGVybmVhdGggYW5kIHBhbiBvciB6b29tIGl0LgogICAgICAgICAgICAucG9pbnRlcklucHV0KFVuaXQpIHt9LAogICAgICAgIC8vIFJvdW5kZWQgb24gdGhlIGVkZ2UgdGhhdCBmYWNlcyB0aGUgcGFnZTogdGhlIHRvcCBvZiBhIGJvdHRvbSBzaGVldCwgdGhlIHN0YXJ0IG9mIGEKICAgICAgICAvLyBkb2NrZWQgY29sdW1uLgogICAgICAgIHNoYXBlID0gaWYgKGRvY2tlZCkgewogICAgICAgICAgICBSb3VuZGVkQ29ybmVyU2hhcGUodG9wU3RhcnQgPSAyOC5kcCwgYm90dG9tU3RhcnQgPSAyOC5kcCkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBSb3VuZGVkQ29ybmVyU2hhcGUodG9wU3RhcnQgPSAyOC5kcCwgdG9wRW5kID0gMjguZHApCiAgICAgICAgfSwKICAgICAgICB0b25hbEVsZXZhdGlvbiA9IDMuZHAsCiAgICAgICAgc2hhZG93RWxldmF0aW9uID0gOC5kcCwKICAgICkgewogICAgICAgIENvbHVtbihpZiAoZG9ja2VkKSBNb2RpZmllci5maWxsTWF4U2l6ZSgpIGVsc2UgTW9kaWZpZXIuZmlsbE1heFdpZHRoKCkpIHsKICAgICAgICAgICAgUm93KAogICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllcgogICAgICAgICAgICAgICAgICAgIC5maWxsTWF4V2lkdGgoKQogICAgICAgICAgICAgICAgICAgIC8vIEV4YWN0bHkgdGhlIGNocm9tZSB0aGUgc3RyaXAgbWF0aCByZXNlcnZlcyBvdXRzaWRlIHRoZSBjb250ZW50IGNhcC4KICAgICAgICAgICAgICAgICAgICAuaGVpZ2h0KFRVTklOR19TSEVFVF9DSFJPTUVfRFAuZHApCiAgICAgICAgICAgICAgICAgICAgLnBhZGRpbmcoc3RhcnQgPSAyNC5kcCwgZW5kID0gNC5kcCkKICAgICAgICAgICAgICAgICAgICAudGVzdFRhZygicHJldmlld19vcHRpb25zX2hlYWRlciIpLAogICAgICAgICAgICAgICAgdmVydGljYWxBbGlnbm1lbnQgPSBBbGlnbm1lbnQuQ2VudGVyVmVydGljYWxseSwKICAgICAgICAgICAgKSB7CiAgICAgICAgICAgICAgICBUZXh0KAogICAgICAgICAgICAgICAgICAgIHRleHQgPSAiUERGIG9wdGlvbnMiLAogICAgICAgICAgICAgICAgICAgIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LnRpdGxlTWVkaXVtLAogICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIud2VpZ2h0KDFmKSwKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIEljb25CdXR0b24oCiAgICAgICAgICAgICAgICAgICAgb25DbGljayA9IG9uQ2xvc2UsCiAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci50ZXN0VGFnKCJwcmV2aWV3X29wdGlvbnNfY2xvc2UiKSwKICAgICAgICAgICAgICAgICkgewogICAgICAgICAgICAgICAgICAgIEljb24oSWNvbnMuRmlsbGVkLkNsb3NlLCBjb250ZW50RGVzY3JpcHRpb24gPSAiQ2xvc2Ugb3B0aW9ucyIpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgQm94KGlmIChkb2NrZWQpIE1vZGlmaWVyLndlaWdodCgxZikgZWxzZSBNb2RpZmllci5oZWlnaHRJbihtYXggPSBtYXhIZWlnaHREcCkpIHsKICAgICAgICAgICAgICAgIGNvbnRlbnQoKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQp9Cg==
+package com.android.shaftschematic.ui.screen
+
+import androidx.activity.compose.BackHandler
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Close
+import androidx.compose.material3.CircularProgressIndicator
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Surface
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.unit.dp
+
+/**
+ * The small corner indicator both preview hosts show while a page re-renders BEHIND a page
+ * already on screen — a sharp pass after a commit-on-release control. The page itself stays
+ * put (and so does the zoom on it); only this says a new one is coming.
+ */
+@Composable
+internal fun PreviewRerenderIndicator(modifier: Modifier = Modifier) {
+    CircularProgressIndicator(
+        modifier = modifier
+            .padding(12.dp)
+            .size(20.dp)
+            .testTag("preview_rerender_indicator"),
+        strokeWidth = 2.dp,
+    )
+}
+
+/**
+ * PreviewOptionsPanel — the PDF options controls of an open preview, as a NON-modal panel in
+ * the preview's own layout.
+ *
+ * Both preview surfaces host it — the schematic / Final `PdfPreviewScreen` and the shared
+ * `PdfPreviewOverlay` behind the Output, Runout, Wear and Undercut tabs — from ONE call site
+ * each, composed AFTER the page so it sits above the page in z-order. At COMPACT and MEDIUM it is
+ * placed at `Alignment.BottomCenter` of the preview Box; at EXPANDED the host passes [docked] and
+ * a right-hand column's width, and it runs the full height beside the page
+ * ([PreviewPageLayout.DOCKED]). Being in-layout rather than a separate window is the point: the
+ * page keeps receiving pinches and drags while the panel is up, so a slider's effect can be
+ * zoomed in on and watched (on-device request: zoom on the threads while moving the thread
+ * sliders — a modal sheet took every touch outside it as a dismiss). There is no scrim and no
+ * tap-outside dismissal; the panel closes by its close button or by Back.
+ *
+ * Layout contract with `PreviewTuning.kt`: the header row is held to exactly
+ * [TUNING_SHEET_CHROME_DP], and the content slot below it is capped at [maxHeightDp] — the
+ * panel is the ONE owner of that cap. The hosts budget the page strip from the same two
+ * numbers, so the panel can never grow over the strip. Docked, there is no strip to stay clear
+ * of: the content slot takes the column's height below the header and [maxHeightDp] is unused.
+ *
+ * Compose chrome, not sheet ink: the panel takes theme colors.
+ *
+ * @param onClose     Closes the panel — the close button and Back both call it.
+ * @param maxHeightDp Cap for the content slot (the header sits outside it); unused while [docked].
+ * @param docked      The panel is a full-height column beside the page rather than a sheet
+ *                    along the bottom of it.
+ * @param content     The options sheet column; it scrolls internally when taller than its slot.
+ */
+@Composable
+internal fun PreviewOptionsPanel(
+    onClose: () -> Unit,
+    maxHeightDp: Dp,
+    modifier: Modifier = Modifier,
+    docked: Boolean = false,
+    content: @Composable () -> Unit,
+) {
+    // Registered after the host's own Back handling — navigation for the schematic preview,
+    // the route's preview-closing handler for the overlay, both composed before this panel —
+    // so while the panel is open Back closes the panel first and leaves the preview up.
+    BackHandler { onClose() }
+
+    Surface(
+        modifier = modifier
+            .fillMaxWidth()
+            .testTag("preview_options_panel")
+            // An empty pointer-input node makes the panel a hit-test target across its whole
+            // area. Compose dispatches a touch only along the topmost hit path, and a subtree
+            // with no pointer-input node at the touch point is skipped — so without this, a
+            // finger landing on an empty part of the panel (padding, a caption) would fall
+            // through to the page canvas underneath and pan or zoom it.
+            .pointerInput(Unit) {},
+        // Rounded on the edge that faces the page: the top of a bottom sheet, the start of a
+        // docked column.
+        shape = if (docked) {
+            RoundedCornerShape(topStart = 28.dp, bottomStart = 28.dp)
+        } else {
+            RoundedCornerShape(topStart = 28.dp, topEnd = 28.dp)
+        },
+        tonalElevation = 3.dp,
+        shadowElevation = 8.dp,
+    ) {
+        Column(if (docked) Modifier.fillMaxSize() else Modifier.fillMaxWidth()) {
+            Row(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    // Exactly the chrome the strip math reserves outside the content cap.
+                    .height(TUNING_SHEET_CHROME_DP.dp)
+                    .padding(start = 24.dp, end = 4.dp)
+                    .testTag("preview_options_header"),
+                verticalAlignment = Alignment.CenterVertically,
+            ) {
+                Text(
+                    text = "PDF options",
+                    style = MaterialTheme.typography.titleMedium,
+                    modifier = Modifier.weight(1f),
+                )
+                IconButton(
+                    onClick = onClose,
+                    modifier = Modifier.testTag("preview_options_close"),
+                ) {
+                    Icon(Icons.Filled.Close, contentDescription = "Close options")
+                }
+            }
+            Box(if (docked) Modifier.weight(1f) else Modifier.heightIn(max = maxHeightDp)) {
+                content()
+            }
+        }
+    }
+}

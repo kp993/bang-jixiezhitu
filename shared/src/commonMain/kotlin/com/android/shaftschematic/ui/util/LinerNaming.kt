@@ -1,1 +1,16 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS51dGlsCgppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuU2hhZnRTcGVjCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsLmJ1aWxkTGluZXJUaXRsZUJ5SWQgYXMgYnVpbGRMaW5lclRpdGxlQnlJZFNoYXJlZAoKLyoqCiAqIEJ1aWxkcyBkZXRlcm1pbmlzdGljIGRpc3BsYXkgdGl0bGVzIGZvciBsaW5lciBjb21wb25lbnQgY2FyZHMuCiAqCiAqIFJ1bGVzOgogKiAtIElmIGEgbGluZXIgaGFzIGEgbm9uLWJsYW5rIGN1c3RvbSBsYWJlbCwgdGhhdCBsYWJlbCB3aW5zLgogKiAtIE90aGVyd2lzZSwgdXNlIGEgZGVmYXVsdCBuYW1lIGNvbXB1dGVkIGZyb20gdGhlIGxpbmVyJ3MgcG9zaXRpb24gb24gdGhlIHNoYWZ0LgogKiAtIE9yZGVyaW5nIGlzIHN0YWJsZTogc29ydCBieSBzdGFydE1tIChBRlTihpJGV0QpLCB0aWUtYnJlYWsgYnkgc3RhYmxlIGlkLgogKi8KZnVuIGJ1aWxkTGluZXJUaXRsZUJ5SWQoc3BlYzogU2hhZnRTcGVjKTogTWFwPFN0cmluZywgU3RyaW5nPiB7CiAgICByZXR1cm4gYnVpbGRMaW5lclRpdGxlQnlJZFNoYXJlZChzcGVjKQp9Cg==
+package com.android.shaftschematic.ui.util
+
+import com.android.shaftschematic.model.ShaftSpec
+import com.android.shaftschematic.util.buildLinerTitleById as buildLinerTitleByIdShared
+
+/**
+ * Builds deterministic display titles for liner component cards.
+ *
+ * Rules:
+ * - If a liner has a non-blank custom label, that label wins.
+ * - Otherwise, use a default name computed from the liner's position on the shaft.
+ * - Ordering is stable: sort by startMm (AFT→FWD), tie-break by stable id.
+ */
+fun buildLinerTitleById(spec: ShaftSpec): Map<String, String> {
+    return buildLinerTitleByIdShared(spec)
+}

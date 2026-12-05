@@ -1,1 +1,37 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkFjdGl2aXR5Tm90Rm91bmRFeGNlcHRpb24KaW1wb3J0IGFuZHJvaWR4LmFjdGl2aXR5LnJlc3VsdC5BY3Rpdml0eVJlc3VsdExhdW5jaGVyCgovKioKICogTGF1bmNoZXMgYSBTdG9yYWdlIEFjY2VzcyBGcmFtZXdvcmsgcGlja2VyIOKAlCAic2F2ZSB0b+KApiIsICJvcGVu4oCmIiwgInBpY2sgYSBmb2xkZXIiIOKAlCB3aXRob3V0CiAqIGxldHRpbmcgYSBtaXNzaW5nIHBpY2tlciB0YWtlIHRoZSBhcHAgZG93bi4KICoKICogYEFjdGl2aXR5UmVzdWx0TGF1bmNoZXIubGF1bmNoYCBlbmRzIGluIGBzdGFydEFjdGl2aXR5Rm9yUmVzdWx0YCwgc28gaXQgdGhyb3dzCiAqIFtBY3Rpdml0eU5vdEZvdW5kRXhjZXB0aW9uXSB3aGVuIG5vdGhpbmcgb24gdGhlIGRldmljZSBoYW5kbGVzIHRoZSBpbnRlbnQuIE9uIGEgbm9ybWFsIHBob25lCiAqIERvY3VtZW50c1VJIGFsd2F5cyBkb2VzOyBvbiB0aGUgaGFyZHdhcmUgdGhpcyBhcHAgaXMgaGVhZGluZyBmb3IgaXQgaXMgbm90IGd1YXJhbnRlZWQg4oCUCiAqIGVudGVycHJpc2UtbG9ja2VkIGFuZCBzdHJpcHBlZCBydWdnZWQgdGFibGV0cyBzaGlwIHdpdGhvdXQgaXQgb3Igd2l0aCBpdCBkaXNhYmxlZCwgYW5kIHRoZQogKiByZXN1bHQgdGhlcmUgaXMgdGhhdCBldmVyeSBleHBvcnQgYW5kIGJhY2t1cCBidXR0b24ga2lsbHMgdGhlIGFwcCByYXRoZXIgdGhhbiBzYXlpbmcgaXQgY2Fubm90CiAqIG9wZW4gYSBwaWNrZXIuIEV2ZXJ5IGBsYXVuY2hgIGNhbGwgaW4gdGhlIGFwcCBnb2VzIHRocm91Z2ggaGVyZSBmb3IgdGhhdCByZWFzb24uCiAqCiAqIFt3aGF0XSBpcyBhICoqZml4ZWQgbGFiZWwgY2hvc2VuIGF0IHRoZSBjYWxsIHNpdGUqKiAoImJhY2t1cCIsICJleHBvcnQiLCDigKYpLCBuZXZlciBhIGZpbGVuYW1lOgogKiB0aGUgcGlja2VyIGlucHV0cyBjYXJyeSBjdXN0b21lciwgdmVzc2VsIGFuZCBqb2IgdGV4dCwgYW5kIFtBcHBMb2ddIHJlY29yZHMgZXZlbnRzLCBuZXZlcgogKiBkb2N1bWVudCBjb250ZW50LiBTaXRlcyB3aXRoIGEgc25hY2tiYXIgcGFzcyBbb25VbmF2YWlsYWJsZV0gdG8gc2F5IHNvIG9uIHNjcmVlbjsgdGhlIHJlc3QgYXQKICogbGVhc3QgbGVhdmUgdGhlIGJyZWFkY3J1bWIsIHdoaWNoIGlzIHRoZSBkaWZmZXJlbmNlIGJldHdlZW4gYSBzaWxlbnQgYnV0dG9uIGFuZCBhIG15c3RlcnkuCiAqLwppbnRlcm5hbCBmdW4gPEk+IEFjdGl2aXR5UmVzdWx0TGF1bmNoZXI8ST4ubGF1bmNoUGlja2VyKAogICAgaW5wdXQ6IEksCiAgICB3aGF0OiBTdHJpbmcsCiAgICBvblVuYXZhaWxhYmxlOiAoKSAtPiBVbml0ID0ge30sCikgewogICAgdHJ5IHsKICAgICAgICBsYXVuY2goaW5wdXQpCiAgICB9IGNhdGNoICh0OiBBY3Rpdml0eU5vdEZvdW5kRXhjZXB0aW9uKSB7CiAgICAgICAgQXBwTG9nLmUoIlNhZiIsICJubyBkb2N1bWVudCBwaWNrZXIgYXZhaWxhYmxlIGZvciAkd2hhdCIsIHQpCiAgICAgICAgb25VbmF2YWlsYWJsZSgpCiAgICB9Cn0KCi8qKiBUaGUgbWVzc2FnZSBldmVyeSBzdXJmYWNlIHNob3dzIHdoZW4gdGhlIGRldmljZSBoYXMgbm8gcGlja2VyOyBvbmUgd29yZGluZywgb25lIHBsYWNlLiAqLwppbnRlcm5hbCBjb25zdCB2YWwgTk9fUElDS0VSX01FU1NBR0U6IFN0cmluZyA9CiAgICAiVGhpcyBkZXZpY2UgaGFzIG5vIGZpbGUgcGlja2VyLCBzbyB0aGVyZSBpcyBub3doZXJlIHRvIHNhdmUgdG8uIgo=
+package com.android.shaftschematic.util
+
+import android.content.ActivityNotFoundException
+import androidx.activity.result.ActivityResultLauncher
+
+/**
+ * Launches a Storage Access Framework picker — "save to…", "open…", "pick a folder" — without
+ * letting a missing picker take the app down.
+ *
+ * `ActivityResultLauncher.launch` ends in `startActivityForResult`, so it throws
+ * [ActivityNotFoundException] when nothing on the device handles the intent. On a normal phone
+ * DocumentsUI always does; on the hardware this app is heading for it is not guaranteed —
+ * enterprise-locked and stripped rugged tablets ship without it or with it disabled, and the
+ * result there is that every export and backup button kills the app rather than saying it cannot
+ * open a picker. Every `launch` call in the app goes through here for that reason.
+ *
+ * [what] is a **fixed label chosen at the call site** ("backup", "export", …), never a filename:
+ * the picker inputs carry customer, vessel and job text, and [AppLog] records events, never
+ * document content. Sites with a snackbar pass [onUnavailable] to say so on screen; the rest at
+ * least leave the breadcrumb, which is the difference between a silent button and a mystery.
+ */
+internal fun <I> ActivityResultLauncher<I>.launchPicker(
+    input: I,
+    what: String,
+    onUnavailable: () -> Unit = {},
+) {
+    try {
+        launch(input)
+    } catch (t: ActivityNotFoundException) {
+        AppLog.e("Saf", "no document picker available for $what", t)
+        onUnavailable()
+    }
+}
+
+/** The message every surface shows when the device has no picker; one wording, one place. */
+internal const val NO_PICKER_MESSAGE: String =
+    "This device has no file picker, so there is nowhere to save to."

@@ -1,1 +1,35 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5wZGYKCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZnguQU5USV9BTElBU19GTEFHCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZnguQ29sb3IKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLmdmeC5jb2xvcgppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2Z4LlBhaW50CmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZnguUGFpbnRBbGlnbgppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2Z4LlBhaW50U3R5bGUKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLmdmeC5zdHlsZQppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2Z4LnRleHRBbGlnbgppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2Z4LnRleHRTaXplCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZngudHlwZWZhY2UKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnV0aWwuT3V0cHV0VHlwb2dyYXBoeQoKLyoqCiAqIFRoZSBPTkUgY29uc3RydWN0b3IgZm9yIGEgZnJlc2ggdGV4dCBbUGFpbnRdIG9uIGEgcHJpbnRlZCBzaGVldC4KICoKICogRXZlcnkgc2hlZXQgaXMgc2V0IGluIFNldHRpbmdzIOKGkiBEcmF3aW5nIOKGkiAiT3V0cHV0IGZvbnQiLCB3aGljaCByZWFjaGVzIHRoZSBjb21wb3NlcnMgb25seQogKiB0aHJvdWdoIHRoZSBbT3V0cHV0VHlwb2dyYXBoeS5hY3RpdmVdIG1pcnJvci4gQSB0ZXh0IHBhaW50IGJ1aWx0IGFueSBvdGhlciB3YXkgcHJpbnRzIGluIHRoZQogKiBwbGF0Zm9ybSBzYW5zIGJlc2lkZSB0aGUgY2hvc2VuIGZhY2UsIGFuZCB0aGUgc2hlZXQgcmVhZHMgYXMgdHdvIHR5cGVmYWNlcyAob24tZGV2aWNlIHJlcG9ydDoKICogdGhlIHJhaWwgdmFsdWVzIGFuZCDDmCBjYWxsb3V0cyBzdGF5ZWQgc2FucyB1bmRlciBTZXJpZiB3aGlsZSB0aGUgbmFtZXMgYW5kIGZvb3RlciBjaGFuZ2VkKS4KICogQSBgUGFpbnQodGV4dClgIGNvcHkgb2YgYSBwYWludCBidWlsdCBoZXJlIGluaGVyaXRzIHRoZSBmYWNlLCBzbyBkZXJpdmVkIHBhaW50cyBuZWVkIG5vdGhpbmcKICogbW9yZTsgYFNoZWV0VGV4dFBhaW50U291cmNlVGVzdGAgZmFpbHMgb24gYSBmcmVzaCB0ZXh0IHBhaW50IGluIGBwZGYvYCB0aGF0IGJ5cGFzc2VzIHRoaXMuCiAqLwpmdW4gc2hlZXRUZXh0UGFpbnQoCiAgICB0ZXh0U2l6ZTogRmxvYXQsCiAgICBhbGlnbjogUGFpbnRBbGlnbiA9IFBhaW50QWxpZ24uTEVGVCwKICAgIGNvbG9yOiBJbnQgPSBDb2xvci5CTEFDSywKKTogUGFpbnQgPSBQYWludChBTlRJX0FMSUFTX0ZMQUcpLmFwcGx5IHsKICAgIHN0eWxlID0gUGFpbnRTdHlsZS5GSUxMCiAgICB0aGlzLnRleHRTaXplID0gdGV4dFNpemUKICAgIHRleHRBbGlnbiA9IGFsaWduCiAgICB0eXBlZmFjZSA9IE91dHB1dFR5cG9ncmFwaHkuYWN0aXZlCiAgICB0aGlzLmNvbG9yID0gY29sb3IKfQo=
+package com.android.shaftschematic.pdf
+
+import com.android.shaftschematic.gfx.ANTI_ALIAS_FLAG
+import com.android.shaftschematic.gfx.Color
+import com.android.shaftschematic.gfx.color
+import com.android.shaftschematic.gfx.Paint
+import com.android.shaftschematic.gfx.PaintAlign
+import com.android.shaftschematic.gfx.PaintStyle
+import com.android.shaftschematic.gfx.style
+import com.android.shaftschematic.gfx.textAlign
+import com.android.shaftschematic.gfx.textSize
+import com.android.shaftschematic.gfx.typeface
+import com.android.shaftschematic.util.OutputTypography
+
+/**
+ * The ONE constructor for a fresh text [Paint] on a printed sheet.
+ *
+ * Every sheet is set in Settings → Drawing → "Output font", which reaches the composers only
+ * through the [OutputTypography.active] mirror. A text paint built any other way prints in the
+ * platform sans beside the chosen face, and the sheet reads as two typefaces (on-device report:
+ * the rail values and Ø callouts stayed sans under Serif while the names and footer changed).
+ * A `Paint(text)` copy of a paint built here inherits the face, so derived paints need nothing
+ * more; `SheetTextPaintSourceTest` fails on a fresh text paint in `pdf/` that bypasses this.
+ */
+fun sheetTextPaint(
+    textSize: Float,
+    align: PaintAlign = PaintAlign.LEFT,
+    color: Int = Color.BLACK,
+): Paint = Paint(ANTI_ALIAS_FLAG).apply {
+    style = PaintStyle.FILL
+    this.textSize = textSize
+    textAlign = align
+    typeface = OutputTypography.active
+    this.color = color
+}

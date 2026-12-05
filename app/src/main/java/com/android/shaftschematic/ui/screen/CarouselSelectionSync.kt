@@ -1,1 +1,103 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5zY3JlZW4KCi8qKgogKiBGaWxlOiBDYXJvdXNlbFNlbGVjdGlvblN5bmMua3QKICogTGF5ZXI6IFVJIOKGkiBTY3JlZW4KICoKICogVGhlIHNlbGVjdGlvbiDihpQgcGFnZXItcGFnZSBzeW5jIGRlY2lzaW9ucyBmb3IgYENvbXBvbmVudENhcm91c2VsUGFnZXJgLCBleHRyYWN0ZWQgZnJvbSB0aGUKICogYExhdW5jaGVkRWZmZWN0YHMgc28gdGhleSBjYW4gYmUgdW5pdC10ZXN0ZWQgd2l0aG91dCBhIENvbXBvc2UgaGFybmVzcy4KICoKICogVGhlIHBhZ2VyJ3MgRklSU1QgcGFnZSBpcyB0aGUgc3RhcnQgY2FyZCAoT3ZlcmFsbCBMZW5ndGgsIHNoYWZ0IGRpYW1ldGVyLCBwcm9qZWN0IGluZm9ybWF0aW9uKQogKiDigJQgYWx3YXlzIHBhZ2UgW1NUQVJUX0NBUkRfUEFHRV0sIG5ldmVyIGEgY29tcG9uZW50LiBDb21wb25lbnQgcm93cyBmb2xsb3cgaXQgaW4gcGh5c2ljYWwgb3JkZXIsCiAqIHNvIHRoZSByb3cgYXQgaW5kZXggYGlgIGlzIHBhZ2UgYGkgKyAxYC4gRXZlcnkgY29udmVyc2lvbiBiZXR3ZWVuIGEgc2VsZWN0ZWQgY29tcG9uZW50IGlkIGFuZCBhCiAqIHBhZ2VyIHBhZ2UgZ29lcyB0aHJvdWdoIFtjYXJvdXNlbFNlbGVjdGVkUGFnZV0gLyBbY29tcG9uZW50SWRGb3JQYWdlXTsgbm90aGluZyBlbHNlIGFkZHMgb3IKICogc3VidHJhY3RzIHRoZSBzdGFydCBjYXJkJ3MgcGFnZS4KICoKICogQSBudWxsIHNlbGVjdGlvbiBJUyB0aGUgc3RhcnQgY2FyZDogYSBuZXcgb3Igb3BlbmVkIGRvY3VtZW50IGNsZWFycyB0aGUgc2VsZWN0aW9uLCB3aGljaCBsYW5kcwogKiB0aGUgY2Fyb3VzZWwgb24gdGhlIHN0YXJ0IGNhcmQsIGFuZCBhIHN3aXBlIG9udG8gdGhlIHN0YXJ0IGNhcmQgc2VsZWN0cyBub3RoaW5nLgogKgogKiBUd28gZWZmZWN0cyBrZWVwIHNlbGVjdGlvbiBhbmQgcGFnZXIgcGFnZSBpbiBhZ3JlZW1lbnQsIGluIG9wcG9zaXRlIGRpcmVjdGlvbnM6CiAqICDigKIgc2VsZWN0aW9uIGNoYW5nZWQgZXh0ZXJuYWxseSAocHJldmlldyB0YXAsIGFkZCwgZGVsZXRlLCBhIHdhcm5pbmcgbGluZSkg4oaSIHNjcm9sbCB0byBpdAogKiAg4oCiIHVzZXIgc3dpcGVkIHRoZSBwYWdlciDihpIgYWRvcHQgdGhlIGxhbmRlZCBwYWdlIGFzIHRoZSBzZWxlY3Rpb24KICoKICogVGhleSBtdXN0IG5vdCBmaWdodCDigJQgaWYgdGhleSBkbywgdGhlIHJlc3VsdCBpcyB2aXNpYmxlIGp1bXBpbmcuIFNlZSB0aGUgY29tbWVudAogKiBhYm92ZSB0aGUgaW5pdGlhbC1sb2FkIGVmZmVjdCBpbiBgQ29tcG9uZW50Q2Fyb3VzZWwua3RgLgogKi8KCi8qKiBObyBwYWdlIG1hdGNoZXMgdGhlIHNlbGVjdGVkIGlkOiBpdCBubyBsb25nZXIgcmVzb2x2ZXMgdG8gYSByb3cgKGFuIG9ycGhhbmVkIHNlbGVjdGlvbikuICovCmNvbnN0IHZhbCBOT19DQVJPVVNFTF9UQVJHRVQgPSAtMQoKLyoqIFRoZSBzdGFydCBjYXJkJ3MgcGFnZSDigJQgZmlyc3QsIHdoYXRldmVyIHRoZSBzaGFmdCBob2xkcy4gKi8KY29uc3QgdmFsIFNUQVJUX0NBUkRfUEFHRSA9IDAKCi8qKiBUaGUgcGFnZXIncyBwYWdlIGNvdW50IG92ZXIgW3Jvd0NvdW50XSBjb21wb25lbnQgcm93czogdGhlIHN0YXJ0IGNhcmQgcGx1cyBvbmUgcGVyIHJvdy4gKi8KZnVuIGNhcm91c2VsUGFnZUNvdW50KHJvd0NvdW50OiBJbnQpOiBJbnQgPSByb3dDb3VudC5jb2VyY2VBdExlYXN0KDApICsgMQoKLyoqCiAqIFRoZSBwYWdlIHNob3dpbmcgW3NlbGVjdGVkSWRdIGFtb25nIFtvcmRlcmVkSWRzXSAodGhlIGNvbXBvbmVudCByb3dzIGluIGNhcm91c2VsIG9yZGVyKToKICogW1NUQVJUX0NBUkRfUEFHRV0gZm9yIG5vIHNlbGVjdGlvbiwgdGhlIHJvdydzIGluZGV4ICsgMSBmb3IgYSBsaXZlIGlkLCBhbmQKICogW05PX0NBUk9VU0VMX1RBUkdFVF0gZm9yIGFuIGlkIHRoYXQgcmVzb2x2ZXMgdG8gbm90aGluZy4KICoKICogQSBzZWxlY3RlZCBpZCB0aGF0IHJlc29sdmVzIHRvIG5vdGhpbmcgaXMgbm9ybWFsLCBub3QgYW4gZXJyb3I6IHNlbGVjdGlvbiBzdXJ2aXZlcyBhCiAqIGRlbGV0ZSwgYW5kIGF1dG8tZ2VuZXJhdGVkIHJvd3MgY29tZSBhbmQgZ28gYXMgdGhlIHJlc29sdmUgbGF5ZXIgcmUtcnVucy4KICovCmZ1biBjYXJvdXNlbFNlbGVjdGVkUGFnZShvcmRlcmVkSWRzOiBMaXN0PFN0cmluZz4sIHNlbGVjdGVkSWQ6IFN0cmluZz8pOiBJbnQgewogICAgaWYgKHNlbGVjdGVkSWQgPT0gbnVsbCkgcmV0dXJuIFNUQVJUX0NBUkRfUEFHRQogICAgdmFsIGluZGV4ID0gb3JkZXJlZElkcy5pbmRleE9mRmlyc3QgeyBpdCA9PSBzZWxlY3RlZElkIH0KICAgIHJldHVybiBpZiAoaW5kZXggPj0gMCkgaW5kZXggKyAxIGVsc2UgTk9fQ0FST1VTRUxfVEFSR0VUCn0KCi8qKgogKiBUaGUgY29tcG9uZW50IGlkIGEgW3BhZ2VdIHNob3dzIOKAlCBudWxsIGZvciB0aGUgc3RhcnQgY2FyZCAoYW5kIGZvciBhIHBhZ2UgcGFzdCB0aGUgcm93cywgd2hpY2gKICogYSBwYWdlciBuZXZlciBzZXR0bGVzIG9uKS4KICovCmZ1biBjb21wb25lbnRJZEZvclBhZ2Uob3JkZXJlZElkczogTGlzdDxTdHJpbmc+LCBwYWdlOiBJbnQpOiBTdHJpbmc/ID0KICAgIGlmIChwYWdlIDw9IFNUQVJUX0NBUkRfUEFHRSkgbnVsbCBlbHNlIG9yZGVyZWRJZHMuZ2V0T3JOdWxsKHBhZ2UgLSAxKQoKLyoqCiAqIFdoZXRoZXIgdGhlIHBhZ2VyIHNob3VsZCBhbmltYXRlIHRvIFt0YXJnZXRQYWdlXS4KICoKICogVGhlIG9mZnNldCBjaGVjayBtYXR0ZXJzOiBhIHBhZ2VyIHBhcmtlZCBtaWQtc3dpcGUgcmVwb3J0cyB0aGUgbmVhcmVzdCBwYWdlIGFzCiAqIGBjdXJyZW50UGFnZWAgd2hpbGUgc3RpbGwgdmlzdWFsbHkgc2V0dGxlZCBiZXR3ZWVuIHR3byBjYXJkcywgc28gImFscmVhZHkgb24gdGhlIHJpZ2h0CiAqIHBhZ2UiIGlzIG5vdCBzdWZmaWNpZW50IOKAlCBpdCBtdXN0IGFsc28gYmUgc3F1YXJlbHkgb24gaXQuCiAqLwpmdW4gc2hvdWxkQW5pbWF0ZVRvU2VsZWN0aW9uKAogICAgdGFyZ2V0UGFnZTogSW50LAogICAgY3VycmVudFBhZ2U6IEludCwKICAgIGN1cnJlbnRQYWdlT2Zmc2V0RnJhY3Rpb246IEZsb2F0Cik6IEJvb2xlYW4gPQogICAgdGFyZ2V0UGFnZSA+PSAwICYmIChjdXJyZW50UGFnZSAhPSB0YXJnZXRQYWdlIHx8IGN1cnJlbnRQYWdlT2Zmc2V0RnJhY3Rpb24gIT0gMGYpCgovKioKICogV2hldGhlciBhIHNjcm9sbCB0aGF0IGp1c3Qgc3RhcnRlZCBzaG91bGQgYmUgdHJlYXRlZCBhcyB1c2VyLWluaXRpYXRlZC4KICoKICogT25seSBzY3JvbGxzIGJlZ2lubmluZyBmcm9tIHRoZSBjdXJyZW50bHktc2VsZWN0ZWQgcGFnZSBjb3VudCDigJQgdGhlIHN0YXJ0IGNhcmQncyBwYWdlIHdoZW4KICogbm90aGluZyBpcyBzZWxlY3RlZC4gQSBzY3JvbGwgc3RhcnRpbmcgYW55d2hlcmUgZWxzZSBpcyB0aGlzIGNvbXBvbmVudCdzIG93bgogKiBgYW5pbWF0ZVNjcm9sbFRvUGFnZWAgY2F0Y2hpbmcgdXAgdG8gYSBzZWxlY3Rpb24gY2hhbmdlLCBhbmQgYWRvcHRpbmcgaXRzIGxhbmRpbmcgcGFnZSBhcyBhCiAqIG5ldyBzZWxlY3Rpb24gd291bGQgb3ZlcndyaXRlIHRoZSB2ZXJ5IHNlbGVjdGlvbiBpdCB3YXMgY2hhc2luZy4KICoKICogQW4gKipvcnBoYW5lZCoqIHNlbGVjdGlvbiAoW3NlbGVjdGVkUGFnZV0gPT0gW05PX0NBUk9VU0VMX1RBUkdFVF0pIGFsc28gY291bnRzIGFzCiAqIHVzZXItaW5pdGlhdGVkOiB0aGUgZm9sbG93IGVmZmVjdCBuZXZlciBhbmltYXRlcyB0b3dhcmQgYSBtaXNzaW5nIHJvdwogKiAoW3Nob3VsZEFuaW1hdGVUb1NlbGVjdGlvbl0gcmVxdWlyZXMgYSB0YXJnZXQg4omlIDApLCBzbyB0aGUgc2Nyb2xsIGNhbm5vdCBiZSBvdXIgb3duCiAqIGNhdGNoLXVwLiBXaXRob3V0IHRoaXMgYXJtLCBhIHNlbGVjdGlvbiB3aG9zZSBpZCBzdG9wcyByZXNvbHZpbmcg4oCUIGFuIGF1dG8tYm9keSByb3cKICogd2hvc2UgcG9zaXRpb24tZGVyaXZlZCBpZCByZWdlbmVyYXRlcyBhZnRlciBhbiBlZGl0IOKAlCB3b3VsZCBicmljayBzd2lwZSBhZG9wdGlvbgogKiBwZXJtYW5lbnRseTogc3dpcGluZyB3b3VsZCBjaGFuZ2UgY2FyZHMgYnV0IG5ldmVyIHVwZGF0ZSB0aGUgc2VsZWN0aW9uLCBzbyB0aGUgcHJldmlldwogKiBoaWdobGlnaHQgd291bGQgbmV2ZXIgZm9sbG93LgogKi8KZnVuIGlzVXNlckluaXRpYXRlZFNjcm9sbChzZWxlY3RlZFBhZ2U6IEludCwgY3VycmVudFBhZ2U6IEludCk6IEJvb2xlYW4gPQogICAgc2VsZWN0ZWRQYWdlID09IE5PX0NBUk9VU0VMX1RBUkdFVCB8fCBzZWxlY3RlZFBhZ2UgPT0gY3VycmVudFBhZ2UKCi8qKgogKiBXaGV0aGVyIGEgc2V0dGxlZCB1c2VyIHN3aXBlIGZyb20gW3N0YXJ0UGFnZV0gdG8gW2VuZFBhZ2VdIHNob3VsZCBjaGFuZ2UgdGhlIHNlbGVjdGlvbi4KICogQSBzd2lwZSB0aGF0IHNwcmluZ3MgYmFjayB0byB3aGVyZSBpdCBzdGFydGVkIGlzIG5vdCBhIHNlbGVjdGlvbiBjaGFuZ2UuCiAqLwpmdW4gc2hvdWxkQWRvcHRTd2lwZVNlbGVjdGlvbihzdGFydFBhZ2U6IEludD8sIGVuZFBhZ2U6IEludCk6IEJvb2xlYW4gPQogICAgc3RhcnRQYWdlICE9IG51bGwgJiYgc3RhcnRQYWdlICE9IGVuZFBhZ2UKCi8qKgogKiBXaGV0aGVyIHRoZSBzZWxlY3Rpb24gaXMgb3JwaGFuZWQg4oCUIGl0cyBpZCByZXNvbHZlcyB0byBubyByb3cg4oCUIHNvIHRoZSBjYXJvdXNlbCBhZG9wdHMgdGhlCiAqIGNhcmQgaXQgaXMgb24gV0lUSE9VVCBzY3JvbGxpbmcsIGJyaW5naW5nIHRoZSBwcmV2aWV3IGhpZ2hsaWdodCBiYWNrIHdpdGhvdXQgeWFua2luZyB0aGUgdXNlcgogKiBvZmYgdGhhdCBjYXJkLiBPcnBoYW5zIGFyZSByb3V0aW5lOiBhdXRvLWJvZHkgaWRzIGFyZSBwb3NpdGlvbi1kZXJpdmVkIGFuZCByZWdlbmVyYXRlIG9uIGV2ZXJ5CiAqIGVkaXQuIEEgbnVsbCBzZWxlY3Rpb24gaXMgbm90IGFuIG9ycGhhbjsgaXQgaXMgdGhlIHN0YXJ0IGNhcmQuCiAqLwpmdW4gc2hvdWxkQWRvcHRDdXJyZW50UGFnZShzZWxlY3RlZFBhZ2U6IEludCk6IEJvb2xlYW4gPSBzZWxlY3RlZFBhZ2UgPT0gTk9fQ0FST1VTRUxfVEFSR0VUCg==
+package com.android.shaftschematic.ui.screen
+
+/**
+ * File: CarouselSelectionSync.kt
+ * Layer: UI → Screen
+ *
+ * The selection ↔ pager-page sync decisions for `ComponentCarouselPager`, extracted from the
+ * `LaunchedEffect`s so they can be unit-tested without a Compose harness.
+ *
+ * The pager's FIRST page is the start card (Overall Length, shaft diameter, project information)
+ * — always page [START_CARD_PAGE], never a component. Component rows follow it in physical order,
+ * so the row at index `i` is page `i + 1`. Every conversion between a selected component id and a
+ * pager page goes through [carouselSelectedPage] / [componentIdForPage]; nothing else adds or
+ * subtracts the start card's page.
+ *
+ * A null selection IS the start card: a new or opened document clears the selection, which lands
+ * the carousel on the start card, and a swipe onto the start card selects nothing.
+ *
+ * Two effects keep selection and pager page in agreement, in opposite directions:
+ *  • selection changed externally (preview tap, add, delete, a warning line) → scroll to it
+ *  • user swiped the pager → adopt the landed page as the selection
+ *
+ * They must not fight — if they do, the result is visible jumping. See the comment
+ * above the initial-load effect in `ComponentCarousel.kt`.
+ */
+
+/** No page matches the selected id: it no longer resolves to a row (an orphaned selection). */
+const val NO_CAROUSEL_TARGET = -1
+
+/** The start card's page — first, whatever the shaft holds. */
+const val START_CARD_PAGE = 0
+
+/** The pager's page count over [rowCount] component rows: the start card plus one per row. */
+fun carouselPageCount(rowCount: Int): Int = rowCount.coerceAtLeast(0) + 1
+
+/**
+ * The page showing [selectedId] among [orderedIds] (the component rows in carousel order):
+ * [START_CARD_PAGE] for no selection, the row's index + 1 for a live id, and
+ * [NO_CAROUSEL_TARGET] for an id that resolves to nothing.
+ *
+ * A selected id that resolves to nothing is normal, not an error: selection survives a
+ * delete, and auto-generated rows come and go as the resolve layer re-runs.
+ */
+fun carouselSelectedPage(orderedIds: List<String>, selectedId: String?): Int {
+    if (selectedId == null) return START_CARD_PAGE
+    val index = orderedIds.indexOfFirst { it == selectedId }
+    return if (index >= 0) index + 1 else NO_CAROUSEL_TARGET
+}
+
+/**
+ * The component id a [page] shows — null for the start card (and for a page past the rows, which
+ * a pager never settles on).
+ */
+fun componentIdForPage(orderedIds: List<String>, page: Int): String? =
+    if (page <= START_CARD_PAGE) null else orderedIds.getOrNull(page - 1)
+
+/**
+ * Whether the pager should animate to [targetPage].
+ *
+ * The offset check matters: a pager parked mid-swipe reports the nearest page as
+ * `currentPage` while still visually settled between two cards, so "already on the right
+ * page" is not sufficient — it must also be squarely on it.
+ */
+fun shouldAnimateToSelection(
+    targetPage: Int,
+    currentPage: Int,
+    currentPageOffsetFraction: Float
+): Boolean =
+    targetPage >= 0 && (currentPage != targetPage || currentPageOffsetFraction != 0f)
+
+/**
+ * Whether a scroll that just started should be treated as user-initiated.
+ *
+ * Only scrolls beginning from the currently-selected page count — the start card's page when
+ * nothing is selected. A scroll starting anywhere else is this component's own
+ * `animateScrollToPage` catching up to a selection change, and adopting its landing page as a
+ * new selection would overwrite the very selection it was chasing.
+ *
+ * An **orphaned** selection ([selectedPage] == [NO_CAROUSEL_TARGET]) also counts as
+ * user-initiated: the follow effect never animates toward a missing row
+ * ([shouldAnimateToSelection] requires a target ≥ 0), so the scroll cannot be our own
+ * catch-up. Without this arm, a selection whose id stops resolving — an auto-body row
+ * whose position-derived id regenerates after an edit — would brick swipe adoption
+ * permanently: swiping would change cards but never update the selection, so the preview
+ * highlight would never follow.
+ */
+fun isUserInitiatedScroll(selectedPage: Int, currentPage: Int): Boolean =
+    selectedPage == NO_CAROUSEL_TARGET || selectedPage == currentPage
+
+/**
+ * Whether a settled user swipe from [startPage] to [endPage] should change the selection.
+ * A swipe that springs back to where it started is not a selection change.
+ */
+fun shouldAdoptSwipeSelection(startPage: Int?, endPage: Int): Boolean =
+    startPage != null && startPage != endPage
+
+/**
+ * Whether the selection is orphaned — its id resolves to no row — so the carousel adopts the
+ * card it is on WITHOUT scrolling, bringing the preview highlight back without yanking the user
+ * off that card. Orphans are routine: auto-body ids are position-derived and regenerate on every
+ * edit. A null selection is not an orphan; it is the start card.
+ */
+fun shouldAdoptCurrentPage(selectedPage: Int): Boolean = selectedPage == NO_CAROUSEL_TARGET

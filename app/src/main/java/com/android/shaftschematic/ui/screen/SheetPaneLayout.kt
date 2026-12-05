@@ -1,1 +1,147 @@
-Ly8gZmlsZTogYXBwL3NyYy9tYWluL2phdmEvY29tL2FuZHJvaWQvc2hhZnRzY2hlbWF0aWMvdWkvc2NyZWVuL1NoZWV0UGFuZUxheW91dC5rdApwYWNrYWdlIGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnVpLnNjcmVlbgoKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQXJyYW5nZW1lbnQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQ29sdW1uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkNvbHVtblNjb3BlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LlJvdwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5hc3BlY3RSYXRpbwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5maWxsTWF4SGVpZ2h0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmZpbGxNYXhXaWR0aAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5oZWlnaHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuaGVpZ2h0SW4KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQucGFkZGluZwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC53cmFwQ29udGVudFdpZHRoCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ucmVtZW1iZXJTY3JvbGxTdGF0ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnZlcnRpY2FsU2Nyb2xsCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5WZXJ0aWNhbERpdmlkZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuUmVhZE9ubHlDb21wb3NhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLkFsaWdubWVudAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5wbGF0Zm9ybS5Mb2NhbENvbmZpZ3VyYXRpb24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucGxhdGZvcm0udGVzdFRhZwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LmRwCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5hZGFwdGl2ZS5XaW5kb3dXaWR0aENsYXNzCgovKioKICogVGhlIHNoYXJlZCB3aW5kb3ctd2lkdGggc2tlbGV0b24gYmVoaW5kIHRoZSB0aHJlZSBzaGVldCB0YWJzIChSdW5vdXQsIFdlYXIsIFVuZGVyY3V0KS4KICoKICogRWFjaCBvZiB0aG9zZSB0YWJzIGlzIGEgZHJhd2luZyBwbHVzIHRoZSBjb250cm9scyB0aGF0IHNoYXBlIGl0LiBUaGUgY29udGVudCBpcyBpZGVudGljYWwgYXQKICogZXZlcnkgd2lkdGgg4oCUIE9ORSBzZXQgb2YgY29tcG9zYWJsZXMsIGNhbGxlZCBmcm9tIGJvdGggYnJhbmNoZXMg4oCUIGFuZCBvbmx5IHRoZSBza2VsZXRvbgogKiBjaGFuZ2VzOiBhIHBob25lIHN0YWNrcyBjYW52YXMgb3ZlciBjb250cm9scywgYSB0YWJsZXQgc3RhbmRzIHRoZW0gc2lkZSBieSBzaWRlLiBEdXBsaWNhdGluZwogKiB0aGUgYmxvY2tzIHBlciBicmFuY2ggaXMgd2hhdCBsZXRzIGEgcGhvbmUgYW5kIGEgdGFibGV0IGRyaWZ0LCBzbyBub3RoaW5nIGhlcmUgcmVuZGVycwogKiBjb250ZW50IG9mIGl0cyBvd24uCiAqCiAqIFNlZSBgZG9jcy9jb250cmFjdHMvQWRhcHRpdmUubWRgLgogKi8KCi8qKiBUaGUgaGlzdG9yaWNhbCBwaG9uZSBzdHJpcDogYSBzaGFmdCBkcmF3biBhY3Jvc3MgYSAyMDAgZHAgYmFuZC4gKi8KcHJpdmF0ZSB2YWwgU0hFRVRfQ0FOVkFTX0NPTVBBQ1RfSEVJR0hUID0gMjAwLmRwCgovKioKICogQ2FudmFzIGhlaWdodCBvbiBhIE1FRElVTSB3aW5kb3cuIEEgNjAw4oCTODQwIGRwIGNvbHVtbiBkcmF3cyB0aGUgc2hhZnQgbmVhcmx5IHR3aWNlIGFzIHdpZGUKICogYXMgYSBwaG9uZSdzLCBhbmQgYXQgdGhlIHBob25lJ3MgaGVpZ2h0IHRoZSBwcm9maWxlIGZsYXR0ZW5zIGludG8gYSBydWxlLgogKi8KcHJpdmF0ZSB2YWwgU0hFRVRfQ0FOVkFTX01FRElVTV9IRUlHSFQgPSAyODAuZHAKCi8qKiBUYWxsZXN0IHRoZSBjYW52YXMgZ3Jvd3MgaW4gYSB0d28tcGFuZSBsYXlvdXQg4oCUIHBhc3QgdGhpcyBpdCBjcm93ZHMgb3V0IHRoZSBwYW5lJ3MgY29udHJvbHMuICovCnByaXZhdGUgdmFsIFNIRUVUX0NBTlZBU19QQU5FX01BWF9IRUlHSFQgPSA0MjAuZHAKCi8qKgogKiBTaGFyZSBvZiB0aGUgV0lORE9XIGhlaWdodCB0aGUgcGlubmVkIGNhbnZhcyBtYXkgdGFrZSwgYXMgYSBzZWNvbmQgY2FwIHVuZGVyCiAqIFtTSEVFVF9DQU5WQVNfUEFORV9NQVhfSEVJR0hUXS4gQSB2ZXJ5IHdpZGUsIHNob3J0IHdpbmRvdyAoYSByZXNpemVkIGRlc2t0b3Agb3IgQ2hyb21lYm9vawogKiBmcmFtZSkgc29sdmVzIHRoZSBhc3BlY3QgcmF0aW8gdG8gdGhlIGZsYXQgY2FwIGFuZCB3b3VsZCBsZWF2ZSB0aGUgcGFuZSdzIHNjcm9sbGluZyBoYWxmCiAqIG5vdGhpbmcgYXQgYWxsIOKAlCB0aGUgcHJpbnQgYnV0dG9ucyB1bmRlciB0aGUgZHJhd2luZyB3b3VsZCBiZSB1bnJlYWNoYWJsZS4KICovCnByaXZhdGUgY29uc3QgdmFsIFNIRUVUX0NBTlZBU19QQU5FX01BWF9IRUlHSFRfRlJBQyA9IDAuNTVmCgovKiogQ2FudmFzIHByb3BvcnRpb24gaW4gYSB0d28tcGFuZSBsYXlvdXQ6IHdpZGUgZW5vdWdoIGZvciBhIGxvbmcgc2hhZnQsIHRhbGwgZW5vdWdoIHRvIHJlYWQuICovCnByaXZhdGUgY29uc3QgdmFsIFNIRUVUX0NBTlZBU19QQU5FX0FTUEVDVCA9IDEuNmYKCi8qKiBUd28tcGFuZSBzcGxpdDogdGhlIGRyYXdpbmcgdGFrZXMgdGhlIGxhcmdlciBzaGFyZSwgaXRzIGNvbnRyb2xzIHRoZSByZXN0LiAqLwppbnRlcm5hbCBjb25zdCB2YWwgU0hFRVRfUEFORV9DQU5WQVNfV0VJR0hUID0gMC41NWYKaW50ZXJuYWwgY29uc3QgdmFsIFNIRUVUX1BBTkVfQ09OVFJPTFNfV0VJR0hUID0gMC40NWYKCi8qKiBUZXN0IHRhZyBvbiB0aGUgbGVmdCAoZHJhd2luZyArIG91dHB1dCBhY3Rpb25zKSBwYW5lIG9mIGEgdHdvLXBhbmUgc2hlZXQgdGFiLiAqLwppbnRlcm5hbCBjb25zdCB2YWwgU0hFRVRfUEFORV9DQU5WQVNfVEFHID0gInNoZWV0X3BhbmVfY2FudmFzIgoKLyoqIFRlc3QgdGFnIG9uIHRoZSByaWdodCAoY29udHJvbHMpIHBhbmUgb2YgYSB0d28tcGFuZSBzaGVldCB0YWIuICovCmludGVybmFsIGNvbnN0IHZhbCBTSEVFVF9QQU5FX0NPTlRST0xTX1RBRyA9ICJzaGVldF9wYW5lX2NvbnRyb2xzIgoKLyoqCiAqIFRoZSBzaXplIG1vZGlmaWVyIGZvciBhIHNoZWV0IHRhYidzIGNhbnZhcyBib3ggYXQgW3dpZHRoQ2xhc3NdIOKAlCB0aGUgT05FIHBsYWNlIHRoZSB0aHJlZSB0YWJzCiAqIHRha2UgdGhlaXIgY2FudmFzIGRpbWVuc2lvbnMgZnJvbSwgc28gdGhleSBjYW4gbmV2ZXIgZGlzYWdyZWUuCiAqCiAqIENPTVBBQ1QgYW5kIE1FRElVTSBnaXZlIHRoZSBib3ggYSBmaXhlZCBoZWlnaHQgYW5kIHRoZSBmdWxsIGNvbHVtbiB3aWR0aC4gRVhQQU5ERUQgc2l6ZXMgaXQgYnkKICogcHJvcG9ydGlvbiBpbnN0ZWFkOiB0aGUgcGFuZSdzIHdpZHRoIGlzIHRoZSBmcmVlIHZhcmlhYmxlIHRoZXJlLCBhbmQgYSBmaXhlZCBoZWlnaHQgd291bGQgcHJpbnQKICogdGhlIHNhbWUgZmxhdCBzdHJpcCBhIHBob25lIGdldHMuIGB3cmFwQ29udGVudFdpZHRoYCBjb21lcyBmaXJzdCBzbyB0aGUgYXNwZWN0IHNvbHZlIGlzIGZyZWUgdG8KICogZmFsbCBiYWNrIHRvIHRoZSBoZWlnaHQgY2FwIG9uIGEgd2lkZSBwYW5lIGFuZCBzdGlsbCBjZW50cmUgd2hhdCBpdCBwcm9kdWNlcy4KICovCkBDb21wb3NhYmxlCkBSZWFkT25seUNvbXBvc2FibGUKaW50ZXJuYWwgZnVuIHNoZWV0Q2FudmFzTW9kaWZpZXIod2lkdGhDbGFzczogV2luZG93V2lkdGhDbGFzcyk6IE1vZGlmaWVyID0gd2hlbiAod2lkdGhDbGFzcykgewogICAgV2luZG93V2lkdGhDbGFzcy5DT01QQUNUIC0+IE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpLmhlaWdodChTSEVFVF9DQU5WQVNfQ09NUEFDVF9IRUlHSFQpCiAgICBXaW5kb3dXaWR0aENsYXNzLk1FRElVTSAtPiBNb2RpZmllci5maWxsTWF4V2lkdGgoKS5oZWlnaHQoU0hFRVRfQ0FOVkFTX01FRElVTV9IRUlHSFQpCiAgICBXaW5kb3dXaWR0aENsYXNzLkVYUEFOREVEIC0+IE1vZGlmaWVyCiAgICAgICAgLmZpbGxNYXhXaWR0aCgpCiAgICAgICAgLndyYXBDb250ZW50V2lkdGgoQWxpZ25tZW50LkNlbnRlckhvcml6b250YWxseSkKICAgICAgICAuaGVpZ2h0SW4oCiAgICAgICAgICAgIG1heCA9IG1pbk9mKAogICAgICAgICAgICAgICAgU0hFRVRfQ0FOVkFTX1BBTkVfTUFYX0hFSUdIVCwKICAgICAgICAgICAgICAgIExvY2FsQ29uZmlndXJhdGlvbi5jdXJyZW50LnNjcmVlbkhlaWdodERwLmRwICogU0hFRVRfQ0FOVkFTX1BBTkVfTUFYX0hFSUdIVF9GUkFDLAogICAgICAgICAgICApLAogICAgICAgICkKICAgICAgICAuYXNwZWN0UmF0aW8oU0hFRVRfQ0FOVkFTX1BBTkVfQVNQRUNUKQp9CgovKioKICogVGhlIEVYUEFOREVEIHNrZWxldG9uOiB0aGUgZHJhd2luZyBhbmQgdGhlIGFjdGlvbnMgdGhhdCBwcmludCBpdCBvbiB0aGUgbGVmdCwgZXZlcnl0aGluZyB0aGF0CiAqIHNoYXBlcyBpdCBvbiB0aGUgcmlnaHQsIGEgcnVsZSBiZXR3ZWVuLgogKgogKiBbcGlubmVkQ2FudmFzXSBzdGF5cyBPVVQgb2YgdGhlIGxlZnQgcGFuZSdzIHNjcm9sbCDigJQgdGhlIHdob2xlIHBvaW50IG9mIHRoZSBjb250cm9scyBvcHBvc2l0ZQogKiBpdCBpcyB3YXRjaGluZyB0aGUgZHJhd2luZyBjaGFuZ2UsIHNvIHRoZSBkcmF3aW5nIG1heSBuZXZlciBzY3JvbGwgYXdheS4gW2NhbnZhc1BhbmVTY3JvbGxpbmddCiAqICh0aGUgdGFiJ3MgZXhwbGFuYXRvcnkgbGluZSwgdGhlIGJsYW5rLWRyYWZ0IHN3aXRjaCwgdGhlIGV4cG9ydCBnYXRlIGFuZCB0aGUgYWN0aW9uIGJ1dHRvbnMpCiAqIHNjcm9sbHMgdW5kZXIgaXQgd2hlbiB0aGUgcGFuZSBpcyBzaG9ydC4gVGhlIHR3byBwYW5lcyBzY3JvbGwgaW5kZXBlbmRlbnRseS4KICovCkBDb21wb3NhYmxlCmludGVybmFsIGZ1biBDb2x1bW5TY29wZS5TaGVldFR3b1BhbmUoCiAgICBwaW5uZWRDYW52YXM6IEBDb21wb3NhYmxlIENvbHVtblNjb3BlLigpIC0+IFVuaXQsCiAgICBjYW52YXNQYW5lU2Nyb2xsaW5nOiBAQ29tcG9zYWJsZSBDb2x1bW5TY29wZS4oKSAtPiBVbml0LAogICAgY29udHJvbHNQYW5lOiBAQ29tcG9zYWJsZSBDb2x1bW5TY29wZS4oKSAtPiBVbml0LAopIHsKICAgIFJvdyhtb2RpZmllciA9IE1vZGlmaWVyLndlaWdodCgxZikuZmlsbE1heFdpZHRoKCkpIHsKICAgICAgICBDb2x1bW4oCiAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIKICAgICAgICAgICAgICAgIC53ZWlnaHQoU0hFRVRfUEFORV9DQU5WQVNfV0VJR0hUKQogICAgICAgICAgICAgICAgLmZpbGxNYXhIZWlnaHQoKQogICAgICAgICAgICAgICAgLnRlc3RUYWcoU0hFRVRfUEFORV9DQU5WQVNfVEFHKSwKICAgICAgICApIHsKICAgICAgICAgICAgQ29sdW1uKAogICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5maWxsTWF4V2lkdGgoKS5wYWRkaW5nKDE2LmRwKSwKICAgICAgICAgICAgICAgIHZlcnRpY2FsQXJyYW5nZW1lbnQgPSBBcnJhbmdlbWVudC5zcGFjZWRCeSg4LmRwKSwKICAgICAgICAgICAgICAgIGNvbnRlbnQgPSBwaW5uZWRDYW52YXMsCiAgICAgICAgICAgICkKICAgICAgICAgICAgQ29sdW1uKAogICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllcgogICAgICAgICAgICAgICAgICAgIC53ZWlnaHQoMWYpCiAgICAgICAgICAgICAgICAgICAgLmZpbGxNYXhXaWR0aCgpCiAgICAgICAgICAgICAgICAgICAgLnZlcnRpY2FsU2Nyb2xsKHJlbWVtYmVyU2Nyb2xsU3RhdGUoKSkKICAgICAgICAgICAgICAgICAgICAucGFkZGluZyhzdGFydCA9IDE2LmRwLCBlbmQgPSAxNi5kcCwgYm90dG9tID0gMTYuZHApLAogICAgICAgICAgICAgICAgdmVydGljYWxBcnJhbmdlbWVudCA9IEFycmFuZ2VtZW50LnNwYWNlZEJ5KDE2LmRwKSwKICAgICAgICAgICAgICAgIGNvbnRlbnQgPSBjYW52YXNQYW5lU2Nyb2xsaW5nLAogICAgICAgICAgICApCiAgICAgICAgfQogICAgICAgIFZlcnRpY2FsRGl2aWRlcigpCiAgICAgICAgQ29sdW1uKAogICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyCiAgICAgICAgICAgICAgICAud2VpZ2h0KFNIRUVUX1BBTkVfQ09OVFJPTFNfV0VJR0hUKQogICAgICAgICAgICAgICAgLmZpbGxNYXhIZWlnaHQoKQogICAgICAgICAgICAgICAgLnZlcnRpY2FsU2Nyb2xsKHJlbWVtYmVyU2Nyb2xsU3RhdGUoKSkKICAgICAgICAgICAgICAgIC5wYWRkaW5nKDE2LmRwKQogICAgICAgICAgICAgICAgLnRlc3RUYWcoU0hFRVRfUEFORV9DT05UUk9MU19UQUcpLAogICAgICAgICAgICB2ZXJ0aWNhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnkoMTYuZHApLAogICAgICAgICAgICBjb250ZW50ID0gY29udHJvbHNQYW5lLAogICAgICAgICkKICAgIH0KfQo=
+// file: app/src/main/java/com/android/shaftschematic/ui/screen/SheetPaneLayout.kt
+package com.android.shaftschematic.ui.screen
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ColumnScope
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.aspectRatio
+import androidx.compose.foundation.layout.fillMaxHeight
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.wrapContentWidth
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.VerticalDivider
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.ReadOnlyComposable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalConfiguration
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.unit.dp
+import com.android.shaftschematic.ui.adaptive.WindowWidthClass
+
+/**
+ * The shared window-width skeleton behind the three sheet tabs (Runout, Wear, Undercut).
+ *
+ * Each of those tabs is a drawing plus the controls that shape it. The content is identical at
+ * every width — ONE set of composables, called from both branches — and only the skeleton
+ * changes: a phone stacks canvas over controls, a tablet stands them side by side. Duplicating
+ * the blocks per branch is what lets a phone and a tablet drift, so nothing here renders
+ * content of its own.
+ *
+ * See `docs/contracts/Adaptive.md`.
+ */
+
+/** The historical phone strip: a shaft drawn across a 200 dp band. */
+private val SHEET_CANVAS_COMPACT_HEIGHT = 200.dp
+
+/**
+ * Canvas height on a MEDIUM window. A 600–840 dp column draws the shaft nearly twice as wide
+ * as a phone's, and at the phone's height the profile flattens into a rule.
+ */
+private val SHEET_CANVAS_MEDIUM_HEIGHT = 280.dp
+
+/** Tallest the canvas grows in a two-pane layout — past this it crowds out the pane's controls. */
+private val SHEET_CANVAS_PANE_MAX_HEIGHT = 420.dp
+
+/**
+ * Share of the WINDOW height the pinned canvas may take, as a second cap under
+ * [SHEET_CANVAS_PANE_MAX_HEIGHT]. A very wide, short window (a resized desktop or Chromebook
+ * frame) solves the aspect ratio to the flat cap and would leave the pane's scrolling half
+ * nothing at all — the print buttons under the drawing would be unreachable.
+ */
+private const val SHEET_CANVAS_PANE_MAX_HEIGHT_FRAC = 0.55f
+
+/** Canvas proportion in a two-pane layout: wide enough for a long shaft, tall enough to read. */
+private const val SHEET_CANVAS_PANE_ASPECT = 1.6f
+
+/** Two-pane split: the drawing takes the larger share, its controls the rest. */
+internal const val SHEET_PANE_CANVAS_WEIGHT = 0.55f
+internal const val SHEET_PANE_CONTROLS_WEIGHT = 0.45f
+
+/** Test tag on the left (drawing + output actions) pane of a two-pane sheet tab. */
+internal const val SHEET_PANE_CANVAS_TAG = "sheet_pane_canvas"
+
+/** Test tag on the right (controls) pane of a two-pane sheet tab. */
+internal const val SHEET_PANE_CONTROLS_TAG = "sheet_pane_controls"
+
+/**
+ * The size modifier for a sheet tab's canvas box at [widthClass] — the ONE place the three tabs
+ * take their canvas dimensions from, so they can never disagree.
+ *
+ * COMPACT and MEDIUM give the box a fixed height and the full column width. EXPANDED sizes it by
+ * proportion instead: the pane's width is the free variable there, and a fixed height would print
+ * the same flat strip a phone gets. `wrapContentWidth` comes first so the aspect solve is free to
+ * fall back to the height cap on a wide pane and still centre what it produces.
+ */
+@Composable
+@ReadOnlyComposable
+internal fun sheetCanvasModifier(widthClass: WindowWidthClass): Modifier = when (widthClass) {
+    WindowWidthClass.COMPACT -> Modifier.fillMaxWidth().height(SHEET_CANVAS_COMPACT_HEIGHT)
+    WindowWidthClass.MEDIUM -> Modifier.fillMaxWidth().height(SHEET_CANVAS_MEDIUM_HEIGHT)
+    WindowWidthClass.EXPANDED -> Modifier
+        .fillMaxWidth()
+        .wrapContentWidth(Alignment.CenterHorizontally)
+        .heightIn(
+            max = minOf(
+                SHEET_CANVAS_PANE_MAX_HEIGHT,
+                LocalConfiguration.current.screenHeightDp.dp * SHEET_CANVAS_PANE_MAX_HEIGHT_FRAC,
+            ),
+        )
+        .aspectRatio(SHEET_CANVAS_PANE_ASPECT)
+}
+
+/**
+ * The EXPANDED skeleton: the drawing and the actions that print it on the left, everything that
+ * shapes it on the right, a rule between.
+ *
+ * [pinnedCanvas] stays OUT of the left pane's scroll — the whole point of the controls opposite
+ * it is watching the drawing change, so the drawing may never scroll away. [canvasPaneScrolling]
+ * (the tab's explanatory line, the blank-draft switch, the export gate and the action buttons)
+ * scrolls under it when the pane is short. The two panes scroll independently.
+ */
+@Composable
+internal fun ColumnScope.SheetTwoPane(
+    pinnedCanvas: @Composable ColumnScope.() -> Unit,
+    canvasPaneScrolling: @Composable ColumnScope.() -> Unit,
+    controlsPane: @Composable ColumnScope.() -> Unit,
+) {
+    Row(modifier = Modifier.weight(1f).fillMaxWidth()) {
+        Column(
+            modifier = Modifier
+                .weight(SHEET_PANE_CANVAS_WEIGHT)
+                .fillMaxHeight()
+                .testTag(SHEET_PANE_CANVAS_TAG),
+        ) {
+            Column(
+                modifier = Modifier.fillMaxWidth().padding(16.dp),
+                verticalArrangement = Arrangement.spacedBy(8.dp),
+                content = pinnedCanvas,
+            )
+            Column(
+                modifier = Modifier
+                    .weight(1f)
+                    .fillMaxWidth()
+                    .verticalScroll(rememberScrollState())
+                    .padding(start = 16.dp, end = 16.dp, bottom = 16.dp),
+                verticalArrangement = Arrangement.spacedBy(16.dp),
+                content = canvasPaneScrolling,
+            )
+        }
+        VerticalDivider()
+        Column(
+            modifier = Modifier
+                .weight(SHEET_PANE_CONTROLS_WEIGHT)
+                .fillMaxHeight()
+                .verticalScroll(rememberScrollState())
+                .padding(16.dp)
+                .testTag(SHEET_PANE_CONTROLS_TAG),
+            verticalArrangement = Arrangement.spacedBy(16.dp),
+            content = controlsPane,
+        )
+    }
+}

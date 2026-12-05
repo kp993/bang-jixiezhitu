@@ -1,1 +1,24 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsCgovKioKICogU2l6ZSBvZiB0aGUgZWRpdG9yIHByZXZpZXcncyBkaW1lbnNpb24tcmFpbCB2YWx1ZXMg4oCUIFNldHRpbmdzIOKGkiBFZGl0b3IgU2NyZWVuIGFuZCB0aGUgZWRpdG9yJ3MKICogUHJldmlldyBvcHRpb25zIHNoZWV0LCAiRGltZW5zaW9uIHRleHQgc2l6ZTogU21hbGwgfCBNZWRpdW0gfCBMYXJnZSIgKG9uLWRldmljZSByZXF1ZXN0KS4KICoKICogQSBkZXZpY2UgcHJlZmVyZW5jZSBmb3IgdGhlIG9uLXNjcmVlbiBwcmV2aWV3IG9ubHk6IG5vIGRvY3VtZW50IGNhcnJpZXMgaXQsIGEgRHJhd2luZyBwcm9maWxlCiAqIGRvZXMgbm90IGNhcHR1cmUgaXQsIGFuZCBubyBQREYgY29tcG9zZXIgcmVhZHMgaXQg4oCUIHRoZSBwcmludGVkIHNoZWV0cyBrZWVwIHRoZWlyIG93bgogKiAiRGltZW5zaW9uIHRleHQgc2l6ZSIgKGBQZGZQcmVmcy5kaW1UZXh0U2NhbGVgKS4gW2ZhY3Rvcl0gbXVsdGlwbGllcyB0aGUgcHJldmlldyByYWlscycgdmFsdWUKICogc2l6ZSBhbmQgdGhlIGxhbmUgcGl0Y2ggdGhhdCBncm93cyB3aXRoIGl0OyBNZWRpdW0gaXMgdGhlIHByZXZpZXcncyBoaXN0b3JpY2FsIHNpemUuCiAqIFN0b3JlZCBieSBOQU1FOyBhbiB1bmtub3duIG9yIG1pc3NpbmcgbmFtZSByZWFkcyBhcyBbRGVmYXVsdF0uCiAqLwplbnVtIGNsYXNzIFByZXZpZXdEaW1UZXh0U2l6ZSh2YWwgZmFjdG9yOiBGbG9hdCwgdmFsIGxhYmVsOiBTdHJpbmcpIHsKICAgIFNNQUxMKDAuOGYsICJTbWFsbCIpLAogICAgTUVESVVNKDFmLCAiTWVkaXVtIiksCiAgICBMQVJHRSgxLjI1ZiwgIkxhcmdlIik7CgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgdmFsIERlZmF1bHQ6IFByZXZpZXdEaW1UZXh0U2l6ZSA9IE1FRElVTQoKICAgICAgICBmdW4gZnJvbU5hbWUocmF3OiBTdHJpbmc/KTogUHJldmlld0RpbVRleHRTaXplID0KICAgICAgICAgICAgZW50cmllcy5maXJzdE9yTnVsbCB7IGl0Lm5hbWUgPT0gcmF3IH0gPzogRGVmYXVsdAogICAgfQp9Cg==
+package com.android.shaftschematic.util
+
+/**
+ * Size of the editor preview's dimension-rail values — Settings → Editor Screen and the editor's
+ * Preview options sheet, "Dimension text size: Small | Medium | Large" (on-device request).
+ *
+ * A device preference for the on-screen preview only: no document carries it, a Drawing profile
+ * does not capture it, and no PDF composer reads it — the printed sheets keep their own
+ * "Dimension text size" (`PdfPrefs.dimTextScale`). [factor] multiplies the preview rails' value
+ * size and the lane pitch that grows with it; Medium is the preview's historical size.
+ * Stored by NAME; an unknown or missing name reads as [Default].
+ */
+enum class PreviewDimTextSize(val factor: Float, val label: String) {
+    SMALL(0.8f, "Small"),
+    MEDIUM(1f, "Medium"),
+    LARGE(1.25f, "Large");
+
+    companion object {
+        val Default: PreviewDimTextSize = MEDIUM
+
+        fun fromName(raw: String?): PreviewDimTextSize =
+            entries.firstOrNull { it.name == raw } ?: Default
+    }
+}

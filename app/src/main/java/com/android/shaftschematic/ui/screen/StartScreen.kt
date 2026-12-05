@@ -1,1 +1,305 @@
-Ly8gZmlsZTogYXBwL3NyYy9tYWluL2phdmEvY29tL2FuZHJvaWQvc2hhZnRzY2hlbWF0aWMvdWkvc2NyZWVuL1N0YXJ0U2NyZWVuLmt0CnBhY2thZ2UgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudWkuc2NyZWVuCgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmNsaWNrYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5BcnJhbmdlbWVudAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Db2x1bW4KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuUm93CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmZpbGxNYXhTaXplCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmZpbGxNYXhXaWR0aAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5wYWRkaW5nCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LnNpemUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5yZW1lbWJlclNjcm9sbFN0YXRlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24udmVydGljYWxTY3JvbGwKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwuaWNvbnMuSWNvbnMKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwuaWNvbnMuYXV0b21pcnJvcmVkLmZpbGxlZC5LZXlib2FyZEFycm93UmlnaHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwuaWNvbnMuZmlsbGVkLkNsb3NlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5BbGVydERpYWxvZwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuQnV0dG9uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5DYXJkCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5DYXJkRGVmYXVsdHMKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkhvcml6b250YWxEaXZpZGVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5JY29uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5JY29uQnV0dG9uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5NYXRlcmlhbFRoZW1lCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5PdXRsaW5lZEJ1dHRvbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuVGV4dAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuVGV4dEJ1dHRvbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5nZXRWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLm11dGFibGVTdGF0ZU9mCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUucmVtZW1iZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5zZXRWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5BbGlnbm1lbnQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuTW9kaWZpZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucGxhdGZvcm0udGVzdFRhZwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS50ZXh0LnN0eWxlLlRleHRPdmVyZmxvdwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LmRwCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5kYXRhLkF1dG9zYXZlTWFuYWdlcgppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZG9jLnN0cmlwU2hhZnREb2NFeHRlbnNpb24KaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnVpLmJhbmcuQmFuZ0FkQmFubmVyCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsLkRvY3VtZW50TmFtaW5nCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5hZGFwdGl2ZS5yZWFkYWJsZVdpZHRoCgovKioKICogU3RhcnRTY3JlZW4KICoKICogUHVycG9zZQogKiBTaW1wbGUgaHViIHdpdGggTmV3LCBPcGVuIChpbnRlcm5hbCksIFNldHRpbmdzLCBhbmQgSGVscC4KICoKICogQ29udHJhY3QKICogLSBFbWl0cyBuYXZpZ2F0aW9uIGludGVudHMgb25seS4KICogLSBEb2VzIG5vdCB0b3VjaCBWaWV3TW9kZWwgb3Igc3RvcmFnZSBkaXJlY3RseS4KICovCkBDb21wb3NhYmxlCmZ1biBTdGFydFNjcmVlbigKICAgIG9uTmV3OiAoKSAtPiBVbml0LAogICAgb25PcGVuOiAoKSAtPiBVbml0LAogICAgb25TZXR0aW5nczogKCkgLT4gVW5pdCwKICAgIC8qKiBPcGVuIHRoZSBIZWxwICYgRkFRIHNjcmVlbiDigJQgYSB0b3AtbGV2ZWwgZW50cnksIG5ldmVyIG9ubHkgYmVoaW5kIFNldHRpbmdzLiAqLwogICAgb25IZWxwOiAoKSAtPiBVbml0ID0ge30sCiAgICBvblNlbmRGZWVkYmFjazogKCkgLT4gVW5pdCwKICAgIG9uT3BlblRlbXBsYXRlczogKCkgLT4gVW5pdCA9IHt9LAogICAgZHJhZnRzOiBMaXN0PEF1dG9zYXZlTWFuYWdlci5EcmFmdEVudHJ5PiA9IGVtcHR5TGlzdCgpLAogICAgb25Db250aW51ZURyYWZ0OiAoKFN0cmluZykgLT4gVW5pdCk/ID0gbnVsbCwKICAgIG9uRGlzY2FyZERyYWZ0OiAoKFN0cmluZykgLT4gVW5pdCk/ID0gbnVsbCwKICAgIHJlY2VudEZpbGVzOiBMaXN0PFBhaXI8U3RyaW5nLCBMb25nPj4gPSBlbXB0eUxpc3QoKSwKICAgIG9uT3BlblJlY2VudDogKChTdHJpbmcpIC0+IFVuaXQpPyA9IG51bGwsCikgewogICAgdmFsIG5vd01zID0gU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCkKCiAgICAvLyBQZW5kaW5nIGRpc2NhcmQgY29uZmlybWF0aW9uIChkZXN0cnVjdGl2ZSDihpIgY29uZmlybSBiZWZvcmUgcmVtb3ZpbmcpLgogICAgdmFyIHBlbmRpbmdEaXNjYXJkSWQgYnkgcmVtZW1iZXIgeyBtdXRhYmxlU3RhdGVPZjxTdHJpbmc/PihudWxsKSB9CiAgICBpZiAocGVuZGluZ0Rpc2NhcmRJZCAhPSBudWxsICYmIG9uRGlzY2FyZERyYWZ0ICE9IG51bGwpIHsKICAgICAgICB2YWwgaWQgPSBwZW5kaW5nRGlzY2FyZElkISEKICAgICAgICBBbGVydERpYWxvZygKICAgICAgICAgICAgb25EaXNtaXNzUmVxdWVzdCA9IHsgcGVuZGluZ0Rpc2NhcmRJZCA9IG51bGwgfSwKICAgICAgICAgICAgdGl0bGUgPSB7IFRleHQoIkRpc2NhcmQgdGhpcyBkcmFmdD8iKSB9LAogICAgICAgICAgICB0ZXh0ID0geyBUZXh0KCJUaGlzIHVuc2F2ZWQgZHJhZnQgd2lsbCBiZSBwZXJtYW5lbnRseSByZW1vdmVkLiIpIH0sCiAgICAgICAgICAgIGNvbmZpcm1CdXR0b24gPSB7CiAgICAgICAgICAgICAgICBUZXh0QnV0dG9uKG9uQ2xpY2sgPSB7CiAgICAgICAgICAgICAgICAgICAgcGVuZGluZ0Rpc2NhcmRJZCA9IG51bGwKICAgICAgICAgICAgICAgICAgICBvbkRpc2NhcmREcmFmdChpZCkKICAgICAgICAgICAgICAgIH0pIHsgVGV4dCgiRGlzY2FyZCIpIH0KICAgICAgICAgICAgfSwKICAgICAgICAgICAgZGlzbWlzc0J1dHRvbiA9IHsKICAgICAgICAgICAgICAgIFRleHRCdXR0b24ob25DbGljayA9IHsgcGVuZGluZ0Rpc2NhcmRJZCA9IG51bGwgfSkgeyBUZXh0KCJDYW5jZWwiKSB9CiAgICAgICAgICAgIH0KICAgICAgICApCiAgICB9CgogICAgLy8gU2Nyb2xsYWJsZTogd2l0aCBkcmFmdHMgKyByZWNlbnRzIHNob3dpbmcsIHRoZSB0aXRsZSBhbmQgdGhlIGxhc3QgYnV0dG9ucyBvdmVycnVuIGEKICAgIC8vIHNtYWxsIHBob25lJ3MgaGVpZ2h0LCBhbmQgYSBjZW50ZXJlZCBub24tc2Nyb2xsaW5nIGNvbHVtbiB3b3VsZCBjbGlwIEJPVEggZW5kcyB3aXRoIG5vCiAgICAvLyB3YXkgdG8gcmVhY2ggU2V0dGluZ3MuIENlbnRlclZlcnRpY2FsbHkgc3RpbGwgY2VudGVycyB3aGVuIHRoZSBjb250ZW50IGZpdHMuCiAgICBDb2x1bW4oCiAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllcgogICAgICAgICAgICAuZmlsbE1heFNpemUoKQogICAgICAgICAgICAudmVydGljYWxTY3JvbGwocmVtZW1iZXJTY3JvbGxTdGF0ZSgpKQogICAgICAgICAgICAucmVhZGFibGVXaWR0aCgpCiAgICAgICAgICAgIC5wYWRkaW5nKDI0LmRwKSwKICAgICAgICB2ZXJ0aWNhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnkoMTYuZHAsIEFsaWdubWVudC5DZW50ZXJWZXJ0aWNhbGx5KSwKICAgICAgICBob3Jpem9udGFsQWxpZ25tZW50ID0gQWxpZ25tZW50LkNlbnRlckhvcml6b250YWxseQogICAgKSB7CiAgICAgICAgVGV4dCgi6YKm5py65qKw5Yi25Zu+Iiwgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkuaGVhZGxpbmVNZWRpdW0pCiAgICAgICAgQmFuZ0FkQmFubmVyKCkKCiAgICAgICAgdmFsIHNob3duRHJhZnRzID0gZHJhZnRzLnRha2UoMykKICAgICAgICBpZiAoc2hvd25EcmFmdHMuaXNOb3RFbXB0eSgpICYmIG9uQ29udGludWVEcmFmdCAhPSBudWxsICYmIG9uRGlzY2FyZERyYWZ0ICE9IG51bGwpIHsKICAgICAgICAgICAgQ29sdW1uKG1vZGlmaWVyID0gTW9kaWZpZXIuZmlsbE1heFdpZHRoKCkpIHsKICAgICAgICAgICAgICAgIFRleHQoCiAgICAgICAgICAgICAgICAgICAgIlVuc2F2ZWQgZHJhZnRzIiwKICAgICAgICAgICAgICAgICAgICBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5sYWJlbFNtYWxsLAogICAgICAgICAgICAgICAgICAgIGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2VWYXJpYW50LAogICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIucGFkZGluZyhib3R0b20gPSA0LmRwKQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgQ2FyZCgKICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpLAogICAgICAgICAgICAgICAgICAgIGNvbG9ycyA9IENhcmREZWZhdWx0cy5jYXJkQ29sb3JzKAogICAgICAgICAgICAgICAgICAgICAgICBjb250YWluZXJDb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUuc3VyZmFjZVZhcmlhbnQKICAgICAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgICAgIHNoYXBlID0gTWF0ZXJpYWxUaGVtZS5zaGFwZXMubWVkaXVtLAogICAgICAgICAgICAgICAgKSB7CiAgICAgICAgICAgICAgICAgICAgc2hvd25EcmFmdHMuZm9yRWFjaEluZGV4ZWQgeyBpZHgsIGVudHJ5IC0+CiAgICAgICAgICAgICAgICAgICAgICAgIGlmIChpZHggPiAwKSBIb3Jpem9udGFsRGl2aWRlcigKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vdXRsaW5lVmFyaWFudCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIucGFkZGluZyhob3Jpem9udGFsID0gMTIuZHApCiAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICAgICAgdmFsIHRpdGxlID0gZHJhZnRSb3dUaXRsZShlbnRyeSkKICAgICAgICAgICAgICAgICAgICAgICAgLy8gQSByb3cgdGl0bGVkIGZyb20gdGhlIGRyYWZ0J3Mgb3duIGpvYiBpbmZvIGxvb2tzIGV4YWN0bHkgbGlrZSBhIHNhdmVkCiAgICAgICAgICAgICAgICAgICAgICAgIC8vIGZpbGUncyByb3csIHNvIGl0IHNheXMgb3V0cmlnaHQgdGhhdCBpdCBpcyBub3Qgb25lIOKAlCBhbmQgY2FycmllcyBpdHMKICAgICAgICAgICAgICAgICAgICAgICAgLy8gYWdlIG9uIHRoYXQgc2FtZSBsaW5lLCBzaW5jZSB0aGUgdHJhaWxpbmcgYWdlIGNvbHVtbiB3b3VsZCB0aGVuCiAgICAgICAgICAgICAgICAgICAgICAgIC8vIHByaW50IHRoZSB0aW1lIHR3aWNlLgogICAgICAgICAgICAgICAgICAgICAgICB2YWwgdGl0bGVJc0Rlcml2ZWQgPSBzYXZlZERyYWZ0QmFzZU5hbWUoZW50cnkpID09IG51bGwgJiYKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRpdGxlICE9IFVOVElUTEVEX0RSQUZUX1RJVExFCiAgICAgICAgICAgICAgICAgICAgICAgIFJvdygKICAgICAgICAgICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAuZmlsbE1heFdpZHRoKCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAuY2xpY2thYmxlIHsgb25Db250aW51ZURyYWZ0KGVudHJ5LmRyYWZ0SWQpIH0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAucGFkZGluZyhzdGFydCA9IDEyLmRwLCB0b3AgPSA0LmRwLCBib3R0b20gPSA0LmRwKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGhvcml6b250YWxBcnJhbmdlbWVudCA9IEFycmFuZ2VtZW50LnNwYWNlZEJ5KDguZHApLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgdmVydGljYWxBbGlnbm1lbnQgPSBBbGlnbm1lbnQuQ2VudGVyVmVydGljYWxseQogICAgICAgICAgICAgICAgICAgICAgICApIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIENvbHVtbihtb2RpZmllciA9IE1vZGlmaWVyLndlaWdodCgxZikpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBUZXh0KAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB0ZXh0ID0gdGl0bGUsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmJvZHlNZWRpdW0sCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIG1heExpbmVzID0gMSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgb3ZlcmZsb3cgPSBUZXh0T3ZlcmZsb3cuRWxsaXBzaXMKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgaWYgKHRpdGxlSXNEZXJpdmVkKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIFRleHQoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB0ZXh0ID0gIlVuc2F2ZWQgZHJhZnQgwrcgIiArCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgcmVsYXRpdmVBZ2Uobm93TXMsIGVudHJ5LnVwZGF0ZWRBdEVwb2NoTXMpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkuYm9keVNtYWxsLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgY29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm9uU3VyZmFjZVZhcmlhbnQsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBtYXhMaW5lcyA9IDEsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBvdmVyZmxvdyA9IFRleHRPdmVyZmxvdy5FbGxpcHNpcwogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICAgICAgaWYgKCF0aXRsZUlzRGVyaXZlZCkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIFRleHQoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRleHQgPSByZWxhdGl2ZUFnZShub3dNcywgZW50cnkudXBkYXRlZEF0RXBvY2hNcyksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmJvZHlTbWFsbCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgY29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm9uU3VyZmFjZVZhcmlhbnQKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBJY29uQnV0dG9uKG9uQ2xpY2sgPSB7IHBlbmRpbmdEaXNjYXJkSWQgPSBlbnRyeS5kcmFmdElkIH0pIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBJY29uKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBpbWFnZVZlY3RvciA9IEljb25zLkZpbGxlZC5DbG9zZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgY29udGVudERlc2NyaXB0aW9uID0gIkRpc2NhcmQgZHJhZnQiLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLnNpemUoMTguZHApLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB0aW50ID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2VWYXJpYW50CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgICAgICB2YWwgc2hvd25SZWNlbnQgPSByZWNlbnRGaWxlcy50YWtlKDMpCiAgICAgICAgaWYgKHNob3duUmVjZW50LmlzTm90RW1wdHkoKSAmJiBvbk9wZW5SZWNlbnQgIT0gbnVsbCkgewogICAgICAgICAgICBDb2x1bW4obW9kaWZpZXIgPSBNb2RpZmllci5maWxsTWF4V2lkdGgoKSkgewogICAgICAgICAgICAgICAgVGV4dCgKICAgICAgICAgICAgICAgICAgICAiUmVjZW50IiwKICAgICAgICAgICAgICAgICAgICBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5sYWJlbFNtYWxsLAogICAgICAgICAgICAgICAgICAgIGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2VWYXJpYW50LAogICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIucGFkZGluZyhib3R0b20gPSA0LmRwKQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgQ2FyZCgKICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpLAogICAgICAgICAgICAgICAgICAgIGNvbG9ycyA9IENhcmREZWZhdWx0cy5jYXJkQ29sb3JzKAogICAgICAgICAgICAgICAgICAgICAgICBjb250YWluZXJDb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUuc3VyZmFjZVZhcmlhbnQKICAgICAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgICAgIHNoYXBlID0gTWF0ZXJpYWxUaGVtZS5zaGFwZXMubWVkaXVtLAogICAgICAgICAgICAgICAgKSB7CiAgICAgICAgICAgICAgICAgICAgc2hvd25SZWNlbnQuZm9yRWFjaEluZGV4ZWQgeyBpZHgsIChmaWxlbmFtZSwgbGFzdE1vZE1zKSAtPgogICAgICAgICAgICAgICAgICAgICAgICBpZiAoaWR4ID4gMCkgSG9yaXpvbnRhbERpdmlkZXIoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBjb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUub3V0bGluZVZhcmlhbnQsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLnBhZGRpbmcoaG9yaXpvbnRhbCA9IDEyLmRwKQogICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgICAgIFJvdygKICAgICAgICAgICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAuZmlsbE1heFdpZHRoKCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAuY2xpY2thYmxlIHsgb25PcGVuUmVjZW50KGZpbGVuYW1lKSB9CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLnBhZGRpbmcoaG9yaXpvbnRhbCA9IDEyLmRwLCB2ZXJ0aWNhbCA9IDEyLmRwKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGhvcml6b250YWxBcnJhbmdlbWVudCA9IEFycmFuZ2VtZW50LnNwYWNlZEJ5KDguZHApLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgdmVydGljYWxBbGlnbm1lbnQgPSBBbGlnbm1lbnQuQ2VudGVyVmVydGljYWxseQogICAgICAgICAgICAgICAgICAgICAgICApIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIFRleHQoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdGV4dCA9IHN0cmlwU2hhZnREb2NFeHRlbnNpb24oZmlsZW5hbWUpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmJvZHlNZWRpdW0sCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci53ZWlnaHQoMWYpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIG1heExpbmVzID0gMSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBvdmVyZmxvdyA9IFRleHRPdmVyZmxvdy5FbGxpcHNpcwogICAgICAgICAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgVGV4dCgKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB0ZXh0ID0gcmVsYXRpdmVEYXRlKG5vd01zLCBsYXN0TW9kTXMpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmJvZHlTbWFsbCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBjb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUub25TdXJmYWNlVmFyaWFudAogICAgICAgICAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgSWNvbigKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBpbWFnZVZlY3RvciA9IEljb25zLkF1dG9NaXJyb3JlZC5GaWxsZWQuS2V5Ym9hcmRBcnJvd1JpZ2h0LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNvbnRlbnREZXNjcmlwdGlvbiA9IG51bGwsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5zaXplKDE4LmRwKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB0aW50ID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2VWYXJpYW50CiAgICAgICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIEJ1dHRvbihvbkNsaWNrID0gb25OZXcsIG1vZGlmaWVyID0gTW9kaWZpZXIuZmlsbE1heFdpZHRoKCkpIHsgVGV4dCgiTmV3IERyYXdpbmciKSB9CiAgICAgICAgQnV0dG9uKAogICAgICAgICAgICBvbkNsaWNrID0gb25PcGVuVGVtcGxhdGVzLAogICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpLnRlc3RUYWcoInN0YXJ0X3RlbXBsYXRlc19idXR0b24iKSwKICAgICAgICApIHsgVGV4dCgiU3RhcnQgZnJvbSBUZW1wbGF0ZSIpIH0KICAgICAgICBCdXR0b24ob25DbGljayA9IG9uT3BlbiwgbW9kaWZpZXIgPSBNb2RpZmllci5maWxsTWF4V2lkdGgoKSkgeyBUZXh0KCJPcGVu4oCmIikgfQogICAgICAgIE91dGxpbmVkQnV0dG9uKG9uQ2xpY2sgPSBvblNldHRpbmdzLCBtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpKSB7IFRleHQoIlNldHRpbmdzIikgfQogICAgICAgIE91dGxpbmVkQnV0dG9uKAogICAgICAgICAgICBvbkNsaWNrID0gb25IZWxwLAogICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpLnRlc3RUYWcoInN0YXJ0X2hlbHBfYnV0dG9uIiksCiAgICAgICAgKSB7IFRleHQoIkhlbHAgJiBGQVEiKSB9CiAgICAgICAgT3V0bGluZWRCdXR0b24ob25DbGljayA9IG9uU2VuZEZlZWRiYWNrLCBtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpKSB7IFRleHQoIlNlbmQgZmVlZGJhY2siKSB9CiAgICB9Cn0KCi8qKiBQcmltYXJ5IHRleHQgZm9yIGEgZHJhZnQgdGhhdCBjYXJyaWVzIG5laXRoZXIgYSBzYXZlZCBuYW1lIG5vciBhbnkgcHJvamVjdCBpbmZvcm1hdGlvbi4gKi8KY29uc3QgdmFsIFVOVElUTEVEX0RSQUZUX1RJVExFID0gIlVudGl0bGVkIGRyYWZ0IgoKLyoqCiAqIFByaW1hcnkgdGV4dCBmb3Igb25lICJVbnNhdmVkIGRyYWZ0cyIgcm93LgogKgogKiBBIGRyYWZ0IHRoZSB1c2VyIG5ldmVyIHNhdmVkIHN0aWxsIGhvbGRzIHRoZSBqb2IgbnVtYmVyIC8gY3VzdG9tZXIgLyB2ZXNzZWwgdGhleSB0eXBlZCwgc28gdGhlCiAqIHJvdyBpcyBuYW1lZCB0aGUgd2F5IHRoZSBzYXZlIHNjcmVlbiB3b3VsZCBuYW1lIHRoZSBmaWxlIOKAlCB0aHJlZSByb3dzIHJlYWRpbmcgIlVudGl0bGVkIGRyYWZ0IgogKiBjYW4gb25seSBiZSB0b2xkIGFwYXJ0IGJ5IHRoZWlyIGFnZSwgd2hpY2ggaXMgbm90IGhvdyBhbnlvbmUgcmVtZW1iZXJzIGEgc2hhZnQuIFRoZSBzYXZlZCBuYW1lCiAqIHdpbnMgd2hlbiB0aGVyZSBpcyBvbmUgKHRoZSBkcmFmdCB3YXMgb3BlbmVkIGZyb20gYSBmaWxlKSwgYW5kIHRoZSBsaXRlcmFsIHBsYWNlaG9sZGVyIGlzIHRoZQogKiBsYXN0IHJlc29ydCBmb3IgYSBkcmFmdCB3aXRoIG5vdGhpbmcgdG8gc2F5IGFib3V0IGl0c2VsZi4KICoKICogUHVyZSwgc28gdGhlIGJyYW5jaGVzIGFyZSBhc3NlcnRlZCB3aXRob3V0IGEgQ29tcG9zZSBoYXJuZXNzLiBUaGlzIE5BTUVTIGEgcm93OyBpdCBuZXZlcgogKiB3cml0ZXMgYSBuYW1lIGFueXdoZXJlIOKAlCB0aGUgZHJhZnQgc3RheXMgdW5zYXZlZCBhbmQgdW5uYW1lZCB1bnRpbCB0aGUgdXNlciBzYXZlcyBpdC4KICovCmZ1biBkcmFmdFJvd1RpdGxlKGVudHJ5OiBBdXRvc2F2ZU1hbmFnZXIuRHJhZnRFbnRyeSk6IFN0cmluZyB7CiAgICBzYXZlZERyYWZ0QmFzZU5hbWUoZW50cnkpPy5sZXQgeyByZXR1cm4gaXQgfQoKICAgIHZhbCBzbmFwc2hvdCA9IGVudHJ5LnNuYXBzaG90CiAgICByZXR1cm4gRG9jdW1lbnROYW1pbmcuc3VnZ2VzdGVkQmFzZU5hbWUoCiAgICAgICAgam9iTnVtYmVyID0gc25hcHNob3Quam9iTnVtYmVyLAogICAgICAgIGN1c3RvbWVyID0gc25hcHNob3QuY3VzdG9tZXIsCiAgICAgICAgdmVzc2VsID0gc25hcHNob3QudmVzc2VsLAogICAgKSA/OiBVTlRJVExFRF9EUkFGVF9USVRMRQp9CgovKiogVGhlIGZpbGUgbmFtZSB0aGlzIGRyYWZ0IHdhcyBvcGVuZWQgZnJvbSwgZXh0ZW5zaW9uIHN0cmlwcGVkLCBvciBudWxsIGZvciBhIG5ldyBkcmF3aW5nLiAqLwpwcml2YXRlIGZ1biBzYXZlZERyYWZ0QmFzZU5hbWUoZW50cnk6IEF1dG9zYXZlTWFuYWdlci5EcmFmdEVudHJ5KTogU3RyaW5nPyA9CiAgICBlbnRyeS5kb2N1bWVudE5hbWU/LmxldCg6OnN0cmlwU2hhZnREb2NFeHRlbnNpb24pPy50YWtlSWYgeyBpdC5pc05vdEJsYW5rKCkgfQoKLyoqIENvYXJzZSAidGltZSBzaW5jZSIgZm9yIHNhdmVkIGZpbGVzIChkYXkgZ3JhbnVsYXJpdHkgaXMgZW5vdWdoIGZvciB0aGVzZSkuICovCnByaXZhdGUgZnVuIHJlbGF0aXZlRGF0ZShub3dNczogTG9uZywgbGFzdE1vZGlmaWVkTXM6IExvbmcpOiBTdHJpbmcgewogICAgdmFsIGRheXMgPSAoKG5vd01zIC0gbGFzdE1vZGlmaWVkTXMpIC8gKDEwMDBMICogNjAgKiA2MCAqIDI0KSkudG9JbnQoKQogICAgcmV0dXJuIHdoZW4gewogICAgICAgIGRheXMgPT0gMCAtPiAiVG9kYXkiCiAgICAgICAgZGF5cyA9PSAxIC0+ICJZZXN0ZXJkYXkiCiAgICAgICAgZGF5cyA8IDcgLT4gIiRkYXlzIGRheXMgYWdvIgogICAgICAgIGRheXMgPCAzMCAtPiAiJHtkYXlzIC8gN313IGFnbyIKICAgICAgICBlbHNlIC0+ICIke2RheXMgLyAzMH1tbyBhZ28iCiAgICB9Cn0KCi8qKiBGaW5lciAidGltZSBzaW5jZSIgZm9yIGRyYWZ0cyAobWludXRlcy9ob3VycyBtYXR0ZXIgZm9yIHJlY2VudCBhdXRvc2F2ZXMpLiAqLwpwcml2YXRlIGZ1biByZWxhdGl2ZUFnZShub3dNczogTG9uZywgdGhlbk1zOiBMb25nKTogU3RyaW5nIHsKICAgIHZhbCBkaWZmTXMgPSAobm93TXMgLSB0aGVuTXMpLmNvZXJjZUF0TGVhc3QoMEwpCiAgICB2YWwgbWludXRlcyA9IGRpZmZNcyAvICgxMDAwTCAqIDYwKQogICAgdmFsIGhvdXJzID0gbWludXRlcyAvIDYwCiAgICB2YWwgZGF5cyA9IGhvdXJzIC8gMjQKICAgIHJldHVybiB3aGVuIHsKICAgICAgICBtaW51dGVzIDwgMSAtPiAianVzdCBub3ciCiAgICAgICAgbWludXRlcyA8IDYwIC0+ICIkbWludXRlcyBtaW4gYWdvIgogICAgICAgIGhvdXJzIDwgMjQgLT4gIiRob3VycyBoIGFnbyIKICAgICAgICBkYXlzIDwgNyAtPiAiJGRheXMgZCBhZ28iCiAgICAgICAgZGF5cyA8IDMwIC0+ICIke2RheXMgLyA3fSB3IGFnbyIKICAgICAgICBlbHNlIC0+ICIke2RheXMgLyAzMH0gbW8gYWdvIgogICAgfQp9Cg==
+// file: app/src/main/java/com/android/shaftschematic/ui/screen/StartScreen.kt
+package com.android.shaftschematic.ui.screen
+
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
+import androidx.compose.material.icons.filled.Close
+import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.Button
+import androidx.compose.material3.Card
+import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.HorizontalDivider
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.dp
+import com.android.shaftschematic.data.AutosaveManager
+import com.android.shaftschematic.doc.stripShaftDocExtension
+import com.android.shaftschematic.ui.bang.BangAdBanner
+import com.android.shaftschematic.util.DocumentNaming
+import com.android.shaftschematic.ui.adaptive.readableWidth
+
+/**
+ * StartScreen
+ *
+ * Purpose
+ * Simple hub with New, Open (internal), Settings, and Help.
+ *
+ * Contract
+ * - Emits navigation intents only.
+ * - Does not touch ViewModel or storage directly.
+ */
+@Composable
+fun StartScreen(
+    onNew: () -> Unit,
+    onOpen: () -> Unit,
+    onSettings: () -> Unit,
+    /** Open the Help & FAQ screen — a top-level entry, never only behind Settings. */
+    onHelp: () -> Unit = {},
+    onSendFeedback: () -> Unit,
+    onOpenTemplates: () -> Unit = {},
+    drafts: List<AutosaveManager.DraftEntry> = emptyList(),
+    onContinueDraft: ((String) -> Unit)? = null,
+    onDiscardDraft: ((String) -> Unit)? = null,
+    recentFiles: List<Pair<String, Long>> = emptyList(),
+    onOpenRecent: ((String) -> Unit)? = null,
+) {
+    val nowMs = System.currentTimeMillis()
+
+    // Pending discard confirmation (destructive → confirm before removing).
+    var pendingDiscardId by remember { mutableStateOf<String?>(null) }
+    if (pendingDiscardId != null && onDiscardDraft != null) {
+        val id = pendingDiscardId!!
+        AlertDialog(
+            onDismissRequest = { pendingDiscardId = null },
+            title = { Text("Discard this draft?") },
+            text = { Text("This unsaved draft will be permanently removed.") },
+            confirmButton = {
+                TextButton(onClick = {
+                    pendingDiscardId = null
+                    onDiscardDraft(id)
+                }) { Text("Discard") }
+            },
+            dismissButton = {
+                TextButton(onClick = { pendingDiscardId = null }) { Text("Cancel") }
+            }
+        )
+    }
+
+    // Scrollable: with drafts + recents showing, the title and the last buttons overrun a
+    // small phone's height, and a centered non-scrolling column would clip BOTH ends with no
+    // way to reach Settings. CenterVertically still centers when the content fits.
+    Column(
+        modifier = Modifier
+            .fillMaxSize()
+            .verticalScroll(rememberScrollState())
+            .readableWidth()
+            .padding(24.dp),
+        verticalArrangement = Arrangement.spacedBy(16.dp, Alignment.CenterVertically),
+        horizontalAlignment = Alignment.CenterHorizontally
+    ) {
+        Text("邦机械制图", style = MaterialTheme.typography.headlineMedium)
+        BangAdBanner()
+
+        val shownDrafts = drafts.take(3)
+        if (shownDrafts.isNotEmpty() && onContinueDraft != null && onDiscardDraft != null) {
+            Column(modifier = Modifier.fillMaxWidth()) {
+                Text(
+                    "Unsaved drafts",
+                    style = MaterialTheme.typography.labelSmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    modifier = Modifier.padding(bottom = 4.dp)
+                )
+                Card(
+                    modifier = Modifier.fillMaxWidth(),
+                    colors = CardDefaults.cardColors(
+                        containerColor = MaterialTheme.colorScheme.surfaceVariant
+                    ),
+                    shape = MaterialTheme.shapes.medium,
+                ) {
+                    shownDrafts.forEachIndexed { idx, entry ->
+                        if (idx > 0) HorizontalDivider(
+                            color = MaterialTheme.colorScheme.outlineVariant,
+                            modifier = Modifier.padding(horizontal = 12.dp)
+                        )
+                        val title = draftRowTitle(entry)
+                        // A row titled from the draft's own job info looks exactly like a saved
+                        // file's row, so it says outright that it is not one — and carries its
+                        // age on that same line, since the trailing age column would then
+                        // print the time twice.
+                        val titleIsDerived = savedDraftBaseName(entry) == null &&
+                            title != UNTITLED_DRAFT_TITLE
+                        Row(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .clickable { onContinueDraft(entry.draftId) }
+                                .padding(start = 12.dp, top = 4.dp, bottom = 4.dp),
+                            horizontalArrangement = Arrangement.spacedBy(8.dp),
+                            verticalAlignment = Alignment.CenterVertically
+                        ) {
+                            Column(modifier = Modifier.weight(1f)) {
+                                Text(
+                                    text = title,
+                                    style = MaterialTheme.typography.bodyMedium,
+                                    maxLines = 1,
+                                    overflow = TextOverflow.Ellipsis
+                                )
+                                if (titleIsDerived) {
+                                    Text(
+                                        text = "Unsaved draft · " +
+                                            relativeAge(nowMs, entry.updatedAtEpochMs),
+                                        style = MaterialTheme.typography.bodySmall,
+                                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                        maxLines = 1,
+                                        overflow = TextOverflow.Ellipsis
+                                    )
+                                }
+                            }
+                            if (!titleIsDerived) {
+                                Text(
+                                    text = relativeAge(nowMs, entry.updatedAtEpochMs),
+                                    style = MaterialTheme.typography.bodySmall,
+                                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                                )
+                            }
+                            IconButton(onClick = { pendingDiscardId = entry.draftId }) {
+                                Icon(
+                                    imageVector = Icons.Filled.Close,
+                                    contentDescription = "Discard draft",
+                                    modifier = Modifier.size(18.dp),
+                                    tint = MaterialTheme.colorScheme.onSurfaceVariant
+                                )
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+        val shownRecent = recentFiles.take(3)
+        if (shownRecent.isNotEmpty() && onOpenRecent != null) {
+            Column(modifier = Modifier.fillMaxWidth()) {
+                Text(
+                    "Recent",
+                    style = MaterialTheme.typography.labelSmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    modifier = Modifier.padding(bottom = 4.dp)
+                )
+                Card(
+                    modifier = Modifier.fillMaxWidth(),
+                    colors = CardDefaults.cardColors(
+                        containerColor = MaterialTheme.colorScheme.surfaceVariant
+                    ),
+                    shape = MaterialTheme.shapes.medium,
+                ) {
+                    shownRecent.forEachIndexed { idx, (filename, lastModMs) ->
+                        if (idx > 0) HorizontalDivider(
+                            color = MaterialTheme.colorScheme.outlineVariant,
+                            modifier = Modifier.padding(horizontal = 12.dp)
+                        )
+                        Row(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .clickable { onOpenRecent(filename) }
+                                .padding(horizontal = 12.dp, vertical = 12.dp),
+                            horizontalArrangement = Arrangement.spacedBy(8.dp),
+                            verticalAlignment = Alignment.CenterVertically
+                        ) {
+                            Text(
+                                text = stripShaftDocExtension(filename),
+                                style = MaterialTheme.typography.bodyMedium,
+                                modifier = Modifier.weight(1f),
+                                maxLines = 1,
+                                overflow = TextOverflow.Ellipsis
+                            )
+                            Text(
+                                text = relativeDate(nowMs, lastModMs),
+                                style = MaterialTheme.typography.bodySmall,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant
+                            )
+                            Icon(
+                                imageVector = Icons.AutoMirrored.Filled.KeyboardArrowRight,
+                                contentDescription = null,
+                                modifier = Modifier.size(18.dp),
+                                tint = MaterialTheme.colorScheme.onSurfaceVariant
+                            )
+                        }
+                    }
+                }
+            }
+        }
+
+        Button(onClick = onNew, modifier = Modifier.fillMaxWidth()) { Text("New Drawing") }
+        Button(
+            onClick = onOpenTemplates,
+            modifier = Modifier.fillMaxWidth().testTag("start_templates_button"),
+        ) { Text("Start from Template") }
+        Button(onClick = onOpen, modifier = Modifier.fillMaxWidth()) { Text("Open…") }
+        OutlinedButton(onClick = onSettings, modifier = Modifier.fillMaxWidth()) { Text("Settings") }
+        OutlinedButton(
+            onClick = onHelp,
+            modifier = Modifier.fillMaxWidth().testTag("start_help_button"),
+        ) { Text("Help & FAQ") }
+        OutlinedButton(onClick = onSendFeedback, modifier = Modifier.fillMaxWidth()) { Text("Send feedback") }
+    }
+}
+
+/** Primary text for a draft that carries neither a saved name nor any project information. */
+const val UNTITLED_DRAFT_TITLE = "Untitled draft"
+
+/**
+ * Primary text for one "Unsaved drafts" row.
+ *
+ * A draft the user never saved still holds the job number / customer / vessel they typed, so the
+ * row is named the way the save screen would name the file — three rows reading "Untitled draft"
+ * can only be told apart by their age, which is not how anyone remembers a shaft. The saved name
+ * wins when there is one (the draft was opened from a file), and the literal placeholder is the
+ * last resort for a draft with nothing to say about itself.
+ *
+ * Pure, so the branches are asserted without a Compose harness. This NAMES a row; it never
+ * writes a name anywhere — the draft stays unsaved and unnamed until the user saves it.
+ */
+fun draftRowTitle(entry: AutosaveManager.DraftEntry): String {
+    savedDraftBaseName(entry)?.let { return it }
+
+    val snapshot = entry.snapshot
+    return DocumentNaming.suggestedBaseName(
+        jobNumber = snapshot.jobNumber,
+        customer = snapshot.customer,
+        vessel = snapshot.vessel,
+    ) ?: UNTITLED_DRAFT_TITLE
+}
+
+/** The file name this draft was opened from, extension stripped, or null for a new drawing. */
+private fun savedDraftBaseName(entry: AutosaveManager.DraftEntry): String? =
+    entry.documentName?.let(::stripShaftDocExtension)?.takeIf { it.isNotBlank() }
+
+/** Coarse "time since" for saved files (day granularity is enough for these). */
+private fun relativeDate(nowMs: Long, lastModifiedMs: Long): String {
+    val days = ((nowMs - lastModifiedMs) / (1000L * 60 * 60 * 24)).toInt()
+    return when {
+        days == 0 -> "Today"
+        days == 1 -> "Yesterday"
+        days < 7 -> "$days days ago"
+        days < 30 -> "${days / 7}w ago"
+        else -> "${days / 30}mo ago"
+    }
+}
+
+/** Finer "time since" for drafts (minutes/hours matter for recent autosaves). */
+private fun relativeAge(nowMs: Long, thenMs: Long): String {
+    val diffMs = (nowMs - thenMs).coerceAtLeast(0L)
+    val minutes = diffMs / (1000L * 60)
+    val hours = minutes / 60
+    val days = hours / 24
+    return when {
+        minutes < 1 -> "just now"
+        minutes < 60 -> "$minutes min ago"
+        hours < 24 -> "$hours h ago"
+        days < 7 -> "$days d ago"
+        days < 30 -> "${days / 7} w ago"
+        else -> "${days / 30} mo ago"
+    }
+}

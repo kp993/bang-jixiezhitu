@@ -1,1 +1,19 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5vcmRlcgoKLyoqCiAqIENvbXBvbmVudCBpZGVudGl0eSBhY3Jvc3MgdHlwZXMgKEJvZHkvVGFwZXIvVGhyZWFkL0xpbmVyL0NvdXBsZXJCb2x0U2xvdCkuCiAqCiAqIFtDb21wb25lbnRLaW5kXSB0YWdzIHJvd3MsIGNhcmRzLCBzbmFja2JhcnMgYW5kIHRlc3QgdGFncy4gW0NvbXBvbmVudEtleV0gcGFpcnMgYSBraW5kIHdpdGgKICogYSBzdGFibGUgaWQgZm9yIHRoZSBtb2RlbC1sYXllciBwaHlzaWNhbCBvcmRlcmluZyBoZWxwZXJzIChgU2hhZnRTcGVjLmJ1aWxkUGh5c2ljYWxLZXlPcmRlcmAsCiAqIGBzbmFwRm9yd2FyZEZyb21gKS4KICoKICogSXQgaXMgTk9UIGEgZGlzcGxheSBvcmRlcjogdGhlIGNhcm91c2VsIHJlbmRlcnMgcmVzb2x2ZWQgY29tcG9uZW50cyBpbiBwaHlzaWNhbCBwb3NpdGlvbgogKiBvcmRlciBhbG9uZyB0aGUgc2hhZnQsIHNvIHRoZXJlIGlzIG5vIHN0b3JlZCBjcm9zcy10eXBlIG9yZGVyIHRvIGtlZXAgaW4gc3luYy4gU2VlCiAqIGBkb2NzL2NvbnRyYWN0cy9Db21wb25lbnRzT3JkZXJpbmcubWRgLgogKi8KZW51bSBjbGFzcyBDb21wb25lbnRLaW5kIHsgQk9EWSwgVEFQRVIsIFRIUkVBRCwgTElORVIsIENPVVBMRVJfQk9MVF9TTE9UIH0KCmRhdGEgY2xhc3MgQ29tcG9uZW50S2V5KAogICAgdmFsIGlkOiBTdHJpbmcsCiAgICB2YWwga2luZDogQ29tcG9uZW50S2luZAopCg==
+package com.android.shaftschematic.ui.order
+
+/**
+ * Component identity across types (Body/Taper/Thread/Liner/CouplerBoltSlot).
+ *
+ * [ComponentKind] tags rows, cards, snackbars and test tags. [ComponentKey] pairs a kind with
+ * a stable id for the model-layer physical ordering helpers (`ShaftSpec.buildPhysicalKeyOrder`,
+ * `snapForwardFrom`).
+ *
+ * It is NOT a display order: the carousel renders resolved components in physical position
+ * order along the shaft, so there is no stored cross-type order to keep in sync. See
+ * `docs/contracts/ComponentsOrdering.md`.
+ */
+enum class ComponentKind { BODY, TAPER, THREAD, LINER, COUPLER_BOLT_SLOT }
+
+data class ComponentKey(
+    val id: String,
+    val kind: ComponentKind
+)

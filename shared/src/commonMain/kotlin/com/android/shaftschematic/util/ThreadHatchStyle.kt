@@ -1,1 +1,42 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsCgppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2VvbS5USFJFQURfREVOU0lUWV9ERUZBVUxUCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZW9tLlRIUkVBRF9TTEFOVF9ERUZBVUxUCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZW9tLnNhbml0aXplVGhyZWFkRGVuc2l0eQppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2VvbS5zYW5pdGl6ZVRocmVhZFNsYW50CmltcG9ydCBrb3RsaW4uY29uY3VycmVudC5Wb2xhdGlsZQoKLyoqCiAqIFRoZSB0aHJlYWQtaGF0Y2ggc3R5bGUgZXZlcnkgUERGIGNvbXBvc2VyIGRyYXdzIHdpdGgg4oCUIHByb2Nlc3Mtd2lkZSBgQFZvbGF0aWxlYCBtaXJyb3JzIG9mIHRoZQogKiBwZXJzaXN0ZWQgYFBkZlByZWZzLnRocmVhZFNsYW50YCBhbmQgYFBkZlByZWZzLnRocmVhZERlbnNpdHlgIChgZ2VvbS9UaHJlYWRIYXRjaE1hdGgua3RgKSwgdGhlCiAqIHNpYmxpbmcgb2YgW0ZyYWN0aW9uVHlwb2dyYXBoeV0gYW5kIFtPdXRwdXRUeXBvZ3JhcGh5XSBhbmQgaGVsZCBmb3IgdGhlIHNhbWUgcmVhc29uOiBhIHVuaWZvcm0sCiAqIGFwcC13aWRlIGRyYXdpbmcgZGVjaXNpb24gcmVhY2hlZCBmcm9tIG1hbnkgcHJpdmF0ZSBkcmF3IGZ1bmN0aW9ucywgd2hpY2ggdGhyZWFkaW5nIGJ5IGhhbmQKICogdGhyb3VnaCBldmVyeSBjb21wb3NlciB3b3VsZCBjb3N0IGZhciBtb3JlIHRoYW4gaXQgYnV5cy4KICoKICogKipgU2V0dGluZ3NTdG9yZS51cGRhdGVQZGZQcmVmc2AgaXMgdGhlIG9ubHkgd3JpdGVyLioqIFNldCBlaXRoZXIgZmllbGQgYW55d2hlcmUgZWxzZSBhbmQgdGhlCiAqIHNsaWRlciBhbmQgdGhlIGluayBkaXNhZ3JlZS4gQSBtaXJyb3IgaXMgbm90IHNuYXBzaG90IHN0YXRlLCBzbyBldmVyeSBwcmV2aWV3J3MgcmVuZGVyLWlucHV0cwogKiByZWNvcmQgbXVzdCBjYXJyeSBib3RoIHZhbHVlcyBhcyByZS1yZW5kZXIgS0VZUyBvciB0aGF0IHRhYiBrZWVwcyByYXN0ZXJpemluZyB0aGUgb2xkIGhhdGNoLgogKiBUaGUgQ29tcG9zZSBjYW52YXNlcyAoZWRpdG9yIHByZXZpZXcsIHdlYXIvdW5kZXJjdXQgZGV0YWlsIG92ZXJsYXlzKSB0YWtlIGJvdGggYXMgZXhwbGljaXQKICogcGFyYW1ldGVycyBmcm9tIHRoZSBWaWV3TW9kZWwncyBzdGF0ZSBmbG93cyBpbnN0ZWFkLCBzbyBhIGNoYW5nZSByZWNvbXBvc2VzIHRoZW0uCiAqLwpvYmplY3QgVGhyZWFkSGF0Y2hTdHlsZSB7CiAgICAvKiogU2xhbnQgZmFjdG9yIG9uIGVhY2ggdGhyZWFkJ3MgdHJ1ZSBjcmVzdCBsZWFuLiAqLwogICAgQFZvbGF0aWxlCiAgICB2YXIgc2xhbnQ6IEZsb2F0ID0gVEhSRUFEX1NMQU5UX0RFRkFVTFQKICAgICAgICBwcml2YXRlIHNldAoKICAgIC8qKiBGcmFjdGlvbiBvZiBlYWNoIHRocmVhZCdzIHRydWUgY3Jlc3RzIHRoZSBoYXRjaCBkcmF3cy4gKi8KICAgIEBWb2xhdGlsZQogICAgdmFyIGRlbnNpdHk6IEZsb2F0ID0gVEhSRUFEX0RFTlNJVFlfREVGQVVMVAogICAgICAgIHByaXZhdGUgc2V0CgogICAgLyoqIEFwcGxpZXMgYSBwZXJzaXN0ZWQgc2xhbnQgZmFjdG9yIHRvIGV2ZXJ5IHNoZWV0IGRyYXduIGZyb20gaGVyZSBvbi4gKi8KICAgIGZ1biBzZXRTbGFudChzbGFudDogRmxvYXQpIHsKICAgICAgICB0aGlzLnNsYW50ID0gc2FuaXRpemVUaHJlYWRTbGFudChzbGFudCkKICAgIH0KCiAgICAvKiogQXBwbGllcyBhIHBlcnNpc3RlZCBkZW5zaXR5IHRvIGV2ZXJ5IHNoZWV0IGRyYXduIGZyb20gaGVyZSBvbi4gKi8KICAgIGZ1biBzZXREZW5zaXR5KGRlbnNpdHk6IEZsb2F0KSB7CiAgICAgICAgdGhpcy5kZW5zaXR5ID0gc2FuaXRpemVUaHJlYWREZW5zaXR5KGRlbnNpdHkpCiAgICB9Cn0K
+package com.android.shaftschematic.util
+
+import com.android.shaftschematic.geom.THREAD_DENSITY_DEFAULT
+import com.android.shaftschematic.geom.THREAD_SLANT_DEFAULT
+import com.android.shaftschematic.geom.sanitizeThreadDensity
+import com.android.shaftschematic.geom.sanitizeThreadSlant
+import kotlin.concurrent.Volatile
+
+/**
+ * The thread-hatch style every PDF composer draws with — process-wide `@Volatile` mirrors of the
+ * persisted `PdfPrefs.threadSlant` and `PdfPrefs.threadDensity` (`geom/ThreadHatchMath.kt`), the
+ * sibling of [FractionTypography] and [OutputTypography] and held for the same reason: a uniform,
+ * app-wide drawing decision reached from many private draw functions, which threading by hand
+ * through every composer would cost far more than it buys.
+ *
+ * **`SettingsStore.updatePdfPrefs` is the only writer.** Set either field anywhere else and the
+ * slider and the ink disagree. A mirror is not snapshot state, so every preview's render-inputs
+ * record must carry both values as re-render KEYS or that tab keeps rasterizing the old hatch.
+ * The Compose canvases (editor preview, wear/undercut detail overlays) take both as explicit
+ * parameters from the ViewModel's state flows instead, so a change recomposes them.
+ */
+object ThreadHatchStyle {
+    /** Slant factor on each thread's true crest lean. */
+    @Volatile
+    var slant: Float = THREAD_SLANT_DEFAULT
+        private set
+
+    /** Fraction of each thread's true crests the hatch draws. */
+    @Volatile
+    var density: Float = THREAD_DENSITY_DEFAULT
+        private set
+
+    /** Applies a persisted slant factor to every sheet drawn from here on. */
+    fun setSlant(slant: Float) {
+        this.slant = sanitizeThreadSlant(slant)
+    }
+
+    /** Applies a persisted density to every sheet drawn from here on. */
+    fun setDensity(density: Float) {
+        this.density = sanitizeThreadDensity(density)
+    }
+}

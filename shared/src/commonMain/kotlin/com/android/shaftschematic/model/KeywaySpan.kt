@@ -1,1 +1,16 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbAoKLyoqCiAqIEFic29sdXRlIEFGVC1vcmlnaW4gYXhpYWwgc3BhbiBvZiBhIGtleXdheSBzbG90LgogKgogKiBVbml0czogKiptbSoqIChtaWxsaW1ldGVycykuCiAqCiAqIFtsb01tXSBpcyB0aGUgYWZ0LW1vc3QgZWRnZSBhbmQgW2hpTW1dIHRoZSBmd2QtbW9zdCBlZGdlIChgbG9NbSA8PSBoaU1tYCksIHJlZ2FyZGxlc3Mgb2YKICogd2hpY2ggZW5kIGZhY2UgdGhlIGtleXdheSBpcyByZWZlcmVuY2VkIGZyb20g4oCUIFtCb2R5LmtleXdheUFic1NwYW5NbV0gYW5kCiAqIFtUYXBlci5rZXl3YXlBYnNTcGFuTW1dIHJlc29sdmUgdGhlIEFGVC9GV0QvU0VUIHJlZmVyZW5jZSBiZWZvcmUgY29uc3RydWN0aW5nIHRoZSBzcGFuLgogKiBEZXN0cnVjdHVyZXMgaW4gdGhhdCBvcmRlcjogYHZhbCAobG8sIGhpKSA9IHNwYW5gLgogKi8KZGF0YSBjbGFzcyBLZXl3YXlTcGFuKHZhbCBsb01tOiBGbG9hdCwgdmFsIGhpTW06IEZsb2F0KSB7CiAgICAvKiogQXhpYWwgY2VudGVyIG9mIHRoZSBzbG90LCBtbSBmcm9tIHRoZSBBRlQgZmFjZS4gKi8KICAgIHZhbCBjZW50ZXJNbTogRmxvYXQgZ2V0KCkgPSAobG9NbSArIGhpTW0pICogMC41Zgp9Cg==
+package com.android.shaftschematic.model
+
+/**
+ * Absolute AFT-origin axial span of a keyway slot.
+ *
+ * Units: **mm** (millimeters).
+ *
+ * [loMm] is the aft-most edge and [hiMm] the fwd-most edge (`loMm <= hiMm`), regardless of
+ * which end face the keyway is referenced from — [Body.keywayAbsSpanMm] and
+ * [Taper.keywayAbsSpanMm] resolve the AFT/FWD/SET reference before constructing the span.
+ * Destructures in that order: `val (lo, hi) = span`.
+ */
+data class KeywaySpan(val loMm: Float, val hiMm: Float) {
+    /** Axial center of the slot, mm from the AFT face. */
+    val centerMm: Float get() = (loMm + hiMm) * 0.5f
+}

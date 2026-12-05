@@ -1,1 +1,119 @@
-Ly8gZmlsZTogc2hhcmVkL3NyYy9jb21tb25NYWluL2tvdGxpbi9jb20vYW5kcm9pZC9zaGFmdHNjaGVtYXRpYy91dGlsL1RhcGVyUmF0ZU5vdGF0aW9uLmt0CnBhY2thZ2UgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudXRpbAoKaW1wb3J0IGtvdGxpbi5tYXRoLmFicwppbXBvcnQga290bGluLm1hdGgucm91bmRUb0xvbmcKCi8qKgogKiBUYXBlciByYXRlIE5PVEFUSU9OIOKAlCBob3cgYSByYXRlIGlzIHR5cGVkIGFuZCBob3cgaXQgcHJpbnRzLCBhcyBvcHBvc2VkIHRvIHdoYXQgaXQgaXMuIFRoZQogKiBncmFtbWFyIGl0c2VsZiAod2hhdCBhIHNwZWxsaW5nIG1lYW5zIGFzIGEgc2xvcGUpIHN0YXlzIGluIGBUYXBlclJhdGVBdXRvLmt0YDsgdGhpcyBmaWxlIG9ubHkKICogbW92ZXMgYmV0d2VlbiB0aGUgdHdvIHNob3Agbm90YXRpb25zLCB0aGUgcmF0aW8gYDE6TmAgYW5kIGluY2hlcyBvZiBkaWFtZXRlciBwZXIgZm9vdCBvZgogKiBsZW5ndGgsIGAxMiAvIE5gICgxOjEyID0gMSIvZnQsIDE6MTYgPSAzLzQiL2Z0LCAxOjMuMiA9IDMgMy80Ii9mdCkuCiAqCiAqIFBlciBmb290IGlzIGluY2gtZHJhd2luZyBub3RhdGlvbjogYSBtZXRyaWMgZHJhd2luZyBrZWVwcyB0aGUgcmF0aW8gZm9yIGV2ZXJ5IHJhdGUsIGJvdGggZm9yCiAqIGVudHJ5IChbZWZmZWN0aXZlVGFwZXJSYXRlRW50cnldKSBhbmQgb24gcGFwZXIuCiAqLwoKLyoqCiAqIEhvdyBhIGJhcmUgbnVtYmVyIHR5cGVkIGluIGEgcmF0ZSBmaWVsZCBpcyByZWFkIOKAlCB0aGUgIlJhdGUgYXM6IDE6TiB8IGluL2Z0IiBjaGlwcyBvbiB0aGUKICogdGFwZXIgY2FsY3VsYXRvciwgdGhlIHRhcGVyIGNhcmQgYW5kIGBBZGRUYXBlckRpYWxvZ2AgKG9uZSBydWxlIG9uIGFsbCB0aHJlZSkuIEEgc3BlbGxpbmcgdGhhdAogKiBuYW1lcyBpdHMgb3duIG5vdGF0aW9uIChgMToxMmAsIGAzLzQiL2Z0YCkgcmVhZHMgdGhlIHNhbWUgdW5kZXIgZWl0aGVyLgogKi8KZW51bSBjbGFzcyBUYXBlclJhdGVFbnRyeSB7IFJBVElPLCBQRVJfRk9PVCB9CgovKiogVGhlIGVudHJ5IG5vdGF0aW9uIGEgZmllbGQgYWN0dWFsbHkgcmVhZHM6IHBlciBmb290IGV4aXN0cyBvbmx5IG9uIGFuIGluY2ggZHJhd2luZy4gKi8KZnVuIGVmZmVjdGl2ZVRhcGVyUmF0ZUVudHJ5KGVudHJ5OiBUYXBlclJhdGVFbnRyeSwgdW5pdDogVW5pdFN5c3RlbSk6IFRhcGVyUmF0ZUVudHJ5ID0KICAgIGlmICh1bml0ID09IFVuaXRTeXN0ZW0uSU5DSEVTKSBlbnRyeSBlbHNlIFRhcGVyUmF0ZUVudHJ5LlJBVElPCgovKioKICogVGhlIG5vdGF0aW9uIGEgcmF0ZSBmaWVsZCdzIGNoaXBzIG9wZW4gb246IGEgc3RvcmVkIE1hbnVhbCByYXRlIGtlZXBzIHRoZSBub3RhdGlvbiBpdCB3YXMKICogdHlwZWQgaW4gKGEgYDE6MTJgIGNhcmQgZG9lcyBub3QgZmxpcCB0byBpbi9mdCBiZWNhdXNlIHRoZSBwcmludCBzZXR0aW5nIHNheXMgcGVyIGZvb3QpLCBhbmQKICogYW55dGhpbmcgZWxzZSDigJQgQXV0bywgYmxhbmssIGEgYmFyZSBkZWNpbWFsIOKAlCBmb2xsb3dzIHRoZSBwcmludCBzZXR0aW5nIChbcHJpbnRQZXJGb290XSkuCiAqLwpmdW4gaW5pdGlhbFRhcGVyUmF0ZUVudHJ5KHN0b3JlZFRleHQ6IFN0cmluZywgbWFudWFsOiBCb29sZWFuLCBwcmludFBlckZvb3Q6IEJvb2xlYW4pOiBUYXBlclJhdGVFbnRyeSB7CiAgICB2YWwgdCA9IHN0b3JlZFRleHQudHJpbSgpCiAgICBpZiAobWFudWFsKSB7CiAgICAgICAgaWYgKHQuY29udGFpbnMoJzonKSkgcmV0dXJuIFRhcGVyUmF0ZUVudHJ5LlJBVElPCiAgICAgICAgaWYgKHBhcnNlSW5jaGVzUGVyRm9vdCh0KSAhPSBudWxsKSByZXR1cm4gVGFwZXJSYXRlRW50cnkuUEVSX0ZPT1QKICAgIH0KICAgIHJldHVybiBpZiAocHJpbnRQZXJGb290KSBUYXBlclJhdGVFbnRyeS5QRVJfRk9PVCBlbHNlIFRhcGVyUmF0ZUVudHJ5LlJBVElPCn0KCi8qKiBBIHRyYWlsaW5nIGluY2ggbWFyayB0eXBlZCBhZnRlciB0aGUgbnVtYmVyIChgMyAzLzQiYCkg4oCUIHRoZSAiL2Z0IiBpcyB3aGF0IGlzIG1pc3NpbmcuICovCnByaXZhdGUgdmFsIFRSQUlMSU5HX0lOQ0hfTUFSSyA9IFJlZ2V4KCIiIlxzKig/OiJ84oCzfCcnfGluXC4/KSQiIiIsIFJlZ2V4T3B0aW9uLklHTk9SRV9DQVNFKQoKLyoqCiAqIE1ha2VzIGEgcGVyLWZvb3QgZW50cnkgc2F5IHNvOiB1bmRlciBbVGFwZXJSYXRlRW50cnkuUEVSX0ZPT1RdIGEgYmFyZSBudW1iZXIgb3IgZnJhY3Rpb24KICogKGAzIDMvNGAsIGAzLzRgLCBgLjc1YCwgYDMgMy80ImApIGJlY29tZXMgYDMgMy80Ii9mdGAsIHdoaWNoIGV2ZXJ5IHJlYWRlciBvZiBhIHN0b3JlZCByYXRlIOKAlAogKiB0aGUgY2FyZCwgdGhlIGZvb3RlciwgdGhlIGxlZ2FjeSBkZXJpdmF0aW9uIOKAlCBhbHJlYWR5IHVuZGVyc3RhbmRzLiBUaGUgdHlwZWQgZGlnaXRzIGFyZSBrZXB0CiAqIGV4YWN0bHk7IG9ubHkgdGhlIG5vdGF0aW9uIGlzIHNwZWxsZWQgb3V0LCBzbyB0aGUgdmFsdWUgaXMgbmV2ZXIgcmV3cml0dGVuIChnb2xkZW4gcnVsZSkuCiAqCiAqIFRleHQgdGhhdCBuYW1lcyBpdHMgbm90YXRpb24gKGEgY29sb24sIGEgYC9mdGApLCBibGFuayB0ZXh0LCBhbmQgdGV4dCB0aGF0IGRvZXMgbm90IHJlYWQgYXMgYQogKiBudW1iZXIgYXJlIHJldHVybmVkIHRyaW1tZWQgYW5kIG90aGVyd2lzZSB1bnRvdWNoZWQg4oCUIHRoZSBsYXN0IHNvIHRoZSBmaWVsZCdzIG93biBlcnJvciBzdGlsbAogKiBuYW1lcyB3aGF0IHdhcyB0eXBlZC4gVW5kZXIgW1RhcGVyUmF0ZUVudHJ5LlJBVElPXSBub3RoaW5nIGNoYW5nZXMuCiAqLwpmdW4gbm9ybWFsaXplVGFwZXJSYXRlRW50cnkodGV4dDogU3RyaW5nLCBlbnRyeTogVGFwZXJSYXRlRW50cnkpOiBTdHJpbmcgewogICAgdmFsIHQgPSB0ZXh0LnRyaW0oKQogICAgaWYgKGVudHJ5ICE9IFRhcGVyUmF0ZUVudHJ5LlBFUl9GT09UIHx8IHQuaXNFbXB0eSgpKSByZXR1cm4gdAogICAgaWYgKHQuY29udGFpbnMoJzonKSB8fCBpc1BlckZvb3RTcGVsbGluZyh0KSkgcmV0dXJuIHQKICAgIHZhbCBudW1iZXIgPSB0LnJlcGxhY2UoVFJBSUxJTkdfSU5DSF9NQVJLLCAiIikudHJpbSgpCiAgICB2YWwgdiA9IHBhcnNlRnJhY3Rpb25PckRlY2ltYWwobnVtYmVyKSA/OiByZXR1cm4gdAogICAgaWYgKHYgPD0gMC4wKSByZXR1cm4gdAogICAgcmV0dXJuICIkbnVtYmVyXCIvZnQiCn0KCi8qKiBBbiBpbmNoZXMtcGVyLWZvb3QgZmlndXJlIHRoZSB3YXkgdGhlIHNob3Agd3JpdGVzIGl0OiBhIGZyYWN0aW9uIHRvIDEvMzIgd2hlcmUgb25lIGxhbmRzLCBlbHNlIDMgZGVjaW1hbHMuICovCmZ1biBpbmNoZXNQZXJGb290TGFiZWwoaW5jaGVzUGVyRm9vdDogRG91YmxlKTogU3RyaW5nID0KICAgIExlbmd0aEZvcm1hdC5mb3JtYXRJbmNoZXNTbWFydCgKICAgICAgICBpbmNoZXNQZXJGb290LAogICAgICAgIExlbmd0aEZvcm1hdC5JbmNoRm9ybWF0T3B0aW9ucyhtYXhEZW5vbWluYXRvciA9IDMyKSwKICAgICkgKyAiXCIvZnQiCgovKiogU3RlcCBhbiBBdXRvIHJhdGUgcHJpbnRlZCBwZXIgZm9vdCByb3VuZHMgdG8g4oCUIHRoZSBlaWdodGhzIGEgc2hvcCBuYW1lcyBhIHRhcGVyIGluLiAqLwppbnRlcm5hbCBjb25zdCB2YWwgUEVSX0ZPT1RfQVVUT19TVEVQX0lOID0gMC4xMjUKCi8qKgogKiBIb3cgY2xvc2UgYW4gQXV0byByYXRlIG11c3QgYmUgdG8gYW4gZWlnaHRoIG9mIGFuIGluY2ggcGVyIGZvb3QgdG8gcHJpbnQgYXMgaXQ6IDElLiBUaWdodGVyCiAqIHRoYW4gdGhlIDMlIHJhdGlvIHNuYXAgYmVjYXVzZSB0aGUgZWlnaHRocyBhcmUgY2xvc2UgdG9nZXRoZXIg4oCUIGF0IDMlIGV2ZXJ5IHRhcGVyIG92ZXIgYWJvdXQKICogMiIvZnQgd291bGQgbGFuZCBvbiBvbmUsIGFuZCB0aGUgcHJpbnRlZCBmaWd1cmUgd291bGQgc3RvcCBzYXlpbmcgYW55dGhpbmcgYWJvdXQgdGhlIGdlb21ldHJ5LgogKi8KaW50ZXJuYWwgY29uc3QgdmFsIFBFUl9GT09UX0FVVE9fU05BUF9UT0xFUkFOQ0UgPSAwLjAxCgovKioKICogQW4gQXV0byAoZGVyaXZlZCkgcmF0ZSBwZXIgZm9vdC4gQSBnZW9tZXRyeSB0aGF0IGFscmVhZHkgc25hcHMgdG8gYSBjb21tb24gcmF0aW8gcHJpbnRzIHRoYXQKICogcmF0aW8ncyBwZXItZm9vdCB2YWx1ZSAoMToxMiDihpIgMSIvZnQpLCBzbyB0aGUgdHdvIG5vdGF0aW9ucyBuYW1lIHRoZSBzYW1lIHRhcGVyOyBvdGhlcndpc2UgdGhlCiAqIGV4YWN0IGAxMiAvIE5gIHByaW50cyBhcyB0aGUgbmVhcmVzdCBlaWdodGggd2hlbiB3aXRoaW4gW1BFUl9GT09UX0FVVE9fU05BUF9UT0xFUkFOQ0VdCiAqICgzLjczOCDihpIgMyAzLzQiL2Z0KSBhbmQgYXMgaXRzIGRlY2ltYWwgd2hlbiBub3QuIFJvdW5kaW5nIGEgREVSSVZFRCB2YWx1ZSBpcyBhIGRpc3BsYXkKICogY2hvaWNlOyBhIHR5cGVkIHJhdGUgbmV2ZXIgZ29lcyB0aHJvdWdoIGhlcmUuIGBudWxsYCB3aGVuIHRoZSBnZW9tZXRyeSBoYXMgbm8gcmF0ZS4KICovCmZ1biBhdXRvVGFwZXJSYXRlUGVyRm9vdFRleHQobGVuZ3RoTW06IEZsb2F0LCBzZXREaWFNbTogRmxvYXQsIGxldERpYU1tOiBGbG9hdCk6IFN0cmluZz8gewogICAgdmFsIHIgPSBhdXRvVGFwZXJSYXRlKGxlbmd0aE1tID0gbGVuZ3RoTW0sIHNldERpYU1tID0gc2V0RGlhTW0sIGxldERpYU1tID0gbGV0RGlhTW0pID86IHJldHVybiBudWxsCiAgICByLm1hdGNoZWRDb21tb25PbmVUb04/LmxldCB7IHJldHVybiBpbmNoZXNQZXJGb290TGFiZWwoMTIuMCAvIGl0KSB9CiAgICB2YWwgaXBmID0gMTIuMCAvIHIuZXhhY3RPbmVUb04KICAgIHZhbCBzbmFwcGVkID0gKGlwZiAvIFBFUl9GT09UX0FVVE9fU1RFUF9JTikucm91bmRUb0xvbmcoKSAqIFBFUl9GT09UX0FVVE9fU1RFUF9JTgogICAgcmV0dXJuIGlmIChzbmFwcGVkID4gMC4wICYmIGFicyhpcGYgLSBzbmFwcGVkKSAvIHNuYXBwZWQgPD0gUEVSX0ZPT1RfQVVUT19TTkFQX1RPTEVSQU5DRSkgewogICAgICAgIGluY2hlc1BlckZvb3RMYWJlbChzbmFwcGVkKQogICAgfSBlbHNlIHsKICAgICAgICBpbmNoZXNQZXJGb290TGFiZWwoaXBmKQogICAgfQp9CgovKioKICogQSBUWVBFRCByYXRlIHBlciBmb290LiBBIHBlci1mb290IHNwZWxsaW5nIGtlZXBzIHRoZSB1c2VyJ3Mgb3duIG51bWJlciAoYDMgMy80IGluL2Z0YCDihpIKICogYDMgMy80Ii9mdGApOyBhIHJhdGlvIG9yIGRlY2ltYWwgY29udmVydHMgZXhhY3RseSwgbmV2ZXIgc25hcHBlZCAoYDE6My4yYCDihpIgYDMgMy80Ii9mdGAsCiAqIGAxOjEwYCDihpIgYDEuMiIvZnRgKS4gYG51bGxgIHdoZW4gdGhlIHRleHQgaXMgbm90IGEgcmVhZGFibGUgcmF0ZS4KICovCmZ1biB0eXBlZFRhcGVyUmF0ZVBlckZvb3RUZXh0KHRleHQ6IFN0cmluZyk6IFN0cmluZz8gewogICAgdmFsIHQgPSB0ZXh0LnRyaW0oKQogICAgcGVyRm9vdE51bWJlclRleHQodCk/LmxldCB7IHJldHVybiAiJGl0XCIvZnQiIH0KICAgIHZhbCBzbG9wZSA9IHBhcnNlVGFwZXJSYXRlVGV4dCh0LCBhbGxvd0FtYmlndW91c0JhcmVPbmUgPSBmYWxzZSkgPzogcmV0dXJuIG51bGwKICAgIHJldHVybiBpbmNoZXNQZXJGb290TGFiZWwoc2xvcGUudG9Eb3VibGUoKSAqIDEyLjApCn0KCi8qKgogKiBBIHRhcGVyJ3MgZWZmZWN0aXZlIHJhdGUgbW9kZTogQXV0byB3aGVuIGl0IHNheXMgc28sIGFuZCBmb3IgYSB0YXBlciBzYXZlZCBiZWZvcmUgdGhlIG1vZGUgd2FzCiAqIHN0b3JlZCwgQXV0byB3aGVuIGl0cyB0ZXh0IGlzIGJsYW5rIG9yIGVxdWFscyB0aGUgY29tcHV0ZWQgcmF0ZS4gVGhlIE9ORSBydWxlIGJlaGluZCB0aGUgY2FyZCwKICogdGhlIGNhbGN1bGF0b3IncyBBcHBseSBhbmQgdGhlIGZvb3Rlci4KICovCmZ1biB0YXBlclJhdGVNb2RlSXNBdXRvKG1hbnVhbEZsYWc6IEJvb2xlYW4/LCByYXRlVGV4dDogU3RyaW5nLCBjb21wdXRlZFJhdGVUZXh0OiBTdHJpbmc/KTogQm9vbGVhbiA9CiAgICBtYW51YWxGbGFnPy5ub3QoKSA/OiAocmF0ZVRleHQuaXNCbGFuaygpIHx8IHJhdGVUZXh0ID09IGNvbXB1dGVkUmF0ZVRleHQpCg==
+// file: shared/src/commonMain/kotlin/com/android/shaftschematic/util/TaperRateNotation.kt
+package com.android.shaftschematic.util
+
+import kotlin.math.abs
+import kotlin.math.roundToLong
+
+/**
+ * Taper rate NOTATION — how a rate is typed and how it prints, as opposed to what it is. The
+ * grammar itself (what a spelling means as a slope) stays in `TaperRateAuto.kt`; this file only
+ * moves between the two shop notations, the ratio `1:N` and inches of diameter per foot of
+ * length, `12 / N` (1:12 = 1"/ft, 1:16 = 3/4"/ft, 1:3.2 = 3 3/4"/ft).
+ *
+ * Per foot is inch-drawing notation: a metric drawing keeps the ratio for every rate, both for
+ * entry ([effectiveTaperRateEntry]) and on paper.
+ */
+
+/**
+ * How a bare number typed in a rate field is read — the "Rate as: 1:N | in/ft" chips on the
+ * taper calculator, the taper card and `AddTaperDialog` (one rule on all three). A spelling that
+ * names its own notation (`1:12`, `3/4"/ft`) reads the same under either.
+ */
+enum class TaperRateEntry { RATIO, PER_FOOT }
+
+/** The entry notation a field actually reads: per foot exists only on an inch drawing. */
+fun effectiveTaperRateEntry(entry: TaperRateEntry, unit: UnitSystem): TaperRateEntry =
+    if (unit == UnitSystem.INCHES) entry else TaperRateEntry.RATIO
+
+/**
+ * The notation a rate field's chips open on: a stored Manual rate keeps the notation it was
+ * typed in (a `1:12` card does not flip to in/ft because the print setting says per foot), and
+ * anything else — Auto, blank, a bare decimal — follows the print setting ([printPerFoot]).
+ */
+fun initialTaperRateEntry(storedText: String, manual: Boolean, printPerFoot: Boolean): TaperRateEntry {
+    val t = storedText.trim()
+    if (manual) {
+        if (t.contains(':')) return TaperRateEntry.RATIO
+        if (parseInchesPerFoot(t) != null) return TaperRateEntry.PER_FOOT
+    }
+    return if (printPerFoot) TaperRateEntry.PER_FOOT else TaperRateEntry.RATIO
+}
+
+/** A trailing inch mark typed after the number (`3 3/4"`) — the "/ft" is what is missing. */
+private val TRAILING_INCH_MARK = Regex("""\s*(?:"|″|''|in\.?)$""", RegexOption.IGNORE_CASE)
+
+/**
+ * Makes a per-foot entry say so: under [TaperRateEntry.PER_FOOT] a bare number or fraction
+ * (`3 3/4`, `3/4`, `.75`, `3 3/4"`) becomes `3 3/4"/ft`, which every reader of a stored rate —
+ * the card, the footer, the legacy derivation — already understands. The typed digits are kept
+ * exactly; only the notation is spelled out, so the value is never rewritten (golden rule).
+ *
+ * Text that names its notation (a colon, a `/ft`), blank text, and text that does not read as a
+ * number are returned trimmed and otherwise untouched — the last so the field's own error still
+ * names what was typed. Under [TaperRateEntry.RATIO] nothing changes.
+ */
+fun normalizeTaperRateEntry(text: String, entry: TaperRateEntry): String {
+    val t = text.trim()
+    if (entry != TaperRateEntry.PER_FOOT || t.isEmpty()) return t
+    if (t.contains(':') || isPerFootSpelling(t)) return t
+    val number = t.replace(TRAILING_INCH_MARK, "").trim()
+    val v = parseFractionOrDecimal(number) ?: return t
+    if (v <= 0.0) return t
+    return "$number\"/ft"
+}
+
+/** An inches-per-foot figure the way the shop writes it: a fraction to 1/32 where one lands, else 3 decimals. */
+fun inchesPerFootLabel(inchesPerFoot: Double): String =
+    LengthFormat.formatInchesSmart(
+        inchesPerFoot,
+        LengthFormat.InchFormatOptions(maxDenominator = 32),
+    ) + "\"/ft"
+
+/** Step an Auto rate printed per foot rounds to — the eighths a shop names a taper in. */
+internal const val PER_FOOT_AUTO_STEP_IN = 0.125
+
+/**
+ * How close an Auto rate must be to an eighth of an inch per foot to print as it: 1%. Tighter
+ * than the 3% ratio snap because the eighths are close together — at 3% every taper over about
+ * 2"/ft would land on one, and the printed figure would stop saying anything about the geometry.
+ */
+internal const val PER_FOOT_AUTO_SNAP_TOLERANCE = 0.01
+
+/**
+ * An Auto (derived) rate per foot. A geometry that already snaps to a common ratio prints that
+ * ratio's per-foot value (1:12 → 1"/ft), so the two notations name the same taper; otherwise the
+ * exact `12 / N` prints as the nearest eighth when within [PER_FOOT_AUTO_SNAP_TOLERANCE]
+ * (3.738 → 3 3/4"/ft) and as its decimal when not. Rounding a DERIVED value is a display
+ * choice; a typed rate never goes through here. `null` when the geometry has no rate.
+ */
+fun autoTaperRatePerFootText(lengthMm: Float, setDiaMm: Float, letDiaMm: Float): String? {
+    val r = autoTaperRate(lengthMm = lengthMm, setDiaMm = setDiaMm, letDiaMm = letDiaMm) ?: return null
+    r.matchedCommonOneToN?.let { return inchesPerFootLabel(12.0 / it) }
+    val ipf = 12.0 / r.exactOneToN
+    val snapped = (ipf / PER_FOOT_AUTO_STEP_IN).roundToLong() * PER_FOOT_AUTO_STEP_IN
+    return if (snapped > 0.0 && abs(ipf - snapped) / snapped <= PER_FOOT_AUTO_SNAP_TOLERANCE) {
+        inchesPerFootLabel(snapped)
+    } else {
+        inchesPerFootLabel(ipf)
+    }
+}
+
+/**
+ * A TYPED rate per foot. A per-foot spelling keeps the user's own number (`3 3/4 in/ft` →
+ * `3 3/4"/ft`); a ratio or decimal converts exactly, never snapped (`1:3.2` → `3 3/4"/ft`,
+ * `1:10` → `1.2"/ft`). `null` when the text is not a readable rate.
+ */
+fun typedTaperRatePerFootText(text: String): String? {
+    val t = text.trim()
+    perFootNumberText(t)?.let { return "$it\"/ft" }
+    val slope = parseTaperRateText(t, allowAmbiguousBareOne = false) ?: return null
+    return inchesPerFootLabel(slope.toDouble() * 12.0)
+}
+
+/**
+ * A taper's effective rate mode: Auto when it says so, and for a taper saved before the mode was
+ * stored, Auto when its text is blank or equals the computed rate. The ONE rule behind the card,
+ * the calculator's Apply and the footer.
+ */
+fun taperRateModeIsAuto(manualFlag: Boolean?, rateText: String, computedRateText: String?): Boolean =
+    manualFlag?.not() ?: (rateText.isBlank() || rateText == computedRateText)

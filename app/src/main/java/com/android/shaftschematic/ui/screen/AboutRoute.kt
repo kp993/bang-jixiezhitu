@@ -1,1 +1,167 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5zY3JlZW4KCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dAppbXBvcnQgYW5kcm9pZC5jb250ZW50LnBtLlBhY2thZ2VNYW5hZ2VyCmltcG9ydCBhbmRyb2lkLm9zLkJ1aWxkCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uY2xpY2thYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkFycmFuZ2VtZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkNvbHVtbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Sb3cKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuU3BhY2VyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmZpbGxNYXhXaWR0aAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5wYWRkaW5nCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LndpZHRoCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsLmljb25zLkljb25zCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsLmljb25zLmF1dG9taXJyb3JlZC5maWxsZWQuQXJyb3dCYWNrCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5FeHBlcmltZW50YWxNYXRlcmlhbDNBcGkKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkhvcml6b250YWxEaXZpZGVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5JY29uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5JY29uQnV0dG9uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5MaXN0SXRlbQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuTWF0ZXJpYWxUaGVtZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuU2NhZmZvbGQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlNuYWNrYmFySG9zdAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuU25hY2tiYXJIb3N0U3RhdGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlRleHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlRvcEFwcEJhcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5MYXVuY2hlZEVmZmVjdAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLmNvbGxlY3RBc1N0YXRlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuZ2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5tdXRhYmxlSW50U3RhdGVPZgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnJlbWVtYmVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUucmVtZW1iZXJDb3JvdXRpbmVTY29wZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnNldFZhbHVlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnBsYXRmb3JtLkxvY2FsQ29udGV4dAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LmRwCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS52aWV3bW9kZWwuU2hhZnRWaWV3TW9kZWwKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnVpLnZpZXdtb2RlbC5zZXREZXZPcHRpb25zRW5hYmxlZAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudWkudmlld21vZGVsLnVubG9ja0FjaGlldmVtZW50CmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsLkFjaGlldmVtZW50cwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmxhdW5jaAppbXBvcnQgamF2YS51dGlsLkNhbGVuZGFyCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5hZGFwdGl2ZS5yZWFkYWJsZVdpZHRoCgpAT3B0SW4oRXhwZXJpbWVudGFsTWF0ZXJpYWwzQXBpOjpjbGFzcykKQENvbXBvc2FibGUKZnVuIEFib3V0Um91dGUoCiAgICB2bTogU2hhZnRWaWV3TW9kZWwsCiAgICBvbkJhY2s6ICgpIC0+IFVuaXQsCikgewogICAgdmFsIGN0eCA9IExvY2FsQ29udGV4dC5jdXJyZW50CiAgICB2YWwgc2NvcGUgPSByZW1lbWJlckNvcm91dGluZVNjb3BlKCkKICAgIHZhbCBzbmFja2Jhckhvc3RTdGF0ZSA9IHJlbWVtYmVyIHsgU25hY2tiYXJIb3N0U3RhdGUoKSB9CgogICAgdmFsIGRldk9wdGlvbnNFbmFibGVkIGJ5IHZtLmRldk9wdGlvbnNFbmFibGVkLmNvbGxlY3RBc1N0YXRlKCkKCiAgICB2YWwgdmVyc2lvblRleHQgPSByZW1lbWJlciB7IGFwcFZlcnNpb25UZXh0KGN0eCkgfQogICAgdmFsIHBhY2thZ2VOYW1lID0gcmVtZW1iZXIgeyBjdHgucGFja2FnZU5hbWUgfQogICAgdmFsIGN1cnJlbnRZZWFyID0gcmVtZW1iZXIgeyBDYWxlbmRhci5nZXRJbnN0YW5jZSgpLmdldChDYWxlbmRhci5ZRUFSKSB9CgogICAgdmFyIGFib3V0VGFwQ291bnQgYnkgcmVtZW1iZXIgeyBtdXRhYmxlSW50U3RhdGVPZigwKSB9CiAgICBMYXVuY2hlZEVmZmVjdChkZXZPcHRpb25zRW5hYmxlZCkgewogICAgICAgIGlmIChkZXZPcHRpb25zRW5hYmxlZCkgYWJvdXRUYXBDb3VudCA9IDAKICAgIH0KCiAgICBTY2FmZm9sZCgKICAgICAgICB0b3BCYXIgPSB7CiAgICAgICAgICAgIFRvcEFwcEJhcigKICAgICAgICAgICAgICAgIHRpdGxlID0geyBUZXh0KCJBYm91dCIpIH0sCiAgICAgICAgICAgICAgICBuYXZpZ2F0aW9uSWNvbiA9IHsKICAgICAgICAgICAgICAgICAgICBJY29uQnV0dG9uKG9uQ2xpY2sgPSBvbkJhY2spIHsKICAgICAgICAgICAgICAgICAgICAgICAgSWNvbihJY29ucy5BdXRvTWlycm9yZWQuRmlsbGVkLkFycm93QmFjaywgY29udGVudERlc2NyaXB0aW9uID0gIkJhY2siKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgKQogICAgICAgIH0sCiAgICAgICAgc25hY2tiYXJIb3N0ID0geyBTbmFja2Jhckhvc3Qoc25hY2tiYXJIb3N0U3RhdGUpIH0KICAgICkgeyBwYWQgLT4KICAgICAgICBDb2x1bW4oCiAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIKICAgICAgICAgICAgICAgIC5wYWRkaW5nKHBhZCkKICAgICAgICAgICAgICAgIC5yZWFkYWJsZVdpZHRoKCkKICAgICAgICAgICAgICAgIC5wYWRkaW5nKDE2LmRwKSwKICAgICAgICAgICAgdmVydGljYWxBcnJhbmdlbWVudCA9IEFycmFuZ2VtZW50LnNwYWNlZEJ5KDguZHApCiAgICAgICAgKSB7CiAgICAgICAgICAgIFRleHQoIlNoYWZ0U2NoZW1hdGljIiwgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkudGl0bGVMYXJnZSkKICAgICAgICAgICAgVGV4dCgiUGx1c09yTWludXNUd28gRGVzaWducyIsIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmJvZHlNZWRpdW0pCiAgICAgICAgICAgIFRleHQoIsKpICRjdXJyZW50WWVhciBQbHVzT3JNaW51c1R3byBEZXNpZ25zIiwgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkuYm9keVNtYWxsKQoKICAgICAgICAgICAgSG9yaXpvbnRhbERpdmlkZXIobW9kaWZpZXIgPSBNb2RpZmllci5wYWRkaW5nKHRvcCA9IDguZHAsIGJvdHRvbSA9IDguZHApKQoKICAgICAgICAgICAgTGlzdEl0ZW0oCiAgICAgICAgICAgICAgICBoZWFkbGluZUNvbnRlbnQgPSB7IFRleHQoIkFwcCBWZXJzaW9uIikgfSwKICAgICAgICAgICAgICAgIHN1cHBvcnRpbmdDb250ZW50ID0geyBUZXh0KHZlcnNpb25UZXh0KSB9LAogICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllcgogICAgICAgICAgICAgICAgICAgIC5maWxsTWF4V2lkdGgoKQogICAgICAgICAgICAgICAgICAgIC5jbGlja2FibGUgewogICAgICAgICAgICAgICAgICAgICAgICBpZiAoIWRldk9wdGlvbnNFbmFibGVkKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YWwgbmV4dENvdW50ID0gYWJvdXRUYXBDb3VudCArIDEKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGFib3V0VGFwQ291bnQgPSBuZXh0Q291bnQKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhbCByZW1haW5pbmcgPSA3IC0gbmV4dENvdW50CgogICAgICAgICAgICAgICAgICAgICAgICAgICAgd2hlbiB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgcmVtYWluaW5nID09IDAgLT4gewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB2bS5zZXREZXZPcHRpb25zRW5hYmxlZCh0cnVlKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB2bS51bmxvY2tBY2hpZXZlbWVudChBY2hpZXZlbWVudHMuSWQuREVWT1BTX1VOTE9DS0VEKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBzY29wZS5sYXVuY2ggewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgc25hY2tiYXJIb3N0U3RhdGUuY3VycmVudFNuYWNrYmFyRGF0YT8uZGlzbWlzcygpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBzbmFja2Jhckhvc3RTdGF0ZS5zaG93U25hY2tiYXIoIkJPT00gRGV2T3BzIFVubG9ja2VkIikKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgcmVtYWluaW5nIGluIDEuLjMgLT4gewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBzY29wZS5sYXVuY2ggewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgc25hY2tiYXJIb3N0U3RhdGUuY3VycmVudFNuYWNrYmFyRGF0YT8uZGlzbWlzcygpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBzbmFja2Jhckhvc3RTdGF0ZS5zaG93U25hY2tiYXIoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgaWYgKHJlbWFpbmluZyA9PSAxKSAiMSBtb3JlIHRhcCB0byB1bmxvY2sgRGV2ZWxvcGVyIE9wdGlvbnMiCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgZWxzZSAiJHJlbWFpbmluZyBtb3JlIHRhcHMgdG8gdW5sb2NrIERldmVsb3BlciBPcHRpb25zIgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICApCgogICAgICAgICAgICBMaXN0SXRlbSgKICAgICAgICAgICAgICAgIGhlYWRsaW5lQ29udGVudCA9IHsgVGV4dCgiUGFja2FnZSIpIH0sCiAgICAgICAgICAgICAgICBzdXBwb3J0aW5nQ29udGVudCA9IHsgVGV4dChwYWNrYWdlTmFtZSkgfSwKICAgICAgICAgICAgKQoKICAgICAgICAgICAgSG9yaXpvbnRhbERpdmlkZXIobW9kaWZpZXIgPSBNb2RpZmllci5wYWRkaW5nKHRvcCA9IDguZHAsIGJvdHRvbSA9IDguZHApKQoKICAgICAgICAgICAgUm93KG1vZGlmaWVyID0gTW9kaWZpZXIuZmlsbE1heFdpZHRoKCkpIHsKICAgICAgICAgICAgICAgIFNwYWNlcihNb2RpZmllci53aWR0aCgwLmRwKSkKICAgICAgICAgICAgICAgIFRleHQoCiAgICAgICAgICAgICAgICAgICAgIkFsbCBtb2RlbCBnZW9tZXRyeSBpcyBzdG9yZWQgaW4gbWlsbGltZXRlcnMgKG1tKS4iLAogICAgICAgICAgICAgICAgICAgIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmJvZHlTbWFsbAogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQp9Cgpwcml2YXRlIGZ1biBhcHBWZXJzaW9uVGV4dChjb250ZXh0OiBDb250ZXh0KTogU3RyaW5nIHsKICAgIHJldHVybiB0cnkgewogICAgICAgIHZhbCBwbSA9IGNvbnRleHQucGFja2FnZU1hbmFnZXIKICAgICAgICB2YWwgcGtnID0gY29udGV4dC5wYWNrYWdlTmFtZQogICAgICAgIHZhbCBwaSA9IGlmIChCdWlsZC5WRVJTSU9OLlNES19JTlQgPj0gMzMpIHsKICAgICAgICAgICAgcG0uZ2V0UGFja2FnZUluZm8ocGtnLCBQYWNrYWdlTWFuYWdlci5QYWNrYWdlSW5mb0ZsYWdzLm9mKDApKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIEBTdXBwcmVzcygiREVQUkVDQVRJT04iKQogICAgICAgICAgICBwbS5nZXRQYWNrYWdlSW5mbyhwa2csIDApCiAgICAgICAgfQogICAgICAgIHZhbCBuYW1lID0gcGkudmVyc2lvbk5hbWUgPzogIjAiCiAgICAgICAgdmFsIGNvZGUgPSBpZiAoQnVpbGQuVkVSU0lPTi5TREtfSU5UID49IDI4KSB7CiAgICAgICAgICAgIHBpLmxvbmdWZXJzaW9uQ29kZQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIEBTdXBwcmVzcygiREVQUkVDQVRJT04iKQogICAgICAgICAgICBwaS52ZXJzaW9uQ29kZS50b0xvbmcoKQogICAgICAgIH0KICAgICAgICAiJG5hbWUgKCRjb2RlKSIKICAgIH0gY2F0Y2ggKF86IFRocm93YWJsZSkgewogICAgICAgICIwIgogICAgfQp9Cg==
+package com.android.shaftschematic.ui.screen
+
+import android.content.Context
+import android.content.pm.PackageManager
+import android.os.Build
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.width
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.ArrowBack
+import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.HorizontalDivider
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.ListItem
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Scaffold
+import androidx.compose.material3.SnackbarHost
+import androidx.compose.material3.SnackbarHostState
+import androidx.compose.material3.Text
+import androidx.compose.material3.TopAppBar
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.unit.dp
+import com.android.shaftschematic.ui.viewmodel.ShaftViewModel
+import com.android.shaftschematic.ui.viewmodel.setDevOptionsEnabled
+import com.android.shaftschematic.ui.viewmodel.unlockAchievement
+import com.android.shaftschematic.util.Achievements
+import kotlinx.coroutines.launch
+import java.util.Calendar
+import com.android.shaftschematic.ui.adaptive.readableWidth
+
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+fun AboutRoute(
+    vm: ShaftViewModel,
+    onBack: () -> Unit,
+) {
+    val ctx = LocalContext.current
+    val scope = rememberCoroutineScope()
+    val snackbarHostState = remember { SnackbarHostState() }
+
+    val devOptionsEnabled by vm.devOptionsEnabled.collectAsState()
+
+    val versionText = remember { appVersionText(ctx) }
+    val packageName = remember { ctx.packageName }
+    val currentYear = remember { Calendar.getInstance().get(Calendar.YEAR) }
+
+    var aboutTapCount by remember { mutableIntStateOf(0) }
+    LaunchedEffect(devOptionsEnabled) {
+        if (devOptionsEnabled) aboutTapCount = 0
+    }
+
+    Scaffold(
+        topBar = {
+            TopAppBar(
+                title = { Text("About") },
+                navigationIcon = {
+                    IconButton(onClick = onBack) {
+                        Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "Back")
+                    }
+                }
+            )
+        },
+        snackbarHost = { SnackbarHost(snackbarHostState) }
+    ) { pad ->
+        Column(
+            modifier = Modifier
+                .padding(pad)
+                .readableWidth()
+                .padding(16.dp),
+            verticalArrangement = Arrangement.spacedBy(8.dp)
+        ) {
+            Text("ShaftSchematic", style = MaterialTheme.typography.titleLarge)
+            Text("PlusOrMinusTwo Designs", style = MaterialTheme.typography.bodyMedium)
+            Text("© $currentYear PlusOrMinusTwo Designs", style = MaterialTheme.typography.bodySmall)
+
+            HorizontalDivider(modifier = Modifier.padding(top = 8.dp, bottom = 8.dp))
+
+            ListItem(
+                headlineContent = { Text("App Version") },
+                supportingContent = { Text(versionText) },
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .clickable {
+                        if (!devOptionsEnabled) {
+                            val nextCount = aboutTapCount + 1
+                            aboutTapCount = nextCount
+                            val remaining = 7 - nextCount
+
+                            when {
+                                remaining == 0 -> {
+                                    vm.setDevOptionsEnabled(true)
+                                    vm.unlockAchievement(Achievements.Id.DEVOPS_UNLOCKED)
+                                    scope.launch {
+                                        snackbarHostState.currentSnackbarData?.dismiss()
+                                        snackbarHostState.showSnackbar("BOOM DevOps Unlocked")
+                                    }
+                                }
+
+                                remaining in 1..3 -> {
+                                    scope.launch {
+                                        snackbarHostState.currentSnackbarData?.dismiss()
+                                        snackbarHostState.showSnackbar(
+                                            if (remaining == 1) "1 more tap to unlock Developer Options"
+                                            else "$remaining more taps to unlock Developer Options"
+                                        )
+                                    }
+                                }
+                            }
+                        }
+                    }
+            )
+
+            ListItem(
+                headlineContent = { Text("Package") },
+                supportingContent = { Text(packageName) },
+            )
+
+            HorizontalDivider(modifier = Modifier.padding(top = 8.dp, bottom = 8.dp))
+
+            Row(modifier = Modifier.fillMaxWidth()) {
+                Spacer(Modifier.width(0.dp))
+                Text(
+                    "All model geometry is stored in millimeters (mm).",
+                    style = MaterialTheme.typography.bodySmall
+                )
+            }
+        }
+    }
+}
+
+private fun appVersionText(context: Context): String {
+    return try {
+        val pm = context.packageManager
+        val pkg = context.packageName
+        val pi = if (Build.VERSION.SDK_INT >= 33) {
+            pm.getPackageInfo(pkg, PackageManager.PackageInfoFlags.of(0))
+        } else {
+            @Suppress("DEPRECATION")
+            pm.getPackageInfo(pkg, 0)
+        }
+        val name = pi.versionName ?: "0"
+        val code = if (Build.VERSION.SDK_INT >= 28) {
+            pi.longVersionCode
+        } else {
+            @Suppress("DEPRECATION")
+            pi.versionCode.toLong()
+        }
+        "$name ($code)"
+    } catch (_: Throwable) {
+        "0"
+    }
+}

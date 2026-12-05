@@ -1,1 +1,146 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5kcmF3aW5nLnJlbmRlcgoKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLmdlb20uV2VhclRyYWNlVmVydGV4CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLkNvbG9yCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZW9tLlRIUkVBRF9ERU5TSVRZX0RFRkFVTFQKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLmdlb20uVEhSRUFEX1NMQU5UX0RFRkFVTFQKCi8qKgogKiBWaXN1YWwgY29uZmlndXJhdGlvbiBmb3IgdGhlIHNoYWZ0IHJlbmRlcmVyLgogKgogKiBBbGwgZ2VvbWV0cmljIGlucHV0cyAoaW4gW2NvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLlNoYWZ0U3BlY10pIGFyZSAqKmNhbm9uaWNhbCBtaWxsaW1ldGVycyoqLgogKiBUaGVzZSBvcHRpb25zIG9ubHkgYWZmZWN0ICoqcHJlc2VudGF0aW9uKiogKGxpbmUgd2VpZ2h0cywgZmlsbHMsIGhpZ2hsaWdodCkuCiAqCiAqICMjIyBVbml0cyAmIENvb3JkaW5hdGVzCiAqIC0gUmVuZGVyZXIgZHJhd3MgaW5zaWRlIGEgQ29tcG9zZSBgRHJhd1Njb3BlYCB1c2luZyAqKmRldmljZSBwaXhlbHMqKiAobm90IGRwKS4KICogLSBQcmVmZXIgc21hbGwgbGluZSB3aWR0aHMgKDHigJMzIHB4KSBmb3Igb24tc2NyZWVuIGNyaXNwbmVzcy4KICovCmRhdGEgY2xhc3MgUmVuZGVyT3B0aW9ucygKICAgIHZhbCBwYWRkaW5nUHg6IEludCA9IDE2LAoKICAgIC8qKgogICAgICogV29ybi1wcm9maWxlIHRyYWNlcyBieSBzdG9yZWQgbGluZXIgaWQgKGB3ZWFyTGluZXJUcmFjZXNgLCBgZ2VvbS9XZWFyVHJhY2VNYXRoLmt0YCk6IGEgbGluZXIKICAgICAqIHdpdGggYW4gZW50cnkgZHJhd3MgaXRzIGVkZ2VzIGFuZCBmaWxsIHRocm91Z2ggdGhlIG1lYXN1cmVkIGRpYW1ldGVycy4gT25seSB0aGUgV2VhciB0YWIKICAgICAqIHBhc3NlcyBhbnkgKG9uLWRldmljZSByZXBvcnQ6IGl0cyAiVHJhY2UgZGVwdGggZXhhZ2dlcmF0aW9uIiBzbGlkZXIgY2hhbmdlZCBub3RoaW5nIG9uIHRoZQogICAgICogc2hhZnQgZHJhd2luZyBhYm92ZSBpdCk7IGVtcHR5IGtlZXBzIGV2ZXJ5IG90aGVyIGNhbnZhcyBieXRlLWlkZW50aWNhbC4KICAgICAqLwogICAgdmFsIHdlYXJMaW5lclRyYWNlczogTWFwPFN0cmluZywgTGlzdDxXZWFyVHJhY2VWZXJ0ZXg+PiA9IGVtcHR5TWFwKCksCgogICAgLyoqCiAgICAgKiBQcm9ibGVtIG1hcmtzIChgcHJldmlld0lzc3VlTWFya3NgLCB0aGUgd2FybmluZyBiYW5uZXIncyBvd24gYHNwZWNJc3N1ZXNgIGxpc3QpOiBlYWNoCiAgICAgKiBvdmVybGFwcGluZyBwYWlyJ3Mgc2hhcmVkIHN0cmV0Y2ggYXMgYSByZWQgYmFuZCwgZWFjaCBwYXN0LWVuZCBvdmVyaGFuZyByZWQtdGludGVkIHdpdGggdGhlCiAgICAgKiByZWFsIHNoYWZ0IGVuZCBkYXNoZWQuIE9ubHkgdGhlIGVkaXRvciBwcmV2aWV3IChTY2hlbWF0aWMgYW5kIEZpbmFsIHRhYnMpIHBhc3NlcyBhbnkKICAgICAqIChvbi1kZXZpY2UgcmVwb3J0OiB0aGUgYmFubmVyIHNhaWQgc29tZXRoaW5nIHdhcyB3cm9uZyBhbmQgbm90aGluZyBzaG93ZWQgd2hpY2ggcGFydCk7CiAgICAgKiBlbXB0eSBrZWVwcyBldmVyeSBvdGhlciBjYW52YXMgYnl0ZS1pZGVudGljYWwuIFRoZSBQREYgY29tcG9zZXJzIG5ldmVyIHJlYWQgW1JlbmRlck9wdGlvbnNdLgogICAgICovCiAgICB2YWwgaXNzdWVNYXJrczogTGlzdDxQcmV2aWV3SXNzdWVNYXJrPiA9IGVtcHR5TGlzdCgpLAoKICAgIC8qKgogICAgICogRHJhdyB0aGUgc2NoZW1hdGljIHNoZWV0J3MgZGltZW5zaW9uIHJhaWxzIGFib3ZlIHRoZSBzaGFmdCAoYFByZXZpZXdEaW1lbnNpb25SYWlscy5rdGApIOKAlAogICAgICogdGhlIHNoZWV0J3Mgb3duIHNwYW5zLCBwbGFubmVkIGJ5IHRoZSBvbmUgcmFpbCBwbGFubmVyIGFuZCBpbmtlZCBieSB0aGUgb25lIHJhaWwgcmVuZGVyZXIsCiAgICAgKiBvdmVyIHRoaXMgY2FudmFzJ3Mgb3duIHggbWFwICh0aGUgc2hlZXQncyBjb21wcmVzc2VkIG9uZSB1bmRlciB0aGUgcHJldmlldydzIHNoZWV0IGxheW91dCwKICAgICAqIGBQcmV2aWV3U2hlZXRMYXlvdXQua3RgLCBlbHNlIGxpbmVhcikuIE9ubHkgdGhlIGVkaXRvciBwcmV2aWV3IChTY2hlbWF0aWMgYW5kIEZpbmFsIHRhYnMpIHR1cm5zCiAgICAgKiBpdCBvbiwgZnJvbSB0aGUgIlNob3cgRGltZW5zaW9uIExpbmVzIGluIFByZXZpZXciIGRldmljZSBwcmVmZXJlbmNlOyBgZmFsc2VgICh0aHVtYm5haWxzLAogICAgICogUnVub3V0IC8gV2VhciAvIFVuZGVyY3V0IGNhbnZhc2VzKSByZXNlcnZlcyBubyByb29tIGFuZCBkcmF3cyBub3RoaW5nIG5ldy4KICAgICAqLwogICAgdmFsIHNob3dEaW1lbnNpb25SYWlsczogQm9vbGVhbiA9IGZhbHNlLAoKICAgIC8vIOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgAogICAgLy8gR2VvbWV0cnkgc3R5bGluZwogICAgLy8g4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSACiAgICAvKiogUHJpbWFyeSBvdXRsaW5lIHdpZHRoIChweCkgZm9yIGJvZGllcy90YXBlcnMvbGluZXJzL2VudmVsb3Blcy4gKi8KICAgIHZhbCBvdXRsaW5lV2lkdGhQeDogRmxvYXQgPSAxLjVmLAogICAgLyoqIFN0cm9rZSB3aWR0aCAocHgpIGZvciBhdXhpbGlhcnkvc2Vjb25kYXJ5IGxpbmVzLiAqLwogICAgdmFsIGRpbUxpbmVXaWR0aFB4OiBGbG9hdCA9IDFmLAoKICAgIC8vIOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgAogICAgLy8gQ29yZSBjb2xvcnMKICAgIC8vIOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgAogICAgLyoqIEFSR0IgZm9yIHByaW1hcnkgb3V0bGluZXMuICovCiAgICB2YWwgb3V0bGluZUNvbG9yOiBJbnQgPSAweEZGMDAwMDAwLnRvSW50KCksCiAgICAvKiogRmlsbCB1bmRlciBib2RpZXMuICovCiAgICB2YWwgYm9keUZpbGxDb2xvcjogSW50ID0gMHgxMTAwMDAwMCwKICAgIC8qKiBGaWxsIHVuZGVyIHRhcGVycyAodHJhcGV6b2lkcykuICovCiAgICB2YWwgdGFwZXJGaWxsQ29sb3I6IEludCA9IDB4MTEwMDAwMDAsCiAgICAvKiogRmlsbCB1bmRlciBsaW5lcnMuICovCiAgICB2YWwgbGluZXJGaWxsQ29sb3I6IEludCA9IDB4MTEwMDAwMDAsCiAgICAvKiogRmlsbCBmb3IgY291cGxlciBib2x0LXNsb3QgY3V0b3V0cyAodGhlIGhhbGYgY2FydmVkIGludG8gdGhlIHNoYWZ0KS4gKi8KICAgIHZhbCBzbG90RmlsbENvbG9yOiBJbnQgPSAweDMzMDAwMDAwLAoKICAgIC8vIOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgAogICAgLy8gVGhyZWFkIHN0eWxpbmcgKGhhdGNoKQogICAgLy8g4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSACiAgICAvKiogQVJHQiBjb2xvciB1c2VkIGZvciB0aHJlYWQgZmxhbmsgaGF0Y2hpbmcuICovCiAgICB2YWwgdGhyZWFkSGF0Y2hDb2xvcjogSW50ID0gMHg5OTAwMDAwMC50b0ludCgpLAogICAgLyoqCiAgICAgKiBGaWxsIGNvbG9yIHVuZGVyIHRoZSB0aHJlYWQgZW52ZWxvcGUgKGxvdyBhbHBoYSBoZWxwcyBzZXBhcmF0ZSB0aGUgdGhyZWFkIHpvbmUpLgogICAgICogSWYgZnVsbHkgdHJhbnNwYXJlbnQsIHRoZSByZW5kZXJlciBtYXkgc2tpcCB0aGUgdW5kZXJsYXkuCiAgICAgKi8KICAgIHZhbCB0aHJlYWRGaWxsQ29sb3I6IEludCA9IDB4MjIwMDAwMDAsCiAgICAvKioKICAgICAqIFRocmVhZC1oYXRjaCBzbGFudCBmYWN0b3IgKGBQZGZQcmVmcy50aHJlYWRTbGFudGAsIGBnZW9tL1RocmVhZEhhdGNoTWF0aC5rdGApIOKAlCB0aGUgc2FtZQogICAgICogYXBwLXdpZGUgdmFsdWUgdGhlIFBERiBjb21wb3NlcnMgcmVhZCBmcm9tIGBUaHJlYWRIYXRjaFN0eWxlLnNsYW50YCwgY2FycmllZCBoZXJlIGFzIGEKICAgICAqIHBsYWluIG9wdGlvbiBzbyBhIGNoYW5nZSByZWNvbXBvc2VzIHRoZSBjYW52YXMuCiAgICAgKi8KICAgIHZhbCB0aHJlYWRTbGFudDogRmxvYXQgPSBUSFJFQURfU0xBTlRfREVGQVVMVCwKICAgIC8qKgogICAgICogVGhyZWFkLWhhdGNoIGRlbnNpdHkgKGBQZGZQcmVmcy50aHJlYWREZW5zaXR5YCwgYGdlb20vVGhyZWFkSGF0Y2hNYXRoLmt0YCkg4oCUIHRoZSBmcmFjdGlvbiBvZgogICAgICogZWFjaCB0aHJlYWQncyB0cnVlIGNyZXN0cyB0aGUgaGF0Y2ggZHJhd3M7IHRoZSBzYW1lIGFwcC13aWRlIHZhbHVlIHRoZSBQREYgY29tcG9zZXJzIHJlYWQKICAgICAqIGZyb20gYFRocmVhZEhhdGNoU3R5bGUuZGVuc2l0eWAsIGNhcnJpZWQgaGVyZSBmb3IgdGhlIHNhbWUgcmVhc29uIGFzIFt0aHJlYWRTbGFudF0uCiAgICAgKi8KICAgIHZhbCB0aHJlYWREZW5zaXR5OiBGbG9hdCA9IFRIUkVBRF9ERU5TSVRZX0RFRkFVTFQsCgogICAgLy8g4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSACiAgICAvLyBQREYtc2hhZGUgbWlycm9yCiAgICAvLyDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIAKICAgIC8qKgogICAgICogSWRzIG9mIHRoZSBjb21wb25lbnRzIHRoYXQgd2lsbCBwcmludCBTSEFERUQgb24gdGhlIFBERiDigJQgdGhlIHNhbWUgZWZmZWN0aXZlIGRlY2lzaW9uCiAgICAgKiB0aGUgY29tcG9zZXJzIG1ha2UgKGtpbmQgY2hlY2tib3hlcyArIHBlci1jb21wb25lbnQgYHNoYWRlT25EcmF3aW5nYCwgcmVzb2x2ZWQgYnkgdGhlCiAgICAgKiBgdW5zaGFkZWQqSWRzYCBidWlsZGVycykuIFdpdGggW2ZpbGxGb2xsb3dzU2hhZGVdIG9uLCB0aGVzZSBhcmUgdGhlIE9OTFkgYm9kaWVzLCB0YXBlcnMKICAgICAqIGFuZCBsaW5lcnMgdGhhdCBnZXQgdGhlaXIga2luZCdzIGZpbGwgY29sb3VyOyBldmVyeSBvdGhlciBvbmUgZHJhd3MgYXMgYW4gZW1wdHkgb3V0bGluZSwKICAgICAqIHNvIHRoZSBlZGl0b3IgcHJldmlldyBhbnN3ZXJzICJ3aGF0IHByaW50cyBzaGFkZWQiIHRoZSB3YXkgdGhlIHNoZWV0IGRvZXMg4oCUIGZpbGxlZCBvcgogICAgICogbm90IChvbi1kZXZpY2UgcmVwb3J0czogZmlyc3QgYSBjaGVja2VkIFNoYWRlIHRvZ2dsZSB0aGF0IGNoYW5nZWQgbm90aGluZyBpbiB0aGUgYm94LAogICAgICogdGhlbiBhIHRhcGVyIGZpbGxlZCBncmV5IHdpdGggaXRzIHRvZ2dsZSBvZmYgYW5kIGRhcmtlciB3aXRoIGl0IG9uLCB0d28gc2hhZGVzIG9mICJvbiIpLgogICAgICogSWdub3JlZCB3aGlsZSBbZmlsbEZvbGxvd3NTaGFkZV0gaXMgZmFsc2UuCiAgICAgKi8KICAgIHZhbCBzaGFkZWRDb21wb25lbnRJZHM6IFNldDxTdHJpbmc+ID0gZW1wdHlTZXQoKSwKICAgIC8qKgogICAgICogYHRydWVgIG1ha2VzIGEgYm9keS90YXBlci9saW5lcidzIGZpbGwgY29uZGl0aW9uYWwgb24gW3NoYWRlZENvbXBvbmVudElkc10g4oCUIHNoYWRlZAogICAgICogY29tcG9uZW50cyB0YWtlIHRoZSBraW5kIGZpbGwsIHVuc2hhZGVkIG9uZXMgZHJhdyBlbXB0eS4gYGZhbHNlYCAodGhlIGRlZmF1bHQsIGEKICAgICAqIHRodW1ibmFpbCkgZmlsbHMgZXZlcnkgY29tcG9uZW50IHdpdGggaXRzIGtpbmQgY29sb3VyIGFzIGEgcGxhaW4gcGljdHVyZSBvZiB0aGUgc2hhZnQuCiAgICAgKi8KICAgIHZhbCBmaWxsRm9sbG93c1NoYWRlOiBCb29sZWFuID0gZmFsc2UsCiAgICAvKioKICAgICAqIEFuIG9wYXF1ZSBiYXNlIGV2ZXJ5IGJvZHksIHRhcGVyLCBsaW5lciBhbmQgdGhyZWFkIHN0YW5kcyBvbiwgd2l0aCBpdHMga2luZCBmaWxsIGxhaWQgb3ZlcgogICAgICogaXQ7IDAgKHRoZSBkZWZhdWx0IOKAlCBldmVyeSBzaGVldCBjYW52YXMsIGFuZCB0aGUgcHJldmlldyBvbiBhIGxpZ2h0IGdyb3VuZCkgZHJhd3Mgbm9uZSwgc28KICAgICAqIGFuIHVuZmlsbGVkIGNvbXBvbmVudCBpcyBhbiBlbXB0eSBvdXRsaW5lLiBUaGUgZWRpdG9yIHByZXZpZXcgYW5kIHRoZSB0aHVtYm5haWxzIHNldCBpdCBvbgogICAgICogYSBkYXJrIGdyb3VuZCwgd2hlcmUgYW4gZW1wdHkgb3V0bGluZSB3b3VsZCByZWFkIGFzIGEgaG9sZSBpbiB0aGUgYmFja2dyb3VuZC4KICAgICAqLwogICAgdmFsIGJhc2VGaWxsQ29sb3I6IEludCA9IDAsCiAgICAvKioKICAgICAqIFdoYXQgYSBrZXl3YXkgY3V0LW91dCBzaG93cyB0aHJvdWdoIOKAlCB0aGUgcGxhbi12aWV3IHNsb3QsIGl0cyBzcG9vbiBib3dsIGFuZCB0aGUgOTDCsAogICAgICogc2lsaG91ZXR0ZSBub3RjaC4gV2hpdGUgKHRoZSBkZWZhdWx0IOKAlCBldmVyeSBzaGVldCBjYW52YXMsIGFuZCB0aGUgcHJldmlldyBvbiBhIGxpZ2h0CiAgICAgKiBncm91bmQpIGlzIHRoZSBwYXBlci4gVGhlIGVkaXRvciBwcmV2aWV3IGFuZCB0aGUgdGh1bWJuYWlscyBwYXNzIHRoZWlyIG93biBncm91bmQgb24gYSBkYXJrCiAgICAgKiBvbmUsIHdoZXJlIGEgd2hpdGUgc2xvdCB3YXMgdGhlIGJyaWdodGVzdCB0aGluZyBpbiB0aGUgYm94IGFuZCByZWFkIGFzIGEgaGlnaGxpZ2h0LCBub3QgYQogICAgICogY3V0LgogICAgICovCiAgICB2YWwgdm9pZENvbG9yOiBJbnQgPSAweEZGRkZGRkZGLnRvSW50KCksCgogICAgLy8g4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSACiAgICAvLyBIaWdobGlnaHRpbmcKICAgIC8vIOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgAogICAgLyoqCiAgICAgKiBXaGVuIHRydWUgYW5kIFtoaWdobGlnaHRJZF0gbWF0Y2hlcyBhIGNvbXBvbmVudCwgdGhlIHJlbmRlcmVyIHBhaW50cyBhIGdsb3cKICAgICAqIHVuZGVyLXN0cm9rZSBiZWZvcmUgdGhlIG5vcm1hbCBvdXRsaW5lLCB0aGVuIGRyYXdzIHRoZSBub3JtYWwgc3Ryb2tlIG9uIHRvcC4KICAgICAqIFdoZW4gZmFsc2Ugb3Igd2hlbiBpZHMgZG9uJ3QgbWF0Y2gsIHRoZSBoaWdobGlnaHQgaGFzIG5vIGVmZmVjdCBvbiB0aGUgZHJhd24gb3V0cHV0LgogICAgICovCiAgICB2YWwgaGlnaGxpZ2h0RW5hYmxlZDogQm9vbGVhbiA9IGZhbHNlLAogICAgLyoqIElkIG9mIHRoZSBzZWxlY3RlZCBjb21wb25lbnQ7IHR5cGUgc2hvdWxkIG1hdGNoIHRoZSBpZHMgY2FycmllZCBieSB5b3VyIHNlZ21lbnRzLiAqLwogICAgdmFsIGhpZ2hsaWdodElkOiBBbnk/ID0gbnVsbCwKICAgIC8qKiBXaWRlLCBjb2xvcmVkIHVuZGVyLXJpbmcgYmVuZWF0aCB0aGUgbm9ybWFsIG91dGxpbmUuICovCiAgICB2YWwgaGlnaGxpZ2h0R2xvd0NvbG9yOiBDb2xvciA9IENvbG9yKDB4RkYwMEU1RkYpLAogICAgLyoqIE9wYWNpdHkgZm9yIHRoZSBnbG93IHJpbmcuICovCiAgICB2YWwgaGlnaGxpZ2h0R2xvd0FscGhhOiBGbG9hdCA9IDAuNTVmLAogICAgLyoqIEV4dHJhIHN0cm9rZSB3aWR0aCAocHgpIGFkZGVkIHRvIHRoZSBnbG93IGJleW9uZCB0aGUgYmFzZSBvdXRsaW5lIHdpZHRoLiAqLwogICAgdmFsIGhpZ2hsaWdodEdsb3dFeHRyYVB4OiBGbG9hdCA9IDJmLAopCg==
+package com.android.shaftschematic.ui.drawing.render
+
+import com.android.shaftschematic.geom.WearTraceVertex
+import androidx.compose.ui.graphics.Color
+import com.android.shaftschematic.geom.THREAD_DENSITY_DEFAULT
+import com.android.shaftschematic.geom.THREAD_SLANT_DEFAULT
+
+/**
+ * Visual configuration for the shaft renderer.
+ *
+ * All geometric inputs (in [com.android.shaftschematic.model.ShaftSpec]) are **canonical millimeters**.
+ * These options only affect **presentation** (line weights, fills, highlight).
+ *
+ * ### Units & Coordinates
+ * - Renderer draws inside a Compose `DrawScope` using **device pixels** (not dp).
+ * - Prefer small line widths (1–3 px) for on-screen crispness.
+ */
+data class RenderOptions(
+    val paddingPx: Int = 16,
+
+    /**
+     * Worn-profile traces by stored liner id (`wearLinerTraces`, `geom/WearTraceMath.kt`): a liner
+     * with an entry draws its edges and fill through the measured diameters. Only the Wear tab
+     * passes any (on-device report: its "Trace depth exaggeration" slider changed nothing on the
+     * shaft drawing above it); empty keeps every other canvas byte-identical.
+     */
+    val wearLinerTraces: Map<String, List<WearTraceVertex>> = emptyMap(),
+
+    /**
+     * Problem marks (`previewIssueMarks`, the warning banner's own `specIssues` list): each
+     * overlapping pair's shared stretch as a red band, each past-end overhang red-tinted with the
+     * real shaft end dashed. Only the editor preview (Schematic and Final tabs) passes any
+     * (on-device report: the banner said something was wrong and nothing showed which part);
+     * empty keeps every other canvas byte-identical. The PDF composers never read [RenderOptions].
+     */
+    val issueMarks: List<PreviewIssueMark> = emptyList(),
+
+    /**
+     * Draw the schematic sheet's dimension rails above the shaft (`PreviewDimensionRails.kt`) —
+     * the sheet's own spans, planned by the one rail planner and inked by the one rail renderer,
+     * over this canvas's own x map (the sheet's compressed one under the preview's sheet layout,
+     * `PreviewSheetLayout.kt`, else linear). Only the editor preview (Schematic and Final tabs) turns
+     * it on, from the "Show Dimension Lines in Preview" device preference; `false` (thumbnails,
+     * Runout / Wear / Undercut canvases) reserves no room and draws nothing new.
+     */
+    val showDimensionRails: Boolean = false,
+
+    // ──────────────────────────────
+    // Geometry styling
+    // ──────────────────────────────
+    /** Primary outline width (px) for bodies/tapers/liners/envelopes. */
+    val outlineWidthPx: Float = 1.5f,
+    /** Stroke width (px) for auxiliary/secondary lines. */
+    val dimLineWidthPx: Float = 1f,
+
+    // ──────────────────────────────
+    // Core colors
+    // ──────────────────────────────
+    /** ARGB for primary outlines. */
+    val outlineColor: Int = 0xFF000000.toInt(),
+    /** Fill under bodies. */
+    val bodyFillColor: Int = 0x11000000,
+    /** Fill under tapers (trapezoids). */
+    val taperFillColor: Int = 0x11000000,
+    /** Fill under liners. */
+    val linerFillColor: Int = 0x11000000,
+    /** Fill for coupler bolt-slot cutouts (the half carved into the shaft). */
+    val slotFillColor: Int = 0x33000000,
+
+    // ──────────────────────────────
+    // Thread styling (hatch)
+    // ──────────────────────────────
+    /** ARGB color used for thread flank hatching. */
+    val threadHatchColor: Int = 0x99000000.toInt(),
+    /**
+     * Fill color under the thread envelope (low alpha helps separate the thread zone).
+     * If fully transparent, the renderer may skip the underlay.
+     */
+    val threadFillColor: Int = 0x22000000,
+    /**
+     * Thread-hatch slant factor (`PdfPrefs.threadSlant`, `geom/ThreadHatchMath.kt`) — the same
+     * app-wide value the PDF composers read from `ThreadHatchStyle.slant`, carried here as a
+     * plain option so a change recomposes the canvas.
+     */
+    val threadSlant: Float = THREAD_SLANT_DEFAULT,
+    /**
+     * Thread-hatch density (`PdfPrefs.threadDensity`, `geom/ThreadHatchMath.kt`) — the fraction of
+     * each thread's true crests the hatch draws; the same app-wide value the PDF composers read
+     * from `ThreadHatchStyle.density`, carried here for the same reason as [threadSlant].
+     */
+    val threadDensity: Float = THREAD_DENSITY_DEFAULT,
+
+    // ──────────────────────────────
+    // PDF-shade mirror
+    // ──────────────────────────────
+    /**
+     * Ids of the components that will print SHADED on the PDF — the same effective decision
+     * the composers make (kind checkboxes + per-component `shadeOnDrawing`, resolved by the
+     * `unshaded*Ids` builders). With [fillFollowsShade] on, these are the ONLY bodies, tapers
+     * and liners that get their kind's fill colour; every other one draws as an empty outline,
+     * so the editor preview answers "what prints shaded" the way the sheet does — filled or
+     * not (on-device reports: first a checked Shade toggle that changed nothing in the box,
+     * then a taper filled grey with its toggle off and darker with it on, two shades of "on").
+     * Ignored while [fillFollowsShade] is false.
+     */
+    val shadedComponentIds: Set<String> = emptySet(),
+    /**
+     * `true` makes a body/taper/liner's fill conditional on [shadedComponentIds] — shaded
+     * components take the kind fill, unshaded ones draw empty. `false` (the default, a
+     * thumbnail) fills every component with its kind colour as a plain picture of the shaft.
+     */
+    val fillFollowsShade: Boolean = false,
+    /**
+     * An opaque base every body, taper, liner and thread stands on, with its kind fill laid over
+     * it; 0 (the default — every sheet canvas, and the preview on a light ground) draws none, so
+     * an unfilled component is an empty outline. The editor preview and the thumbnails set it on
+     * a dark ground, where an empty outline would read as a hole in the background.
+     */
+    val baseFillColor: Int = 0,
+    /**
+     * What a keyway cut-out shows through — the plan-view slot, its spoon bowl and the 90°
+     * silhouette notch. White (the default — every sheet canvas, and the preview on a light
+     * ground) is the paper. The editor preview and the thumbnails pass their own ground on a dark
+     * one, where a white slot was the brightest thing in the box and read as a highlight, not a
+     * cut.
+     */
+    val voidColor: Int = 0xFFFFFFFF.toInt(),
+
+    // ──────────────────────────────
+    // Highlighting
+    // ──────────────────────────────
+    /**
+     * When true and [highlightId] matches a component, the renderer paints a glow
+     * under-stroke before the normal outline, then draws the normal stroke on top.
+     * When false or when ids don't match, the highlight has no effect on the drawn output.
+     */
+    val highlightEnabled: Boolean = false,
+    /** Id of the selected component; type should match the ids carried by your segments. */
+    val highlightId: Any? = null,
+    /** Wide, colored under-ring beneath the normal outline. */
+    val highlightGlowColor: Color = Color(0xFF00E5FF),
+    /** Opacity for the glow ring. */
+    val highlightGlowAlpha: Float = 0.55f,
+    /** Extra stroke width (px) added to the glow beyond the base outline width. */
+    val highlightGlowExtraPx: Float = 2f,
+)

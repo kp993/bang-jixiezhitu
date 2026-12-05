@@ -1,1 +1,61 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5wZGYKCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5zZXR0aW5ncy5QZGZQcmVmcwoKLyoqCiAqIFdoaWNoIHNoYWRlIGZpbGxzIHRoZSBwcmludGVkIHVuZGVyY3V0IGRyYXdpbmcgZHJhd3MuIEluZGVwZW5kZW50IGRlY2lzaW9ucywgb25lIHBlciBmaWxsIHRoZQogKiBjb21wb3NlciBidWlsZHM6CiAqCiAqIC0gW2JvZHldIC8gW3RhcGVyXSDigJQgdGhlIHdob2xlLXNoYWZ0IGZhbGxiYWNrIGZvcm0ncyBib2R5IGFuZCB0YXBlciBmaWxscywgZWFjaCBmb2xsb3dpbmcgaXRzCiAqICAgb3duICJTaGFkZSBpbiBDb21wb25lbnRzIiBwcmVmZXJlbmNlLgogKiAtIFtsaW5lcl0gLyBbc3RyaXBMaW5lcl0g4oCUIHRoZSBmYWxsYmFjayBmb3JtJ3MgbGluZXJzIGFuZCB0aGUgZGV0YWlsIHN0cmlwcycgbGluZXIgc3Bhbi4gQm90aAogKiAgIGZvbGxvdyB0aGUgdW5kZXJjdXQgZHJhd2luZydzIE9XTiBsaW5lciBzd2l0Y2gsIGBQZGZQcmVmcy51bmRlcmN1dFNoYWRlTGluZXJzYCwgbmV2ZXIgdGhlCiAqICAgc2NoZW1hdGljJ3MgYHNoYWRlZExpbmVyc2AgKG9uLWRldmljZSByZXF1ZXN0OiBzd2l0Y2hpbmcgbGluZXIgc2hhZGluZyBvZmYgZm9yIHRoZSB1bmRlcmN1dAogKiAgIHNoZWV0IG11c3Qgbm90IGNoYW5nZSB0aGUgc2NoZW1hdGljKS4gT2ZmIGJ5IGRlZmF1bHQg4oCUIHRoZSBsaW5lciBwcmludHMgd2hpdGUgYW5kIHRoZSBjdXQKICogICBzZWN0aW9ucyBjYXJyeSB0aGUgZ3JleS4KICogLSBbc2VjdGlvbkNvcmVdIOKAlCB0aGUgdW5kZXJjdXQgc2VjdGlvbidzIGNvcmUgYmV0d2VlbiB0aGUgZmxvb3IgbGluZXMsIHJlZmlsbGVkIGFmdGVyIHRoZSB2b2lkCiAqICAgZXJhc2VzIGl0LgogKiAtIFtzZWN0aW9uQ29yZUJ5RGVwdGhdIOKAlCB3aGV0aGVyIHRoYXQgY29yZSdzIHRvbmUgZm9sbG93cyB0aGUgY3V0J3MgZGVwdGgKICogICAoYFBkZlByZWZzLnVuZGVyY3V0RGVwdGhTaGFkZWA6IHNoYWxsb3cgbGlnaHQsIGRlZXAgZGFyayDigJQgYHVuZGVyY3V0RGVwdGhTaGFkZUFscGhhYCkgaW5zdGVhZAogKiAgIG9mIHRoZSBvbmUgZmxhdCBzZWN0aW9uIHRvbmUuCiAqCiAqIE5vdGhpbmcgaGVyZSBpcyBhIHBhaW50IG9yIGEgY29sb3VyOiB0aGUgY29tcG9zZXIgb3ducyB0aGUgaW5rLCB0aGlzIG93bnMgdGhlIGRlY2lzaW9uLgogKi8KZGF0YSBjbGFzcyBVbmRlcmN1dFBkZkZpbGxQbGFuKAogICAgdmFsIGJvZHk6IEJvb2xlYW4sCiAgICB2YWwgdGFwZXI6IEJvb2xlYW4sCiAgICB2YWwgbGluZXI6IEJvb2xlYW4sCiAgICB2YWwgc3RyaXBMaW5lcjogQm9vbGVhbiwKICAgIHZhbCBzZWN0aW9uQ29yZTogQm9vbGVhbiwKICAgIHZhbCBzZWN0aW9uQ29yZUJ5RGVwdGg6IEJvb2xlYW4gPSBmYWxzZSwKKSB7CiAgICAvKiogVHJ1ZSB3aGVuIHRoZSBzaGVldCBkcmF3cyBhdCBsZWFzdCBvbmUgZmlsbDsgZmFsc2UgaXMgdGhlIGxpbmUtYXJ0IHBvc3R1cmUuICovCiAgICB2YWwgYW55RmlsbDogQm9vbGVhbiBnZXQoKSA9IGJvZHkgfHwgdGFwZXIgfHwgbGluZXIgfHwgc3RyaXBMaW5lciB8fCBzZWN0aW9uQ29yZQp9CgovKioKICogVGhlIHVuZGVyY3V0IHNoZWV0J3MgZmlsbHMgZm9yIFtwcmVmc10uCiAqCiAqIGBQZGZQcmVmcy51bmRlcmN1dExpbmVBcnRgIGlzIGFic29sdXRlOiBpdCBkcm9wcyBFVkVSWSBmaWxsLCB0aGUgbGluZXJzIGFuZCB0aGUgc2VjdGlvbiBjb3JlCiAqIGluY2x1ZGVkLCBzbyB0aGUgc2hlZXQgcmVhZHMgZnJvbSB0aGUgbm90Y2ggY29uc3RydWN0aW9uIGFsb25lIOKAlCB0aGUgdm9pZCBlcmFzaW5nIHRoZSBzdXJmYWNlCiAqIHN0cm9rZSwgdGhlIGZ1bGwtaGVpZ2h0IHNlY3Rpb24gZmFjZXMsIHRoZSBmbG9vciBsaW5lcy4KICoKICogUHJpbnQtc2lkZSBvbmx5LCBhbmQgZGVsaWJlcmF0ZWx5IGluZGVwZW5kZW50IG9mIHRoZSBzY3JlZW4ncyBgdXRpbC9VbmRlcmN1dFN0eWxlLmt0YCBsaW5lLWFydAogKiBtb2RlIOKAlCB0aGF0IHN0eWxlIG5ldmVyIHJlYWNoZXMgYSBjb21wb3Nlciwgc28gdGhlIHR3byBmbGFncyBtZWFuIHRoZSBzYW1lIHRoaW5nIG9uIHR3bwogKiBzdXJmYWNlcyBhbmQgbmVpdGhlciByZWFkcyB0aGUgb3RoZXIuCiAqLwpmdW4gdW5kZXJjdXRQZGZGaWxsUGxhbihwcmVmczogUGRmUHJlZnMpOiBVbmRlcmN1dFBkZkZpbGxQbGFuID0KICAgIGlmIChwcmVmcy51bmRlcmN1dExpbmVBcnQpIHsKICAgICAgICBVbmRlcmN1dFBkZkZpbGxQbGFuKAogICAgICAgICAgICBib2R5ID0gZmFsc2UsIHRhcGVyID0gZmFsc2UsIGxpbmVyID0gZmFsc2UsIHN0cmlwTGluZXIgPSBmYWxzZSwgc2VjdGlvbkNvcmUgPSBmYWxzZSwKICAgICAgICApCiAgICB9IGVsc2UgewogICAgICAgIFVuZGVyY3V0UGRmRmlsbFBsYW4oCiAgICAgICAgICAgIGJvZHkgPSBwcmVmcy5zaGFkZWRCb2RpZXMsCiAgICAgICAgICAgIHRhcGVyID0gcHJlZnMuc2hhZGVkVGFwZXJzLAogICAgICAgICAgICBsaW5lciA9IHByZWZzLnVuZGVyY3V0U2hhZGVMaW5lcnMsCiAgICAgICAgICAgIHN0cmlwTGluZXIgPSBwcmVmcy51bmRlcmN1dFNoYWRlTGluZXJzLAogICAgICAgICAgICBzZWN0aW9uQ29yZSA9IHRydWUsCiAgICAgICAgICAgIHNlY3Rpb25Db3JlQnlEZXB0aCA9IHByZWZzLnVuZGVyY3V0RGVwdGhTaGFkZSwKICAgICAgICApCiAgICB9Cg==
+package com.android.shaftschematic.pdf
+
+import com.android.shaftschematic.settings.PdfPrefs
+
+/**
+ * Which shade fills the printed undercut drawing draws. Independent decisions, one per fill the
+ * composer builds:
+ *
+ * - [body] / [taper] — the whole-shaft fallback form's body and taper fills, each following its
+ *   own "Shade in Components" preference.
+ * - [liner] / [stripLiner] — the fallback form's liners and the detail strips' liner span. Both
+ *   follow the undercut drawing's OWN liner switch, `PdfPrefs.undercutShadeLiners`, never the
+ *   schematic's `shadedLiners` (on-device request: switching liner shading off for the undercut
+ *   sheet must not change the schematic). Off by default — the liner prints white and the cut
+ *   sections carry the grey.
+ * - [sectionCore] — the undercut section's core between the floor lines, refilled after the void
+ *   erases it.
+ * - [sectionCoreByDepth] — whether that core's tone follows the cut's depth
+ *   (`PdfPrefs.undercutDepthShade`: shallow light, deep dark — `undercutDepthShadeAlpha`) instead
+ *   of the one flat section tone.
+ *
+ * Nothing here is a paint or a colour: the composer owns the ink, this owns the decision.
+ */
+data class UndercutPdfFillPlan(
+    val body: Boolean,
+    val taper: Boolean,
+    val liner: Boolean,
+    val stripLiner: Boolean,
+    val sectionCore: Boolean,
+    val sectionCoreByDepth: Boolean = false,
+) {
+    /** True when the sheet draws at least one fill; false is the line-art posture. */
+    val anyFill: Boolean get() = body || taper || liner || stripLiner || sectionCore
+}
+
+/**
+ * The undercut sheet's fills for [prefs].
+ *
+ * `PdfPrefs.undercutLineArt` is absolute: it drops EVERY fill, the liners and the section core
+ * included, so the sheet reads from the notch construction alone — the void erasing the surface
+ * stroke, the full-height section faces, the floor lines.
+ *
+ * Print-side only, and deliberately independent of the screen's `util/UndercutStyle.kt` line-art
+ * mode — that style never reaches a composer, so the two flags mean the same thing on two
+ * surfaces and neither reads the other.
+ */
+fun undercutPdfFillPlan(prefs: PdfPrefs): UndercutPdfFillPlan =
+    if (prefs.undercutLineArt) {
+        UndercutPdfFillPlan(
+            body = false, taper = false, liner = false, stripLiner = false, sectionCore = false,
+        )
+    } else {
+        UndercutPdfFillPlan(
+            body = prefs.shadedBodies,
+            taper = prefs.shadedTapers,
+            liner = prefs.undercutShadeLiners,
+            stripLiner = prefs.undercutShadeLiners,
+            sectionCore = true,
+            sectionCoreByDepth = prefs.undercutDepthShade,
+        )
+    }

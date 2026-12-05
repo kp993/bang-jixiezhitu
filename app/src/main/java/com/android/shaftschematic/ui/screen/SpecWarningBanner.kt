@@ -1,1 +1,172 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5zY3JlZW4KCi8qKgogKiBTcGVjV2FybmluZ0Jhbm5lciDigJQgU2NoZW1hdGljIHRhYiBkb2N1bWVudC1sZXZlbCBwcm9ibGVtIGxpc3QuCiAqCiAqIFN1cmZhY2VzIGBzcGVjSXNzdWVzKHNwZWMsIHVuaXQpYCAoc2VlIGB1aS91dGlsL1NwZWNJc3N1ZXMua3RgKSBhcyBhIGRpc21pc3NhYmxlIGJsb2NrIGFib3ZlCiAqIHRoZSBjb21wb25lbnQgY2Fyb3VzZWwuIEl0IHJlYWRzIGFzIGJlbG9uZ2luZyB0byB0aGUgZG9jdW1lbnQgcmF0aGVyIHRoYW4gdG8gYW55IG9uZSBjb21wb25lbnQKICogY2FyZCwgbWlycm9yaW5nIHRoZSB3YXJuaW5nIGNvbG9yIGFscmVhZHkgdXNlZCBwZXItY2FyZCBpbiBgQ29tcG9uZW50Q2Fyb3VzZWwua3RgLgogKgogKiBFYWNoIGxpbmUgTkFNRVMgaXRzIHBhcnRzICgiRldEIExpbmVyIG92ZXJsYXBzIEJvZHkgc2l6ZSB0cmFuc2l0aW9uIHRhcGVyIiwgIkJvZHkgIzEgcnVucwogKiA0IDEzLzE2IiBwYXN0IHRoZSBGV0QgZW5kIikgYW5kIGlzIGEgYnV0dG9uOiBhIHRhcCBzZWxlY3RzIHRoZSBwYXJ0IGV4YWN0bHkgYXMgYSB0YXAgb24gdGhlCiAqIHByZXZpZXcgZG9lcywgc28gdGhlIGNhcm91c2VsIHN3aW5ncyB0byBpdHMgY2FyZCAoYW4gb3ZlcmxhcCBsaW5lIHNlbGVjdHMgdGhlIGZpcnN0IHBhcnQgaXQKICogbmFtZXMpLiBBIGNvdW50ICgiMSBjb21wb25lbnQgZXh0ZW5kcyBwYXN0IHNoYWZ0IGxlbmd0aCIpIGxlZnQgdGhlIHVzZXIgdW5hYmxlIHRvIHRlbGwgd2hpY2gKICogcGFydCB3YXMgd3JvbmcgKG9uLWRldmljZSByZXBvcnQpLiBNb3JlIHRoYW4gW1ZJU0lCTEVfSVNTVUVfTElORVNdIHByb2JsZW1zIHNob3cgdGhhdCBtYW55IGFuZAogKiBhICIrTiBtb3JlIiB0aGF0IG9wZW5zIHRoZSByZXN0LgogKgogKiBUaGUgYWR2aXNvcnkgc3R5bGluZyBpcyB0aGUgY29udHJhY3Q6ICoqb25seSBQUk9CTEVNUyB0aGUgdXNlciBjYW4gYWN0IG9uIG1heSByZWFjaCB0aGlzCiAqIGJhbm5lci4qKiBBIGxpbmUgc3RhdGluZyBub3JtYWwgYmVoYXZpb3VyIHJlYWRzIGFzIGFuIGVycm9yIGhlcmUgKG9uLWRldmljZSByZXBvcnQpIGFuZAogKiBjaGVhcGVucyB0aGUgb25lcyB0aGF0IG1hdHRlciAoc2VlIGBzcGVjSXNzdWVzYCkuCiAqCiAqIE92ZXJsYXBzIGJsb2NrIGV4cG9ydCAodGhlIHNhbWUgcGFpciB0aGUgZXhwb3J0IGdhdGUgbmFtZXMpOyBldmVyeSBvdGhlciBsaW5lIHJlcG9ydHMgYSBsZWdhbCwKICogYWxyZWFkeS1jb21taXR0ZWQgc3RhdGUgKGBkb2NzL2NvbnRyYWN0cy9PdmVyYWxsTGVuZ3RoLm1kYCksIGFuZCBub3RoaW5nIGhlcmUgY2xhbXBzIG9yCiAqIHJlZnVzZXMgYW55dGhpbmcuCiAqCiAqIERpc21pc3NhbCBpcyBrZXllZCB0byB0aGUgY3VycmVudCBtZXNzYWdlIHNldCAoW2Jhbm5lclZpc2libGVdL1t3YXJuaW5nU2V0S2V5XSk6IGRpc21pc3NpbmcKICogaGlkZXMgdGhlIGJhbm5lciBmb3IgdGhhdCBleGFjdCBzZXQgb25seSwgYW5kIGEgY2hhbmdlZCBzZXQgKGEgbmV3IG9yIGRpZmZlcmVudCBwcm9ibGVtKQogKiByZS1zaG93cyBpdC4gVGhlIGRpc21pc3NlZCBrZXkgYW5kIHRoZSAiK04gbW9yZSIgZXhwYW5zaW9uIGFyZSBwbGFpbiBDb21wb3NlIHZpZXcgc3RhdGUg4oCUCiAqIG5ldmVyIHdyaXR0ZW4gdG8gdGhlIGRvY3VtZW50LCBgRWRpdFN0YXRlYCwgb3IgdW5kbyBoaXN0b3J5LgogKi8KCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uY2xpY2thYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkFycmFuZ2VtZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkNvbHVtbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Sb3cKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuZmlsbE1heFdpZHRoCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmhlaWdodEluCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LnBhZGRpbmcKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuc2l6ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbC5pY29ucy5JY29ucwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbC5pY29ucy5hdXRvbWlycm9yZWQuZmlsbGVkLktleWJvYXJkQXJyb3dSaWdodAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbC5pY29ucy5maWxsZWQuQ2xvc2UKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkljb24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkljb25CdXR0b24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLk1hdGVyaWFsVGhlbWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlN1cmZhY2UKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlRleHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuZ2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5tdXRhYmxlU3RhdGVPZgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnJlbWVtYmVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuc2F2ZWFibGUucmVtZW1iZXJTYXZlYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnNldFZhbHVlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLkFsaWdubWVudAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5wbGF0Zm9ybS50ZXN0VGFnCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnNlbWFudGljcy5Sb2xlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuZHAKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLlNoYWZ0U3BlYwppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudWkudXRpbC5TcGVjSXNzdWUKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnVpLnV0aWwuYmFubmVyVmlzaWJsZQppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudWkudXRpbC5zcGVjSXNzdWVzCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS51dGlsLndhcm5pbmdTZXRLZXkKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnV0aWwuVW5pdFN5c3RlbQoKLyoqIFByb2JsZW0gbGluZXMgc2hvd24gYmVmb3JlIHRoZSAiK04gbW9yZSIgcm93LiAqLwppbnRlcm5hbCBjb25zdCB2YWwgVklTSUJMRV9JU1NVRV9MSU5FUyA9IDMKCi8qKiBUZXN0IHRhZyBvZiB0aGUgW2luZGV4XXRoIHZpc2libGUgcHJvYmxlbSBsaW5lICgwLWJhc2VkKS4gKi8KaW50ZXJuYWwgZnVuIHNwZWNXYXJuaW5nTGluZVRhZyhpbmRleDogSW50KSA9ICJzcGVjX3dhcm5pbmdfbGluZV8kaW5kZXgiCgpAQ29tcG9zYWJsZQppbnRlcm5hbCBmdW4gU3BlY1dhcm5pbmdCYW5uZXIoCiAgICBzcGVjOiBTaGFmdFNwZWMsCiAgICB1bml0OiBVbml0U3lzdGVtLAogICAgLyoqIFNlbGVjdHMgYSBwYXJ0IGJ5IHN0b3JlZCBpZCDigJQgdGhlIHByZXZpZXcncyB0YXAgcGF0aCAoYG9uU2VsZWN0Q29tcG9uZW50QnlJZGApLiAqLwogICAgb25TZWxlY3RDb21wb25lbnQ6IChTdHJpbmcpIC0+IFVuaXQsCiAgICBtb2RpZmllcjogTW9kaWZpZXIgPSBNb2RpZmllciwKKSB7CiAgICAvLyBLZXllZCBvbiB0aGUgV0hPTEUgc3BlYywgbm90IHRoZSBjb21wb25lbnQgbGlzdHM6IHRoZSBwYXN0LWVuZCBsaW5lcyBhbHNvIGRlcGVuZCBvbgogICAgLy8gYG92ZXJhbGxMZW5ndGhNbWAsIHNvIGEgbGlzdC1vbmx5IGtleSBsZWZ0IHRoZSBiYW5uZXIgc3RhbGUgd2hlbiB0aGUgT0FMIGFsb25lIG1vdmVkLgogICAgdmFsIGlzc3VlcyA9IHJlbWVtYmVyKHNwZWMsIHVuaXQpIHsgc3BlY0lzc3VlcyhzcGVjLCB1bml0KSB9CiAgICB2YWwgbWVzc2FnZXMgPSByZW1lbWJlcihpc3N1ZXMpIHsgaXNzdWVzLm1hcCB7IGl0Lm1lc3NhZ2UgfSB9CiAgICB2YXIgZGlzbWlzc2VkS2V5IGJ5IHJlbWVtYmVyU2F2ZWFibGUgeyBtdXRhYmxlU3RhdGVPZjxTdHJpbmc/PihudWxsKSB9CiAgICB2YXIgZXhwYW5kZWQgYnkgcmVtZW1iZXJTYXZlYWJsZSB7IG11dGFibGVTdGF0ZU9mKGZhbHNlKSB9CgogICAgaWYgKCFiYW5uZXJWaXNpYmxlKG1lc3NhZ2VzLCBkaXNtaXNzZWRLZXkpKSByZXR1cm4KCiAgICB2YWwgc2hvd24gPSBpZiAoZXhwYW5kZWQpIGlzc3VlcyBlbHNlIGlzc3Vlcy50YWtlKFZJU0lCTEVfSVNTVUVfTElORVMpCiAgICB2YWwgaGlkZGVuID0gaXNzdWVzLnNpemUgLSBzaG93bi5zaXplCiAgICB2YWwgaW5rID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblRlcnRpYXJ5Q29udGFpbmVyCgogICAgU3VyZmFjZSgKICAgICAgICBjb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUudGVydGlhcnlDb250YWluZXIsCiAgICAgICAgc2hhcGUgPSBNYXRlcmlhbFRoZW1lLnNoYXBlcy5zbWFsbCwKICAgICAgICBtb2RpZmllciA9IG1vZGlmaWVyCiAgICAgICAgICAgIC5maWxsTWF4V2lkdGgoKQogICAgICAgICAgICAudGVzdFRhZygic3BlY193YXJuaW5nX2Jhbm5lciIpLAogICAgKSB7CiAgICAgICAgUm93KAogICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyCiAgICAgICAgICAgICAgICAuZmlsbE1heFdpZHRoKCkKICAgICAgICAgICAgICAgIC5wYWRkaW5nKHN0YXJ0ID0gNC5kcCwgZW5kID0gNC5kcCwgdG9wID0gMi5kcCwgYm90dG9tID0gMi5kcCksCiAgICAgICAgICAgIHZlcnRpY2FsQWxpZ25tZW50ID0gQWxpZ25tZW50LlRvcCwKICAgICAgICApIHsKICAgICAgICAgICAgQ29sdW1uKG1vZGlmaWVyID0gTW9kaWZpZXIud2VpZ2h0KDFmKSkgewogICAgICAgICAgICAgICAgc2hvd24uZm9yRWFjaEluZGV4ZWQgeyBpbmRleCwgaXNzdWUgLT4KICAgICAgICAgICAgICAgICAgICBJc3N1ZUxpbmUoCiAgICAgICAgICAgICAgICAgICAgICAgIGlzc3VlID0gaXNzdWUsCiAgICAgICAgICAgICAgICAgICAgICAgIG9uQ2xpY2sgPSB7IGlzc3VlLmNvbXBvbmVudElkcy5maXJzdE9yTnVsbCgpPy5sZXQob25TZWxlY3RDb21wb25lbnQpIH0sCiAgICAgICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIudGVzdFRhZyhzcGVjV2FybmluZ0xpbmVUYWcoaW5kZXgpKSwKICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBpZiAoaGlkZGVuID4gMCkgewogICAgICAgICAgICAgICAgICAgIFJvdygKICAgICAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllcgogICAgICAgICAgICAgICAgICAgICAgICAgICAgLmZpbGxNYXhXaWR0aCgpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAuaGVpZ2h0SW4obWluID0gNDguZHApCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAuY2xpY2thYmxlKHJvbGUgPSBSb2xlLkJ1dHRvbiwgb25DbGlja0xhYmVsID0gIlNob3cgYWxsIikgeyBleHBhbmRlZCA9IHRydWUgfQogICAgICAgICAgICAgICAgICAgICAgICAgICAgLnBhZGRpbmcoaG9yaXpvbnRhbCA9IDguZHApCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAudGVzdFRhZygic3BlY193YXJuaW5nX21vcmUiKSwKICAgICAgICAgICAgICAgICAgICAgICAgdmVydGljYWxBbGlnbm1lbnQgPSBBbGlnbm1lbnQuQ2VudGVyVmVydGljYWxseSwKICAgICAgICAgICAgICAgICAgICApIHsKICAgICAgICAgICAgICAgICAgICAgICAgVGV4dCgKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRleHQgPSAiKyRoaWRkZW4gbW9yZSIsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5sYWJlbE1lZGl1bSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNvbG9yID0gaW5rLAogICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIEljb25CdXR0b24oCiAgICAgICAgICAgICAgICBvbkNsaWNrID0geyBkaXNtaXNzZWRLZXkgPSB3YXJuaW5nU2V0S2V5KG1lc3NhZ2VzKSB9LAogICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci50ZXN0VGFnKCJzcGVjX3dhcm5pbmdfZGlzbWlzcyIpLAogICAgICAgICAgICApIHsKICAgICAgICAgICAgICAgIEljb24oCiAgICAgICAgICAgICAgICAgICAgaW1hZ2VWZWN0b3IgPSBJY29ucy5GaWxsZWQuQ2xvc2UsCiAgICAgICAgICAgICAgICAgICAgY29udGVudERlc2NyaXB0aW9uID0gIkRpc21pc3Mgd2FybmluZyIsCiAgICAgICAgICAgICAgICAgICAgdGludCA9IGluaywKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KfQoKLyoqIE9uZSB0YXBwYWJsZSBwcm9ibGVtIGxpbmU6IHRoZSBtZXNzYWdlLCB0aGVuIGEgIlNob3ciIGNoZXZyb24uIDQ4IGRwIHRhbGwgYXQgbGVhc3QuICovCkBDb21wb3NhYmxlCnByaXZhdGUgZnVuIElzc3VlTGluZShpc3N1ZTogU3BlY0lzc3VlLCBvbkNsaWNrOiAoKSAtPiBVbml0LCBtb2RpZmllcjogTW9kaWZpZXIgPSBNb2RpZmllcikgewogICAgdmFsIGluayA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUub25UZXJ0aWFyeUNvbnRhaW5lcgogICAgUm93KAogICAgICAgIG1vZGlmaWVyID0gbW9kaWZpZXIKICAgICAgICAgICAgLmZpbGxNYXhXaWR0aCgpCiAgICAgICAgICAgIC5oZWlnaHRJbihtaW4gPSA0OC5kcCkKICAgICAgICAgICAgLmNsaWNrYWJsZShyb2xlID0gUm9sZS5CdXR0b24sIG9uQ2xpY2tMYWJlbCA9ICJTaG93Iiwgb25DbGljayA9IG9uQ2xpY2spCiAgICAgICAgICAgIC5wYWRkaW5nKHN0YXJ0ID0gOC5kcCwgZW5kID0gNC5kcCksCiAgICAgICAgdmVydGljYWxBbGlnbm1lbnQgPSBBbGlnbm1lbnQuQ2VudGVyVmVydGljYWxseSwKICAgICAgICBob3Jpem9udGFsQXJyYW5nZW1lbnQgPSBBcnJhbmdlbWVudC5zcGFjZWRCeSg0LmRwKSwKICAgICkgewogICAgICAgIFRleHQoCiAgICAgICAgICAgIHRleHQgPSBpc3N1ZS5tZXNzYWdlLAogICAgICAgICAgICBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5sYWJlbE1lZGl1bSwKICAgICAgICAgICAgY29sb3IgPSBpbmssCiAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIud2VpZ2h0KDFmKSwKICAgICAgICApCiAgICAgICAgVGV4dCh0ZXh0ID0gIlNob3ciLCBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5sYWJlbFNtYWxsLCBjb2xvciA9IGluaykKICAgICAgICBJY29uKAogICAgICAgICAgICBpbWFnZVZlY3RvciA9IEljb25zLkF1dG9NaXJyb3JlZC5GaWxsZWQuS2V5Ym9hcmRBcnJvd1JpZ2h0LAogICAgICAgICAgICBjb250ZW50RGVzY3JpcHRpb24gPSBudWxsLAogICAgICAgICAgICB0aW50ID0gaW5rLAogICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLnNpemUoMTguZHApLAogICAgICAgICkKICAgIH0KfQo=
+package com.android.shaftschematic.ui.screen
+
+/**
+ * SpecWarningBanner — Schematic tab document-level problem list.
+ *
+ * Surfaces `specIssues(spec, unit)` (see `ui/util/SpecIssues.kt`) as a dismissable block above
+ * the component carousel. It reads as belonging to the document rather than to any one component
+ * card, mirroring the warning color already used per-card in `ComponentCarousel.kt`.
+ *
+ * Each line NAMES its parts ("FWD Liner overlaps Body size transition taper", "Body #1 runs
+ * 4 13/16" past the FWD end") and is a button: a tap selects the part exactly as a tap on the
+ * preview does, so the carousel swings to its card (an overlap line selects the first part it
+ * names). A count ("1 component extends past shaft length") left the user unable to tell which
+ * part was wrong (on-device report). More than [VISIBLE_ISSUE_LINES] problems show that many and
+ * a "+N more" that opens the rest.
+ *
+ * The advisory styling is the contract: **only PROBLEMS the user can act on may reach this
+ * banner.** A line stating normal behaviour reads as an error here (on-device report) and
+ * cheapens the ones that matter (see `specIssues`).
+ *
+ * Overlaps block export (the same pair the export gate names); every other line reports a legal,
+ * already-committed state (`docs/contracts/OverallLength.md`), and nothing here clamps or
+ * refuses anything.
+ *
+ * Dismissal is keyed to the current message set ([bannerVisible]/[warningSetKey]): dismissing
+ * hides the banner for that exact set only, and a changed set (a new or different problem)
+ * re-shows it. The dismissed key and the "+N more" expansion are plain Compose view state —
+ * never written to the document, `EditState`, or undo history.
+ */
+
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
+import androidx.compose.material.icons.filled.Close
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Surface
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.unit.dp
+import com.android.shaftschematic.model.ShaftSpec
+import com.android.shaftschematic.ui.util.SpecIssue
+import com.android.shaftschematic.ui.util.bannerVisible
+import com.android.shaftschematic.ui.util.specIssues
+import com.android.shaftschematic.ui.util.warningSetKey
+import com.android.shaftschematic.util.UnitSystem
+
+/** Problem lines shown before the "+N more" row. */
+internal const val VISIBLE_ISSUE_LINES = 3
+
+/** Test tag of the [index]th visible problem line (0-based). */
+internal fun specWarningLineTag(index: Int) = "spec_warning_line_$index"
+
+@Composable
+internal fun SpecWarningBanner(
+    spec: ShaftSpec,
+    unit: UnitSystem,
+    /** Selects a part by stored id — the preview's tap path (`onSelectComponentById`). */
+    onSelectComponent: (String) -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    // Keyed on the WHOLE spec, not the component lists: the past-end lines also depend on
+    // `overallLengthMm`, so a list-only key left the banner stale when the OAL alone moved.
+    val issues = remember(spec, unit) { specIssues(spec, unit) }
+    val messages = remember(issues) { issues.map { it.message } }
+    var dismissedKey by rememberSaveable { mutableStateOf<String?>(null) }
+    var expanded by rememberSaveable { mutableStateOf(false) }
+
+    if (!bannerVisible(messages, dismissedKey)) return
+
+    val shown = if (expanded) issues else issues.take(VISIBLE_ISSUE_LINES)
+    val hidden = issues.size - shown.size
+    val ink = MaterialTheme.colorScheme.onTertiaryContainer
+
+    Surface(
+        color = MaterialTheme.colorScheme.tertiaryContainer,
+        shape = MaterialTheme.shapes.small,
+        modifier = modifier
+            .fillMaxWidth()
+            .testTag("spec_warning_banner"),
+    ) {
+        Row(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(start = 4.dp, end = 4.dp, top = 2.dp, bottom = 2.dp),
+            verticalAlignment = Alignment.Top,
+        ) {
+            Column(modifier = Modifier.weight(1f)) {
+                shown.forEachIndexed { index, issue ->
+                    IssueLine(
+                        issue = issue,
+                        onClick = { issue.componentIds.firstOrNull()?.let(onSelectComponent) },
+                        modifier = Modifier.testTag(specWarningLineTag(index)),
+                    )
+                }
+                if (hidden > 0) {
+                    Row(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .heightIn(min = 48.dp)
+                            .clickable(role = Role.Button, onClickLabel = "Show all") { expanded = true }
+                            .padding(horizontal = 8.dp)
+                            .testTag("spec_warning_more"),
+                        verticalAlignment = Alignment.CenterVertically,
+                    ) {
+                        Text(
+                            text = "+$hidden more",
+                            style = MaterialTheme.typography.labelMedium,
+                            color = ink,
+                        )
+                    }
+                }
+            }
+            IconButton(
+                onClick = { dismissedKey = warningSetKey(messages) },
+                modifier = Modifier.testTag("spec_warning_dismiss"),
+            ) {
+                Icon(
+                    imageVector = Icons.Filled.Close,
+                    contentDescription = "Dismiss warning",
+                    tint = ink,
+                )
+            }
+        }
+    }
+}
+
+/** One tappable problem line: the message, then a "Show" chevron. 48 dp tall at least. */
+@Composable
+private fun IssueLine(issue: SpecIssue, onClick: () -> Unit, modifier: Modifier = Modifier) {
+    val ink = MaterialTheme.colorScheme.onTertiaryContainer
+    Row(
+        modifier = modifier
+            .fillMaxWidth()
+            .heightIn(min = 48.dp)
+            .clickable(role = Role.Button, onClickLabel = "Show", onClick = onClick)
+            .padding(start = 8.dp, end = 4.dp),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(4.dp),
+    ) {
+        Text(
+            text = issue.message,
+            style = MaterialTheme.typography.labelMedium,
+            color = ink,
+            modifier = Modifier.weight(1f),
+        )
+        Text(text = "Show", style = MaterialTheme.typography.labelSmall, color = ink)
+        Icon(
+            imageVector = Icons.AutoMirrored.Filled.KeyboardArrowRight,
+            contentDescription = null,
+            tint = ink,
+            modifier = Modifier.size(18.dp),
+        )
+    }
+}

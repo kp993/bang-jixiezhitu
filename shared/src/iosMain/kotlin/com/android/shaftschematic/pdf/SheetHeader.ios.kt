@@ -1,1 +1,7 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5wZGYKCmltcG9ydCBwbGF0Zm9ybS5Gb3VuZGF0aW9uLk5TRGF0ZQppbXBvcnQgcGxhdGZvcm0uRm91bmRhdGlvbi5OU0RhdGVGb3JtYXR0ZXIKCmFjdHVhbCBmdW4gc2hlZXRUb2RheURhdGUoKTogU3RyaW5nID0KICAgIE5TRGF0ZUZvcm1hdHRlcigpLmFwcGx5IHsgZGF0ZUZvcm1hdCA9ICJ5eXl5LU1NLWRkIiB9LnN0cmluZ0Zyb21EYXRlKE5TRGF0ZSgpKQo=
+package com.android.shaftschematic.pdf
+
+import platform.Foundation.NSDate
+import platform.Foundation.NSDateFormatter
+
+actual fun sheetTodayDate(): String =
+    NSDateFormatter().apply { dateFormat = "yyyy-MM-dd" }.stringFromDate(NSDate())

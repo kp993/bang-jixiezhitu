@@ -1,1 +1,336 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5wZGYucmVuZGVyCgppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2Z4LmFzY2VudAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2Z4LmJvdHRvbQppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2Z4LkNhbnZhcwppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2Z4LkNvbG9yCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZnguY29sb3IKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLmdmeC5kZXNjZW50CmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZnguZm9udE1ldHJpY3MKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLmdmeC5sZWZ0CmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZnguUGFpbnQKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLmdmeC5QYWludEFsaWduCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZnguUGFpbnRTdHlsZQppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2Z4LnJpZ2h0CmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZnguc3R5bGUKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLmdmeC50ZXh0QWxpZ24KaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLmdmeC50b3AKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLmdlb20uRGltZW5zaW9uUmFpbExheW91dAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMucGRmLkRJTV9CUkVBS19URVhUX1BBRF9QVAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMucGRmLmRpbS5EaW1TcGFuCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsLkR1YWxMYWJlbAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudXRpbC5kcmF3RHVhbExhYmVsCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsLmR1YWxTdGFja01ldHJpY3MKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnV0aWwubWVhc3VyZUR1YWxMYWJlbAppbXBvcnQga290bGluLm1hdGguYWJzCmltcG9ydCBrb3RsaW4ubWF0aC5tYXgKaW1wb3J0IGtvdGxpbi5tYXRoLm1pbgoKLyoqIEFycm93aGVhZCBiYXJiIHNwcmVhZCBhcyBhIGZyYWN0aW9uIG9mIGl0cyBsZW5ndGgg4oCUIGEgMjoxIGhlYWQsIHRoZSBkcmFmdGluZyBwcm9wb3J0aW9uLiAqLwpwcml2YXRlIGNvbnN0IHZhbCBBUlJPV19CQVJCX0ZSQUMgPSAwLjVmCgovKioKICogU2hlZXQtd2hpdGUgbWFyZ2luIGEgcmFpbCB2YWx1ZSdzIGtub2Nrb3V0IGJveCAoaXRzIGhhbG8pIGV4dGVuZHMgcGFzdCB0aGUgdmFsdWUncyBtZWFzdXJlZCBib3gKICogb24gZXZlcnkgc2lkZS4gVGhlIG1lYXN1cmVkIGJveCBpcyB0aGUgcGxhbm5lcidzIOKAlCBmdWxsIHdpZHRoLCBhbmQgb24gYSBzdGFja2VkIGR1YWwgc2hlZXQgdGhlCiAqIGZ1bGwgdHdvLWxpbmUgaGVpZ2h0IChgZHVhbFN0YWNrTWV0cmljc2ApIOKAlCBzbyB0aGUgaGFsbyBjb3ZlcnMgZXZlcnkgdGVybSB0aGUgdmFsdWUgcHJpbnRzLgogKi8KY29uc3QgdmFsIFJBSUxfVkFMVUVfSEFMT19QQURfUFQgPSAxLjVmCgovKioKICogU3RhY2tlZCBkaW1lbnNpb24gcmFpbHMgd2l0aCBleHRlbnNpb24gbGluZXMsIGluLWxpbmUgbGFiZWxzLCBhbmQgc21hcnQgYXJyb3doZWFkcy4KICogVXNlcyB0aGUgc2FtZSB3b3JsZOKGknBhZ2UgWCBtYXBwZXIgYXMgZ2VvbWV0cnkgc28gc3BhbnMgYWxpZ24gd2l0aCBwYXJ0cy4KICoKICogRXZlcnkgdmFsdWUgcHJpbnRzIG92ZXIgYSBzaGVldC13aGl0ZSBrbm9ja291dCBib3gg4oCUIGl0cyBoYWxvLCBbUkFJTF9WQUxVRV9IQUxPX1BBRF9QVF0gYXJvdW5kCiAqIHRoZSBtZWFzdXJlZCB0ZXh0IOKAlCBhbmQgW2RyYXdQbGFuXSBkcmF3cyBpbiBUV08gcGFzc2VzOiBldmVyeSBzcGFuJ3MgZXh0ZW5zaW9uIGxpbmVzLCByYWlsIGxpbmUKICogb3Igc3R1YnMsIGxlYWRlciBhbmQgYXJyb3doZWFkcyBmaXJzdCwgdGhlbiBldmVyeSBoYWxvIGFuZCBpdHMgdmFsdWUuIEEgbGluZSBwYXNzaW5nIHVuZGVyIGFueQogKiB2YWx1ZSBpcyB0aGVyZWZvcmUga25vY2tlZCBvdXQgcmF0aGVyIHRoYW4gc3RyaWtpbmcgdGhyb3VnaCB0aGUgbnVtYmVycyAob24tZGV2aWNlIHJ1bGluZzogdGhlCiAqIGhhbmQtZHJhd2luZyBjb252ZW50aW9uLCBzdGlsbCBjbGVhciB3aGVyZSB0aGUgbGluZSBpcykuIEEgdmFsdWUgc2VhdGVkIGluIGl0cyBicmVhayBnZXRzIHRoZQogKiBzYW1lIGhhbG8g4oCUIG5vdGhpbmcgbGllcyB1bmRlciBpdCB0aGVyZSDigJQgc28gdGhlcmUgaXMgb25lIGRyYXcgcGF0aC4KICoKICogVGhlIGRpbWVuc2lvbiB2YWx1ZSBpcyBzZWF0ZWQgaW4gYSBCUkVBSyBpbiB0aGUgbGluZSAoZHJhZnRpbmcgY29udmVudGlvbik6IHRoZSBtYWluIGxpbmUKICogaXMgZHJhd24gYXMgdHdvIHN0dWJzIFt4YS4uZ2FwTGVmdF0gYW5kIFtnYXBSaWdodC4ueGJdIHdpdGggdGhlIHZhbHVlIHZlcnRpY2FsbHkgY2VudGVyZWQgb24KICogdGhlIGxpbmUgaW4gdGhlIGdhcC4gU3BhbnMgdG9vIHNob3J0IHRvIGtlZXAgYW4gaW53YXJkIGFycm93aGVhZCBvbiBib3RoIHN0dWJzIGZhbGwgYmFjayB0byBhCiAqIGNvbnRpbnVvdXMgbGluZSB3aXRoIHRoZSB2YWx1ZSBmbG9hdGluZyBhYm92ZSBpdC4KICoKICogQXJyb3cgZGlyZWN0aW9uIGlzIGEgU0VQQVJBVEUgcXVlc3Rpb24gZnJvbSB3aGVyZSB0aGUgdmFsdWUgbGFuZGVkOiBhIGZhbGxiYWNrIHNwYW4gc3RpbGwgZ2V0cwogKiBpbndhcmQgaGVhZHMsIGFuZCBvbmx5IG9uZSB0b28gbmFycm93IHRvIGhvbGQgYm90aCBiZXR3ZWVuIGl0cyBleHRlbnNpb24gbGluZXMgcHJpbnRzIHRoZW0KICogdGlwcy1pbiAoW0RpbWVuc2lvblJhaWxMYXlvdXQuYXJyb3dzUG9pbnRJbndhcmRdKS4KICoKICogQSB2YWx1ZSB0aGUgcGxhbm5lciBoYWQgdG8gc2V0IG9mZiBpdHMgb3duIGxpbmUg4oCUIGp1c3Qgb3V0c2lkZSBpdHMgc3Bhbiwgb3IgYnVtcGVkIGFib3ZlIGl0cwogKiBob21lIGhlaWdodCDigJQgaXMgam9pbmVkIGJhY2sgdG8gaXRzIHNwYW4gYnkgdGhlIHBsYW4ncyBsZWFkZXIKICogKFtEaW1lbnNpb25SYWlsTGF5b3V0LlBsYWNlbWVudC5sZWFkZXJdKSwgc3Ryb2tlZCB3aXRoIHRoZSBsaW5lIHBhaW50LgogKgogKiBQbGFjZW1lbnQgaXMgbm90IGRlY2lkZWQgaGVyZTogdGhlIHB1cmUgW0RpbWVuc2lvblJhaWxMYXlvdXRdIHBsYW5zIGV2ZXJ5IHNwYW4gYXQgb25jZSBzbyB0aGUKICogbGFiZWxzIGFjcm9zcyBBTEwgdGllcnMgc2hhcmUgb25lIGNvbGxpc2lvbiBzcGFjZSAoYSBmbG9hdGluZyB2YWx1ZSBsaXZlcyBpbiB0aGUgbmV4dCByYWlsJ3MKICogYmFuZCkuIFRoaXMgY2xhc3MgbWVhc3VyZXMgdGhlIHRleHQsIG1hcHMgdGhlIHNwYW5zIHRvIHBhZ2UgeCwgYW5kIGRyYXdzIHRoZSBwbGFubmVkIHJlc3VsdCDigJQKICogdGhlIHBsYW4gb3ducyBpbmxpbmUtdnMtYWJvdmUsIHRoZSBsYWJlbCBjZW50ZXIsIGFuZCB0aGUgcmFpbCBsaWZ0LgogKgogKiBCbGFuay1kcmFmdCBtb2RlIChbYmxhbmtMYWJlbHNdKTogdGhlIGJyZWFrIGlzIHN0aWxsIGN1dCDigJQgYXQgYSB3cml0YWJsZSB3aWR0aCDigJQgYnV0IG5vIHZhbHVlCiAqIHRleHQgKGFuZCBubyBoYWxvKSBpcyBkcmF3biwgbGVhdmluZyB0aGUgZ2FwIGFzIGEgaGFuZC13cml0ZS1pbiBzcG90LiBBIHNwYW4gdG9vIHNob3J0IGZvciB0aGUKICogZnVsbCBnYXAgY3V0cyBhIG5hcnJvd2VyIG9uZSBpbnN0ZWFkIG9mIGxvc2luZyBpdCwgZG93biB0byBbYmxhbmtMYWJlbE1pbldpZHRoUHhdLgogKi8KY2xhc3MgUGRmRGltZW5zaW9uUmVuZGVyZXIoCiAgICBwcml2YXRlIHZhbCBwYWdlWDogKERvdWJsZSkgLT4gRmxvYXQsICAgLy8gbW0g4oaSIHBhZ2UgWAogICAgcHJpdmF0ZSB2YWwgbGluZVBhaW50OiBQYWludCwgICAgICAgICAgIC8vIHN0cm9rZXMgZm9yIGxpbmVzL3RpY2tzL2Fycm93cwogICAgcHJpdmF0ZSB2YWwgdGV4dFBhaW50OiBQYWludCwgICAgICAgICAgIC8vIHRleHQgcGFpbnQgKGZpbGwpCiAgICBwcml2YXRlIHZhbCBvYmplY3RUb3BZOiBGbG9hdCwgICAgICAgICAgLy8gdG9wIG9mIHNoYWZ0IG91dGxpbmUgaW4gcGFnZSBjb29yZHMKICAgIHByaXZhdGUgdmFsIG9iamVjdENsZWFyYW5jZTogRmxvYXQgPSA2ZiwKICAgIHByaXZhdGUgdmFsIHRleHRBYm92ZUR5OiBGbG9hdCA9IDEyZiwgICAvLyBmYWxsYmFjayAobGFiZWwtYWJvdmUtbGluZSkgYmFzZWxpbmUgb2Zmc2V0OyBwcmltYXJ5IHBhdGggc2VhdHMgdGhlIGxhYmVsIGluIHRoZSBsaW5lIGJyZWFrCiAgICBwcml2YXRlIHZhbCBhcnJvd1NpemU6IEZsb2F0ID0gNGYsICAgICAgLy8gYXJyb3doZWFkIGxlbmd0aCBhbG9uZyB0aGUgbGluZQogICAgLyoqCiAgICAgKiBMZWZ0L3JpZ2h0IGNsZWFyYW5jZSBiZXR3ZWVuIHRoZSB2YWx1ZSBhbmQgdGhlIGxpbmUgc3R1YnMgaXQgc2l0cyBiZXR3ZWVuIOKAlCB0aGUgc2FtZQogICAgICogYERJTV9CUkVBS19URVhUX1BBRF9QVGAgdGhlIHdlYXIvdW5kZXJjdXQgc3RyaXAgcmFpbHMgY3V0LCBzbyBvbmUgZ2FwIGNvbnZlbnRpb24gc2VydmVzCiAgICAgKiBldmVyeSByYWlsIGluIHRoZSBhcHAuCiAgICAgKgogICAgICogSXQgaXMgbm90IG9ubHkgY29zbWV0aWM6IHRoZSBicmVhayBjb3N0cyBgbGFiZWxXaWR0aCArIDLCt3RleHRQYWRgLCBhbmQgYSBzcGFuIG11c3QgYWZmb3JkCiAgICAgKiB0aGF0IHBsdXMgYW4gYXJyb3doZWFkIG9uIGVhY2ggc3R1YiB0byBzZWF0IGl0cyB2YWx1ZSBpbmxpbmUgYXQgYWxsLiBQYWRkaW5nIHdpZGVyIHRoYW4KICAgICAqIHRoZSB2YWx1ZSBpdHNlbGYgcHVzaGVzIHNob3J0IHNwYW5zIGludG8gdGhlIGFib3ZlLWxpbmUgZmFsbGJhY2sgZm9yIG5vIGdhaW4gaW4gbGVnaWJpbGl0eQogICAgICogKG9uLWRldmljZSByZXBvcnQ6IGEgdmFsdWUgdGhhdCBwbGFpbmx5IGZpdHRlZCBpdHMgcmFpbCBwcmludGVkIGFib3ZlIGl0KS4KICAgICAqLwogICAgcHJpdmF0ZSB2YWwgdGV4dFBhZDogRmxvYXQgPSBESU1fQlJFQUtfVEVYVF9QQURfUFQsCiAgICBwcml2YXRlIHZhbCBibGFua0xhYmVsczogQm9vbGVhbiA9IGZhbHNlLCAvLyBibGFuay1kcmFmdDogY3V0IHRoZSBicmVhaywgZHJhdyBubyB2YWx1ZSB0ZXh0CiAgICBwcml2YXRlIHZhbCBibGFua0xhYmVsV2lkdGhQeDogRmxvYXQgPSA0NmYsCiAgICBwcml2YXRlIHZhbCBibGFua0xhYmVsTWluV2lkdGhQeDogRmxvYXQgPSAyOGYsIC8vIHNtYWxsZXN0IHdyaXRlLWluIGdhcCBzdGlsbCB3b3J0aCBjdXR0aW5nCiAgICAvKioKICAgICAqIFNldCBldmVyeSBkdWFsIHZhbHVlIGFzIGEgdHdvLWxpbmUgc3RhY2sgaW5zdGVhZCBvZiBvbmUgYHByaW1hcnkgW3NlY29uZGFyeV1gIGxpbmUuCiAgICAgKgogICAgICogU2hlZXQtd2lkZSwgbmV2ZXIgcGVyIGxhYmVsOiBgZHVhbF91bml0c2AgaXMgYSBkb2N1bWVudCBmbGFnLCBzbyBlaXRoZXIgZXZlcnkgdmFsdWUgaGVyZSBoYXMKICAgICAqIGEgc2Vjb25kIHRlcm0gb3Igbm9uZSBkb2VzLCBhbmQgdGhlIHBsYW5uZXIgbmVlZHMgZXhhY3RseSBPTkUgdGV4dCBoZWlnaHQgcGVyIHBsYW4uIEEgc3RhY2sKICAgICAqIGlzIH41NSUgbmFycm93ZXIsIHNvIGl0IHNlYXRzIGluIHRoZSBsaW5lIGJyZWFrIGZhciBtb3JlIG9mdGVuIOKAlCB3aGljaCBpcyB3aGF0IHBheXMgZm9yIHRoZQogICAgICogdGFsbGVyIGJhbmQgKFttZXRyaWNzXSkuIFNlZSBgZG9jcy9EdWFsVW5pdFN0YWNraW5nX1BMQU4ubWRgLgogICAgICovCiAgICBwcml2YXRlIHZhbCBkdWFsU3RhY2tlZDogQm9vbGVhbiA9IGZhbHNlLAogICAgLyoqCiAgICAgKiBGaWxsIG9mIHRoZSB2YWx1ZSBoYWxvcyDigJQgc2hlZXQgd2hpdGUgb24gZXZlcnkgcHJpbnRlZCBzaGVldCAodGhlIGRlZmF1bHQpLiBUaGUgZWRpdG9yCiAgICAgKiBwcmV2aWV3IGRyYXdzIHRoZSBzYW1lIHJhaWxzIG92ZXIgdGhlIGFwcCdzIG93biBiYWNrZ3JvdW5kIChgUHJldmlld0RpbWVuc2lvblJhaWxzYCksIHNvCiAgICAgKiBpdCBwYXNzZXMgdGhhdCBjb2xvdXI6IGEgd2hpdGUgYm94IG9uIGEgZGFyay10aGVtZSBwcmV2aWV3IHdvdWxkIHJlYWQgYXMgYSBwYXN0ZWQgbGFiZWwuCiAgICAgKi8KICAgIHByaXZhdGUgdmFsIGhhbG9Db2xvcjogSW50ID0gQ29sb3IuV0hJVEUsCiAgICAvKioKICAgICAqIExlYXN0IGhvcml6b250YWwgc3BhY2UgYmV0d2VlbiB0d28gdmFsdWVzIGF0IG9uZSBoZWlnaHQgKFtEaW1lbnNpb25SYWlsTGF5b3V0LnBsYW5dJ3MKICAgICAqIGBzaWRlQ2xlYXJgKTsgYG51bGxgIChldmVyeSBzaGVldCkga2VlcHMgdGhlIHBsYW5uZXIncyBkZWZhdWx0LCBoYWxmIHRoZSBsYWJlbCBnYXAuIFRoZQogICAgICogZWRpdG9yIHByZXZpZXcgcGFzc2VzIGFib3V0IGEgdGV4dCBoZWlnaHQ6IGl0cyB2YWx1ZXMgYXJlIHNtYWxsIGFuZCByZWFkIHpvb21lZCwgYW5kIHRoZQogICAgICogc2hlZXQncyBmZXcgcG9pbnRzIG9mIGFpciBsZXQgdHdvIG5laWdoYm91cnMgcmVhZCBhcyBvbmUgc3RyaW5nIHRoZXJlLgogICAgICovCiAgICBwcml2YXRlIHZhbCBsYWJlbFNpZGVDbGVhcjogRmxvYXQ/ID0gbnVsbCwKICAgIC8qKgogICAgICogVGhlIHBhZ2UteCB3aW5kb3cgdGhlIHJhaWxzIGxpdmUgaW4uIEEgc3BhbiBlbmQgb3V0c2lkZSBpdCBpcyBPUEVOOiB0aGUgbGluZSBzdG9wcyBhdCB0aGUKICAgICAqIHdpbmRvdyBlZGdlIHdpdGggbm8gZXh0ZW5zaW9uIGxpbmUgYW5kIG5vIGFycm93aGVhZCB0aGVyZSwgYW5kIHRoZSB2YWx1ZSBpcyBwbGFjZWQgb3ZlcgogICAgICogdGhlIHBhcnQgdGhhdCBzaG93cy4gQSBzZWN0aW9uIHNoZWV0IHBhc3NlcyBpdHMgd2luZG93J3MgZWRnZXMsIHNvIGEgZGltZW5zaW9uIHdob3NlIGRhdHVtCiAgICAgKiBpcyBvZmYgdGhlIHNoZWV0IHJ1bnMgdG8gdGhlIGN1dCBhbmQga2VlcHMgaXRzIGZ1bGwgdmFsdWU7IGV2ZXJ5IG90aGVyIGNhbGxlciBsZWF2ZXMgYm90aAogICAgICogaW5maW5pdGUgYW5kIG5vdGhpbmcgaXMgZXZlciBjbGlwcGVkLgogICAgICovCiAgICBwcml2YXRlIHZhbCBjbGlwWE1pbjogRmxvYXQgPSBGbG9hdC5ORUdBVElWRV9JTkZJTklUWSwKICAgIHByaXZhdGUgdmFsIGNsaXBYTWF4OiBGbG9hdCA9IEZsb2F0LlBPU0lUSVZFX0lORklOSVRZLAopIHsKICAgIC8qKiBBIHNwYW4ncyB0d28gcGFnZS14IGVuZHMgaW5zaWRlIHRoZSBjbGlwIHdpbmRvdywgYW5kIHdoaWNoIG9mIHRoZW0gdGhlIHdpbmRvdyBjdXQgb2ZmLiAqLwogICAgcHJpdmF0ZSBjbGFzcyBFbmRzKHZhbCB4YTogRmxvYXQsIHZhbCB4YjogRmxvYXQsIHZhbCBvcGVuQTogQm9vbGVhbiwgdmFsIG9wZW5COiBCb29sZWFuKQoKICAgIHByaXZhdGUgZnVuIGVuZHMoc3BhbjogRGltU3Bhbik6IEVuZHMgewogICAgICAgIHZhbCB4MSA9IHBhZ2VYKHNwYW4ueDFNbSkKICAgICAgICB2YWwgeDIgPSBwYWdlWChzcGFuLngyTW0pCiAgICAgICAgdmFsIGxvID0gbWluKHgxLCB4MikKICAgICAgICB2YWwgaGkgPSBtYXgoeDEsIHgyKQogICAgICAgIC8vIENsYW1wZWQgaW50byB0aGUgd2luZG93IGZyb20gYm90aCBzaWRlcywgc28gYSBzcGFuIHdob2xseSBvdXRzaWRlIGNvbGxhcHNlcyBvbnRvIHRoZQogICAgICAgIC8vIGVkZ2UgaXQgbGllcyBiZXlvbmQgaW5zdGVhZCBvZiBpbnZlcnRpbmcuCiAgICAgICAgdmFsIHhhID0gbG8uY29lcmNlSW4oY2xpcFhNaW4sIGNsaXBYTWF4KQogICAgICAgIHZhbCB4YiA9IGhpLmNvZXJjZUluKGNsaXBYTWluLCBjbGlwWE1heCkKICAgICAgICByZXR1cm4gRW5kcyh4YSwgeGIsIG9wZW5BID0gbG8gPCBjbGlwWE1pbiAtIDAuMDFmLCBvcGVuQiA9IGhpID4gY2xpcFhNYXggKyAwLjAxZikKICAgIH0KCiAgICAvKioKICAgICAqIFRoZSB3aWR0aCB0aGlzIHJlbmRlcmVyIG9jY3VwaWVzIGZvciBhIHZhbHVlIOKAlCBibGFuayBkcmFmdHMgcmVzZXJ2ZSB0aGUgd3JpdGUtaW4gZ2FwLAogICAgICogc2hydW5rIHRvd2FyZCBbYmxhbmtMYWJlbE1pbldpZHRoUHhdIG9uIGEgc3BhbiB0b28gc2hvcnQgZm9yIHRoZSBmdWxsIG9uZSBzbyBpdCBzdGlsbAogICAgICogZ2V0cyBzb21ld2hlcmUgdG8gd3JpdGUuIEJvdGggdGhlIHBsYW5uZXIgKHZpYSBbc3BhbklucHV0XSkgYW5kIHRoZSBicmVhayBpbgogICAgICogW2RyYXdQbGFuXSByZWFkIHRoaXMsIHNvIHRoZSByZXNlcnZlZCBib3ggYW5kIHRoZSBjdXQgZ2FwIGFyZSB0aGUgc2FtZSB3aWR0aC4KICAgICAqLwogICAgZnVuIGxhYmVsV2lkdGgoc3BhbjogRGltU3Bhbik6IEZsb2F0ID0KICAgICAgICBpZiAoYmxhbmtMYWJlbHMpIHsKICAgICAgICAgICAgRGltZW5zaW9uUmFpbExheW91dC5ibGFua0dhcFdpZHRoKAogICAgICAgICAgICAgICAgc3BhbldpZHRoID0gZW5kcyhzcGFuKS5sZXQgeyBhYnMoaXQueGIgLSBpdC54YSkgfSwKICAgICAgICAgICAgICAgIHByZWZlcnJlZFdpZHRoID0gYmxhbmtMYWJlbFdpZHRoUHgsCiAgICAgICAgICAgICAgICBtaW5XaWR0aCA9IGJsYW5rTGFiZWxNaW5XaWR0aFB4LAogICAgICAgICAgICAgICAgdGV4dFBhZCA9IHRleHRQYWQsCiAgICAgICAgICAgICAgICBhcnJvd1NpemUgPSBhcnJvd1NpemUsCiAgICAgICAgICAgICkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAvLyBSaWNoIG1lYXN1cmU6IGEgdmFsdWUgY2FycnlpbmcgYSBmcmFjdGlvbiBpcyBzZXQgYXMgYSBidWlsdC11cCBzdGFjaywgd2hpY2ggaXMKICAgICAgICAgICAgLy8gTkFSUk9XRVIgdGhhbiB0aGUgc2FtZSBjaGFyYWN0ZXJzIGlubGluZS4gTWVhc3VyaW5nIHBsYWluIGhlcmUgd291bGQgb3Zlci1yZXNlcnZlCiAgICAgICAgICAgIC8vIHRoZSBicmVhayBhbmQgbGVhdmUgdGhlIHZhbHVlIGZsb2F0aW5nIG9mZi1jZW50cmUgaW4gaXQuIEEgc3RhY2tlZCBkdWFsIHZhbHVlCiAgICAgICAgICAgIC8vIG1lYXN1cmVzIGFzIGl0cyBXSURFUiBsaW5lLCB3aGljaCBpcyB0aGUgd2hvbGUgcG9pbnQgb2Ygc3RhY2tpbmcuCiAgICAgICAgICAgIHRleHRQYWludC5tZWFzdXJlRHVhbExhYmVsKHNwYW4ubGFiZWwsIGR1YWxTdGFja2VkKQogICAgICAgIH0KCiAgICAvKioKICAgICAqIFRleHQgYm94IG1ldHJpY3MgdGhlIHBsYW5uZXIgbmVlZHMsIHJlYWQgbGl2ZSBmcm9tIHRoaXMgcmVuZGVyZXIncyB0ZXh0IHBhaW50LgogICAgICoKICAgICAqIEEgc3RhY2tlZCBkdWFsIHZhbHVlIGlzIGV4cHJlc3NlZCBieSBJTkZMQVRJTkcgdGhlIGFzY2VudCBieSBvbmUgbGluZSBhZHZhbmNlLCBhbmQgdGhhdCBpcwogICAgICogdGhlIG9ubHkgdmVydGljYWwgY2hhbmdlIHRoZSB3aG9sZSByYWlsIHBhdGggbmVlZHM6IGBoZWlnaHRgLCBgYmFuZGAsIHRoZSBwZXItcmFpbCBsaWZ0cyBhbmQKICAgICAqIGV2ZXJ5IGNvbGxpc2lvbiBib3ggZ3JvdyBmcm9tIGl0LCBhbmQgW2RyYXdMYWJlbF0gc3RpbGwgY29tcHV0ZXMgaXRzIGJhc2VsaW5lIG9mZiB0aGUgUkVBTAogICAgICogcGFpbnQgYXNjZW50IOKAlCBzbyB0aGUgcHJpbWFyeSBsaW5lIGxhbmRzIGV4YWN0bHkgd2hlcmUgdGhlIHNpbmdsZSBsaW5lIHVzZWQgdG8gYW5kIHRoZQogICAgICogc2Vjb25kYXJ5IGZpbGxzIHRoZSByb29tIHRoZSBpbmZsYXRpb24gcmVzZXJ2ZWQuIE9uZSBkZWZpbml0aW9uIG9mIHRoZSBhZHZhbmNlCiAgICAgKiAoYFBhaW50LmR1YWxTdGFja01ldHJpY3NgKSBzZXJ2ZXMgYm90aCBzaWRlcywgc28gdGhleSBjYW5ub3QgZHJpZnQuCiAgICAgKi8KICAgIGZ1biBtZXRyaWNzKCk6IERpbWVuc2lvblJhaWxMYXlvdXQuVGV4dE1ldHJpY3MgewogICAgICAgIHZhbCBmbSA9IHRleHRQYWludC5mb250TWV0cmljcwogICAgICAgIHZhbCBleHRyYSA9IGlmIChkdWFsU3RhY2tlZCkgdGV4dFBhaW50LmR1YWxTdGFja01ldHJpY3MoKS5hZHZhbmNlIGVsc2UgMGYKICAgICAgICByZXR1cm4gRGltZW5zaW9uUmFpbExheW91dC5UZXh0TWV0cmljcygKICAgICAgICAgICAgYXNjZW50ID0gZm0uYXNjZW50IC0gZXh0cmEsCiAgICAgICAgICAgIGRlc2NlbnQgPSBmbS5kZXNjZW50LAogICAgICAgICAgICBhYm92ZUR5ID0gdGV4dEFib3ZlRHksCiAgICAgICAgKQogICAgfQoKICAgIC8qKgogICAgICogVGhlIHZlcnRpY2FsIHJvb20gb25lIHZhbHVlIG5lZWRzLCBnYXAgaW5jbHVkZWQg4oCUIHRoZSBsYWJlbCBiYW5kLiBBIGNvbXBvc2VyIHJlYWRzIHRoaXMgdG8KICAgICAqIGRlcml2ZSBpdHMgbGFuZSBwaXRjaDogYSBsYW5lIG5hcnJvd2VyIHRoYW4gdGhpcyBwcmludHMgdGhlIG5laWdoYm91cmluZyByYWlsJ3MgbGluZSB0aHJvdWdoCiAgICAgKiB0aGUgdmFsdWUgKGBtaW5SYWlsR2FwYCwgYGRvY3MvRHVhbFVuaXRTdGFja2luZ19QTEFOLm1kYCDCpzYpLgogICAgICovCiAgICBmdW4gbGFiZWxCYW5kKCk6IEZsb2F0ID0gbWV0cmljcygpLmJhbmQKCiAgICAvKiogVGhlIHZhbHVlIGJveCBoZWlnaHQgYWxvbmUgKG5vIGdhcCkg4oCUIGEgc3RhY2sgaXMgb25lIGxpbmUgdGFsbGVyIHRoYW4gYSBzaW5nbGUgdmFsdWUuICovCiAgICBmdW4gbGFiZWxIZWlnaHQoKTogRmxvYXQgPSBtZXRyaWNzKCkuaGVpZ2h0CgogICAgLyoqCiAgICAgKiBQbGFubmVyIGlucHV0IGZvciBvbmUgKHJhaWwsIHNwYW4pIHJvdy4gW3JhaWxZXSBpcyB0aGUgY2FsbGVyJ3MgVU5MSUZURUQgcmFpbCBwb3NpdGlvbjsKICAgICAqIHRoZSBwbGFuIHJldHVybnMgdGhlIGxpZnRlZCB5IHRvIGRyYXcgYXQuIFVzZSBbRGltZW5zaW9uUmFpbExheW91dC5UT1BfUkFJTF0gZm9yIHRoZSBPQUwgcmFpbC4KICAgICAqLwogICAgZnVuIHNwYW5JbnB1dChyYWlsSW5kZXg6IEludCwgcmFpbFk6IEZsb2F0LCBzcGFuOiBEaW1TcGFuKTogRGltZW5zaW9uUmFpbExheW91dC5TcGFuSW5wdXQgewogICAgICAgIHZhbCBlID0gZW5kcyhzcGFuKQogICAgICAgIHJldHVybiBEaW1lbnNpb25SYWlsTGF5b3V0LlNwYW5JbnB1dCgKICAgICAgICAgICAgcmFpbEluZGV4ID0gcmFpbEluZGV4LAogICAgICAgICAgICByYWlsWSA9IHJhaWxZLAogICAgICAgICAgICB4YSA9IGUueGEsCiAgICAgICAgICAgIHhiID0gZS54YiwKICAgICAgICAgICAgbGFiZWxXaWR0aCA9IGxhYmVsV2lkdGgoc3BhbiksCiAgICAgICAgKQogICAgfQoKICAgIC8qKgogICAgICogRXh0cmEgaGVpZ2h0IHRoZSByYWlsIGJsb2NrIG5lZWRzOiBvbmUgbGFiZWwgYmFuZCBwZXIgcmFpbCBjYXJyeWluZyBhbiBhYm92ZS1saW5lIHZhbHVlLgogICAgICogQW5zd2VyYWJsZSBmcm9tIHgtZ2VvbWV0cnkgYWxvbmUsIHNvIGEgY29tcG9zZXIgY2FuIHNpemUgaXRzIHZlcnRpY2FsIGJ1ZGdldCBiZWZvcmUgaXQKICAgICAqIHBsYWNlcyB0aGUgcmFpbHMuCiAgICAgKi8KICAgIGZ1biB0b3BMaWZ0KGlucHV0czogTGlzdDxEaW1lbnNpb25SYWlsTGF5b3V0LlNwYW5JbnB1dD4pOiBGbG9hdCA9CiAgICAgICAgRGltZW5zaW9uUmFpbExheW91dC50b3BMaWZ0KGlucHV0cywgbWV0cmljcygpLCBhcnJvd1NpemUsIHRleHRQYWQpCgogICAgLyoqCiAgICAgKiBQbGFucyBwbGFjZW1lbnRzIHBhcmFsbGVsIHRvIFtpbnB1dHNdOyB2ZXJ0aWNhbCBidW1wcyBzdGF5IGJlbG93IFtzYWZlVG9wWV0sIGFuZCBldmVyeQogICAgICogdmFsdWUncyBmdWxsIGJveCBzdGF5cyBpbnNpZGUgW1tjb250ZW50TGVmdF0sIFtjb250ZW50UmlnaHRdXS4KICAgICAqLwogICAgZnVuIHBsYW4oCiAgICAgICAgaW5wdXRzOiBMaXN0PERpbWVuc2lvblJhaWxMYXlvdXQuU3BhbklucHV0PiwKICAgICAgICBzYWZlVG9wWTogRmxvYXQgPSBGbG9hdC5ORUdBVElWRV9JTkZJTklUWSwKICAgICAgICBjb250ZW50TGVmdDogRmxvYXQgPSBGbG9hdC5ORUdBVElWRV9JTkZJTklUWSwKICAgICAgICBjb250ZW50UmlnaHQ6IEZsb2F0ID0gRmxvYXQuUE9TSVRJVkVfSU5GSU5JVFksCiAgICApOiBEaW1lbnNpb25SYWlsTGF5b3V0LlBsYW4gewogICAgICAgIHZhbCBtID0gbWV0cmljcygpCiAgICAgICAgcmV0dXJuIERpbWVuc2lvblJhaWxMYXlvdXQucGxhbigKICAgICAgICAgICAgaW5wdXRzLCBtLCBhcnJvd1NpemUsIHRleHRQYWQsIHNhZmVUb3BZLCBjb250ZW50TGVmdCwgY29udGVudFJpZ2h0LAogICAgICAgICAgICBzaWRlQ2xlYXIgPSBsYWJlbFNpZGVDbGVhciA/OiAobS5sYWJlbEdhcCAqIDAuNWYpLAogICAgICAgICkKICAgIH0KCiAgICAvKiogRmlsbCBmb3IgdGhlIHZhbHVlIGhhbG9zIOKAlCBwYXBlciB3aGl0ZSBvbiBhIHNoZWV0IChbaGFsb0NvbG9yXSkuICovCiAgICBwcml2YXRlIHZhbCBoYWxvUGFpbnQgPSBQYWludCgpLmFwcGx5IHsKICAgICAgICBzdHlsZSA9IFBhaW50U3R5bGUuRklMTAogICAgICAgIGNvbG9yID0gaGFsb0NvbG9yCiAgICB9CgogICAgLyoqCiAgICAgKiBEcmF3cyBhIHdob2xlIHBsYW4g4oCUIFtzcGFuc10gYW5kIFtwbGFjZW1lbnRzXSBwYXJhbGxlbCwgYXMgW3BsYW5dIHJldHVybmVkIHRoZW0uIEV2ZXJ5CiAgICAgKiBzcGFuJ3MgbGluZXMgZmlyc3QsIHRoZW4gZXZlcnkgdmFsdWUgb3ZlciBpdHMgaGFsbywgc28gbm8gbGluZSBkcmF3biBmb3IgQU5ZIHNwYW4gY2FuIGNyb3NzCiAgICAgKiBhIHZhbHVlIGFmdGVyd2FyZHMuIERyYXdpbmcgc3BhbiBieSBzcGFuIHdvdWxkIGxldCBhIGxhdGVyIHNwYW4ncyBleHRlbnNpb24gbGluZSBzdHJpa2UKICAgICAqIHRocm91Z2ggYW4gZWFybGllciBzcGFuJ3MgdmFsdWUuCiAgICAgKi8KICAgIGZ1biBkcmF3UGxhbigKICAgICAgICBjYW52YXM6IENhbnZhcywKICAgICAgICBzcGFuczogTGlzdDxEaW1TcGFuPiwKICAgICAgICBwbGFjZW1lbnRzOiBMaXN0PERpbWVuc2lvblJhaWxMYXlvdXQuUGxhY2VtZW50PiwKICAgICAgICBkcmF3RXh0ZW5zaW9uczogQm9vbGVhbiA9IHRydWUsCiAgICApIHsKICAgICAgICByZXF1aXJlKHNwYW5zLnNpemUgPT0gcGxhY2VtZW50cy5zaXplKSB7ICJzcGFucyBhbmQgcGxhY2VtZW50cyBtdXN0IGJlIHBhcmFsbGVsIiB9CiAgICAgICAgc3BhbnMuZm9yRWFjaEluZGV4ZWQgeyBpLCBzcGFuIC0+IGRyYXdTcGFuTGluZXMoY2FudmFzLCBzcGFuLCBwbGFjZW1lbnRzW2ldLCBkcmF3RXh0ZW5zaW9ucykgfQogICAgICAgIGlmIChibGFua0xhYmVscykgcmV0dXJuICAvLyB0aGUgZ2FwIGl0c2VsZiBpcyB0aGUgd3JpdGUtaW4gc3BvdDsgdGhlIHBsYW4gc3RpbGwgcmVzZXJ2ZWQgaXQKICAgICAgICBzcGFucy5mb3JFYWNoSW5kZXhlZCB7IGksIHNwYW4gLT4KICAgICAgICAgICAgdmFsIGJveCA9IHBsYWNlbWVudHNbaV0ubGFiZWwKICAgICAgICAgICAgY2FudmFzLmRyYXdSZWN0KAogICAgICAgICAgICAgICAgYm94LmxlZnQgLSBSQUlMX1ZBTFVFX0hBTE9fUEFEX1BULCBib3gudG9wIC0gUkFJTF9WQUxVRV9IQUxPX1BBRF9QVCwKICAgICAgICAgICAgICAgIGJveC5yaWdodCArIFJBSUxfVkFMVUVfSEFMT19QQURfUFQsIGJveC5ib3R0b20gKyBSQUlMX1ZBTFVFX0hBTE9fUEFEX1BULAogICAgICAgICAgICAgICAgaGFsb1BhaW50LAogICAgICAgICAgICApCiAgICAgICAgICAgIGRyYXdMYWJlbChjYW52YXMsIHNwYW4ubGFiZWwsIGJveCkKICAgICAgICB9CiAgICB9CgogICAgLyoqIE9uZSBwbGFubmVkIHNwYW4ncyBpbmsgYmVsb3cgdGhlIHZhbHVlOiBleHRlbnNpb24gbGluZXMsIHRoZSAoYnJva2VuIG9yIGNvbnRpbnVvdXMpIGxpbmUsIGxlYWRlciwgYXJyb3dzLiAqLwogICAgcHJpdmF0ZSBmdW4gZHJhd1NwYW5MaW5lcygKICAgICAgICBjYW52YXM6IENhbnZhcywKICAgICAgICBzcGFuOiBEaW1TcGFuLAogICAgICAgIHBsYWNlbWVudDogRGltZW5zaW9uUmFpbExheW91dC5QbGFjZW1lbnQsCiAgICAgICAgZHJhd0V4dGVuc2lvbnM6IEJvb2xlYW4sCiAgICApIHsKICAgICAgICB2YWwgZSA9IGVuZHMoc3BhbikKICAgICAgICB2YWwgeGEgPSBlLnhhCiAgICAgICAgdmFsIHhiID0gZS54YgogICAgICAgIHZhbCB5ID0gcGxhY2VtZW50LnJhaWxZCgogICAgICAgIC8vIGV4dGVuc2lvbiBsaW5lcyAoZnJvbSBvYmplY3QgdG8gcmFpbCB3aXRoIGNsZWFyYW5jZSkg4oCUIGluZGVwZW5kZW50IG9mIHRoZSBsYWJlbC4gQW4KICAgICAgICAvLyBvcGVuIGVuZCBoYXMgbm8gZmVhdHVyZSBvbiB0aGUgc2hlZXQgdG8gZXh0ZW5kIGZyb20uCiAgICAgICAgaWYgKGRyYXdFeHRlbnNpb25zKSB7CiAgICAgICAgICAgIHZhbCBleHRUb3AgPSBvYmplY3RUb3BZIC0gb2JqZWN0Q2xlYXJhbmNlCiAgICAgICAgICAgIGlmICghZS5vcGVuQSkgY2FudmFzLmRyYXdMaW5lKHhhLCBleHRUb3AsIHhhLCB5LCBsaW5lUGFpbnQpCiAgICAgICAgICAgIGlmICghZS5vcGVuQikgY2FudmFzLmRyYXdMaW5lKHhiLCBleHRUb3AsIHhiLCB5LCBsaW5lUGFpbnQpCiAgICAgICAgfQoKICAgICAgICBpZiAocGxhY2VtZW50LmlubGluZSkgewogICAgICAgICAgICAvLyAtLS0tIHByaW1hcnkgcGF0aDogdmFsdWUgc2VhdGVkIGluIGEgYnJlYWsgaW4gdGhlIGxpbmUgLS0tLQogICAgICAgICAgICB2YWwgaGFsZiA9IGxhYmVsV2lkdGgoc3BhbikgKiAwLjVmCiAgICAgICAgICAgIGNhbnZhcy5kcmF3TGluZSh4YSwgeSwgcGxhY2VtZW50LmN4IC0gaGFsZiAtIHRleHRQYWQsIHksIGxpbmVQYWludCkKICAgICAgICAgICAgY2FudmFzLmRyYXdMaW5lKHBsYWNlbWVudC5jeCArIGhhbGYgKyB0ZXh0UGFkLCB5LCB4YiwgeSwgbGluZVBhaW50KQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIC8vIC0tLS0gZmFsbGJhY2sgcGF0aDogY29udGludW91cyBsaW5lLCB2YWx1ZSBmbG9hdGluZyBhYm92ZSBpdCAtLS0tCiAgICAgICAgICAgIGNhbnZhcy5kcmF3TGluZSh4YSwgeSwgeGIsIHksIGxpbmVQYWludCkKICAgICAgICB9CgogICAgICAgIC8vIEEgdmFsdWUgdGhlIHBsYW5uZXIgc2V0IG9mZiBpdHMgb3duIGxpbmUg4oCUIGJlc2lkZSBpdHMgc3Bhbiwgb3IgYnVtcGVkIGEgYmFuZCB1cCDigJQKICAgICAgICAvLyBjYXJyaWVzIGEgdGhpbiBsZWFkZXIgYmFjayB0byBpdCwgdGhlIHVuZGVyY3V0IHJhaWxzJyBjb25zdHJ1Y3Rpb24uIEJsYW5rIGRyYWZ0cyBwcmludAogICAgICAgIC8vIG5vIHZhbHVlLCBzbyB0aGV5IHByaW50IG5vIGxlYWRlciB0byBvbmUuCiAgICAgICAgaWYgKCFibGFua0xhYmVscykgewogICAgICAgICAgICBwbGFjZW1lbnQubGVhZGVyPy5sZXQgeyBjYW52YXMuZHJhd0xpbmUoaXQuZnJvbVgsIGl0LmZyb21ZLCBpdC54LCBpdC50b1ksIGxpbmVQYWludCkgfQogICAgICAgIH0KCiAgICAgICAgLy8gLS0tLSBhcnJvd2hlYWRzOiBvdXR3YXJkIG9ubHkgb24gYSBzcGFuIHRvbyBuYXJyb3cgdG8gaG9sZCBib3RoIChwbGFubmVyJ3MgY2FsbCkgLS0tLQogICAgICAgIC8vIEFuIG9wZW4gZW5kIGNhcnJpZXMgbm8gaGVhZDogdGhlIGRpbWVuc2lvbiBydW5zIG9uIHBhc3QgdGhlIHNoZWV0J3MgY3V0LgogICAgICAgIGlmICghZS5vcGVuQSkgZHJhd0Fycm93KGNhbnZhcywgeEF0ID0geGEsIHkgPSB5LCBpbndhcmQgPSBwbGFjZW1lbnQuYXJyb3dzSW53YXJkLCBpc0xlZnRFbmQgPSB0cnVlKQogICAgICAgIGlmICghZS5vcGVuQikgZHJhd0Fycm93KGNhbnZhcywgeEF0ID0geGIsIHkgPSB5LCBpbndhcmQgPSBwbGFjZW1lbnQuYXJyb3dzSW53YXJkLCBpc0xlZnRFbmQgPSBmYWxzZSkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBkcmF3TGFiZWwoY2FudmFzOiBDYW52YXMsIGxhYmVsOiBEdWFsTGFiZWwsIGJvdW5kczogRGltZW5zaW9uUmFpbExheW91dC5Cb3gpIHsKICAgICAgICAvLyBUaGUgUkVBTCBwYWludCBhc2NlbnQsIGRlbGliZXJhdGVseSDigJQgc2VlIFttZXRyaWNzXS4gT24gYSBzdGFja2VkIHNoZWV0IHRoZSBib3ggdG9wIGlzCiAgICAgICAgLy8gb25lIGFkdmFuY2UgaGlnaGVyIHRoYW4gYSBzaW5nbGUgbGluZSdzIHdvdWxkIGJlLCBzbyB0aGlzIGJhc2VsaW5lIGlzIHRoZSBQUklNQVJZIGxpbmUncwogICAgICAgIC8vIGFuZCBgZHJhd0R1YWxMYWJlbGAgc3RlcHMgZG93biB0byB0aGUgc2Vjb25kYXJ5IGZyb20gdGhlcmUuCiAgICAgICAgdmFsIGJhc2VsaW5lID0gYm91bmRzLnRvcCAtIHRleHRQYWludC5mb250TWV0cmljcy5hc2NlbnQKICAgICAgICB2YWwgcHJldkFsaWduID0gdGV4dFBhaW50LnRleHRBbGlnbgogICAgICAgIHRleHRQYWludC50ZXh0QWxpZ24gPSBQYWludEFsaWduLkNFTlRFUgogICAgICAgIGNhbnZhcy5kcmF3RHVhbExhYmVsKGxhYmVsLCBib3VuZHMuY2VudGVyWCwgYmFzZWxpbmUsIHRleHRQYWludCwgZHVhbFN0YWNrZWQpCiAgICAgICAgdGV4dFBhaW50LnRleHRBbGlnbiA9IHByZXZBbGlnbgogICAgfQoKICAgIHByaXZhdGUgZnVuIGRyYXdBcnJvdyhjYW52YXM6IENhbnZhcywgeEF0OiBGbG9hdCwgeTogRmxvYXQsIGlud2FyZDogQm9vbGVhbiwgaXNMZWZ0RW5kOiBCb29sZWFuKSB7CiAgICAgICAgdmFsIHMgPSBhcnJvd1NpemUKICAgICAgICAvLyBJbndhcmQ6IGxlZnQgZW5kIHBvaW50cyDinpwgKHRvIHRoZSByaWdodCk7IHJpZ2h0IGVuZCBwb2ludHMg4qyF77iOICh0byB0aGUgbGVmdCkuCiAgICAgICAgLy8gT3V0d2FyZDogbGVmdCBlbmQgcG9pbnRzIOKshe+4jiA7IHJpZ2h0IGVuZCBwb2ludHMg4p6cLgogICAgICAgIHZhbCBkaXIgPSB3aGVuIHsKICAgICAgICAgICAgaW53YXJkICYmIGlzTGVmdEVuZCAtPiArMWYKICAgICAgICAgICAgaW53YXJkICYmICFpc0xlZnRFbmQgLT4gLTFmCiAgICAgICAgICAgICFpbndhcmQgJiYgaXNMZWZ0RW5kIC0+IC0xZgogICAgICAgICAgICBlbHNlIC0+ICsxZgogICAgICAgIH0KICAgICAgICAvLyBTbGltIFYsIGhhbGYgYXMgdGFsbCBhcyBpdCBpcyBsb25nIOKAlCB0aGUgZHJhZnRpbmcgcHJvcG9ydGlvbiwgYW5kIHRoZSBzYW1lIGhlYWQgdGhlCiAgICAgICAgLy8gd2Vhci91bmRlcmN1dCBzdHJpcCByYWlscyBkcmF3LiBBIDE6MSBoZWFkIHJlYWRzIGFzIGEgZmF0IGJsb2IgYXQgc2hlZXQgc2NhbGUuCiAgICAgICAgdmFsIGJhcmIgPSBzICogQVJST1dfQkFSQl9GUkFDCiAgICAgICAgY2FudmFzLmRyYXdMaW5lKHhBdCwgeSwgeEF0ICsgZGlyICogcywgeSAtIGJhcmIsIGxpbmVQYWludCkKICAgICAgICBjYW52YXMuZHJhd0xpbmUoeEF0LCB5LCB4QXQgKyBkaXIgKiBzLCB5ICsgYmFyYiwgbGluZVBhaW50KQogICAgfQp9Cg==
+package com.android.shaftschematic.pdf.render
+
+import com.android.shaftschematic.gfx.ascent
+import com.android.shaftschematic.gfx.bottom
+import com.android.shaftschematic.gfx.Canvas
+import com.android.shaftschematic.gfx.Color
+import com.android.shaftschematic.gfx.color
+import com.android.shaftschematic.gfx.descent
+import com.android.shaftschematic.gfx.fontMetrics
+import com.android.shaftschematic.gfx.left
+import com.android.shaftschematic.gfx.Paint
+import com.android.shaftschematic.gfx.PaintAlign
+import com.android.shaftschematic.gfx.PaintStyle
+import com.android.shaftschematic.gfx.right
+import com.android.shaftschematic.gfx.style
+import com.android.shaftschematic.gfx.textAlign
+import com.android.shaftschematic.gfx.top
+import com.android.shaftschematic.geom.DimensionRailLayout
+import com.android.shaftschematic.pdf.DIM_BREAK_TEXT_PAD_PT
+import com.android.shaftschematic.pdf.dim.DimSpan
+import com.android.shaftschematic.util.DualLabel
+import com.android.shaftschematic.util.drawDualLabel
+import com.android.shaftschematic.util.dualStackMetrics
+import com.android.shaftschematic.util.measureDualLabel
+import kotlin.math.abs
+import kotlin.math.max
+import kotlin.math.min
+
+/** Arrowhead barb spread as a fraction of its length — a 2:1 head, the drafting proportion. */
+private const val ARROW_BARB_FRAC = 0.5f
+
+/**
+ * Sheet-white margin a rail value's knockout box (its halo) extends past the value's measured box
+ * on every side. The measured box is the planner's — full width, and on a stacked dual sheet the
+ * full two-line height (`dualStackMetrics`) — so the halo covers every term the value prints.
+ */
+const val RAIL_VALUE_HALO_PAD_PT = 1.5f
+
+/**
+ * Stacked dimension rails with extension lines, in-line labels, and smart arrowheads.
+ * Uses the same world→page X mapper as geometry so spans align with parts.
+ *
+ * Every value prints over a sheet-white knockout box — its halo, [RAIL_VALUE_HALO_PAD_PT] around
+ * the measured text — and [drawPlan] draws in TWO passes: every span's extension lines, rail line
+ * or stubs, leader and arrowheads first, then every halo and its value. A line passing under any
+ * value is therefore knocked out rather than striking through the numbers (on-device ruling: the
+ * hand-drawing convention, still clear where the line is). A value seated in its break gets the
+ * same halo — nothing lies under it there — so there is one draw path.
+ *
+ * The dimension value is seated in a BREAK in the line (drafting convention): the main line
+ * is drawn as two stubs [xa..gapLeft] and [gapRight..xb] with the value vertically centered on
+ * the line in the gap. Spans too short to keep an inward arrowhead on both stubs fall back to a
+ * continuous line with the value floating above it.
+ *
+ * Arrow direction is a SEPARATE question from where the value landed: a fallback span still gets
+ * inward heads, and only one too narrow to hold both between its extension lines prints them
+ * tips-in ([DimensionRailLayout.arrowsPointInward]).
+ *
+ * A value the planner had to set off its own line — just outside its span, or bumped above its
+ * home height — is joined back to its span by the plan's leader
+ * ([DimensionRailLayout.Placement.leader]), stroked with the line paint.
+ *
+ * Placement is not decided here: the pure [DimensionRailLayout] plans every span at once so the
+ * labels across ALL tiers share one collision space (a floating value lives in the next rail's
+ * band). This class measures the text, maps the spans to page x, and draws the planned result —
+ * the plan owns inline-vs-above, the label center, and the rail lift.
+ *
+ * Blank-draft mode ([blankLabels]): the break is still cut — at a writable width — but no value
+ * text (and no halo) is drawn, leaving the gap as a hand-write-in spot. A span too short for the
+ * full gap cuts a narrower one instead of losing it, down to [blankLabelMinWidthPx].
+ */
+class PdfDimensionRenderer(
+    private val pageX: (Double) -> Float,   // mm → page X
+    private val linePaint: Paint,           // strokes for lines/ticks/arrows
+    private val textPaint: Paint,           // text paint (fill)
+    private val objectTopY: Float,          // top of shaft outline in page coords
+    private val objectClearance: Float = 6f,
+    private val textAboveDy: Float = 12f,   // fallback (label-above-line) baseline offset; primary path seats the label in the line break
+    private val arrowSize: Float = 4f,      // arrowhead length along the line
+    /**
+     * Left/right clearance between the value and the line stubs it sits between — the same
+     * `DIM_BREAK_TEXT_PAD_PT` the wear/undercut strip rails cut, so one gap convention serves
+     * every rail in the app.
+     *
+     * It is not only cosmetic: the break costs `labelWidth + 2·textPad`, and a span must afford
+     * that plus an arrowhead on each stub to seat its value inline at all. Padding wider than
+     * the value itself pushes short spans into the above-line fallback for no gain in legibility
+     * (on-device report: a value that plainly fitted its rail printed above it).
+     */
+    private val textPad: Float = DIM_BREAK_TEXT_PAD_PT,
+    private val blankLabels: Boolean = false, // blank-draft: cut the break, draw no value text
+    private val blankLabelWidthPx: Float = 46f,
+    private val blankLabelMinWidthPx: Float = 28f, // smallest write-in gap still worth cutting
+    /**
+     * Set every dual value as a two-line stack instead of one `primary [secondary]` line.
+     *
+     * Sheet-wide, never per label: `dual_units` is a document flag, so either every value here has
+     * a second term or none does, and the planner needs exactly ONE text height per plan. A stack
+     * is ~55% narrower, so it seats in the line break far more often — which is what pays for the
+     * taller band ([metrics]). See `docs/DualUnitStacking_PLAN.md`.
+     */
+    private val dualStacked: Boolean = false,
+    /**
+     * Fill of the value halos — sheet white on every printed sheet (the default). The editor
+     * preview draws the same rails over the app's own background (`PreviewDimensionRails`), so
+     * it passes that colour: a white box on a dark-theme preview would read as a pasted label.
+     */
+    private val haloColor: Int = Color.WHITE,
+    /**
+     * Least horizontal space between two values at one height ([DimensionRailLayout.plan]'s
+     * `sideClear`); `null` (every sheet) keeps the planner's default, half the label gap. The
+     * editor preview passes about a text height: its values are small and read zoomed, and the
+     * sheet's few points of air let two neighbours read as one string there.
+     */
+    private val labelSideClear: Float? = null,
+    /**
+     * The page-x window the rails live in. A span end outside it is OPEN: the line stops at the
+     * window edge with no extension line and no arrowhead there, and the value is placed over
+     * the part that shows. A section sheet passes its window's edges, so a dimension whose datum
+     * is off the sheet runs to the cut and keeps its full value; every other caller leaves both
+     * infinite and nothing is ever clipped.
+     */
+    private val clipXMin: Float = Float.NEGATIVE_INFINITY,
+    private val clipXMax: Float = Float.POSITIVE_INFINITY,
+) {
+    /** A span's two page-x ends inside the clip window, and which of them the window cut off. */
+    private class Ends(val xa: Float, val xb: Float, val openA: Boolean, val openB: Boolean)
+
+    private fun ends(span: DimSpan): Ends {
+        val x1 = pageX(span.x1Mm)
+        val x2 = pageX(span.x2Mm)
+        val lo = min(x1, x2)
+        val hi = max(x1, x2)
+        // Clamped into the window from both sides, so a span wholly outside collapses onto the
+        // edge it lies beyond instead of inverting.
+        val xa = lo.coerceIn(clipXMin, clipXMax)
+        val xb = hi.coerceIn(clipXMin, clipXMax)
+        return Ends(xa, xb, openA = lo < clipXMin - 0.01f, openB = hi > clipXMax + 0.01f)
+    }
+
+    /**
+     * The width this renderer occupies for a value — blank drafts reserve the write-in gap,
+     * shrunk toward [blankLabelMinWidthPx] on a span too short for the full one so it still
+     * gets somewhere to write. Both the planner (via [spanInput]) and the break in
+     * [drawPlan] read this, so the reserved box and the cut gap are the same width.
+     */
+    fun labelWidth(span: DimSpan): Float =
+        if (blankLabels) {
+            DimensionRailLayout.blankGapWidth(
+                spanWidth = ends(span).let { abs(it.xb - it.xa) },
+                preferredWidth = blankLabelWidthPx,
+                minWidth = blankLabelMinWidthPx,
+                textPad = textPad,
+                arrowSize = arrowSize,
+            )
+        } else {
+            // Rich measure: a value carrying a fraction is set as a built-up stack, which is
+            // NARROWER than the same characters inline. Measuring plain here would over-reserve
+            // the break and leave the value floating off-centre in it. A stacked dual value
+            // measures as its WIDER line, which is the whole point of stacking.
+            textPaint.measureDualLabel(span.label, dualStacked)
+        }
+
+    /**
+     * Text box metrics the planner needs, read live from this renderer's text paint.
+     *
+     * A stacked dual value is expressed by INFLATING the ascent by one line advance, and that is
+     * the only vertical change the whole rail path needs: `height`, `band`, the per-rail lifts and
+     * every collision box grow from it, and [drawLabel] still computes its baseline off the REAL
+     * paint ascent — so the primary line lands exactly where the single line used to and the
+     * secondary fills the room the inflation reserved. One definition of the advance
+     * (`Paint.dualStackMetrics`) serves both sides, so they cannot drift.
+     */
+    fun metrics(): DimensionRailLayout.TextMetrics {
+        val fm = textPaint.fontMetrics
+        val extra = if (dualStacked) textPaint.dualStackMetrics().advance else 0f
+        return DimensionRailLayout.TextMetrics(
+            ascent = fm.ascent - extra,
+            descent = fm.descent,
+            aboveDy = textAboveDy,
+        )
+    }
+
+    /**
+     * The vertical room one value needs, gap included — the label band. A composer reads this to
+     * derive its lane pitch: a lane narrower than this prints the neighbouring rail's line through
+     * the value (`minRailGap`, `docs/DualUnitStacking_PLAN.md` §6).
+     */
+    fun labelBand(): Float = metrics().band
+
+    /** The value box height alone (no gap) — a stack is one line taller than a single value. */
+    fun labelHeight(): Float = metrics().height
+
+    /**
+     * Planner input for one (rail, span) row. [railY] is the caller's UNLIFTED rail position;
+     * the plan returns the lifted y to draw at. Use [DimensionRailLayout.TOP_RAIL] for the OAL rail.
+     */
+    fun spanInput(railIndex: Int, railY: Float, span: DimSpan): DimensionRailLayout.SpanInput {
+        val e = ends(span)
+        return DimensionRailLayout.SpanInput(
+            railIndex = railIndex,
+            railY = railY,
+            xa = e.xa,
+            xb = e.xb,
+            labelWidth = labelWidth(span),
+        )
+    }
+
+    /**
+     * Extra height the rail block needs: one label band per rail carrying an above-line value.
+     * Answerable from x-geometry alone, so a composer can size its vertical budget before it
+     * places the rails.
+     */
+    fun topLift(inputs: List<DimensionRailLayout.SpanInput>): Float =
+        DimensionRailLayout.topLift(inputs, metrics(), arrowSize, textPad)
+
+    /**
+     * Plans placements parallel to [inputs]; vertical bumps stay below [safeTopY], and every
+     * value's full box stays inside [[contentLeft], [contentRight]].
+     */
+    fun plan(
+        inputs: List<DimensionRailLayout.SpanInput>,
+        safeTopY: Float = Float.NEGATIVE_INFINITY,
+        contentLeft: Float = Float.NEGATIVE_INFINITY,
+        contentRight: Float = Float.POSITIVE_INFINITY,
+    ): DimensionRailLayout.Plan {
+        val m = metrics()
+        return DimensionRailLayout.plan(
+            inputs, m, arrowSize, textPad, safeTopY, contentLeft, contentRight,
+            sideClear = labelSideClear ?: (m.labelGap * 0.5f),
+        )
+    }
+
+    /** Fill for the value halos — paper white on a sheet ([haloColor]). */
+    private val haloPaint = Paint().apply {
+        style = PaintStyle.FILL
+        color = haloColor
+    }
+
+    /**
+     * Draws a whole plan — [spans] and [placements] parallel, as [plan] returned them. Every
+     * span's lines first, then every value over its halo, so no line drawn for ANY span can cross
+     * a value afterwards. Drawing span by span would let a later span's extension line strike
+     * through an earlier span's value.
+     */
+    fun drawPlan(
+        canvas: Canvas,
+        spans: List<DimSpan>,
+        placements: List<DimensionRailLayout.Placement>,
+        drawExtensions: Boolean = true,
+    ) {
+        require(spans.size == placements.size) { "spans and placements must be parallel" }
+        spans.forEachIndexed { i, span -> drawSpanLines(canvas, span, placements[i], drawExtensions) }
+        if (blankLabels) return  // the gap itself is the write-in spot; the plan still reserved it
+        spans.forEachIndexed { i, span ->
+            val box = placements[i].label
+            canvas.drawRect(
+                box.left - RAIL_VALUE_HALO_PAD_PT, box.top - RAIL_VALUE_HALO_PAD_PT,
+                box.right + RAIL_VALUE_HALO_PAD_PT, box.bottom + RAIL_VALUE_HALO_PAD_PT,
+                haloPaint,
+            )
+            drawLabel(canvas, span.label, box)
+        }
+    }
+
+    /** One planned span's ink below the value: extension lines, the (broken or continuous) line, leader, arrows. */
+    private fun drawSpanLines(
+        canvas: Canvas,
+        span: DimSpan,
+        placement: DimensionRailLayout.Placement,
+        drawExtensions: Boolean,
+    ) {
+        val e = ends(span)
+        val xa = e.xa
+        val xb = e.xb
+        val y = placement.railY
+
+        // extension lines (from object to rail with clearance) — independent of the label. An
+        // open end has no feature on the sheet to extend from.
+        if (drawExtensions) {
+            val extTop = objectTopY - objectClearance
+            if (!e.openA) canvas.drawLine(xa, extTop, xa, y, linePaint)
+            if (!e.openB) canvas.drawLine(xb, extTop, xb, y, linePaint)
+        }
+
+        if (placement.inline) {
+            // ---- primary path: value seated in a break in the line ----
+            val half = labelWidth(span) * 0.5f
+            canvas.drawLine(xa, y, placement.cx - half - textPad, y, linePaint)
+            canvas.drawLine(placement.cx + half + textPad, y, xb, y, linePaint)
+        } else {
+            // ---- fallback path: continuous line, value floating above it ----
+            canvas.drawLine(xa, y, xb, y, linePaint)
+        }
+
+        // A value the planner set off its own line — beside its span, or bumped a band up —
+        // carries a thin leader back to it, the undercut rails' construction. Blank drafts print
+        // no value, so they print no leader to one.
+        if (!blankLabels) {
+            placement.leader?.let { canvas.drawLine(it.fromX, it.fromY, it.x, it.toY, linePaint) }
+        }
+
+        // ---- arrowheads: outward only on a span too narrow to hold both (planner's call) ----
+        // An open end carries no head: the dimension runs on past the sheet's cut.
+        if (!e.openA) drawArrow(canvas, xAt = xa, y = y, inward = placement.arrowsInward, isLeftEnd = true)
+        if (!e.openB) drawArrow(canvas, xAt = xb, y = y, inward = placement.arrowsInward, isLeftEnd = false)
+    }
+
+    private fun drawLabel(canvas: Canvas, label: DualLabel, bounds: DimensionRailLayout.Box) {
+        // The REAL paint ascent, deliberately — see [metrics]. On a stacked sheet the box top is
+        // one advance higher than a single line's would be, so this baseline is the PRIMARY line's
+        // and `drawDualLabel` steps down to the secondary from there.
+        val baseline = bounds.top - textPaint.fontMetrics.ascent
+        val prevAlign = textPaint.textAlign
+        textPaint.textAlign = PaintAlign.CENTER
+        canvas.drawDualLabel(label, bounds.centerX, baseline, textPaint, dualStacked)
+        textPaint.textAlign = prevAlign
+    }
+
+    private fun drawArrow(canvas: Canvas, xAt: Float, y: Float, inward: Boolean, isLeftEnd: Boolean) {
+        val s = arrowSize
+        // Inward: left end points ➜ (to the right); right end points ⬅︎ (to the left).
+        // Outward: left end points ⬅︎ ; right end points ➜.
+        val dir = when {
+            inward && isLeftEnd -> +1f
+            inward && !isLeftEnd -> -1f
+            !inward && isLeftEnd -> -1f
+            else -> +1f
+        }
+        // Slim V, half as tall as it is long — the drafting proportion, and the same head the
+        // wear/undercut strip rails draw. A 1:1 head reads as a fat blob at sheet scale.
+        val barb = s * ARROW_BARB_FRAC
+        canvas.drawLine(xAt, y, xAt + dir * s, y - barb, linePaint)
+        canvas.drawLine(xAt, y, xAt + dir * s, y + barb, linePaint)
+    }
+}

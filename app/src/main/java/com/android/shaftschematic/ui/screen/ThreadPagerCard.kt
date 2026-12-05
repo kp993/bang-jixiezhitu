@@ -1,1 +1,300 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5zY3JlZW4KCmltcG9ydCBhbmRyb2lkLnV0aWwuTG9nCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uQm9yZGVyU3Ryb2tlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LlJvdwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5maWxsTWF4V2lkdGgKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuaGVpZ2h0SW4KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQucGFkZGluZwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnNlbGVjdGlvbi50b2dnbGVhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5BbGVydERpYWxvZwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuRmlsdGVyQ2hpcAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuRmlsdGVyQ2hpcERlZmF1bHRzCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5NYXRlcmlhbFRoZW1lCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0QnV0dG9uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9zYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLmdldFZhbHVlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUubXV0YWJsZVN0YXRlT2YKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5yZW1lbWJlcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnNldFZhbHVlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLkFsaWdubWVudAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5Db2xvcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5wbGF0Zm9ybS50ZXN0VGFnCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuRHAKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuU2hhZnRTcGVjCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5wZGYuZm9ybWF0TGVuV2l0aFVuaXQKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnVpLm9yZGVyLkNvbXBvbmVudEtpbmQKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnVpLnJlc29sdmVkLlJlc29sdmVkVGhyZWFkCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS51dGlsLk1VU1RfQkVfUE9TSVRJVkVfTVNHCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS51dGlsLmNvbGxpc2lvbkNoaXBNZXNzYWdlCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS51dGlsLnBvc2l0aXZlRGlhRXJyb3JNbQppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudWkudXRpbC5wb3NpdGl2ZUxlbmd0aEVycm9yTW0KaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnVpLnV0aWwuc3Bhbk92ZXJsYXBFcnJvck1tCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS51dGlsLnN0YXJ0T3ZlcmxhcEVycm9yTW0KaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnVpLnV0aWwudGhyZWFkV2FybmluZ01lc3NhZ2VzCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsLmlzVW5pdGxlc3NOdW1iZXJUZXh0CmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsLnBhcnNlRnJhY3Rpb25PckRlY2ltYWwKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnV0aWwuVGhyZWFkRGVzaWduYXRpb24KaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnV0aWwudG9NbU9yTnVsbAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudXRpbC5Vbml0U3lzdGVtCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS50aGVtZS5zdHJvbmdDaGlwQ29udGFpbmVyCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS50aGVtZS5zdHJvbmdDaGlwTGFiZWwKCi8vIOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgAovLyBUaHJlYWRQYWdlckNhcmQg4oCUIHRoZSBgUmVzb2x2ZWRUaHJlYWRgIGFybSBvZiBbQ29tcG9uZW50UGFnZXJDYXJkXQovLyDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIAKCi8qKgogKiBDYXJvdXNlbCBlZGl0b3IgY2FyZCBmb3IgYSB0aHJlYWQ6IHRoZSAiSW5jbHVkZSB0aHJlYWQgaW4gT0FMIiBzd2l0Y2ggKHdoaWNoIGFza3Mgd2hldGhlciB0aGUKICogT0FMIGZvbGxvd3MgdGhlIHRocmVhZCDigJQgW1RocmVhZE9hbFByb21wdERpYWxvZ10pLCB0aGUgaW1wZXJpYWwKICogTWFqb3Igw5gvVFBJIHBhaXIgb3IgdGhlIG1ldHJpYyBkZXNpZ25hdGlvbiBmaWVsZCwgTGVuZ3RoLCBhbmQgdGhlIHRocmVhZCByZWxpZWYKICogKFtUaHJlYWRSZWxpZWZDYXJkU2VjdGlvbl0pLgogKgogKiBUaGUgYCFpbmNsdWRlSW5PYWxgIGJsb2NrIGlzIHRoZSBvbmUgYEFkZFRocmVhZERpYWxvZ2AgbXVzdCBtaXJyb3IgYnkgdGhlIGFkZC1kaWFsb2ctcGFyaXR5CiAqIGludmFyaWFudCDigJQgYW4gZXhjbHVkZWQgdGhyZWFkIHN3YXBzIGl0cyBTdGFydCBmaWVsZCBmb3IgdGhlICJUaHJlYWQgZW5kOiBBRlQgfCBGV0QiIGNoaXBzLAogKiBhbmQgdGhlIGRpYWxvZyBoYXMgdG8gZG8gdGhlIHNhbWUuIFRoZSByZWxpZWYgc3dpdGNoLCBpdHMgdHdvIGZpZWxkcyBhbmQgaXRzICJSZWxpZWYgYXQiIGNoaXBzCiAqIGFyZSB1bmRlciB0aGUgc2FtZSBydWxlLiJTaG93IG5hbWUgb24gZHJhd2luZyIgYW5kIHRoZSAiUHJpbnRzIGluOiBpbiB8IG1tIiBjaGlwIGF0CiAqIHRoZSBjYXJkJ3MgZm9vdCBhcmUgdGhlIGRvY3VtZW50ZWQgY2FyZC1vbmx5IGNhcnZlLW91dHMuCiAqCiAqIFtmMV0gYW5kIFtzdGFydFZhbGlkYXRvcl0gYXJlIHN1cHBsaWVkIGJ5IFtDb21wb25lbnRQYWdlckNhcmRdOyBbZjFdIGlzIHNoYXJlZCB3aXRoIHRoZSBib2R5CiAqIGNhcmQsIGFuZCBbc3RhcnRWYWxpZGF0b3JdIGNsb3NlcyBvdmVyIHRoZSBzcGVjIGFuZCBkb2N1bWVudCB1bml0IHRoYXQgdmFsaWRhdGUgYW4gb3ZlcmxhcC4KICovCkBDb21wb3NhYmxlCmludGVybmFsIGZ1biBUaHJlYWRQYWdlckNhcmQoCiAgICBjb21wb25lbnQ6IFJlc29sdmVkVGhyZWFkLAogICAgZXhwbGljaXRJbmRleDogSW50PywKICAgIHNwZWM6IFNoYWZ0U3BlYywKICAgIHVuaXQ6IFVuaXRTeXN0ZW0sCiAgICBwaHlzaWNhbEluZGV4OiBJbnQsCiAgICBvdXRlclBhZGRpbmdIb3Jpem9udGFsOiBEcCwKICAgIHNob3dDb21wb25lbnREZWJ1Z0xhYmVsczogQm9vbGVhbiwKICAgIGNvbXBvbmVudFRpdGxlc0RlZmF1bHQ6IEJvb2xlYW4gPSB0cnVlLAogICAgdGhyZWFkVGl0bGVCeUlkOiBNYXA8U3RyaW5nLCBTdHJpbmc+LAogICAgZjE6IChGbG9hdCkgLT4gU3RyaW5nLAogICAgc3RhcnRWYWxpZGF0b3I6IChTdHJpbmcsIENvbXBvbmVudEtpbmQsIEZsb2F0KSAtPiAoU3RyaW5nKSAtPiBTdHJpbmc/LAogICAgb25VcGRhdGVUaHJlYWQ6IChJbnQsIEZsb2F0LCBGbG9hdCwgRmxvYXQsIEZsb2F0LCBTdHJpbmc/KSAtPiBVbml0LAogICAgb25VcGRhdGVUaHJlYWRMYWJlbDogKEludCwgU3RyaW5nPykgLT4gVW5pdCwKICAgIG9uVXBkYXRlVGhyZWFkU2hvd0xhYmVsOiAoSW50LCBCb29sZWFuKSAtPiBVbml0LAogICAgb25TZXRUaHJlYWRFeGNsdWRlRnJvbU9hbDogKGlkOiBTdHJpbmcsIGV4Y2x1ZGVGcm9tT0FMOiBCb29sZWFuLCBhZGp1c3RPYWw6IEJvb2xlYW4pIC0+IFVuaXQsCiAgICBvblNldFRocmVhZEVuZFBvc2l0aW9uOiAoaWQ6IFN0cmluZywgaXNBZnQ6IEJvb2xlYW4pIC0+IFVuaXQsCiAgICBvblNldFRocmVhZFJlbGllZjogKGlkOiBTdHJpbmcsIHJlbGllZkxlbk1tOiBGbG9hdCwgcmVsaWVmRGlhTW06IEZsb2F0LCByZWxpZWZBdEFmdDogQm9vbGVhbikgLT4gVW5pdCwKICAgIG9uUmVtb3ZlVGhyZWFkOiAoU3RyaW5nKSAtPiBVbml0LAogICAgY29sbGlkaW5nQ29tcG9uZW50SWRzOiBTZXQ8U3RyaW5nPiwKICAgIHBlckNvbXBvbmVudFVuaXRzRW5hYmxlZDogQm9vbGVhbiwKICAgIHVuaXRPdmVycmlkZXM6IE1hcDxTdHJpbmcsIFVuaXRTeXN0ZW0+LAogICAgb25TZXRDb21wb25lbnRVbml0OiAoU3RyaW5nLCBVbml0U3lzdGVtPykgLT4gVW5pdCwKKSB7CiAgICB2YWwgaWR4ICAgICAgICA9IGV4cGxpY2l0SW5kZXggPzogcmV0dXJuCiAgICB2YWwgdGggICAgICAgICA9IHNwZWMudGhyZWFkcy5nZXRPck51bGwoaWR4KSA/OiByZXR1cm4KICAgIHZhbCB0cGlEaXNwbGF5ID0gcGl0Y2hNbVRvVHBpKHRoLnBpdGNoTW0pLmZtdFRyaW0oMykKICAgIHZhbCBjb21wdXRlZFRocmVhZFRpdGxlID0gdGhyZWFkVGl0bGVCeUlkW3RoLmlkXSA/OiAiVGhyZWFkIgogICAgQ29tcG9uZW50Q2FyZCgKICAgICAgICB0aXRsZSA9IGNvbXB1dGVkVGhyZWFkVGl0bGUsCiAgICAgICAgdGl0bGVDb250ZW50ID0gewogICAgICAgICAgICBFZGl0YWJsZUNhcmRUaXRsZSgKICAgICAgICAgICAgICAgIGNvbXBvbmVudElkID0gdGguaWQsCiAgICAgICAgICAgICAgICB0aXRsZSA9IGNvbXB1dGVkVGhyZWFkVGl0bGUsCiAgICAgICAgICAgICAgICBsYWJlbCA9IHRoLmxhYmVsLAogICAgICAgICAgICAgICAgb25Db21taXRMYWJlbCA9IHsgb25VcGRhdGVUaHJlYWRMYWJlbChpZHgsIGl0KSB9LAogICAgICAgICAgICApCiAgICAgICAgfSwKICAgICAgICBkZWJ1Z1RleHQgPSBpZiAoc2hvd0NvbXBvbmVudERlYnVnTGFiZWxzKSAiaWQ9JHt0aC5pZH0g4oCiIHN0YXJ0TW09JHtmMSh0aC5zdGFydEZyb21BZnRNbSl9IOKAoiBlbmRNbT0ke2YxKHRoLnN0YXJ0RnJvbUFmdE1tICsgdGgubGVuZ3RoTW0pfSIgZWxzZSBudWxsLAogICAgICAgIGVycm9yTWVzc2FnZSA9IGlmICh0aC5leGNsdWRlRnJvbU9BTCkgbnVsbCBlbHNlICgKICAgICAgICAgICAgc3RhcnRPdmVybGFwRXJyb3JNbShzcGVjLCB0aC5pZCwgQ29tcG9uZW50S2luZC5USFJFQUQsIHRoLmxlbmd0aE1tLCB0aC5zdGFydEZyb21BZnRNbSkKICAgICAgICAgICAgICAgID86IGlmICh0aC5pZCBpbiBjb2xsaWRpbmdDb21wb25lbnRJZHMpIGNvbGxpc2lvbkNoaXBNZXNzYWdlKHNwZWMsIHRoLmlkKSBlbHNlIG51bGwKICAgICAgICApLAogICAgICAgIHdhcm5pbmdNZXNzYWdlID0gdGhyZWFkV2FybmluZ01lc3NhZ2VzKHNwZWMsIHRoLCB1bml0KS5qb2luVG9TdHJpbmcoIjsgIikuaWZFbXB0eSB7IG51bGwgfSwKICAgICAgICBjb21wb25lbnRJZCA9IHRoLmlkLCBjb21wb25lbnRLaW5kID0gQ29tcG9uZW50S2luZC5USFJFQUQsCiAgICAgICAgb3V0ZXJQYWRkaW5nSG9yaXpvbnRhbCA9IG91dGVyUGFkZGluZ0hvcml6b250YWwsCiAgICAgICAgb25SZW1vdmUgPSB7CiAgICAgICAgICAgIExvZy5kKCJTaGFmdFVJIiwgIlRocmVhZCBkZWxldGUgY2xpY2tlZDogaWQ9JHt0aC5pZH0sIHJvd0luZGV4PSRpZHgsIHBoeXNpY2FsSW5kZXg9JHBoeXNpY2FsSW5kZXgiKQogICAgICAgICAgICBvblJlbW92ZVRocmVhZCh0aC5pZCkKICAgICAgICB9CiAgICApIHsKICAgICAgICB2YWwgaW5jbHVkZUluT2FsID0gIXRoLmV4Y2x1ZGVGcm9tT0FMCiAgICAgICAgLy8gVGhlIHN3aXRjaCBBU0tTIHdoZXRoZXIgdGhlIHNoYWZ0J3Mgb3ZlcmFsbCBsZW5ndGggZm9sbG93cyB0aGUgdGhyZWFkIChvbi1kZXZpY2UKICAgICAgICAvLyByZXBvcnQ6IGFuIE9BTCBtZWFzdXJlZCBvdmVyIHRoZSBGV0QgdGhyZWFkLCB3aXRoIHRoZSB0aHJlYWQgbWFya2VkIG91dCBvZiBpdCkuIEl0IGtlZXBzCiAgICAgICAgLy8gc2hvd2luZyB0aGUgc3RvcmVkIHN0YXRlIHVudGlsIGEgY2hvaWNlIGlzIG1hZGUuIFdpdGggbm8gT0FMIHR5cGVkIG9yIG5vIHRocmVhZCBsZW5ndGgKICAgICAgICAvLyB0aGVyZSBpcyBub3RoaW5nIHRvIGFzaywgYW5kIGl0IGZsaXBzIGF0IG9uY2UuCiAgICAgICAgdmFyIG9hbFByb21wdE9wZW4gYnkgcmVtZW1iZXIodGguaWQpIHsgbXV0YWJsZVN0YXRlT2YoZmFsc2UpIH0KICAgICAgICBSb3coCiAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIuZmlsbE1heFdpZHRoKCkuaGVpZ2h0SW4obWluID0gNDguZHApCiAgICAgICAgICAgICAgICAudG9nZ2xlYWJsZSgKICAgICAgICAgICAgICAgICAgICB2YWx1ZSA9IGluY2x1ZGVJbk9hbCwKICAgICAgICAgICAgICAgICAgICByb2xlID0gYW5kcm9pZHguY29tcG9zZS51aS5zZW1hbnRpY3MuUm9sZS5Td2l0Y2gsCiAgICAgICAgICAgICAgICAgICAgb25WYWx1ZUNoYW5nZSA9IHsgY2hlY2tlZCAtPgogICAgICAgICAgICAgICAgICAgICAgICBpZiAoc3BlYy5vdmVyYWxsTGVuZ3RoTW0gPiAwZiAmJiB0aC5sZW5ndGhNbSA+IDBmKSBvYWxQcm9tcHRPcGVuID0gdHJ1ZQogICAgICAgICAgICAgICAgICAgICAgICBlbHNlIG9uU2V0VGhyZWFkRXhjbHVkZUZyb21PYWwodGguaWQsICFjaGVja2VkLCBmYWxzZSkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICApLnBhZGRpbmcodmVydGljYWwgPSA0LmRwKQogICAgICAgICAgICAgICAgLnRlc3RUYWcoInRocmVhZF9pbmNsdWRlX2luX29hbCIpLAogICAgICAgICAgICB2ZXJ0aWNhbEFsaWdubWVudCA9IEFsaWdubWVudC5DZW50ZXJWZXJ0aWNhbGx5CiAgICAgICAgKSB7CiAgICAgICAgICAgIFRleHQoIkluY2x1ZGUgdGhyZWFkIGluIE9BTCIsIG1vZGlmaWVyID0gTW9kaWZpZXIud2VpZ2h0KDFmKSkKICAgICAgICAgICAgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuU3dpdGNoKGNoZWNrZWQgPSBpbmNsdWRlSW5PYWwsIG9uQ2hlY2tlZENoYW5nZSA9IG51bGwpCiAgICAgICAgfQogICAgICAgIGlmIChvYWxQcm9tcHRPcGVuKSB7CiAgICAgICAgICAgIFRocmVhZE9hbFByb21wdERpYWxvZygKICAgICAgICAgICAgICAgIGV4Y2x1ZGluZyA9IGluY2x1ZGVJbk9hbCwKICAgICAgICAgICAgICAgIG92ZXJhbGxMZW5ndGhNbSA9IHNwZWMub3ZlcmFsbExlbmd0aE1tLAogICAgICAgICAgICAgICAgdGhyZWFkTGVuZ3RoTW0gPSB0aC5sZW5ndGhNbSwKICAgICAgICAgICAgICAgIHVuaXQgPSB1bml0LAogICAgICAgICAgICAgICAgb25DaG9vc2UgPSB7IGFkanVzdE9hbCAtPgogICAgICAgICAgICAgICAgICAgIG9hbFByb21wdE9wZW4gPSBmYWxzZQogICAgICAgICAgICAgICAgICAgIG9uU2V0VGhyZWFkRXhjbHVkZUZyb21PYWwodGguaWQsIGluY2x1ZGVJbk9hbCwgYWRqdXN0T2FsKQogICAgICAgICAgICAgICAgfSwKICAgICAgICAgICAgICAgIG9uRGlzbWlzcyA9IHsgb2FsUHJvbXB0T3BlbiA9IGZhbHNlIH0sCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICAgICAgaWYgKCFpbmNsdWRlSW5PYWwpIHsKICAgICAgICAgICAgLy8gQUZUIC8gRldEIGVuZCBzZWxlY3RvciDigJQgcmVwbGFjZXMgdGhlIHN0YXJ0IGlucHV0IGZvciBleGNsdWRlZCB0aHJlYWRzCiAgICAgICAgICAgIENoaXBGbG93Um93KE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpKSB7CiAgICAgICAgICAgICAgICBUZXh0KCJUaHJlYWQgZW5kOiIsIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmJvZHlNZWRpdW0sCiAgICAgICAgICAgICAgICAgICAgY29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm9uU3VyZmFjZVZhcmlhbnQpCiAgICAgICAgICAgICAgICB2YWwgY2hpcENvbG9ycyA9IEZpbHRlckNoaXBEZWZhdWx0cy5maWx0ZXJDaGlwQ29sb3JzKAogICAgICAgICAgICAgICAgICAgIHNlbGVjdGVkQ29udGFpbmVyQ29sb3IgPSBzdHJvbmdDaGlwQ29udGFpbmVyKCksIHNlbGVjdGVkTGFiZWxDb2xvciA9IHN0cm9uZ0NoaXBMYWJlbCgpLAogICAgICAgICAgICAgICAgICAgIGNvbnRhaW5lckNvbG9yID0gQ29sb3IuVHJhbnNwYXJlbnQsIGxhYmVsQ29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm9uU3VyZmFjZQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgRmlsdGVyQ2hpcChzZWxlY3RlZCA9IHRoLmlzQWZ0RW5kLAogICAgICAgICAgICAgICAgICAgIG9uQ2xpY2sgPSB7IG9uU2V0VGhyZWFkRW5kUG9zaXRpb24odGguaWQsIHRydWUpIH0sCiAgICAgICAgICAgICAgICAgICAgbGFiZWwgPSB7IENoaXBMYWJlbCgiQUZUIikgfSwgY29sb3JzID0gY2hpcENvbG9ycywKICAgICAgICAgICAgICAgICAgICBib3JkZXIgPSBpZiAodGguaXNBZnRFbmQpIEJvcmRlclN0cm9rZSgxLmRwLCBzdHJvbmdDaGlwQ29udGFpbmVyKCkpIGVsc2UgbnVsbCkKICAgICAgICAgICAgICAgIEZpbHRlckNoaXAoc2VsZWN0ZWQgPSAhdGguaXNBZnRFbmQsCiAgICAgICAgICAgICAgICAgICAgb25DbGljayA9IHsgb25TZXRUaHJlYWRFbmRQb3NpdGlvbih0aC5pZCwgZmFsc2UpIH0sCiAgICAgICAgICAgICAgICAgICAgbGFiZWwgPSB7IENoaXBMYWJlbCgiRldEIikgfSwgY29sb3JzID0gY2hpcENvbG9ycywKICAgICAgICAgICAgICAgICAgICBib3JkZXIgPSBpZiAoIXRoLmlzQWZ0RW5kKSBCb3JkZXJTdHJva2UoMS5kcCwgc3Ryb25nQ2hpcENvbnRhaW5lcigpKSBlbHNlIG51bGwpCiAgICAgICAgICAgIH0KICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBDb21taXROdW0oIlN0YXJ0ICgke2FiYnIodW5pdCl9KSIsIGRpc3AodGguc3RhcnRGcm9tQWZ0TW0sIHVuaXQpLCB2YWxpZGF0b3IgPSBzdGFydFZhbGlkYXRvcih0aC5pZCwgQ29tcG9uZW50S2luZC5USFJFQUQsIHRoLmxlbmd0aE1tKSkgeyBzIC0+CiAgICAgICAgICAgICAgICB0b01tT3JOdWxsKHMsIHVuaXQpPy5sZXQgeyBvblVwZGF0ZVRocmVhZChpZHgsIGl0LCB0aC5sZW5ndGhNbSwgdGgubWFqb3JEaWFNbSwgdGgucGl0Y2hNbSwgdGgubWV0cmljRGVzaWduYXRpb24pIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICAvLyBNZXRyaWMgdGhyZWFkcyBhcmUgc2VsZi1kZWNsYXJpbmcgKG1ham9yIMOYICsgcGl0Y2ggYm90aCBjb21lIG9mZiB0aGUKICAgICAgICAvLyBkZXNpZ25hdGlvbiwgc2VlIGBUaHJlYWREZXNpZ25hdGlvbmApIHNvIGEgdGhyZWFkIHN0b3JlZCB3aXRoIG9uZSBzaG93cyBpdHMKICAgICAgICAvLyBkZXNpZ25hdGlvbiBmaWVsZCBoZXJlIGluc3RlYWQgb2YgdGhlIGltcGVyaWFsIE1ham9yIMOYL1RQSSBwYWlyIOKAlCBzYW1lCiAgICAgICAgLy8gcGFyaXR5IHJ1bGUgYXMgdGhlIEFkZCBkaWFsb2cncyBJbXBlcmlhbC9NZXRyaWMgdG9nZ2xlLgogICAgICAgIHZhbCBkZXNpZ25hdGlvbiA9IHRoLm1ldHJpY0Rlc2lnbmF0aW9uCiAgICAgICAgaWYgKGRlc2lnbmF0aW9uICE9IG51bGwpIHsKICAgICAgICAgICAgQ29tbWl0RGVzaWduYXRpb25GaWVsZCgKICAgICAgICAgICAgICAgICJUaHJlYWQgZGVzaWduYXRpb24iLAogICAgICAgICAgICAgICAgZGVzaWduYXRpb24sCiAgICAgICAgICAgICkgeyB0ZXh0IC0+CiAgICAgICAgICAgICAgICBUaHJlYWREZXNpZ25hdGlvbi5wYXJzZSh0ZXh0KT8ubGV0IHsgZCAtPgogICAgICAgICAgICAgICAgICAgIG9uVXBkYXRlVGhyZWFkKGlkeCwgdGguc3RhcnRGcm9tQWZ0TW0sIHRoLmxlbmd0aE1tLCBkLm1ham9yRGlhTW0sIGQucGl0Y2hNbSA/OiAwZiwgZC5mb3JtYXQoKSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIEZpZWxkUGFpcigKICAgICAgICAgICAgICAgIGZpcnN0ID0gewogICAgICAgICAgICAgICAgICAgIENvbW1pdE51bSgKICAgICAgICAgICAgICAgICAgICAgICAgIk1ham9yIMOYICgke2FiYnIodW5pdCl9KSIsIGRpc3AodGgubWFqb3JEaWFNbSwgdW5pdCksCiAgICAgICAgICAgICAgICAgICAgICAgIHZhbGlkYXRvciA9IHsgcmF3IC0+IHBvc2l0aXZlRGlhRXJyb3JNbSh0b01tT3JOdWxsKHJhdywgdW5pdCkpIH0sCiAgICAgICAgICAgICAgICAgICAgKSB7IHMgLT4KICAgICAgICAgICAgICAgICAgICAgICAgdG9NbU9yTnVsbChzLCB1bml0KT8ubGV0IHsgb25VcGRhdGVUaHJlYWQoaWR4LCB0aC5zdGFydEZyb21BZnRNbSwgdGgubGVuZ3RoTW0sIGl0LCB0aC5waXRjaE1tLCB0aC5tZXRyaWNEZXNpZ25hdGlvbikgfQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICBzZWNvbmQgPSB7CiAgICAgICAgICAgICAgICAgICAgLy8gQSBUUEkgb2YgMCBoYXMgbm8gcGl0Y2g6IHJlZnVzZWQgYW5kIG5hbWVkLCBhcyBBZGRUaHJlYWREaWFsb2cncyBnYXRlIGRvZXMuCiAgICAgICAgICAgICAgICAgICAgQ29tbWl0TnVtKAogICAgICAgICAgICAgICAgICAgICAgICAiVFBJIiwgdHBpRGlzcGxheSwgcGFyc2VWYWxpZCA9IDo6aXNVbml0bGVzc051bWJlclRleHQsCiAgICAgICAgICAgICAgICAgICAgICAgIHZhbGlkYXRvciA9IHsgcmF3IC0+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBwYXJzZUZyYWN0aW9uT3JEZWNpbWFsKHJhdyk/LmxldCB7IGlmIChpdCA8PSAwLjApIE1VU1RfQkVfUE9TSVRJVkVfTVNHIGVsc2UgbnVsbCB9CiAgICAgICAgICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICAgICAgKSB7IHMgLT4KICAgICAgICAgICAgICAgICAgICAgICAgcGFyc2VGcmFjdGlvbk9yRGVjaW1hbChzKT8udG9GbG9hdCgpPy5sZXQgeyB0cGkgLT4KICAgICAgICAgICAgICAgICAgICAgICAgICAgIG9uVXBkYXRlVGhyZWFkKGlkeCwgdGguc3RhcnRGcm9tQWZ0TW0sIHRoLmxlbmd0aE1tLCB0aC5tYWpvckRpYU1tLCB0cGlUb1BpdGNoTW0odHBpKSwgdGgubWV0cmljRGVzaWduYXRpb24pCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICApCiAgICAgICAgfQogICAgICAgIENvbW1pdE51bSgKICAgICAgICAgICAgIkxlbmd0aCAoJHthYmJyKHVuaXQpfSkiLCBkaXNwKHRoLmxlbmd0aE1tLCB1bml0KSwKICAgICAgICAgICAgLy8gQSB0aHJlYWQgY291bnRlZCBpbiB0aGUgT0FMIGlzIGNoZWNrZWQgbGlrZSBpdHMgU3RhcnQ6IHJ1bm5pbmcgaW50byBhbm90aGVyCiAgICAgICAgICAgIC8vIHRocmVhZCBpcyByZWZ1c2VkLiBBbiBleGNsdWRlZCB0aHJlYWQgaGFuZ3Mgb2ZmIHRoZSBzaGFmdCBlbmQgYW5kIG5ldmVyIGNvbGxpZGVzLgogICAgICAgICAgICB2YWxpZGF0b3IgPSB7IHJhdyAtPgogICAgICAgICAgICAgICAgdmFsIG5ld0xlbiA9IHRvTW1Pck51bGwocmF3LCB1bml0KQogICAgICAgICAgICAgICAgcG9zaXRpdmVMZW5ndGhFcnJvck1tKG5ld0xlbikgPzogaWYgKHRoLmV4Y2x1ZGVGcm9tT0FMIHx8IG5ld0xlbiA9PSBudWxsKSBudWxsCiAgICAgICAgICAgICAgICAgICAgZWxzZSBzcGFuT3ZlcmxhcEVycm9yTW0oc3BlYywgdGguaWQsIENvbXBvbmVudEtpbmQuVEhSRUFELCB0aC5zdGFydEZyb21BZnRNbSwgbmV3TGVuKQogICAgICAgICAgICB9LAogICAgICAgICkgeyBzIC0+CiAgICAgICAgICAgIHRvTW1Pck51bGwocywgdW5pdCk/LmxldCB7IG9uVXBkYXRlVGhyZWFkKGlkeCwgdGguc3RhcnRGcm9tQWZ0TW0sIGl0LCB0aC5tYWpvckRpYU1tLCB0aC5waXRjaE1tLCB0aC5tZXRyaWNEZXNpZ25hdGlvbikgfQogICAgICAgIH0KCiAgICAgICAgLy8gVGhyZWFkIHJlbGllZiDigJQgbWlycm9yZWQgaW4gQWRkVGhyZWFkRGlhbG9nIHVuZGVyIHRoZSBhZGQtZGlhbG9nLXBhcml0eSBydWxlLgogICAgICAgIFRocmVhZFJlbGllZkNhcmRTZWN0aW9uKAogICAgICAgICAgICB0aCA9IHRoLAogICAgICAgICAgICB1bml0ID0gdW5pdCwKICAgICAgICAgICAgb3ZlcmFsbExlbmd0aE1tID0gc3BlYy5vdmVyYWxsTGVuZ3RoTW0sCiAgICAgICAgICAgIG9uU2V0VGhyZWFkUmVsaWVmID0gb25TZXRUaHJlYWRSZWxpZWYsCiAgICAgICAgKQoKICAgICAgICBTaG93RGlhVG9nZ2xlUm93KAogICAgICAgICAgICBsYWJlbCA9ICJTaG93IG5hbWUgb24gZHJhd2luZyIsCiAgICAgICAgICAgIGNoZWNrZWQgPSB0aC5zaG93TmFtZU9uRHJhd2luZyA/OiBjb21wb25lbnRUaXRsZXNEZWZhdWx0LAogICAgICAgICAgICBjYXB0aW9uID0gaWYgKHRoLnNob3dOYW1lT25EcmF3aW5nID09IG51bGwpIENPTVBPTkVOVF9OQU1FU19ERUZBVUxUX0NBUFRJT04gZWxzZSBudWxsLAogICAgICAgICAgICB0ZXN0VGFnID0gInRocmVhZF9zaG93X2xhYmVsX3RvZ2dsZSIsCiAgICAgICAgICAgIG9uQ2hlY2tlZENoYW5nZSA9IHsgb25VcGRhdGVUaHJlYWRTaG93TGFiZWwoaWR4LCBpdCkgfSwKICAgICAgICApCgogICAgICAgIGlmIChwZXJDb21wb25lbnRVbml0c0VuYWJsZWQpIHsKICAgICAgICAgICAgQ29tcG9uZW50VW5pdENoaXAodGguaWQsIHVuaXQsIHVuaXRPdmVycmlkZXMsIG9uU2V0Q29tcG9uZW50VW5pdCkKICAgICAgICB9CiAgICB9Cn0KCi8qKgogKiBUaGUgIkluY2x1ZGUgdGhyZWFkIGluIE9BTCIgcHJvbXB0OiBbZXhjbHVkaW5nXSB0YWtlcyB0aGUgdGhyZWFkIG91dCBvZiB0aGUgT0FMIChvZmZlcmluZyB0bwogKiBzaG9ydGVuIGl0IGJ5IFt0aHJlYWRMZW5ndGhNbV0pLCBvdGhlcndpc2UgaW50byBpdCAob2ZmZXJpbmcgdG8gbGVuZ3RoZW4pLiBbb25DaG9vc2VdIHJlY2VpdmVzCiAqIGBhZGp1c3RPYWxgIOKAlCBgdHJ1ZWAgZm9yIFNob3J0ZW4vTGVuZ3RoZW4sIGBmYWxzZWAgZm9yIEtlZXAgT0FMOyBDYW5jZWwgYW5kIGFuIG91dHNpZGUgdGFwCiAqIGNob29zZSBub3RoaW5nLiBMZW5ndGhzIHByaW50IGluIHRoZSBkb2N1bWVudCdzIFt1bml0XS4KICoKICogQSBjb25maXJtYXRpb24gb24gYSBjaGFuZ2UgdG8gYSBTVE9SRUQgdGhyZWFkICh0aGUgYGJvZHlfZGVtb3RlX2NvbmZpcm1gIGNsYXNzKSwgbm90IGEgY29udHJvbCwKICogc28gYEFkZFRocmVhZERpYWxvZ2AgY2FycmllcyBub3RoaW5nIGZvciBpdC4KICovCkBDb21wb3NhYmxlCnByaXZhdGUgZnVuIFRocmVhZE9hbFByb21wdERpYWxvZygKICAgIGV4Y2x1ZGluZzogQm9vbGVhbiwKICAgIG92ZXJhbGxMZW5ndGhNbTogRmxvYXQsCiAgICB0aHJlYWRMZW5ndGhNbTogRmxvYXQsCiAgICB1bml0OiBVbml0U3lzdGVtLAogICAgb25DaG9vc2U6IChhZGp1c3RPYWw6IEJvb2xlYW4pIC0+IFVuaXQsCiAgICBvbkRpc21pc3M6ICgpIC0+IFVuaXQsCikgewogICAgdmFsIG5ld09hbE1tID0gaWYgKGV4Y2x1ZGluZykgb3ZlcmFsbExlbmd0aE1tIC0gdGhyZWFkTGVuZ3RoTW0gZWxzZSBvdmVyYWxsTGVuZ3RoTW0gKyB0aHJlYWRMZW5ndGhNbQogICAgdmFsIG9sZE9hbCA9IGZvcm1hdExlbldpdGhVbml0KG92ZXJhbGxMZW5ndGhNbS50b0RvdWJsZSgpLCB1bml0KQogICAgdmFsIG5ld09hbCA9IGZvcm1hdExlbldpdGhVbml0KG5ld09hbE1tLmNvZXJjZUF0TGVhc3QoMGYpLnRvRG91YmxlKCksIHVuaXQpCiAgICB2YWwgdmVyYiA9IGlmIChleGNsdWRpbmcpICJTaG9ydGVuIiBlbHNlICJMZW5ndGhlbiIKICAgIEFsZXJ0RGlhbG9nKAogICAgICAgIG9uRGlzbWlzc1JlcXVlc3QgPSBvbkRpc21pc3MsCiAgICAgICAgdGl0bGUgPSB7IFRleHQoaWYgKGV4Y2x1ZGluZykgIkV4Y2x1ZGUgdGhyZWFkIGZyb20gT0FMIiBlbHNlICJJbmNsdWRlIHRocmVhZCBpbiBPQUwiKSB9LAogICAgICAgIHRleHQgPSB7CiAgICAgICAgICAgIFRleHQoCiAgICAgICAgICAgICAgICAiJHt2ZXJifSB0aGUgb3ZlcmFsbCBsZW5ndGggYnkgdGhlIHRocmVhZD8gT0FMICRvbGRPYWwg4oaSICRuZXdPYWwuICIgKwogICAgICAgICAgICAgICAgICAgICJQYXJ0cyBtZWFzdXJlZCBmcm9tIHRoZSBGV0QgZW5kIGtlZXAgdGhlaXIgZGlzdGFuY2UgZnJvbSBpdCwgZXhhY3RseSBhcyBpZiAiICsKICAgICAgICAgICAgICAgICAgICAieW91IHR5cGVkIHRoZSBuZXcgT0FMLiIKICAgICAgICAgICAgKQogICAgICAgIH0sCiAgICAgICAgY29uZmlybUJ1dHRvbiA9IHsKICAgICAgICAgICAgUm93IHsKICAgICAgICAgICAgICAgIFRleHRCdXR0b24oCiAgICAgICAgICAgICAgICAgICAgb25DbGljayA9IHsgb25DaG9vc2UoZmFsc2UpIH0sCiAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci50ZXN0VGFnKCJ0aHJlYWRfb2FsX2tlZXAiKSwKICAgICAgICAgICAgICAgICkgeyBUZXh0KCJLZWVwIE9BTCIpIH0KICAgICAgICAgICAgICAgIFRleHRCdXR0b24oCiAgICAgICAgICAgICAgICAgICAgb25DbGljayA9IHsgb25DaG9vc2UodHJ1ZSkgfSwKICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLnRlc3RUYWcoInRocmVhZF9vYWxfYWRqdXN0IiksCiAgICAgICAgICAgICAgICApIHsgVGV4dCgiJHZlcmIgT0FMIikgfQogICAgICAgICAgICB9CiAgICAgICAgfSwKICAgICAgICBkaXNtaXNzQnV0dG9uID0gewogICAgICAgICAgICBUZXh0QnV0dG9uKAogICAgICAgICAgICAgICAgb25DbGljayA9IG9uRGlzbWlzcywKICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIudGVzdFRhZygidGhyZWFkX29hbF9jYW5jZWwiKSwKICAgICAgICAgICAgKSB7IFRleHQoIkNhbmNlbCIpIH0KICAgICAgICB9LAogICAgKQp9Cg==
+package com.android.shaftschematic.ui.screen
+
+import android.util.Log
+import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.selection.toggleable
+import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.FilterChip
+import androidx.compose.material3.FilterChipDefaults
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.unit.dp
+import com.android.shaftschematic.model.ShaftSpec
+import com.android.shaftschematic.pdf.formatLenWithUnit
+import com.android.shaftschematic.ui.order.ComponentKind
+import com.android.shaftschematic.ui.resolved.ResolvedThread
+import com.android.shaftschematic.ui.util.MUST_BE_POSITIVE_MSG
+import com.android.shaftschematic.ui.util.collisionChipMessage
+import com.android.shaftschematic.ui.util.positiveDiaErrorMm
+import com.android.shaftschematic.ui.util.positiveLengthErrorMm
+import com.android.shaftschematic.ui.util.spanOverlapErrorMm
+import com.android.shaftschematic.ui.util.startOverlapErrorMm
+import com.android.shaftschematic.ui.util.threadWarningMessages
+import com.android.shaftschematic.util.isUnitlessNumberText
+import com.android.shaftschematic.util.parseFractionOrDecimal
+import com.android.shaftschematic.util.ThreadDesignation
+import com.android.shaftschematic.util.toMmOrNull
+import com.android.shaftschematic.util.UnitSystem
+import com.android.shaftschematic.ui.theme.strongChipContainer
+import com.android.shaftschematic.ui.theme.strongChipLabel
+
+// ─────────────────────────────────────────────────────────────────────────────
+// ThreadPagerCard — the `ResolvedThread` arm of [ComponentPagerCard]
+// ─────────────────────────────────────────────────────────────────────────────
+
+/**
+ * Carousel editor card for a thread: the "Include thread in OAL" switch (which asks whether the
+ * OAL follows the thread — [ThreadOalPromptDialog]), the imperial
+ * Major Ø/TPI pair or the metric designation field, Length, and the thread relief
+ * ([ThreadReliefCardSection]).
+ *
+ * The `!includeInOal` block is the one `AddThreadDialog` must mirror by the add-dialog-parity
+ * invariant — an excluded thread swaps its Start field for the "Thread end: AFT | FWD" chips,
+ * and the dialog has to do the same. The relief switch, its two fields and its "Relief at" chips
+ * are under the same rule."Show name on drawing" and the "Prints in: in | mm" chip at
+ * the card's foot are the documented card-only carve-outs.
+ *
+ * [f1] and [startValidator] are supplied by [ComponentPagerCard]; [f1] is shared with the body
+ * card, and [startValidator] closes over the spec and document unit that validate an overlap.
+ */
+@Composable
+internal fun ThreadPagerCard(
+    component: ResolvedThread,
+    explicitIndex: Int?,
+    spec: ShaftSpec,
+    unit: UnitSystem,
+    physicalIndex: Int,
+    outerPaddingHorizontal: Dp,
+    showComponentDebugLabels: Boolean,
+    componentTitlesDefault: Boolean = true,
+    threadTitleById: Map<String, String>,
+    f1: (Float) -> String,
+    startValidator: (String, ComponentKind, Float) -> (String) -> String?,
+    onUpdateThread: (Int, Float, Float, Float, Float, String?) -> Unit,
+    onUpdateThreadLabel: (Int, String?) -> Unit,
+    onUpdateThreadShowLabel: (Int, Boolean) -> Unit,
+    onSetThreadExcludeFromOal: (id: String, excludeFromOAL: Boolean, adjustOal: Boolean) -> Unit,
+    onSetThreadEndPosition: (id: String, isAft: Boolean) -> Unit,
+    onSetThreadRelief: (id: String, reliefLenMm: Float, reliefDiaMm: Float, reliefAtAft: Boolean) -> Unit,
+    onRemoveThread: (String) -> Unit,
+    collidingComponentIds: Set<String>,
+    perComponentUnitsEnabled: Boolean,
+    unitOverrides: Map<String, UnitSystem>,
+    onSetComponentUnit: (String, UnitSystem?) -> Unit,
+) {
+    val idx        = explicitIndex ?: return
+    val th         = spec.threads.getOrNull(idx) ?: return
+    val tpiDisplay = pitchMmToTpi(th.pitchMm).fmtTrim(3)
+    val computedThreadTitle = threadTitleById[th.id] ?: "Thread"
+    ComponentCard(
+        title = computedThreadTitle,
+        titleContent = {
+            EditableCardTitle(
+                componentId = th.id,
+                title = computedThreadTitle,
+                label = th.label,
+                onCommitLabel = { onUpdateThreadLabel(idx, it) },
+            )
+        },
+        debugText = if (showComponentDebugLabels) "id=${th.id} • startMm=${f1(th.startFromAftMm)} • endMm=${f1(th.startFromAftMm + th.lengthMm)}" else null,
+        errorMessage = if (th.excludeFromOAL) null else (
+            startOverlapErrorMm(spec, th.id, ComponentKind.THREAD, th.lengthMm, th.startFromAftMm)
+                ?: if (th.id in collidingComponentIds) collisionChipMessage(spec, th.id) else null
+        ),
+        warningMessage = threadWarningMessages(spec, th, unit).joinToString("; ").ifEmpty { null },
+        componentId = th.id, componentKind = ComponentKind.THREAD,
+        outerPaddingHorizontal = outerPaddingHorizontal,
+        onRemove = {
+            Log.d("ShaftUI", "Thread delete clicked: id=${th.id}, rowIndex=$idx, physicalIndex=$physicalIndex")
+            onRemoveThread(th.id)
+        }
+    ) {
+        val includeInOal = !th.excludeFromOAL
+        // The switch ASKS whether the shaft's overall length follows the thread (on-device
+        // report: an OAL measured over the FWD thread, with the thread marked out of it). It keeps
+        // showing the stored state until a choice is made. With no OAL typed or no thread length
+        // there is nothing to ask, and it flips at once.
+        var oalPromptOpen by remember(th.id) { mutableStateOf(false) }
+        Row(
+            modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp)
+                .toggleable(
+                    value = includeInOal,
+                    role = androidx.compose.ui.semantics.Role.Switch,
+                    onValueChange = { checked ->
+                        if (spec.overallLengthMm > 0f && th.lengthMm > 0f) oalPromptOpen = true
+                        else onSetThreadExcludeFromOal(th.id, !checked, false)
+                    }
+                ).padding(vertical = 4.dp)
+                .testTag("thread_include_in_oal"),
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            Text("Include thread in OAL", modifier = Modifier.weight(1f))
+            androidx.compose.material3.Switch(checked = includeInOal, onCheckedChange = null)
+        }
+        if (oalPromptOpen) {
+            ThreadOalPromptDialog(
+                excluding = includeInOal,
+                overallLengthMm = spec.overallLengthMm,
+                threadLengthMm = th.lengthMm,
+                unit = unit,
+                onChoose = { adjustOal ->
+                    oalPromptOpen = false
+                    onSetThreadExcludeFromOal(th.id, includeInOal, adjustOal)
+                },
+                onDismiss = { oalPromptOpen = false },
+            )
+        }
+        if (!includeInOal) {
+            // AFT / FWD end selector — replaces the start input for excluded threads
+            ChipFlowRow(Modifier.fillMaxWidth()) {
+                Text("Thread end:", style = MaterialTheme.typography.bodyMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant)
+                val chipColors = FilterChipDefaults.filterChipColors(
+                    selectedContainerColor = strongChipContainer(), selectedLabelColor = strongChipLabel(),
+                    containerColor = Color.Transparent, labelColor = MaterialTheme.colorScheme.onSurface
+                )
+                FilterChip(selected = th.isAftEnd,
+                    onClick = { onSetThreadEndPosition(th.id, true) },
+                    label = { ChipLabel("AFT") }, colors = chipColors,
+                    border = if (th.isAftEnd) BorderStroke(1.dp, strongChipContainer()) else null)
+                FilterChip(selected = !th.isAftEnd,
+                    onClick = { onSetThreadEndPosition(th.id, false) },
+                    label = { ChipLabel("FWD") }, colors = chipColors,
+                    border = if (!th.isAftEnd) BorderStroke(1.dp, strongChipContainer()) else null)
+            }
+        } else {
+            CommitNum("Start (${abbr(unit)})", disp(th.startFromAftMm, unit), validator = startValidator(th.id, ComponentKind.THREAD, th.lengthMm)) { s ->
+                toMmOrNull(s, unit)?.let { onUpdateThread(idx, it, th.lengthMm, th.majorDiaMm, th.pitchMm, th.metricDesignation) }
+            }
+        }
+        // Metric threads are self-declaring (major Ø + pitch both come off the
+        // designation, see `ThreadDesignation`) so a thread stored with one shows its
+        // designation field here instead of the imperial Major Ø/TPI pair — same
+        // parity rule as the Add dialog's Imperial/Metric toggle.
+        val designation = th.metricDesignation
+        if (designation != null) {
+            CommitDesignationField(
+                "Thread designation",
+                designation,
+            ) { text ->
+                ThreadDesignation.parse(text)?.let { d ->
+                    onUpdateThread(idx, th.startFromAftMm, th.lengthMm, d.majorDiaMm, d.pitchMm ?: 0f, d.format())
+                }
+            }
+        } else {
+            FieldPair(
+                first = {
+                    CommitNum(
+                        "Major Ø (${abbr(unit)})", disp(th.majorDiaMm, unit),
+                        validator = { raw -> positiveDiaErrorMm(toMmOrNull(raw, unit)) },
+                    ) { s ->
+                        toMmOrNull(s, unit)?.let { onUpdateThread(idx, th.startFromAftMm, th.lengthMm, it, th.pitchMm, th.metricDesignation) }
+                    }
+                },
+                second = {
+                    // A TPI of 0 has no pitch: refused and named, as AddThreadDialog's gate does.
+                    CommitNum(
+                        "TPI", tpiDisplay, parseValid = ::isUnitlessNumberText,
+                        validator = { raw ->
+                            parseFractionOrDecimal(raw)?.let { if (it <= 0.0) MUST_BE_POSITIVE_MSG else null }
+                        },
+                    ) { s ->
+                        parseFractionOrDecimal(s)?.toFloat()?.let { tpi ->
+                            onUpdateThread(idx, th.startFromAftMm, th.lengthMm, th.majorDiaMm, tpiToPitchMm(tpi), th.metricDesignation)
+                        }
+                    }
+                },
+            )
+        }
+        CommitNum(
+            "Length (${abbr(unit)})", disp(th.lengthMm, unit),
+            // A thread counted in the OAL is checked like its Start: running into another
+            // thread is refused. An excluded thread hangs off the shaft end and never collides.
+            validator = { raw ->
+                val newLen = toMmOrNull(raw, unit)
+                positiveLengthErrorMm(newLen) ?: if (th.excludeFromOAL || newLen == null) null
+                    else spanOverlapErrorMm(spec, th.id, ComponentKind.THREAD, th.startFromAftMm, newLen)
+            },
+        ) { s ->
+            toMmOrNull(s, unit)?.let { onUpdateThread(idx, th.startFromAftMm, it, th.majorDiaMm, th.pitchMm, th.metricDesignation) }
+        }
+
+        // Thread relief — mirrored in AddThreadDialog under the add-dialog-parity rule.
+        ThreadReliefCardSection(
+            th = th,
+            unit = unit,
+            overallLengthMm = spec.overallLengthMm,
+            onSetThreadRelief = onSetThreadRelief,
+        )
+
+        ShowDiaToggleRow(
+            label = "Show name on drawing",
+            checked = th.showNameOnDrawing ?: componentTitlesDefault,
+            caption = if (th.showNameOnDrawing == null) COMPONENT_NAMES_DEFAULT_CAPTION else null,
+            testTag = "thread_show_label_toggle",
+            onCheckedChange = { onUpdateThreadShowLabel(idx, it) },
+        )
+
+        if (perComponentUnitsEnabled) {
+            ComponentUnitChip(th.id, unit, unitOverrides, onSetComponentUnit)
+        }
+    }
+}
+
+/**
+ * The "Include thread in OAL" prompt: [excluding] takes the thread out of the OAL (offering to
+ * shorten it by [threadLengthMm]), otherwise into it (offering to lengthen). [onChoose] receives
+ * `adjustOal` — `true` for Shorten/Lengthen, `false` for Keep OAL; Cancel and an outside tap
+ * choose nothing. Lengths print in the document's [unit].
+ *
+ * A confirmation on a change to a STORED thread (the `body_demote_confirm` class), not a control,
+ * so `AddThreadDialog` carries nothing for it.
+ */
+@Composable
+private fun ThreadOalPromptDialog(
+    excluding: Boolean,
+    overallLengthMm: Float,
+    threadLengthMm: Float,
+    unit: UnitSystem,
+    onChoose: (adjustOal: Boolean) -> Unit,
+    onDismiss: () -> Unit,
+) {
+    val newOalMm = if (excluding) overallLengthMm - threadLengthMm else overallLengthMm + threadLengthMm
+    val oldOal = formatLenWithUnit(overallLengthMm.toDouble(), unit)
+    val newOal = formatLenWithUnit(newOalMm.coerceAtLeast(0f).toDouble(), unit)
+    val verb = if (excluding) "Shorten" else "Lengthen"
+    AlertDialog(
+        onDismissRequest = onDismiss,
+        title = { Text(if (excluding) "Exclude thread from OAL" else "Include thread in OAL") },
+        text = {
+            Text(
+                "${verb} the overall length by the thread? OAL $oldOal → $newOal. " +
+                    "Parts measured from the FWD end keep their distance from it, exactly as if " +
+                    "you typed the new OAL."
+            )
+        },
+        confirmButton = {
+            Row {
+                TextButton(
+                    onClick = { onChoose(false) },
+                    modifier = Modifier.testTag("thread_oal_keep"),
+                ) { Text("Keep OAL") }
+                TextButton(
+                    onClick = { onChoose(true) },
+                    modifier = Modifier.testTag("thread_oal_adjust"),
+                ) { Text("$verb OAL") }
+            }
+        },
+        dismissButton = {
+            TextButton(
+                onClick = onDismiss,
+                modifier = Modifier.testTag("thread_oal_cancel"),
+            ) { Text("Cancel") }
+        },
+    )
+}

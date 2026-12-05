@@ -1,1 +1,77 @@
-Ly8gZmlsZTogYXBwL3NyYy9tYWluL2phdmEvY29tL2FuZHJvaWQvc2hhZnRzY2hlbWF0aWMvdWkvaW5wdXQvVGFwZXJDYWxjVmFsdWVzLmt0CnBhY2thZ2UgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudWkuaW5wdXQKCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbC5UYXBlcgppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwubWF4RGlhTW0KaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnV0aWwuVGFwZXJDYWxjRW50cmllcwppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudXRpbC5UYXBlckNhbGNSZXN1bHQKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnV0aWwuYXV0b1RhcGVyUmF0ZVRleHQKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnV0aWwudGFwZXJSYXRlTW9kZUlzQXV0bwoKLyoqCiAqIEEgc29sdmVkIHRhcGVyIGNhbGN1bGF0b3IncyB2YWx1ZXMgaW4gY2Fub25pY2FsIG1tLCBhcyBBcHBseSB3cml0ZXMgdGhlbS4gQSBkZXJpdmVkIHZhbHVlIGlzIHRoZQogKiBFWEFDVCBzb2x2ZSwgbm90IHRoZSB0ZXh0IG9uIHNjcmVlbjogdGhlIGZpZWxkIHNob3dzIGluY2hlcyByb3VuZGVkIHRvIHRocmVlIHBsYWNlcywgYW5kIHN0b3JpbmcKICogdGhhdCByb3VuZGluZyB3b3VsZCBnaXZlIHRoZSB0YXBlciBhIGdlb21ldHJ5IHRoYXQgbm8gbG9uZ2VyIG1hdGNoZXMgaXRzIG93biByYXRlLgogKgogKiBAcGFyYW0gdHlwZWRSYXRlVGV4dCBUaGUgVGFwZXIgcmF0ZSBmaWVsZCBhcyB0eXBlZCAoYSBiYXJlIG51bWJlciB1bmRlciAiUmF0ZSBhczogaW4vZnQiIHNwZWxsZWQKICogICBvdXQgYXMgYG4iL2Z0YCwgdGhlIGRpZ2l0cyBrZXB0KSwgb3IgYG51bGxgIHdoZW4gdGhlIHJhdGUgd2FzIGRlcml2ZWQuCiAqLwppbnRlcm5hbCBkYXRhIGNsYXNzIFRhcGVyQ2FsY1ZhbHVlcygKICAgIHZhbCBsYXJnZURpYU1tOiBGbG9hdCwKICAgIHZhbCBzbWFsbERpYU1tOiBGbG9hdCwKICAgIHZhbCBsZW5ndGhNbTogRmxvYXQsCiAgICB2YWwgdHlwZWRSYXRlVGV4dDogU3RyaW5nPywKKQoKaW50ZXJuYWwgZnVuIFRhcGVyQ2FsY1Jlc3VsdC5Tb2x2ZWQudG9BcHBseVZhbHVlcyhlbnRyaWVzOiBUYXBlckNhbGNFbnRyaWVzKTogVGFwZXJDYWxjVmFsdWVzID0KICAgIFRhcGVyQ2FsY1ZhbHVlcygKICAgICAgICBsYXJnZURpYU1tID0gbGFyZ2VEaWFNbS50b0Zsb2F0KCksCiAgICAgICAgc21hbGxEaWFNbSA9IHNtYWxsRGlhTW0udG9GbG9hdCgpLAogICAgICAgIGxlbmd0aE1tID0gbGVuZ3RoTW0udG9GbG9hdCgpLAogICAgICAgIHR5cGVkUmF0ZVRleHQgPSBlbnRyaWVzLnJhdGVSZWFkLnRha2VJZiB7IGl0LmlzTm90RW1wdHkoKSB9LAogICAgKQoKLyoqCiAqIEEgdGFwZXIncyBlZmZlY3RpdmUgcmF0ZSBtb2RlLiBPbmx5IGEgdGFwZXIgc2F2ZWQgYmVmb3JlIHRoZSBtb2RlIHdhcyBzdG9yZWQgaGFzIG5vbmUsIGFuZCB0aGF0CiAqIG9uZSByZWFkcyBpdCBmcm9tIHdoZXRoZXIgaXRzIHRleHQgbWF0Y2hlcyB0aGUgY29tcHV0ZWQgcmF0ZS4KICovCmludGVybmFsIGZ1biB0YXBlclJhdGVJc0F1dG8odGFwZXI6IFRhcGVyLCBjb21wdXRlZFJhdGVUZXh0OiBTdHJpbmc/KTogQm9vbGVhbiA9CiAgICB0YXBlclJhdGVNb2RlSXNBdXRvKHRhcGVyLnRhcGVyUmF0ZU1hbnVhbCwgdGFwZXIudGFwZXJSYXRlVGV4dCwgY29tcHV0ZWRSYXRlVGV4dCkKCi8qKiBUaGUgQXV0byByYXRlIHRleHQgZm9yIGEgZ2VvbWV0cnkg4oCUIHRoZSBjYXJkJ3MgY2FsbCwgaW4gb25lIHBsYWNlIGZvciBBcHBseSdzIHR3byBwYXRocy4gKi8KaW50ZXJuYWwgZnVuIHRhcGVyQ2FsY0F1dG9SYXRlVGV4dChsZW5ndGhNbTogRmxvYXQsIHNtYWxsRGlhTW06IEZsb2F0LCBsYXJnZURpYU1tOiBGbG9hdCk6IFN0cmluZz8gPQogICAgYXV0b1RhcGVyUmF0ZVRleHQobGVuZ3RoTW0gPSBsZW5ndGhNbSwgc2V0RGlhTW0gPSBzbWFsbERpYU1tLCBsZXREaWFNbSA9IGxhcmdlRGlhTW0sIGV4YWN0RGVjaW1hbHMgPSAzKQoKLyoqCiAqIFRoaXMgdGFwZXIgd2l0aCB0aGUgY2FsY3VsYXRvcidzIHZhbHVlcyDigJQgYm90aCBkaWFtZXRlcnMsIHRoZSBsZW5ndGggYW5kIHRoZSByYXRlLCBhbmQgbm90aGluZwogKiBlbHNlLiBUaGUgcG9zaXRpb24gZm9sbG93cyB0aGUgcnVsZSBhIExlbmd0aCBlZGl0IG9uIHRoZSBjYXJkIGZvbGxvd3MKICogKFt0YXBlclBoeXNTdGFydEZvck5ld0xlbmd0aF0pOyB0aGUga2V5d2F5LCBuYW1lIGFuZCByZWZlcmVuY2UgYXJlIG5vdCB0aGUgY2FsY3VsYXRvcidzIHRvIGNoYW5nZS4KICoKICogVGhlIHN0b3JlZCBmYWNpbmcgaXMga2VwdDogb25seSBhIHRhcGVyIHdpdGggbm8gZmFjaW5nIHRvIGtlZXAgKGEgbWlzc2luZyBvciBlcXVhbCBkaWFtZXRlcikKICogdGFrZXMgdGhlIHNtYWxsIGVuZCBmcm9tIGl0cyBoYWxmIG9mIHRoZSBzaGFmdCwgdGhlIHJ1bGUgdGhlIEFkZCBkaWFsb2cgdXNlcy4KICoKICogVGhlIHJhdGUgbW9kZSBpcyBrZXB0IGFuZCB3cml0dGVuIGV4cGxpY2l0bHksIHNvIGEgdGFwZXIgc2F2ZWQgYmVmb3JlIHRoZSBtb2RlIHdhcyBzdG9yZWQgY2Fubm90CiAqIGZsaXAgd2hlbiBpdHMgdGV4dCBjaGFuZ2VzLiBBdXRvIHJlY29tcHV0ZXM7IE1hbnVhbCB0YWtlcyB0aGUgdHlwZWQgcmF0ZSB2ZXJiYXRpbSwgb3IgdGhlCiAqIGNvbXB1dGVkIG9uZSB3aGVuIHRoZSBjYWxjdWxhdG9yIGRlcml2ZWQgaXQsIHNpbmNlIGxlYXZpbmcgdGhlIG9sZCB0ZXh0IHdvdWxkIHByaW50IGEgcmF0ZSB0aGUKICogbmV3IGdlb21ldHJ5IGNvbnRyYWRpY3RzLgogKi8KaW50ZXJuYWwgZnVuIFRhcGVyLndpdGhUYXBlckNhbGNWYWx1ZXModmFsdWVzOiBUYXBlckNhbGNWYWx1ZXMsIG92ZXJhbGxMZW5ndGhNbTogRmxvYXQpOiBUYXBlciB7CiAgICB2YWwgbmV3U3RhcnQgPSB0YXBlclBoeXNTdGFydEZvck5ld0xlbmd0aCh0aGlzLCB2YWx1ZXMubGVuZ3RoTW0sIG92ZXJhbGxMZW5ndGhNbSkKICAgIHZhbCBoYXNGYWNpbmcgPSBzdGFydERpYU1tID4gMGYgJiYgZW5kRGlhTW0gPiAwZiAmJiBzdGFydERpYU1tICE9IGVuZERpYU1tCiAgICB2YWwgbGFyZ2VBdFN0YXJ0ID0gaWYgKGhhc0ZhY2luZykgewogICAgICAgIHN0YXJ0RGlhTW0gPiBlbmREaWFNbQogICAgfSBlbHNlIHsKICAgICAgICBjbGFzc2lmeVRhcGVyU2lkZUJ5TWlkcG9pbnQobmV3U3RhcnQsIHZhbHVlcy5sZW5ndGhNbSwgb3ZlcmFsbExlbmd0aE1tKSA9PSBUYXBlclNpZGUuRldECiAgICB9CiAgICB2YWwgY29tcHV0ZWQgPSB0YXBlckNhbGNBdXRvUmF0ZVRleHQodmFsdWVzLmxlbmd0aE1tLCB2YWx1ZXMuc21hbGxEaWFNbSwgdmFsdWVzLmxhcmdlRGlhTW0pCiAgICB2YWwgYXV0byA9IHRhcGVyUmF0ZUlzQXV0byh0aGlzLCB0YXBlckNhbGNBdXRvUmF0ZVRleHQobGVuZ3RoTW0sIG1pbk9mKHN0YXJ0RGlhTW0sIGVuZERpYU1tKSwgbWF4RGlhTW0pKQogICAgdmFsIHJhdGVUZXh0ID0gaWYgKGF1dG8pIGNvbXB1dGVkIGVsc2UgdmFsdWVzLnR5cGVkUmF0ZVRleHQgPzogY29tcHV0ZWQKICAgIHJldHVybiBjb3B5KAogICAgICAgIHN0YXJ0RnJvbUFmdE1tID0gbmV3U3RhcnQsCiAgICAgICAgbGVuZ3RoTW0gPSB2YWx1ZXMubGVuZ3RoTW0sCiAgICAgICAgc3RhcnREaWFNbSA9IGlmIChsYXJnZUF0U3RhcnQpIHZhbHVlcy5sYXJnZURpYU1tIGVsc2UgdmFsdWVzLnNtYWxsRGlhTW0sCiAgICAgICAgZW5kRGlhTW0gPSBpZiAobGFyZ2VBdFN0YXJ0KSB2YWx1ZXMuc21hbGxEaWFNbSBlbHNlIHZhbHVlcy5sYXJnZURpYU1tLAogICAgICAgIHRhcGVyUmF0ZVRleHQgPSByYXRlVGV4dCA/OiB0YXBlclJhdGVUZXh0LAogICAgICAgIHRhcGVyUmF0ZU1hbnVhbCA9ICFhdXRvLAogICAgKQp9Cg==
+// file: app/src/main/java/com/android/shaftschematic/ui/input/TaperCalcValues.kt
+package com.android.shaftschematic.ui.input
+
+import com.android.shaftschematic.model.Taper
+import com.android.shaftschematic.model.maxDiaMm
+import com.android.shaftschematic.util.TaperCalcEntries
+import com.android.shaftschematic.util.TaperCalcResult
+import com.android.shaftschematic.util.autoTaperRateText
+import com.android.shaftschematic.util.taperRateModeIsAuto
+
+/**
+ * A solved taper calculator's values in canonical mm, as Apply writes them. A derived value is the
+ * EXACT solve, not the text on screen: the field shows inches rounded to three places, and storing
+ * that rounding would give the taper a geometry that no longer matches its own rate.
+ *
+ * @param typedRateText The Taper rate field as typed (a bare number under "Rate as: in/ft" spelled
+ *   out as `n"/ft`, the digits kept), or `null` when the rate was derived.
+ */
+internal data class TaperCalcValues(
+    val largeDiaMm: Float,
+    val smallDiaMm: Float,
+    val lengthMm: Float,
+    val typedRateText: String?,
+)
+
+internal fun TaperCalcResult.Solved.toApplyValues(entries: TaperCalcEntries): TaperCalcValues =
+    TaperCalcValues(
+        largeDiaMm = largeDiaMm.toFloat(),
+        smallDiaMm = smallDiaMm.toFloat(),
+        lengthMm = lengthMm.toFloat(),
+        typedRateText = entries.rateRead.takeIf { it.isNotEmpty() },
+    )
+
+/**
+ * A taper's effective rate mode. Only a taper saved before the mode was stored has none, and that
+ * one reads it from whether its text matches the computed rate.
+ */
+internal fun taperRateIsAuto(taper: Taper, computedRateText: String?): Boolean =
+    taperRateModeIsAuto(taper.taperRateManual, taper.taperRateText, computedRateText)
+
+/** The Auto rate text for a geometry — the card's call, in one place for Apply's two paths. */
+internal fun taperCalcAutoRateText(lengthMm: Float, smallDiaMm: Float, largeDiaMm: Float): String? =
+    autoTaperRateText(lengthMm = lengthMm, setDiaMm = smallDiaMm, letDiaMm = largeDiaMm, exactDecimals = 3)
+
+/**
+ * This taper with the calculator's values — both diameters, the length and the rate, and nothing
+ * else. The position follows the rule a Length edit on the card follows
+ * ([taperPhysStartForNewLength]); the keyway, name and reference are not the calculator's to change.
+ *
+ * The stored facing is kept: only a taper with no facing to keep (a missing or equal diameter)
+ * takes the small end from its half of the shaft, the rule the Add dialog uses.
+ *
+ * The rate mode is kept and written explicitly, so a taper saved before the mode was stored cannot
+ * flip when its text changes. Auto recomputes; Manual takes the typed rate verbatim, or the
+ * computed one when the calculator derived it, since leaving the old text would print a rate the
+ * new geometry contradicts.
+ */
+internal fun Taper.withTaperCalcValues(values: TaperCalcValues, overallLengthMm: Float): Taper {
+    val newStart = taperPhysStartForNewLength(this, values.lengthMm, overallLengthMm)
+    val hasFacing = startDiaMm > 0f && endDiaMm > 0f && startDiaMm != endDiaMm
+    val largeAtStart = if (hasFacing) {
+        startDiaMm > endDiaMm
+    } else {
+        classifyTaperSideByMidpoint(newStart, values.lengthMm, overallLengthMm) == TaperSide.FWD
+    }
+    val computed = taperCalcAutoRateText(values.lengthMm, values.smallDiaMm, values.largeDiaMm)
+    val auto = taperRateIsAuto(this, taperCalcAutoRateText(lengthMm, minOf(startDiaMm, endDiaMm), maxDiaMm))
+    val rateText = if (auto) computed else values.typedRateText ?: computed
+    return copy(
+        startFromAftMm = newStart,
+        lengthMm = values.lengthMm,
+        startDiaMm = if (largeAtStart) values.largeDiaMm else values.smallDiaMm,
+        endDiaMm = if (largeAtStart) values.smallDiaMm else values.largeDiaMm,
+        taperRateText = rateText ?: taperRateText,
+        taperRateManual = !auto,
+    )
+}

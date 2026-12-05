@@ -1,1 +1,166 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5zY3JlZW4KCmltcG9ydCBhbmRyb2lkeC5hY3Rpdml0eS5jb21wb3NlLnJlbWVtYmVyTGF1bmNoZXJGb3JBY3Rpdml0eVJlc3VsdAppbXBvcnQgYW5kcm9pZHguYWN0aXZpdHkucmVzdWx0LmNvbnRyYWN0LkFjdGl2aXR5UmVzdWx0Q29udHJhY3RzCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uY2xpY2thYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmZpbGxNYXhXaWR0aAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuTGlzdEl0ZW0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLk1hdGVyaWFsVGhlbWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlRleHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlRleHRCdXR0b24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuTGF1bmNoZWRFZmZlY3QKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5jb2xsZWN0QXNTdGF0ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLmdldFZhbHVlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUubXV0YWJsZVN0YXRlT2YKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5yZW1lbWJlcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnJlbWVtYmVyQ29yb3V0aW5lU2NvcGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5zZXRWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5Db2xvcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5wbGF0Zm9ybS5Mb2NhbENvbnRleHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucGxhdGZvcm0udGVzdFRhZwppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZGF0YS5TZXR0aW5nc1N0b3JlCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5pby5CYWNrdXBNaXJyb3IKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnV0aWwubGF1bmNoUGlja2VyCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuRGlzcGF0Y2hlcnMKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5sYXVuY2gKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy53aXRoQ29udGV4dAoKLyoqCiAqIFNldHRpbmdzIOKGkiBEYXRhIOKGkiAiTWlycm9yIHNhdmVzIHRvIGZvbGRlciI6IHBpY2sgYSBmb2xkZXIgb25jZSwgYW5kIGV2ZXJ5IHNhdmVkIHNoYWZ0IGlzCiAqIGNvcGllZCB0aGVyZSBhcyB3ZWxsIOKAlCBwbHVzIHRoZSAiTWlycm9yIGFsbCBub3ciIGNhdGNoLXVwIHJvdyB1bmRlcm5lYXRoIGl0LgogKgogKiBUaGVzZSB0d28gcm93cyBhcmUgdGhlIGZlYXR1cmUncyBvbmx5IHN0YXR1cyBzdXJmYWNlLiBNaXJyb3JpbmcgaXMgZGVsaWJlcmF0ZWx5IHNpbGVudCB3aGlsZSBpdAogKiB3b3JrcyBhbmQgc3RheXMgc2lsZW50IHdoZW4gaXQgZmFpbHMg4oCUIGEgc2F2ZSBtdXN0IG5ldmVyIGJlIGludGVycnVwdGVkIGJ5IGEgYmFja3VwIHByb2JsZW0g4oCUCiAqIHNvIHRoZSBsYXN0IGF0dGVtcHQncyByZXN1bHQgaXMgcmVwb3J0ZWQgaGVyZSBhcyBxdWlldCBzdXBwb3J0aW5nIHRleHQgYW5kIG5vd2hlcmUgZWxzZS4KICoKICogVGhlIGNhdGNoLXVwIGtlZXBzIGl0cyBvd24gc3RhdHVzIGxpbmUgcmF0aGVyIHRoYW4gc2hhcmluZyB0aGUgZm9sZGVyIHJvdydzOiBpdCByZXBvcnRzIGEgd2hvbGUKICogcnVuICgiTWlycm9yZWQgNyBvZiA4IiksIHdoaWxlIHRoYXQgbGluZSByZXBvcnRzIHdoYXQgdGhlIGxhc3Qgc2luZ2xlIHNhdmUgZGlkLgogKgogKiAiU3RvcCBtaXJyb3JpbmciIGlzIHRoZSBvbmx5IHRoaW5nIHRoYXQgY2xlYXJzIHRoZSBzdG9yZWQgZm9sZGVyLiBBIHJldm9rZWQgZ3JhbnQgbGVhdmVzIHRoZQogKiBjaG9pY2Ugc3RhbmRpbmcgc28gcmUtZ3JhbnRpbmcgdGhlIHNhbWUgZm9sZGVyIHJlc3VtZXMgaXQuCiAqLwpAQ29tcG9zYWJsZQppbnRlcm5hbCBmdW4gQmFja3VwTWlycm9yU2VjdGlvbihtb2RpZmllcjogTW9kaWZpZXIgPSBNb2RpZmllcikgewogICAgdmFsIGN0eCA9IExvY2FsQ29udGV4dC5jdXJyZW50CiAgICB2YWwgc2NvcGUgPSByZW1lbWJlckNvcm91dGluZVNjb3BlKCkKCiAgICB2YWwgZm9sZGVyVXJpIGJ5IFNldHRpbmdzU3RvcmUuYmFja3VwTWlycm9yRm9sZGVyVXJpRmxvdyhjdHgpLmNvbGxlY3RBc1N0YXRlKGluaXRpYWwgPSBudWxsKQogICAgdmFsIGxhc3RPdXRjb21lIGJ5IEJhY2t1cE1pcnJvci5sYXN0T3V0Y29tZS5jb2xsZWN0QXNTdGF0ZSgpCiAgICB2YWwgY2F0Y2hVcCBieSBCYWNrdXBNaXJyb3IuY2F0Y2hVcC5jb2xsZWN0QXNTdGF0ZSgpCiAgICB2YXIgZm9sZGVyTGFiZWwgYnkgcmVtZW1iZXIgeyBtdXRhYmxlU3RhdGVPZjxTdHJpbmc/PihudWxsKSB9CgogICAgTGF1bmNoZWRFZmZlY3QoZm9sZGVyVXJpKSB7CiAgICAgICAgZm9sZGVyTGFiZWwgPSBmb2xkZXJVcmk/LmxldCB7IHVyaSAtPgogICAgICAgICAgICB3aXRoQ29udGV4dChEaXNwYXRjaGVycy5JTykgeyBCYWNrdXBNaXJyb3IuZm9sZGVyTGFiZWwoY3R4LCB1cmkpIH0KICAgICAgICB9CiAgICB9CgogICAgdmFsIHBpY2tlciA9IHJlbWVtYmVyTGF1bmNoZXJGb3JBY3Rpdml0eVJlc3VsdChBY3Rpdml0eVJlc3VsdENvbnRyYWN0cy5PcGVuRG9jdW1lbnRUcmVlKCkpIHsgdXJpIC0+CiAgICAgICAgaWYgKHVyaSAhPSBudWxsKSBzY29wZS5sYXVuY2ggeyBCYWNrdXBNaXJyb3Iuc2VsZWN0Rm9sZGVyKGN0eCwgdXJpKSB9CiAgICB9CgogICAgTGlzdEl0ZW0oCiAgICAgICAgaGVhZGxpbmVDb250ZW50ID0geyBUZXh0KCJNaXJyb3Igc2F2ZXMgdG8gZm9sZGVyIikgfSwKICAgICAgICBzdXBwb3J0aW5nQ29udGVudCA9IHsKICAgICAgICAgICAgdmFsIGxhYmVsID0gZm9sZGVyTGFiZWwKICAgICAgICAgICAgd2hlbiB7CiAgICAgICAgICAgICAgICBmb2xkZXJVcmkgPT0gbnVsbCAtPiBUZXh0KAogICAgICAgICAgICAgICAgICAgICJPZmYg4oCUIHBpY2sgYSBmb2xkZXIgYW5kIGV2ZXJ5IHNoYWZ0IHlvdSBzYXZlIGlzIGNvcGllZCB0aGVyZSB0b28sICIgKwogICAgICAgICAgICAgICAgICAgICAgICAic28gdGhlIG9mZi1kZXZpY2UgYmFja3VwIGlzIGFsd2F5cyBjdXJyZW50IgogICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgZWxzZSAtPiBUZXh0KAogICAgICAgICAgICAgICAgICAgIGJ1aWxkU3RyaW5nIHsKICAgICAgICAgICAgICAgICAgICAgICAgYXBwZW5kKCJDb3B5aW5nIGV2ZXJ5IHNhdmUgdG8g4oCYJHtsYWJlbCA/OiAidGhlIHNlbGVjdGVkIGZvbGRlciJ94oCZIikKICAgICAgICAgICAgICAgICAgICAgICAgbGFzdE91dGNvbWU/LmxldCB7IG91dGNvbWUgLT4KICAgICAgICAgICAgICAgICAgICAgICAgICAgIHdoZW4gKG91dGNvbWUuc3RhdHVzKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgQmFja3VwTWlycm9yLlN0YXR1cy5XUk9URSAtPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBhcHBlbmQoIlxuTGFzdCBjb3B5OiAke291dGNvbWUuZG9jdW1lbnROYW1lfSIpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgQmFja3VwTWlycm9yLlN0YXR1cy5SRU5BTUVEIC0+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGFwcGVuZCgKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICJcblJlbmFtZWQgaW4gdGhlIGZvbGRlcjogIiArCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIiR7b3V0Y29tZS5wcmV2aW91c05hbWUgPzogInRoZSBvbGQgbmFtZSJ9IOKGkiAiICsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBvdXRjb21lLmRvY3VtZW50TmFtZQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgQmFja3VwTWlycm9yLlN0YXR1cy5SRU1PVkVEIC0+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGFwcGVuZCgiXG5SZW1vdmVkIGZyb20gdGhlIGZvbGRlcjogJHtvdXRjb21lLmRvY3VtZW50TmFtZX0iKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIEJhY2t1cE1pcnJvci5TdGF0dXMuRkFJTEVEIC0+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGFwcGVuZCgKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICJcblRoZSBmb2xkZXIgY29weSBvZiAke291dGNvbWUuZG9jdW1lbnROYW1lfSBkaWQgbm90IGdvICIgKwogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICJ0aHJvdWdoICgke291dGNvbWUuZGV0YWlsID86ICJ3cml0ZSBmYWlsZWQifSkuICIgKwogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICJZb3VyIHNhdmVkIHNoYWZ0IGlzIGZpbmUuIgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgICAgIGNvbG9yID0KICAgICAgICAgICAgICAgICAgICAgICAgaWYgKGxhc3RPdXRjb21lPy5zdGF0dXMgPT0gQmFja3VwTWlycm9yLlN0YXR1cy5GQUlMRUQpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUuZXJyb3IKICAgICAgICAgICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUub25TdXJmYWNlVmFyaWFudAogICAgICAgICAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CiAgICAgICAgfSwKICAgICAgICB0cmFpbGluZ0NvbnRlbnQgPSB7CiAgICAgICAgICAgIGlmIChmb2xkZXJVcmkgIT0gbnVsbCkgewogICAgICAgICAgICAgICAgVGV4dEJ1dHRvbigKICAgICAgICAgICAgICAgICAgICBvbkNsaWNrID0geyBzY29wZS5sYXVuY2ggeyBCYWNrdXBNaXJyb3IuY2xlYXJGb2xkZXIoY3R4KSB9IH0sCiAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci50ZXN0VGFnKCJiYWNrdXBfbWlycm9yX2NsZWFyIiksCiAgICAgICAgICAgICAgICApIHsgVGV4dCgiU3RvcCIpIH0KICAgICAgICAgICAgfQogICAgICAgIH0sCiAgICAgICAgbW9kaWZpZXIgPSBtb2RpZmllcgogICAgICAgICAgICAuZmlsbE1heFdpZHRoKCkKICAgICAgICAgICAgLnRlc3RUYWcoImJhY2t1cF9taXJyb3Jfcm93IikKICAgICAgICAgICAgLmNsaWNrYWJsZSB7IHBpY2tlci5sYXVuY2hQaWNrZXIobnVsbCwgd2hhdCA9ICJtaXJyb3IgZm9sZGVyIikgfSwKICAgICkKCiAgICAvLyBUaGUgY2F0Y2gtdXAuIE9ubHkgcmVhY2hhYmxlIG9uY2UgYSBmb2xkZXIgaXMgcGlja2VkIOKAlCB0aGVyZSBpcyBub3RoaW5nIHRvIGNhdGNoIHVwIHRvCiAgICAvLyBvdGhlcndpc2Ug4oCUIGFuZCBpdCBmb2xsb3dzIHRoZSBEYXRhIHNlY3Rpb24ncyBvd24gaWRpb206IGEgY2xpY2thYmxlIHJvdyB3aXRoIGl0cyByZXN1bHQgaW4KICAgIC8vIHRoZSBzdXBwb3J0aW5nIGxpbmUsIG5vIGRpYWxvZy4KICAgIGlmIChmb2xkZXJVcmkgIT0gbnVsbCkgewogICAgICAgIHZhbCBydW5uaW5nID0gY2F0Y2hVcD8ucnVubmluZyA9PSB0cnVlCiAgICAgICAgdmFsIGZhaWxlZEluTGFzdFJ1biA9IGNhdGNoVXA/LnRha2VJZiB7ICFpdC5ydW5uaW5nIH0/LmZhaWxlZCA/OiAwCiAgICAgICAgTGlzdEl0ZW0oCiAgICAgICAgICAgIGhlYWRsaW5lQ29udGVudCA9IHsKICAgICAgICAgICAgICAgIFRleHQoCiAgICAgICAgICAgICAgICAgICAgIk1pcnJvciBhbGwgbm93IiwKICAgICAgICAgICAgICAgICAgICBjb2xvciA9IGlmIChydW5uaW5nKSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm9uU3VyZmFjZVZhcmlhbnQgZWxzZSBDb2xvci5VbnNwZWNpZmllZCwKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgfSwKICAgICAgICAgICAgc3VwcG9ydGluZ0NvbnRlbnQgPSB7CiAgICAgICAgICAgICAgICBUZXh0KAogICAgICAgICAgICAgICAgICAgIG1pcnJvckFsbFN0YXR1c1RleHQoY2F0Y2hVcCksCiAgICAgICAgICAgICAgICAgICAgY29sb3IgPQogICAgICAgICAgICAgICAgICAgICAgICBpZiAoZmFpbGVkSW5MYXN0UnVuID4gMCkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5lcnJvcgogICAgICAgICAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2VWYXJpYW50CiAgICAgICAgICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0sCiAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIKICAgICAgICAgICAgICAgIC5maWxsTWF4V2lkdGgoKQogICAgICAgICAgICAgICAgLnRlc3RUYWcoImJhY2t1cF9taXJyb3JfYWxsIikKICAgICAgICAgICAgICAgIC5jbGlja2FibGUoZW5hYmxlZCA9ICFydW5uaW5nKSB7IEJhY2t1cE1pcnJvci5taXJyb3JBbGxTYXZlZERvY3VtZW50cyhjdHgpIH0sCiAgICAgICAgKQogICAgfQp9CgovKioKICogVGhlIGNhdGNoLXVwIHJvdydzIHN1cHBvcnRpbmcgbGluZTogd2hhdCBpdCBpcyBmb3IgYmVmb3JlIGEgcnVuLCBsaXZlIGNvdW50cyBkdXJpbmcgb25lLCBhbmQKICogdGhlIHRvdGFscyBhZnRlci4gRmFpbHVyZXMgYXJlIGNvdW50ZWQsIG5ldmVyIGRldGFpbGVkIOKAlCB0aGUgcGVyLWRvY3VtZW50IHJlYXNvbnMgYXJlIG9uIHRoZQogKiBJTyBsb2csIGFuZCB0aGUgcG9pbnQgb2YgdGhpcyBsaW5lIGlzIHRoYXQgdGhlIHNhdmVkIGRvY3VtZW50cyB0aGVtc2VsdmVzIGFyZSB1bmFmZmVjdGVkLgogKi8KcHJpdmF0ZSBmdW4gbWlycm9yQWxsU3RhdHVzVGV4dChjYXRjaFVwOiBCYWNrdXBNaXJyb3IuQ2F0Y2hVcD8pOiBTdHJpbmcgPSB3aGVuIHsKICAgIGNhdGNoVXAgPT0gbnVsbCAtPgogICAgICAgICJDb3B5IGV2ZXJ5IHNhdmVkIHNoYWZ0IHRvIHRoZSBmb2xkZXIgbm93IOKAlCBjYXRjaGVzIHVwIGFueXRoaW5nIHNhdmVkIGJlZm9yZSB5b3UgcGlja2VkIGl0IgogICAgY2F0Y2hVcC5ydW5uaW5nIC0+CiAgICAgICAgIk1pcnJvcmluZ+KApiAke2NhdGNoVXAubWlycm9yZWQgKyBjYXRjaFVwLmZhaWxlZH0gb2YgJHtjYXRjaFVwLnRvdGFsfSIKICAgIGNhdGNoVXAuZmFpbGVkID4gMCAtPgogICAgICAgICJNaXJyb3JlZCAke2NhdGNoVXAubWlycm9yZWR9IG9mICR7Y2F0Y2hVcC50b3RhbH0g4oCUICR7Y2F0Y2hVcC5mYWlsZWR9IGRpZCBub3QgZ28gdGhyb3VnaC4gIiArCiAgICAgICAgICAgICJZb3VyIHNhdmVkIHNoYWZ0cyBhcmUgZmluZS4iCiAgICBlbHNlIC0+ICJNaXJyb3JlZCAke2NhdGNoVXAubWlycm9yZWR9IG9mICR7Y2F0Y2hVcC50b3RhbH0iCn0K
+package com.android.shaftschematic.ui.screen
+
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.material3.ListItem
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.testTag
+import com.android.shaftschematic.data.SettingsStore
+import com.android.shaftschematic.io.BackupMirror
+import com.android.shaftschematic.util.launchPicker
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+
+/**
+ * Settings → Data → "Mirror saves to folder": pick a folder once, and every saved shaft is
+ * copied there as well — plus the "Mirror all now" catch-up row underneath it.
+ *
+ * These two rows are the feature's only status surface. Mirroring is deliberately silent while it
+ * works and stays silent when it fails — a save must never be interrupted by a backup problem —
+ * so the last attempt's result is reported here as quiet supporting text and nowhere else.
+ *
+ * The catch-up keeps its own status line rather than sharing the folder row's: it reports a whole
+ * run ("Mirrored 7 of 8"), while that line reports what the last single save did.
+ *
+ * "Stop mirroring" is the only thing that clears the stored folder. A revoked grant leaves the
+ * choice standing so re-granting the same folder resumes it.
+ */
+@Composable
+internal fun BackupMirrorSection(modifier: Modifier = Modifier) {
+    val ctx = LocalContext.current
+    val scope = rememberCoroutineScope()
+
+    val folderUri by SettingsStore.backupMirrorFolderUriFlow(ctx).collectAsState(initial = null)
+    val lastOutcome by BackupMirror.lastOutcome.collectAsState()
+    val catchUp by BackupMirror.catchUp.collectAsState()
+    var folderLabel by remember { mutableStateOf<String?>(null) }
+
+    LaunchedEffect(folderUri) {
+        folderLabel = folderUri?.let { uri ->
+            withContext(Dispatchers.IO) { BackupMirror.folderLabel(ctx, uri) }
+        }
+    }
+
+    val picker = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocumentTree()) { uri ->
+        if (uri != null) scope.launch { BackupMirror.selectFolder(ctx, uri) }
+    }
+
+    ListItem(
+        headlineContent = { Text("Mirror saves to folder") },
+        supportingContent = {
+            val label = folderLabel
+            when {
+                folderUri == null -> Text(
+                    "Off — pick a folder and every shaft you save is copied there too, " +
+                        "so the off-device backup is always current"
+                )
+                else -> Text(
+                    buildString {
+                        append("Copying every save to ‘${label ?: "the selected folder"}’")
+                        lastOutcome?.let { outcome ->
+                            when (outcome.status) {
+                                BackupMirror.Status.WROTE ->
+                                    append("\nLast copy: ${outcome.documentName}")
+                                BackupMirror.Status.RENAMED ->
+                                    append(
+                                        "\nRenamed in the folder: " +
+                                            "${outcome.previousName ?: "the old name"} → " +
+                                            outcome.documentName
+                                    )
+                                BackupMirror.Status.REMOVED ->
+                                    append("\nRemoved from the folder: ${outcome.documentName}")
+                                BackupMirror.Status.FAILED ->
+                                    append(
+                                        "\nThe folder copy of ${outcome.documentName} did not go " +
+                                            "through (${outcome.detail ?: "write failed"}). " +
+                                            "Your saved shaft is fine."
+                                    )
+                            }
+                        }
+                    },
+                    color =
+                        if (lastOutcome?.status == BackupMirror.Status.FAILED) {
+                            MaterialTheme.colorScheme.error
+                        } else {
+                            MaterialTheme.colorScheme.onSurfaceVariant
+                        },
+                )
+            }
+        },
+        trailingContent = {
+            if (folderUri != null) {
+                TextButton(
+                    onClick = { scope.launch { BackupMirror.clearFolder(ctx) } },
+                    modifier = Modifier.testTag("backup_mirror_clear"),
+                ) { Text("Stop") }
+            }
+        },
+        modifier = modifier
+            .fillMaxWidth()
+            .testTag("backup_mirror_row")
+            .clickable { picker.launchPicker(null, what = "mirror folder") },
+    )
+
+    // The catch-up. Only reachable once a folder is picked — there is nothing to catch up to
+    // otherwise — and it follows the Data section's own idiom: a clickable row with its result in
+    // the supporting line, no dialog.
+    if (folderUri != null) {
+        val running = catchUp?.running == true
+        val failedInLastRun = catchUp?.takeIf { !it.running }?.failed ?: 0
+        ListItem(
+            headlineContent = {
+                Text(
+                    "Mirror all now",
+                    color = if (running) MaterialTheme.colorScheme.onSurfaceVariant else Color.Unspecified,
+                )
+            },
+            supportingContent = {
+                Text(
+                    mirrorAllStatusText(catchUp),
+                    color =
+                        if (failedInLastRun > 0) {
+                            MaterialTheme.colorScheme.error
+                        } else {
+                            MaterialTheme.colorScheme.onSurfaceVariant
+                        },
+                )
+            },
+            modifier = Modifier
+                .fillMaxWidth()
+                .testTag("backup_mirror_all")
+                .clickable(enabled = !running) { BackupMirror.mirrorAllSavedDocuments(ctx) },
+        )
+    }
+}
+
+/**
+ * The catch-up row's supporting line: what it is for before a run, live counts during one, and
+ * the totals after. Failures are counted, never detailed — the per-document reasons are on the
+ * IO log, and the point of this line is that the saved documents themselves are unaffected.
+ */
+private fun mirrorAllStatusText(catchUp: BackupMirror.CatchUp?): String = when {
+    catchUp == null ->
+        "Copy every saved shaft to the folder now — catches up anything saved before you picked it"
+    catchUp.running ->
+        "Mirroring… ${catchUp.mirrored + catchUp.failed} of ${catchUp.total}"
+    catchUp.failed > 0 ->
+        "Mirrored ${catchUp.mirrored} of ${catchUp.total} — ${catchUp.failed} did not go through. " +
+            "Your saved shafts are fine."
+    else -> "Mirrored ${catchUp.mirrored} of ${catchUp.total}"
+}

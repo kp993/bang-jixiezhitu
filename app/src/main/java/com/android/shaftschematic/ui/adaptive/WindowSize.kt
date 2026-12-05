@@ -1,1 +1,48 @@
-Ly8gZmlsZTogYXBwL3NyYy9tYWluL2phdmEvY29tL2FuZHJvaWQvc2hhZnRzY2hlbWF0aWMvdWkvYWRhcHRpdmUvV2luZG93U2l6ZS5rdApwYWNrYWdlIGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnVpLmFkYXB0aXZlCgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5SZWFkT25seUNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucGxhdGZvcm0uTG9jYWxDb25maWd1cmF0aW9uCgovKioKICogVGhlIHdpbmRvdydzIHdpZHRoIGNsYXNzIOKAlCB0aGUgT05FIGF4aXMgZXZlcnkgYWRhcHRpdmUgbGF5b3V0IGRlY2lzaW9uIGluIHRoZSBhcHAga2V5cyBvbi4KICogVGhyZXNob2xkcyBhcmUgTWF0ZXJpYWwnczogdW5kZXIgNjAwIGRwIGEgcGhvbmUgKG9yIGEgdGFibGV0IGluIHNwbGl0IHNjcmVlbiksIDYwMOKAkzgzOSBkcCBhCiAqIHNtYWxsIHRhYmxldCBvciBhIGxhcmdlIHBob25lIGluIGxhbmRzY2FwZSwgODQwIGRwIGFuZCB1cCBhIHRhYmxldCB3aXRoIHJvb20gZm9yIHR3byBwYW5lcy4KICoKICogSGVpZ2h0IGlzIGRlbGliZXJhdGVseSBub3QgYSBjbGFzczogdGhlIGxheW91dHMgdGhhdCBjYXJlIGFib3V0IGl0ICh0aGUgcHJldmlldyB0dW5pbmcKICogc2hlZXQncyBwYWdlIHN0cmlwKSByZWFkIHRoZSByZWFsIGhlaWdodCBpbiBkcCBhdCB0aGVpciBvd24gc2l0ZS4KICoKICogU2VlIGBkb2NzL2NvbnRyYWN0cy9BZGFwdGl2ZS5tZGAuCiAqLwplbnVtIGNsYXNzIFdpbmRvd1dpZHRoQ2xhc3MgeyBDT01QQUNULCBNRURJVU0sIEVYUEFOREVEIH0KCi8qKiBNYXRlcmlhbCBicmVha3BvaW50OiBhdCBvciBhYm92ZSB0aGlzIHdpZHRoIHRoZSB3aW5kb3cgaXMgYXQgbGVhc3QgTUVESVVNLiAqLwpjb25zdCB2YWwgV0lORE9XX1dJRFRIX01FRElVTV9EUCA9IDYwMAoKLyoqIE1hdGVyaWFsIGJyZWFrcG9pbnQ6IGF0IG9yIGFib3ZlIHRoaXMgd2lkdGggdGhlIHdpbmRvdyBpcyBFWFBBTkRFRC4gKi8KY29uc3QgdmFsIFdJTkRPV19XSURUSF9FWFBBTkRFRF9EUCA9IDg0MAoKLyoqIFB1cmUgY2xhc3NpZmljYXRpb24gb2YgYSB3aW5kb3cgd2lkdGggaW4gZHAg4oCUIHVuaXQtdGVzdGVkOyB0aGUgY29tcG9zYWJsZSBiZWxvdyBpcyBhIHJlYWRlci4gKi8KZnVuIHdpbmRvd1dpZHRoQ2xhc3NGb3Iod2lkdGhEcDogSW50KTogV2luZG93V2lkdGhDbGFzcyA9IHdoZW4gewogICAgd2lkdGhEcCA+PSBXSU5ET1dfV0lEVEhfRVhQQU5ERURfRFAgLT4gV2luZG93V2lkdGhDbGFzcy5FWFBBTkRFRAogICAgd2lkdGhEcCA+PSBXSU5ET1dfV0lEVEhfTUVESVVNX0RQIC0+IFdpbmRvd1dpZHRoQ2xhc3MuTUVESVVNCiAgICBlbHNlIC0+IFdpbmRvd1dpZHRoQ2xhc3MuQ09NUEFDVAp9CgovKioKICogVGhlIGN1cnJlbnQgd2luZG93J3Mgd2lkdGggY2xhc3MsIHJlY29tcG9zaW5nIG9uIGV2ZXJ5IGNvbmZpZ3VyYXRpb24gY2hhbmdlIChyb3RhdGlvbiwKICogc3BsaXQtc2NyZWVuIHJlc2l6ZSwgZm9sZCkuIFJlYWRzIGBMb2NhbENvbmZpZ3VyYXRpb25gLCB3aGljaCBleGNsdWRlcyB0aGUgc3lzdGVtIGJhcnMsIHNvIGEKICogd2luZG93IGlzIGNsYXNzaWZpZWQgYnkgdGhlIHdpZHRoIHRoZSBjb250ZW50IGFjdHVhbGx5IGdldHMuCiAqLwpAQ29tcG9zYWJsZQpAUmVhZE9ubHlDb21wb3NhYmxlCmZ1biBjdXJyZW50V2luZG93V2lkdGhDbGFzcygpOiBXaW5kb3dXaWR0aENsYXNzID0KICAgIHdpbmRvd1dpZHRoQ2xhc3NGb3IoTG9jYWxDb25maWd1cmF0aW9uLmN1cnJlbnQuc2NyZWVuV2lkdGhEcCkKCi8qKgogKiBXaGV0aGVyIGEgc2NyZWVuIGxheXMgb3V0IGFzIFRXTyBQQU5FUyBzaWRlIGJ5IHNpZGUgKHByZXZpZXcgfCBjb250cm9scywgY2FudmFzIHwgbGlzdCkuCiAqIEVYUEFOREVEIG9ubHk6IGEgTUVESVVNIHdpbmRvdyBzcGxpdCBpbiB0d28gbGVhdmVzIGVhY2ggcGFuZSBuYXJyb3dlciB0aGFuIGEgcGhvbmUsIGFuZCB0aGUKICogY2Fyb3VzZWwgY2FyZHMgYW5kIHRoZSBzaGVldCBjb250cm9scyBhcmUgcGhvbmUtd2lkdGggZGVzaWducy4KICovCnZhbCBXaW5kb3dXaWR0aENsYXNzLnR3b1BhbmU6IEJvb2xlYW4gZ2V0KCkgPSB0aGlzID09IFdpbmRvd1dpZHRoQ2xhc3MuRVhQQU5ERUQK
+// file: app/src/main/java/com/android/shaftschematic/ui/adaptive/WindowSize.kt
+package com.android.shaftschematic.ui.adaptive
+
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.ReadOnlyComposable
+import androidx.compose.ui.platform.LocalConfiguration
+
+/**
+ * The window's width class — the ONE axis every adaptive layout decision in the app keys on.
+ * Thresholds are Material's: under 600 dp a phone (or a tablet in split screen), 600–839 dp a
+ * small tablet or a large phone in landscape, 840 dp and up a tablet with room for two panes.
+ *
+ * Height is deliberately not a class: the layouts that care about it (the preview tuning
+ * sheet's page strip) read the real height in dp at their own site.
+ *
+ * See `docs/contracts/Adaptive.md`.
+ */
+enum class WindowWidthClass { COMPACT, MEDIUM, EXPANDED }
+
+/** Material breakpoint: at or above this width the window is at least MEDIUM. */
+const val WINDOW_WIDTH_MEDIUM_DP = 600
+
+/** Material breakpoint: at or above this width the window is EXPANDED. */
+const val WINDOW_WIDTH_EXPANDED_DP = 840
+
+/** Pure classification of a window width in dp — unit-tested; the composable below is a reader. */
+fun windowWidthClassFor(widthDp: Int): WindowWidthClass = when {
+    widthDp >= WINDOW_WIDTH_EXPANDED_DP -> WindowWidthClass.EXPANDED
+    widthDp >= WINDOW_WIDTH_MEDIUM_DP -> WindowWidthClass.MEDIUM
+    else -> WindowWidthClass.COMPACT
+}
+
+/**
+ * The current window's width class, recomposing on every configuration change (rotation,
+ * split-screen resize, fold). Reads `LocalConfiguration`, which excludes the system bars, so a
+ * window is classified by the width the content actually gets.
+ */
+@Composable
+@ReadOnlyComposable
+fun currentWindowWidthClass(): WindowWidthClass =
+    windowWidthClassFor(LocalConfiguration.current.screenWidthDp)
+
+/**
+ * Whether a screen lays out as TWO PANES side by side (preview | controls, canvas | list).
+ * EXPANDED only: a MEDIUM window split in two leaves each pane narrower than a phone, and the
+ * carousel cards and the sheet controls are phone-width designs.
+ */
+val WindowWidthClass.twoPane: Boolean get() = this == WindowWidthClass.EXPANDED

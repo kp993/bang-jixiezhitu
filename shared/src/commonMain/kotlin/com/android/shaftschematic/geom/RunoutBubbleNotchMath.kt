@@ -1,1 +1,131 @@
-Ly8gZmlsZTogc2hhcmVkL3NyYy9jb21tb25NYWluL2tvdGxpbi9jb20vYW5kcm9pZC9zaGFmdHNjaGVtYXRpYy9nZW9tL1J1bm91dEJ1YmJsZU5vdGNoTWF0aC5rdApwYWNrYWdlIGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLmdlb20KCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbC5TaGFmdFNwZWMKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLmRhdHVtS2V5d2F5SG9zdElkCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbC5tYXhEaWFNbQppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudXRpbC5tYXRoVG9EZWdyZWVzCmltcG9ydCBrb3RsaW4ubWF0aC5hc2luCgovKioKICogUnVub3V0IGJ1YmJsZSBrZXl3YXkgbm90Y2gg4oCUIHRoZSAxMi1vJ2Nsb2NrIHJlZmVyZW5jZSBtYXJrZXIgZXZlcnkgcnVub3V0IGJ1YmJsZSBjYXJyaWVzLAogKiBzaXplZCBhdCB0aGUgcHJvcG9ydGlvbiBvZiB0aGUgU0hBRlQnUyBPV04ga2V5d2F5IChvbi1kZXZpY2UgcmVxdWVzdDogdGhlIG5vdGNoIHJlYWQgYXMgZmFyCiAqIGxhcmdlciB0aGFuIGEgcmVhbCBrZXl3YXkpLgogKgogKiBUaGUgYnViYmxlIGNpcmNsZSBpcyByZWFkIGFzIHRoZSBzaGFmdCdzIGNyb3NzLXNlY3Rpb24gYXQgYnViYmxlIHNjYWxlLCBzbyBhIGtleXdheSBvZiB3aWR0aCBXCiAqIGFuZCBkZXB0aCBEIG9uIGEgaG9zdCBvZiBkaWFtZXRlciDDmCBkcmF3cyBhcyBhIHNsb3Qgd2hvc2UgZnVsbCB3aWR0aCBpcyB0aGUgY2hvcmQgVyBvbiBhIGNpcmNsZQogKiBvZiBkaWFtZXRlciDDmCwgYDJyIMK3IChXL8OYKWAsIGFuZCB3aG9zZSBkZXB0aCBmcm9tIHRoZSByaW0gaXMgYDJyIMK3IChEL8OYKWAg4oCUIHRoZSB3YXkgdGhlIHNob3AKICogbWVhc3VyZXMga2V5c2VhdCBkZXB0aC4gT05FIHByb3BvcnRpb24gcGVyIHNoZWV0IChbc2hlZXRLZXl3YXlQcm9wb3J0aW9uXSk6IHRoZSBub3RjaCBpcyB0aGUKICogcmVmZXJlbmNlIG1hcmtlciwgbm90IGEgcGVyLXN0YXRpb24gZmVhdHVyZSwgc28gZXZlcnkgYnViYmxlIG9uIGEgc2hlZXQgc2hvd3MgdGhlIHNhbWUgbm90Y2gsCiAqIGluY2x1ZGluZyBhIHN0YXRpb24gb24gYSBjb21wb25lbnQgd2l0aCBubyBrZXl3YXkgb2YgaXRzIG93bi4KICoKICogUHVyZSwgbm8gQW5kcm9pZCBvciBDb21wb3NlIGltcG9ydHM6IGJvdGggYnViYmxlIGRyYXcgc2l0ZXMg4oCUIGBSdW5vdXRSb3V0ZS5kcmF3UnVub3V0QnViYmxlUmluZ2AKICogKGNhbnZhcykgYW5kIGBSdW5vdXRQZGZDb21wb3Nlci5kcmF3UnVub3V0QnViYmxlUmluZ1BkZmAgKFBERikg4oCUIGRyYXcgZnJvbSBbYnViYmxlS2V5d2F5Tm90Y2hdLAogKiBzbyB0aGUgZWRpdG9yIHByZXZpZXcgYW5kIHRoZSBwcmludGVkIHNoZWV0IGNhbm5vdCBkaXNhZ3JlZS4gVGhlIGNvdXBsaW5nIGVuZCB2aWV3J3MgaHViIGtleXNlYXQKICogKGBDb3VwbGluZ0ZhY2VNYXRoYCkgaXMgYSBkaWZmZXJlbnQgb2JqZWN0IGFuZCBkb2VzIG5vdCByZWFkIHRoaXMgZmlsZS4KICovCgovKiogRmFsbGJhY2sgVy/DmCB3aGVuIHRoZSBzaGFmdCBjYXJyaWVzIG5vIGtleXdheTogdGhlIHN0YW5kYXJkIHNxdWFyZSBrZXksIFcgPSDDmC80LiAqLwpjb25zdCB2YWwgQlVCQkxFX05PVENIX0ZBTExCQUNLX1dJRFRIX09WRVJfRElBID0gMC4yNWYKCi8qKiBGYWxsYmFjayBEL8OYIHdoZW4gdGhlIHNoYWZ0IGNhcnJpZXMgbm8ga2V5d2F5OiB0aGUgc3RhbmRhcmQgc3F1YXJlIGtleSwgRCA9IMOYLzguICovCmNvbnN0IHZhbCBCVUJCTEVfTk9UQ0hfRkFMTEJBQ0tfREVQVEhfT1ZFUl9ESUEgPSAwLjEyNWYKCi8qKgogKiBIYWxmLXdpZHRoIGZsb29yIGluIHJpbmcgc3Ryb2tlcy4gQmVsb3cgMS41IHN0cm9rZXMgdGhlIHR3byB3YWxscyBsZWF2ZSBubyBkYXlsaWdodCBiZXR3ZWVuCiAqIHRoZW0gYW5kIHRoZSBzbG90IHJlYWRzIGFzIG9uZSB0aGljayBsaW5lLgogKi8KY29uc3QgdmFsIEJVQkJMRV9OT1RDSF9NSU5fSEFMRl9TVFJPS0VTID0gMS41ZgoKLyoqIEhhbGYtd2lkdGggZmxvb3IgYXMgYSBmcmFjdGlvbiBvZiB0aGUgYnViYmxlIHJhZGl1cywgZm9yIGEgcmluZyBkcmF3biB3aXRoIGEgaGFpcmxpbmUgc3Ryb2tlLiAqLwpjb25zdCB2YWwgQlVCQkxFX05PVENIX01JTl9IQUxGX0ZSQUNfT0ZfUiA9IDAuMDZmCgovKioKICogSGFsZi13aWR0aCBjYXAgYXMgYSBmcmFjdGlvbiBvZiB0aGUgYnViYmxlIHJhZGl1cy4gQSB3aWRlciBtb3V0aCBlYXRzIHNvIG11Y2ggb2YgdGhlIHRvcCBhcmMKICogdGhhdCB0aGUgcmluZyBzdG9wcyByZWFkaW5nIGFzIGEgY2lyY2xlLgogKi8KY29uc3QgdmFsIEJVQkJMRV9OT1RDSF9NQVhfSEFMRl9GUkFDX09GX1IgPSAwLjM1ZgoKLyoqCiAqIERlcHRoIGZsb29yIGluIHJpbmcgc3Ryb2tlcy4gVGhyZWUgc3Ryb2tlcyBsZWF2ZSBhYm91dCB0d28gc3Ryb2tlcyBvZiBkYXlsaWdodCBiZXR3ZWVuIHRoZQogKiBzbG90IGZsb29yIGFuZCB0aGUgcmltIGVuZHM7IGF0IHR3byAob25lIHN0cm9rZSBvZiBkYXlsaWdodCkgdGhlIGZsb29yIGxpbmUgbWVyZ2VzIGludG8gdGhlCiAqIGJyb2tlbiByaW0gb24gdGhlIGRlZmF1bHQgMjMgcHQgc2hlZXQgYnViYmxlIGFuZCB0aGUgbm90Y2ggcmVhZHMgYXMgYSBudWIgb24gdGhlIHJpbmcgcmF0aGVyCiAqIHRoYW4gYSBzbG90LiBNb3N0IHJlYWwga2V5d2F5cyAoMsK3RC/DmCDiiYggMC4xM+KAkzAuMTUgcikgZmFsbCB1bmRlciB0aGlzIGZsb29yIGF0IHRoZSBkZWZhdWx0CiAqIGJ1YmJsZSBzY2FsZSwgc28gdGhlIHByaW50ZWQgZGVwdGggaXMgdGhlIGZsb29yIHRoZXJlIGFuZCBncm93cyB0byB0aGUgdHJ1ZSBwcm9wb3J0aW9uIG9uCiAqIGxhcmdlciBidWJibGVzLgogKi8KY29uc3QgdmFsIEJVQkJMRV9OT1RDSF9NSU5fREVQVEhfU1RST0tFUyA9IDNmCgovKioKICogRGVwdGggY2FwIGFzIGEgZnJhY3Rpb24gb2YgdGhlIGJ1YmJsZSByYWRpdXMuIFRoZSBUSVIgdmFsdWUgc2l0cyBjZW50cmVkIGluIHRoZSBidWJibGUgYXQKICogMC42MCByIHRhbGw7IGEgZGVlcGVyIHNsb3QgcnVucyBpdHMgZmxvb3IgaW50byB0aGUgdmFsdWUuCiAqLwpjb25zdCB2YWwgQlVCQkxFX05PVENIX01BWF9ERVBUSF9GUkFDX09GX1IgPSAwLjUwZgoKLyoqCiAqIE9uZSBidWJibGUncyBrZXl3YXkgbm90Y2gsIGluIHRoZSBkcmF3IHNpdGUncyBvd24gdW5pdHMgKHB0IG9uIHRoZSBzaGVldCwgcHggb24gdGhlIGNhbnZhcykuCiAqCiAqIEBwcm9wZXJ0eSBzbG90SGFsZiBoYWxmIHRoZSBzbG90J3Mgd2lkdGgsIG1lYXN1cmVkIGZyb20gdGhlIGJ1YmJsZSdzIHZlcnRpY2FsIGNlbnRyZWxpbmUuCiAqIEBwcm9wZXJ0eSBzbG90RGVwdGggc2xvdCBkZXB0aCBmcm9tIHRoZSBwb2ludHMgd2hlcmUgaXRzIHdhbGxzIG1lZXQgdGhlIHJpbS4KICogQHByb3BlcnR5IGdhcERlZyBoYWxmLWFuZ2xlIG9mIHRoZSByaW0gZ2FwIHRoZSBzbG90IG1vdXRoIGJyZWFrcywgbWVhc3VyZWQgZnJvbSAxMiBvJ2Nsb2NrIOKAlAogKiAgIGBhc2luKHNsb3RIYWxmIC8gcilgLCBzbyB0aGUgd2FsbHMgc3RhcnQgZXhhY3RseSBvbiB0aGUgcmltLgogKi8KZGF0YSBjbGFzcyBCdWJibGVLZXl3YXlOb3RjaCgKICAgIHZhbCBzbG90SGFsZjogRmxvYXQsCiAgICB2YWwgc2xvdERlcHRoOiBGbG9hdCwKICAgIHZhbCBnYXBEZWc6IEZsb2F0LAopCgovKioKICogVGhlIG5vdGNoIGZvciBhIGJ1YmJsZSBvZiByYWRpdXMgW3JdIHdob3NlIHJpbmcgc3Ryb2tlcyBhdCBbc3Ryb2tlXSwgYXQgdGhlIGtleXdheSBwcm9wb3J0aW9uCiAqIFt3aWR0aE92ZXJEaWFdIChXL8OYKSBhbmQgW2RlcHRoT3ZlckRpYV0gKEQvw5gpIOKAlCBub3JtYWxseSBbc2hlZXRLZXl3YXlQcm9wb3J0aW9uXS4KICoKICogUHJvcG9ydGlvbiBmaXJzdCwgbGVnaWJpbGl0eSBjbGFtcHMgYWZ0ZXI6CiAqIC0gYHNsb3RIYWxmID0gciDCtyBXL8OYYCwgY2xhbXBlZCB0byBgW21heCgxLjUgwrcgc3Ryb2tlLCAwLjA2IHIpLCAwLjM1IHJdYDsKICogLSBgc2xvdERlcHRoID0gMnIgwrcgRC/DmGAsIGNsYW1wZWQgdG8gYFszIMK3IHN0cm9rZSwgMC41MCByXWAuCiAqCiAqIFRoZSBmbG9vcnMgYXJlIHNhZmUgZm9yIHRoZSBzYW1lIHJlYXNvbiB0aGUgYmxlbmQtd2lkdGggZmxvb3IgaXM6IHRoZSBub3RjaCBwcmludHMgbm8gbnVtYmVyLAogKiBzbyBhbiBlbmxhcmdlZCBub3RjaCBjYW4gbmV2ZXIgcmVhY2ggYSBtYWNoaW5pc3QgYXMgYSBkaW1lbnNpb24uIEEgY2FwIHdpbnMgb3ZlciBhIGZsb29yIHdoZW4KICogdGhlIHR3byBjcm9zcyAoYSB0aW55IGJ1YmJsZSB3aXRoIGEgaGVhdnkgc3Ryb2tlKSwgc28gdGhlIHJpbmcgYWx3YXlzIHN1cnZpdmVzLgogKi8KZnVuIGJ1YmJsZUtleXdheU5vdGNoKAogICAgcjogRmxvYXQsCiAgICB3aWR0aE92ZXJEaWE6IEZsb2F0LAogICAgZGVwdGhPdmVyRGlhOiBGbG9hdCwKICAgIHN0cm9rZTogRmxvYXQsCik6IEJ1YmJsZUtleXdheU5vdGNoIHsKICAgIGlmIChyIDw9IDBmKSByZXR1cm4gQnViYmxlS2V5d2F5Tm90Y2goMGYsIDBmLCAwZikKICAgIHZhbCBoYWxmRmxvb3IgPSBtYXhPZihCVUJCTEVfTk9UQ0hfTUlOX0hBTEZfU1RST0tFUyAqIHN0cm9rZSwgQlVCQkxFX05PVENIX01JTl9IQUxGX0ZSQUNfT0ZfUiAqIHIpCiAgICB2YWwgaGFsZkNhcCA9IEJVQkJMRV9OT1RDSF9NQVhfSEFMRl9GUkFDX09GX1IgKiByCiAgICB2YWwgc2xvdEhhbGYgPSBtaW5PZihtYXhPZihyICogd2lkdGhPdmVyRGlhLCBoYWxmRmxvb3IpLCBoYWxmQ2FwKQoKICAgIHZhbCBkZXB0aEZsb29yID0gQlVCQkxFX05PVENIX01JTl9ERVBUSF9TVFJPS0VTICogc3Ryb2tlCiAgICB2YWwgZGVwdGhDYXAgPSBCVUJCTEVfTk9UQ0hfTUFYX0RFUFRIX0ZSQUNfT0ZfUiAqIHIKICAgIHZhbCBzbG90RGVwdGggPSBtaW5PZihtYXhPZigyZiAqIHIgKiBkZXB0aE92ZXJEaWEsIGRlcHRoRmxvb3IpLCBkZXB0aENhcCkKCiAgICB2YWwgZ2FwRGVnID0gbWF0aFRvRGVncmVlcyhhc2luKChzbG90SGFsZiAvIHIpLmNvZXJjZUluKDBmLCAxZikudG9Eb3VibGUoKSkpLnRvRmxvYXQoKQogICAgcmV0dXJuIEJ1YmJsZUtleXdheU5vdGNoKHNsb3RIYWxmLCBzbG90RGVwdGgsIGdhcERlZykKfQoKLyoqCiAqIFRoZSAoVy/DmCwgRC/DmCkgcHJvcG9ydGlvbiBldmVyeSBidWJibGUgb24gYSBzaGVldCBvZiBbc3BlY10gZHJhd3MgaXRzIG5vdGNoIGF0LgogKgogKiBUaGUga2V5d2F5IGlzIHRoZSBzaGFmdCdzIGRhdHVtIGtleXdheSDigJQgdGhlIEFGVC1tb3N0IG9uZSAoW2RhdHVtS2V5d2F5SG9zdElkXSwgdGhlIHNhbWUgcGljawogKiB0aGUgY2xvY2tpbmcgbm90ZXMgbWFrZSkuIFRoZSBob3N0IMOYIGlzIGEgdGFwZXIncyBMQVJHRS1lbmQgw5ggKHRoZSBrZXkgc2l0cyBhdCB0aGUgbGFyZ2UgZW5kKQogKiBvciBhIGJvZHkncyDDmC4gQSBzaGFmdCB3aXRoIG5vIGtleXdheSwgb3IgYSBob3N0IHdpdGggbm8gw5ggeWV0LCB0YWtlcyB0aGUgc3RhbmRhcmQgc3F1YXJlLWtleQogKiBwcm9wb3J0aW9uIChbQlVCQkxFX05PVENIX0ZBTExCQUNLX1dJRFRIX09WRVJfRElBXSwgW0JVQkJMRV9OT1RDSF9GQUxMQkFDS19ERVBUSF9PVkVSX0RJQV0pLgogKgogKiBEcmF3LW9ubHk6IHJlYWRzIHRoZSBzdG9yZWQga2V5d2F5LCBuZXZlciB3cml0ZXMgaXQuCiAqLwpmdW4gc2hlZXRLZXl3YXlQcm9wb3J0aW9uKHNwZWM6IFNoYWZ0U3BlYyk6IFBhaXI8RmxvYXQsIEZsb2F0PiB7CiAgICB2YWwgZmFsbGJhY2sgPSBCVUJCTEVfTk9UQ0hfRkFMTEJBQ0tfV0lEVEhfT1ZFUl9ESUEgdG8gQlVCQkxFX05PVENIX0ZBTExCQUNLX0RFUFRIX09WRVJfRElBCiAgICB2YWwgaG9zdElkID0gc3BlYy5kYXR1bUtleXdheUhvc3RJZCgpID86IHJldHVybiBmYWxsYmFjawogICAgdmFsICh3aWR0aE1tLCBkZXB0aE1tLCBob3N0RGlhTW0pID0KICAgICAgICBzcGVjLnRhcGVycy5maXJzdE9yTnVsbCB7IGl0LmlkID09IGhvc3RJZCB9CiAgICAgICAgICAgID8ubGV0IHsgVHJpcGxlKGl0LmtleXdheVdpZHRoTW0sIGl0LmtleXdheURlcHRoTW0sIGl0Lm1heERpYU1tKSB9CiAgICAgICAgICAgID86IHNwZWMuYm9kaWVzLmZpcnN0T3JOdWxsIHsgaXQuaWQgPT0gaG9zdElkIH0KICAgICAgICAgICAgICAgID8ubGV0IHsgVHJpcGxlKGl0LmtleXdheVdpZHRoTW0sIGl0LmtleXdheURlcHRoTW0sIGl0LmRpYU1tKSB9CiAgICAgICAgICAgID86IHJldHVybiBmYWxsYmFjawogICAgaWYgKGhvc3REaWFNbSA8PSAwZikgcmV0dXJuIGZhbGxiYWNrCiAgICByZXR1cm4gKHdpZHRoTW0gLyBob3N0RGlhTW0pIHRvIChkZXB0aE1tIC8gaG9zdERpYU1tKQp9Cg==
+// file: shared/src/commonMain/kotlin/com/android/shaftschematic/geom/RunoutBubbleNotchMath.kt
+package com.android.shaftschematic.geom
+
+import com.android.shaftschematic.model.ShaftSpec
+import com.android.shaftschematic.model.datumKeywayHostId
+import com.android.shaftschematic.model.maxDiaMm
+import com.android.shaftschematic.util.mathToDegrees
+import kotlin.math.asin
+
+/**
+ * Runout bubble keyway notch — the 12-o'clock reference marker every runout bubble carries,
+ * sized at the proportion of the SHAFT'S OWN keyway (on-device request: the notch read as far
+ * larger than a real keyway).
+ *
+ * The bubble circle is read as the shaft's cross-section at bubble scale, so a keyway of width W
+ * and depth D on a host of diameter Ø draws as a slot whose full width is the chord W on a circle
+ * of diameter Ø, `2r · (W/Ø)`, and whose depth from the rim is `2r · (D/Ø)` — the way the shop
+ * measures keyseat depth. ONE proportion per sheet ([sheetKeywayProportion]): the notch is the
+ * reference marker, not a per-station feature, so every bubble on a sheet shows the same notch,
+ * including a station on a component with no keyway of its own.
+ *
+ * Pure, no Android or Compose imports: both bubble draw sites — `RunoutRoute.drawRunoutBubbleRing`
+ * (canvas) and `RunoutPdfComposer.drawRunoutBubbleRingPdf` (PDF) — draw from [bubbleKeywayNotch],
+ * so the editor preview and the printed sheet cannot disagree. The coupling end view's hub keyseat
+ * (`CouplingFaceMath`) is a different object and does not read this file.
+ */
+
+/** Fallback W/Ø when the shaft carries no keyway: the standard square key, W = Ø/4. */
+const val BUBBLE_NOTCH_FALLBACK_WIDTH_OVER_DIA = 0.25f
+
+/** Fallback D/Ø when the shaft carries no keyway: the standard square key, D = Ø/8. */
+const val BUBBLE_NOTCH_FALLBACK_DEPTH_OVER_DIA = 0.125f
+
+/**
+ * Half-width floor in ring strokes. Below 1.5 strokes the two walls leave no daylight between
+ * them and the slot reads as one thick line.
+ */
+const val BUBBLE_NOTCH_MIN_HALF_STROKES = 1.5f
+
+/** Half-width floor as a fraction of the bubble radius, for a ring drawn with a hairline stroke. */
+const val BUBBLE_NOTCH_MIN_HALF_FRAC_OF_R = 0.06f
+
+/**
+ * Half-width cap as a fraction of the bubble radius. A wider mouth eats so much of the top arc
+ * that the ring stops reading as a circle.
+ */
+const val BUBBLE_NOTCH_MAX_HALF_FRAC_OF_R = 0.35f
+
+/**
+ * Depth floor in ring strokes. Three strokes leave about two strokes of daylight between the
+ * slot floor and the rim ends; at two (one stroke of daylight) the floor line merges into the
+ * broken rim on the default 23 pt sheet bubble and the notch reads as a nub on the ring rather
+ * than a slot. Most real keyways (2·D/Ø ≈ 0.13–0.15 r) fall under this floor at the default
+ * bubble scale, so the printed depth is the floor there and grows to the true proportion on
+ * larger bubbles.
+ */
+const val BUBBLE_NOTCH_MIN_DEPTH_STROKES = 3f
+
+/**
+ * Depth cap as a fraction of the bubble radius. The TIR value sits centred in the bubble at
+ * 0.60 r tall; a deeper slot runs its floor into the value.
+ */
+const val BUBBLE_NOTCH_MAX_DEPTH_FRAC_OF_R = 0.50f
+
+/**
+ * One bubble's keyway notch, in the draw site's own units (pt on the sheet, px on the canvas).
+ *
+ * @property slotHalf half the slot's width, measured from the bubble's vertical centreline.
+ * @property slotDepth slot depth from the points where its walls meet the rim.
+ * @property gapDeg half-angle of the rim gap the slot mouth breaks, measured from 12 o'clock —
+ *   `asin(slotHalf / r)`, so the walls start exactly on the rim.
+ */
+data class BubbleKeywayNotch(
+    val slotHalf: Float,
+    val slotDepth: Float,
+    val gapDeg: Float,
+)
+
+/**
+ * The notch for a bubble of radius [r] whose ring strokes at [stroke], at the keyway proportion
+ * [widthOverDia] (W/Ø) and [depthOverDia] (D/Ø) — normally [sheetKeywayProportion].
+ *
+ * Proportion first, legibility clamps after:
+ * - `slotHalf = r · W/Ø`, clamped to `[max(1.5 · stroke, 0.06 r), 0.35 r]`;
+ * - `slotDepth = 2r · D/Ø`, clamped to `[3 · stroke, 0.50 r]`.
+ *
+ * The floors are safe for the same reason the blend-width floor is: the notch prints no number,
+ * so an enlarged notch can never reach a machinist as a dimension. A cap wins over a floor when
+ * the two cross (a tiny bubble with a heavy stroke), so the ring always survives.
+ */
+fun bubbleKeywayNotch(
+    r: Float,
+    widthOverDia: Float,
+    depthOverDia: Float,
+    stroke: Float,
+): BubbleKeywayNotch {
+    if (r <= 0f) return BubbleKeywayNotch(0f, 0f, 0f)
+    val halfFloor = maxOf(BUBBLE_NOTCH_MIN_HALF_STROKES * stroke, BUBBLE_NOTCH_MIN_HALF_FRAC_OF_R * r)
+    val halfCap = BUBBLE_NOTCH_MAX_HALF_FRAC_OF_R * r
+    val slotHalf = minOf(maxOf(r * widthOverDia, halfFloor), halfCap)
+
+    val depthFloor = BUBBLE_NOTCH_MIN_DEPTH_STROKES * stroke
+    val depthCap = BUBBLE_NOTCH_MAX_DEPTH_FRAC_OF_R * r
+    val slotDepth = minOf(maxOf(2f * r * depthOverDia, depthFloor), depthCap)
+
+    val gapDeg = mathToDegrees(asin((slotHalf / r).coerceIn(0f, 1f).toDouble())).toFloat()
+    return BubbleKeywayNotch(slotHalf, slotDepth, gapDeg)
+}
+
+/**
+ * The (W/Ø, D/Ø) proportion every bubble on a sheet of [spec] draws its notch at.
+ *
+ * The keyway is the shaft's datum keyway — the AFT-most one ([datumKeywayHostId], the same pick
+ * the clocking notes make). The host Ø is a taper's LARGE-end Ø (the key sits at the large end)
+ * or a body's Ø. A shaft with no keyway, or a host with no Ø yet, takes the standard square-key
+ * proportion ([BUBBLE_NOTCH_FALLBACK_WIDTH_OVER_DIA], [BUBBLE_NOTCH_FALLBACK_DEPTH_OVER_DIA]).
+ *
+ * Draw-only: reads the stored keyway, never writes it.
+ */
+fun sheetKeywayProportion(spec: ShaftSpec): Pair<Float, Float> {
+    val fallback = BUBBLE_NOTCH_FALLBACK_WIDTH_OVER_DIA to BUBBLE_NOTCH_FALLBACK_DEPTH_OVER_DIA
+    val hostId = spec.datumKeywayHostId() ?: return fallback
+    val (widthMm, depthMm, hostDiaMm) =
+        spec.tapers.firstOrNull { it.id == hostId }
+            ?.let { Triple(it.keywayWidthMm, it.keywayDepthMm, it.maxDiaMm) }
+            ?: spec.bodies.firstOrNull { it.id == hostId }
+                ?.let { Triple(it.keywayWidthMm, it.keywayDepthMm, it.diaMm) }
+            ?: return fallback
+    if (hostDiaMm <= 0f) return fallback
+    return (widthMm / hostDiaMm) to (depthMm / hostDiaMm)
+}

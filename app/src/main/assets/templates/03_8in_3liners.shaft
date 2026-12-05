@@ -1,1 +1,79 @@
-ewogICJ2ZXJzaW9uIjogMSwKICAicHJlZmVycmVkX3VuaXQiOiAiSU5DSEVTIiwKICAidW5pdF9sb2NrZWQiOiB0cnVlLAogICJqb2JfbnVtYmVyIjogIiIsCiAgImN1c3RvbWVyIjogIiIsCiAgInZlc3NlbCI6ICIiLAogICJzaGFmdF9wb3NpdGlvbiI6ICJPVEhFUiIsCiAgIm5vdGVzIjogIiIsCiAgInN0YXRpb25faW50ZXJ2YWxfdmVyc2lvbiI6IDEsCiAgInNwZWMiOiB7CiAgICAib3ZlcmFsbExlbmd0aE1tIjogNTQwMC4wLAogICAgImJvZGllcyI6IFsKICAgICAgewogICAgICAgICJpZCI6ICJ0cGw4LWIxIiwKICAgICAgICAic3RhcnRGcm9tQWZ0TW0iOiA2MDkuNiwKICAgICAgICAibGVuZ3RoTW0iOiA0MTgwLjgsCiAgICAgICAgImRpYU1tIjogMjAzLjIKICAgICAgfQogICAgXSwKICAgICJ0YXBlcnMiOiBbCiAgICAgIHsKICAgICAgICAiaWQiOiAidHBsOC10MSIsCiAgICAgICAgInN0YXJ0RnJvbUFmdE1tIjogMTUyLjQsCiAgICAgICAgImxlbmd0aE1tIjogNDU3LjIsCiAgICAgICAgInN0YXJ0RGlhTW0iOiAxNjUuMSwKICAgICAgICAiZW5kRGlhTW0iOiAyMDMuMiwKICAgICAgICAia2V5d2F5V2lkdGhNbSI6IDM4LjEsCiAgICAgICAgImtleXdheURlcHRoTW0iOiAxMi43LAogICAgICAgICJrZXl3YXlMZW5ndGhNbSI6IDM4MS4wLAogICAgICAgICJrZXl3YXlTcG9vbmVkIjogZmFsc2UsCiAgICAgICAgInRhcGVyUmF0ZVRleHQiOiAiMToxMiIKICAgICAgfSwKICAgICAgewogICAgICAgICJpZCI6ICJ0cGw4LXQyIiwKICAgICAgICAic3RhcnRGcm9tQWZ0TW0iOiA0NzkwLjQsCiAgICAgICAgImxlbmd0aE1tIjogNjA5LjYsCiAgICAgICAgInN0YXJ0RGlhTW0iOiAyMDMuMiwKICAgICAgICAiZW5kRGlhTW0iOiAxNjUuMSwKICAgICAgICAia2V5d2F5V2lkdGhNbSI6IDM4LjEsCiAgICAgICAgImtleXdheURlcHRoTW0iOiAxMi43LAogICAgICAgICJrZXl3YXlMZW5ndGhNbSI6IDM4MS4wLAogICAgICAgICJrZXl3YXlTcG9vbmVkIjogZmFsc2UsCiAgICAgICAgInRhcGVyUmF0ZVRleHQiOiAiMToxNiIKICAgICAgfQogICAgXSwKICAgICJ0aHJlYWRzIjogWwogICAgICB7CiAgICAgICAgImlkIjogInRwbDgtdGgxIiwKICAgICAgICAic3RhcnRGcm9tQWZ0TW0iOiAwLjAsCiAgICAgICAgIm1ham9yRGlhTW0iOiAxNjUuMSwKICAgICAgICAicGl0Y2hNbSI6IDguNDY2NywKICAgICAgICAibGVuZ3RoTW0iOiAxNTIuNCwKICAgICAgICAiZXhjbHVkZUZyb21PQUwiOiB0cnVlLAogICAgICAgICJ0cGkiOiAzLjAKICAgICAgfQogICAgXSwKICAgICJsaW5lcnMiOiBbCiAgICAgIHsKICAgICAgICAiaWQiOiAidHBsOC1sMSIsCiAgICAgICAgInN0YXJ0TW1QaHlzaWNhbCI6IDEwMDAuMCwKICAgICAgICAibGVuZ3RoTW0iOiA2MDAuMCwKICAgICAgICAib2RNbSI6IDIwOS41NQogICAgICB9LAogICAgICB7CiAgICAgICAgImlkIjogInRwbDgtbDIiLAogICAgICAgICJzdGFydE1tUGh5c2ljYWwiOiAyNDAwLjAsCiAgICAgICAgImxlbmd0aE1tIjogNjAwLjAsCiAgICAgICAgIm9kTW0iOiAyMDkuNTUKICAgICAgfSwKICAgICAgewogICAgICAgICJpZCI6ICJ0cGw4LWwzIiwKICAgICAgICAic3RhcnRNbVBoeXNpY2FsIjogMzgwMC4wLAogICAgICAgICJsZW5ndGhNbSI6IDYwMC4wLAogICAgICAgICJvZE1tIjogMjA5LjU1CiAgICAgIH0KICAgIF0KICB9Cn0K
+{
+  "version": 1,
+  "preferred_unit": "INCHES",
+  "unit_locked": true,
+  "job_number": "",
+  "customer": "",
+  "vessel": "",
+  "shaft_position": "OTHER",
+  "notes": "",
+  "station_interval_version": 1,
+  "spec": {
+    "overallLengthMm": 5400.0,
+    "bodies": [
+      {
+        "id": "tpl8-b1",
+        "startFromAftMm": 609.6,
+        "lengthMm": 4180.8,
+        "diaMm": 203.2
+      }
+    ],
+    "tapers": [
+      {
+        "id": "tpl8-t1",
+        "startFromAftMm": 152.4,
+        "lengthMm": 457.2,
+        "startDiaMm": 165.1,
+        "endDiaMm": 203.2,
+        "keywayWidthMm": 38.1,
+        "keywayDepthMm": 12.7,
+        "keywayLengthMm": 381.0,
+        "keywaySpooned": false,
+        "taperRateText": "1:12"
+      },
+      {
+        "id": "tpl8-t2",
+        "startFromAftMm": 4790.4,
+        "lengthMm": 609.6,
+        "startDiaMm": 203.2,
+        "endDiaMm": 165.1,
+        "keywayWidthMm": 38.1,
+        "keywayDepthMm": 12.7,
+        "keywayLengthMm": 381.0,
+        "keywaySpooned": false,
+        "taperRateText": "1:16"
+      }
+    ],
+    "threads": [
+      {
+        "id": "tpl8-th1",
+        "startFromAftMm": 0.0,
+        "majorDiaMm": 165.1,
+        "pitchMm": 8.4667,
+        "lengthMm": 152.4,
+        "excludeFromOAL": true,
+        "tpi": 3.0
+      }
+    ],
+    "liners": [
+      {
+        "id": "tpl8-l1",
+        "startMmPhysical": 1000.0,
+        "lengthMm": 600.0,
+        "odMm": 209.55
+      },
+      {
+        "id": "tpl8-l2",
+        "startMmPhysical": 2400.0,
+        "lengthMm": 600.0,
+        "odMm": 209.55
+      },
+      {
+        "id": "tpl8-l3",
+        "startMmPhysical": 3800.0,
+        "lengthMm": 600.0,
+        "odMm": 209.55
+      }
+    ]
+  }
+}

@@ -1,1 +1,56 @@
-Ly8gZmlsZTogc2hhcmVkL3NyYy9jb21tb25NYWluL2tvdGxpbi9jb20vYW5kcm9pZC9zaGFmdHNjaGVtYXRpYy9nZW9tL0JyZWFrR2x5cGhNYXRoLmt0CnBhY2thZ2UgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2VvbQoKaW1wb3J0IGtvdGxpbi5tYXRoLnNxcnQKCi8qKgogKiBSZWFjaCBvZiB0aGUgcm91bmQtc3RvY2sgUy1icmVhayBnbHlwaCwgYXMgcHVyZSBudW1iZXJzLgogKgogKiBUaGUgZ2x5cGggaXRzZWxmIGlzIGRyYXduIGluIGBwZGYvQnJlYWtTeW1ib2wua3RgIChgZHJhd0JyZWFrRWRnZWAsIFBERikgYW5kCiAqIGB1aS9zY3JlZW4vTGluZXJXZWFyRGV0YWlsLmt0YCAoYGRyYXdCcmVha0VkZ2VDb21wb3NlYCwgY2FudmFzIHBvcnQpOyB0aGVzZSBjb25zdGFudHMgZGVzY3JpYmUKICogaG93IGZhciBpdHMgY3VydmVzIHJlYWNoIGhvcml6b250YWxseSwgc28gbGF5b3V0IGNvZGUgaW4gYW55IHBhY2thZ2Ug4oCUIGBnZW9tYCBpbmNsdWRlZCwgd2hpY2gKICogbXVzdCBuZXZlciBpbXBvcnQgYHBkZmAgb3IgYHVpYCDigJQgY2FuIHJlc2VydmUgcm9vbSBmb3IgaXQuIFRoZXkgYXJlIGRlcml2ZWQgZnJvbSB0aGUgZ2x5cGgncwogKiBjdWJpYyBjb250cm9sIGdlb21ldHJ5OiBjaGFuZ2luZyB0aGF0IGdlb21ldHJ5IGNoYW5nZXMgdGhlc2UgZnJhY3Rpb25zLgogKi8KCi8qKgogKiBSZXR1cm4tc3dlZXAgd2lkdGggcmVsYXRpdmUgdG8gdGhlIFMncyBvd24gbG9iZTsgMSA9IGV4YWN0IG1pcnJvci4gUHVibGljIGJlY2F1c2UgYm90aCBnbHlwaAogKiBkcmF3IHNpdGVzIChgcGRmL0JyZWFrU3ltYm9sLmt0YCdzIGBkcmF3QnJlYWtFZGdlYCBhbmQgaXRzIENvbXBvc2UgcG9ydCwKICogYHVpL3NjcmVlbi9MaW5lcldlYXJEZXRhaWwua3RgJ3MgYGRyYXdCcmVha0VkZ2VDb21wb3NlYCkgcmVhZCBpdCByYXRoZXIgdGhhbiBrZWVwaW5nIGEgY29weQogKiB0aGF0IGNhbiBiZSB0dW5lZCBvdXQgb2Ygc3RlcC4KICovCmNvbnN0IHZhbCBSRVRVUk5fU1dFRVBfRlVMTE5FU1MgPSAxLjVmCgovKioKICogSG93IGZhciBhIGJyZWFrIGVkZ2UncyBjdXJ2ZXMgcmVhY2ggaG9yaXpvbnRhbGx5IElOV0FSRCB0b3dhcmQgaXRzIHBhcnRuZXIsIGFzIGEKICogZnJhY3Rpb24gb2YgdGhlIGFtcGxpdHVkZSDigJQgdGhlIHBhaXIncyBjb21iaW5lZCByZWFjaCBpbiBlYWNoIGhhbGYgb2YgdGhlIHNoYWZ0LgogKiBEZXJpdmVkIGZyb20gdGhlIGN1YmljcyBpbiBgZHJhd0JyZWFrRWRnZWA6IHRoZSBtYWluIFMgcGVha3MgYXQg4oiaMy82IG9mIGl0cyDCsWFtcGxpdHVkZQogKiBjb250cm9scywgYW5kIHRoZSByZXR1cm4gc3dlZXAgKGNvbnRyb2xzIGF0IFtSRVRVUk5fU1dFRVBfRlVMTE5FU1NdwrdhbXAvMiBhbmQgLzQpIGF0CiAqIFtSRVRVUk5fU1dFRVBfRlVMTE5FU1NdwrfiiJozLzY7IG9uZSBlZGdlIGNvbnRyaWJ1dGVzIGl0cyBTIHdoaWxlIHRoZSBvdGhlciBjb250cmlidXRlcwogKiBpdHMgc3dlZXAgaW4gdGhlIHNhbWUgaGFsZiwgc28gdGhlIHBhaXIgY2xvc2VzICgxICsgZnVsbG5lc3MpwrfiiJozLzYgb2YgdGhlIGFtcGxpdHVkZS4KICogQ2hhbmdpbmcgdGhlIGdseXBoJ3MgY29udHJvbCBnZW9tZXRyeSBjaGFuZ2VzIHRoaXMgZnJhY3Rpb24uCiAqLwp2YWwgQlJFQUtfUEFJUl9SRUFDSF9GUkFDID0gKDFmICsgUkVUVVJOX1NXRUVQX0ZVTExORVNTKSAqIChzcXJ0KDNmKSAvIDZmKQoKLyoqCiAqIEhvdyBmYXIgYSBicmVhayBlZGdlJ3MgY3VydmVzIHJlYWNoIGhvcml6b250YWxseSBPVVRXQVJEIHBhc3QgaXRzIHgg4oCUIGludG8gdGhlIHZvaWQKICogc2lkZSDigJQgYXMgYSBmcmFjdGlvbiBvZiB0aGUgYW1wbGl0dWRlLiBUaGUgcmV0dXJuIHN3ZWVwIGlzIHRoZSBmYXIgcmVhY2hlcjogaXRzIGN1YmljCiAqIChjb250cm9scyBhdCBbUkVUVVJOX1NXRUVQX0ZVTExORVNTXcK3YW1wLzIgYW5kIC80KSBzaW1wbGlmaWVzIHRvCiAqIGAoM2svNCnCt3QoMeKIknQpKDLiiJJ0KcK3YW1wYCwgd2hpY2ggcGVha3MgYXQgYGvCt+KImjMvNsK3YW1wYCDigJQgcGFzdCB0aGUgbWFpbiBTJ3Mgb3duIGDiiJozLzZgLgogKiBUd28gcGFja2VkIHdlYXIgc3RyaXBzJyBmYWNpbmcgYnJlYWsgc3R1YnMgZWFjaCBidWxnZSB0aGlzIGZhciBpbnRvIHRoZWlyIHNoYXJlZAogKiBndXR0ZXIsIHNvIHRoZSBndXR0ZXIgbXVzdCBob3N0IGJvdGggcmVhY2hlcyBwbHVzIGRheWxpZ2h0IOKAlCBzZWUKICogYHNwcmVhZFdlYXJTdHJpcFJvd0d1dHRlcnNgIC8gYHdlYXJTdHJpcEJyZWFrQW1wbGl0dWRlUHRgIChgcGRmL1dlYXJTdHJpcExheW91dC5rdGApLiBJdCBpcwogKiBhbHNvIHRoZSBib3VuZCBvbiBob3cgZmFyIGEgbG9uZSBicmVhayByZWFjaGVzIHRvIEVJVEhFUiBzaWRlIG9mIGl0cyBsaW5lLCB3aGljaCBpcyB3aGF0CiAqIHRoZSB1bmRlcmN1dCB3aW5kb3ctZW5kIGJyZWFrIHJvb20gcmVzZXJ2ZXMgKGB1bmRlcmN1dEJyZWFrUm9vbU1tYCwgYGdlb20vVW5kZXJjdXRNYXRoLmt0YCkuCiAqIENoYW5naW5nIHRoZSBnbHlwaCdzIGNvbnRyb2wgZ2VvbWV0cnkgY2hhbmdlcyB0aGlzIGZyYWN0aW9uLgogKi8KdmFsIEJSRUFLX0VER0VfT1VUV0FSRF9SRUFDSF9GUkFDID0gUkVUVVJOX1NXRUVQX0ZVTExORVNTICogKHNxcnQoM2YpIC8gNmYpCgovKioKICogVGhlIHVuZGVyY3V0IHdpbmRvdy1lbmQgYnJlYWsncyBhbXBsaXR1ZGUgYXMgYSBmcmFjdGlvbiBvZiB0aGUgZHJhd24gcmFkaXVzIGF0IHRoYXQgZW5kOyB0aGUKICogT05FIHZhbHVlIGJvdGggd2luZG93LWVuZCBkcmF3IHNpdGVzIChgdWkvc2NyZWVuL1VuZGVyY3V0RGV0YWlsLmt0YCwgY2FudmFzOwogKiBgcGRmL1VuZGVyY3V0UGRmQ29tcG9zZXIua3RgJ3MgYGRyYXdVbmRlcmN1dFdpbmRvd0VuZGAsIFBERikgYW5kIHRoZSBicmVhay1yb29tIG1hdGgKICogKGB1bmRlcmN1dEJyZWFrUm9vbU1tYCkgcmVhZC4gVGhlIFBERiBhZGRpdGlvbmFsbHkgY2FwcyB0aGUgcmVzdWx0CiAqIChgVU5ERVJDVVRfQlJFQUtfQU1QX01BWF9QVGApLgogKi8KY29uc3QgdmFsIFVOREVSQ1VUX0JSRUFLX0FNUF9GUkFDX09GX1IgPSAwLjZmCg==
+// file: shared/src/commonMain/kotlin/com/android/shaftschematic/geom/BreakGlyphMath.kt
+package com.android.shaftschematic.geom
+
+import kotlin.math.sqrt
+
+/**
+ * Reach of the round-stock S-break glyph, as pure numbers.
+ *
+ * The glyph itself is drawn in `pdf/BreakSymbol.kt` (`drawBreakEdge`, PDF) and
+ * `ui/screen/LinerWearDetail.kt` (`drawBreakEdgeCompose`, canvas port); these constants describe
+ * how far its curves reach horizontally, so layout code in any package — `geom` included, which
+ * must never import `pdf` or `ui` — can reserve room for it. They are derived from the glyph's
+ * cubic control geometry: changing that geometry changes these fractions.
+ */
+
+/**
+ * Return-sweep width relative to the S's own lobe; 1 = exact mirror. Public because both glyph
+ * draw sites (`pdf/BreakSymbol.kt`'s `drawBreakEdge` and its Compose port,
+ * `ui/screen/LinerWearDetail.kt`'s `drawBreakEdgeCompose`) read it rather than keeping a copy
+ * that can be tuned out of step.
+ */
+const val RETURN_SWEEP_FULLNESS = 1.5f
+
+/**
+ * How far a break edge's curves reach horizontally INWARD toward its partner, as a
+ * fraction of the amplitude — the pair's combined reach in each half of the shaft.
+ * Derived from the cubics in `drawBreakEdge`: the main S peaks at √3/6 of its ±amplitude
+ * controls, and the return sweep (controls at [RETURN_SWEEP_FULLNESS]·amp/2 and /4) at
+ * [RETURN_SWEEP_FULLNESS]·√3/6; one edge contributes its S while the other contributes
+ * its sweep in the same half, so the pair closes (1 + fullness)·√3/6 of the amplitude.
+ * Changing the glyph's control geometry changes this fraction.
+ */
+val BREAK_PAIR_REACH_FRAC = (1f + RETURN_SWEEP_FULLNESS) * (sqrt(3f) / 6f)
+
+/**
+ * How far a break edge's curves reach horizontally OUTWARD past its x — into the void
+ * side — as a fraction of the amplitude. The return sweep is the far reacher: its cubic
+ * (controls at [RETURN_SWEEP_FULLNESS]·amp/2 and /4) simplifies to
+ * `(3k/4)·t(1−t)(2−t)·amp`, which peaks at `k·√3/6·amp` — past the main S's own `√3/6`.
+ * Two packed wear strips' facing break stubs each bulge this far into their shared
+ * gutter, so the gutter must host both reaches plus daylight — see
+ * `spreadWearStripRowGutters` / `wearStripBreakAmplitudePt` (`pdf/WearStripLayout.kt`). It is
+ * also the bound on how far a lone break reaches to EITHER side of its line, which is what
+ * the undercut window-end break room reserves (`undercutBreakRoomMm`, `geom/UndercutMath.kt`).
+ * Changing the glyph's control geometry changes this fraction.
+ */
+val BREAK_EDGE_OUTWARD_REACH_FRAC = RETURN_SWEEP_FULLNESS * (sqrt(3f) / 6f)
+
+/**
+ * The undercut window-end break's amplitude as a fraction of the drawn radius at that end; the
+ * ONE value both window-end draw sites (`ui/screen/UndercutDetail.kt`, canvas;
+ * `pdf/UndercutPdfComposer.kt`'s `drawUndercutWindowEnd`, PDF) and the break-room math
+ * (`undercutBreakRoomMm`) read. The PDF additionally caps the result
+ * (`UNDERCUT_BREAK_AMP_MAX_PT`).
+ */
+const val UNDERCUT_BREAK_AMP_FRAC_OF_R = 0.6f

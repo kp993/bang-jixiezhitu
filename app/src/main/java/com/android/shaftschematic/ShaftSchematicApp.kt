@@ -1,1 +1,44 @@
-Ly8gZmlsZTogYXBwL3NyYy9tYWluL2phdmEvY29tL2FuZHJvaWQvc2hhZnRzY2hlbWF0aWMvU2hhZnRTY2hlbWF0aWNBcHAua3QKcGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYwoKaW1wb3J0IGFuZHJvaWQuYXBwLkFwcGxpY2F0aW9uCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsLkFwcExvZwppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudXRpbC5CdW5kbGVkRm9udHMKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnV0aWwuQ3Jhc2hSZXBvcnRlcgppbXBvcnQgamF2YS5pby5GaWxlCgovKioKICogU2hhZnRTY2hlbWF0aWNBcHAKICoKICogUHVycG9zZQogKiBQcm9jZXNzLXN0YXJ0IHdpcmluZywgYW5kIG5vdGhpbmcgZWxzZTogdGhlIGRpYWdub3N0aWMgbG9nIGZpbGUsIHRoZSBjcmFzaC1yZXBvcnRpbmcgcHJvYmUsCiAqIHRoZSBidW5kbGVkIGZvbnRzLCBhbmQgdGhlIHVuY2F1Z2h0LWV4Y2VwdGlvbiBoYW5kbGVyLiBObyBidXNpbmVzcyBsb2dpYywgbm8gZmlsZSBJL08gYmV5b25kIG9wZW5pbmcgdGhlIGxvZwogKiBkaXJlY3Rvcnkg4oCUIGV2ZXJ5dGhpbmcgYSBzY3JlZW4gbmVlZHMgc3RpbGwgY29tZXMgZnJvbSB0aGUgVmlld01vZGVsLgogKgogKiBPcmRlciBtYXR0ZXJzIGhlcmUuIEZpcmViYXNlIGluaXRpYWxpemVzIGZyb20gaXRzIG93biBhdXRvLWluaXQgQ29udGVudFByb3ZpZGVyLCB3aGljaCBydW5zCiAqICpiZWZvcmUqIGBvbkNyZWF0ZWA7IGluc3RhbGxpbmcgb3VyIHVuY2F1Z2h0IGhhbmRsZXIgaGVyZSB0aGVyZWZvcmUgY2FwdHVyZXMgQ3Jhc2hseXRpY3MnCiAqIGhhbmRsZXIgYXMgdGhlIG9uZSB0byBkZWxlZ2F0ZSB0bywgYW5kIGJvdGggcmVwb3J0cyBzdXJ2aXZlLiBJbnN0YWxsaW5nIGVhcmxpZXIgd291bGQgcHV0IG91cnMKICogdW5kZXJuZWF0aCB0aGVpcnMgYW5kIHRoZSBsb2NhbCBjcmFzaCBsaW5lIHdvdWxkIG5ldmVyIGJlIHdyaXR0ZW4uCiAqLwpjbGFzcyBTaGFmdFNjaGVtYXRpY0FwcCA6IEFwcGxpY2F0aW9uKCkgewoKICAgIG92ZXJyaWRlIGZ1biBvbkNyZWF0ZSgpIHsKICAgICAgICBzdXBlci5vbkNyZWF0ZSgpCgogICAgICAgIEFwcExvZy5pbml0KEZpbGUoZmlsZXNEaXIsICJsb2dzIikpCiAgICAgICAgQ3Jhc2hSZXBvcnRlci5pbml0KHRoaXMpCgogICAgICAgIEFwcExvZy5pKFRBRywgImFwcCBzdGFydCB2JHtCdWlsZENvbmZpZy5WRVJTSU9OX05BTUV9ICgke0J1aWxkQ29uZmlnLkdJVF9TSEF9KSIpCiAgICAgICAgQXBwTG9nLmkoVEFHLCAiY3Jhc2ggcmVwb3J0aW5nICR7aWYgKENyYXNoUmVwb3J0ZXIuaXNBY3RpdmUpICJhY3RpdmUiIGVsc2UgImluYWN0aXZlIn0iKQoKICAgICAgICAvLyBCZWZvcmUgYW55IFZpZXdNb2RlbCBhcHBsaWVzIHRoZSBwZXJzaXN0ZWQgb3V0cHV0IGZvbnQsIHNvIGEgc2hlZXQgc2V0IGluIGEgYnVuZGxlZAogICAgICAgIC8vIGZhY2UgbmV2ZXIgZHJhd3MgaXRzIGZpcnN0IHBhZ2UgaW4gdGhlIGZhbGxiYWNrLgogICAgICAgIEJ1bmRsZWRGb250cy5pbml0KHRoaXMpCgogICAgICAgIEFwcExvZy5pbnN0YWxsQ3Jhc2hIYW5kbGVyKCkKICAgIH0KCiAgICBwcml2YXRlIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIGNvbnN0IHZhbCBUQUcgPSAiQXBwIgogICAgfQp9Cg==
+// file: app/src/main/java/com/android/shaftschematic/ShaftSchematicApp.kt
+package com.android.shaftschematic
+
+import android.app.Application
+import com.android.shaftschematic.util.AppLog
+import com.android.shaftschematic.util.BundledFonts
+import com.android.shaftschematic.util.CrashReporter
+import java.io.File
+
+/**
+ * ShaftSchematicApp
+ *
+ * Purpose
+ * Process-start wiring, and nothing else: the diagnostic log file, the crash-reporting probe,
+ * the bundled fonts, and the uncaught-exception handler. No business logic, no file I/O beyond opening the log
+ * directory — everything a screen needs still comes from the ViewModel.
+ *
+ * Order matters here. Firebase initializes from its own auto-init ContentProvider, which runs
+ * *before* `onCreate`; installing our uncaught handler here therefore captures Crashlytics'
+ * handler as the one to delegate to, and both reports survive. Installing earlier would put ours
+ * underneath theirs and the local crash line would never be written.
+ */
+class ShaftSchematicApp : Application() {
+
+    override fun onCreate() {
+        super.onCreate()
+
+        AppLog.init(File(filesDir, "logs"))
+        CrashReporter.init(this)
+
+        AppLog.i(TAG, "app start v${BuildConfig.VERSION_NAME} (${BuildConfig.GIT_SHA})")
+        AppLog.i(TAG, "crash reporting ${if (CrashReporter.isActive) "active" else "inactive"}")
+
+        // Before any ViewModel applies the persisted output font, so a sheet set in a bundled
+        // face never draws its first page in the fallback.
+        BundledFonts.init(this)
+
+        AppLog.installCrashHandler()
+    }
+
+    private companion object {
+        const val TAG = "App"
+    }
+}

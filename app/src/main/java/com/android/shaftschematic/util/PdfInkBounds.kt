@@ -1,1 +1,115 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsCgppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5CaXRtYXAKCi8qKgogKiBQZGZJbmtCb3VuZHMg4oCUIHdoZXJlIHRoZSBkcmF3biBjb250ZW50IGFjdHVhbGx5IHNpdHMgb24gYSByYXN0ZXJpemVkIFBERiBwYWdlLgogKgogKiBBIGNvbXBvc2VkIHNoZWV0IHJhcmVseSBpbmtzIGl0cyBmdWxsIGhlaWdodDogdGhlIHRvcCBtYXJnaW4gcGx1cyB3aGF0ZXZlciB0aGUgZGltZW5zaW9uCiAqIHJhaWxzIGRpZCBub3QgbmVlZCBjYW4gYmUgYSB0aGlyZCBvZiB0aGUgcGFnZS4gVGhhdCBibGFuayBwYXBlciBpcyBoYXJtbGVzcyBvbiBhIGZ1bGwtcGFnZQogKiBwcmV2aWV3IGFuZCBjb3N0bHkgaW4gdGhlIHR1bmluZyAqKnBhZ2Ugc3RyaXAqKiwgd2hlcmUgZXZlcnkgZHAgb2Ygc3RyaXAgaXMgaGVpZ2h0IHRoZQogKiBvcHRpb25zIHNoZWV0IGdpdmVzIHVwLiBDcm9wcGluZyB0aGUgc3RyaXAgdG8gdGhlIHBhZ2UncyBpbmsgYmFuZCBwdXRzIHRoZSBkcmF3aW5nIHdoZXJlCiAqIHRoZSBleWUgaXMgaW5zdGVhZCBvZiBhIGJhbmQgb2Ygd2hpdGUgKG9uLWRldmljZSByZXBvcnQpLgogKgogKiBUaGUgYmFuZCBpcyBtZWFzdXJlZCBmcm9tIHRoZSByYXN0ZXIsIG5ldmVyIGZyb20gbGF5b3V0IGFzc3VtcHRpb25zLCBzbyBhbnl0aGluZyBpbmtlZCDigJQKICogdGhlIE9BTCByYWlsLCBhIHN0cmF5IGNhbGxvdXQsIHRoZSBmb290ZXIg4oCUIGlzIGluc2lkZSBpdCBieSBjb25zdHJ1Y3Rpb24uCiAqLwoKLyoqIEEgcGl4ZWwgY2hhbm5lbCBiZWxvdyB0aGlzIHJlYWRzIGFzIGluazsgdGhlIHJhc3Rlcml6ZWQgcGFnZSBpcyBjbGVhbiB3aGl0ZSBvdGhlcndpc2UuICovCnByaXZhdGUgY29uc3QgdmFsIElOS19DSEFOTkVMX01BWCA9IDB4RjAKCi8qKgogKiBUaGUgaW5rZWQgc2xpY2Ugb2YgYSBwYWdlLCBhcyBmcmFjdGlvbnMgb2YgaXRzIGhlaWdodCDigJQgYWxyZWFkeSBwYWRkZWQsIHNvCiAqIGAwZiDiiaQgdG9wRnJhYyA8IGJvdHRvbUZyYWMg4omkIDFmYCBhbmQgdGhlIHZhbHVlcyBhcmUgcmVhZHkgdG8gY3JvcCB3aXRoLgogKi8KZGF0YSBjbGFzcyBJbmtCYW5kKHZhbCB0b3BGcmFjOiBGbG9hdCwgdmFsIGJvdHRvbUZyYWM6IEZsb2F0KSB7CiAgICAvKiogU2hhcmUgb2YgdGhlIHBhZ2UgaGVpZ2h0IHRoZSBiYW5kIHNwYW5zLiAqLwogICAgdmFsIGZyYWM6IEZsb2F0IGdldCgpID0gYm90dG9tRnJhYyAtIHRvcEZyYWMKfQoKLyoqCiAqIFRoZSBpbmsgYmFuZCBvZiBhIHBhZ2UgW2hlaWdodF0gcGl4ZWxzIHRhbGwsIGdpdmVuIGEgcGVyLXJvdyBpbmsgdGVzdC4KICoKICogUm93cyBgMCwgcm93U3RlcCwgMsK3cm93U3RlcCwg4oCmYCBhcmUgc2FtcGxlZCwgcGx1cyAqKmFsd2F5cyB0aGUgbGFzdCByb3cqKiwgc28gYSBwYWdlIHRoYXQKICogaW5rcyBvbmx5IGl0cyBmaW5hbCBwaXhlbCByb3cgaXMgc3RpbGwgZm91bmQuIFRoZSBmaXJzdCBhbmQgbGFzdCBpbmtlZCByb3dzIGJvdW5kIHRoZQogKiBiYW5kLCB3aGljaCBpcyB0aGVuIHBhZGRlZCBieSBbcGFkRnJhY10gb2YgdGhlIHBhZ2UgaGVpZ2h0IG9uIGVhY2ggc2lkZSBhbmQgY2xhbXBlZCB0byB0aGUKICogcGFnZS4KICoKICogW3BhZEZyYWNdIG11c3QgZXhjZWVkIGByb3dTdGVwIC8gaGVpZ2h0YDogYSBoYWlybGluZSB0aGUgcm93IHNhbXBsaW5nIHN0ZXBwZWQgb3ZlciBsaWVzCiAqIHdpdGhpbiBvbmUgc3RlcCBvZiBhIHNhbXBsZWQgcm93LCBzbyB0aGUgcGFkIGlzIHRoZSBjdXNoaW9uIHRoYXQga2VlcHMgaXQgaW5zaWRlIHRoZSBiYW5kLgogKiBSZXR1cm5zIG51bGwgd2hlbiBubyBzYW1wbGVkIHJvdyBjYXJyaWVzIGluayDigJQgdGhlIGNhbGxlciB0aGVuIHNob3dzIHRoZSB3aG9sZSBwYWdlLgogKi8KaW50ZXJuYWwgZnVuIGlua0JhbmRGcm9tUm93cygKICAgIHJvd0hhc0luazogKEludCkgLT4gQm9vbGVhbiwKICAgIGhlaWdodDogSW50LAogICAgcm93U3RlcDogSW50LAogICAgcGFkRnJhYzogRmxvYXQsCik6IElua0JhbmQ/IHsKICAgIGlmIChoZWlnaHQgPD0gMCkgcmV0dXJuIG51bGwKICAgIHZhbCBzdGVwID0gcm93U3RlcC5jb2VyY2VBdExlYXN0KDEpCiAgICB2YXIgZmlyc3RJbmsgPSAtMQogICAgdmFyIGxhc3RJbmsgPSAtMQogICAgdmFyIHkgPSAwCiAgICB3aGlsZSAoeSA8IGhlaWdodCkgewogICAgICAgIGlmIChyb3dIYXNJbmsoeSkpIHsKICAgICAgICAgICAgaWYgKGZpcnN0SW5rIDwgMCkgZmlyc3RJbmsgPSB5CiAgICAgICAgICAgIGxhc3RJbmsgPSB5CiAgICAgICAgfQogICAgICAgIHkgKz0gc3RlcAogICAgfQogICAgLy8gVGhlIGZpbmFsIHJvdyBpcyBvbmx5IG9uIHRoZSBzYW1wbGluZyBncmlkIGJ5IGNvaW5jaWRlbmNlOyB0ZXN0IGl0IG91dHJpZ2h0LgogICAgdmFsIGZpbmFsUm93ID0gaGVpZ2h0IC0gMQogICAgaWYgKGZpbmFsUm93ICUgc3RlcCAhPSAwICYmIHJvd0hhc0luayhmaW5hbFJvdykpIHsKICAgICAgICBpZiAoZmlyc3RJbmsgPCAwKSBmaXJzdEluayA9IGZpbmFsUm93CiAgICAgICAgbGFzdEluayA9IGZpbmFsUm93CiAgICB9CiAgICBpZiAoZmlyc3RJbmsgPCAwKSByZXR1cm4gbnVsbAoKICAgIHZhbCBwYWQgPSBwYWRGcmFjLmNvZXJjZUluKDBmLCAxZikKICAgIHZhbCB0b3AgPSAoZmlyc3RJbmsudG9GbG9hdCgpIC8gaGVpZ2h0IC0gcGFkKS5jb2VyY2VJbigwZiwgMWYpCiAgICB2YWwgYm90dG9tID0gKChsYXN0SW5rICsgMSkudG9GbG9hdCgpIC8gaGVpZ2h0ICsgcGFkKS5jb2VyY2VJbigwZiwgMWYpCiAgICByZXR1cm4gSW5rQmFuZCh0b3BGcmFjID0gdG9wLCBib3R0b21GcmFjID0gYm90dG9tKQp9CgovKioKICogVGhlIFtJbmtCYW5kXSBvZiBhIHJhc3Rlcml6ZWQgcGFnZSwgb3IgbnVsbCBpZiB0aGUgcGFnZSBpcyBibGFuay4KICoKICogUmVhZHMgKipvbmUgcm93IGF0IGEgdGltZSoqIGludG8gYSByZXVzYWJsZSBidWZmZXIg4oCUIGEgMsOXIGxldHRlciBwYWdlIGlzIH4yIE0gcGl4ZWxzLCBhbmQKICogcHVsbGluZyBhbGwgb2YgaXQgaW50byBhbiBgSW50QXJyYXlgIHRvIGZpbmQgdHdvIHJvdyBpbmRpY2VzIHdvdWxkIGNvc3QgbW9yZSBtZW1vcnkgdGhhbgogKiB0aGUgYml0bWFwIGl0c2VsZi4gRXZlcnkgW2NvbFN0ZXBdLXRoIHBpeGVsIG9mIGEgc2FtcGxlZCByb3cgaXMgdGVzdGVkOyBhIHBpeGVsIGNvdW50cyBhcwogKiBpbmsgd2hlbiBhbnkgb2Ygci9nL2IgZmFsbHMgYmVsb3cgW0lOS19DSEFOTkVMX01BWF0sIHdoaWNoIGFic29yYnMgYW50aWFsaWFzaW5nIHdpdGhvdXQKICogbWlzdGFraW5nIHRoZSB3aGl0ZSBwYWdlIGZvciBjb250ZW50LgogKgogKiBDYWxsIG9mZiB0aGUgbWFpbiB0aHJlYWQg4oCUIHRoaXMgd2Fsa3MgdGhlIHJhc3Rlci4KICovCmludGVybmFsIGZ1biBCaXRtYXAuaW5rQmFuZCgKICAgIHJvd1N0ZXA6IEludCA9IG1heE9mKDEsIGhlaWdodCAvIDIwMCksCiAgICBjb2xTdGVwOiBJbnQgPSBtYXhPZigxLCB3aWR0aCAvIDI1NiksCiAgICBwYWRGcmFjOiBGbG9hdCA9IDAuMDI1ZiwKKTogSW5rQmFuZD8gewogICAgaWYgKHdpZHRoIDw9IDAgfHwgaGVpZ2h0IDw9IDApIHJldHVybiBudWxsCiAgICB2YWwgY29scyA9IGNvbFN0ZXAuY29lcmNlQXRMZWFzdCgxKQogICAgdmFsIHJvd0J1ZiA9IEludEFycmF5KHdpZHRoKQogICAgcmV0dXJuIGlua0JhbmRGcm9tUm93cygKICAgICAgICByb3dIYXNJbmsgPSB7IHkgLT4KICAgICAgICAgICAgZ2V0UGl4ZWxzKHJvd0J1ZiwgMCwgd2lkdGgsIDAsIHksIHdpZHRoLCAxKQogICAgICAgICAgICB2YXIgeCA9IDAKICAgICAgICAgICAgdmFyIGlua2VkID0gZmFsc2UKICAgICAgICAgICAgd2hpbGUgKHggPCB3aWR0aCkgewogICAgICAgICAgICAgICAgdmFsIHB4ID0gcm93QnVmW3hdCiAgICAgICAgICAgICAgICB2YWwgciA9IChweCBzaHIgMTYpIGFuZCAweEZGCiAgICAgICAgICAgICAgICB2YWwgZyA9IChweCBzaHIgOCkgYW5kIDB4RkYKICAgICAgICAgICAgICAgIHZhbCBiID0gcHggYW5kIDB4RkYKICAgICAgICAgICAgICAgIGlmIChyIDwgSU5LX0NIQU5ORUxfTUFYIHx8IGcgPCBJTktfQ0hBTk5FTF9NQVggfHwgYiA8IElOS19DSEFOTkVMX01BWCkgewogICAgICAgICAgICAgICAgICAgIGlua2VkID0gdHJ1ZQogICAgICAgICAgICAgICAgICAgIGJyZWFrCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB4ICs9IGNvbHMKICAgICAgICAgICAgfQogICAgICAgICAgICBpbmtlZAogICAgICAgIH0sCiAgICAgICAgaGVpZ2h0ID0gaGVpZ2h0LAogICAgICAgIHJvd1N0ZXAgPSByb3dTdGVwLAogICAgICAgIHBhZEZyYWMgPSBwYWRGcmFjLAogICAgKQp9Cg==
+package com.android.shaftschematic.util
+
+import android.graphics.Bitmap
+
+/**
+ * PdfInkBounds — where the drawn content actually sits on a rasterized PDF page.
+ *
+ * A composed sheet rarely inks its full height: the top margin plus whatever the dimension
+ * rails did not need can be a third of the page. That blank paper is harmless on a full-page
+ * preview and costly in the tuning **page strip**, where every dp of strip is height the
+ * options sheet gives up. Cropping the strip to the page's ink band puts the drawing where
+ * the eye is instead of a band of white (on-device report).
+ *
+ * The band is measured from the raster, never from layout assumptions, so anything inked —
+ * the OAL rail, a stray callout, the footer — is inside it by construction.
+ */
+
+/** A pixel channel below this reads as ink; the rasterized page is clean white otherwise. */
+private const val INK_CHANNEL_MAX = 0xF0
+
+/**
+ * The inked slice of a page, as fractions of its height — already padded, so
+ * `0f ≤ topFrac < bottomFrac ≤ 1f` and the values are ready to crop with.
+ */
+data class InkBand(val topFrac: Float, val bottomFrac: Float) {
+    /** Share of the page height the band spans. */
+    val frac: Float get() = bottomFrac - topFrac
+}
+
+/**
+ * The ink band of a page [height] pixels tall, given a per-row ink test.
+ *
+ * Rows `0, rowStep, 2·rowStep, …` are sampled, plus **always the last row**, so a page that
+ * inks only its final pixel row is still found. The first and last inked rows bound the
+ * band, which is then padded by [padFrac] of the page height on each side and clamped to the
+ * page.
+ *
+ * [padFrac] must exceed `rowStep / height`: a hairline the row sampling stepped over lies
+ * within one step of a sampled row, so the pad is the cushion that keeps it inside the band.
+ * Returns null when no sampled row carries ink — the caller then shows the whole page.
+ */
+internal fun inkBandFromRows(
+    rowHasInk: (Int) -> Boolean,
+    height: Int,
+    rowStep: Int,
+    padFrac: Float,
+): InkBand? {
+    if (height <= 0) return null
+    val step = rowStep.coerceAtLeast(1)
+    var firstInk = -1
+    var lastInk = -1
+    var y = 0
+    while (y < height) {
+        if (rowHasInk(y)) {
+            if (firstInk < 0) firstInk = y
+            lastInk = y
+        }
+        y += step
+    }
+    // The final row is only on the sampling grid by coincidence; test it outright.
+    val finalRow = height - 1
+    if (finalRow % step != 0 && rowHasInk(finalRow)) {
+        if (firstInk < 0) firstInk = finalRow
+        lastInk = finalRow
+    }
+    if (firstInk < 0) return null
+
+    val pad = padFrac.coerceIn(0f, 1f)
+    val top = (firstInk.toFloat() / height - pad).coerceIn(0f, 1f)
+    val bottom = ((lastInk + 1).toFloat() / height + pad).coerceIn(0f, 1f)
+    return InkBand(topFrac = top, bottomFrac = bottom)
+}
+
+/**
+ * The [InkBand] of a rasterized page, or null if the page is blank.
+ *
+ * Reads **one row at a time** into a reusable buffer — a 2× letter page is ~2 M pixels, and
+ * pulling all of it into an `IntArray` to find two row indices would cost more memory than
+ * the bitmap itself. Every [colStep]-th pixel of a sampled row is tested; a pixel counts as
+ * ink when any of r/g/b falls below [INK_CHANNEL_MAX], which absorbs antialiasing without
+ * mistaking the white page for content.
+ *
+ * Call off the main thread — this walks the raster.
+ */
+internal fun Bitmap.inkBand(
+    rowStep: Int = maxOf(1, height / 200),
+    colStep: Int = maxOf(1, width / 256),
+    padFrac: Float = 0.025f,
+): InkBand? {
+    if (width <= 0 || height <= 0) return null
+    val cols = colStep.coerceAtLeast(1)
+    val rowBuf = IntArray(width)
+    return inkBandFromRows(
+        rowHasInk = { y ->
+            getPixels(rowBuf, 0, width, 0, y, width, 1)
+            var x = 0
+            var inked = false
+            while (x < width) {
+                val px = rowBuf[x]
+                val r = (px shr 16) and 0xFF
+                val g = (px shr 8) and 0xFF
+                val b = px and 0xFF
+                if (r < INK_CHANNEL_MAX || g < INK_CHANNEL_MAX || b < INK_CHANNEL_MAX) {
+                    inked = true
+                    break
+                }
+                x += cols
+            }
+            inked
+        },
+        height = height,
+        rowStep = rowStep,
+        padFrac = padFrac,
+    )
+}

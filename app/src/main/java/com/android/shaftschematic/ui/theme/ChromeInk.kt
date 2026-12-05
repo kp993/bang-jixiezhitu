@@ -1,1 +1,60 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS50aGVtZQoKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5ib3JkZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5zaGFwZS5DaXJjbGVTaGFwZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuTWF0ZXJpYWxUaGVtZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5SZWFkT25seUNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuTW9kaWZpZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuY29tcG9zZWQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MuQ29sb3IKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudXRpbC5pc0RhcmtQcmV2aWV3R3JvdW5kCgovKioKICogQ2hyb21lIGlua3MgdGhhdCBhIGxpZ2h0IGdyb3VuZCBkcmF3cyBhcyBhIGZpeGVkIGNvbG91ciBhbmQgYSBkYXJrIGdyb3VuZCBtdXN0IG5vdC4KICoKICogRWFjaCBoZWxwZXIgcmV0dXJucyBFWEFDVExZIHRoZSBoaXN0b3JpY2FsIGZpeGVkIGNvbG91ciBvbiBhIGxpZ2h0IGdyb3VuZCwgc28gdGhlIGRlZmF1bHQgTGlnaHQKICogdGhlbWUgKGFuZCBoaWdoLWNvbnRyYXN0IGxpZ2h0KSBkcmF3cyB3aGF0IGl0IGFsd2F5cyBkaWQ7IG9uIGEgZGFyayBncm91bmQg4oCUIHRoZSBkYXJrIHNjaGVtZQogKiBhbmQgaGlnaC1jb250cmFzdCBkYXJrIGFsaWtlLCBrZXllZCBvbiB0aGUgc2NoZW1lJ3Mgb3duIGBzdXJmYWNlYCBsaWtlIHRoZSBwcmV2aWV3IHByZXNldHMg4oCUIGl0CiAqIHJldHVybnMgdGhlIHJvbGUgdGhhdCBwbGF5cyB0aGUgc2FtZSBwYXJ0IHRoZXJlLiBBcHAgY2hyb21lIG9ubHk6IG5vdGhpbmcgaGVyZSBtYXkgYmUgdXNlZCBmb3IKICogYSB3aGl0ZSBzaGVldCBjYW52YXMsIHdoaWNoIGRyYXdzIGBTaGVldElua2AgaW4gZXZlcnkgdGhlbWUuCiAqLwoKLyoqIFdoZXRoZXIgdGhlIGN1cnJlbnQgc2NoZW1lJ3MgZ3JvdW5kIGlzIGRhcmsuICovCkBDb21wb3NhYmxlCkBSZWFkT25seUNvbXBvc2FibGUKZnVuIGlzRGFya0Nocm9tZSgpOiBCb29sZWFuID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5pc0RhcmtQcmV2aWV3R3JvdW5kKCkKCi8qKgogKiBUaGUgc2VsZWN0ZWQgY29udGFpbmVyIChhbmQgYm9yZGVyKSBvZiB0aGUgY2FyZHMnIGhpZ2gtY29udHJhc3QgY2hpcHMg4oCUICJNZWFzdXJlIEZyb20iLAogKiAiUmF0ZSBtb2RlIiwgIlRocmVhZCBlbmQiLCB0aGUgdW5pdCBjaGlwcy4gQmxhY2sgb24gYSBsaWdodCBncm91bmQ7IG9uIGEgZGFyayBvbmUgdGhlCiAqIGZvcmVncm91bmQsIHNvIHRoZSBzZWxlY3RlZCBjaGlwIGlzIHRoZSBicmlnaHRlc3QgdGhpbmcgaW4gaXRzIHJvdyBhcyBibGFjayBpcyBvbiB3aGl0ZSDigJQgYQogKiBibGFjayBjaGlwIG9uIGEgZGFyayBjYXJkIHJlYWQgYXMgYSBob2xlLCB0aGUgc2VsZWN0aW9uIGludmVydGVkLgogKi8KQENvbXBvc2FibGUKQFJlYWRPbmx5Q29tcG9zYWJsZQpmdW4gc3Ryb25nQ2hpcENvbnRhaW5lcigpOiBDb2xvciA9CiAgICBpZiAoaXNEYXJrQ2hyb21lKCkpIE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUub25TdXJmYWNlIGVsc2UgQ29sb3IuQmxhY2sKCi8qKiBUaGUgbGFiZWwgb24gW3N0cm9uZ0NoaXBDb250YWluZXJdLiAqLwpAQ29tcG9zYWJsZQpAUmVhZE9ubHlDb21wb3NhYmxlCmZ1biBzdHJvbmdDaGlwTGFiZWwoKTogQ29sb3IgPQogICAgaWYgKGlzRGFya0Nocm9tZSgpKSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLnN1cmZhY2UgZWxzZSBDb2xvci5XaGl0ZQoKLyoqIFRoZSDinJMgdGhhdCBhY2NlcHRzIGFuIGVkaXQg4oCUIGFuZCB0aGUgdW5kZXJjdXQgcGlsbCdzICJSZWNvcmRlZCIgdGljay4gKi8KQENvbXBvc2FibGUKQFJlYWRPbmx5Q29tcG9zYWJsZQpmdW4gYWNjZXB0R3JlZW4oKTogQ29sb3IgPSBpZiAoaXNEYXJrQ2hyb21lKCkpIEFjY2VwdEdyZWVuRGFyayBlbHNlIEFjY2VwdEdyZWVuTGlnaHQKCi8qKiBTZW1hbnRpYyAiYWNjZXB0IiBncmVlbiBvbiBhIGxpZ2h0IGdyb3VuZC4gKi8KdmFsIEFjY2VwdEdyZWVuTGlnaHQgPSBDb2xvcigweEZGMkU3RDMyKQoKLyoqCiAqIEEgY29sb3VyIHN3YXRjaCdzIHJpbmc6IG5vbmUgb24gYSBsaWdodCBncm91bmQ7IG9uIGEgZGFyayBvbmUgYSAxIGRwIG91dGxpbmUsIHNvIGEgc3dhdGNoIHRoYXQKICogaXMgaXRzZWxmIGRhcmsg4oCUIFRyYW5zcGFyZW50J3MgcGxhY2Vob2xkZXIsIHRoZSB1bmRlcmN1dCAiR3JleSIgc2hhZGUncyBibGFjayDigJQga2VlcHMgaXRzIGVkZ2UuCiAqLwpmdW4gTW9kaWZpZXIuc3dhdGNoUmluZygpOiBNb2RpZmllciA9IGNvbXBvc2VkIHsKICAgIGlmIChpc0RhcmtDaHJvbWUoKSkgTW9kaWZpZXIuYm9yZGVyKDEuZHAsIE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUub3V0bGluZSwgQ2lyY2xlU2hhcGUpIGVsc2UgTW9kaWZpZXIKfQo=
+package com.android.shaftschematic.ui.theme
+
+import androidx.compose.foundation.border
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.ReadOnlyComposable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.composed
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.unit.dp
+import com.android.shaftschematic.util.isDarkPreviewGround
+
+/**
+ * Chrome inks that a light ground draws as a fixed colour and a dark ground must not.
+ *
+ * Each helper returns EXACTLY the historical fixed colour on a light ground, so the default Light
+ * theme (and high-contrast light) draws what it always did; on a dark ground — the dark scheme
+ * and high-contrast dark alike, keyed on the scheme's own `surface` like the preview presets — it
+ * returns the role that plays the same part there. App chrome only: nothing here may be used for
+ * a white sheet canvas, which draws `SheetInk` in every theme.
+ */
+
+/** Whether the current scheme's ground is dark. */
+@Composable
+@ReadOnlyComposable
+fun isDarkChrome(): Boolean = MaterialTheme.colorScheme.isDarkPreviewGround()
+
+/**
+ * The selected container (and border) of the cards' high-contrast chips — "Measure From",
+ * "Rate mode", "Thread end", the unit chips. Black on a light ground; on a dark one the
+ * foreground, so the selected chip is the brightest thing in its row as black is on white — a
+ * black chip on a dark card read as a hole, the selection inverted.
+ */
+@Composable
+@ReadOnlyComposable
+fun strongChipContainer(): Color =
+    if (isDarkChrome()) MaterialTheme.colorScheme.onSurface else Color.Black
+
+/** The label on [strongChipContainer]. */
+@Composable
+@ReadOnlyComposable
+fun strongChipLabel(): Color =
+    if (isDarkChrome()) MaterialTheme.colorScheme.surface else Color.White
+
+/** The ✓ that accepts an edit — and the undercut pill's "Recorded" tick. */
+@Composable
+@ReadOnlyComposable
+fun acceptGreen(): Color = if (isDarkChrome()) AcceptGreenDark else AcceptGreenLight
+
+/** Semantic "accept" green on a light ground. */
+val AcceptGreenLight = Color(0xFF2E7D32)
+
+/**
+ * A colour swatch's ring: none on a light ground; on a dark one a 1 dp outline, so a swatch that
+ * is itself dark — Transparent's placeholder, the undercut "Grey" shade's black — keeps its edge.
+ */
+fun Modifier.swatchRing(): Modifier = composed {
+    if (isDarkChrome()) Modifier.border(1.dp, MaterialTheme.colorScheme.outline, CircleShape) else Modifier
+}

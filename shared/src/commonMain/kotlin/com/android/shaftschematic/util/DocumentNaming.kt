@@ -1,1 +1,114 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsCgppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZG9jLnN0cmlwU2hhZnREb2NFeHRlbnNpb24KCi8qKgogKiBEb2N1bWVudE5hbWluZwogKgogKiBQdXJwb3NlCiAqIEJ1aWxkIHNhZmUsIGh1bWFuLWZyaWVuZGx5IGRlZmF1bHQgZmlsZW5hbWVzIGZyb20gcHJvamVjdCBpbmZvcm1hdGlvbi4KICovCm9iamVjdCBEb2N1bWVudE5hbWluZyB7CgogICAgLyoqCiAgICAgKiBSZXR1cm5zIGEgYmFzZSBmaWxlbmFtZSAod2l0aG91dCBleHRlbnNpb24pIGRlcml2ZWQgZnJvbSBwcm9qZWN0IGluZm9ybWF0aW9uLAogICAgICogb3IgbnVsbCB3aGVuIGFsbCBpbnB1dHMgYXJlIGJsYW5rLgogICAgICoKICAgICAqIE9yZGVyOiBqb2IgbnVtYmVyIOKGkiBjdXN0b21lciDihpIgdmVzc2VsIOKGkiAob3B0aW9uYWwpIHN1ZmZpeC4KICAgICAqLwogICAgZnVuIHN1Z2dlc3RlZEJhc2VOYW1lKAogICAgICAgIGpvYk51bWJlcjogU3RyaW5nLAogICAgICAgIGN1c3RvbWVyOiBTdHJpbmcsCiAgICAgICAgdmVzc2VsOiBTdHJpbmcsCiAgICAgICAgc3VmZml4OiBTdHJpbmc/ID0gbnVsbAogICAgKTogU3RyaW5nPyB7CiAgICAgICAgdmFsIGNvcmUgPSBsaXN0T2Yoam9iTnVtYmVyLCBjdXN0b21lciwgdmVzc2VsKQogICAgICAgICAgICAubWFwKDo6c2FuaXRpemVQYXJ0KQogICAgICAgICAgICAuZmlsdGVyIHsgaXQuaXNOb3RCbGFuaygpIH0KCiAgICAgICAgLy8gSWYgdGhlIG9ubHkgdGhpbmcgd2UgaGF2ZSBpcyBhIHN1ZmZpeCAoZS5nLiwgUE9SVCksIGRvbid0IHVzZSBpdCBhcyBhIGZpbGVuYW1lLgogICAgICAgIC8vIExldCBjYWxsZXJzIGZhbGwgYmFjayB0byBhIGdlbmVyYXRlZCBkZWZhdWx0IGxpa2UgIlNoYWZ0X3l5eXlNTWRkX0hIbW0iLgogICAgICAgIGlmIChjb3JlLmlzRW1wdHkoKSkgcmV0dXJuIG51bGwKCiAgICAgICAgdmFsIGV4dHJhID0gc2FuaXRpemVQYXJ0KHN1ZmZpeCA/OiAiIikKICAgICAgICByZXR1cm4gKGNvcmUgKyBsaXN0T2ZOb3ROdWxsKGV4dHJhLnRha2VJZiB7IGl0LmlzTm90QmxhbmsoKSB9KSkKICAgICAgICAgICAgLmpvaW5Ub1N0cmluZygiIC0gIikKICAgIH0KCiAgICAvKioKICAgICAqIFJldHVybnMgdGhlIGJhc2UgbmFtZSAobm8gZXh0ZW5zaW9uKSBhIHNhdmVkIGRvY3VtZW50IHNob3VsZCBiZSBvZmZlcmVkIGFzLCBvciBudWxsIHdoZW4KICAgICAqIG5vIHJlbmFtZSBpcyB3b3J0aCBvZmZlcmluZy4KICAgICAqCiAgICAgKiBOdWxsIHdoZW46CiAgICAgKiAtIFtjdXJyZW50RG9jdW1lbnROYW1lXSBpcyBudWxsIOKAlCBhbiB1bm5hbWVkIGRvY3VtZW50IGlzIG5hbWVkIGJ5IHRoZSBzYXZlIHNjcmVlbiwgd2hpY2gKICAgICAqICAgYWxyZWFkeSBzdWdnZXN0cyBmcm9tIHRoZSBzYW1lIHByb2plY3QgaW5mb3JtYXRpb24uCiAgICAgKiAtIFtzdWdnZXN0ZWRCYXNlTmFtZV0gaGFzIG5vdGhpbmcgdG8gYnVpbGQgZnJvbSAoYWxsIHByb2plY3QgZmllbGRzIGJsYW5rKS4KICAgICAqIC0gdGhlIGN1cnJlbnQgbmFtZSdzIGJhc2UgYWxyZWFkeSBlcXVhbHMgdGhlIHN1Z2dlc3Rpb24sIGNvbXBhcmVkIGNhc2UtaW5zZW5zaXRpdmVseSDigJQKICAgICAqICAgdGhlcmUgaXMgbm90aGluZyB0byBjaGFuZ2UuCiAgICAgKgogICAgICogT3RoZXJ3aXNlIHRoZSBzdWdnZXN0aW9uIGl0c2VsZiwgdmVyYmF0aW0gYXMgW3N1Z2dlc3RlZEJhc2VOYW1lXSBidWlsdCBpdC4KICAgICAqLwogICAgZnVuIHJlbmFtZVN1Z2dlc3Rpb25CYXNlKAogICAgICAgIGN1cnJlbnREb2N1bWVudE5hbWU6IFN0cmluZz8sCiAgICAgICAgam9iTnVtYmVyOiBTdHJpbmcsCiAgICAgICAgY3VzdG9tZXI6IFN0cmluZywKICAgICAgICB2ZXNzZWw6IFN0cmluZywKICAgICAgICBwb3NpdGlvblN1ZmZpeDogU3RyaW5nPyA9IG51bGwsCiAgICApOiBTdHJpbmc/IHsKICAgICAgICBpZiAoY3VycmVudERvY3VtZW50TmFtZSA9PSBudWxsKSByZXR1cm4gbnVsbAoKICAgICAgICB2YWwgc3VnZ2VzdGVkID0gc3VnZ2VzdGVkQmFzZU5hbWUoCiAgICAgICAgICAgIGpvYk51bWJlciA9IGpvYk51bWJlciwKICAgICAgICAgICAgY3VzdG9tZXIgPSBjdXN0b21lciwKICAgICAgICAgICAgdmVzc2VsID0gdmVzc2VsLAogICAgICAgICAgICBzdWZmaXggPSBwb3NpdGlvblN1ZmZpeCwKICAgICAgICApID86IHJldHVybiBudWxsCgogICAgICAgIHZhbCBjdXJyZW50QmFzZSA9IHN0cmlwU2hhZnREb2NFeHRlbnNpb24oY3VycmVudERvY3VtZW50TmFtZSkKICAgICAgICBpZiAoY3VycmVudEJhc2UuZXF1YWxzKHN1Z2dlc3RlZCwgaWdub3JlQ2FzZSA9IHRydWUpKSByZXR1cm4gbnVsbAoKICAgICAgICByZXR1cm4gc3VnZ2VzdGVkCiAgICB9CgogICAgLyoqCiAgICAgKiBSZXR1cm5zIFtkZXNpcmVkXSBpZiBubyBuYW1lIGluIFtleGlzdGluZ10gdGFrZXMgaXQsIG90aGVyd2lzZSB0aGUgZmlyc3QgZnJlZQogICAgICogImRlc2lyZWQgKDIpIiwgImRlc2lyZWQgKDMpIiwg4oCmIC4KICAgICAqCiAgICAgKiBbZXhpc3RpbmddIGlzIGJhc2UgbmFtZXMgKG5vIGV4dGVuc2lvbik7IHRoZSBjb21wYXJpc29uIGlzIGNhc2UtaW5zZW5zaXRpdmUsIGJlY2F1c2UKICAgICAqIHRoZSBkb2N1bWVudCBzdG9yZSB0cmVhdHMgIkpvYiAxMiIgYW5kICJqb2IgMTIiIGFzIG9uZSBmaWxlIOKAlCBhIG1hdGNoIHRoYXQgb25seQogICAgICogZGlmZmVyZWQgaW4gY2FzZSB3b3VsZCBzdGlsbCBvdmVyd3JpdGUuCiAgICAgKgogICAgICogW2Rlc2lyZWRdIGlzIHJldHVybmVkIHZlcmJhdGltIHdoZW4gaXQgaXMgZnJlZTogdGhpcyBzdWZmaXhlcyBhIG5hbWUsIGl0IG5ldmVyCiAgICAgKiBzYW5pdGl6ZXMgb25lLiBDYWxsZXJzIG5vcm1hbGl6ZSBmaXJzdCAoc2VlIGBJbnRlcm5hbFN0b3JhZ2Uubm9ybWFsaXplU2hhZnREb2NOYW1lYCkuCiAgICAgKi8KICAgIGZ1biB1bmlxdWVCYXNlTmFtZShleGlzdGluZzogQ29sbGVjdGlvbjxTdHJpbmc+LCBkZXNpcmVkOiBTdHJpbmcpOiBTdHJpbmcgewogICAgICAgIHZhbCB0YWtlbiA9IGV4aXN0aW5nLm1hcFRvKG11dGFibGVTZXRPZigpKSB7IGl0Lmxvd2VyY2FzZSgpIH0KICAgICAgICBpZiAoZGVzaXJlZC5sb3dlcmNhc2UoKSAhaW4gdGFrZW4pIHJldHVybiBkZXNpcmVkCgogICAgICAgIHZhciBuID0gMgogICAgICAgIHdoaWxlICh0cnVlKSB7CiAgICAgICAgICAgIHZhbCBjYW5kaWRhdGUgPSAiJGRlc2lyZWQgKCRuKSIKICAgICAgICAgICAgaWYgKGNhbmRpZGF0ZS5sb3dlcmNhc2UoKSAhaW4gdGFrZW4pIHJldHVybiBjYW5kaWRhdGUKICAgICAgICAgICAgbisrCiAgICAgICAgfQogICAgfQoKICAgIC8qKgogICAgICogQ29sbGFwc2VzIHdoaXRlc3BhY2UgYW5kIG5ldXRyYWxpc2VzIHRoZSBjaGFyYWN0ZXJzIGEgZmlsZW5hbWUgY2Fubm90IGNhcnJ5LgogICAgICoKICAgICAqIFB1YmxpYyBiZWNhdXNlIGl0IGlzIHRoZSBPTkUgc2FuaXRpemVyIGV2ZXJ5IG5hbWUgYSB1c2VyIHR5cGVzIHBhc3NlcyB0aHJvdWdoIOKAlCB0aGUKICAgICAqIGdlbmVyYXRlZCBzdWdnZXN0aW9ucyBoZXJlLCB0aGUgT3BlbiBzY3JlZW4ncyByZW5hbWUsIGFuZCB0aGUgVGVtcGxhdGVzIGJyb3dzZXIncyByZW5hbWUKICAgICAqIGFsaWtlLiBBIHNlY29uZCBjb3B5IGlzIGhvdyBvbmUgc3VyZmFjZSBlbmRzIHVwIGxldHRpbmcgYCo/OmAgdGhyb3VnaCBpbnRvIGEgZmlsZW5hbWUgd2hpbGUKICAgICAqIGl0cyBuZWlnaGJvdXIgc3RyaXBzIHRoZW0uCiAgICAgKi8KICAgIGZ1biBzYW5pdGl6ZVBhcnQocmF3OiBTdHJpbmcpOiBTdHJpbmcgewogICAgICAgIHZhbCBjb2xsYXBzZWQgPSByYXcudHJpbSgpLnJlcGxhY2UoUmVnZXgoIlxccysiKSwgIiAiKQogICAgICAgIGlmIChjb2xsYXBzZWQuaXNFbXB0eSgpKSByZXR1cm4gIiIKCiAgICAgICAgLy8gQXZvaWQgY29tbW9uIGlsbGVnYWwgcGF0aCBjaGFyYWN0ZXJzIChXaW5kb3dzICsgZ2VuZXJhbGx5IHByb2JsZW1hdGljKS4KICAgICAgICByZXR1cm4gY29sbGFwc2VkCiAgICAgICAgICAgIC5yZXBsYWNlKFJlZ2V4KCJbXFxcXC86Kj9cIjw+fF0iKSwgIl8iKQogICAgICAgICAgICAucmVwbGFjZShSZWdleCgiW1xcdTAwMDAtXFx1MDAxRl0iKSwgIiIpCiAgICAgICAgICAgIC50cmltKCkKICAgIH0KfQo=
+package com.android.shaftschematic.util
+
+import com.android.shaftschematic.doc.stripShaftDocExtension
+
+/**
+ * DocumentNaming
+ *
+ * Purpose
+ * Build safe, human-friendly default filenames from project information.
+ */
+object DocumentNaming {
+
+    /**
+     * Returns a base filename (without extension) derived from project information,
+     * or null when all inputs are blank.
+     *
+     * Order: job number → customer → vessel → (optional) suffix.
+     */
+    fun suggestedBaseName(
+        jobNumber: String,
+        customer: String,
+        vessel: String,
+        suffix: String? = null
+    ): String? {
+        val core = listOf(jobNumber, customer, vessel)
+            .map(::sanitizePart)
+            .filter { it.isNotBlank() }
+
+        // If the only thing we have is a suffix (e.g., PORT), don't use it as a filename.
+        // Let callers fall back to a generated default like "Shaft_yyyyMMdd_HHmm".
+        if (core.isEmpty()) return null
+
+        val extra = sanitizePart(suffix ?: "")
+        return (core + listOfNotNull(extra.takeIf { it.isNotBlank() }))
+            .joinToString(" - ")
+    }
+
+    /**
+     * Returns the base name (no extension) a saved document should be offered as, or null when
+     * no rename is worth offering.
+     *
+     * Null when:
+     * - [currentDocumentName] is null — an unnamed document is named by the save screen, which
+     *   already suggests from the same project information.
+     * - [suggestedBaseName] has nothing to build from (all project fields blank).
+     * - the current name's base already equals the suggestion, compared case-insensitively —
+     *   there is nothing to change.
+     *
+     * Otherwise the suggestion itself, verbatim as [suggestedBaseName] built it.
+     */
+    fun renameSuggestionBase(
+        currentDocumentName: String?,
+        jobNumber: String,
+        customer: String,
+        vessel: String,
+        positionSuffix: String? = null,
+    ): String? {
+        if (currentDocumentName == null) return null
+
+        val suggested = suggestedBaseName(
+            jobNumber = jobNumber,
+            customer = customer,
+            vessel = vessel,
+            suffix = positionSuffix,
+        ) ?: return null
+
+        val currentBase = stripShaftDocExtension(currentDocumentName)
+        if (currentBase.equals(suggested, ignoreCase = true)) return null
+
+        return suggested
+    }
+
+    /**
+     * Returns [desired] if no name in [existing] takes it, otherwise the first free
+     * "desired (2)", "desired (3)", … .
+     *
+     * [existing] is base names (no extension); the comparison is case-insensitive, because
+     * the document store treats "Job 12" and "job 12" as one file — a match that only
+     * differed in case would still overwrite.
+     *
+     * [desired] is returned verbatim when it is free: this suffixes a name, it never
+     * sanitizes one. Callers normalize first (see `InternalStorage.normalizeShaftDocName`).
+     */
+    fun uniqueBaseName(existing: Collection<String>, desired: String): String {
+        val taken = existing.mapTo(mutableSetOf()) { it.lowercase() }
+        if (desired.lowercase() !in taken) return desired
+
+        var n = 2
+        while (true) {
+            val candidate = "$desired ($n)"
+            if (candidate.lowercase() !in taken) return candidate
+            n++
+        }
+    }
+
+    /**
+     * Collapses whitespace and neutralises the characters a filename cannot carry.
+     *
+     * Public because it is the ONE sanitizer every name a user types passes through — the
+     * generated suggestions here, the Open screen's rename, and the Templates browser's rename
+     * alike. A second copy is how one surface ends up letting `*?:` through into a filename while
+     * its neighbour strips them.
+     */
+    fun sanitizePart(raw: String): String {
+        val collapsed = raw.trim().replace(Regex("\\s+"), " ")
+        if (collapsed.isEmpty()) return ""
+
+        // Avoid common illegal path characters (Windows + generally problematic).
+        return collapsed
+            .replace(Regex("[\\\\/:*?\"<>|]"), "_")
+            .replace(Regex("[\\u0000-\\u001F]"), "")
+            .trim()
+    }
+}

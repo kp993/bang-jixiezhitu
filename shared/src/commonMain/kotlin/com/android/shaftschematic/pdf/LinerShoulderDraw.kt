@@ -1,1 +1,141 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5wZGYKCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZnguQ2FudmFzCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZnguUGFpbnQKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLmdmeC5QYXRoCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZngudG9wCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZW9tLk1JTl9CTEVORF9XSURUSF9QVAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2VvbS5TaG91bGRlckRyYXdTcGVjCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZW9tLmxpbmVyVG9wU2lsaG91ZXR0ZQppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2VvbS5zaG91bGRlckRyYXdTcGVjCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbC5MaW5lcgppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuTGluZXJBdXRob3JlZFJlZmVyZW5jZQppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuc2hvdWxkZXJPbgppbXBvcnQga290bGluLm1hdGguYWJzCgovLyDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIAKLy8gU2hvdWxkZXJlZCBsaW5lcnMg4oCUIE9ORSBzcGVjIGNvbnN0cnVjdGlvbiBhbmQgT05FIGZpbGwvc3Ryb2tlIGRlY29tcG9zaXRpb24gZm9yIHRoZQovLyBzY2hlbWF0aWMgYW5kIHRoZSBydW5vdXQvY29uc29saWRhdGVkIHNoZWV0LiBFYWNoIHNoZWV0IG1hcHMgbW0gdGhyb3VnaCBpdHMgT1dOIHhBdC9yUHgKLy8gKHRoZSBzY2hlbWF0aWMgYW5kIHRoZSBjb25zb2xpZGF0ZWQgc2hlZXQgY29tcHJlc3MgZGlmZmVyZW50bHkpLCBzbyBhIHNob3VsZGVyIGluaGVyaXRzCi8vIGl0cyBsaW5lcidzIGZvcmVzaG9ydGVuaW5nIG9uIHdoaWNoZXZlciBzaGVldCBpdCBwcmludHM7IHRoZSBjbGFtcHMsIHRoZSByYWRpdXMgZG91YmxpbmcKLy8gYW5kIHRoZSBzaWxob3VldHRlIGRlY29tcG9zaXRpb24gYXJlIHNoYXJlZCwgc28gdGhlIHR3byBzaGVldHMgY2Fubm90IGRyaWZ0IGFwYXJ0LgovLwovLyBUaGUgdHdvIGNvbXBvc2VycyBrZWVwIHRoZWlyIG93biBwYXNzIHN0cnVjdHVyZSDigJQgdGhlIHNjaGVtYXRpYyBmaWxscyBhbmQgc3Ryb2tlcyBvbmUKLy8gbGluZXIgYXQgYSB0aW1lLCB0aGUgcnVub3V0IHNoZWV0IGZpbGxzIGV2ZXJ5IGxpbmVyIGluIGEgcHJlLXBhc3MgdW5kZXIgdGhlIG91dGxpbmVzIOKAlAovLyBzbyB0aGUgZmlsbCBhbmQgdGhlIHN0cm9rZSBhcmUgc2VwYXJhdGUgZW50cnkgcG9pbnRzIHJhdGhlciB0aGFuIG9uZSBkcmF3IGNhbGwuCi8vIOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgAoKLyoqIEJvdGggZW5kcyBvZiBvbmUgbGluZXIgaW4gZHJhd24gdW5pdHMgYXQgb25lIHNoZWV0J3Mgc2NhbGU7IG51bGwgb24gYW4gZW5kIHRoYXQgZHJhd3Mgc3F1YXJlLiAqLwpkYXRhIGNsYXNzIExpbmVyU2hvdWxkZXJTcGVjcyh2YWwgYWZ0OiBTaG91bGRlckRyYXdTcGVjPywgdmFsIGZ3ZDogU2hvdWxkZXJEcmF3U3BlYz8pIHsKICAgIC8qKiBUcnVlIHdoZW4gbmVpdGhlciBlbmQgaGFzIGEgc3RlcCB0byBkcmF3IOKAlCB0aGUgbGluZXIgaXMgdGhlIHBsYWluIHJlY3RhbmdsZSBpdCBhbHdheXMgd2FzLiAqLwogICAgdmFsIHNxdWFyZTogQm9vbGVhbiBnZXQoKSA9IGFmdCA9PSBudWxsICYmIGZ3ZCA9PSBudWxsCn0KCi8qKgogKiBSZXNvbHZlIFtsbl0ncyBzaG91bGRlcnMgaW50byBkcmF3biB1bml0cyBmb3IgdGhlIHNoZWV0IHdob3NlIG1hcHMgYXJlIFt4QXRdL1tyUHhdLgogKgogKiBFYWNoIGVuZCdzIFRSVUUgZHJhd24gbGVuZ3RoIGNvbWVzIGZyb20gbWFwcGluZyB0aGUgc2hvdWxkZXIncyBvd24gdHdvIG1tIGVuZHBvaW50cywgc28gYQogKiBjb21wcmVzc2VkIGxpbmVyJ3Mgc2hvdWxkZXIgY29tcHJlc3NlcyB3aXRoIGl0OyBgc2hvdWxkZXJEcmF3U3BlY2AgdGhlbiBhcHBsaWVzIHRoZQogKiBibGVuZC13aWR0aCB2aXNpYmlsaXR5IGZsb29yIGFuZCBob3N0IGNhcC4gVGhlIGZpbGxldCB2YWx1ZSBpcyBhIFJBRElVUyBpbiBtbSBhbmQgW3JQeF0KICogdGFrZXMgYSBESUFNRVRFUiwgc28gaXQgbWFwcyBhdCB0d2ljZSBpdHMgc3RvcmVkIHZhbHVlLgogKi8KZnVuIGxpbmVyU2hvdWxkZXJTcGVjcygKICAgIGxuOiBMaW5lciwKICAgIHgwOiBGbG9hdCwKICAgIHgxOiBGbG9hdCwKICAgIGxpbmVyUlB4OiBGbG9hdCwKICAgIHhBdDogKEZsb2F0KSAtPiBGbG9hdCwKICAgIHJQeDogKEZsb2F0KSAtPiBGbG9hdCwKICAgIG1pbldpZHRoUHg6IEZsb2F0ID0gTUlOX0JMRU5EX1dJRFRIX1BULAopOiBMaW5lclNob3VsZGVyU3BlY3MgPSBMaW5lclNob3VsZGVyU3BlY3MoCiAgICBhZnQgPSBsaW5lclNob3VsZGVyU3BlY0ZvcihsbiwgTGluZXJBdXRob3JlZFJlZmVyZW5jZS5BRlQsIHgwLCB4MSwgbGluZXJSUHgsIHhBdCwgclB4LCBtaW5XaWR0aFB4KSwKICAgIGZ3ZCA9IGxpbmVyU2hvdWxkZXJTcGVjRm9yKGxuLCBMaW5lckF1dGhvcmVkUmVmZXJlbmNlLkZXRCwgeDAsIHgxLCBsaW5lclJQeCwgeEF0LCByUHgsIG1pbldpZHRoUHgpLAopCgpwcml2YXRlIGZ1biBsaW5lclNob3VsZGVyU3BlY0ZvcigKICAgIGxuOiBMaW5lciwKICAgIGVuZDogTGluZXJBdXRob3JlZFJlZmVyZW5jZSwKICAgIHgwOiBGbG9hdCwKICAgIHgxOiBGbG9hdCwKICAgIGxpbmVyUlB4OiBGbG9hdCwKICAgIHhBdDogKEZsb2F0KSAtPiBGbG9hdCwKICAgIHJQeDogKEZsb2F0KSAtPiBGbG9hdCwKICAgIG1pbldpZHRoUHg6IEZsb2F0LAopOiBTaG91bGRlckRyYXdTcGVjPyB7CiAgICB2YWwgcyA9IGxuLnNob3VsZGVyT24oZW5kKSA/OiByZXR1cm4gbnVsbAogICAgdmFsIHRydWVMZW5QeCA9IHdoZW4gKGVuZCkgewogICAgICAgIExpbmVyQXV0aG9yZWRSZWZlcmVuY2UuQUZUIC0+IGFicyh4QXQobG4uc3RhcnRGcm9tQWZ0TW0gKyBzLmxlbk1tKSAtIHgwKQogICAgICAgIExpbmVyQXV0aG9yZWRSZWZlcmVuY2UuRldEIC0+IGFicyh4MSAtIHhBdChsbi5zdGFydEZyb21BZnRNbSArIGxuLmxlbmd0aE1tIC0gcy5sZW5NbSkpCiAgICB9CiAgICByZXR1cm4gc2hvdWxkZXJEcmF3U3BlYygKICAgICAgICB0cnVlTGVuUHggPSB0cnVlTGVuUHgsCiAgICAgICAgcnVuV2lkdGhQeCA9IGFicyh4MSAtIHgwKSwKICAgICAgICBsaW5lclJQeCA9IGxpbmVyUlB4LAogICAgICAgIHNob3VsZGVyUlB4ID0gclB4KHMub2RNbSksCiAgICAgICAgZmlsbGV0UlB4ID0gclB4KHMucmFkaXVzTW0gKiAyZiksCiAgICAgICAgbWluV2lkdGhQeCA9IG1pbldpZHRoUHgsCiAgICApCn0KCi8qKgogKiBUaGUgbGluZXIncyBzaGFkZSBmaWxsOiB0aGUgcmVjdGFuZ2xlIGEgc3F1YXJlIGxpbmVyIGFsd2F5cyBkcmV3LCBvciB0aGUgY2xvc2VkIHNpbGhvdWV0dGUKICogcG9seWdvbiBtaXJyb3JlZCBhYm91dCBbY3ldLiBGaWxsIGFuZCBzdHJva2UgZGVjb21wb3NlIHRoZSBTQU1FIGBsaW5lclRvcFNpbGhvdWV0dGVgLCBzbwogKiB0aGUgc2hhZGUgY2FuIG5ldmVyIGRpc2FncmVlIHdpdGggdGhlIG91dGxpbmUgaXQgc2l0cyB1bmRlci4KICovCmludGVybmFsIGZ1biBkcmF3TGluZXJGaWxsUGRmKAogICAgYzogQ2FudmFzLAogICAgY3k6IEZsb2F0LAogICAgeDA6IEZsb2F0LAogICAgeDE6IEZsb2F0LAogICAgbGluZXJSUHg6IEZsb2F0LAogICAgc3BlY3M6IExpbmVyU2hvdWxkZXJTcGVjcywKICAgIGZpbGw6IFBhaW50LAopIHsKICAgIGlmIChzcGVjcy5zcXVhcmUpIHsKICAgICAgICBjLmRyYXdSZWN0KHgwLCBjeSAtIGxpbmVyUlB4LCB4MSwgY3kgKyBsaW5lclJQeCwgZmlsbCkKICAgICAgICByZXR1cm4KICAgIH0KICAgIHZhbCBwdHMgPSBsaW5lclRvcFNpbGhvdWV0dGUoeDAsIHgxLCBsaW5lclJQeCwgc3BlY3MuYWZ0LCBzcGVjcy5md2QpCiAgICB2YWwgcGF0aCA9IFBhdGgoKQogICAgcGF0aC5tb3ZlVG8ocHRzLmZpcnN0KCkueFB4LCBjeSAtIHB0cy5maXJzdCgpLnJQeCkKICAgIHB0cy5kcm9wKDEpLmZvckVhY2ggeyBwYXRoLmxpbmVUbyhpdC54UHgsIGN5IC0gaXQuclB4KSB9CiAgICBwdHMucmV2ZXJzZWQoKS5mb3JFYWNoIHsgcGF0aC5saW5lVG8oaXQueFB4LCBjeSArIGl0LnJQeCkgfQogICAgcGF0aC5jbG9zZSgpCiAgICBjLmRyYXdQYXRoKHBhdGgsIGZpbGwpCn0KCi8qKgogKiBUaGUgbGluZXIncyBlbGV2YXRlZCBvdXRsaW5lOiB0aGUgdG9wIGFuZCBib3R0b20gc3VyZmFjZSBsaW5lcyBpbiBbb3V0bGluZV0sIHRoZSBlbmQgY2FwcwogKiBpbiB0aGUgdGhpbiBbZGltXSBwYWludC4gVGhlIHN0ZXAgZmFjZXMgcmlkZSB0aGUgc2lsaG91ZXR0ZSdzIHBvaW50IGxpc3QsIHNvIHRoZXkgcmVhY2ggdGhlCiAqIHN0cm9rZSB3aXRoIG5vIGV4dHJhIGRyYXcgY29kZSwgYW5kIGEgY2FwIHN0YW5kcyBhdCB0aGUgUkVEVUNFRCBPRCBvbiBhIHNob3VsZGVyZWQgZW5kIOKAlAogKiB0aGUgY2FwIElTIHRoZSBzaG91bGRlcidzIG91dGVyIGZhY2UuCiAqLwppbnRlcm5hbCBmdW4gZHJhd0xpbmVyT3V0bGluZVBkZigKICAgIGM6IENhbnZhcywKICAgIGN5OiBGbG9hdCwKICAgIHgwOiBGbG9hdCwKICAgIHgxOiBGbG9hdCwKICAgIGxpbmVyUlB4OiBGbG9hdCwKICAgIHNwZWNzOiBMaW5lclNob3VsZGVyU3BlY3MsCiAgICBvdXRsaW5lOiBQYWludCwKICAgIGRpbTogUGFpbnQsCikgewogICAgaWYgKHNwZWNzLnNxdWFyZSkgewogICAgICAgIHZhbCB0b3AgPSBjeSAtIGxpbmVyUlB4CiAgICAgICAgdmFsIGJvdCA9IGN5ICsgbGluZXJSUHgKICAgICAgICBjLmRyYXdMaW5lKHgwLCB0b3AsIHgxLCB0b3AsIG91dGxpbmUpCiAgICAgICAgYy5kcmF3TGluZSh4MCwgYm90LCB4MSwgYm90LCBvdXRsaW5lKQogICAgICAgIGMuZHJhd0xpbmUoeDAsIHRvcCwgeDAsIGJvdCwgZGltKQogICAgICAgIGMuZHJhd0xpbmUoeDEsIHRvcCwgeDEsIGJvdCwgZGltKQogICAgICAgIHJldHVybgogICAgfQogICAgdmFsIHB0cyA9IGxpbmVyVG9wU2lsaG91ZXR0ZSh4MCwgeDEsIGxpbmVyUlB4LCBzcGVjcy5hZnQsIHNwZWNzLmZ3ZCkKICAgIGZvciAoaSBpbiAxIHVudGlsIHB0cy5zaXplKSB7CiAgICAgICAgdmFsIGEgPSBwdHNbaSAtIDFdCiAgICAgICAgdmFsIGIgPSBwdHNbaV0KICAgICAgICBjLmRyYXdMaW5lKGEueFB4LCBjeSAtIGEuclB4LCBiLnhQeCwgY3kgLSBiLnJQeCwgb3V0bGluZSkKICAgICAgICBjLmRyYXdMaW5lKGEueFB4LCBjeSArIGEuclB4LCBiLnhQeCwgY3kgKyBiLnJQeCwgb3V0bGluZSkKICAgIH0KICAgIGMuZHJhd0xpbmUoeDAsIGN5IC0gcHRzLmZpcnN0KCkuclB4LCB4MCwgY3kgKyBwdHMuZmlyc3QoKS5yUHgsIGRpbSkKICAgIGMuZHJhd0xpbmUoeDEsIGN5IC0gcHRzLmxhc3QoKS5yUHgsIHgxLCBjeSArIHB0cy5sYXN0KCkuclB4LCBkaW0pCn0K
+package com.android.shaftschematic.pdf
+
+import com.android.shaftschematic.gfx.Canvas
+import com.android.shaftschematic.gfx.Paint
+import com.android.shaftschematic.gfx.Path
+import com.android.shaftschematic.gfx.top
+import com.android.shaftschematic.geom.MIN_BLEND_WIDTH_PT
+import com.android.shaftschematic.geom.ShoulderDrawSpec
+import com.android.shaftschematic.geom.linerTopSilhouette
+import com.android.shaftschematic.geom.shoulderDrawSpec
+import com.android.shaftschematic.model.Liner
+import com.android.shaftschematic.model.LinerAuthoredReference
+import com.android.shaftschematic.model.shoulderOn
+import kotlin.math.abs
+
+// ──────────────────────────────────────────────────────────────────────────────
+// Shouldered liners — ONE spec construction and ONE fill/stroke decomposition for the
+// schematic and the runout/consolidated sheet. Each sheet maps mm through its OWN xAt/rPx
+// (the schematic and the consolidated sheet compress differently), so a shoulder inherits
+// its liner's foreshortening on whichever sheet it prints; the clamps, the radius doubling
+// and the silhouette decomposition are shared, so the two sheets cannot drift apart.
+//
+// The two composers keep their own pass structure — the schematic fills and strokes one
+// liner at a time, the runout sheet fills every liner in a pre-pass under the outlines —
+// so the fill and the stroke are separate entry points rather than one draw call.
+// ──────────────────────────────────────────────────────────────────────────────
+
+/** Both ends of one liner in drawn units at one sheet's scale; null on an end that draws square. */
+data class LinerShoulderSpecs(val aft: ShoulderDrawSpec?, val fwd: ShoulderDrawSpec?) {
+    /** True when neither end has a step to draw — the liner is the plain rectangle it always was. */
+    val square: Boolean get() = aft == null && fwd == null
+}
+
+/**
+ * Resolve [ln]'s shoulders into drawn units for the sheet whose maps are [xAt]/[rPx].
+ *
+ * Each end's TRUE drawn length comes from mapping the shoulder's own two mm endpoints, so a
+ * compressed liner's shoulder compresses with it; `shoulderDrawSpec` then applies the
+ * blend-width visibility floor and host cap. The fillet value is a RADIUS in mm and [rPx]
+ * takes a DIAMETER, so it maps at twice its stored value.
+ */
+fun linerShoulderSpecs(
+    ln: Liner,
+    x0: Float,
+    x1: Float,
+    linerRPx: Float,
+    xAt: (Float) -> Float,
+    rPx: (Float) -> Float,
+    minWidthPx: Float = MIN_BLEND_WIDTH_PT,
+): LinerShoulderSpecs = LinerShoulderSpecs(
+    aft = linerShoulderSpecFor(ln, LinerAuthoredReference.AFT, x0, x1, linerRPx, xAt, rPx, minWidthPx),
+    fwd = linerShoulderSpecFor(ln, LinerAuthoredReference.FWD, x0, x1, linerRPx, xAt, rPx, minWidthPx),
+)
+
+private fun linerShoulderSpecFor(
+    ln: Liner,
+    end: LinerAuthoredReference,
+    x0: Float,
+    x1: Float,
+    linerRPx: Float,
+    xAt: (Float) -> Float,
+    rPx: (Float) -> Float,
+    minWidthPx: Float,
+): ShoulderDrawSpec? {
+    val s = ln.shoulderOn(end) ?: return null
+    val trueLenPx = when (end) {
+        LinerAuthoredReference.AFT -> abs(xAt(ln.startFromAftMm + s.lenMm) - x0)
+        LinerAuthoredReference.FWD -> abs(x1 - xAt(ln.startFromAftMm + ln.lengthMm - s.lenMm))
+    }
+    return shoulderDrawSpec(
+        trueLenPx = trueLenPx,
+        runWidthPx = abs(x1 - x0),
+        linerRPx = linerRPx,
+        shoulderRPx = rPx(s.odMm),
+        filletRPx = rPx(s.radiusMm * 2f),
+        minWidthPx = minWidthPx,
+    )
+}
+
+/**
+ * The liner's shade fill: the rectangle a square liner always drew, or the closed silhouette
+ * polygon mirrored about [cy]. Fill and stroke decompose the SAME `linerTopSilhouette`, so
+ * the shade can never disagree with the outline it sits under.
+ */
+internal fun drawLinerFillPdf(
+    c: Canvas,
+    cy: Float,
+    x0: Float,
+    x1: Float,
+    linerRPx: Float,
+    specs: LinerShoulderSpecs,
+    fill: Paint,
+) {
+    if (specs.square) {
+        c.drawRect(x0, cy - linerRPx, x1, cy + linerRPx, fill)
+        return
+    }
+    val pts = linerTopSilhouette(x0, x1, linerRPx, specs.aft, specs.fwd)
+    val path = Path()
+    path.moveTo(pts.first().xPx, cy - pts.first().rPx)
+    pts.drop(1).forEach { path.lineTo(it.xPx, cy - it.rPx) }
+    pts.reversed().forEach { path.lineTo(it.xPx, cy + it.rPx) }
+    path.close()
+    c.drawPath(path, fill)
+}
+
+/**
+ * The liner's elevated outline: the top and bottom surface lines in [outline], the end caps
+ * in the thin [dim] paint. The step faces ride the silhouette's point list, so they reach the
+ * stroke with no extra draw code, and a cap stands at the REDUCED OD on a shouldered end —
+ * the cap IS the shoulder's outer face.
+ */
+internal fun drawLinerOutlinePdf(
+    c: Canvas,
+    cy: Float,
+    x0: Float,
+    x1: Float,
+    linerRPx: Float,
+    specs: LinerShoulderSpecs,
+    outline: Paint,
+    dim: Paint,
+) {
+    if (specs.square) {
+        val top = cy - linerRPx
+        val bot = cy + linerRPx
+        c.drawLine(x0, top, x1, top, outline)
+        c.drawLine(x0, bot, x1, bot, outline)
+        c.drawLine(x0, top, x0, bot, dim)
+        c.drawLine(x1, top, x1, bot, dim)
+        return
+    }
+    val pts = linerTopSilhouette(x0, x1, linerRPx, specs.aft, specs.fwd)
+    for (i in 1 until pts.size) {
+        val a = pts[i - 1]
+        val b = pts[i]
+        c.drawLine(a.xPx, cy - a.rPx, b.xPx, cy - b.rPx, outline)
+        c.drawLine(a.xPx, cy + a.rPx, b.xPx, cy + b.rPx, outline)
+    }
+    c.drawLine(x0, cy - pts.first().rPx, x0, cy + pts.first().rPx, dim)
+    c.drawLine(x1, cy - pts.last().rPx, x1, cy + pts.last().rPx, dim)
+}

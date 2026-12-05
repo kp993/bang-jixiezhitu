@@ -1,1 +1,254 @@
-Ly8gZmlsZTogYXBwL3NyYy9tYWluL2phdmEvY29tL2FuZHJvaWQvc2hhZnRzY2hlbWF0aWMvdWkvc2NyZWVuL0xpbmVyV2Vhck1hdGgua3QKcGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5zY3JlZW4KCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbC5XZWFyU3BvdFJlZmVyZW5jZQppbXBvcnQga290bGluLm1hdGguYWJzCmltcG9ydCBrb3RsaW4ubWF0aC5taW4KCi8qKgogKiBMaW5lciBXZWFyIEFyZWFzIOKAlCBQaGFzZSAyLzMgcHVyZSBtYXRoIGhlbHBlcnMuCiAqCiAqIEtlcHQgYXMgc21hbGwsIGRlcGVuZGVuY3ktZnJlZSB0b3AtbGV2ZWwgZnVuY3Rpb25zIChubyBDb21wb3NlL0FuZHJvaWQgaW1wb3J0cykgc28gdGhlCiAqIGhpdC10ZXN0aW5nLCBjb29yZGluYXRlIG1hcHBpbmcsIGFuZCBjbGFtcGluZyBydWxlcyBhcmUgZGlyZWN0bHkgdW5pdC10ZXN0YWJsZSBpbiBhIHBsYWluCiAqIEpWTSB0ZXN0LCBpbmRlcGVuZGVudCBvZiB0aGUgQ29tcG9zZSBjYW52YXMgdGhhdCBjYWxscyB0aGVtLgogKgogKiBTZWUgYGRvY3MvYXJjaGl2ZS9MaW5lcldlYXJBcmVhc19Qcm9wb3NhbC5tZGAgwqcyICh0YXAgaGl0LXRlc3RpbmcpLCDCpzYuMSAoZGV0YWlsLXZpZXcgc2NhbGUgKyBjbGFtcCksCiAqIMKnNyAoaW52YXJpYW50cyDigJQgd2VhciBpcyByZWZlcmVuY2Utb25seTsgY2xhbXBpbmcgYWZmZWN0cyByZW5kZXJpbmcsIG5ldmVyIHN0b3JlZCBkYXRhKS4KICovCgovKiogQSBsaW5lcidzIGF4aWFsIHNwYW4gaW4gc2hhZnQtcGh5c2ljYWwgbW0sIHVzZWQgZm9yIHRhcCBoaXQtdGVzdGluZyBvbiB0aGUgb3ZlcnZpZXcgY2FudmFzLiAqLwpkYXRhIGNsYXNzIExpbmVyU3Bhbk1tKHZhbCBpZDogU3RyaW5nLCB2YWwgc3RhcnRNbTogRmxvYXQsIHZhbCBlbmRNbTogRmxvYXQpCgovKioKICogUGljayB0aGUgbGluZXIgd2hvc2Ugc3BhbiBjb250YWlucyBbdGFwTW1dLiBMaW5lcnMgbmV2ZXIgb3ZlcmxhcCBpbiBwcmFjdGljZSwgYnV0IGlmIGEgdGFwCiAqIGxhbmRzIGV4YWN0bHkgb24gYSBzaGFyZWQgYm91bmRhcnkgYW5kIHR3byBzcGFucyBib3RoIGNsYWltIGl0LCB0aGUgdGllIGlzIGJyb2tlbiBieSB3aGljaGV2ZXIKICogbGluZXIgaGFzIHRoZSBuZWFyZXIgZWRnZSB0byB0aGUgdGFwIHBvc2l0aW9uIChwcm9wb3NhbCDCpzIuMSkuIFJldHVybnMgYG51bGxgIHdoZW4gbm8gbGluZXIKICogY29udGFpbnMgdGhlIHRhcC4KICovCmZ1biBwaWNrTGluZXJJZEF0TW0odGFwTW06IEZsb2F0LCBsaW5lcnM6IExpc3Q8TGluZXJTcGFuTW0+KTogU3RyaW5nPyB7CiAgICB2YWwgY2FuZGlkYXRlcyA9IGxpbmVycy5maWx0ZXIgeyB0YXBNbSA+PSBpdC5zdGFydE1tICYmIHRhcE1tIDw9IGl0LmVuZE1tIH0KICAgIGlmIChjYW5kaWRhdGVzLmlzRW1wdHkoKSkgcmV0dXJuIG51bGwKICAgIGlmIChjYW5kaWRhdGVzLnNpemUgPT0gMSkgcmV0dXJuIGNhbmRpZGF0ZXNbMF0uaWQKICAgIHJldHVybiBjYW5kaWRhdGVzLm1pbkJ5T3JOdWxsIHsgc3BhbiAtPiBtaW4oYWJzKHRhcE1tIC0gc3Bhbi5zdGFydE1tKSwgYWJzKHRhcE1tIC0gc3Bhbi5lbmRNbSkpIH0/LmlkCn0KCi8qKgogKiBBIHdlYXItc3BvdCBzcGFuIGNsYW1wZWQgaW50byBhIGxpbmVyJ3MgbG9jYWwgbGVuZ3RoLCBgWzAsIGxpbmVyTGVuZ3RoTW1dYC4gUmVuZGVyaW5nLW9ubHkg4oCUCiAqIHRoZSB1bmRlcmx5aW5nIGBXZWFyU3BvdGAgaXMgbmV2ZXIgbXV0YXRlZCBieSBjbGFtcGluZy4gW2lzRW1wdHldIGlzIHRydWUgd2hlbiB0aGUgc3BvdCBsaWVzCiAqIGVudGlyZWx5IG91dHNpZGUgdGhlIGxpbmVyJ3MgY3VycmVudCBsZW5ndGggKGUuZy4gdGhlIGxpbmVyIHdhcyBzaG9ydGVuZWQgYWZ0ZXIgdGhlIHNwb3Qgd2FzCiAqIHJlY29yZGVkKSDigJQgY2FsbGVycyBzaG91bGQgc2tpcCBkcmF3aW5nIGl0IGluIHRoYXQgY2FzZS4KICovCmRhdGEgY2xhc3MgQ2xhbXBlZFdlYXJCYW5kTW0odmFsIHN0YXJ0TW06IEZsb2F0LCB2YWwgZW5kTW06IEZsb2F0KSB7CiAgICB2YWwgaXNFbXB0eTogQm9vbGVhbiBnZXQoKSA9IGVuZE1tIDw9IHN0YXJ0TW0KICAgIHZhbCBsZW5ndGhNbTogRmxvYXQgZ2V0KCkgPSAoZW5kTW0gLSBzdGFydE1tKS5jb2VyY2VBdExlYXN0KDBmKQp9CgovKioKICogQ2xhbXAgYSB3ZWFyIHNwb3QncyBsaW5lci1sb2NhbCBbc3BvdFN0YXJ0TW1dL1tzcG90TGVuZ3RoTW1dIGludG8gYFswLCBsaW5lckxlbmd0aE1tXWAuCiAqIEEgc3BvdCBleHRlbmRpbmcgcGFzdCB0aGUgbGluZXIgZW5kIHJlbmRlcnMgY2xhbXBlZDsgdGhlIHN0b3JlZCBkYXRhIGlzIHVudG91Y2hlZAogKiAocHJvcG9zYWwgwqczLCDCpzcuMikuCiAqLwpmdW4gY2xhbXBXZWFyQmFuZFRvTGluZXIoc3BvdFN0YXJ0TW06IEZsb2F0LCBzcG90TGVuZ3RoTW06IEZsb2F0LCBsaW5lckxlbmd0aE1tOiBGbG9hdCk6IENsYW1wZWRXZWFyQmFuZE1tIHsKICAgIHZhbCBoaSA9IGxpbmVyTGVuZ3RoTW0uY29lcmNlQXRMZWFzdCgwZikKICAgIHZhbCBzID0gc3BvdFN0YXJ0TW0uY29lcmNlSW4oMGYsIGhpKQogICAgdmFsIGUgPSAoc3BvdFN0YXJ0TW0gKyBzcG90TGVuZ3RoTW0pLmNvZXJjZUluKDBmLCBoaSkKICAgIHJldHVybiBDbGFtcGVkV2VhckJhbmRNbShzLCBlLmNvZXJjZUF0TGVhc3QocykpCn0KCi8qKgogKiBNYXAgYSBjbGFtcGVkIGxpbmVyLWxvY2FsIGJhbmQgdG8gY2FudmFzLXNwYWNlIHB4LCBnaXZlbiB0aGUgbGluZXIncyBvcmlnaW4geCAocHgsIHRoZSBsaW5lcidzCiAqIG93biBBRlQtZWRnZSBzY3JlZW4gcG9zaXRpb24pIGFuZCB0aGUgZGV0YWlsIGNhbnZhcydzIHNjYWxlIChweCBwZXIgbW0pLgogKi8KZnVuIHdlYXJCYW5kVG9QeChiYW5kOiBDbGFtcGVkV2VhckJhbmRNbSwgbGluZXJPcmlnaW5QeDogRmxvYXQsIHB4UGVyTW06IEZsb2F0KTogUGFpcjxGbG9hdCwgRmxvYXQ+ID0KICAgIChsaW5lck9yaWdpblB4ICsgYmFuZC5zdGFydE1tICogcHhQZXJNbSkgdG8gKGxpbmVyT3JpZ2luUHggKyBiYW5kLmVuZE1tICogcHhQZXJNbSkKCi8vIOKUgOKUgCBXZWFyLXNwb3QgIk1lYXN1cmUgZnJvbSIgcmVmZXJlbmNlIGNvbnZlcnNpb24gKHBvc3QtcmV2aWV3IHNwZWMpIOKUgOKUgAoKLyoqCiAqIENvbnZlcnQgYW4gZW50ZXJlZCAiU3RhcnQiIHZhbHVlLCBhdXRob3JlZCBhZ2FpbnN0IFtyZWZlcmVuY2VdLCBpbnRvIHRoZSBjYW5vbmljYWwKICogbGluZXItbG9jYWwgQUZULWVkZ2Ugc3RvcmFnZSB2YWx1ZSAoW2NvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLldlYXJTcG90LnN0YXJ0TW1dKS4KICoKICogQ29udmVudGlvbiAobWF0Y2hlcyB0aGUgYExpbmVyYC9gQ291cGxlckJvbHRTbG90YCBhdXRob3JlZC1yZWZlcmVuY2UgcGF0dGVybik6CiAqIC0gQUZULXJlZmVyZW5jZWQgZW50cmllcyAoW1dlYXJTcG90UmVmZXJlbmNlLkxJTkVSX0FGVF0sIFtXZWFyU3BvdFJlZmVyZW5jZS5BRlRfU0VUXSkKICogICBsb2NhdGUgdGhlIGJhbmQncyAqKkFGVCBlZGdlKiosIG1lYXN1cmluZyBGV0QgZnJvbSB0aGUgcmVmZXJlbmNlIHBvaW50LgogKiAtIEZXRC1yZWZlcmVuY2VkIGVudHJpZXMgKFtXZWFyU3BvdFJlZmVyZW5jZS5MSU5FUl9GV0RdLCBbV2VhclNwb3RSZWZlcmVuY2UuRldEX1NFVF0pCiAqICAgbG9jYXRlIHRoZSBiYW5kJ3MgKipGV0QgZWRnZSoqLCBtZWFzdXJpbmcgQUZUIGZyb20gdGhlIHJlZmVyZW5jZSBwb2ludCDigJQgdGhlIEFGVAogKiAgIGVkZ2UgKGNhbm9uaWNhbCBzdG9yYWdlKSBpcyB0aGVuIHRoZSBGV0QgZWRnZSBsZXNzIFtsZW5ndGhNbV0uCiAqCiAqIHwgcmVmZXJlbmNlICB8IGNhbm9uaWNhbCBmb3JtdWxhICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgfAogKiB8LS0tLS0tLS0tLS0tfC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS18CiAqIHwgTElORVJfQUZUICB8IGBlbnRlcmVkTW1gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB8CiAqIHwgTElORVJfRldEICB8IGBsaW5lckxlbmd0aE1tIC0gZW50ZXJlZE1tIC0gbGVuZ3RoTW1gICAgICAgICAgICAgICAgICAgICAgICB8CiAqIHwgQUZUX1NFVCAgICB8IGAoYWZ0U2V0WE1tICsgZW50ZXJlZE1tKSAtIGxpbmVyU3RhcnRGcm9tQWZ0TW1gICAgICAgICAgICAgICB8CiAqIHwgRldEX1NFVCAgICB8IGAoZndkU2V0WE1tIC0gZW50ZXJlZE1tKSAtIGxpbmVyU3RhcnRGcm9tQWZ0TW0gLSBsZW5ndGhNbWAgICB8CiAqCiAqIFthZnRTZXRYTW1dL1tmd2RTZXRYTW1dIGFyZSBwaHlzaWNhbCBzaGFmdC1zcGFjZSBtbSBmcm9tIHRoZSBzaGFmdCdzIEFGVCBlbmQg4oCUIHRoZSBzYW1lCiAqIHNwYWNlIGFzIFtsaW5lclN0YXJ0RnJvbUFmdE1tXSDigJQgZS5nLiBgZ2VvbS9PYWxDb21wdXRhdGlvbnMua3RgJ3MKICogYGNvbXB1dGVTZXRQb3NpdGlvbnNJbk1lYXN1cmVTcGFjZWAgKGl0cyBgbWVhc3VyZVN0YXJ0TW1gIGlzIGFsd2F5cyBgMC4wYCwgc28gaXRzCiAqIG1lYXN1cmUtc3BhY2Ugb3V0cHV0IGFscmVhZHkgKmlzKiBwaHlzaWNhbCBzaGFmdC1zcGFjZSBtbSkuCiAqCiAqIFB1cmUgYW5kIHNpZGUtZWZmZWN0LWZyZWU7IGRvZXMgbm90IGNsYW1wIG9yIHZhbGlkYXRlIOKAlCBzZWUgW3dlYXJTcG90U3BhblByb2JsZW1dIGZvciB0aGUKICogZGlzcGxheS1vbmx5IGluLXNwYW4gY2xhc3NpZmljYXRpb24gdGhlIGNhcmQgc2hvd3MuCiAqLwpmdW4gd2VhclN0YXJ0VG9DYW5vbmljYWxNbSgKICAgIHJlZmVyZW5jZTogV2VhclNwb3RSZWZlcmVuY2UsCiAgICBlbnRlcmVkTW06IEZsb2F0LAogICAgbGVuZ3RoTW06IEZsb2F0LAogICAgbGluZXJTdGFydEZyb21BZnRNbTogRmxvYXQsCiAgICBsaW5lckxlbmd0aE1tOiBGbG9hdCwKICAgIGFmdFNldFhNbTogRmxvYXQsCiAgICBmd2RTZXRYTW06IEZsb2F0LAopOiBGbG9hdCA9IHdoZW4gKHJlZmVyZW5jZSkgewogICAgV2VhclNwb3RSZWZlcmVuY2UuTElORVJfQUZUIC0+IGVudGVyZWRNbQogICAgV2VhclNwb3RSZWZlcmVuY2UuTElORVJfRldEIC0+IGxpbmVyTGVuZ3RoTW0gLSBlbnRlcmVkTW0gLSBsZW5ndGhNbQogICAgV2VhclNwb3RSZWZlcmVuY2UuQUZUX1NFVCAtPiAoYWZ0U2V0WE1tICsgZW50ZXJlZE1tKSAtIGxpbmVyU3RhcnRGcm9tQWZ0TW0KICAgIFdlYXJTcG90UmVmZXJlbmNlLkZXRF9TRVQgLT4gKGZ3ZFNldFhNbSAtIGVudGVyZWRNbSkgLSBsaW5lclN0YXJ0RnJvbUFmdE1tIC0gbGVuZ3RoTW0KfQoKLyoqCiAqIEludmVyc2Ugb2YgW3dlYXJTdGFydFRvQ2Fub25pY2FsTW1dOiBwcm9qZWN0IHRoZSBjYW5vbmljYWwgbGluZXItbG9jYWwgQUZULWVkZ2Ugc3RhcnQKICogYmFjayBpbnRvIHRoZSB2YWx1ZSB0aGF0IHdvdWxkIGhhdmUgYmVlbiBlbnRlcmVkIHVuZGVyIFtyZWZlcmVuY2VdLCBmb3IgZGlzcGxheS4gRXhhY3QKICogYWxnZWJyYWljIGludmVyc2Ug4oCUIHJvdW5kLXRyaXBzIHRvIHdpdGhpbiBmbG9hdCBwcmVjaXNpb24sIG5ldmVyIGNsYW1wZWQuCiAqLwpmdW4gY2Fub25pY2FsVG9XZWFyU3RhcnRNbSgKICAgIHJlZmVyZW5jZTogV2VhclNwb3RSZWZlcmVuY2UsCiAgICBjYW5vbmljYWxTdGFydE1tOiBGbG9hdCwKICAgIGxlbmd0aE1tOiBGbG9hdCwKICAgIGxpbmVyU3RhcnRGcm9tQWZ0TW06IEZsb2F0LAogICAgbGluZXJMZW5ndGhNbTogRmxvYXQsCiAgICBhZnRTZXRYTW06IEZsb2F0LAogICAgZndkU2V0WE1tOiBGbG9hdCwKKTogRmxvYXQgPSB3aGVuIChyZWZlcmVuY2UpIHsKICAgIFdlYXJTcG90UmVmZXJlbmNlLkxJTkVSX0FGVCAtPiBjYW5vbmljYWxTdGFydE1tCiAgICBXZWFyU3BvdFJlZmVyZW5jZS5MSU5FUl9GV0QgLT4gbGluZXJMZW5ndGhNbSAtIGNhbm9uaWNhbFN0YXJ0TW0gLSBsZW5ndGhNbQogICAgV2VhclNwb3RSZWZlcmVuY2UuQUZUX1NFVCAtPiAobGluZXJTdGFydEZyb21BZnRNbSArIGNhbm9uaWNhbFN0YXJ0TW0pIC0gYWZ0U2V0WE1tCiAgICBXZWFyU3BvdFJlZmVyZW5jZS5GV0RfU0VUIC0+IGZ3ZFNldFhNbSAtIChsaW5lclN0YXJ0RnJvbUFmdE1tICsgY2Fub25pY2FsU3RhcnRNbSArIGxlbmd0aE1tKQp9CgovKioKICogVGhlIGNhbm9uaWNhbCBzdGFydCB0aGF0IGtlZXBzIHRoZSBESVNQTEFZRUQgU3RhcnQgZml4ZWQgd2hlbiBhIHNwb3QncyBsZW5ndGggY2hhbmdlcyBmcm9tCiAqIFtvbGRMZW5ndGhNbV0gdG8gW25ld0xlbmd0aE1tXSB1bmRlciBbcmVmZXJlbmNlXSDigJQgdGhlIGNvbnZlcnNpb24gcGFpciBjb21wb3NlZC4gSWRlbnRpdHkKICogdW5kZXIgYW4gQUZULWZsYXZvcmVkIHJlZmVyZW5jZTsgdW5kZXIgYSBGV0QtZmxhdm9yZWQgb25lIHRoZSBiYW5kJ3MgRldEIGVkZ2UgKHRoZSBwb2ludCB0aGUKICogU3RhcnQgd2FzIGF1dGhvcmVkIGFnYWluc3QpIHN0YXlzIHB1dCBhbmQgdGhlIGJhbmQgZ3Jvd3Mvc2hyaW5rcyBBRlQtd2FyZC4gQ29tbWl0dGluZyBhIG5ldwogKiBsZW5ndGggYWdhaW5zdCB0aGUgb2xkIGNhbm9uaWNhbCBzdGFydCB3b3VsZCByZXdyaXRlIHRoZSBkaXNwbGF5ZWQgU3RhcnQgYnkgdGhlIGxlbmd0aCBkZWx0YSwKICogYSB0eXBlZCB2YWx1ZSBjaGFuZ2luZyB1bmRlciB0aGUgdXNlciAodGhlIHVuZGVyY3V0IGNhcmQncyBgdW5kZXJjdXRDYW5vbmljYWxGb3JOZXdMZW5ndGhgCiAqIHJ1bGUpLgogKi8KZnVuIHdlYXJTcG90Q2Fub25pY2FsRm9yTmV3TGVuZ3RoKAogICAgcmVmZXJlbmNlOiBXZWFyU3BvdFJlZmVyZW5jZSwKICAgIGNhbm9uaWNhbFN0YXJ0TW06IEZsb2F0LAogICAgb2xkTGVuZ3RoTW06IEZsb2F0LAogICAgbmV3TGVuZ3RoTW06IEZsb2F0LAogICAgbGluZXJTdGFydEZyb21BZnRNbTogRmxvYXQsCiAgICBsaW5lckxlbmd0aE1tOiBGbG9hdCwKICAgIGFmdFNldFhNbTogRmxvYXQsCiAgICBmd2RTZXRYTW06IEZsb2F0LAopOiBGbG9hdCB7CiAgICB2YWwgZGlzcGxheWVkTW0gPSBjYW5vbmljYWxUb1dlYXJTdGFydE1tKAogICAgICAgIHJlZmVyZW5jZSwgY2Fub25pY2FsU3RhcnRNbSwgb2xkTGVuZ3RoTW0sIGxpbmVyU3RhcnRGcm9tQWZ0TW0sIGxpbmVyTGVuZ3RoTW0sIGFmdFNldFhNbSwgZndkU2V0WE1tLAogICAgKQogICAgcmV0dXJuIHdlYXJTdGFydFRvQ2Fub25pY2FsTW0oCiAgICAgICAgcmVmZXJlbmNlLCBkaXNwbGF5ZWRNbSwgbmV3TGVuZ3RoTW0sIGxpbmVyU3RhcnRGcm9tQWZ0TW0sIGxpbmVyTGVuZ3RoTW0sIGFmdFNldFhNbSwgZndkU2V0WE1tLAogICAgKQp9CgovKiogRXBzaWxvbiBmb3Igd2Vhci1zcGFuIGluLWJvdW5kcyBjaGVja3Mg4oCUIG1hdGNoZXMgdGhlIGFwcCdzIG90aGVyIGJvdW5kcy1jaGVjayB0b2xlcmFuY2UuICovCnByaXZhdGUgY29uc3QgdmFsIFdFQVJfU1BBTl9FUFNfTU0gPSAxZS0zZgoKLyoqCiAqIFdoeSBhIHdlYXIgc3BvdCdzIHN0b3JlZCBzcGFuIGRvZXMgbm90IGZpdCwgd2l0aCB0aGUgZnVsbCBbbWVzc2FnZV0gc2hvd24gdW5kZXIgdGhlIGNhcmQncwogKiBmaWVsZHMgYW5kIHRoZSBbc2hvcnROb3RlXSBzaG93biBiZXNpZGUgdGhlIGNhcmQncyB0aXRsZS4KICovCmVudW0gY2xhc3MgV2VhclNwb3RTcGFuUHJvYmxlbSh2YWwgbWVzc2FnZTogU3RyaW5nLCB2YWwgc2hvcnROb3RlOiBTdHJpbmcpIHsKICAgIFpFUk9fTEVOR1RIKCJMZW5ndGggbXVzdCBiZSBncmVhdGVyIHRoYW4gemVybyIsICJObyBsZW5ndGgiKSwKICAgIFBBU1RfTElORVJfQUZUKCJXZWFyIHNwb3QgZXh0ZW5kcyBwYXN0IHRoZSBsaW5lcidzIEFGVCBlZGdlIiwgIkV4dGVuZHMgcGFzdCBsaW5lciBlbmQiKSwKICAgIFBBU1RfTElORVJfRldEKCJXZWFyIHNwb3QgZXh0ZW5kcyBwYXN0IHRoZSBsaW5lcidzIEZXRCBlZGdlIiwgIkV4dGVuZHMgcGFzdCBsaW5lciBlbmQiKSwKICAgIFBBU1RfU0hBRlRfRldEKCJXZWFyIHNwb3QgZXh0ZW5kcyBwYXN0IHRoZSBzaGFmdCdzIEZXRCBlbmQiLCAiRXh0ZW5kcyBwYXN0IHNoYWZ0IGVuZCIpLAp9CgovKioKICogQ2xhc3NpZmllcyBhIHdlYXIgc3BvdCdzIGNhbm9uaWNhbCBsaW5lci1sb2NhbCBiYW5kIGBbY2Fub25pY2FsU3RhcnRNbSwgY2Fub25pY2FsU3RhcnRNbSArCiAqIGxlbmd0aE1tXWAgYWdhaW5zdCBpdHMgbGluZXIgYFswLCBsaW5lckxlbmd0aE1tXWAgYW5kLCB3aGVuIFtvYWxNbV0gPiAwLCBhZ2FpbnN0IHRoZSBzaGFmdCdzCiAqIEZXRCBlbmQgKHRoZSBiYW5kJ3Mgc2hhZnQtc3BhY2UgRldEIGVkZ2UgaXMgYGxpbmVyU3RhcnRGcm9tQWZ0TW0gKyBjYW5vbmljYWxTdGFydE1tICsKICogbGVuZ3RoTW1gOyBgb2FsTW0gPT0gMGAgbWVhbnMgdGhlIE9BTCBpcyBub3QgdHlwZWQgeWV0IGFuZCBza2lwcyB0aGF0IGNoZWNrKS4gQm91bmRhcnktZXhhY3QKICogYmFuZHMgYXJlIGFjY2VwdGVkIChlcHNpbG9uIFtXRUFSX1NQQU5fRVBTX01NXSwgdGhlIGFwcCdzIGJvdW5kcy1jaGVjayB0b2xlcmFuY2UpLgogKgogKiBESVNQTEFZLU9OTFk6IHRoZSBTdGFydCBhbmQgTGVuZ3RoIGZpZWxkcyBjb21taXQgYSB0eXBlZCB2YWx1ZSB2ZXJiYXRpbSB3aGF0ZXZlciB0aGlzIHNheXMsCiAqIGFuZCB0aGUgY2FyZCBzdGF0ZXMgdGhlIHByb2JsZW0gKG9uLWRldmljZSBydWxpbmc6IG5vIHdlYXItc3BvdCBmaWVsZCByZXZlcnRzIGEgdHlwZWQgdmFsdWUpLgogKiBUaGUgc2FtZSBjbGFzc2lmaWNhdGlvbiBjb3ZlcnMgYSBzcG90IHRoZSBsaW5lciB3YXMgc2hvcnRlbmVkIHVuZGVyIGFmdGVyIGl0IHdhcyByZWNvcmRlZC4KICogVGhlIGRyYXdpbmcgY2xhbXBzIHRoZSBiYW5kIHRvIHRoZSBsaW5lciAoW2NsYW1wV2VhckJhbmRUb0xpbmVyXSk7IHRoZSBzdG9yZWQgc3BvdCBpcyBuZXZlcgogKiByZXdyaXR0ZW4uCiAqLwpmdW4gd2VhclNwb3RTcGFuUHJvYmxlbSgKICAgIGNhbm9uaWNhbFN0YXJ0TW06IEZsb2F0LAogICAgbGVuZ3RoTW06IEZsb2F0LAogICAgbGluZXJMZW5ndGhNbTogRmxvYXQsCiAgICBsaW5lclN0YXJ0RnJvbUFmdE1tOiBGbG9hdCA9IDBmLAogICAgb2FsTW06IEZsb2F0ID0gMGYsCik6IFdlYXJTcG90U3BhblByb2JsZW0/IHsKICAgIHZhbCBlcHMgPSBXRUFSX1NQQU5fRVBTX01NCiAgICB2YWwgZW5kTW0gPSBjYW5vbmljYWxTdGFydE1tICsgbGVuZ3RoTW0KICAgIHJldHVybiB3aGVuIHsKICAgICAgICBsZW5ndGhNbSA8PSBlcHMgLT4gV2VhclNwb3RTcGFuUHJvYmxlbS5aRVJPX0xFTkdUSAogICAgICAgIGNhbm9uaWNhbFN0YXJ0TW0gPCAtZXBzIC0+IFdlYXJTcG90U3BhblByb2JsZW0uUEFTVF9MSU5FUl9BRlQKICAgICAgICBlbmRNbSA+IGxpbmVyTGVuZ3RoTW0gKyBlcHMgLT4gV2VhclNwb3RTcGFuUHJvYmxlbS5QQVNUX0xJTkVSX0ZXRAogICAgICAgIG9hbE1tID4gMGYgJiYgbGluZXJTdGFydEZyb21BZnRNbSArIGVuZE1tID4gb2FsTW0gKyBlcHMgLT4gV2VhclNwb3RTcGFuUHJvYmxlbS5QQVNUX1NIQUZUX0ZXRAogICAgICAgIGVsc2UgLT4gbnVsbAogICAgfQp9CgovKiogW1dlYXJTcG90U3BhblByb2JsZW0ubWVzc2FnZV0gbmFtaW5nIHRoZSBjb21wb25lbnQgdGhlIHNwb3Qgc2l0cyBvbiDigJQgYSBib2R5J3MgcGFnZSBzYXlzICJib2R5Ii4gKi8KZnVuIFdlYXJTcG90U3BhblByb2JsZW0ubWVzc2FnZU9uKGhvc3RJc0xpbmVyOiBCb29sZWFuKTogU3RyaW5nID0KICAgIGlmIChob3N0SXNMaW5lcikgbWVzc2FnZSBlbHNlIG1lc3NhZ2UucmVwbGFjZSgibGluZXIiLCAiYm9keSIpCgovKiogW1dlYXJTcG90U3BhblByb2JsZW0uc2hvcnROb3RlXSBuYW1pbmcgdGhlIGNvbXBvbmVudCB0aGUgc3BvdCBzaXRzIG9uLiAqLwpmdW4gV2VhclNwb3RTcGFuUHJvYmxlbS5zaG9ydE5vdGVPbihob3N0SXNMaW5lcjogQm9vbGVhbik6IFN0cmluZyA9CiAgICBpZiAoaG9zdElzTGluZXIpIHNob3J0Tm90ZSBlbHNlIHNob3J0Tm90ZS5yZXBsYWNlKCJsaW5lciIsICJib2R5IikKCi8qKgogKiBUaGUgIk1lYXN1cmUgRnJvbSIgY2hpcCBsYWJlbCBmb3IgW3JlZmVyZW5jZV0g4oCUIHRoZSBPTkUgcGxhY2UgaXRzIHdvcmRpbmcgaXMgZGVjaWRlZC4gVGhlCiAqIHN0b3JlZCBgTElORVJfQUZUYCAvIGBMSU5FUl9GV0RgIHZhbHVlcyBtZWFuIHRoZSBlZGdlcyBvZiB3aGF0ZXZlciBjb21wb25lbnQgdGhlIHNwb3Qgc2l0cyBvbiwKICogc28gb24gYSBib2R5J3MgcGFnZSB0aGV5IHJlYWQgIkJvZHkgQUZUIiAvICJCb2R5IEZXRCI7IHRoZSBzdG9yZWQgZW51bSBpcyB0aGUgc2FtZSBlaXRoZXIgd2F5LgogKi8KZnVuIHdlYXJSZWZlcmVuY2VDaGlwTGFiZWwocmVmZXJlbmNlOiBXZWFyU3BvdFJlZmVyZW5jZSwgaG9zdElzTGluZXI6IEJvb2xlYW4pOiBTdHJpbmcgPSB3aGVuIChyZWZlcmVuY2UpIHsKICAgIFdlYXJTcG90UmVmZXJlbmNlLkxJTkVSX0FGVCAtPiBpZiAoaG9zdElzTGluZXIpICJMaW5lciBBRlQiIGVsc2UgIkJvZHkgQUZUIgogICAgV2VhclNwb3RSZWZlcmVuY2UuTElORVJfRldEIC0+IGlmIChob3N0SXNMaW5lcikgIkxpbmVyIEZXRCIgZWxzZSAiQm9keSBGV0QiCiAgICBXZWFyU3BvdFJlZmVyZW5jZS5BRlRfU0VUIC0+ICJBRlQgU0VUIgogICAgV2VhclNwb3RSZWZlcmVuY2UuRldEX1NFVCAtPiAiRldEIFNFVCIKfQoKLyoqIFtyZWZlcmVuY2VdIGFzIHRoZSBTdGFydCBmaWVsZCdzIGxhYmVsIG5hbWVzIGl0ICgiU3RhcnQgZnJvbSDigKYiKSDigJQgc2FtZSBzb3VyY2UgYXMgdGhlIGNoaXBzLiAqLwpmdW4gd2VhclJlZmVyZW5jZUZpZWxkTGFiZWwocmVmZXJlbmNlOiBXZWFyU3BvdFJlZmVyZW5jZSwgaG9zdElzTGluZXI6IEJvb2xlYW4pOiBTdHJpbmcgPSB3aGVuIChyZWZlcmVuY2UpIHsKICAgIFdlYXJTcG90UmVmZXJlbmNlLkxJTkVSX0FGVCwgV2VhclNwb3RSZWZlcmVuY2UuTElORVJfRldEIC0+IHsKICAgICAgICB2YWwgY2hpcCA9IHdlYXJSZWZlcmVuY2VDaGlwTGFiZWwocmVmZXJlbmNlLCBob3N0SXNMaW5lcikKICAgICAgICBjaGlwLnN1YnN0cmluZ0JlZm9yZSgnICcpLmxvd2VyY2FzZSgpICsgIiAiICsgY2hpcC5zdWJzdHJpbmdBZnRlcignICcpICsgIiBlZGdlIgogICAgfQogICAgV2VhclNwb3RSZWZlcmVuY2UuQUZUX1NFVCwgV2VhclNwb3RSZWZlcmVuY2UuRldEX1NFVCAtPiB3ZWFyUmVmZXJlbmNlQ2hpcExhYmVsKHJlZmVyZW5jZSwgaG9zdElzTGluZXIpCn0KCi8qKiBbd2VhclNwb3RTcGFuUHJvYmxlbV0ncyBmdWxsIG1lc3NhZ2UsIG9yIGBudWxsYCB3aGVuIHRoZSBiYW5kIGZpdHMuICovCmZ1biB3ZWFyU3BvdFNwYW5Jc3N1ZSgKICAgIGNhbm9uaWNhbFN0YXJ0TW06IEZsb2F0LAogICAgbGVuZ3RoTW06IEZsb2F0LAogICAgbGluZXJMZW5ndGhNbTogRmxvYXQsCiAgICBsaW5lclN0YXJ0RnJvbUFmdE1tOiBGbG9hdCA9IDBmLAogICAgb2FsTW06IEZsb2F0ID0gMGYsCik6IFN0cmluZz8gPSB3ZWFyU3BvdFNwYW5Qcm9ibGVtKGNhbm9uaWNhbFN0YXJ0TW0sIGxlbmd0aE1tLCBsaW5lckxlbmd0aE1tLCBsaW5lclN0YXJ0RnJvbUFmdE1tLCBvYWxNbSk/Lm1lc3NhZ2UKCi8qKgogKiBTY2FsZSAocHggcGVyIG1tKSBmb3IgdGhlIGxpbmVyIGRldGFpbCBjYW52YXMuIEZpbGxzIHRoZSBhdmFpbGFibGUgd2lkdGgsIGJ1dCBjYXBwZWQgc28gYSB2ZXJ5CiAqIHNob3J0IGxpbmVyIGRvZXNuJ3QgYmxvdyB0aGUgZHJhd24gZGlhbWV0ZXIgcGFzdCB0aGUgYXZhaWxhYmxlIGhlaWdodCBidWRnZXQg4oCUIG90aGVyd2lzZSBhCiAqIDEwbW0gbGluZXIgd291bGQgY29tcHV0ZSBhbiBlbm9ybW91cyBweFBlck1tIGZyb20gdGhlIHdpZHRoIHRlcm0gYWxvbmUgYW5kIHJlbmRlciBhcyBhCiAqIHNjcmVlbi1maWxsaW5nIHNsYWIgKHByb3Bvc2FsIMKnNi4xOiAiY2FwcGVkIHNvIHZlcnkgc2hvcnQgbGluZXJzIGRvbid0IGV4cGxvZGUiKS4KICovCmZ1biBjb21wdXRlTGluZXJEZXRhaWxQeFBlck1tKAogICAgdXNhYmxlV2lkdGhQeDogRmxvYXQsCiAgICBsaW5lckxlbmd0aE1tOiBGbG9hdCwKICAgIG1heE9kTW06IEZsb2F0LAogICAgdXNhYmxlSGVpZ2h0UHg6IEZsb2F0LAogICAgaGVpZ2h0RmlsbEZyYWN0aW9uOiBGbG9hdCA9IDAuOGYsCik6IEZsb2F0IHsKICAgIHZhbCB3aWR0aERyaXZlblB4UGVyTW0gPSBpZiAobGluZXJMZW5ndGhNbSA+IDBmKSB1c2FibGVXaWR0aFB4IC8gbGluZXJMZW5ndGhNbSBlbHNlIEZsb2F0Lk1BWF9WQUxVRQogICAgdmFsIGhlaWdodERyaXZlblB4UGVyTW0gPSBpZiAobWF4T2RNbSA+IDBmKSAodXNhYmxlSGVpZ2h0UHggKiBoZWlnaHRGaWxsRnJhY3Rpb24pIC8gbWF4T2RNbSBlbHNlIEZsb2F0Lk1BWF9WQUxVRQogICAgcmV0dXJuIG1pbih3aWR0aERyaXZlblB4UGVyTW0sIGhlaWdodERyaXZlblB4UGVyTW0pLmNvZXJjZUF0TGVhc3QoMC4wMDAxZikKfQo=
+// file: app/src/main/java/com/android/shaftschematic/ui/screen/LinerWearMath.kt
+package com.android.shaftschematic.ui.screen
+
+import com.android.shaftschematic.model.WearSpotReference
+import kotlin.math.abs
+import kotlin.math.min
+
+/**
+ * Liner Wear Areas — Phase 2/3 pure math helpers.
+ *
+ * Kept as small, dependency-free top-level functions (no Compose/Android imports) so the
+ * hit-testing, coordinate mapping, and clamping rules are directly unit-testable in a plain
+ * JVM test, independent of the Compose canvas that calls them.
+ *
+ * See `docs/archive/LinerWearAreas_Proposal.md` §2 (tap hit-testing), §6.1 (detail-view scale + clamp),
+ * §7 (invariants — wear is reference-only; clamping affects rendering, never stored data).
+ */
+
+/** A liner's axial span in shaft-physical mm, used for tap hit-testing on the overview canvas. */
+data class LinerSpanMm(val id: String, val startMm: Float, val endMm: Float)
+
+/**
+ * Pick the liner whose span contains [tapMm]. Liners never overlap in practice, but if a tap
+ * lands exactly on a shared boundary and two spans both claim it, the tie is broken by whichever
+ * liner has the nearer edge to the tap position (proposal §2.1). Returns `null` when no liner
+ * contains the tap.
+ */
+fun pickLinerIdAtMm(tapMm: Float, liners: List<LinerSpanMm>): String? {
+    val candidates = liners.filter { tapMm >= it.startMm && tapMm <= it.endMm }
+    if (candidates.isEmpty()) return null
+    if (candidates.size == 1) return candidates[0].id
+    return candidates.minByOrNull { span -> min(abs(tapMm - span.startMm), abs(tapMm - span.endMm)) }?.id
+}
+
+/**
+ * A wear-spot span clamped into a liner's local length, `[0, linerLengthMm]`. Rendering-only —
+ * the underlying `WearSpot` is never mutated by clamping. [isEmpty] is true when the spot lies
+ * entirely outside the liner's current length (e.g. the liner was shortened after the spot was
+ * recorded) — callers should skip drawing it in that case.
+ */
+data class ClampedWearBandMm(val startMm: Float, val endMm: Float) {
+    val isEmpty: Boolean get() = endMm <= startMm
+    val lengthMm: Float get() = (endMm - startMm).coerceAtLeast(0f)
+}
+
+/**
+ * Clamp a wear spot's liner-local [spotStartMm]/[spotLengthMm] into `[0, linerLengthMm]`.
+ * A spot extending past the liner end renders clamped; the stored data is untouched
+ * (proposal §3, §7.2).
+ */
+fun clampWearBandToLiner(spotStartMm: Float, spotLengthMm: Float, linerLengthMm: Float): ClampedWearBandMm {
+    val hi = linerLengthMm.coerceAtLeast(0f)
+    val s = spotStartMm.coerceIn(0f, hi)
+    val e = (spotStartMm + spotLengthMm).coerceIn(0f, hi)
+    return ClampedWearBandMm(s, e.coerceAtLeast(s))
+}
+
+/**
+ * Map a clamped liner-local band to canvas-space px, given the liner's origin x (px, the liner's
+ * own AFT-edge screen position) and the detail canvas's scale (px per mm).
+ */
+fun wearBandToPx(band: ClampedWearBandMm, linerOriginPx: Float, pxPerMm: Float): Pair<Float, Float> =
+    (linerOriginPx + band.startMm * pxPerMm) to (linerOriginPx + band.endMm * pxPerMm)
+
+// ── Wear-spot "Measure from" reference conversion (post-review spec) ──
+
+/**
+ * Convert an entered "Start" value, authored against [reference], into the canonical
+ * liner-local AFT-edge storage value ([com.android.shaftschematic.model.WearSpot.startMm]).
+ *
+ * Convention (matches the `Liner`/`CouplerBoltSlot` authored-reference pattern):
+ * - AFT-referenced entries ([WearSpotReference.LINER_AFT], [WearSpotReference.AFT_SET])
+ *   locate the band's **AFT edge**, measuring FWD from the reference point.
+ * - FWD-referenced entries ([WearSpotReference.LINER_FWD], [WearSpotReference.FWD_SET])
+ *   locate the band's **FWD edge**, measuring AFT from the reference point — the AFT
+ *   edge (canonical storage) is then the FWD edge less [lengthMm].
+ *
+ * | reference  | canonical formula                                          |
+ * |------------|-------------------------------------------------------------|
+ * | LINER_AFT  | `enteredMm`                                                  |
+ * | LINER_FWD  | `linerLengthMm - enteredMm - lengthMm`                       |
+ * | AFT_SET    | `(aftSetXMm + enteredMm) - linerStartFromAftMm`              |
+ * | FWD_SET    | `(fwdSetXMm - enteredMm) - linerStartFromAftMm - lengthMm`   |
+ *
+ * [aftSetXMm]/[fwdSetXMm] are physical shaft-space mm from the shaft's AFT end — the same
+ * space as [linerStartFromAftMm] — e.g. `geom/OalComputations.kt`'s
+ * `computeSetPositionsInMeasureSpace` (its `measureStartMm` is always `0.0`, so its
+ * measure-space output already *is* physical shaft-space mm).
+ *
+ * Pure and side-effect-free; does not clamp or validate — see [wearSpotSpanProblem] for the
+ * display-only in-span classification the card shows.
+ */
+fun wearStartToCanonicalMm(
+    reference: WearSpotReference,
+    enteredMm: Float,
+    lengthMm: Float,
+    linerStartFromAftMm: Float,
+    linerLengthMm: Float,
+    aftSetXMm: Float,
+    fwdSetXMm: Float,
+): Float = when (reference) {
+    WearSpotReference.LINER_AFT -> enteredMm
+    WearSpotReference.LINER_FWD -> linerLengthMm - enteredMm - lengthMm
+    WearSpotReference.AFT_SET -> (aftSetXMm + enteredMm) - linerStartFromAftMm
+    WearSpotReference.FWD_SET -> (fwdSetXMm - enteredMm) - linerStartFromAftMm - lengthMm
+}
+
+/**
+ * Inverse of [wearStartToCanonicalMm]: project the canonical liner-local AFT-edge start
+ * back into the value that would have been entered under [reference], for display. Exact
+ * algebraic inverse — round-trips to within float precision, never clamped.
+ */
+fun canonicalToWearStartMm(
+    reference: WearSpotReference,
+    canonicalStartMm: Float,
+    lengthMm: Float,
+    linerStartFromAftMm: Float,
+    linerLengthMm: Float,
+    aftSetXMm: Float,
+    fwdSetXMm: Float,
+): Float = when (reference) {
+    WearSpotReference.LINER_AFT -> canonicalStartMm
+    WearSpotReference.LINER_FWD -> linerLengthMm - canonicalStartMm - lengthMm
+    WearSpotReference.AFT_SET -> (linerStartFromAftMm + canonicalStartMm) - aftSetXMm
+    WearSpotReference.FWD_SET -> fwdSetXMm - (linerStartFromAftMm + canonicalStartMm + lengthMm)
+}
+
+/**
+ * The canonical start that keeps the DISPLAYED Start fixed when a spot's length changes from
+ * [oldLengthMm] to [newLengthMm] under [reference] — the conversion pair composed. Identity
+ * under an AFT-flavored reference; under a FWD-flavored one the band's FWD edge (the point the
+ * Start was authored against) stays put and the band grows/shrinks AFT-ward. Committing a new
+ * length against the old canonical start would rewrite the displayed Start by the length delta,
+ * a typed value changing under the user (the undercut card's `undercutCanonicalForNewLength`
+ * rule).
+ */
+fun wearSpotCanonicalForNewLength(
+    reference: WearSpotReference,
+    canonicalStartMm: Float,
+    oldLengthMm: Float,
+    newLengthMm: Float,
+    linerStartFromAftMm: Float,
+    linerLengthMm: Float,
+    aftSetXMm: Float,
+    fwdSetXMm: Float,
+): Float {
+    val displayedMm = canonicalToWearStartMm(
+        reference, canonicalStartMm, oldLengthMm, linerStartFromAftMm, linerLengthMm, aftSetXMm, fwdSetXMm,
+    )
+    return wearStartToCanonicalMm(
+        reference, displayedMm, newLengthMm, linerStartFromAftMm, linerLengthMm, aftSetXMm, fwdSetXMm,
+    )
+}
+
+/** Epsilon for wear-span in-bounds checks — matches the app's other bounds-check tolerance. */
+private const val WEAR_SPAN_EPS_MM = 1e-3f
+
+/**
+ * Why a wear spot's stored span does not fit, with the full [message] shown under the card's
+ * fields and the [shortNote] shown beside the card's title.
+ */
+enum class WearSpotSpanProblem(val message: String, val shortNote: String) {
+    ZERO_LENGTH("Length must be greater than zero", "No length"),
+    PAST_LINER_AFT("Wear spot extends past the liner's AFT edge", "Extends past liner end"),
+    PAST_LINER_FWD("Wear spot extends past the liner's FWD edge", "Extends past liner end"),
+    PAST_SHAFT_FWD("Wear spot extends past the shaft's FWD end", "Extends past shaft end"),
+}
+
+/**
+ * Classifies a wear spot's canonical liner-local band `[canonicalStartMm, canonicalStartMm +
+ * lengthMm]` against its liner `[0, linerLengthMm]` and, when [oalMm] > 0, against the shaft's
+ * FWD end (the band's shaft-space FWD edge is `linerStartFromAftMm + canonicalStartMm +
+ * lengthMm`; `oalMm == 0` means the OAL is not typed yet and skips that check). Boundary-exact
+ * bands are accepted (epsilon [WEAR_SPAN_EPS_MM], the app's bounds-check tolerance).
+ *
+ * DISPLAY-ONLY: the Start and Length fields commit a typed value verbatim whatever this says,
+ * and the card states the problem (on-device ruling: no wear-spot field reverts a typed value).
+ * The same classification covers a spot the liner was shortened under after it was recorded.
+ * The drawing clamps the band to the liner ([clampWearBandToLiner]); the stored spot is never
+ * rewritten.
+ */
+fun wearSpotSpanProblem(
+    canonicalStartMm: Float,
+    lengthMm: Float,
+    linerLengthMm: Float,
+    linerStartFromAftMm: Float = 0f,
+    oalMm: Float = 0f,
+): WearSpotSpanProblem? {
+    val eps = WEAR_SPAN_EPS_MM
+    val endMm = canonicalStartMm + lengthMm
+    return when {
+        lengthMm <= eps -> WearSpotSpanProblem.ZERO_LENGTH
+        canonicalStartMm < -eps -> WearSpotSpanProblem.PAST_LINER_AFT
+        endMm > linerLengthMm + eps -> WearSpotSpanProblem.PAST_LINER_FWD
+        oalMm > 0f && linerStartFromAftMm + endMm > oalMm + eps -> WearSpotSpanProblem.PAST_SHAFT_FWD
+        else -> null
+    }
+}
+
+/** [WearSpotSpanProblem.message] naming the component the spot sits on — a body's page says "body". */
+fun WearSpotSpanProblem.messageOn(hostIsLiner: Boolean): String =
+    if (hostIsLiner) message else message.replace("liner", "body")
+
+/** [WearSpotSpanProblem.shortNote] naming the component the spot sits on. */
+fun WearSpotSpanProblem.shortNoteOn(hostIsLiner: Boolean): String =
+    if (hostIsLiner) shortNote else shortNote.replace("liner", "body")
+
+/**
+ * The "Measure From" chip label for [reference] — the ONE place its wording is decided. The
+ * stored `LINER_AFT` / `LINER_FWD` values mean the edges of whatever component the spot sits on,
+ * so on a body's page they read "Body AFT" / "Body FWD"; the stored enum is the same either way.
+ */
+fun wearReferenceChipLabel(reference: WearSpotReference, hostIsLiner: Boolean): String = when (reference) {
+    WearSpotReference.LINER_AFT -> if (hostIsLiner) "Liner AFT" else "Body AFT"
+    WearSpotReference.LINER_FWD -> if (hostIsLiner) "Liner FWD" else "Body FWD"
+    WearSpotReference.AFT_SET -> "AFT SET"
+    WearSpotReference.FWD_SET -> "FWD SET"
+}
+
+/** [reference] as the Start field's label names it ("Start from …") — same source as the chips. */
+fun wearReferenceFieldLabel(reference: WearSpotReference, hostIsLiner: Boolean): String = when (reference) {
+    WearSpotReference.LINER_AFT, WearSpotReference.LINER_FWD -> {
+        val chip = wearReferenceChipLabel(reference, hostIsLiner)
+        chip.substringBefore(' ').lowercase() + " " + chip.substringAfter(' ') + " edge"
+    }
+    WearSpotReference.AFT_SET, WearSpotReference.FWD_SET -> wearReferenceChipLabel(reference, hostIsLiner)
+}
+
+/** [wearSpotSpanProblem]'s full message, or `null` when the band fits. */
+fun wearSpotSpanIssue(
+    canonicalStartMm: Float,
+    lengthMm: Float,
+    linerLengthMm: Float,
+    linerStartFromAftMm: Float = 0f,
+    oalMm: Float = 0f,
+): String? = wearSpotSpanProblem(canonicalStartMm, lengthMm, linerLengthMm, linerStartFromAftMm, oalMm)?.message
+
+/**
+ * Scale (px per mm) for the liner detail canvas. Fills the available width, but capped so a very
+ * short liner doesn't blow the drawn diameter past the available height budget — otherwise a
+ * 10mm liner would compute an enormous pxPerMm from the width term alone and render as a
+ * screen-filling slab (proposal §6.1: "capped so very short liners don't explode").
+ */
+fun computeLinerDetailPxPerMm(
+    usableWidthPx: Float,
+    linerLengthMm: Float,
+    maxOdMm: Float,
+    usableHeightPx: Float,
+    heightFillFraction: Float = 0.8f,
+): Float {
+    val widthDrivenPxPerMm = if (linerLengthMm > 0f) usableWidthPx / linerLengthMm else Float.MAX_VALUE
+    val heightDrivenPxPerMm = if (maxOdMm > 0f) (usableHeightPx * heightFillFraction) / maxOdMm else Float.MAX_VALUE
+    return min(widthDrivenPxPerMm, heightDrivenPxPerMm).coerceAtLeast(0.0001f)
+}

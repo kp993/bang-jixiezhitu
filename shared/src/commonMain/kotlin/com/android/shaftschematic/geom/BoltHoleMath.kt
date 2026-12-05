@@ -1,1 +1,76 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZW9tCgppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuQ291cGxlckJvbHRTbG90CgovKioKICogRHJhd24geCBvZiBldmVyeSBob2xlIGNlbnRlciBpbiBbc2xvdF0ncyByb3csIHBsYWNlZCBvZmYgdGhlIHJvdydzIE9XTiBtYXBwZWQgc3BhbiDigJQgZmlyc3QKICogY2VudGVyIOKIkiBob2xlIHJhZGl1cyDigKYgbGFzdCBjZW50ZXIgKyBob2xlIHJhZGl1cyDigJQgdGhlIHdheSBhIGJvZHkga2V5d2F5IGRlcml2ZXMgaXRzIGF4aWFsCiAqIHNjYWxlIGZyb20gaXRzIG93biBwaW5uZWQgd2luZG93IHJhdGhlciB0aGFuIHRoZSBob3N0IGJvZHkncyBhdmVyYWdlLiBUaGUgd2luZG93IGlzIHBpbm5lZAogKiBhdCB0cnVlIHNjYWxlIChbYm9sdFJvd1Bpbm5lZFNwYW5zXSksIHNvIHRoZSBsb2NhbCBwdC9tbSBlcXVhbHMgdGhlIGRpYW1ldGVyIHNjYWxlIHRoZSBob2xlCiAqIGNpcmNsZXMgYXJlIHNpemVkIG9uIGFuZCB0aGUgZHJhd24gcGl0Y2ggaXMgdGhlIHRydWUgcGl0Y2ggYXQgdGhhdCBzY2FsZTsgdGhlIGhvbGVzIHN0YXkKICogcm91bmQgYW5kIGNvcnJlY3RseSBzcGFjZWQgaW5zaWRlIGEgYm9keSB0aGF0IGNvbXByZXNzZXMgYXJvdW5kIHRoZW0uIE9ORSBzb3VyY2UgZm9yIGJvdGgKICogZHJhdyBzaXRlcyAoYFNoYWZ0UmVuZGVyZXJgIG92ZXJsYXksIGBkcmF3Q291cGxlckJvbHRTbG90c2ApOyBvbiBhIGNhbnZhcydzIGxpbmVhciBtYXAgaXQKICogcmVkdWNlcyB0byBgeEF0KGNlbnRlcilgIGV4YWN0bHksIGFuZCB0aGUgZWRpdG9yIHByZXZpZXcncyBzaGVldCBsYXlvdXQgcnVucyBpdCBvdmVyIHRoZQogKiBzaGVldCdzIGNvbXByZXNzZWQgbWFwIGxpa2UgdGhlIHNoZWV0IGRvZXMuCiAqLwpmdW4gYm9sdEhvbGVDZW50ZXJzWChzbG90OiBDb3VwbGVyQm9sdFNsb3QsIHhBdDogKEZsb2F0KSAtPiBGbG9hdCk6IExpc3Q8RmxvYXQ+IHsKICAgIGlmIChzbG90LmNvdW50IDwgMSkgcmV0dXJuIGVtcHR5TGlzdCgpCiAgICB2YWwgciA9IHNsb3QuaG9sZURpYU1tLmNvZXJjZUF0TGVhc3QoMGYpICogMC41ZgogICAgdmFsIGxvTW0gPSBzbG90LmNlbnRlck1tQXQoMCkgLSByCiAgICB2YWwgaGlNbSA9IHNsb3QuY2VudGVyTW1BdChzbG90LmNvdW50IC0gMSkgKyByCiAgICB2YWwgeExvID0geEF0KGxvTW0pCiAgICB2YWwgcHRQZXJNbSA9IGlmIChoaU1tID4gbG9NbSArIDFlLTZmKSAoeEF0KGhpTW0pIC0geExvKSAvIChoaU1tIC0gbG9NbSkgZWxzZSAwZgogICAgcmV0dXJuIExpc3Qoc2xvdC5jb3VudCkgeyBpIC0+IHhMbyArIChyICsgaSAqIHNsb3Quc3BhY2luZ01tKSAqIHB0UGVyTW0gfQp9CgovKioKICogSGlkZGVuLWJvcmUgY29uc3RydWN0aW9uIGZvciBhIGNyb3NzLWRyaWxsZWQgY291cGxlciBib2x0IGhvbGUgY2xvY2tlZCA5MMKwIGZyb20gdGhlIGtleXdheS4KICoKICogVGhlIGtleXdheSBkcmF3cyBmYWNlLW9uLCBzbyBhIGhvbGUgOTDCsCBmcm9tIGl0IGhhcyBpdHMgYXhpcyBpbiB0aGUgcGFnZTogdGhlIGJvcmUgcnVucyBmcm9tCiAqIHRoZSB0b3Agc2lsaG91ZXR0ZSB0b3dhcmQgdGhlIGJvdHRvbSBhbmQgc2hvd3MgYXMgdHdvIEhJRERFTiAoZGFzaGVkKSBsaW5lcyBvbmUgaG9sZSB3aWR0aAogKiBhcGFydCwgcGx1cyBhIGRhc2hlZCBmbG9vciB3aGVuIHRoZSBob2xlIGlzIGJsaW5kLiBQdXJlLCB1bml0LWFnbm9zdGljIChweCBvciBwdCkg4oCUIHRoZSBPTkUKICogc291cmNlIGZvciBib3RoIGRyYXcgc2l0ZXMgKGBTaGFmdFJlbmRlcmVyYCBvdmVybGF5LCBgZHJhd0NvdXBsZXJCb2x0U2xvdHNgKSwgc28gdGhlIHByZXZpZXcKICogYW5kIHRoZSBzaGVldCBjYW5ub3QgZGlzYWdyZWUgYWJvdXQgd2hlcmUgdGhlIGJvcmUgbGFuZHMuCiAqCiAqIEBwcm9wZXJ0eSB4MSBMZWZ0IGJvcmUgd2FsbC4gQHByb3BlcnR5IHgyIFJpZ2h0IGJvcmUgd2FsbC4KICogQHByb3BlcnR5IHlUb3AgV2hlcmUgdGhlIGJvcmUgZW50ZXJzIOKAlCB0aGUgdG9wIHN1cmZhY2UgYXQgdGhlIGhvbGUncyBzdGF0aW9uLgogKiBAcHJvcGVydHkgeUJvdHRvbSBXaGVyZSBpdCBlbmRzIOKAlCB0aGUgYm90dG9tIHN1cmZhY2UgKHRocm91Z2gpIG9yIHRoZSBkcmlsbCBmbG9vciAoYmxpbmQpLgogKiBAcHJvcGVydHkgZmxvb3IgVHJ1ZSB3aGVuIFt5Qm90dG9tXSBpcyBhIGRyaWxsIGZsb29yIHRvIGRyYXcgYWNyb3NzIHRoZSB3YWxscyAoYmxpbmQgaG9sZSkuCiAqLwpkYXRhIGNsYXNzIENyb3NzQm9yZUxpbmVzKAogICAgdmFsIHgxOiBGbG9hdCwKICAgIHZhbCB4MjogRmxvYXQsCiAgICB2YWwgeVRvcDogRmxvYXQsCiAgICB2YWwgeUJvdHRvbTogRmxvYXQsCiAgICB2YWwgZmxvb3I6IEJvb2xlYW4sCikKCi8qKgogKiBCb3JlIGxpbmVzIGZvciBvbmUgaG9sZSBhdCBzdGF0aW9uIFtjeF0gd2l0aCBkcmF3biByYWRpdXMgW2hvbGVSXSBvbiBhIHNoYWZ0IG9mIGNlbnRlcmxpbmUKICogW2N5XSBhbmQgbG9jYWwgc3VyZmFjZSByYWRpdXMgW3JTdXJmYWNlXS4gQSBibGluZCBob2xlJ3MgYm9yZSBzdG9wcyBbZGVwdGhQeF0gYmVsb3cgdGhlIHRvcAogKiBzdXJmYWNlIChjbGFtcGVkIHRvIHRoZSBmYXIgc3VyZmFjZSk7IGEgW3Rocm91Z2hdIGhvbGUgcnVucyBzdXJmYWNlIHRvIHN1cmZhY2UuIEEKICogbm9uLXBvc2l0aXZlIFtkZXB0aFB4XSBvbiBhIGJsaW5kIGhvbGUgZHJhd3Mgbm90aGluZyAocGxhY2VkLWJ1dC1lbXB0eSkuCiAqLwpmdW4gY3Jvc3NCb3JlTGluZXMoCiAgICBjeDogRmxvYXQsCiAgICBob2xlUjogRmxvYXQsCiAgICBjeTogRmxvYXQsCiAgICByU3VyZmFjZTogRmxvYXQsCiAgICB0aHJvdWdoOiBCb29sZWFuLAogICAgZGVwdGhQeDogRmxvYXQsCik6IENyb3NzQm9yZUxpbmVzPyB7CiAgICBpZiAoaG9sZVIgPD0gMGYgfHwgclN1cmZhY2UgPD0gMGYpIHJldHVybiBudWxsCiAgICB2YWwgdG9wID0gY3kgLSByU3VyZmFjZQogICAgdmFsIGJvdHRvbVN1cmZhY2UgPSBjeSArIHJTdXJmYWNlCiAgICB2YWwgeUJvdHRvbSA9IGlmICh0aHJvdWdoKSBib3R0b21TdXJmYWNlIGVsc2UgewogICAgICAgIGlmIChkZXB0aFB4IDw9IDBmKSByZXR1cm4gbnVsbAogICAgICAgICh0b3AgKyBkZXB0aFB4KS5jb2VyY2VBdE1vc3QoYm90dG9tU3VyZmFjZSkKICAgIH0KICAgIHJldHVybiBDcm9zc0JvcmVMaW5lcygKICAgICAgICB4MSA9IGN4IC0gaG9sZVIsCiAgICAgICAgeDIgPSBjeCArIGhvbGVSLAogICAgICAgIHlUb3AgPSB0b3AsCiAgICAgICAgeUJvdHRvbSA9IHlCb3R0b20sCiAgICAgICAgZmxvb3IgPSAhdGhyb3VnaCAmJiB5Qm90dG9tIDwgYm90dG9tU3VyZmFjZSwKICAgICkKfQo=
+package com.android.shaftschematic.geom
+
+import com.android.shaftschematic.model.CouplerBoltSlot
+
+/**
+ * Drawn x of every hole center in [slot]'s row, placed off the row's OWN mapped span — first
+ * center − hole radius … last center + hole radius — the way a body keyway derives its axial
+ * scale from its own pinned window rather than the host body's average. The window is pinned
+ * at true scale ([boltRowPinnedSpans]), so the local pt/mm equals the diameter scale the hole
+ * circles are sized on and the drawn pitch is the true pitch at that scale; the holes stay
+ * round and correctly spaced inside a body that compresses around them. ONE source for both
+ * draw sites (`ShaftRenderer` overlay, `drawCouplerBoltSlots`); on a canvas's linear map it
+ * reduces to `xAt(center)` exactly, and the editor preview's sheet layout runs it over the
+ * sheet's compressed map like the sheet does.
+ */
+fun boltHoleCentersX(slot: CouplerBoltSlot, xAt: (Float) -> Float): List<Float> {
+    if (slot.count < 1) return emptyList()
+    val r = slot.holeDiaMm.coerceAtLeast(0f) * 0.5f
+    val loMm = slot.centerMmAt(0) - r
+    val hiMm = slot.centerMmAt(slot.count - 1) + r
+    val xLo = xAt(loMm)
+    val ptPerMm = if (hiMm > loMm + 1e-6f) (xAt(hiMm) - xLo) / (hiMm - loMm) else 0f
+    return List(slot.count) { i -> xLo + (r + i * slot.spacingMm) * ptPerMm }
+}
+
+/**
+ * Hidden-bore construction for a cross-drilled coupler bolt hole clocked 90° from the keyway.
+ *
+ * The keyway draws face-on, so a hole 90° from it has its axis in the page: the bore runs from
+ * the top silhouette toward the bottom and shows as two HIDDEN (dashed) lines one hole width
+ * apart, plus a dashed floor when the hole is blind. Pure, unit-agnostic (px or pt) — the ONE
+ * source for both draw sites (`ShaftRenderer` overlay, `drawCouplerBoltSlots`), so the preview
+ * and the sheet cannot disagree about where the bore lands.
+ *
+ * @property x1 Left bore wall. @property x2 Right bore wall.
+ * @property yTop Where the bore enters — the top surface at the hole's station.
+ * @property yBottom Where it ends — the bottom surface (through) or the drill floor (blind).
+ * @property floor True when [yBottom] is a drill floor to draw across the walls (blind hole).
+ */
+data class CrossBoreLines(
+    val x1: Float,
+    val x2: Float,
+    val yTop: Float,
+    val yBottom: Float,
+    val floor: Boolean,
+)
+
+/**
+ * Bore lines for one hole at station [cx] with drawn radius [holeR] on a shaft of centerline
+ * [cy] and local surface radius [rSurface]. A blind hole's bore stops [depthPx] below the top
+ * surface (clamped to the far surface); a [through] hole runs surface to surface. A
+ * non-positive [depthPx] on a blind hole draws nothing (placed-but-empty).
+ */
+fun crossBoreLines(
+    cx: Float,
+    holeR: Float,
+    cy: Float,
+    rSurface: Float,
+    through: Boolean,
+    depthPx: Float,
+): CrossBoreLines? {
+    if (holeR <= 0f || rSurface <= 0f) return null
+    val top = cy - rSurface
+    val bottomSurface = cy + rSurface
+    val yBottom = if (through) bottomSurface else {
+        if (depthPx <= 0f) return null
+        (top + depthPx).coerceAtMost(bottomSurface)
+    }
+    return CrossBoreLines(
+        x1 = cx - holeR,
+        x2 = cx + holeR,
+        yTop = top,
+        yBottom = yBottom,
+        floor = !through && yBottom < bottomSurface,
+    )
+}

@@ -1,1 +1,174 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5zY3JlZW4KCi8qKgogKiBTaGFmdFByZXZpZXdQYW5lbCDigJQgcHJldmlldyBkcmF3aW5nIGNhcmQgKyBvdmVybGF5IGJhZGdlcy4KICoKICogSG91c2VzIHRoZSBwcmV2aWV3IGBDYXJkYCBhbmQgdGhlIE9BTCBiYWRnZSBvdmVybGF5LgogKiBFeHRyYWN0ZWQgdmVyYmF0aW0gZnJvbSBTaGFmdFNjcmVlbi5rdCDigJQgcHVyZSBjb2RlIG1vdmUsIG5vIGJlaGF2aW9yIGNoYW5nZS4KICovCgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmJhY2tncm91bmQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQXJyYW5nZW1lbnQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQm94CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkNvbHVtbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5maWxsTWF4U2l6ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5wYWRkaW5nCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uc2hhcGUuUm91bmRlZENvcm5lclNoYXBlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5DYXJkCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5DYXJkRGVmYXVsdHMKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLk1hdGVyaWFsVGhlbWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlN1cmZhY2UKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlRleHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUucmVtZW1iZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuQWxpZ25tZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLkNvbG9yCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLlJlY3RhbmdsZVNoYXBlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnBsYXRmb3JtLnRlc3RUYWcKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2VvbS5USFJFQURfREVOU0lUWV9ERUZBVUxUCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZW9tLlRIUkVBRF9TTEFOVF9ERUZBVUxUCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZW9tLmNvbXB1dGVPYWxXaW5kb3cKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLlNoYWZ0U3BlYwppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwubGFzdE9jY3VwaWVkRW5kTW0KaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnNldHRpbmdzLlBkZlRpZXJpbmdNb2RlCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5kcmF3aW5nLmNvbXBvc2UuU2hhZnREcmF3aW5nCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5kcmF3aW5nLnJlbmRlci5QcmV2aWV3SXNzdWVNYXJrCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5kcmF3aW5nLnJlbmRlci5QcmV2aWV3UmFpbFNldHRpbmdzCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5kcmF3aW5nLnJlbmRlci5QcmV2aWV3U2hlZXRTZXR0aW5ncwppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudWkucmVzb2x2ZWQuUmVzb2x2ZWRDb21wb25lbnQKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnVpLnRoZW1lLnByZXZpZXdQYXBlclNjaGVtZQppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudXRpbC5QcmV2aWV3Q29sb3JTZXR0aW5nCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsLlVuaXRTeXN0ZW0KCi8qIOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgCBQcmV2aWV3IOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgCAqLwoKQENvbXBvc2FibGUKaW50ZXJuYWwgZnVuIFByZXZpZXdDYXJkKAogICAgc2hvd0dyaWQ6IEJvb2xlYW4sCiAgICBzcGVjOiBTaGFmdFNwZWMsCiAgICByZXNvbHZlZENvbXBvbmVudHM6IExpc3Q8UmVzb2x2ZWRDb21wb25lbnQ+LAogICAgdW5pdDogVW5pdFN5c3RlbSwKICAgIC8qKiBBbHJlYWR5IEFORGVkIHdpdGggdGhlIERldmVsb3BlciBPcHRpb25zIG1hc3RlciBzd2l0Y2ggYnkgYFNoYWZ0Um91dGVgLiAqLwogICAgc2hvd09hbEluUHJldmlld0JveDogQm9vbGVhbiwKICAgIC8vIE5FVzogZXhwbGljaXQgcHJldmlldyBjb250cm9scwogICAgaGlnaGxpZ2h0RW5hYmxlZDogQm9vbGVhbiwKICAgIGhpZ2hsaWdodElkOiBTdHJpbmc/LAogICAgb25UYXBDb21wb25lbnRJZDogKChTdHJpbmcpIC0+IFVuaXQpPywKICAgIHNob3dSZW5kZXJMYXlvdXREZWJ1Z092ZXJsYXk6IEJvb2xlYW4sCiAgICBzaG93UmVuZGVyT2FsTWFya2VyczogQm9vbGVhbiwKICAgIHNob3dEaW1EZWJ1Z092ZXJsYXk6IEJvb2xlYW4gPSBmYWxzZSwKICAgIHBkZlRpZXJpbmdNb2RlOiBQZGZUaWVyaW5nTW9kZSA9IFBkZlRpZXJpbmdNb2RlLkFVVE8sCiAgICBwcmV2aWV3T3V0bGluZTogUHJldmlld0NvbG9yU2V0dGluZywKICAgIHByZXZpZXdCb2R5RmlsbDogUHJldmlld0NvbG9yU2V0dGluZywKICAgIHByZXZpZXdUYXBlckZpbGw6IFByZXZpZXdDb2xvclNldHRpbmcsCiAgICBwcmV2aWV3TGluZXJGaWxsOiBQcmV2aWV3Q29sb3JTZXR0aW5nLAogICAgcHJldmlld1RocmVhZEZpbGw6IFByZXZpZXdDb2xvclNldHRpbmcsCiAgICBwcmV2aWV3VGhyZWFkSGF0Y2g6IFByZXZpZXdDb2xvclNldHRpbmcsCiAgICBwcmV2aWV3QmxhY2tXaGl0ZU9ubHk6IEJvb2xlYW4sCiAgICBsaW5lVGhpY2tuZXNzU2NhbGU6IEZsb2F0ID0gMS4wZiwKICAgIC8qKiBBcHAtd2lkZSB0aHJlYWQtaGF0Y2ggc2xhbnQgKGBQZGZQcmVmcy50aHJlYWRTbGFudGApIOKAlCBzZWUgW1NoYWZ0RHJhd2luZ10uICovCiAgICB0aHJlYWRTbGFudDogRmxvYXQgPSBUSFJFQURfU0xBTlRfREVGQVVMVCwKICAgIC8qKiBBcHAtd2lkZSB0aHJlYWQtaGF0Y2ggZGVuc2l0eSAoYFBkZlByZWZzLnRocmVhZERlbnNpdHlgKSDigJQgc2VlIFtTaGFmdERyYXdpbmddLiAqLwogICAgdGhyZWFkRGVuc2l0eTogRmxvYXQgPSBUSFJFQURfREVOU0lUWV9ERUZBVUxULAogICAgLyoqIFBERi1zaGFkZSBtaXJyb3I6IGNvbXBvbmVudHMgdGhlIFBERiB3aWxsIHByaW50IHNoYWRlZCDigJQgc2VlIFtTaGFmdERyYXdpbmddLiAqLwogICAgc2hhZGVkQ29tcG9uZW50SWRzOiBTZXQ8U3RyaW5nPiA9IGVtcHR5U2V0KCksCiAgICAvKiogVGhlIHdhcm5pbmcgYmFubmVyJ3MgcHJvYmxlbXMgYXMgcmVkIG1hcmtzIG9uIHRoZSBkcmF3aW5nIOKAlCBzZWUgW1NoYWZ0RHJhd2luZ10uICovCiAgICBpc3N1ZU1hcmtzOiBMaXN0PFByZXZpZXdJc3N1ZU1hcms+ID0gZW1wdHlMaXN0KCksCiAgICAvKiogVGhlIHNoZWV0J3MgZGltZW5zaW9uIHJhaWxzIG92ZXIgdGhlIHNoYWZ0LCBgbnVsbGAgPSBvZmYg4oCUIHNlZSBbU2hhZnREcmF3aW5nXS4gKi8KICAgIGRpbWVuc2lvblJhaWxzOiBQcmV2aWV3UmFpbFNldHRpbmdzPyA9IG51bGwsCiAgICAvKiogVGhlIHByZXZpZXcgZHJhd24gbGlrZSB0aGUgc2NoZW1hdGljIHNoZWV0LCBgbnVsbGAgPSBsaW5lYXIg4oCUIHNlZSBbU2hhZnREcmF3aW5nXS4gKi8KICAgIHNoZWV0TGF5b3V0OiBQcmV2aWV3U2hlZXRTZXR0aW5ncz8gPSBudWxsLAogICAgLyoqIE9wZW5zIHRoZSBwcmV2aWV3J3Mgb3B0aW9ucyBzaGVldCBmcm9tIHRoZSBib3gncyBvd24gY29ybmVyIGJ1dHRvbjsgYG51bGxgID0gbm8gYnV0dG9uLiAqLwogICAgbW9kaWZpZXI6IE1vZGlmaWVyID0gTW9kaWZpZXIKKSB7CiAgICAvLyBUaGUgZGV2ZWxvcGVyIE9BTCBiYWRnZSByZXBlYXRzIHRoZSBPQUwgcmFpbCdzIHZhbHVlIGFuZCBzaXRzIHdoZXJlIHRoZSByYWlsIGJsb2NrCiAgICAvLyBzdGFydHMsIHNvIGl0IHN0YW5kcyBkb3duIHdoaWxlIHRoZSByYWlscyBkcmF3IG9uZSAoYSAwIE9BTCBkcmF3cyBubyByYWlsczsgdGhlIGJhZGdlCiAgICAvLyBzdGlsbCBzaG93cyB0aGUgZHJhd24gZXh0ZW50IHRoZW4pLgogICAgdmFsIHJhaWxzU2hvd09hbCA9IGRpbWVuc2lvblJhaWxzICE9IG51bGwgJiYgc3BlYy5vdmVyYWxsTGVuZ3RoTW0gPiAwZgogICAgLy8gVW5kZXIgYSBkYXJrIHRoZW1lIHRoZSBwcmV2aWV3IHN0YW5kcyBvbiBhIGxpZ2h0IHBhcGVyIGNhcmQgYW5kIGRyYXdzIHdpdGggdGhlIGxpZ2h0CiAgICAvLyBzY2hlbWUsIGxpa2UgdGhlIFVuZGVyY3V0IHRhYidzIGNhbnZhcyAoYHByZXZpZXdQYXBlclNjaGVtZWApOyBhIGxpZ2h0IHRoZW1lIGlzIHVuY2hhbmdlZC4KICAgIHZhbCBwYXBlclNjaGVtZSA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUucHJldmlld1BhcGVyU2NoZW1lKCkKICAgIENhcmQoCiAgICAgICAgbW9kaWZpZXIgPSBtb2RpZmllciwKICAgICAgICBzaGFwZSA9IGlmIChwYXBlclNjaGVtZSAhPSBudWxsKSBSb3VuZGVkQ29ybmVyU2hhcGUoUFJFVklFV19QQVBFUl9DT1JORVJfRFAuZHApIGVsc2UgUmVjdGFuZ2xlU2hhcGUsCiAgICAgICAgY29sb3JzID0gQ2FyZERlZmF1bHRzLmNhcmRDb2xvcnMoY29udGFpbmVyQ29sb3IgPSBwYXBlclNjaGVtZT8uYmFja2dyb3VuZCA/OiBDb2xvci5UcmFuc3BhcmVudCkKICAgICkgewogICAgICAgIE1hdGVyaWFsVGhlbWUoY29sb3JTY2hlbWUgPSBwYXBlclNjaGVtZSA/OiBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lKSB7CiAgICAgICAgQm94KE1vZGlmaWVyLmZpbGxNYXhTaXplKCkuYmFja2dyb3VuZChDb2xvci5UcmFuc3BhcmVudCkpIHsKICAgICAgICAgICAgLy8gRGlyZWN0IHJlbmRlcjogcGFzcyBncmlkICsgaGlnaGxpZ2h0IHRvIHRoZSByZW5kZXJlcgogICAgICAgICAgICBTaGFmdERyYXdpbmcoCiAgICAgICAgICAgICAgICBzcGVjID0gc3BlYywKICAgICAgICAgICAgICAgIHJlc29sdmVkQ29tcG9uZW50cyA9IHJlc29sdmVkQ29tcG9uZW50cywKICAgICAgICAgICAgICAgIHVuaXQgPSB1bml0LAogICAgICAgICAgICAgICAgc2hvd0dyaWQgPSBzaG93R3JpZCwKICAgICAgICAgICAgICAgIGJsYWNrV2hpdGVPbmx5ID0gcHJldmlld0JsYWNrV2hpdGVPbmx5LAogICAgICAgICAgICAgICAgcHJldmlld091dGxpbmUgPSBwcmV2aWV3T3V0bGluZSwKICAgICAgICAgICAgICAgIHByZXZpZXdCb2R5RmlsbCA9IHByZXZpZXdCb2R5RmlsbCwKICAgICAgICAgICAgICAgIHByZXZpZXdUYXBlckZpbGwgPSBwcmV2aWV3VGFwZXJGaWxsLAogICAgICAgICAgICAgICAgcHJldmlld0xpbmVyRmlsbCA9IHByZXZpZXdMaW5lckZpbGwsCiAgICAgICAgICAgICAgICBwcmV2aWV3VGhyZWFkRmlsbCA9IHByZXZpZXdUaHJlYWRGaWxsLAogICAgICAgICAgICAgICAgcHJldmlld1RocmVhZEhhdGNoID0gcHJldmlld1RocmVhZEhhdGNoLAogICAgICAgICAgICAgICAgbGluZVRoaWNrbmVzc1NjYWxlID0gbGluZVRoaWNrbmVzc1NjYWxlLAogICAgICAgICAgICAgICAgdGhyZWFkU2xhbnQgPSB0aHJlYWRTbGFudCwKICAgICAgICAgICAgICAgIHRocmVhZERlbnNpdHkgPSB0aHJlYWREZW5zaXR5LAogICAgICAgICAgICAgICAgc2hhZGVkQ29tcG9uZW50SWRzID0gc2hhZGVkQ29tcG9uZW50SWRzLAogICAgICAgICAgICAgICAgaXNzdWVNYXJrcyA9IGlzc3VlTWFya3MsCiAgICAgICAgICAgICAgICBkaW1lbnNpb25SYWlscyA9IGRpbWVuc2lvblJhaWxzLAogICAgICAgICAgICAgICAgc2hlZXRMYXlvdXQgPSBzaGVldExheW91dCwKICAgICAgICAgICAgICAgIGhpZ2hsaWdodEVuYWJsZWQgPSBoaWdobGlnaHRFbmFibGVkICYmIChoaWdobGlnaHRJZCAhPSBudWxsKSwKICAgICAgICAgICAgICAgIGhpZ2hsaWdodElkID0gaGlnaGxpZ2h0SWQsCiAgICAgICAgICAgICAgICBvblRhcENvbXBvbmVudElkID0gb25UYXBDb21wb25lbnRJZCwKICAgICAgICAgICAgICAgIHNob3dMYXlvdXREZWJ1Z092ZXJsYXkgPSBzaG93UmVuZGVyTGF5b3V0RGVidWdPdmVybGF5LAogICAgICAgICAgICAgICAgc2hvd09hbE1hcmtlcnMgPSBzaG93UmVuZGVyT2FsTWFya2VycywKICAgICAgICAgICAgICAgIHNob3dEaW1EZWJ1Z092ZXJsYXkgPSBzaG93RGltRGVidWdPdmVybGF5LAogICAgICAgICAgICAgICAgcGRmVGllcmluZ01vZGUgPSBwZGZUaWVyaW5nTW9kZQogICAgICAgICAgICApCgogICAgICAgICAgICBDb2x1bW4oCiAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmFsaWduKEFsaWdubWVudC5Ub3BTdGFydCkucGFkZGluZyg4LmRwKSwKICAgICAgICAgICAgICAgIHZlcnRpY2FsQXJyYW5nZW1lbnQgPSBBcnJhbmdlbWVudC5zcGFjZWRCeSg2LmRwKQogICAgICAgICAgICApIHsKICAgICAgICAgICAgICAgIGlmIChzaG93T2FsSW5QcmV2aWV3Qm94ICYmICFyYWlsc1Nob3dPYWwpIHsKICAgICAgICAgICAgICAgICAgICBQcmV2aWV3T2FsQmFkZ2UoCiAgICAgICAgICAgICAgICAgICAgICAgIHNwZWMgPSBzcGVjLAogICAgICAgICAgICAgICAgICAgICAgICB1bml0ID0gdW5pdCwKICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgfQogICAgfQp9CgovKiogQ29ybmVyIHJhZGl1cyBvZiB0aGUgZGFyayB0aGVtZSdzIGxpZ2h0IHByZXZpZXcgY2FyZC4gKi8KcHJpdmF0ZSBjb25zdCB2YWwgUFJFVklFV19QQVBFUl9DT1JORVJfRFAgPSAxMgoKQENvbXBvc2FibGUKcHJpdmF0ZSBmdW4gUHJldmlld09hbEJhZGdlKAogICAgc3BlYzogU2hhZnRTcGVjLAogICAgdW5pdDogVW5pdFN5c3RlbSwKICAgIG1vZGlmaWVyOiBNb2RpZmllciA9IE1vZGlmaWVyLAopIHsKICAgIHZhbCBlZmZlY3RpdmVPYWxNbSA9IHJlbWVtYmVyKHNwZWMub3ZlcmFsbExlbmd0aE1tLCBzcGVjLnRocmVhZHMsIHNwZWMudGFwZXJzKSB7IGNvbXB1dGVPYWxXaW5kb3coc3BlYykub2FsTW0udG9GbG9hdCgpIH0KICAgIC8vIE1pcnJvcnMgdGhlIHJlbmRlcmVyJ3MgMC1PQUwgZmFsbGJhY2s6IGEgbm90LXlldC1zZXQgbGVuZ3RoIHNob3dzIHRoZSBkcmF3biBleHRlbnQuCiAgICB2YWwgZGlzcGxheU9hbE1tID0gaWYgKHNwZWMub3ZlcmFsbExlbmd0aE1tID4gMGYpIHNwZWMub3ZlcmFsbExlbmd0aE1tIGVsc2UgZWZmZWN0aXZlT2FsTW0KCiAgICBTdXJmYWNlKAogICAgICAgIHRvbmFsRWxldmF0aW9uID0gMi5kcCwKICAgICAgICBzaGFwZSA9IFJvdW5kZWRDb3JuZXJTaGFwZSg4LmRwKSwKICAgICAgICBjb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUuc3VyZmFjZS5jb3B5KGFscGhhID0gMC44NWYpLAogICAgICAgIG1vZGlmaWVyID0gbW9kaWZpZXIKICAgICkgewogICAgICAgIFRleHQoCiAgICAgICAgICAgIHRleHQgPSAiT0FMOiAke2Zvcm1hdERpc3BsYXkoZGlzcGxheU9hbE1tLCB1bml0KX0gJHthYmJyKHVuaXQpfSIsCiAgICAgICAgICAgIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmxhYmVsU21hbGwsCiAgICAgICAgICAgIGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2UsCiAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIucGFkZGluZyhob3Jpem9udGFsID0gOC5kcCwgdmVydGljYWwgPSA0LmRwKQogICAgICAgICkKICAgIH0KfQoKLyoqIExhdGVzdCBvY2N1cGllZCBlbmQgcG9zaXRpb24gYWxvbmcgdGhlIHNoYWZ0IChtbSkgZnJvbSBhbGwgY29tcG9uZW50cy4gKi8KaW50ZXJuYWwgZnVuIGxhc3RPY2N1cGllZEVuZE1tKHNwZWM6IFNoYWZ0U3BlYyk6IEZsb2F0ID0gc3BlYy5sYXN0T2NjdXBpZWRFbmRNbSgpCg==
+package com.android.shaftschematic.ui.screen
+
+/**
+ * ShaftPreviewPanel — preview drawing card + overlay badges.
+ *
+ * Houses the preview `Card` and the OAL badge overlay.
+ * Extracted verbatim from ShaftScreen.kt — pure code move, no behavior change.
+ */
+
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.Card
+import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Surface
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.RectangleShape
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.unit.dp
+import com.android.shaftschematic.geom.THREAD_DENSITY_DEFAULT
+import com.android.shaftschematic.geom.THREAD_SLANT_DEFAULT
+import com.android.shaftschematic.geom.computeOalWindow
+import com.android.shaftschematic.model.ShaftSpec
+import com.android.shaftschematic.model.lastOccupiedEndMm
+import com.android.shaftschematic.settings.PdfTieringMode
+import com.android.shaftschematic.ui.drawing.compose.ShaftDrawing
+import com.android.shaftschematic.ui.drawing.render.PreviewIssueMark
+import com.android.shaftschematic.ui.drawing.render.PreviewRailSettings
+import com.android.shaftschematic.ui.drawing.render.PreviewSheetSettings
+import com.android.shaftschematic.ui.resolved.ResolvedComponent
+import com.android.shaftschematic.ui.theme.previewPaperScheme
+import com.android.shaftschematic.util.PreviewColorSetting
+import com.android.shaftschematic.util.UnitSystem
+
+/* ───────────────── Preview ───────────────── */
+
+@Composable
+internal fun PreviewCard(
+    showGrid: Boolean,
+    spec: ShaftSpec,
+    resolvedComponents: List<ResolvedComponent>,
+    unit: UnitSystem,
+    /** Already ANDed with the Developer Options master switch by `ShaftRoute`. */
+    showOalInPreviewBox: Boolean,
+    // NEW: explicit preview controls
+    highlightEnabled: Boolean,
+    highlightId: String?,
+    onTapComponentId: ((String) -> Unit)?,
+    showRenderLayoutDebugOverlay: Boolean,
+    showRenderOalMarkers: Boolean,
+    showDimDebugOverlay: Boolean = false,
+    pdfTieringMode: PdfTieringMode = PdfTieringMode.AUTO,
+    previewOutline: PreviewColorSetting,
+    previewBodyFill: PreviewColorSetting,
+    previewTaperFill: PreviewColorSetting,
+    previewLinerFill: PreviewColorSetting,
+    previewThreadFill: PreviewColorSetting,
+    previewThreadHatch: PreviewColorSetting,
+    previewBlackWhiteOnly: Boolean,
+    lineThicknessScale: Float = 1.0f,
+    /** App-wide thread-hatch slant (`PdfPrefs.threadSlant`) — see [ShaftDrawing]. */
+    threadSlant: Float = THREAD_SLANT_DEFAULT,
+    /** App-wide thread-hatch density (`PdfPrefs.threadDensity`) — see [ShaftDrawing]. */
+    threadDensity: Float = THREAD_DENSITY_DEFAULT,
+    /** PDF-shade mirror: components the PDF will print shaded — see [ShaftDrawing]. */
+    shadedComponentIds: Set<String> = emptySet(),
+    /** The warning banner's problems as red marks on the drawing — see [ShaftDrawing]. */
+    issueMarks: List<PreviewIssueMark> = emptyList(),
+    /** The sheet's dimension rails over the shaft, `null` = off — see [ShaftDrawing]. */
+    dimensionRails: PreviewRailSettings? = null,
+    /** The preview drawn like the schematic sheet, `null` = linear — see [ShaftDrawing]. */
+    sheetLayout: PreviewSheetSettings? = null,
+    /** Opens the preview's options sheet from the box's own corner button; `null` = no button. */
+    modifier: Modifier = Modifier
+) {
+    // The developer OAL badge repeats the OAL rail's value and sits where the rail block
+    // starts, so it stands down while the rails draw one (a 0 OAL draws no rails; the badge
+    // still shows the drawn extent then).
+    val railsShowOal = dimensionRails != null && spec.overallLengthMm > 0f
+    // Under a dark theme the preview stands on a light paper card and draws with the light
+    // scheme, like the Undercut tab's canvas (`previewPaperScheme`); a light theme is unchanged.
+    val paperScheme = MaterialTheme.colorScheme.previewPaperScheme()
+    Card(
+        modifier = modifier,
+        shape = if (paperScheme != null) RoundedCornerShape(PREVIEW_PAPER_CORNER_DP.dp) else RectangleShape,
+        colors = CardDefaults.cardColors(containerColor = paperScheme?.background ?: Color.Transparent)
+    ) {
+        MaterialTheme(colorScheme = paperScheme ?: MaterialTheme.colorScheme) {
+        Box(Modifier.fillMaxSize().background(Color.Transparent)) {
+            // Direct render: pass grid + highlight to the renderer
+            ShaftDrawing(
+                spec = spec,
+                resolvedComponents = resolvedComponents,
+                unit = unit,
+                showGrid = showGrid,
+                blackWhiteOnly = previewBlackWhiteOnly,
+                previewOutline = previewOutline,
+                previewBodyFill = previewBodyFill,
+                previewTaperFill = previewTaperFill,
+                previewLinerFill = previewLinerFill,
+                previewThreadFill = previewThreadFill,
+                previewThreadHatch = previewThreadHatch,
+                lineThicknessScale = lineThicknessScale,
+                threadSlant = threadSlant,
+                threadDensity = threadDensity,
+                shadedComponentIds = shadedComponentIds,
+                issueMarks = issueMarks,
+                dimensionRails = dimensionRails,
+                sheetLayout = sheetLayout,
+                highlightEnabled = highlightEnabled && (highlightId != null),
+                highlightId = highlightId,
+                onTapComponentId = onTapComponentId,
+                showLayoutDebugOverlay = showRenderLayoutDebugOverlay,
+                showOalMarkers = showRenderOalMarkers,
+                showDimDebugOverlay = showDimDebugOverlay,
+                pdfTieringMode = pdfTieringMode
+            )
+
+            Column(
+                modifier = Modifier.align(Alignment.TopStart).padding(8.dp),
+                verticalArrangement = Arrangement.spacedBy(6.dp)
+            ) {
+                if (showOalInPreviewBox && !railsShowOal) {
+                    PreviewOalBadge(
+                        spec = spec,
+                        unit = unit,
+                    )
+                }
+            }
+        }
+        }
+    }
+}
+
+/** Corner radius of the dark theme's light preview card. */
+private const val PREVIEW_PAPER_CORNER_DP = 12
+
+@Composable
+private fun PreviewOalBadge(
+    spec: ShaftSpec,
+    unit: UnitSystem,
+    modifier: Modifier = Modifier,
+) {
+    val effectiveOalMm = remember(spec.overallLengthMm, spec.threads, spec.tapers) { computeOalWindow(spec).oalMm.toFloat() }
+    // Mirrors the renderer's 0-OAL fallback: a not-yet-set length shows the drawn extent.
+    val displayOalMm = if (spec.overallLengthMm > 0f) spec.overallLengthMm else effectiveOalMm
+
+    Surface(
+        tonalElevation = 2.dp,
+        shape = RoundedCornerShape(8.dp),
+        color = MaterialTheme.colorScheme.surface.copy(alpha = 0.85f),
+        modifier = modifier
+    ) {
+        Text(
+            text = "OAL: ${formatDisplay(displayOalMm, unit)} ${abbr(unit)}",
+            style = MaterialTheme.typography.labelSmall,
+            color = MaterialTheme.colorScheme.onSurface,
+            modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp)
+        )
+    }
+}
+
+/** Latest occupied end position along the shaft (mm) from all components. */
+internal fun lastOccupiedEndMm(spec: ShaftSpec): Float = spec.lastOccupiedEndMm()

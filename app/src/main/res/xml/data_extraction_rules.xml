@@ -1,1 +1,14 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz48IS0tCiAgIEJhY2t1cC90cmFuc2ZlciBydWxlcyBmb3IgQVBJIDMxKyAoYW5kcm9pZDpkYXRhRXh0cmFjdGlvblJ1bGVzKS4KICAgT25seSBzYXZlZCBzaGFmdCBkb2N1bWVudHMgYXJlIGJhY2tlZCB1cC90cmFuc2ZlcnJlZDogdGhleSBhcmUgdGhlCiAgIGlycmVwbGFjZWFibGUgdXNlciBkYXRhLiBTZXR0aW5ncywgYXV0b3NhdmUgZHJhZnRzLCBhbmQgaW50ZXJuYWwgc25hcHNob3RzCiAgIGFyZSBleGNsdWRlZCAoc3BlY2lmeWluZyBhbnkgPGluY2x1ZGU+IGxpbWl0cyBiYWNrdXAgdG8gZXhhY3RseSB0aG9zZSBwYXRocykuCi0tPgo8ZGF0YS1leHRyYWN0aW9uLXJ1bGVzPgogICAgPGNsb3VkLWJhY2t1cD4KICAgICAgICA8aW5jbHVkZSBkb21haW49ImZpbGUiIHBhdGg9InNoYWZ0cy8iIC8+CiAgICA8L2Nsb3VkLWJhY2t1cD4KICAgIDxkZXZpY2UtdHJhbnNmZXI+CiAgICAgICAgPGluY2x1ZGUgZG9tYWluPSJmaWxlIiBwYXRoPSJzaGFmdHMvIiAvPgogICAgPC9kZXZpY2UtdHJhbnNmZXI+CjwvZGF0YS1leHRyYWN0aW9uLXJ1bGVzPgo=
+<?xml version="1.0" encoding="utf-8"?><!--
+   Backup/transfer rules for API 31+ (android:dataExtractionRules).
+   Only saved shaft documents are backed up/transferred: they are the
+   irreplaceable user data. Settings, autosave drafts, and internal snapshots
+   are excluded (specifying any <include> limits backup to exactly those paths).
+-->
+<data-extraction-rules>
+    <cloud-backup>
+        <include domain="file" path="shafts/" />
+    </cloud-backup>
+    <device-transfer>
+        <include domain="file" path="shafts/" />
+    </device-transfer>
+</data-extraction-rules>

@@ -1,1 +1,35 @@
-Ly8gZmlsZTogYXBwL3NyYy9tYWluL2phdmEvY29tL2FuZHJvaWQvc2hhZnRzY2hlbWF0aWMvdWkvYWRhcHRpdmUvT3JpZW50YXRpb24ua3QKcGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5hZGFwdGl2ZQoKaW1wb3J0IGFuZHJvaWQuYXBwLkFjdGl2aXR5CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dAppbXBvcnQgYW5kcm9pZC5jb250ZW50LnBtLkFjdGl2aXR5SW5mbwppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuUgoKLyoqCiAqIFRoZSBvcmllbnRhdGlvbiB0aGlzIGRldmljZSdzIGFjdGl2aXR5IHJ1bnMgaW4gd2hlbiBubyBzY3JlZW4gaGFzIHVubG9ja2VkIHJvdGF0aW9uIOKAlAogKiBgUi5pbnRlZ2VyLmFjdGl2aXR5X29yaWVudGF0aW9uYDogcG9ydHJhaXQgb24gcGhvbmVzLCB1bnNwZWNpZmllZCAoZnJlZSByb3RhdGlvbikgb24gdGFibGV0cwogKiAoYHZhbHVlcy1zdzYwMGRwYCkuIE9ORSByZXNvdXJjZSBkZWNpZGVzIGJvdGggd2hhdCBgTWFpbkFjdGl2aXR5Lm9uQ3JlYXRlYCBhcHBsaWVzIGFuZCB3aGF0IGEKICogcm90YXRpb24tdW5sb2NraW5nIHNjcmVlbiByZXN0b3JlcyBvbiBkaXNwb3NlLCBzbyB0aGUgdHdvIGNhbiBuZXZlciBkaXNhZ3JlZS4gVGhlIG1hbmlmZXN0CiAqIGtlZXBzIGEgbGl0ZXJhbCBwb3J0cmFpdCByYXRoZXIgdGhhbiByZWZlcmVuY2luZyB0aGlzIHJlc291cmNlOiBhIG1hbmlmZXN0IHJlc291cmNlIGNhbm5vdAogKiB2YXJ5IGJ5IGNvbmZpZ3VyYXRpb24gKGxpbnQgTWFuaWZlc3RSZXNvdXJjZSksIHNvIGEgdGFibGV0IG92ZXJyaWRlIHRoZXJlIGlzIG5ldmVyIHJlYWQuCiAqLwpmdW4gQ29udGV4dC5iYXNlQWN0aXZpdHlPcmllbnRhdGlvbigpOiBJbnQgPSByZXNvdXJjZXMuZ2V0SW50ZWdlcihSLmludGVnZXIuYWN0aXZpdHlfb3JpZW50YXRpb24pCgovKioKICogTGV0cyB0aGlzIGFjdGl2aXR5IHJvdGF0ZSBmcmVlbHkg4oCUIHRoZSBQREYgcHJldmlldyBzY3JlZW5zIGNhbGwgaXQgb24gZW50cnkgc28gYSBsYW5kc2NhcGUKICogc2hlZXQgY2FuIGJlIHJlYWQgaW4gbGFuZHNjYXBlLiBPbiBhIHRhYmxldCB0aGUgYmFzZSBvcmllbnRhdGlvbiBhbHJlYWR5IGlzIGZyZWUgcm90YXRpb24sCiAqIHNvIHRoaXMgaXMgYSBuby1vcCB0aGVyZS4KICovCmZ1biBBY3Rpdml0eS51bmxvY2tSb3RhdGlvbigpIHsKICAgIHJlcXVlc3RlZE9yaWVudGF0aW9uID0gQWN0aXZpdHlJbmZvLlNDUkVFTl9PUklFTlRBVElPTl9VTlNQRUNJRklFRAp9CgovKioKICogUmV0dXJucyB0aGUgYWN0aXZpdHkgdG8gaXRzIGJhc2Ugb3JpZW50YXRpb24g4oCUIHRoZSBwYWlyZWQgY2FsbCB0byBbdW5sb2NrUm90YXRpb25dIG9uCiAqIGRpc3Bvc2UuIFJlc3RvcmluZyBhIGhhcmQtY29kZWQgcG9ydHJhaXQgaGVyZSB3b3VsZCBsb2NrIGEgdGFibGV0IHRvIHBvcnRyYWl0IHRoZSBmaXJzdCB0aW1lCiAqIGEgcHJldmlldyBjbG9zZWQuCiAqLwpmdW4gQWN0aXZpdHkucmVzdG9yZUJhc2VPcmllbnRhdGlvbigpIHsKICAgIHJlcXVlc3RlZE9yaWVudGF0aW9uID0gYmFzZUFjdGl2aXR5T3JpZW50YXRpb24oKQp9Cg==
+// file: app/src/main/java/com/android/shaftschematic/ui/adaptive/Orientation.kt
+package com.android.shaftschematic.ui.adaptive
+
+import android.app.Activity
+import android.content.Context
+import android.content.pm.ActivityInfo
+import com.android.shaftschematic.R
+
+/**
+ * The orientation this device's activity runs in when no screen has unlocked rotation —
+ * `R.integer.activity_orientation`: portrait on phones, unspecified (free rotation) on tablets
+ * (`values-sw600dp`). ONE resource decides both what `MainActivity.onCreate` applies and what a
+ * rotation-unlocking screen restores on dispose, so the two can never disagree. The manifest
+ * keeps a literal portrait rather than referencing this resource: a manifest resource cannot
+ * vary by configuration (lint ManifestResource), so a tablet override there is never read.
+ */
+fun Context.baseActivityOrientation(): Int = resources.getInteger(R.integer.activity_orientation)
+
+/**
+ * Lets this activity rotate freely — the PDF preview screens call it on entry so a landscape
+ * sheet can be read in landscape. On a tablet the base orientation already is free rotation,
+ * so this is a no-op there.
+ */
+fun Activity.unlockRotation() {
+    requestedOrientation = ActivityInfo.SCREEN_ORIENTATION_UNSPECIFIED
+}
+
+/**
+ * Returns the activity to its base orientation — the paired call to [unlockRotation] on
+ * dispose. Restoring a hard-coded portrait here would lock a tablet to portrait the first time
+ * a preview closed.
+ */
+fun Activity.restoreBaseOrientation() {
+    requestedOrientation = baseActivityOrientation()
+}

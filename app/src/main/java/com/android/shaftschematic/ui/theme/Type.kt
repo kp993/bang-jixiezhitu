@@ -1,1 +1,34 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS50aGVtZQoKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlR5cG9ncmFwaHkKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5UZXh0U3R5bGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5mb250LkZvbnRGYW1pbHkKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5mb250LkZvbnRXZWlnaHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5zcAoKLy8gU2V0IG9mIE1hdGVyaWFsIHR5cG9ncmFwaHkgc3R5bGVzIHRvIHN0YXJ0IHdpdGgKdmFsIFR5cG9ncmFwaHkgPSBUeXBvZ3JhcGh5KAogICAgYm9keUxhcmdlID0gVGV4dFN0eWxlKAogICAgICAgIGZvbnRGYW1pbHkgPSBGb250RmFtaWx5LkRlZmF1bHQsCiAgICAgICAgZm9udFdlaWdodCA9IEZvbnRXZWlnaHQuTm9ybWFsLAogICAgICAgIGZvbnRTaXplID0gMTYuc3AsCiAgICAgICAgbGluZUhlaWdodCA9IDI0LnNwLAogICAgICAgIGxldHRlclNwYWNpbmcgPSAwLjUuc3AKICAgICkKICAgIC8qIE90aGVyIGRlZmF1bHQgdGV4dCBzdHlsZXMgdG8gb3ZlcnJpZGUKICAgIHRpdGxlTGFyZ2UgPSBUZXh0U3R5bGUoCiAgICAgICAgZm9udEZhbWlseSA9IEZvbnRGYW1pbHkuRGVmYXVsdCwKICAgICAgICBmb250V2VpZ2h0ID0gRm9udFdlaWdodC5Ob3JtYWwsCiAgICAgICAgZm9udFNpemUgPSAyMi5zcCwKICAgICAgICBsaW5lSGVpZ2h0ID0gMjguc3AsCiAgICAgICAgbGV0dGVyU3BhY2luZyA9IDAuc3AKICAgICksCiAgICBsYWJlbFNtYWxsID0gVGV4dFN0eWxlKAogICAgICAgIGZvbnRGYW1pbHkgPSBGb250RmFtaWx5LkRlZmF1bHQsCiAgICAgICAgZm9udFdlaWdodCA9IEZvbnRXZWlnaHQuTWVkaXVtLAogICAgICAgIGZvbnRTaXplID0gMTEuc3AsCiAgICAgICAgbGluZUhlaWdodCA9IDE2LnNwLAogICAgICAgIGxldHRlclNwYWNpbmcgPSAwLjUuc3AKICAgICkKICAgICovCik=
+package com.android.shaftschematic.ui.theme
+
+import androidx.compose.material3.Typography
+import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.font.FontFamily
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.sp
+
+// Set of Material typography styles to start with
+val Typography = Typography(
+    bodyLarge = TextStyle(
+        fontFamily = FontFamily.Default,
+        fontWeight = FontWeight.Normal,
+        fontSize = 16.sp,
+        lineHeight = 24.sp,
+        letterSpacing = 0.5.sp
+    )
+    /* Other default text styles to override
+    titleLarge = TextStyle(
+        fontFamily = FontFamily.Default,
+        fontWeight = FontWeight.Normal,
+        fontSize = 22.sp,
+        lineHeight = 28.sp,
+        letterSpacing = 0.sp
+    ),
+    labelSmall = TextStyle(
+        fontFamily = FontFamily.Default,
+        fontWeight = FontWeight.Medium,
+        fontSize = 11.sp,
+        lineHeight = 16.sp,
+        letterSpacing = 0.5.sp
+    )
+    */
+)

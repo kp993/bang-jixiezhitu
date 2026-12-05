@@ -1,1 +1,158 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS51dGlsCgppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuU2hhZnRTcGVjCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbC5jb2xsaWRpbmdJZHMKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLmNvbGxpc2lvblBhcnRuZXJJZHMKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnBkZi5mb3JtYXRMZW5XaXRoVW5pdAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudXRpbC5Vbml0U3lzdGVtCgovKiogV2hhdCBpcyB3cm9uZyB3aXRoIHRoZSBwYXJ0cyBhIFtTcGVjSXNzdWVdIG5hbWVzLiAqLwplbnVtIGNsYXNzIFNwZWNJc3N1ZUtpbmQgeyBPVkVSTEFQLCBQQVNUX0ZXRF9FTkQsIFBBU1RfQUZUX0VORCwgVElOWV9TRUdNRU5UIH0KCi8qKgogKiBPbmUgcHJvYmxlbSBvbiB0aGUgZHJhd2luZywgbmFtaW5nIHRoZSBwYXJ0cyBpdCBpcyBhYm91dC4KICoKICogQHByb3BlcnR5IGNvbXBvbmVudElkcyB0aGUgc3RvcmVkIGlkcyBvZiB0aGUgcGFydHMsIGluIHRoZSBvcmRlciB0aGUgbWVzc2FnZSBuYW1lcyB0aGVtIOKAlCB0aGUKICogICBmaXJzdCBpcyB0aGUgb25lIGEgdGFwIG9uIHRoZSBiYW5uZXIgbGluZSBzZWxlY3RzLgogKiBAcHJvcGVydHkgbWVzc2FnZSB0aGUgYmFubmVyIGxpbmUsIGluIHBsYWluIHNob3AgbGFuZ3VhZ2UsIHBhcnRzIG5hbWVkIGJ5IHRoZWlyIGNhcmQgdGl0bGVzLgogKiBAcHJvcGVydHkgbWFya1N0YXJ0TW0gLyBbbWFya0VuZE1tXSB0aGUgc3RyZXRjaCBvZiBzaGFmdCB0aGUgcHJldmlldyBtYXJrcyByZWQgKG1tIGZyb20gdGhlCiAqICAgQUZUIGZhY2UpOiB0aGUgb3ZlcmxhcHBpbmcgc3RyZXRjaCBvZiBhbiBbU3BlY0lzc3VlS2luZC5PVkVSTEFQXSBwYWlyLCB0aGUgcGFydCBiZXlvbmQgdGhlCiAqICAgZW5kIG9mIGEgcGFzdC1lbmQgb25lLiBFcXVhbCBmb3IgYSBbU3BlY0lzc3VlS2luZC5USU5ZX1NFR01FTlRdLCB3aGljaCBtYXJrcyBub3RoaW5nLgogKiBAcHJvcGVydHkgYm91bmRNbSB0aGUgc2hhZnQgZW5kIGEgcGFzdC1lbmQgcGFydCBydW5zIGJleW9uZCAoMCBvciB0aGUgT0FMKTsgbnVsbCBvdGhlcndpc2UuCiAqLwpkYXRhIGNsYXNzIFNwZWNJc3N1ZSgKICAgIHZhbCBraW5kOiBTcGVjSXNzdWVLaW5kLAogICAgdmFsIGNvbXBvbmVudElkczogTGlzdDxTdHJpbmc+LAogICAgdmFsIG1lc3NhZ2U6IFN0cmluZywKICAgIHZhbCBtYXJrU3RhcnRNbTogRmxvYXQgPSAwZiwKICAgIHZhbCBtYXJrRW5kTW06IEZsb2F0ID0gMGYsCiAgICB2YWwgYm91bmRNbTogRmxvYXQ/ID0gbnVsbCwKKQoKLyoqCiAqIEV2ZXJ5IHByb2JsZW0gb24gW3NwZWNdLCBvdmVybGFwcyBmaXJzdCAodGhleSBibG9jayBleHBvcnQpLCB0aGVuIHBhcnRzIHBhc3QgdGhlIEZXRCBlbmQsIHBhc3QKICogdGhlIEFGVCBlbmQsIGFuZCB0aW55IHNlZ21lbnRzLiBUaGUgT05FIGxpc3QgYmVoaW5kIHRoZSBTY2hlbWF0aWMgdGFiJ3Mgd2FybmluZyBiYW5uZXIsIHRoZQogKiBwcmV2aWV3J3MgcmVkIG1hcmtzIChgUmVuZGVyT3B0aW9ucy5pc3N1ZU1hcmtzYCkgYW5kIOKAlCBmb3Igb3ZlcmxhcHMg4oCUIHRoZSBleHBvcnQgZ2F0ZSdzIG1lc3NhZ2UKICogKFtvdmVybGFwRXhwb3J0TWVzc2FnZV0pLCBzbyB0aGUgdGhyZWUgY2FuIG5ldmVyIG5hbWUgZGlmZmVyZW50IHBhcnRzLgogKgogKiAqKk9ubHkgUFJPQkxFTVMgYmVsb25nIGhlcmUqKiDigJQgYW55dGhpbmcgdGhlIHVzZXIgY2FuIGFjdCBvbiwgbmV2ZXIgYSBub3RlIGFib3V0IG5vcm1hbAogKiBiZWhhdmlvdXIuIFRoZSBiYW5uZXIgaXMgc3R5bGVkIGFzIGFuIGFkdmlzb3J5LCBzbyBhIGxpbmUgZGVzY3JpYmluZyBvcmRpbmFyeSBhdXRob3JpbmcgcmVhZHMgYXMKICogYW4gZXJyb3IgYW5kIG1ha2VzIHRoZSByZWFsIG9uZXMgZWFzaWVyIHRvIGlnbm9yZSAob24tZGV2aWNlIHJlcG9ydDogYSAibm8gZXhwbGljaXQgYm9kaWVzIiBub3RlCiAqIGZpcmluZyBvbiBldmVyeSB0YXBlci1hbmQtbGluZXIgc2hhZnQgcmVhZCBhcyBhbiBlcnJvcikuCiAqCiAqIFRoZSBydWxlcyBhcmUgdGhlIGNhcmRzJyBvd246IG92ZXJsYXBzIGFyZSB0aGUgZXhwb3J0IGdhdGUncyBwYWlycyAoYGNvbGxpc2lvblBhcnRuZXJJZHNgLCB3aGljaAogKiB0aGUgY2FyZHMnICJPdmVybGFwcyDigKYiIGNoaXAgYWxzbyByZWFkcyDigJQgYm9kaWVzIG5ldmVyIGNvbGxpZGUpLCBhbmQgdGhlIGVuZHMgYXJlIHRoZSBjYXJkCiAqIGNoaXAncyBib3VuZHMgaGFsdmVzIChbc3RhcnRzQmVmb3JlQWZ0RW5kXSAvIFtlbmRzUGFzdE9hbF0pLiBCb2RpZXMsIHRhcGVycywgbGluZXJzIGFuZAogKiBPQUwtY291bnRlZCB0aHJlYWRzIGFyZSBqdWRnZWQgb24gdGhlaXIgU1RPUkVEIHNwYW5zOyBleGNsdWRlZCB0aHJlYWRzIGFuZCByZWZlcmVuY2UgZmVhdHVyZXMKICogKGJvbHQgc2xvdHMsIHdlYXIgYW5kIHJ1bm91dCBtYXJrcywgdW5kZXJjdXRzKSBuZXZlciBhcHBlYXIuIEEgMCBPQUwgKCJub3QgdHlwZWQgeWV0IikgaGFzIG5vCiAqIGVuZHMgdG8gcnVuIHBhc3QuIERpc3RhbmNlcyBwcmludCBpbiBbdW5pdF0gdGhyb3VnaCB0aGUgZm9vdGVyJ3MgbGVuZ3RoIGZvcm1hdHRlciwgc28gYW4gaW5jaAogKiBkcmF3aW5nIHJlYWRzIGZyYWN0aW9ucy4KICovCmZ1biBzcGVjSXNzdWVzKHNwZWM6IFNoYWZ0U3BlYywgdW5pdDogVW5pdFN5c3RlbSk6IExpc3Q8U3BlY0lzc3VlPiB7CiAgICB2YWwgdGl0bGVzID0gY29tcG9uZW50Q2FyZFRpdGxlcyhzcGVjKQogICAgZnVuIHRpdGxlKGlkOiBTdHJpbmcpID0gdGl0bGVzW2lkXSA/OiAiQSBjb21wb25lbnQiCiAgICBmdW4gbGVuKG1tOiBGbG9hdCkgPSBmb3JtYXRMZW5XaXRoVW5pdChtbS50b0RvdWJsZSgpLCB1bml0KQoKICAgIHZhbCBwYXJ0cyA9IGlzc3VlUGFydHMoc3BlYykKICAgIHZhbCBvdXQgPSBtdXRhYmxlTGlzdE9mPFNwZWNJc3N1ZT4oKQogICAgb3V0ICs9IG92ZXJsYXBJc3N1ZXMoc3BlYywgcGFydHMsIDo6dGl0bGUpCiAgICAvLyBXaXRoaW4gZWFjaCBraW5kIHRoZSBsaW5lcyByZWFkIEFGVCDihpIgRldELCB0aGUgb3JkZXIgdGhlIHBhcnRzIHNpdCBvbiB0aGUgc2hhZnQuCiAgICB2YWwgYWZ0VG9Gd2QgPSBwYXJ0cy5zb3J0ZWRXaXRoKGNvbXBhcmVCeSh7IGl0LnN0YXJ0TW0gfSwgeyBpdC5pZCB9KSkKCiAgICBpZiAoc3BlYy5vdmVyYWxsTGVuZ3RoTW0gPiAwZikgewogICAgICAgIGFmdFRvRndkLmZpbHRlciB7IGVuZHNQYXN0T2FsKHNwZWMsIGl0LnN0YXJ0TW0sIGl0Lmxlbmd0aE1tKSB9LmZvckVhY2ggeyBwIC0+CiAgICAgICAgICAgIHZhbCBlbmQgPSBwLnN0YXJ0TW0gKyBwLmxlbmd0aE1tCiAgICAgICAgICAgIG91dCArPSBTcGVjSXNzdWUoCiAgICAgICAgICAgICAgICBraW5kID0gU3BlY0lzc3VlS2luZC5QQVNUX0ZXRF9FTkQsCiAgICAgICAgICAgICAgICBjb21wb25lbnRJZHMgPSBsaXN0T2YocC5pZCksCiAgICAgICAgICAgICAgICBtZXNzYWdlID0gIiR7dGl0bGUocC5pZCl9IHJ1bnMgJHtsZW4oZW5kIC0gc3BlYy5vdmVyYWxsTGVuZ3RoTW0pfSBwYXN0IHRoZSBGV0QgZW5kIiwKICAgICAgICAgICAgICAgIG1hcmtTdGFydE1tID0gbWF4T2YocC5zdGFydE1tLCBzcGVjLm92ZXJhbGxMZW5ndGhNbSksCiAgICAgICAgICAgICAgICBtYXJrRW5kTW0gPSBlbmQsCiAgICAgICAgICAgICAgICBib3VuZE1tID0gc3BlYy5vdmVyYWxsTGVuZ3RoTW0sCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICAgICAgYWZ0VG9Gd2QuZmlsdGVyIHsgc3RhcnRzQmVmb3JlQWZ0RW5kKGl0LnN0YXJ0TW0pIH0uZm9yRWFjaCB7IHAgLT4KICAgICAgICAgICAgb3V0ICs9IFNwZWNJc3N1ZSgKICAgICAgICAgICAgICAgIGtpbmQgPSBTcGVjSXNzdWVLaW5kLlBBU1RfQUZUX0VORCwKICAgICAgICAgICAgICAgIGNvbXBvbmVudElkcyA9IGxpc3RPZihwLmlkKSwKICAgICAgICAgICAgICAgIG1lc3NhZ2UgPSAiJHt0aXRsZShwLmlkKX0gc3RhcnRzICR7bGVuKC1wLnN0YXJ0TW0pfSBiZWZvcmUgdGhlIEFGVCBlbmQiLAogICAgICAgICAgICAgICAgbWFya1N0YXJ0TW0gPSBwLnN0YXJ0TW0sCiAgICAgICAgICAgICAgICBtYXJrRW5kTW0gPSBtaW5PZihwLnN0YXJ0TW0gKyBwLmxlbmd0aE1tLCAwZiksCiAgICAgICAgICAgICAgICBib3VuZE1tID0gMGYsCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICB9CgogICAgYWZ0VG9Gd2QuZmlsdGVyIHsgaXNTaG9ydFNlZ21lbnQoaXQubGVuZ3RoTW0pIH0uZm9yRWFjaCB7IHAgLT4KICAgICAgICBvdXQgKz0gU3BlY0lzc3VlKAogICAgICAgICAgICBraW5kID0gU3BlY0lzc3VlS2luZC5USU5ZX1NFR01FTlQsCiAgICAgICAgICAgIGNvbXBvbmVudElkcyA9IGxpc3RPZihwLmlkKSwKICAgICAgICAgICAgbWVzc2FnZSA9ICIke3RpdGxlKHAuaWQpfSBpcyBzaG9ydGVyIHRoYW4gMSBtbSIsCiAgICAgICAgICAgIG1hcmtTdGFydE1tID0gcC5zdGFydE1tLAogICAgICAgICAgICBtYXJrRW5kTW0gPSBwLnN0YXJ0TW0sCiAgICAgICAgKQogICAgfQogICAgcmV0dXJuIG91dAp9CgovKioKICogVGhlIGV4cG9ydCBnYXRlJ3MgcmVmdXNhbCBmb3IgYSBzcGVjIHdpdGggb3ZlcmxhcHMg4oCUIHRoZSBiYW5uZXIncyBmaXJzdCBvdmVybGFwIGxpbmUsIHNvIHRoZQogKiBnYXRlIGFuZCB0aGUgYmFubmVyIHNheSB0aGUgc2FtZSB0aGluZyAoIkNhbid0IGV4cG9ydDogRldEIExpbmVyIG92ZXJsYXBzIOKApiIpLiBOdWxsIHdoZW4KICogbm90aGluZyBvdmVybGFwcy4KICovCmZ1biBvdmVybGFwRXhwb3J0TWVzc2FnZShzcGVjOiBTaGFmdFNwZWMpOiBTdHJpbmc/IHsKICAgIHZhbCB0aXRsZXMgPSBjb21wb25lbnRDYXJkVGl0bGVzKHNwZWMpCiAgICB2YWwgb3ZlcmxhcHMgPSBvdmVybGFwSXNzdWVzKHNwZWMsIGlzc3VlUGFydHMoc3BlYykpIHsgdGl0bGVzW2l0XSA/OiAiQSBjb21wb25lbnQiIH0KICAgIHZhbCBmaXJzdCA9IG92ZXJsYXBzLmZpcnN0T3JOdWxsKCkgPzogcmV0dXJuIG51bGwKICAgIHZhbCBtb3JlID0gaWYgKG92ZXJsYXBzLnNpemUgPiAxKSAiICgrJHtvdmVybGFwcy5zaXplIC0gMX0gbW9yZSkiIGVsc2UgIiIKICAgIHJldHVybiAiQ2FuJ3QgZXhwb3J0OiAke2ZpcnN0Lm1lc3NhZ2V9JG1vcmUiCn0KCi8qKgogKiBBIGp1ZGdlZCBwYXJ0OiBpdHMgc3RvcmVkIHNwYW4gYW5kLCBmb3Igb3ZlcmxhcHMsIHdoaWNoIHBhcnQgYSBsaW5lIG5hbWVzIGZpcnN0IOKAlCB0aGUgc2xlZXZlCiAqIG92ZXIgdGhlIHNoYWZ0IGJlZm9yZSB3aGF0IGl0IHNpdHMgb24gKGEgbGluZXIgIm92ZXJsYXBzIiB0aGUgdGFwZXIgaXQgcnVucyBvbnRvKSwgdGhlbiBhCiAqIHRocmVhZCwgdGhlbiBhIHRhcGVyIChbcmFua10gYXNjZW5kaW5nKS4KICovCnByaXZhdGUgZGF0YSBjbGFzcyBJc3N1ZVBhcnQodmFsIGlkOiBTdHJpbmcsIHZhbCBzdGFydE1tOiBGbG9hdCwgdmFsIGxlbmd0aE1tOiBGbG9hdCwgdmFsIHJhbms6IEludCkKCi8qKiBCb2RpZXMsIHRhcGVycywgbGluZXJzIGFuZCBPQUwtY291bnRlZCB0aHJlYWRzLCBieSBzdG9yZWQgc3Bhbi4gKi8KcHJpdmF0ZSBmdW4gaXNzdWVQYXJ0cyhzcGVjOiBTaGFmdFNwZWMpOiBMaXN0PElzc3VlUGFydD4gPQogICAgc3BlYy5saW5lcnMubWFwIHsgSXNzdWVQYXJ0KGl0LmlkLCBpdC5zdGFydEZyb21BZnRNbSwgaXQubGVuZ3RoTW0sIDApIH0gKwogICAgICAgIHNwZWMudGhyZWFkcy5maWx0ZXIgeyAhaXQuZXhjbHVkZUZyb21PQUwgfS5tYXAgeyBJc3N1ZVBhcnQoaXQuaWQsIGl0LnN0YXJ0RnJvbUFmdE1tLCBpdC5sZW5ndGhNbSwgMSkgfSArCiAgICAgICAgc3BlYy50YXBlcnMubWFwIHsgSXNzdWVQYXJ0KGl0LmlkLCBpdC5zdGFydEZyb21BZnRNbSwgaXQubGVuZ3RoTW0sIDIpIH0gKwogICAgICAgIHNwZWMuYm9kaWVzLm1hcCB7IElzc3VlUGFydChpdC5pZCwgaXQuc3RhcnRGcm9tQWZ0TW0sIGl0Lmxlbmd0aE1tLCAzKSB9CgovKioKICogT25lIGlzc3VlIHBlciBjb2xsaWRpbmcgcGFpciwgb3JkZXJlZCBieSB3aGVyZSB0aGUgb3ZlcmxhcCBzdGFydHMgKEFGVCDihpIgRldEKS4gVGhlIHBhaXJzIGFyZQogKiBbY29sbGlzaW9uUGFydG5lcklkc10nIOKAlCB0aGUgZXhwb3J0IGdhdGUncyBydWxlIOKAlCBzbyBhIHBhaXIgaGVyZSBpcyBleGFjdGx5IGEgcGFpciB0aGUgY2FyZHMnCiAqIGNoaXBzIG5hbWUuCiAqLwpwcml2YXRlIGZ1biBvdmVybGFwSXNzdWVzKAogICAgc3BlYzogU2hhZnRTcGVjLAogICAgcGFydHM6IExpc3Q8SXNzdWVQYXJ0PiwKICAgIHRpdGxlOiAoU3RyaW5nKSAtPiBTdHJpbmcsCik6IExpc3Q8U3BlY0lzc3VlPiB7CiAgICB2YWwgY29sbGlkaW5nID0gc3BlYy5jb2xsaWRpbmdJZHMoKQogICAgaWYgKGNvbGxpZGluZy5pc0VtcHR5KCkpIHJldHVybiBlbXB0eUxpc3QoKQogICAgdmFsIGJ5SWQgPSBwYXJ0cy5hc3NvY2lhdGVCeSB7IGl0LmlkIH0KICAgIHZhbCBzZWVuID0gbXV0YWJsZVNldE9mPFBhaXI8U3RyaW5nLCBTdHJpbmc+PigpCiAgICB2YWwgb3V0ID0gbXV0YWJsZUxpc3RPZjxTcGVjSXNzdWU+KCkKICAgIGZvciAoaWQgaW4gY29sbGlkaW5nKSB7CiAgICAgICAgdmFsIGEgPSBieUlkW2lkXSA/OiBjb250aW51ZQogICAgICAgIGZvciAocGFydG5lcklkIGluIHNwZWMuY29sbGlzaW9uUGFydG5lcklkcyhpZCkpIHsKICAgICAgICAgICAgdmFsIGIgPSBieUlkW3BhcnRuZXJJZF0gPzogY29udGludWUKICAgICAgICAgICAgdmFsIGtleSA9IGlmIChhLmlkIDwgYi5pZCkgYS5pZCB0byBiLmlkIGVsc2UgYi5pZCB0byBhLmlkCiAgICAgICAgICAgIGlmICghc2Vlbi5hZGQoa2V5KSkgY29udGludWUKICAgICAgICAgICAgdmFsIChmaXJzdCwgc2Vjb25kKSA9IGxpc3RPZihhLCBiKS5zb3J0ZWRXaXRoKGNvbXBhcmVCeSh7IGl0LnJhbmsgfSwgeyBpdC5zdGFydE1tIH0sIHsgaXQuaWQgfSkpCiAgICAgICAgICAgICAgICAubGV0IHsgaXRbMF0gdG8gaXRbMV0gfQogICAgICAgICAgICBvdXQgKz0gU3BlY0lzc3VlKAogICAgICAgICAgICAgICAga2luZCA9IFNwZWNJc3N1ZUtpbmQuT1ZFUkxBUCwKICAgICAgICAgICAgICAgIGNvbXBvbmVudElkcyA9IGxpc3RPZihmaXJzdC5pZCwgc2Vjb25kLmlkKSwKICAgICAgICAgICAgICAgIG1lc3NhZ2UgPSAiJHt0aXRsZShmaXJzdC5pZCl9IG92ZXJsYXBzICR7dGl0bGUoc2Vjb25kLmlkKX0iLAogICAgICAgICAgICAgICAgbWFya1N0YXJ0TW0gPSBtYXhPZihhLnN0YXJ0TW0sIGIuc3RhcnRNbSksCiAgICAgICAgICAgICAgICBtYXJrRW5kTW0gPSBtaW5PZihhLnN0YXJ0TW0gKyBhLmxlbmd0aE1tLCBiLnN0YXJ0TW0gKyBiLmxlbmd0aE1tKSwKICAgICAgICAgICAgKQogICAgICAgIH0KICAgIH0KICAgIHJldHVybiBvdXQuc29ydGVkV2l0aChjb21wYXJlQnkoeyBpdC5tYXJrU3RhcnRNbSB9LCB7IGl0Lm1lc3NhZ2UgfSkpCn0K
+package com.android.shaftschematic.ui.util
+
+import com.android.shaftschematic.model.ShaftSpec
+import com.android.shaftschematic.model.collidingIds
+import com.android.shaftschematic.model.collisionPartnerIds
+import com.android.shaftschematic.pdf.formatLenWithUnit
+import com.android.shaftschematic.util.UnitSystem
+
+/** What is wrong with the parts a [SpecIssue] names. */
+enum class SpecIssueKind { OVERLAP, PAST_FWD_END, PAST_AFT_END, TINY_SEGMENT }
+
+/**
+ * One problem on the drawing, naming the parts it is about.
+ *
+ * @property componentIds the stored ids of the parts, in the order the message names them — the
+ *   first is the one a tap on the banner line selects.
+ * @property message the banner line, in plain shop language, parts named by their card titles.
+ * @property markStartMm / [markEndMm] the stretch of shaft the preview marks red (mm from the
+ *   AFT face): the overlapping stretch of an [SpecIssueKind.OVERLAP] pair, the part beyond the
+ *   end of a past-end one. Equal for a [SpecIssueKind.TINY_SEGMENT], which marks nothing.
+ * @property boundMm the shaft end a past-end part runs beyond (0 or the OAL); null otherwise.
+ */
+data class SpecIssue(
+    val kind: SpecIssueKind,
+    val componentIds: List<String>,
+    val message: String,
+    val markStartMm: Float = 0f,
+    val markEndMm: Float = 0f,
+    val boundMm: Float? = null,
+)
+
+/**
+ * Every problem on [spec], overlaps first (they block export), then parts past the FWD end, past
+ * the AFT end, and tiny segments. The ONE list behind the Schematic tab's warning banner, the
+ * preview's red marks (`RenderOptions.issueMarks`) and — for overlaps — the export gate's message
+ * ([overlapExportMessage]), so the three can never name different parts.
+ *
+ * **Only PROBLEMS belong here** — anything the user can act on, never a note about normal
+ * behaviour. The banner is styled as an advisory, so a line describing ordinary authoring reads as
+ * an error and makes the real ones easier to ignore (on-device report: a "no explicit bodies" note
+ * firing on every taper-and-liner shaft read as an error).
+ *
+ * The rules are the cards' own: overlaps are the export gate's pairs (`collisionPartnerIds`, which
+ * the cards' "Overlaps …" chip also reads — bodies never collide), and the ends are the card
+ * chip's bounds halves ([startsBeforeAftEnd] / [endsPastOal]). Bodies, tapers, liners and
+ * OAL-counted threads are judged on their STORED spans; excluded threads and reference features
+ * (bolt slots, wear and runout marks, undercuts) never appear. A 0 OAL ("not typed yet") has no
+ * ends to run past. Distances print in [unit] through the footer's length formatter, so an inch
+ * drawing reads fractions.
+ */
+fun specIssues(spec: ShaftSpec, unit: UnitSystem): List<SpecIssue> {
+    val titles = componentCardTitles(spec)
+    fun title(id: String) = titles[id] ?: "A component"
+    fun len(mm: Float) = formatLenWithUnit(mm.toDouble(), unit)
+
+    val parts = issueParts(spec)
+    val out = mutableListOf<SpecIssue>()
+    out += overlapIssues(spec, parts, ::title)
+    // Within each kind the lines read AFT → FWD, the order the parts sit on the shaft.
+    val aftToFwd = parts.sortedWith(compareBy({ it.startMm }, { it.id }))
+
+    if (spec.overallLengthMm > 0f) {
+        aftToFwd.filter { endsPastOal(spec, it.startMm, it.lengthMm) }.forEach { p ->
+            val end = p.startMm + p.lengthMm
+            out += SpecIssue(
+                kind = SpecIssueKind.PAST_FWD_END,
+                componentIds = listOf(p.id),
+                message = "${title(p.id)} runs ${len(end - spec.overallLengthMm)} past the FWD end",
+                markStartMm = maxOf(p.startMm, spec.overallLengthMm),
+                markEndMm = end,
+                boundMm = spec.overallLengthMm,
+            )
+        }
+        aftToFwd.filter { startsBeforeAftEnd(it.startMm) }.forEach { p ->
+            out += SpecIssue(
+                kind = SpecIssueKind.PAST_AFT_END,
+                componentIds = listOf(p.id),
+                message = "${title(p.id)} starts ${len(-p.startMm)} before the AFT end",
+                markStartMm = p.startMm,
+                markEndMm = minOf(p.startMm + p.lengthMm, 0f),
+                boundMm = 0f,
+            )
+        }
+    }
+
+    aftToFwd.filter { isShortSegment(it.lengthMm) }.forEach { p ->
+        out += SpecIssue(
+            kind = SpecIssueKind.TINY_SEGMENT,
+            componentIds = listOf(p.id),
+            message = "${title(p.id)} is shorter than 1 mm",
+            markStartMm = p.startMm,
+            markEndMm = p.startMm,
+        )
+    }
+    return out
+}
+
+/**
+ * The export gate's refusal for a spec with overlaps — the banner's first overlap line, so the
+ * gate and the banner say the same thing ("Can't export: FWD Liner overlaps …"). Null when
+ * nothing overlaps.
+ */
+fun overlapExportMessage(spec: ShaftSpec): String? {
+    val titles = componentCardTitles(spec)
+    val overlaps = overlapIssues(spec, issueParts(spec)) { titles[it] ?: "A component" }
+    val first = overlaps.firstOrNull() ?: return null
+    val more = if (overlaps.size > 1) " (+${overlaps.size - 1} more)" else ""
+    return "Can't export: ${first.message}$more"
+}
+
+/**
+ * A judged part: its stored span and, for overlaps, which part a line names first — the sleeve
+ * over the shaft before what it sits on (a liner "overlaps" the taper it runs onto), then a
+ * thread, then a taper ([rank] ascending).
+ */
+private data class IssuePart(val id: String, val startMm: Float, val lengthMm: Float, val rank: Int)
+
+/** Bodies, tapers, liners and OAL-counted threads, by stored span. */
+private fun issueParts(spec: ShaftSpec): List<IssuePart> =
+    spec.liners.map { IssuePart(it.id, it.startFromAftMm, it.lengthMm, 0) } +
+        spec.threads.filter { !it.excludeFromOAL }.map { IssuePart(it.id, it.startFromAftMm, it.lengthMm, 1) } +
+        spec.tapers.map { IssuePart(it.id, it.startFromAftMm, it.lengthMm, 2) } +
+        spec.bodies.map { IssuePart(it.id, it.startFromAftMm, it.lengthMm, 3) }
+
+/**
+ * One issue per colliding pair, ordered by where the overlap starts (AFT → FWD). The pairs are
+ * [collisionPartnerIds]' — the export gate's rule — so a pair here is exactly a pair the cards'
+ * chips name.
+ */
+private fun overlapIssues(
+    spec: ShaftSpec,
+    parts: List<IssuePart>,
+    title: (String) -> String,
+): List<SpecIssue> {
+    val colliding = spec.collidingIds()
+    if (colliding.isEmpty()) return emptyList()
+    val byId = parts.associateBy { it.id }
+    val seen = mutableSetOf<Pair<String, String>>()
+    val out = mutableListOf<SpecIssue>()
+    for (id in colliding) {
+        val a = byId[id] ?: continue
+        for (partnerId in spec.collisionPartnerIds(id)) {
+            val b = byId[partnerId] ?: continue
+            val key = if (a.id < b.id) a.id to b.id else b.id to a.id
+            if (!seen.add(key)) continue
+            val (first, second) = listOf(a, b).sortedWith(compareBy({ it.rank }, { it.startMm }, { it.id }))
+                .let { it[0] to it[1] }
+            out += SpecIssue(
+                kind = SpecIssueKind.OVERLAP,
+                componentIds = listOf(first.id, second.id),
+                message = "${title(first.id)} overlaps ${title(second.id)}",
+                markStartMm = maxOf(a.startMm, b.startMm),
+                markEndMm = minOf(a.startMm + a.lengthMm, b.startMm + b.lengthMm),
+            )
+        }
+    }
+    return out.sortedWith(compareBy({ it.markStartMm }, { it.message }))
+}

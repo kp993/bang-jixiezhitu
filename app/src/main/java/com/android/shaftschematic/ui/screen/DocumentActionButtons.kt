@@ -1,1 +1,86 @@
-LyoqCiAqIFRoZSBvdXRwdXQtYWN0aW9uIHRyaW8gZXZlcnkgZG9jdW1lbnQgdGFiIGNhcnJpZXM6IFByaW50LCBQcmV2aWV3LCBFeHBvcnQuCiAqCiAqIE9uZSBjb25zdHJ1Y3Rpb24gYmVoaW5kIHRoZSBSdW5vdXQsIFdlYXIsIFVuZGVyY3V0IGFuZCBDb25zb2xpZGF0ZWQgT3V0cHV0IHRhYnMsIHNvIHRoZQogKiBvcmRlciBhbmQgdGhlIHZpc3VhbCB3ZWlnaHQgb2YgdGhlIHRocmVlIGFjdGlvbnMgY2Fubm90IGRyaWZ0IGJldHdlZW4gdGhlbS4KICovCnBhY2thZ2UgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudWkuc2NyZWVuCgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5TcGFjZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuZmlsbE1heFdpZHRoCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LndpZHRoCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsLmljb25zLkljb25zCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsLmljb25zLmZpbGxlZC5QcmludAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbC5pY29ucy5vdXRsaW5lZC5QaWN0dXJlQXNQZGYKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwuaWNvbnMub3V0bGluZWQuUHJldmlldwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuQnV0dG9uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5JY29uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5PdXRsaW5lZEJ1dHRvbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuVGV4dAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuTW9kaWZpZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucGxhdGZvcm0udGVzdFRhZwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LmRwCgovKiogVGVzdCB0YWdzIGZvciB0aGUgdGhyZWUgYWN0aW9ucywgc3RhYmxlIGFjcm9zcyBldmVyeSBob3N0aW5nIHRhYi4gKi8KY29uc3QgdmFsIERPQ19BQ1RJT05fUFJJTlRfVEFHID0gImRvY19hY3Rpb25fcHJpbnQiCmNvbnN0IHZhbCBET0NfQUNUSU9OX1BSRVZJRVdfVEFHID0gImRvY19hY3Rpb25fcHJldmlldyIKY29uc3QgdmFsIERPQ19BQ1RJT05fRVhQT1JUX1RBRyA9ICJkb2NfYWN0aW9uX2V4cG9ydCIKCi8qKgogKiBQcmludCAvIFByZXZpZXcgLyBFeHBvcnQgZm9yIG9uZSBkb2N1bWVudCwgZnVsbCB3aWR0aCBhbmQgaW4gdGhhdCBvcmRlci4KICoKICogUHJpbnQgTEVBRFMgYW5kIGlzIHRoZSBvbmx5IGZpbGxlZCBidXR0b246IHRoZSBzaG9wIHdvcmtzIGZyb20gcGFwZXIgYW5kIHByaW50cyBzdHJhaWdodAogKiBmcm9tIHRoZSBkZXZpY2UsIHNvIHBhcGVyIGlzIHRoZSBkYWlseSByb3V0ZSBhbmQgYSBQREYgZmlsZSBpcyB0aGUgYmFja3VwIGNvcHkuIFByZXZpZXcKICogZm9sbG93cyBhcyB0aGUgaW5zcGVjdGlvbiBzdGVwLCBhbmQgRXhwb3J0IHRyYWlscyB3aXRoIHRoZSBzZWNvbmRhcnkgb3V0bGluZWQgdHJlYXRtZW50LgogKiBEbyBub3QgcmVzdG9yZSB0aGUgZmlsbGVkIEV4cG9ydCBidXR0b24g4oCUIGl0IHJlYWQgYXMgdGhlIHByaW1hcnkgb3V0cHV0IGFjdGlvbi4KICoKICogQHBhcmFtIGRvY3VtZW50TmFtZSBUaGUgZG9jdW1lbnQncyBkaXNwbGF5IG5hbWUsIGUuZy4gIlJ1bm91dCBTaGVldCIuIFRoZSB0aHJlZSBsYWJlbHMgYXJlCiAqICAgICAgICAgICAgICAgICAgICAgYnVpbHQgZnJvbSBpdCAoIlByaW50IDxuYW1lPiIsICJQcmV2aWV3IDxuYW1lPiIsICJFeHBvcnQgPG5hbWU+IFBERiIpLAogKiAgICAgICAgICAgICAgICAgICAgIHNvIGEgdGFiIGNhbm5vdCBsYWJlbCBvbmUgYWN0aW9uIGRpZmZlcmVudGx5IGZyb20gaXRzIHNpYmxpbmdzLgogKiBAcGFyYW0gZW5hYmxlZCAgICAgIFRoZSBob3N0aW5nIHRhYidzIGV4cG9ydCBnYXRlLiBBbGwgdGhyZWUgYWN0aW9ucyBzaGFyZSBpdCDigJQgYSBkb2N1bWVudAogKiAgICAgICAgICAgICAgICAgICAgIHRoYXQgY2Fubm90IGJlIGNvbXBvc2VkIGNhbm5vdCBiZSBwcmludGVkIGVpdGhlci4gVGhlIGdhdGUncyBkaXNhYmxlZAogKiAgICAgICAgICAgICAgICAgICAgIE1FU1NBR0Ugc3RheXMgd2l0aCB0aGUgcm91dGU6IGVhY2ggdGFiIHdvcmRzIGl0cyBvd24uCiAqIEBwYXJhbSBwcmludEVuYWJsZWQgUHJpbnQgYW5kIEV4cG9ydCBvbmx5LCBpbnNpZGUgW2VuYWJsZWRdOiBhIGRvY3VtZW50IHRoYXQgY29tcG9zZXMgYnV0IGhhcwogKiAgICAgICAgICAgICAgICAgICAgIG5vdGhpbmcgdG8gcHJpbnQgKHRoZSB1bmRlcmN1dCBzaGVldCB3aXRoIGV2ZXJ5IHNlY3Rpb24gbGVmdCBvZmYpIHN0aWxsCiAqICAgICAgICAgICAgICAgICAgICAgcHJldmlld3MuIERlZmF1bHRzIHRvIFtlbmFibGVkXS4KICovCkBDb21wb3NhYmxlCmludGVybmFsIGZ1biBEb2N1bWVudEFjdGlvbkJ1dHRvbnMoCiAgICBkb2N1bWVudE5hbWU6IFN0cmluZywKICAgIG9uUHJpbnQ6ICgpIC0+IFVuaXQsCiAgICBvblByZXZpZXc6ICgpIC0+IFVuaXQsCiAgICBvbkV4cG9ydDogKCkgLT4gVW5pdCwKICAgIGVuYWJsZWQ6IEJvb2xlYW4gPSB0cnVlLAogICAgcHJpbnRFbmFibGVkOiBCb29sZWFuID0gZW5hYmxlZCwKKSB7CiAgICBCdXR0b24oCiAgICAgICAgb25DbGljayA9IG9uUHJpbnQsCiAgICAgICAgZW5hYmxlZCA9IGVuYWJsZWQgJiYgcHJpbnRFbmFibGVkLAogICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIuZmlsbE1heFdpZHRoKCkudGVzdFRhZyhET0NfQUNUSU9OX1BSSU5UX1RBRyksCiAgICApIHsKICAgICAgICBJY29uKEljb25zLkZpbGxlZC5QcmludCwgY29udGVudERlc2NyaXB0aW9uID0gbnVsbCkKICAgICAgICBTcGFjZXIoTW9kaWZpZXIud2lkdGgoOC5kcCkpCiAgICAgICAgVGV4dCgiUHJpbnQgJGRvY3VtZW50TmFtZSIpCiAgICB9CgogICAgT3V0bGluZWRCdXR0b24oCiAgICAgICAgb25DbGljayA9IG9uUHJldmlldywKICAgICAgICBlbmFibGVkID0gZW5hYmxlZCwKICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpLnRlc3RUYWcoRE9DX0FDVElPTl9QUkVWSUVXX1RBRyksCiAgICApIHsKICAgICAgICBJY29uKEljb25zLk91dGxpbmVkLlByZXZpZXcsIGNvbnRlbnREZXNjcmlwdGlvbiA9IG51bGwpCiAgICAgICAgU3BhY2VyKE1vZGlmaWVyLndpZHRoKDguZHApKQogICAgICAgIFRleHQoIlByZXZpZXcgJGRvY3VtZW50TmFtZSIpCiAgICB9CgogICAgT3V0bGluZWRCdXR0b24oCiAgICAgICAgb25DbGljayA9IG9uRXhwb3J0LAogICAgICAgIGVuYWJsZWQgPSBlbmFibGVkICYmIHByaW50RW5hYmxlZCwKICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpLnRlc3RUYWcoRE9DX0FDVElPTl9FWFBPUlRfVEFHKSwKICAgICkgewogICAgICAgIEljb24oSWNvbnMuT3V0bGluZWQuUGljdHVyZUFzUGRmLCBjb250ZW50RGVzY3JpcHRpb24gPSBudWxsKQogICAgICAgIFNwYWNlcihNb2RpZmllci53aWR0aCg4LmRwKSkKICAgICAgICBUZXh0KCJFeHBvcnQgJGRvY3VtZW50TmFtZSBQREYiKQogICAgfQp9Cg==
+/**
+ * The output-action trio every document tab carries: Print, Preview, Export.
+ *
+ * One construction behind the Runout, Wear, Undercut and Consolidated Output tabs, so the
+ * order and the visual weight of the three actions cannot drift between them.
+ */
+package com.android.shaftschematic.ui.screen
+
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.width
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Print
+import androidx.compose.material.icons.outlined.PictureAsPdf
+import androidx.compose.material.icons.outlined.Preview
+import androidx.compose.material3.Button
+import androidx.compose.material3.Icon
+import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.unit.dp
+
+/** Test tags for the three actions, stable across every hosting tab. */
+const val DOC_ACTION_PRINT_TAG = "doc_action_print"
+const val DOC_ACTION_PREVIEW_TAG = "doc_action_preview"
+const val DOC_ACTION_EXPORT_TAG = "doc_action_export"
+
+/**
+ * Print / Preview / Export for one document, full width and in that order.
+ *
+ * Print LEADS and is the only filled button: the shop works from paper and prints straight
+ * from the device, so paper is the daily route and a PDF file is the backup copy. Preview
+ * follows as the inspection step, and Export trails with the secondary outlined treatment.
+ * Do not restore the filled Export button — it read as the primary output action.
+ *
+ * @param documentName The document's display name, e.g. "Runout Sheet". The three labels are
+ *                     built from it ("Print <name>", "Preview <name>", "Export <name> PDF"),
+ *                     so a tab cannot label one action differently from its siblings.
+ * @param enabled      The hosting tab's export gate. All three actions share it — a document
+ *                     that cannot be composed cannot be printed either. The gate's disabled
+ *                     MESSAGE stays with the route: each tab words its own.
+ * @param printEnabled Print and Export only, inside [enabled]: a document that composes but has
+ *                     nothing to print (the undercut sheet with every section left off) still
+ *                     previews. Defaults to [enabled].
+ */
+@Composable
+internal fun DocumentActionButtons(
+    documentName: String,
+    onPrint: () -> Unit,
+    onPreview: () -> Unit,
+    onExport: () -> Unit,
+    enabled: Boolean = true,
+    printEnabled: Boolean = enabled,
+) {
+    Button(
+        onClick = onPrint,
+        enabled = enabled && printEnabled,
+        modifier = Modifier.fillMaxWidth().testTag(DOC_ACTION_PRINT_TAG),
+    ) {
+        Icon(Icons.Filled.Print, contentDescription = null)
+        Spacer(Modifier.width(8.dp))
+        Text("Print $documentName")
+    }
+
+    OutlinedButton(
+        onClick = onPreview,
+        enabled = enabled,
+        modifier = Modifier.fillMaxWidth().testTag(DOC_ACTION_PREVIEW_TAG),
+    ) {
+        Icon(Icons.Outlined.Preview, contentDescription = null)
+        Spacer(Modifier.width(8.dp))
+        Text("Preview $documentName")
+    }
+
+    OutlinedButton(
+        onClick = onExport,
+        enabled = enabled && printEnabled,
+        modifier = Modifier.fillMaxWidth().testTag(DOC_ACTION_EXPORT_TAG),
+    ) {
+        Icon(Icons.Outlined.PictureAsPdf, contentDescription = null)
+        Spacer(Modifier.width(8.dp))
+        Text("Export $documentName PDF")
+    }
+}

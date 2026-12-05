@@ -1,1 +1,202 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5iYW5nCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWQuY29udGVudC5JbnRlbnQKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQml0bWFwCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLkJpdG1hcEZhY3RvcnkKaW1wb3J0IGFuZHJvaWQubmV0LlVyaQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLkltYWdlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uY2xpY2thYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkNvbHVtbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5maWxsTWF4V2lkdGgKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuaGVpZ2h0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LnBhZGRpbmcKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkNhcmQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkNhcmREZWZhdWx0cwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuTWF0ZXJpYWxUaGVtZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuVGV4dAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5MYXVuY2hlZEVmZmVjdAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLmdldFZhbHVlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUubXV0YWJsZVN0YXRlT2YKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5yZW1lbWJlcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnNldFZhbHVlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLmFzSW1hZ2VCaXRtYXAKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkubGF5b3V0LkNvbnRlbnRTY2FsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5wbGF0Zm9ybS5Mb2NhbENvbnRleHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5zdHlsZS5UZXh0QWxpZ24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkRpc3BhdGNoZXJzCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMud2l0aENvbnRleHQKaW1wb3J0IG9yZy5qc29uLkpTT05PYmplY3QKaW1wb3J0IGphdmEubmV0Lkh0dHBVUkxDb25uZWN0aW9uCmltcG9ydCBqYXZhLm5ldC5VUkwKCi8qKgogKiDjgIzpgqbmnLrmorDliLblm77jgI3ov5znqIvphY3nva4gLyDlub/lkYrmjqXlhaXjgIIKICog5pWw5o2u5rqQ77yaaHR0cHM6Ly9jamlhbmJhbmcueHl6L2JhbmcvZmVlZC5waHAKICog5L2/55So5q2j5bi4IFVBIOivt+axgu+8iOacjeWKoeerr+aciSBDbG91ZGZsYXJlIOagoemqjO+8jOaXoCBVQSDkvJrooqsgMTAxMCDmi6bmiKrvvInjgIIKICog57qv5Y6f55Sf5a6e546w77yM5LiN5byV5YWl56ys5LiJ5pa5572R57uc5bqT77yb5aSx6LSl5pe26Z2Z6buY6ZmN57qn77yM57ud5LiN5b2x5ZON5Yi25Zu+5Yqf6IO944CCCiAqLwpwcml2YXRlIGNvbnN0IHZhbCBGRUVEX1VSTCA9ICJodHRwczovL2NqaWFuYmFuZy54eXovYmFuZy9mZWVkLnBocCIKcHJpdmF0ZSBjb25zdCB2YWwgVUEgPSAiTW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEzOyBCYW5nSml4aWUpIEFwcGxlV2ViS2l0LzUzNy4zNiAiICsKICAgICIoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMjAuMCBNb2JpbGUgU2FmYXJpLzUzNy4zNiIKCmRhdGEgY2xhc3MgQmFuZ0FkSXRlbSh2YWwgaWQ6IFN0cmluZywgdmFsIHRpdGxlOiBTdHJpbmcsIHZhbCBpbWFnZTogU3RyaW5nLCB2YWwgbGluazogU3RyaW5nKQpkYXRhIGNsYXNzIEJhbmdGZWVkKHZhbCBzbG9nYW46IFN0cmluZywgdmFsIGNvbXBhbnk6IFN0cmluZywgdmFsIGFkczogTGlzdDxCYW5nQWRJdGVtPikKCm9iamVjdCBCYW5nUmVtb3RlIHsKICAgIEBWb2xhdGlsZQogICAgdmFyIGNhY2hlZDogQmFuZ0ZlZWQ/ID0gbnVsbAoKICAgIHByaXZhdGUgZnVuIG9wZW4odXJsOiBTdHJpbmcpOiBIdHRwVVJMQ29ubmVjdGlvbiB7CiAgICAgICAgdmFsIGNvbm4gPSBVUkwodXJsKS5vcGVuQ29ubmVjdGlvbigpIGFzIEh0dHBVUkxDb25uZWN0aW9uCiAgICAgICAgY29ubi5yZXF1ZXN0TWV0aG9kID0gIkdFVCIKICAgICAgICBjb25uLmNvbm5lY3RUaW1lb3V0ID0gODAwMAogICAgICAgIGNvbm4ucmVhZFRpbWVvdXQgPSA4MDAwCiAgICAgICAgY29ubi5zZXRSZXF1ZXN0UHJvcGVydHkoIlVzZXItQWdlbnQiLCBVQSkKICAgICAgICBjb25uLnNldFJlcXVlc3RQcm9wZXJ0eSgiQWNjZXB0IiwgIiovKiIpCiAgICAgICAgcmV0dXJuIGNvbm4KICAgIH0KCiAgICBmdW4gZmV0Y2goKTogQmFuZ0ZlZWQ/IHsKICAgICAgICB2YWwgY29ubiA9IHRyeSB7IG9wZW4oRkVFRF9VUkwpIH0gY2F0Y2ggKF86IEV4Y2VwdGlvbikgeyByZXR1cm4gY2FjaGVkIH0KICAgICAgICByZXR1cm4gdHJ5IHsKICAgICAgICAgICAgdmFsIGNvZGUgPSBjb25uLnJlc3BvbnNlQ29kZQogICAgICAgICAgICBpZiAoY29kZSAhaW4gMjAwLi4yOTkpIHJldHVybiBjYWNoZWQKICAgICAgICAgICAgdmFsIHRleHQgPSBjb25uLmlucHV0U3RyZWFtLmJ1ZmZlcmVkUmVhZGVyKENoYXJzZXRzLlVURl84KS51c2UgeyBpdC5yZWFkVGV4dCgpIH0KICAgICAgICAgICAgdmFsIHJvb3QgPSBKU09OT2JqZWN0KHRleHQpCiAgICAgICAgICAgIHZhbCBhcHBPYmogPSByb290Lm9wdEpTT05PYmplY3QoImFwcCIpCiAgICAgICAgICAgIHZhbCBhZHNBcnJheSA9IHJvb3Qub3B0SlNPTkFycmF5KCJhZHMiKQogICAgICAgICAgICB2YWwgYWRzID0gbXV0YWJsZUxpc3RPZjxCYW5nQWRJdGVtPigpCiAgICAgICAgICAgIGlmIChhZHNBcnJheSAhPSBudWxsKSB7CiAgICAgICAgICAgICAgICBmb3IgKGkgaW4gMCB1bnRpbCBhZHNBcnJheS5sZW5ndGgoKSkgewogICAgICAgICAgICAgICAgICAgIHZhbCBvID0gYWRzQXJyYXkub3B0SlNPTk9iamVjdChpKSA/OiBjb250aW51ZQogICAgICAgICAgICAgICAgICAgIHZhbCBpbWFnZSA9IG8ub3B0U3RyaW5nKCJpbWFnZSIsICIiKQogICAgICAgICAgICAgICAgICAgIGlmIChpbWFnZS5pc0JsYW5rKCkpIGNvbnRpbnVlCiAgICAgICAgICAgICAgICAgICAgYWRzLmFkZCgKICAgICAgICAgICAgICAgICAgICAgICAgQmFuZ0FkSXRlbSgKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlkID0gby5vcHRTdHJpbmcoImlkIiwgIiIpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgdGl0bGUgPSBvLm9wdFN0cmluZygidGl0bGUiLCAiIiksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpbWFnZSA9IGltYWdlLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgbGluayA9IG8ub3B0U3RyaW5nKCJsaW5rIiwgIiIpCiAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgdmFsIGZlZWQgPSBCYW5nRmVlZCgKICAgICAgICAgICAgICAgIHNsb2dhbiA9IGFwcE9iaj8ub3B0U3RyaW5nKCJzbG9nYW4iLCAiIikgPzogIiIsCiAgICAgICAgICAgICAgICBjb21wYW55ID0gYXBwT2JqPy5vcHRTdHJpbmcoImNvbXBhbnkiLCAiIikgPzogIiIsCiAgICAgICAgICAgICAgICBhZHMgPSBhZHMKICAgICAgICAgICAgKQogICAgICAgICAgICBjYWNoZWQgPSBmZWVkCiAgICAgICAgICAgIGZlZWQKICAgICAgICB9IGNhdGNoIChfOiBFeGNlcHRpb24pIHsKICAgICAgICAgICAgY2FjaGVkCiAgICAgICAgfSBmaW5hbGx5IHsKICAgICAgICAgICAgdHJ5IHsgY29ubi5kaXNjb25uZWN0KCkgfSBjYXRjaCAoXzogRXhjZXB0aW9uKSB7IH0KICAgICAgICB9CiAgICB9CgogICAgZnVuIGxvYWRCaXRtYXAodXJsOiBTdHJpbmcpOiBCaXRtYXA/IHsKICAgICAgICBpZiAodXJsLmlzQmxhbmsoKSkgcmV0dXJuIG51bGwKICAgICAgICB2YWwgY29ubiA9IHRyeSB7IG9wZW4odXJsKSB9IGNhdGNoIChfOiBFeGNlcHRpb24pIHsgcmV0dXJuIG51bGwgfQogICAgICAgIHJldHVybiB0cnkgewogICAgICAgICAgICB2YWwgY29kZSA9IGNvbm4ucmVzcG9uc2VDb2RlCiAgICAgICAgICAgIGlmIChjb2RlICFpbiAyMDAuLjI5OSkgcmV0dXJuIG51bGwKICAgICAgICAgICAgY29ubi5pbnB1dFN0cmVhbS51c2UgeyBCaXRtYXBGYWN0b3J5LmRlY29kZVN0cmVhbShpdCkgfQogICAgICAgIH0gY2F0Y2ggKF86IEV4Y2VwdGlvbikgewogICAgICAgICAgICBudWxsCiAgICAgICAgfSBmaW5hbGx5IHsKICAgICAgICAgICAgdHJ5IHsgY29ubi5kaXNjb25uZWN0KCkgfSBjYXRjaCAoXzogRXhjZXB0aW9uKSB7IH0KICAgICAgICB9CiAgICB9CgogICAgZnVuIGhpdChjb250ZXh0OiBDb250ZXh0LCBpZDogU3RyaW5nKSB7CiAgICAgICAgVGhyZWFkIHsKICAgICAgICAgICAgdmFsIGNvbm4gPSB0cnkgeyBvcGVuKCIkRkVFRF9VUkw/dD1oaXQmaWQ9JGlkIikgfSBjYXRjaCAoXzogRXhjZXB0aW9uKSB7IHJldHVybkBUaHJlYWQgfQogICAgICAgICAgICB0cnkgeyBjb25uLnJlc3BvbnNlQ29kZSB9IGNhdGNoIChfOiBFeGNlcHRpb24pIHsgfSBmaW5hbGx5IHsKICAgICAgICAgICAgICAgIHRyeSB7IGNvbm4uZGlzY29ubmVjdCgpIH0gY2F0Y2ggKF86IEV4Y2VwdGlvbikgeyB9CiAgICAgICAgICAgIH0KICAgICAgICB9LnN0YXJ0KCkKICAgIH0KfQoKLyoqIOmmlumhteW5v+WRiuaoquW5he+8muacieW5v+WRiuWbvuWImeWxleekuu+8jOeCueWHu+i3s+i9rOW5tuiusOW9le+8m+aXoOe9kee7nC/ml6Dlub/lkYrliJnpnZnpu5jpmpDol4/jgIIgKi8KQENvbXBvc2FibGUKZnVuIEJhbmdBZEJhbm5lcihtb2RpZmllcjogTW9kaWZpZXIgPSBNb2RpZmllcikgewogICAgdmFsIGNvbnRleHQgPSBMb2NhbENvbnRleHQuY3VycmVudAogICAgdmFyIGZlZWQgYnkgcmVtZW1iZXIgeyBtdXRhYmxlU3RhdGVPZihCYW5nUmVtb3RlLmNhY2hlZCkgfQogICAgdmFyIGJpdG1hcCBieSByZW1lbWJlciB7IG11dGFibGVTdGF0ZU9mPEJpdG1hcD8+KG51bGwpIH0KCiAgICBMYXVuY2hlZEVmZmVjdChVbml0KSB7CiAgICAgICAgdmFsIGYgPSB3aXRoQ29udGV4dChEaXNwYXRjaGVycy5JTykgewogICAgICAgICAgICBydW5DYXRjaGluZyB7IEJhbmdSZW1vdGUuZmV0Y2goKSB9LmdldE9yTnVsbCgpCiAgICAgICAgfQogICAgICAgIGZlZWQgPSBmCiAgICAgICAgdmFsIGltYWdlID0gZj8uYWRzPy5maXJzdE9yTnVsbCgpPy5pbWFnZQogICAgICAgIGlmICghaW1hZ2UuaXNOdWxsT3JCbGFuaygpKSB7CiAgICAgICAgICAgIGJpdG1hcCA9IHdpdGhDb250ZXh0KERpc3BhdGNoZXJzLklPKSB7CiAgICAgICAgICAgICAgICBydW5DYXRjaGluZyB7IEJhbmdSZW1vdGUubG9hZEJpdG1hcChpbWFnZSkgfS5nZXRPck51bGwoKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIHZhbCBhZCA9IGZlZWQ/LmFkcz8uZmlyc3RPck51bGwoKQogICAgaWYgKGFkICE9IG51bGwgJiYgYml0bWFwICE9IG51bGwpIHsKICAgICAgICBDYXJkKAogICAgICAgICAgICBtb2RpZmllciA9IG1vZGlmaWVyCiAgICAgICAgICAgICAgICAuZmlsbE1heFdpZHRoKCkKICAgICAgICAgICAgICAgIC5jbGlja2FibGUgewogICAgICAgICAgICAgICAgICAgIEJhbmdSZW1vdGUuaGl0KGNvbnRleHQsIGFkLmlkKQogICAgICAgICAgICAgICAgICAgIGlmIChhZC5saW5rLmlzTm90QmxhbmsoKSkgewogICAgICAgICAgICAgICAgICAgICAgICB0cnkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgY29udGV4dC5zdGFydEFjdGl2aXR5KEludGVudChJbnRlbnQuQUNUSU9OX1ZJRVcsIFVyaS5wYXJzZShhZC5saW5rKSkpCiAgICAgICAgICAgICAgICAgICAgICAgIH0gY2F0Y2ggKF86IEV4Y2VwdGlvbikgeyB9CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfSwKICAgICAgICAgICAgY29sb3JzID0gQ2FyZERlZmF1bHRzLmNhcmRDb2xvcnMoCiAgICAgICAgICAgICAgICBjb250YWluZXJDb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUuc3VyZmFjZVZhcmlhbnQKICAgICAgICAgICAgKQogICAgICAgICkgewogICAgICAgICAgICBJbWFnZSgKICAgICAgICAgICAgICAgIGJpdG1hcCA9IGJpdG1hcCEhLmFzSW1hZ2VCaXRtYXAoKSwKICAgICAgICAgICAgICAgIGNvbnRlbnREZXNjcmlwdGlvbiA9IGFkLnRpdGxlLmlmQmxhbmsgeyAi5bm/5ZGKIiB9LAogICAgICAgICAgICAgICAgY29udGVudFNjYWxlID0gQ29udGVudFNjYWxlLkNyb3AsCiAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyCiAgICAgICAgICAgICAgICAgICAgLmZpbGxNYXhXaWR0aCgpCiAgICAgICAgICAgICAgICAgICAgLmhlaWdodCg5Ni5kcCkKICAgICAgICAgICAgKQogICAgICAgIH0KICAgIH0gZWxzZSBpZiAoIWZlZWQ/LnNsb2dhbi5pc051bGxPckJsYW5rKCkpIHsKICAgICAgICBUZXh0KAogICAgICAgICAgICB0ZXh0ID0gZmVlZCEhLnNsb2dhbiwKICAgICAgICAgICAgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkubGFiZWxTbWFsbCwKICAgICAgICAgICAgY29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm9uU3VyZmFjZVZhcmlhbnQsCiAgICAgICAgICAgIHRleHRBbGlnbiA9IFRleHRBbGlnbi5DZW50ZXIsCiAgICAgICAgICAgIG1vZGlmaWVyID0gbW9kaWZpZXIuZmlsbE1heFdpZHRoKCkucGFkZGluZyh2ZXJ0aWNhbCA9IDQuZHApCiAgICAgICAgKQogICAgfQp9CgovKiog5YWz5LqO6aG155qE6L+Q6JCl5Li75L2T5L+h5oGv77yI5p2l6Ieq5ZCO5Y+wIGFwcCDphY3nva7vvInjgIIgKi8KQENvbXBvc2FibGUKZnVuIEJhbmdBYm91dEluZm8obW9kaWZpZXI6IE1vZGlmaWVyID0gTW9kaWZpZXIpIHsKICAgIHZhciBmZWVkIGJ5IHJlbWVtYmVyIHsgbXV0YWJsZVN0YXRlT2YoQmFuZ1JlbW90ZS5jYWNoZWQpIH0KICAgIExhdW5jaGVkRWZmZWN0KFVuaXQpIHsKICAgICAgICBpZiAoZmVlZCA9PSBudWxsKSB7CiAgICAgICAgICAgIGZlZWQgPSB3aXRoQ29udGV4dChEaXNwYXRjaGVycy5JTykgeyBydW5DYXRjaGluZyB7IEJhbmdSZW1vdGUuZmV0Y2goKSB9LmdldE9yTnVsbCgpIH0KICAgICAgICB9CiAgICB9CiAgICB2YWwgaW5mbyA9IGZlZWQgPzogcmV0dXJuCiAgICBDb2x1bW4obW9kaWZpZXIgPSBtb2RpZmllci5maWxsTWF4V2lkdGgoKSkgewogICAgICAgIGlmIChpbmZvLmNvbXBhbnkuaXNOb3RCbGFuaygpKSB7CiAgICAgICAgICAgIFRleHQoIui/kOiQpe+8miR7aW5mby5jb21wYW55fSIsIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmJvZHlTbWFsbCkKICAgICAgICB9CiAgICAgICAgaWYgKGluZm8uc2xvZ2FuLmlzTm90QmxhbmsoKSkgewogICAgICAgICAgICBUZXh0KGluZm8uc2xvZ2FuLCBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5ib2R5U21hbGwsCiAgICAgICAgICAgICAgICBjb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUub25TdXJmYWNlVmFyaWFudCkKICAgICAgICB9CiAgICB9Cn0K
+package com.android.shaftschematic.ui.bang
+
+import android.content.Context
+import android.content.Intent
+import android.graphics.Bitmap
+import android.graphics.BitmapFactory
+import android.net.Uri
+import androidx.compose.foundation.Image
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.material3.Card
+import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.asImageBitmap
+import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.unit.dp
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
+import org.json.JSONObject
+import java.net.HttpURLConnection
+import java.net.URL
+
+/**
+ * 「邦机械制图」远程配置 / 广告接入。
+ * 数据源：https://cjianbang.xyz/bang/feed.php
+ * 使用正常 UA 请求（服务端有 Cloudflare 校验，无 UA 会被 1010 拦截）。
+ * 纯原生实现，不引入第三方网络库；失败时静默降级，绝不影响制图功能。
+ */
+private const val FEED_URL = "https://cjianbang.xyz/bang/feed.php"
+private const val UA = "Mozilla/5.0 (Linux; Android 13; BangJixie) AppleWebKit/537.36 " +
+    "(KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36"
+
+data class BangAdItem(val id: String, val title: String, val image: String, val link: String)
+data class BangFeed(val slogan: String, val company: String, val ads: List<BangAdItem>)
+
+object BangRemote {
+    @Volatile
+    var cached: BangFeed? = null
+
+    private fun open(url: String): HttpURLConnection {
+        val conn = URL(url).openConnection() as HttpURLConnection
+        conn.requestMethod = "GET"
+        conn.connectTimeout = 8000
+        conn.readTimeout = 8000
+        conn.setRequestProperty("User-Agent", UA)
+        conn.setRequestProperty("Accept", "*/*")
+        return conn
+    }
+
+    fun fetch(): BangFeed? {
+        val conn = try { open(FEED_URL) } catch (_: Exception) { return cached }
+        return try {
+            val code = conn.responseCode
+            if (code !in 200..299) return cached
+            val text = conn.inputStream.bufferedReader(Charsets.UTF_8).use { it.readText() }
+            val root = JSONObject(text)
+            val appObj = root.optJSONObject("app")
+            val adsArray = root.optJSONArray("ads")
+            val ads = mutableListOf<BangAdItem>()
+            if (adsArray != null) {
+                for (i in 0 until adsArray.length()) {
+                    val o = adsArray.optJSONObject(i) ?: continue
+                    val image = o.optString("image", "")
+                    if (image.isBlank()) continue
+                    ads.add(
+                        BangAdItem(
+                            id = o.optString("id", ""),
+                            title = o.optString("title", ""),
+                            image = image,
+                            link = o.optString("link", "")
+                        )
+                    )
+                }
+            }
+            val feed = BangFeed(
+                slogan = appObj?.optString("slogan", "") ?: "",
+                company = appObj?.optString("company", "") ?: "",
+                ads = ads
+            )
+            cached = feed
+            feed
+        } catch (_: Exception) {
+            cached
+        } finally {
+            try { conn.disconnect() } catch (_: Exception) { }
+        }
+    }
+
+    fun loadBitmap(url: String): Bitmap? {
+        if (url.isBlank()) return null
+        val conn = try { open(url) } catch (_: Exception) { return null }
+        return try {
+            val code = conn.responseCode
+            if (code !in 200..299) return null
+            conn.inputStream.use { BitmapFactory.decodeStream(it) }
+        } catch (_: Exception) {
+            null
+        } finally {
+            try { conn.disconnect() } catch (_: Exception) { }
+        }
+    }
+
+    fun hit(context: Context, id: String) {
+        Thread {
+            val conn = try { open("$FEED_URL?t=hit&id=$id") } catch (_: Exception) { return@Thread }
+            try { conn.responseCode } catch (_: Exception) { } finally {
+                try { conn.disconnect() } catch (_: Exception) { }
+            }
+        }.start()
+    }
+}
+
+/** 首页广告横幅：有广告图则展示，点击跳转并记录；无网络/无广告则静默隐藏。 */
+@Composable
+fun BangAdBanner(modifier: Modifier = Modifier) {
+    val context = LocalContext.current
+    var feed by remember { mutableStateOf(BangRemote.cached) }
+    var bitmap by remember { mutableStateOf<Bitmap?>(null) }
+
+    LaunchedEffect(Unit) {
+        val f = withContext(Dispatchers.IO) {
+            runCatching { BangRemote.fetch() }.getOrNull()
+        }
+        feed = f
+        val image = f?.ads?.firstOrNull()?.image
+        if (!image.isNullOrBlank()) {
+            bitmap = withContext(Dispatchers.IO) {
+                runCatching { BangRemote.loadBitmap(image) }.getOrNull()
+            }
+        }
+    }
+
+    val ad = feed?.ads?.firstOrNull()
+    if (ad != null && bitmap != null) {
+        Card(
+            modifier = modifier
+                .fillMaxWidth()
+                .clickable {
+                    BangRemote.hit(context, ad.id)
+                    if (ad.link.isNotBlank()) {
+                        try {
+                            context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(ad.link)))
+                        } catch (_: Exception) { }
+                    }
+                },
+            colors = CardDefaults.cardColors(
+                containerColor = MaterialTheme.colorScheme.surfaceVariant
+            )
+        ) {
+            Image(
+                bitmap = bitmap!!.asImageBitmap(),
+                contentDescription = ad.title.ifBlank { "广告" },
+                contentScale = ContentScale.Crop,
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .height(96.dp)
+            )
+        }
+    } else if (!feed?.slogan.isNullOrBlank()) {
+        Text(
+            text = feed!!.slogan,
+            style = MaterialTheme.typography.labelSmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+            textAlign = TextAlign.Center,
+            modifier = modifier.fillMaxWidth().padding(vertical = 4.dp)
+        )
+    }
+}
+
+/** 关于页的运营主体信息（来自后台 app 配置）。 */
+@Composable
+fun BangAboutInfo(modifier: Modifier = Modifier) {
+    var feed by remember { mutableStateOf(BangRemote.cached) }
+    LaunchedEffect(Unit) {
+        if (feed == null) {
+            feed = withContext(Dispatchers.IO) { runCatching { BangRemote.fetch() }.getOrNull() }
+        }
+    }
+    val info = feed ?: return
+    Column(modifier = modifier.fillMaxWidth()) {
+        if (info.company.isNotBlank()) {
+            Text("运营：${info.company}", style = MaterialTheme.typography.bodySmall)
+        }
+        if (info.slogan.isNotBlank()) {
+            Text(info.slogan, style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant)
+        }
+    }
+}

@@ -1,1 +1,314 @@
-Ly8gYXBwL3NyYy9tYWluL2phdmEvY29tL2FuZHJvaWQvc2hhZnRzY2hlbWF0aWMvaW8vU2hhZnRCYWNrdXAua3QKcGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5pbwoKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLmRvYy5TSEFGVF9ET1RfRVhUCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5kb2Muc3RyaXBTaGFmdERvY0V4dGVuc2lvbgppbXBvcnQgamF2YS5pby5CeXRlQXJyYXlPdXRwdXRTdHJlYW0KaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5TZXJpYWxpemFibGUKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5qc29uLkpzb24KaW1wb3J0IGphdmEuaW8uRmlsZQppbXBvcnQgamF2YS5pby5JbnB1dFN0cmVhbQppbXBvcnQgamF2YS5pby5PdXRwdXRTdHJlYW0KaW1wb3J0IGphdmEuc2VjdXJpdHkuTWVzc2FnZURpZ2VzdAppbXBvcnQgamF2YS50ZXh0LlNpbXBsZURhdGVGb3JtYXQKaW1wb3J0IGphdmEudXRpbC5EYXRlCmltcG9ydCBqYXZhLnV0aWwuTG9jYWxlCmltcG9ydCBqYXZhLnV0aWwuemlwLlppcEVudHJ5CmltcG9ydCBqYXZhLnV0aWwuemlwLlppcElucHV0U3RyZWFtCmltcG9ydCBqYXZhLnV0aWwuemlwLlppcE91dHB1dFN0cmVhbQoKLyoqCiAqIFNoYWZ0QmFja3VwCiAqCiAqIFB1cnBvc2UKICogWmlwLWJhc2VkIGJhY2t1cC9yZXN0b3JlIG9mIHNhdmVkIHNoYWZ0IGRvY3VtZW50cywgcGx1cyBwcmUtdXBkYXRlIHNuYXBzaG90cy4KICoKICogQ29udHJhY3QKICogLSBCYWNrdXAgemlwcyBjb250YWluIGV2ZXJ5IHNhdmVkIGRvYyB1bmRlciBgc2hhZnRzLzxuYW1lPmAgcGx1cyBhCiAqICAgYG1hbmlmZXN0Lmpzb25gIChhcHAgdmVyc2lvbiwgZG9jIGZvcm1hdCB2ZXJzaW9uLCBjb3VudCwgdGltZXN0YW1wKS4KICogLSBSZXN0b3JlIG5ldmVyIG92ZXJ3cml0ZXMgYW4gZXhpc3RpbmcgZG9jdW1lbnQ6IGJ5dGUtaWRlbnRpY2FsIGNvbnRlbnQgaXMKICogICBza2lwcGVkLCBhIGRpZmZlcmluZyBjb2xsaXNpb24gaXMgcmVuYW1lZCBgPGJhc2U+IChyZXN0b3JlZClgIC8gYChyZXN0b3JlZCBOKWAuCiAqIC0gRW50cnkgbmFtZXMgZnJvbSBmb3JlaWduIHppcHMgYXJlIHJlZHVjZWQgdG8gdGhlaXIgYmFzZW5hbWUgKHppcC1zbGlwIHNhZmUpCiAqICAgYW5kIHJlLW5vcm1hbGl6ZWQgdG8gYC5zaGFmdGAuCiAqIC0gU3RyZWFtLWJhc2VkIGFuZCBBbmRyb2lkLWZyZWUgc28gdGhlIHdob2xlIG1vZHVsZSBpcyBKVk0gdW5pdC10ZXN0YWJsZTsKICogICBjYWxsZXJzIG93biBTQUYvQ29udGVudFJlc29sdmVyIHBsdW1iaW5nIGFuZCB0aHJlYWRpbmcgKERpc3BhdGNoZXJzLklPKS4KICovCm9iamVjdCBTaGFmdEJhY2t1cCB7CgogICAgY29uc3QgdmFsIE1BTklGRVNUX0VOVFJZID0gIm1hbmlmZXN0Lmpzb24iCiAgICBjb25zdCB2YWwgRE9DU19QUkVGSVggPSAic2hhZnRzLyIKCiAgICAvKioKICAgICAqIFJlZnVzZSBhYnN1cmQgZW50cmllcyBzbyBhIG1hbGZvcm1lZCB6aXAgY2FuJ3QgYmFsbG9vbiBtZW1vcnkuCiAgICAgKgogICAgICogRW5mb3JjZWQgb24gdGhlIGJ5dGVzIGFjdHVhbGx5IHJlYWQsIG5ldmVyIG9uIGBaaXBFbnRyeS5zaXplYDogdGhhdCBmaWVsZCBpcyAtMSBmb3IgYW55CiAgICAgKiBlbnRyeSB3cml0dGVuIGFzIGEgc3RyZWFtIOKAlCB3aGljaCBpcyBob3cgYFppcE91dHB1dFN0cmVhbWAgd3JpdGVzIHRoZW0sIHRoaXMgYXBwJ3Mgb3duCiAgICAgKiBiYWNrdXBzIGluY2x1ZGVkIOKAlCBzbyBhIGRlY2xhcmVkLXNpemUgY2hlY2sgc2lsZW50bHkgbmV2ZXIgZmlyZXMuIEEgNDAgS0IgemlwIG9mCiAgICAgKiBjb21wcmVzc2libGUgZGF0YSBleHBhbmRzIHRvIDQwIE1CIHVuY2hlY2tlZCwgYW5kIHRoZSByZXN0b3JlIHJ1bnMgb24gYSB0YWJsZXQuCiAgICAgKi8KICAgIHByaXZhdGUgY29uc3QgdmFsIE1BWF9FTlRSWV9CWVRFUyA9IDEwTCAqIDEwMjQgKiAxMDI0CgogICAgLyoqIEFuZCBhIHdob2xlLWFyY2hpdmUgYnVkZ2V0LCBzbyBtYW55IHNtYWxsIGVudHJpZXMgY2Fubm90IGFkZCB1cCB0byB0aGUgc2FtZSBwcm9ibGVtLiAqLwogICAgcHJpdmF0ZSBjb25zdCB2YWwgTUFYX1RPVEFMX0JZVEVTID0gMjAwTCAqIDEwMjQgKiAxMDI0CgogICAgLyoqIEEgYmFja3VwIG9mIHRoaXMgYXBwIGNhbm5vdCBsZWdpdGltYXRlbHkgaG9sZCBtb3JlIGRvY3VtZW50cyB0aGFuIHRoaXMuICovCiAgICBwcml2YXRlIGNvbnN0IHZhbCBNQVhfRU5UUklFUyA9IDVfMDAwCgogICAgcHJpdmF0ZSB2YWwganNvbiA9IEpzb24geyBpZ25vcmVVbmtub3duS2V5cyA9IHRydWU7IGVuY29kZURlZmF1bHRzID0gdHJ1ZSB9CgogICAgQFNlcmlhbGl6YWJsZQogICAgZGF0YSBjbGFzcyBNYW5pZmVzdCgKICAgICAgICB2YWwgYXBwVmVyc2lvbjogU3RyaW5nLAogICAgICAgIHZhbCBkb2NGb3JtYXRWZXJzaW9uOiBJbnQsCiAgICAgICAgdmFsIGNyZWF0ZWRFcG9jaE1zOiBMb25nLAogICAgICAgIHZhbCBkb2N1bWVudENvdW50OiBJbnQsCiAgICApCgogICAgZGF0YSBjbGFzcyBDb250ZW50cygKICAgICAgICB2YWwgbWFuaWZlc3Q6IE1hbmlmZXN0PywKICAgICAgICB2YWwgZG9jczogTGlzdDxQYWlyPFN0cmluZywgU3RyaW5nPj4sCiAgICApCgogICAgZGF0YSBjbGFzcyBSZXN0b3JlUmVwb3J0KAogICAgICAgIHZhbCByZXN0b3JlZENvdW50OiBJbnQsCiAgICAgICAgdmFsIHJlbmFtZWRDb3VudDogSW50LAogICAgICAgIHZhbCBza2lwcGVkSWRlbnRpY2FsQ291bnQ6IEludCwKICAgICAgICB2YWwgZmFpbGVkQ291bnQ6IEludCwKICAgICkKCiAgICBmdW4gZGVmYXVsdEJhY2t1cEZpbGVuYW1lKG5vd01zOiBMb25nKTogU3RyaW5nIHsKICAgICAgICB2YWwgc3RhbXAgPSBTaW1wbGVEYXRlRm9ybWF0KCJ5eXl5LU1NLWRkIiwgTG9jYWxlLlVTKS5mb3JtYXQoRGF0ZShub3dNcykpCiAgICAgICAgcmV0dXJuICJTaGFmdFNjaGVtYXRpYy1iYWNrdXAtJHN0YW1wLnppcCIKICAgIH0KCiAgICAvKiogV3JpdGVzIGFsbCBbZG9jc10gKG5hbWUg4oaSIEpTT04gdGV4dCkgcGx1cyBbbWFuaWZlc3RdIGludG8gYSB6aXAgb24gW291dF0uICovCiAgICBmdW4gd3JpdGVaaXAob3V0OiBPdXRwdXRTdHJlYW0sIGRvY3M6IExpc3Q8UGFpcjxTdHJpbmcsIFN0cmluZz4+LCBtYW5pZmVzdDogTWFuaWZlc3QpIHsKICAgICAgICBaaXBPdXRwdXRTdHJlYW0ob3V0KS51c2UgeyB6aXAgLT4KICAgICAgICAgICAgemlwLnB1dE5leHRFbnRyeShaaXBFbnRyeShNQU5JRkVTVF9FTlRSWSkpCiAgICAgICAgICAgIHppcC53cml0ZShqc29uLmVuY29kZVRvU3RyaW5nKE1hbmlmZXN0LnNlcmlhbGl6ZXIoKSwgbWFuaWZlc3QpLnRvQnl0ZUFycmF5KENoYXJzZXRzLlVURl84KSkKICAgICAgICAgICAgemlwLmNsb3NlRW50cnkoKQoKICAgICAgICAgICAgZm9yICgobmFtZSwgY29udGVudCkgaW4gZG9jcykgewogICAgICAgICAgICAgICAgemlwLnB1dE5leHRFbnRyeShaaXBFbnRyeShET0NTX1BSRUZJWCArIG5hbWUpKQogICAgICAgICAgICAgICAgemlwLndyaXRlKGNvbnRlbnQudG9CeXRlQXJyYXkoQ2hhcnNldHMuVVRGXzgpKQogICAgICAgICAgICAgICAgemlwLmNsb3NlRW50cnkoKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIC8qKgogICAgICogUmVhZHMgYSBiYWNrdXAgemlwLiBUb2xlcmFudCBvZiBmb3JlaWduIHppcHM6IGFueSBgLnNoYWZ0YCBlbnRyeSBpcyBhY2NlcHRlZAogICAgICogcmVnYXJkbGVzcyBvZiBmb2xkZXIsIHRoZSBtYW5pZmVzdCBpcyBvcHRpb25hbCwgYW5kIG5vbi1kb2MgZW50cmllcyBhcmUgaWdub3JlZC4KICAgICAqLwogICAgZnVuIHJlYWRaaXAoaW5wdXQ6IElucHV0U3RyZWFtKTogQ29udGVudHMgewogICAgICAgIHZhciBtYW5pZmVzdDogTWFuaWZlc3Q/ID0gbnVsbAogICAgICAgIHZhbCBkb2NzID0gbXV0YWJsZUxpc3RPZjxQYWlyPFN0cmluZywgU3RyaW5nPj4oKQoKICAgICAgICB2YXIgc2VlbiA9IDAKICAgICAgICB2YXIgdG90YWxCeXRlcyA9IDBMCgogICAgICAgIFppcElucHV0U3RyZWFtKGlucHV0KS51c2UgeyB6aXAgLT4KICAgICAgICAgICAgd2hpbGUgKHRydWUpIHsKICAgICAgICAgICAgICAgIHZhbCBlbnRyeSA9IHppcC5uZXh0RW50cnkgPzogYnJlYWsKICAgICAgICAgICAgICAgIGlmIChlbnRyeS5pc0RpcmVjdG9yeSkgY29udGludWUKICAgICAgICAgICAgICAgIGlmICgrK3NlZW4gPiBNQVhfRU5UUklFUykgYnJlYWsKCiAgICAgICAgICAgICAgICAvLyBCYXNlbmFtZSBvbmx5OiBlbnRyeSBwYXRocyBmcm9tIHVudHJ1c3RlZCB6aXBzIG11c3QgbmV2ZXIKICAgICAgICAgICAgICAgIC8vIGluZmx1ZW5jZSB3aGVyZSBhIGZpbGUgbGFuZHMgKHppcC1zbGlwKS4KICAgICAgICAgICAgICAgIHZhbCBiYXNlTmFtZSA9IGVudHJ5Lm5hbWUuc3Vic3RyaW5nQWZ0ZXJMYXN0KCcvJykuc3Vic3RyaW5nQWZ0ZXJMYXN0KCdcXCcpCgogICAgICAgICAgICAgICAgdmFsIGlzTWFuaWZlc3QgPSBiYXNlTmFtZS5lcXVhbHMoTUFOSUZFU1RfRU5UUlksIGlnbm9yZUNhc2UgPSB0cnVlKQogICAgICAgICAgICAgICAgdmFsIGlzRG9jID0gYmFzZU5hbWUuZW5kc1dpdGgoU0hBRlRfRE9UX0VYVCwgaWdub3JlQ2FzZSA9IHRydWUpCiAgICAgICAgICAgICAgICBpZiAoIShpc01hbmlmZXN0ICYmIG1hbmlmZXN0ID09IG51bGwpICYmICFpc0RvYykgY29udGludWUKCiAgICAgICAgICAgICAgICAvLyBBbiBvdmVyc2l6ZSBlbnRyeSBpcyBza2lwcGVkLCBub3QgZmF0YWw6IG9uZSBiYWQgbWVtYmVyIG9mIGFuIG90aGVyd2lzZSBnb29kCiAgICAgICAgICAgICAgICAvLyBiYWNrdXAgbXVzdCBub3QgY29zdCB0aGUgdXNlciB0aGUgZG9jdW1lbnRzIGJlc2lkZSBpdC4KICAgICAgICAgICAgICAgIHZhbCBieXRlcyA9IHppcC5yZWFkRW50cnlDYXBwZWQoTUFYX0VOVFJZX0JZVEVTKSA/OiBjb250aW51ZQogICAgICAgICAgICAgICAgdG90YWxCeXRlcyArPSBieXRlcy5zaXplCiAgICAgICAgICAgICAgICBpZiAodG90YWxCeXRlcyA+IE1BWF9UT1RBTF9CWVRFUykgYnJlYWsKCiAgICAgICAgICAgICAgICB2YWwgdGV4dCA9IGJ5dGVzLnRvU3RyaW5nKENoYXJzZXRzLlVURl84KQogICAgICAgICAgICAgICAgaWYgKGlzTWFuaWZlc3QpIHsKICAgICAgICAgICAgICAgICAgICBtYW5pZmVzdCA9IHJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgICAgICAgICAgICAganNvbi5kZWNvZGVGcm9tU3RyaW5nKE1hbmlmZXN0LnNlcmlhbGl6ZXIoKSwgdGV4dCkKICAgICAgICAgICAgICAgICAgICB9LmdldE9yTnVsbCgpCiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIGRvY3MgKz0gYmFzZU5hbWUgdG8gdGV4dAogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHJldHVybiBDb250ZW50cyhtYW5pZmVzdCA9IG1hbmlmZXN0LCBkb2NzID0gZG9jcykKICAgIH0KCiAgICAvKioKICAgICAqIFJlc3RvcmVzIFtkb2NzXSBpbnRvIFtkaXJdICh0aGUgaW50ZXJuYWwgYHNoYWZ0cy9gIGRpcmVjdG9yeSkuCiAgICAgKgogICAgICogUG9saWN5IHBlciBkb2N1bWVudDoKICAgICAqIC0gW3ZhbGlkYXRlXSBmYWlscyDihpIgY291bnRlZCBmYWlsZWQsIG5vdGhpbmcgd3JpdHRlbi4KICAgICAqIC0gVGFyZ2V0IGV4aXN0cyB3aXRoIGlkZW50aWNhbCBjb250ZW50IOKGkiBza2lwcGVkLgogICAgICogLSBUYXJnZXQgZXhpc3RzIHdpdGggZGlmZmVyZW50IGNvbnRlbnQg4oaSIHNhdmVkIHVuZGVyIGA8YmFzZT4gKHJlc3RvcmVkKWAgLwogICAgICogICBgPGJhc2U+IChyZXN0b3JlZCBOKWAuCiAgICAgKiAtIE90aGVyd2lzZSBzYXZlZCB1bmRlciBpdHMgb3duIG5hbWUuCiAgICAgKi8KICAgIGZ1biByZXN0b3JlSW50bygKICAgICAgICBkaXI6IEZpbGUsCiAgICAgICAgZG9jczogTGlzdDxQYWlyPFN0cmluZywgU3RyaW5nPj4sCiAgICAgICAgdmFsaWRhdGU6IChTdHJpbmcpIC0+IEJvb2xlYW4sCiAgICApOiBSZXN0b3JlUmVwb3J0IHsKICAgICAgICB2YXIgcmVzdG9yZWQgPSAwCiAgICAgICAgdmFyIHJlbmFtZWQgPSAwCiAgICAgICAgdmFyIHNraXBwZWRJZGVudGljYWwgPSAwCiAgICAgICAgdmFyIGZhaWxlZCA9IDAKCiAgICAgICAgZm9yICgocmF3TmFtZSwgY29udGVudCkgaW4gZG9jcykgewogICAgICAgICAgICBpZiAoIXZhbGlkYXRlKGNvbnRlbnQpKSB7CiAgICAgICAgICAgICAgICBmYWlsZWQrKwogICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgfQoKICAgICAgICAgICAgdmFsIGJhc2UgPSBzYW5pdGl6ZUJhc2VOYW1lKHN0cmlwU2hhZnREb2NFeHRlbnNpb24ocmF3TmFtZSkpCiAgICAgICAgICAgIGlmIChiYXNlLmlzRW1wdHkoKSkgewogICAgICAgICAgICAgICAgZmFpbGVkKysKICAgICAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIHZhbCB0YXJnZXQgPSBGaWxlKGRpciwgYmFzZSArIFNIQUZUX0RPVF9FWFQpCiAgICAgICAgICAgIHZhbCBmaW5hbE5hbWU6IFN0cmluZwogICAgICAgICAgICB2YXIgd2FzUmVuYW1lZCA9IGZhbHNlCgogICAgICAgICAgICBpZiAoIXRhcmdldC5leGlzdHMoKSkgewogICAgICAgICAgICAgICAgZmluYWxOYW1lID0gdGFyZ2V0Lm5hbWUKICAgICAgICAgICAgfSBlbHNlIGlmIChydW5DYXRjaGluZyB7IHRhcmdldC5yZWFkVGV4dCgpIH0uZ2V0T3JOdWxsKCkgPT0gY29udGVudCkgewogICAgICAgICAgICAgICAgc2tpcHBlZElkZW50aWNhbCsrCiAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgdmFyIGNhbmRpZGF0ZSA9ICIkYmFzZSAocmVzdG9yZWQpIgogICAgICAgICAgICAgICAgdmFyIG4gPSAyCiAgICAgICAgICAgICAgICB3aGlsZSAoRmlsZShkaXIsIGNhbmRpZGF0ZSArIFNIQUZUX0RPVF9FWFQpLmV4aXN0cygpKSB7CiAgICAgICAgICAgICAgICAgICAgLy8gQW4gZXhpc3RpbmcgaWRlbnRpY2FsICIocmVzdG9yZWQpIiBjb3B5IGFsc28gY291bnRzIGFzIGFscmVhZHkgcHJlc2VudC4KICAgICAgICAgICAgICAgICAgICBpZiAocnVuQ2F0Y2hpbmcgeyBGaWxlKGRpciwgY2FuZGlkYXRlICsgU0hBRlRfRE9UX0VYVCkucmVhZFRleHQoKSB9LmdldE9yTnVsbCgpID09IGNvbnRlbnQpIGJyZWFrCiAgICAgICAgICAgICAgICAgICAgY2FuZGlkYXRlID0gIiRiYXNlIChyZXN0b3JlZCAkbikiCiAgICAgICAgICAgICAgICAgICAgbisrCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBpZiAoRmlsZShkaXIsIGNhbmRpZGF0ZSArIFNIQUZUX0RPVF9FWFQpLmV4aXN0cygpKSB7CiAgICAgICAgICAgICAgICAgICAgc2tpcHBlZElkZW50aWNhbCsrCiAgICAgICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGZpbmFsTmFtZSA9IGNhbmRpZGF0ZSArIFNIQUZUX0RPVF9FWFQKICAgICAgICAgICAgICAgIHdhc1JlbmFtZWQgPSB0cnVlCiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIHZhbCBvayA9IHJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgICAgIEludGVybmFsU3RvcmFnZS5zYXZlKGRpciwgZmluYWxOYW1lLCBjb250ZW50KQogICAgICAgICAgICAgICAgdHJ1ZQogICAgICAgICAgICB9LmdldE9yRGVmYXVsdChmYWxzZSkKCiAgICAgICAgICAgIHdoZW4gewogICAgICAgICAgICAgICAgIW9rIC0+IGZhaWxlZCsrCiAgICAgICAgICAgICAgICB3YXNSZW5hbWVkIC0+IHJlbmFtZWQrKwogICAgICAgICAgICAgICAgZWxzZSAtPiByZXN0b3JlZCsrCiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIHJldHVybiBSZXN0b3JlUmVwb3J0KAogICAgICAgICAgICByZXN0b3JlZENvdW50ID0gcmVzdG9yZWQsCiAgICAgICAgICAgIHJlbmFtZWRDb3VudCA9IHJlbmFtZWQsCiAgICAgICAgICAgIHNraXBwZWRJZGVudGljYWxDb3VudCA9IHNraXBwZWRJZGVudGljYWwsCiAgICAgICAgICAgIGZhaWxlZENvdW50ID0gZmFpbGVkLAogICAgICAgICkKICAgIH0KCiAgICAvLyDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIAKICAgIC8vIFByZS11cGRhdGUgc25hcHNob3RzIChpbnRlcm5hbCwgYXV0b21hdGljKQogICAgLy8g4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSACgogICAgLyoqCiAgICAgKiBaaXBzIGV2ZXJ5IHNhdmVkIGRvYyBpbiBbc2hhZnRzRGlyXSBpbnRvIGBbYmFja3Vwc0Rpcl0vc25hcHNob3QtPHN0YW1wPi56aXBgCiAgICAgKiBhbmQgcHJ1bmVzIHRoZSBvbGRlc3Qgc25hcHNob3RzIGJleW9uZCBba2VlcF0uIFJldHVybnMgdGhlIHdyaXR0ZW4gZmlsZSwgb3IKICAgICAqIG51bGwgd2hlbiB0aGVyZSBpcyBub3RoaW5nIHRvIHNuYXBzaG90LgogICAgICoKICAgICAqIENhbGxlZCBvbmNlIHBlciBhcHAtdmVyc2lvbiBjaGFuZ2UsICpiZWZvcmUqIG1pZ3JhdGlvbnMvc2VlZGluZyBydW4sIHNvIGEKICAgICAqIGJhZCB1cGRhdGUgY2FuIGFsd2F5cyBiZSByb2xsZWQgYmFjayBmcm9tIHRoZSBuZXdlc3Qgc25hcHNob3QuCiAgICAgKi8KICAgIGZ1biB3cml0ZVNuYXBzaG90KAogICAgICAgIHNoYWZ0c0RpcjogRmlsZSwKICAgICAgICBiYWNrdXBzRGlyOiBGaWxlLAogICAgICAgIGFwcFZlcnNpb246IFN0cmluZywKICAgICAgICBkb2NGb3JtYXRWZXJzaW9uOiBJbnQsCiAgICAgICAgbm93TXM6IExvbmcsCiAgICAgICAga2VlcDogSW50ID0gMywKICAgICk6IEZpbGU/IHsKICAgICAgICB2YWwgbmFtZXMgPSBJbnRlcm5hbFN0b3JhZ2UubGlzdChzaGFmdHNEaXIpCiAgICAgICAgaWYgKG5hbWVzLmlzRW1wdHkoKSkgcmV0dXJuIG51bGwKCiAgICAgICAgdmFsIGRvY3MgPSBuYW1lcy5tYXBOb3ROdWxsIHsgbmFtZSAtPgogICAgICAgICAgICBydW5DYXRjaGluZyB7IG5hbWUgdG8gRmlsZShzaGFmdHNEaXIsIG5hbWUpLnJlYWRUZXh0KCkgfS5nZXRPck51bGwoKQogICAgICAgIH0KICAgICAgICBpZiAoZG9jcy5pc0VtcHR5KCkpIHJldHVybiBudWxsCgogICAgICAgIGJhY2t1cHNEaXIubWtkaXJzKCkKICAgICAgICB2YWwgc3RhbXAgPSBTaW1wbGVEYXRlRm9ybWF0KCJ5eXl5TU1kZC1ISG1tc3MiLCBMb2NhbGUuVVMpLmZvcm1hdChEYXRlKG5vd01zKSkKICAgICAgICB2YWwgZmlsZSA9IEZpbGUoYmFja3Vwc0RpciwgInNuYXBzaG90LSRzdGFtcC56aXAiKQoKICAgICAgICBmaWxlLm91dHB1dFN0cmVhbSgpLnVzZSB7IG91dCAtPgogICAgICAgICAgICB3cml0ZVppcCgKICAgICAgICAgICAgICAgIG91dCA9IG91dCwKICAgICAgICAgICAgICAgIGRvY3MgPSBkb2NzLAogICAgICAgICAgICAgICAgbWFuaWZlc3QgPSBNYW5pZmVzdCgKICAgICAgICAgICAgICAgICAgICBhcHBWZXJzaW9uID0gYXBwVmVyc2lvbiwKICAgICAgICAgICAgICAgICAgICBkb2NGb3JtYXRWZXJzaW9uID0gZG9jRm9ybWF0VmVyc2lvbiwKICAgICAgICAgICAgICAgICAgICBjcmVhdGVkRXBvY2hNcyA9IG5vd01zLAogICAgICAgICAgICAgICAgICAgIGRvY3VtZW50Q291bnQgPSBkb2NzLnNpemUsCiAgICAgICAgICAgICAgICApLAogICAgICAgICAgICApCiAgICAgICAgfQoKICAgICAgICBwcnVuZVNuYXBzaG90cyhiYWNrdXBzRGlyLCBrZWVwKQogICAgICAgIHJldHVybiBmaWxlCiAgICB9CgogICAgaW50ZXJuYWwgZnVuIHBydW5lU25hcHNob3RzKGJhY2t1cHNEaXI6IEZpbGUsIGtlZXA6IEludCkgewogICAgICAgIGJhY2t1cHNEaXIubGlzdEZpbGVzKCkKICAgICAgICAgICAgPy5maWx0ZXIgeyBpdC5pc0ZpbGUgJiYgaXQubmFtZS5zdGFydHNXaXRoKCJzbmFwc2hvdC0iKSAmJiBpdC5leHRlbnNpb24uZXF1YWxzKCJ6aXAiLCBpZ25vcmVDYXNlID0gdHJ1ZSkgfQogICAgICAgICAgICA/LnNvcnRlZEJ5RGVzY2VuZGluZyB7IGl0Lm5hbWUgfSAvLyBzdGFtcC1uYW1lZCDihpIgbGV4aWNvZ3JhcGhpYyA9PSBjaHJvbm9sb2dpY2FsCiAgICAgICAgICAgID8uZHJvcChrZWVwKQogICAgICAgICAgICA/LmZvckVhY2ggeyBydW5DYXRjaGluZyB7IGl0LmRlbGV0ZSgpIH0gfQogICAgfQoKICAgIC8vIOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgAogICAgLy8gU2hhcmVkIGhlbHBlcnMKICAgIC8vIOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgAoKICAgIGZ1biBzaGEyNTZIZXgodGV4dDogU3RyaW5nKTogU3RyaW5nID0KICAgICAgICBNZXNzYWdlRGlnZXN0LmdldEluc3RhbmNlKCJTSEEtMjU2IikKICAgICAgICAgICAgLmRpZ2VzdCh0ZXh0LnRvQnl0ZUFycmF5KENoYXJzZXRzLlVURl84KSkKICAgICAgICAgICAgLmpvaW5Ub1N0cmluZygiIikgeyAiJTAyeCIuZm9ybWF0KGl0KSB9CgogICAgcHJpdmF0ZSBmdW4gc2FuaXRpemVCYXNlTmFtZShyYXc6IFN0cmluZyk6IFN0cmluZyA9CiAgICAgICAgcmF3LnRyaW0oKQogICAgICAgICAgICAucmVwbGFjZShSZWdleCgiXFxzKyIpLCAiICIpCiAgICAgICAgICAgIC5yZXBsYWNlKFJlZ2V4KCJbXFxcXC86Kj9cIjw+fF0iKSwgIl8iKQogICAgICAgICAgICAucmVwbGFjZShSZWdleCgiW1xcdTAwMDAtXFx1MDAxRl0iKSwgIiIpCiAgICAgICAgICAgIC50cmltKCkKCiAgICAvKioKICAgICAqIFJlYWRzIHRoZSBjdXJyZW50IGVudHJ5LCBnaXZpbmcgdXAgKG51bGwpIG9uY2UgaXQgcGFzc2VzIFttYXhdIGRlY29tcHJlc3NlZCBieXRlcy4KICAgICAqCiAgICAgKiBUaGUgY2FwIGxpdmVzIGhlcmUgcmF0aGVyIHRoYW4gb24gYFppcEVudHJ5LnNpemVgIGZvciB0aGUgcmVhc29uIFtNQVhfRU5UUllfQllURVNdCiAgICAgKiByZWNvcmRzOiB0aGUgZGVjbGFyZWQgc2l6ZSBpcyBhYnNlbnQgZnJvbSBzdHJlYW1lZCBlbnRyaWVzLCBzbyBpdCBjYW5ub3QgYmUgdHJ1c3RlZCB0bwogICAgICogZGVjaWRlIGFueXRoaW5nLgogICAgICovCiAgICBwcml2YXRlIGZ1biBaaXBJbnB1dFN0cmVhbS5yZWFkRW50cnlDYXBwZWQobWF4OiBMb25nKTogQnl0ZUFycmF5PyB7CiAgICAgICAgdmFsIG91dCA9IEJ5dGVBcnJheU91dHB1dFN0cmVhbSgpCiAgICAgICAgdmFsIGJ1ZiA9IEJ5dGVBcnJheSg2NCAqIDEwMjQpCiAgICAgICAgdmFyIHRvdGFsID0gMEwKICAgICAgICB3aGlsZSAodHJ1ZSkgewogICAgICAgICAgICB2YWwgbiA9IHJlYWQoYnVmKQogICAgICAgICAgICBpZiAobiA8IDApIGJyZWFrCiAgICAgICAgICAgIHRvdGFsICs9IG4KICAgICAgICAgICAgaWYgKHRvdGFsID4gbWF4KSByZXR1cm4gbnVsbAogICAgICAgICAgICBvdXQud3JpdGUoYnVmLCAwLCBuKQogICAgICAgIH0KICAgICAgICByZXR1cm4gb3V0LnRvQnl0ZUFycmF5KCkKICAgIH0KfQo=
+// app/src/main/java/com/android/shaftschematic/io/ShaftBackup.kt
+package com.android.shaftschematic.io
+
+import com.android.shaftschematic.doc.SHAFT_DOT_EXT
+import com.android.shaftschematic.doc.stripShaftDocExtension
+import java.io.ByteArrayOutputStream
+import kotlinx.serialization.Serializable
+import kotlinx.serialization.json.Json
+import java.io.File
+import java.io.InputStream
+import java.io.OutputStream
+import java.security.MessageDigest
+import java.text.SimpleDateFormat
+import java.util.Date
+import java.util.Locale
+import java.util.zip.ZipEntry
+import java.util.zip.ZipInputStream
+import java.util.zip.ZipOutputStream
+
+/**
+ * ShaftBackup
+ *
+ * Purpose
+ * Zip-based backup/restore of saved shaft documents, plus pre-update snapshots.
+ *
+ * Contract
+ * - Backup zips contain every saved doc under `shafts/<name>` plus a
+ *   `manifest.json` (app version, doc format version, count, timestamp).
+ * - Restore never overwrites an existing document: byte-identical content is
+ *   skipped, a differing collision is renamed `<base> (restored)` / `(restored N)`.
+ * - Entry names from foreign zips are reduced to their basename (zip-slip safe)
+ *   and re-normalized to `.shaft`.
+ * - Stream-based and Android-free so the whole module is JVM unit-testable;
+ *   callers own SAF/ContentResolver plumbing and threading (Dispatchers.IO).
+ */
+object ShaftBackup {
+
+    const val MANIFEST_ENTRY = "manifest.json"
+    const val DOCS_PREFIX = "shafts/"
+
+    /**
+     * Refuse absurd entries so a malformed zip can't balloon memory.
+     *
+     * Enforced on the bytes actually read, never on `ZipEntry.size`: that field is -1 for any
+     * entry written as a stream — which is how `ZipOutputStream` writes them, this app's own
+     * backups included — so a declared-size check silently never fires. A 40 KB zip of
+     * compressible data expands to 40 MB unchecked, and the restore runs on a tablet.
+     */
+    private const val MAX_ENTRY_BYTES = 10L * 1024 * 1024
+
+    /** And a whole-archive budget, so many small entries cannot add up to the same problem. */
+    private const val MAX_TOTAL_BYTES = 200L * 1024 * 1024
+
+    /** A backup of this app cannot legitimately hold more documents than this. */
+    private const val MAX_ENTRIES = 5_000
+
+    private val json = Json { ignoreUnknownKeys = true; encodeDefaults = true }
+
+    @Serializable
+    data class Manifest(
+        val appVersion: String,
+        val docFormatVersion: Int,
+        val createdEpochMs: Long,
+        val documentCount: Int,
+    )
+
+    data class Contents(
+        val manifest: Manifest?,
+        val docs: List<Pair<String, String>>,
+    )
+
+    data class RestoreReport(
+        val restoredCount: Int,
+        val renamedCount: Int,
+        val skippedIdenticalCount: Int,
+        val failedCount: Int,
+    )
+
+    fun defaultBackupFilename(nowMs: Long): String {
+        val stamp = SimpleDateFormat("yyyy-MM-dd", Locale.US).format(Date(nowMs))
+        return "ShaftSchematic-backup-$stamp.zip"
+    }
+
+    /** Writes all [docs] (name → JSON text) plus [manifest] into a zip on [out]. */
+    fun writeZip(out: OutputStream, docs: List<Pair<String, String>>, manifest: Manifest) {
+        ZipOutputStream(out).use { zip ->
+            zip.putNextEntry(ZipEntry(MANIFEST_ENTRY))
+            zip.write(json.encodeToString(Manifest.serializer(), manifest).toByteArray(Charsets.UTF_8))
+            zip.closeEntry()
+
+            for ((name, content) in docs) {
+                zip.putNextEntry(ZipEntry(DOCS_PREFIX + name))
+                zip.write(content.toByteArray(Charsets.UTF_8))
+                zip.closeEntry()
+            }
+        }
+    }
+
+    /**
+     * Reads a backup zip. Tolerant of foreign zips: any `.shaft` entry is accepted
+     * regardless of folder, the manifest is optional, and non-doc entries are ignored.
+     */
+    fun readZip(input: InputStream): Contents {
+        var manifest: Manifest? = null
+        val docs = mutableListOf<Pair<String, String>>()
+
+        var seen = 0
+        var totalBytes = 0L
+
+        ZipInputStream(input).use { zip ->
+            while (true) {
+                val entry = zip.nextEntry ?: break
+                if (entry.isDirectory) continue
+                if (++seen > MAX_ENTRIES) break
+
+                // Basename only: entry paths from untrusted zips must never
+                // influence where a file lands (zip-slip).
+                val baseName = entry.name.substringAfterLast('/').substringAfterLast('\\')
+
+                val isManifest = baseName.equals(MANIFEST_ENTRY, ignoreCase = true)
+                val isDoc = baseName.endsWith(SHAFT_DOT_EXT, ignoreCase = true)
+                if (!(isManifest && manifest == null) && !isDoc) continue
+
+                // An oversize entry is skipped, not fatal: one bad member of an otherwise good
+                // backup must not cost the user the documents beside it.
+                val bytes = zip.readEntryCapped(MAX_ENTRY_BYTES) ?: continue
+                totalBytes += bytes.size
+                if (totalBytes > MAX_TOTAL_BYTES) break
+
+                val text = bytes.toString(Charsets.UTF_8)
+                if (isManifest) {
+                    manifest = runCatching {
+                        json.decodeFromString(Manifest.serializer(), text)
+                    }.getOrNull()
+                } else {
+                    docs += baseName to text
+                }
+            }
+        }
+        return Contents(manifest = manifest, docs = docs)
+    }
+
+    /**
+     * Restores [docs] into [dir] (the internal `shafts/` directory).
+     *
+     * Policy per document:
+     * - [validate] fails → counted failed, nothing written.
+     * - Target exists with identical content → skipped.
+     * - Target exists with different content → saved under `<base> (restored)` /
+     *   `<base> (restored N)`.
+     * - Otherwise saved under its own name.
+     */
+    fun restoreInto(
+        dir: File,
+        docs: List<Pair<String, String>>,
+        validate: (String) -> Boolean,
+    ): RestoreReport {
+        var restored = 0
+        var renamed = 0
+        var skippedIdentical = 0
+        var failed = 0
+
+        for ((rawName, content) in docs) {
+            if (!validate(content)) {
+                failed++
+                continue
+            }
+
+            val base = sanitizeBaseName(stripShaftDocExtension(rawName))
+            if (base.isEmpty()) {
+                failed++
+                continue
+            }
+
+            val target = File(dir, base + SHAFT_DOT_EXT)
+            val finalName: String
+            var wasRenamed = false
+
+            if (!target.exists()) {
+                finalName = target.name
+            } else if (runCatching { target.readText() }.getOrNull() == content) {
+                skippedIdentical++
+                continue
+            } else {
+                var candidate = "$base (restored)"
+                var n = 2
+                while (File(dir, candidate + SHAFT_DOT_EXT).exists()) {
+                    // An existing identical "(restored)" copy also counts as already present.
+                    if (runCatching { File(dir, candidate + SHAFT_DOT_EXT).readText() }.getOrNull() == content) break
+                    candidate = "$base (restored $n)"
+                    n++
+                }
+                if (File(dir, candidate + SHAFT_DOT_EXT).exists()) {
+                    skippedIdentical++
+                    continue
+                }
+                finalName = candidate + SHAFT_DOT_EXT
+                wasRenamed = true
+            }
+
+            val ok = runCatching {
+                InternalStorage.save(dir, finalName, content)
+                true
+            }.getOrDefault(false)
+
+            when {
+                !ok -> failed++
+                wasRenamed -> renamed++
+                else -> restored++
+            }
+        }
+
+        return RestoreReport(
+            restoredCount = restored,
+            renamedCount = renamed,
+            skippedIdenticalCount = skippedIdentical,
+            failedCount = failed,
+        )
+    }
+
+    // ────────────────────────────────────────────────────────────────────────
+    // Pre-update snapshots (internal, automatic)
+    // ────────────────────────────────────────────────────────────────────────
+
+    /**
+     * Zips every saved doc in [shaftsDir] into `[backupsDir]/snapshot-<stamp>.zip`
+     * and prunes the oldest snapshots beyond [keep]. Returns the written file, or
+     * null when there is nothing to snapshot.
+     *
+     * Called once per app-version change, *before* migrations/seeding run, so a
+     * bad update can always be rolled back from the newest snapshot.
+     */
+    fun writeSnapshot(
+        shaftsDir: File,
+        backupsDir: File,
+        appVersion: String,
+        docFormatVersion: Int,
+        nowMs: Long,
+        keep: Int = 3,
+    ): File? {
+        val names = InternalStorage.list(shaftsDir)
+        if (names.isEmpty()) return null
+
+        val docs = names.mapNotNull { name ->
+            runCatching { name to File(shaftsDir, name).readText() }.getOrNull()
+        }
+        if (docs.isEmpty()) return null
+
+        backupsDir.mkdirs()
+        val stamp = SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(Date(nowMs))
+        val file = File(backupsDir, "snapshot-$stamp.zip")
+
+        file.outputStream().use { out ->
+            writeZip(
+                out = out,
+                docs = docs,
+                manifest = Manifest(
+                    appVersion = appVersion,
+                    docFormatVersion = docFormatVersion,
+                    createdEpochMs = nowMs,
+                    documentCount = docs.size,
+                ),
+            )
+        }
+
+        pruneSnapshots(backupsDir, keep)
+        return file
+    }
+
+    internal fun pruneSnapshots(backupsDir: File, keep: Int) {
+        backupsDir.listFiles()
+            ?.filter { it.isFile && it.name.startsWith("snapshot-") && it.extension.equals("zip", ignoreCase = true) }
+            ?.sortedByDescending { it.name } // stamp-named → lexicographic == chronological
+            ?.drop(keep)
+            ?.forEach { runCatching { it.delete() } }
+    }
+
+    // ────────────────────────────────────────────────────────────────────────
+    // Shared helpers
+    // ────────────────────────────────────────────────────────────────────────
+
+    fun sha256Hex(text: String): String =
+        MessageDigest.getInstance("SHA-256")
+            .digest(text.toByteArray(Charsets.UTF_8))
+            .joinToString("") { "%02x".format(it) }
+
+    private fun sanitizeBaseName(raw: String): String =
+        raw.trim()
+            .replace(Regex("\\s+"), " ")
+            .replace(Regex("[\\\\/:*?\"<>|]"), "_")
+            .replace(Regex("[\\u0000-\\u001F]"), "")
+            .trim()
+
+    /**
+     * Reads the current entry, giving up (null) once it passes [max] decompressed bytes.
+     *
+     * The cap lives here rather than on `ZipEntry.size` for the reason [MAX_ENTRY_BYTES]
+     * records: the declared size is absent from streamed entries, so it cannot be trusted to
+     * decide anything.
+     */
+    private fun ZipInputStream.readEntryCapped(max: Long): ByteArray? {
+        val out = ByteArrayOutputStream()
+        val buf = ByteArray(64 * 1024)
+        var total = 0L
+        while (true) {
+            val n = read(buf)
+            if (n < 0) break
+            total += n
+            if (total > max) return null
+            out.write(buf, 0, n)
+        }
+        return out.toByteArray()
+    }
+}

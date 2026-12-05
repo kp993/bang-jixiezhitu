@@ -1,1 +1,88 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5zY3JlZW4KCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uaG9yaXpvbnRhbFNjcm9sbAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5BcnJhbmdlbWVudAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Sb3cKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuZmlsbE1heFdpZHRoCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LnBhZGRpbmcKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuc2l6ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnJlbWVtYmVyU2Nyb2xsU3RhdGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwuaWNvbnMuSWNvbnMKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwuaWNvbnMuZmlsbGVkLkNoZWNrCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5GaWx0ZXJDaGlwCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5GaWx0ZXJDaGlwRGVmYXVsdHMKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkljb24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlRleHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLkFsaWdubWVudAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5wbGF0Zm9ybS50ZXN0VGFnCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuZHAKCi8qKgogKiBXaGljaCB3aG9sZS1zaGFmdCBzaGVldCB0aGUgRmluYWwgcHJldmlldyBzaG93cywgYXMgT05FIGNob2ljZS4KICoKICogSXQgaXMgYSByZWFkaW5nIG9mIHRoZSB0d28gc2Vzc2lvbiBlbGVjdGlvbnMgYGZpbmFsRnVsbExlbmd0aGAgYW5kIGBmaW5hbEJlZm9yZUFmdGVyYCwgbmV2ZXIgYQogKiB0aGlyZCBwaWVjZSBvZiBzdGF0ZTogRnVsbCBsZW5ndGggd2lucyBvdmVyIE9yaWdpbmFsICsgRmluYWwgKGBmaW5hbFNoZWV0S2luZGApLCBzbyB0aGUgcGFpcgogKiBuYW1lcyBleGFjdGx5IHRoZXNlIHRocmVlIHNoZWV0cy4KICovCmludGVybmFsIGVudW0gY2xhc3MgRmluYWxTaGVldENob2ljZSh2YWwgbGFiZWw6IFN0cmluZywgdmFsIHRhZzogU3RyaW5nKSB7CiAgICBGVUxMX0xFTkdUSCgiRnVsbCBsZW5ndGggKyBzY2hlbWF0aWMiLCAiZmluYWxfc2hlZXRfY2hvaWNlX2Z1bGxfbGVuZ3RoIiksCiAgICBCRUZPUkVfQUZURVIoIk9yaWdpbmFsICsgRmluYWwiLCAiZmluYWxfc2hlZXRfY2hvaWNlX2JlZm9yZV9hZnRlciIpLAogICAgRklOQUxfT05MWSgiRmluYWwgb25seSIsICJmaW5hbF9zaGVldF9jaG9pY2VfZmluYWxfb25seSIpLAp9CgovKiogVGhlIGNob2ljZSB0aGUgdHdvIGVsZWN0aW9ucyBhZGQgdXAgdG8uICovCmludGVybmFsIGZ1biBmaW5hbFNoZWV0Q2hvaWNlKGZpbmFsRnVsbExlbmd0aDogQm9vbGVhbiwgZmluYWxCZWZvcmVBZnRlcjogQm9vbGVhbik6IEZpbmFsU2hlZXRDaG9pY2UgPSB3aGVuIHsKICAgIGZpbmFsRnVsbExlbmd0aCAtPiBGaW5hbFNoZWV0Q2hvaWNlLkZVTExfTEVOR1RICiAgICBmaW5hbEJlZm9yZUFmdGVyIC0+IEZpbmFsU2hlZXRDaG9pY2UuQkVGT1JFX0FGVEVSCiAgICBlbHNlIC0+IEZpbmFsU2hlZXRDaG9pY2UuRklOQUxfT05MWQp9CgovKioKICogVGhlIHR3byBlbGVjdGlvbnMgdGhhdCBzZWxlY3QgW2Nob2ljZV0sIGFzIChmaW5hbEZ1bGxMZW5ndGgsIGZpbmFsQmVmb3JlQWZ0ZXIpLiBCb3RoIGFyZQogKiB3cml0dGVuIG9uIGV2ZXJ5IGNob2ljZTogIkZpbmFsIG9ubHkiIGhhcyB0byB0dXJuIE9yaWdpbmFsICsgRmluYWwgb2ZmIGFzIHdlbGwgYXMgRnVsbCBsZW5ndGgsCiAqIG9yIHRoZSBiZWZvcmUvYWZ0ZXIgc2hlZXQgd291bGQgY29tZSB1cCBpbiBwbGFjZSBvZiB0aGUgb25lIGFza2VkIGZvci4KICovCmludGVybmFsIGZ1biBmaW5hbFNoZWV0RWxlY3Rpb25zKGNob2ljZTogRmluYWxTaGVldENob2ljZSk6IFBhaXI8Qm9vbGVhbiwgQm9vbGVhbj4gPSB3aGVuIChjaG9pY2UpIHsKICAgIEZpbmFsU2hlZXRDaG9pY2UuRlVMTF9MRU5HVEggLT4gdHJ1ZSB0byB0cnVlCiAgICBGaW5hbFNoZWV0Q2hvaWNlLkJFRk9SRV9BRlRFUiAtPiBmYWxzZSB0byB0cnVlCiAgICBGaW5hbFNoZWV0Q2hvaWNlLkZJTkFMX09OTFkgLT4gZmFsc2UgdG8gZmFsc2UKfQoKLyoqCiAqIFRoZSBGaW5hbCBwcmV2aWV3J3Mgc2hlZXQgY2hvaWNlLCBpbiBwbGFpbiB2aWV3IGFib3ZlIHRoZSBwYWdlIChvbi1kZXZpY2UgcmVwb3J0OiB0aGUgRnVsbAogKiBsZW5ndGggc2hlZXQgc2F0IGJlaGluZCB0aGUgb3B0aW9ucyBwYW5lbCBhbmQgd2FzIG5vdCBmb3VuZCkuIERpc2FibGVkIHdoaWxlIHJ1bm91dCBidWJibGVzCiAqIGFyZSBlbGVjdGVkIOKAlCB0aGF0IHNoZWV0IHJlcGxhY2VzIGFsbCB0aHJlZS4KICovCkBDb21wb3NhYmxlCmludGVybmFsIGZ1biBGaW5hbFNoZWV0Q2hvaWNlUm93KAogICAgY2hvaWNlOiBGaW5hbFNoZWV0Q2hvaWNlLAogICAgZW5hYmxlZDogQm9vbGVhbiwKICAgIG9uQ2hvb3NlOiAoRmluYWxTaGVldENob2ljZSkgLT4gVW5pdCwKICAgIG1vZGlmaWVyOiBNb2RpZmllciA9IE1vZGlmaWVyLAopIHsKICAgIFJvdygKICAgICAgICBtb2RpZmllciA9IG1vZGlmaWVyCiAgICAgICAgICAgIC5maWxsTWF4V2lkdGgoKQogICAgICAgICAgICAuaG9yaXpvbnRhbFNjcm9sbChyZW1lbWJlclNjcm9sbFN0YXRlKCkpCiAgICAgICAgICAgIC5wYWRkaW5nKGhvcml6b250YWwgPSAxMi5kcCkKICAgICAgICAgICAgLnRlc3RUYWcoImZpbmFsX3NoZWV0X2Nob2ljZV9yb3ciKSwKICAgICAgICBob3Jpem9udGFsQXJyYW5nZW1lbnQgPSBBcnJhbmdlbWVudC5zcGFjZWRCeSg4LmRwKSwKICAgICAgICB2ZXJ0aWNhbEFsaWdubWVudCA9IEFsaWdubWVudC5DZW50ZXJWZXJ0aWNhbGx5LAogICAgKSB7CiAgICAgICAgRmluYWxTaGVldENob2ljZS5lbnRyaWVzLmZvckVhY2ggeyBjIC0+CiAgICAgICAgICAgIHZhbCBzZWxlY3RlZCA9IGVuYWJsZWQgJiYgYyA9PSBjaG9pY2UKICAgICAgICAgICAgRmlsdGVyQ2hpcCgKICAgICAgICAgICAgICAgIHNlbGVjdGVkID0gc2VsZWN0ZWQsCiAgICAgICAgICAgICAgICBlbmFibGVkID0gZW5hYmxlZCwKICAgICAgICAgICAgICAgIG9uQ2xpY2sgPSB7IG9uQ2hvb3NlKGMpIH0sCiAgICAgICAgICAgICAgICBsYWJlbCA9IHsgVGV4dChjLmxhYmVsLCBtYXhMaW5lcyA9IDEpIH0sCiAgICAgICAgICAgICAgICBsZWFkaW5nSWNvbiA9IGlmIChzZWxlY3RlZCkgewogICAgICAgICAgICAgICAgICAgIHsgSWNvbihJY29ucy5GaWxsZWQuQ2hlY2ssIGNvbnRlbnREZXNjcmlwdGlvbiA9IG51bGwsIG1vZGlmaWVyID0gTW9kaWZpZXIuc2l6ZShGaWx0ZXJDaGlwRGVmYXVsdHMuSWNvblNpemUpKSB9CiAgICAgICAgICAgICAgICB9IGVsc2UgbnVsbCwKICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIudGVzdFRhZyhjLnRhZyksCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICB9Cn0K
+package com.android.shaftschematic.ui.screen
+
+import androidx.compose.foundation.horizontalScroll
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Check
+import androidx.compose.material3.FilterChip
+import androidx.compose.material3.FilterChipDefaults
+import androidx.compose.material3.Icon
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.unit.dp
+
+/**
+ * Which whole-shaft sheet the Final preview shows, as ONE choice.
+ *
+ * It is a reading of the two session elections `finalFullLength` and `finalBeforeAfter`, never a
+ * third piece of state: Full length wins over Original + Final (`finalSheetKind`), so the pair
+ * names exactly these three sheets.
+ */
+internal enum class FinalSheetChoice(val label: String, val tag: String) {
+    FULL_LENGTH("Full length + schematic", "final_sheet_choice_full_length"),
+    BEFORE_AFTER("Original + Final", "final_sheet_choice_before_after"),
+    FINAL_ONLY("Final only", "final_sheet_choice_final_only"),
+}
+
+/** The choice the two elections add up to. */
+internal fun finalSheetChoice(finalFullLength: Boolean, finalBeforeAfter: Boolean): FinalSheetChoice = when {
+    finalFullLength -> FinalSheetChoice.FULL_LENGTH
+    finalBeforeAfter -> FinalSheetChoice.BEFORE_AFTER
+    else -> FinalSheetChoice.FINAL_ONLY
+}
+
+/**
+ * The two elections that select [choice], as (finalFullLength, finalBeforeAfter). Both are
+ * written on every choice: "Final only" has to turn Original + Final off as well as Full length,
+ * or the before/after sheet would come up in place of the one asked for.
+ */
+internal fun finalSheetElections(choice: FinalSheetChoice): Pair<Boolean, Boolean> = when (choice) {
+    FinalSheetChoice.FULL_LENGTH -> true to true
+    FinalSheetChoice.BEFORE_AFTER -> false to true
+    FinalSheetChoice.FINAL_ONLY -> false to false
+}
+
+/**
+ * The Final preview's sheet choice, in plain view above the page (on-device report: the Full
+ * length sheet sat behind the options panel and was not found). Disabled while runout bubbles
+ * are elected — that sheet replaces all three.
+ */
+@Composable
+internal fun FinalSheetChoiceRow(
+    choice: FinalSheetChoice,
+    enabled: Boolean,
+    onChoose: (FinalSheetChoice) -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    Row(
+        modifier = modifier
+            .fillMaxWidth()
+            .horizontalScroll(rememberScrollState())
+            .padding(horizontal = 12.dp)
+            .testTag("final_sheet_choice_row"),
+        horizontalArrangement = Arrangement.spacedBy(8.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        FinalSheetChoice.entries.forEach { c ->
+            val selected = enabled && c == choice
+            FilterChip(
+                selected = selected,
+                enabled = enabled,
+                onClick = { onChoose(c) },
+                label = { Text(c.label, maxLines = 1) },
+                leadingIcon = if (selected) {
+                    { Icon(Icons.Filled.Check, contentDescription = null, modifier = Modifier.size(FilterChipDefaults.IconSize)) }
+                } else null,
+                modifier = Modifier.testTag(c.tag),
+            )
+        }
+    }
+}

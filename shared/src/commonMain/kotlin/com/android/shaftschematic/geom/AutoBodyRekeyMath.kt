@@ -1,1 +1,302 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZW9tCgppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuUnVub3V0UmVhZGluZ3MKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLlJ1bm91dFN0YXRpb25QbGFjZW1lbnRzCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbC5TaGFmdFNwZWMKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLldlYXJSZWNvcmQKCi8qKgogKiBBdXRvQm9keVJla2V5TWF0aCDigJQga2VlcHMgdGhlIG1lYXN1cmVtZW50cyByZWNvcmRlZCBvbiBhIGJhcmUtc2hhZnQgKGF1dG8pIGJvZHkgYXR0YWNoZWQgdG8KICogaXQgd2hlbiBhIG5laWdoYm91cmluZyBjb21wb25lbnQgbW92ZXMgb25lIG9mIGl0cyBlbmRzLgogKgogKiBBbiBhdXRvIGJvZHkncyBpZCBJUyBpdHMgc3BhbiAoYGF1dG9fYm9keV88c3RhcnQ+XzxlbmQ+YCksIHNvIGxlbmd0aGVuaW5nIHRoZSBsaW5lciBBRlQgb2YKICogYSBnYXAgYnkgNy8xNiIgZ2l2ZXMgdGhlIGdhcCBhIG5ldyBpZCwgYW5kIGV2ZXJ5IHJlYWRpbmcsIGRyYWdnZWQgc3RhdGlvbiwgY291bnQgb3ZlcnJpZGUsCiAqIHdlYXIgYXJlYSwgcGl0IGFuZCDDmCByZWFkaW5nIGtleWVkIHRvIHRoZSBvbGQgaWQgc3RvcHMgZHJhd2luZyAodGhlIHJlbmRlci1sYXllciBvcnBoYW4gcnVsZSkg4oCUIHRoZQogKiB0eXBlZCBUSVJzIHNpbGVudGx5IGxlYXZlIHRoZSBwcmludGVkIHNoZWV0IChlbXVsYXRvciBRQSkuIFRoZSBpZCBzY2hlbWUgaXRzZWxmIGlzIHN0b3JlZCBpbgogKiBldmVyeSBzYXZlZCBkb2N1bWVudCwgc28gaW5zdGVhZCBvZiBjaGFuZ2luZyBpdCB0aGUgZWRpdG9yJ3MgT05FIG9yaWdpbmFsLXNwZWMgc2VhbSByZW5hbWVzCiAqIHRoZSBrZXlzIHdoZW5ldmVyIGFuIGVkaXQgZ2l2ZXMgYW4gYXV0byBydW4gYSBuZXcgaWQgKFthdXRvQm9keVN1Y2Nlc3NvcnNdICsKICogW0F1dG9LZXllZERhdGEucmVrZXllZEZvcl0pLgogKgogKiBPbmx5IFVOQU1CSUdVT1VTIHN1Y2Nlc3NvcnMgYXJlIGZvbGxvd2VkOiBhIHJ1biBzcGxpdCBpbiB0d28gYnkgYW4gaW5zZXJ0ZWQgY29tcG9uZW50LCBvcgogKiB0d28gcnVucyBtZXJnZWQgYnkgYSByZW1vdmVkIG9uZSwgaGFzIG5vIHNpbmdsZSBhbnN3ZXIsIHNvIGl0cyBkYXRhIHN0YXlzIGtleWVkIHRvIHRoZSBvbGQKICogc3BhbiDigJQgb3JwaGFuZWQgYXQgcmVuZGVyIGV4YWN0bHkgYXMgYmVmb3JlLCByZWNvdmVyYWJsZSBieSBVbmRvLiBUeXBlZCB2YWx1ZXMgKFRJUiwgw5gpIGFyZQogKiBuZXZlciB0b3VjaGVkOyBvbmx5IGtleXMgbW92ZSwgYW5kIGNvbXBvbmVudC1sb2NhbCBheGlhbCBwb3NpdGlvbnMgc2hpZnQgc28gZWFjaCBtYXJrIGtlZXBzCiAqIGl0cyBzaGFmdCBwb3NpdGlvbiAob3IsIG9uIGEgZ2FwIGFuIE9BTCBjaGFuZ2UgbW92ZWQgd2hvbGUsIGl0cyBwbGFjZSBpbiB0aGUgZ2FwKS4KICoKICogQW4gT0FMIGNoYW5nZSBtb3ZlcyBldmVyeSBGV0QtcmVmZXJlbmNlZCBwYXJ0IGJ5IHRoZSBsZW5ndGggZGVsdGEgKGB3aXRoTmV3T2FsYCksIHNvIGEgZ2FwCiAqIGJldHdlZW4gdHdvIG9mIHRoZW0sIG9yIGJldHdlZW4gb25lIGFuZCB0aGUgRldEIGVuZCwgbW92ZXMgV0hPTEU6IGBbYSwgYl1gIOKGkiBgW2EgKyBkLCBiICsgZF1gLgogKiBPbmNlIGB8ZHxgIHJlYWNoZXMgdGhlIGdhcCdzIGxlbmd0aCB0aGUgb2xkIGFuZCBuZXcgc3BhbnMgbm8gbG9uZ2VyIG92ZXJsYXAsIGFuZCBhIGdhcCBuZXh0IHRvCiAqIGl0IG1heSBvdmVybGFwIHRoZSBvbGQgc3BhbiBpbnN0ZWFkLCBzbyBbYXV0b0JvZHlTdWNjZXNzb3JzXSBwYWlycyByaWdpZGx5LXNoaWZ0ZWQgc3BhbnMgZmlyc3QKICogYW5kIG9ubHkgdGhlbiBmYWxscyBiYWNrIHRvIG92ZXJsYXAuCiAqCiAqIFRoZSBzYW1lIHRyYW5zZm9ybSBjYXJyaWVzIGEgYm9keSB0aHJvdWdoIHRoZSB0d28gZXhwbGljaXQgYWN0aW9ucyB0aGF0IHN3YXAgaXRzIGlkZW50aXR5CiAqIHdpdGhvdXQgbW92aW5nIGl0IChbYm9keUlkZW50aXR5U3dhcHNdKTogUFJPTU9USU5HIGEgYmFyZS1zaGFmdCBydW4gKCJFeHBsaWNpdCBib2R5IiDigJQgYSBuZXcKICogc3RvcmVkIGJvZHkgd2l0aCBhIGZyZXNoIGlkIG9uIGV4YWN0bHkgdGhlIHJ1bidzIHNwYW4pIGFuZCBERU1PVElORyBhbiBleHBsaWNpdCBib2R5ICh0aGUgYXV0bwogKiBydW4gdGhhdCB0aGVuIGZpbGxzIGV4YWN0bHkgaXRzIHNwYW4pLiBXaXRob3V0IGl0LCB0aWNraW5nICJFeHBsaWNpdCBib2R5IiB0byBhZGQgYSBrZXl3YXkgdG9vawogKiBldmVyeSByZWFkaW5nIG9uIHRoYXQgcnVuIG9mZiB0aGUgc2hlZXQuCiAqCiAqIFB1cmUg4oCUIG5vIEFuZHJvaWQsIG5vIHJlc29sdmU6IGNhbGxlcnMgaGFuZCBpbiB0aGUgYm9keSBydW5zIGJlZm9yZSBhbmQgYWZ0ZXIgdGhlIGVkaXQuCiAqLwoKLyoqCiAqIEhvdyBjbG9zZWx5IHR3byBib2R5IHNwYW5zIG11c3QgYWdyZWUgdG8gYmUgdGhlIFNBTUUgc3BhbiBhY3Jvc3MgYSBwcm9tb3Rpb24sIGEgZGVtb3Rpb24gb3IKICogYW4gT0FMIGNoYW5nZSdzIHJpZ2lkIHNoaWZ0IOKAlCB0aGUgMC4wMSBtbSBzbG9wIHRoZSBib3VuZHMgY2hlY2tzIGFuZCBbVU5ERVJDVVRfVE9VQ0hfRVBTX01NXQogKiB1c2UsIHdpZGVyIHRoYW4gdGhlIGZsb2F0IG5vaXNlIG9mIGEgc3BhbiByZS1kZXJpdmVkIGFzIGBzdGFydCArIChlbmQg4oiSIHN0YXJ0KWAgb3IgcmUtYW5jaG9yZWQKICogYnkgYHdpdGhOZXdPYWxgIGF0IHNoYWZ0IHNjYWxlLgogKi8KY29uc3QgdmFsIEJPRFlfU1BBTl9NQVRDSF9FUFNfTU06IEZsb2F0ID0gMC4wMWYKCi8qKgogKiBPbmUgYm9keSBjb21wb25lbnQ6IGl0cyByZXNvbHZlZCAoYmFzZSkgaWQgYW5kIGl0cyBzaGFmdC1zcGFjZSBleHRlbnQsIG1tLiBBIGJhcmUtc2hhZnQgcnVuCiAqIGZyb20gYGF1dG9Cb2R5UnVuc2AsIG9yIGFuIGV4cGxpY2l0IGJvZHkncyBzdG9yZWQgc3BhbiBmcm9tIFtzdG9yZWRCb2R5UnVuc10uCiAqLwpkYXRhIGNsYXNzIEF1dG9Cb2R5UnVuKAogICAgdmFsIGlkOiBTdHJpbmcsCiAgICB2YWwgc3RhcnRNbTogRmxvYXQsCiAgICB2YWwgZW5kTW06IEZsb2F0LAogICAgLyoqIE1lYXN1cmVkIGxlbmd0aCDigJQgdGhlIHN1bW1lZCBkcmF3biBydW5zOyBlcXVhbHMgYGVuZE1tIOKIkiBzdGFydE1tYCBmb3Igb25lIHJ1bi4gKi8KICAgIHZhbCBsZW5ndGhNbTogRmxvYXQgPSBlbmRNbSAtIHN0YXJ0TW0sCikKCi8qKgogKiBbb2xkUnVuXSdzIGRhdGEgbm93IGJlbG9uZ3MgdG8gW25ld1J1bl0uIFttb3ZlZFdob2xlXSBtYXJrcyBhIHJ1biB0aGF0IG1vdmVkIHJpZ2lkbHkgd2l0aCB0aGUKICogcGFydHMgYm91bmRpbmcgaXQgKGFuIE9BTCBjaGFuZ2UgY2FycnlpbmcgdHdvIEZXRC1yZWZlcmVuY2VkIG5laWdoYm91cnMpOiBpdHMgbWFya3MgbW92ZSB3aXRoCiAqIGl0IHJhdGhlciB0aGFuIHN0YXlpbmcgYXQgdGhlaXIgb2xkIHNoYWZ0IHBvc2l0aW9uLgogKi8KZGF0YSBjbGFzcyBBdXRvQm9keVN1Y2Nlc3NvcigKICAgIHZhbCBvbGRSdW46IEF1dG9Cb2R5UnVuLAogICAgdmFsIG5ld1J1bjogQXV0b0JvZHlSdW4sCiAgICB2YWwgbW92ZWRXaG9sZTogQm9vbGVhbiA9IGZhbHNlLAopIHsKICAgIC8qKgogICAgICogV2hhdCBhIGNvbXBvbmVudC1sb2NhbCBheGlhbCB2YWx1ZSAobWVhc3VyZWQgZnJvbSB0aGUgQUZUIGVkZ2UpIGdhaW5zLiBGb3IgYSBydW4gd2hvc2UKICAgICAqIGVkZ2UgbW92ZWQgdW5kZXIgaXQsIGBvbGRTdGFydCDiiJIgbmV3U3RhcnRgLCBzbyB0aGUgdmFsdWUgc3RheXMgYXQgdGhlIHNhbWUgU0hBRlQgcG9zaXRpb24uCiAgICAgKiBGb3IgYSBydW4gdGhhdCBbbW92ZWRXaG9sZV0sIDA6IHRoZSBnYXAgYW5kIHRoZSBwYXJ0cyBib3VuZGluZyBpdCBtb3ZlZCB0b2dldGhlciwgc28gZWFjaAogICAgICogbWFyayBrZWVwcyBpdHMgcGxhY2UgaW4gdGhlIGdhcCDigJQgaG9sZGluZyB0aGUgc2hhZnQgcG9zaXRpb24gaW5zdGVhZCB3b3VsZCBsZWF2ZSBldmVyeSBtYXJrCiAgICAgKiBvdXRzaWRlIGEgZ2FwIHNoaWZ0ZWQgYnkgbW9yZSB0aGFuIGl0cyBvd24gbGVuZ3RoLgogICAgICovCiAgICB2YWwgYXhpYWxTaGlmdE1tOiBGbG9hdCBnZXQoKSA9IGlmIChtb3ZlZFdob2xlKSAwZiBlbHNlIG9sZFJ1bi5zdGFydE1tIC0gbmV3UnVuLnN0YXJ0TW0KfQoKcHJpdmF0ZSBmdW4gQXV0b0JvZHlSdW4ub3ZlcmxhcHMob3RoZXI6IEF1dG9Cb2R5UnVuKTogQm9vbGVhbiA9CiAgICBzdGFydE1tIDwgb3RoZXIuZW5kTW0gJiYgb3RoZXIuc3RhcnRNbSA8IGVuZE1tCgovKioKICogVGhlIGF1dG8gcnVucyB3aG9zZSBpZCBjaGFuZ2VkIHVuZGVyIG9uZSBlZGl0LCBwYWlyZWQgd2l0aCB0aGUgcnVuIHRoYXQgaW5oZXJpdHMgdGhlaXIgZGF0YS4KICoKICogVHdvIHBhc3NlcyBvdmVyIHRoZSBydW5zIG9mIFtiZWZvcmVdIHdob3NlIGlkIG5vIGxvbmdlciByZXNvbHZlcyBpbiBbYWZ0ZXJdICgidmFuaXNoZWQiKSBhbmQKICogdGhlIHJ1bnMgb2YgW2FmdGVyXSB0aGF0IGFyZSBORVcgaWRzLCBhYnNlbnQgZnJvbSBbYmVmb3JlXSAoImZyZXNoIik6CiAqIDEuIFJJR0lEIFNISUZULCBvbmx5IHdoZW4gW3NoaWZ0TW1dIOKJoCAwICh0aGUgT0FMIGRlbHRhIG9mIGFuIE9BTCBjaGFuZ2U7IDAgZm9yIGV2ZXJ5IG90aGVyCiAqICAgIGVkaXQpOiBhIHZhbmlzaGVkIGBbYSwgYl1gIHBhaXJzIHdpdGggdGhlIHNpbmdsZSBmcmVzaCBydW4gZXF1YWwgdG8gYFthICsgc2hpZnRNbSwKICogICAgYiArIHNoaWZ0TW1dYCB3aXRoaW4gW0JPRFlfU1BBTl9NQVRDSF9FUFNfTU1dLCBvbmUtdG8tb25lIGJvdGggd2F5cy4gU3VjaCBhIHBhaXIKICogICAgW0F1dG9Cb2R5U3VjY2Vzc29yLm1vdmVkV2hvbGVdLgogKiAyLiBPVkVSTEFQLCBvdmVyIHRoZSBydW5zIG5laXRoZXIgc2lkZSBjbGFpbWVkIGluIHBhc3MgMTogdGhlIHN1Y2Nlc3NvciBpcyB0aGUgc2luZ2xlIGZyZXNoCiAqICAgIHJ1biB0aGF0IG92ZXJsYXBzIHRoZSB2YW5pc2hlZCBvbmUgYW5kIG92ZXJsYXBzIG5vIG90aGVyIHVuY2xhaW1lZCB2YW5pc2hlZCBydW4uIE5vCiAqICAgIG92ZXJsYXBwaW5nIHJ1biAodGhlIGdhcCB3YXMgZmlsbGVkKSwgdHdvIGNhbmRpZGF0ZXMgKGEgc3BsaXQpLCBvciBhIGNhbmRpZGF0ZSBzaGFyZWQgd2l0aAogKiAgICBhbm90aGVyIHZhbmlzaGVkIHJ1biAoYSBtZXJnZSkgbWFwcyB0byBub3RoaW5nLgogKgogKiBUaGUgcmVzdWx0IGlzIHRoZXJlZm9yZSBvbmUtdG8tb25lLCBhbmQgd2l0aCBbc2hpZnRNbV0gPSAwIGl0IGlzIHRoZSBvdmVybGFwIHBhc3MgYWxvbmUuCiAqLwpmdW4gYXV0b0JvZHlTdWNjZXNzb3JzKAogICAgYmVmb3JlOiBMaXN0PEF1dG9Cb2R5UnVuPiwKICAgIGFmdGVyOiBMaXN0PEF1dG9Cb2R5UnVuPiwKICAgIHNoaWZ0TW06IEZsb2F0ID0gMGYsCik6IExpc3Q8QXV0b0JvZHlTdWNjZXNzb3I+IHsKICAgIHZhbCBiZWZvcmVJZHMgPSBiZWZvcmUubWFwVG8oSGFzaFNldCgpKSB7IGl0LmlkIH0KICAgIHZhbCBhZnRlcklkcyA9IGFmdGVyLm1hcFRvKEhhc2hTZXQoKSkgeyBpdC5pZCB9CiAgICB2YWwgdmFuaXNoZWQgPSBiZWZvcmUuZmlsdGVyIHsgaXQuaWQgIWluIGFmdGVySWRzIH0KICAgIGlmICh2YW5pc2hlZC5pc0VtcHR5KCkpIHJldHVybiBlbXB0eUxpc3QoKQogICAgdmFsIGZyZXNoID0gYWZ0ZXIuZmlsdGVyIHsgaXQuaWQgIWluIGJlZm9yZUlkcyB9CiAgICBpZiAoZnJlc2guaXNFbXB0eSgpKSByZXR1cm4gZW1wdHlMaXN0KCkKCiAgICB2YWwgcmlnaWQgPSBpZiAoc2hpZnRNbSA9PSAwZikgZW1wdHlMaXN0KCkgZWxzZSB7CiAgICAgICAgZnVuIEF1dG9Cb2R5UnVuLnNoaWZ0ZWQoKSA9IGNvcHkoc3RhcnRNbSA9IHN0YXJ0TW0gKyBzaGlmdE1tLCBlbmRNbSA9IGVuZE1tICsgc2hpZnRNbSkKICAgICAgICB2YW5pc2hlZC5tYXBOb3ROdWxsIHsgb2xkIC0+CiAgICAgICAgICAgIHZhbCBtb3ZlZCA9IG9sZC5zaGlmdGVkKCkKICAgICAgICAgICAgdmFsIGNhbmRpZGF0ZSA9IGZyZXNoLmZpbHRlciB7IGl0LnNhbWVTcGFuKG1vdmVkLCBCT0RZX1NQQU5fTUFUQ0hfRVBTX01NKSB9LnNpbmdsZU9yTnVsbCgpCiAgICAgICAgICAgICAgICA/OiByZXR1cm5AbWFwTm90TnVsbCBudWxsCiAgICAgICAgICAgIGlmICh2YW5pc2hlZC5jb3VudCB7IGl0LnNoaWZ0ZWQoKS5zYW1lU3BhbihjYW5kaWRhdGUsIEJPRFlfU1BBTl9NQVRDSF9FUFNfTU0pIH0gIT0gMSkgewogICAgICAgICAgICAgICAgcmV0dXJuQG1hcE5vdE51bGwgbnVsbAogICAgICAgICAgICB9CiAgICAgICAgICAgIEF1dG9Cb2R5U3VjY2Vzc29yKG9sZCwgY2FuZGlkYXRlLCBtb3ZlZFdob2xlID0gdHJ1ZSkKICAgICAgICB9CiAgICB9CiAgICB2YWwgY2xhaW1lZE9sZCA9IHJpZ2lkLm1hcFRvKEhhc2hTZXQoKSkgeyBpdC5vbGRSdW4uaWQgfQogICAgdmFsIGNsYWltZWROZXcgPSByaWdpZC5tYXBUbyhIYXNoU2V0KCkpIHsgaXQubmV3UnVuLmlkIH0KICAgIHZhbCBvcGVuVmFuaXNoZWQgPSB2YW5pc2hlZC5maWx0ZXIgeyBpdC5pZCAhaW4gY2xhaW1lZE9sZCB9CiAgICB2YWwgb3BlbkZyZXNoID0gZnJlc2guZmlsdGVyIHsgaXQuaWQgIWluIGNsYWltZWROZXcgfQoKICAgIHJldHVybiByaWdpZCArIG9wZW5WYW5pc2hlZC5tYXBOb3ROdWxsIHsgb2xkIC0+CiAgICAgICAgdmFsIGNhbmRpZGF0ZSA9IG9wZW5GcmVzaC5maWx0ZXIgeyBpdC5vdmVybGFwcyhvbGQpIH0uc2luZ2xlT3JOdWxsKCkgPzogcmV0dXJuQG1hcE5vdE51bGwgbnVsbAogICAgICAgIGlmIChvcGVuVmFuaXNoZWQuY291bnQgeyBpdC5vdmVybGFwcyhjYW5kaWRhdGUpIH0gIT0gMSkgcmV0dXJuQG1hcE5vdE51bGwgbnVsbAogICAgICAgIEF1dG9Cb2R5U3VjY2Vzc29yKG9sZCwgY2FuZGlkYXRlKQogICAgfQp9Cgpwcml2YXRlIGZ1biBBdXRvQm9keVJ1bi5zYW1lU3BhbihvdGhlcjogQXV0b0JvZHlSdW4sIGVwc01tOiBGbG9hdCk6IEJvb2xlYW4gPQogICAga290bGluLm1hdGguYWJzKHN0YXJ0TW0gLSBvdGhlci5zdGFydE1tKSA8PSBlcHNNbSAmJiBrb3RsaW4ubWF0aC5hYnMoZW5kTW0gLSBvdGhlci5lbmRNbSkgPD0gZXBzTW0KCi8qKgogKiBCb2RpZXMgd2hvc2UgaWRlbnRpdHkgYW4gZWRpdCBzd2FwcGVkIHdpdGhvdXQgbW92aW5nIHRoZW0sIHBhaXJlZCB3aXRoIHRoZSBib2R5IHRoYXQgdGFrZXMKICogb3ZlciB0aGVpciBkYXRhOgogKiAtIFBST01PVElPTiDigJQgYW4gYXV0byBydW4gdGhhdCB2YW5pc2hlZCwgYW5kIGEgTkVXIGV4cGxpY2l0IGJvZHkgKGFic2VudCBmcm9tCiAqICAgW2V4cGxpY2l0QmVmb3JlXSkgd2hvc2Ugc3RvcmVkIHNwYW4gaXMgdGhhdCBydW4ncyBzcGFuOwogKiAtIERFTU9USU9OIOKAlCBhbiBleHBsaWNpdCBib2R5IHRoYXQgd2FzIHJlbW92ZWQsIGFuZCBhIE5FVyBhdXRvIHJ1biAoYWJzZW50IGZyb20gW2F1dG9CZWZvcmVdKQogKiAgIHRoYXQgbm93IG9jY3VwaWVzIGV4YWN0bHkgaXRzIHN0b3JlZCBzcGFuLgogKgogKiBTcGFucyBtYXRjaCB3aXRoaW4gW2Vwc01tXS4gQSBwYXJ0bmVyIHNoYXJlZCBieSB0d28gY2FuZGlkYXRlcywgb3IgdHdvIHBhcnRuZXJzIGZvciBvbmUsCiAqIHBhaXJzIG5vdGhpbmcuIFtleHBsaWNpdEJlZm9yZV0vW2V4cGxpY2l0QWZ0ZXJdIGFyZSB0aGUgU1RPUkVEIGV4cGxpY2l0IGJvZGllcyAoW3N0b3JlZEJvZHlSdW5zXSkuCiAqLwpmdW4gYm9keUlkZW50aXR5U3dhcHMoCiAgICBhdXRvQmVmb3JlOiBMaXN0PEF1dG9Cb2R5UnVuPiwKICAgIGF1dG9BZnRlcjogTGlzdDxBdXRvQm9keVJ1bj4sCiAgICBleHBsaWNpdEJlZm9yZTogTGlzdDxBdXRvQm9keVJ1bj4sCiAgICBleHBsaWNpdEFmdGVyOiBMaXN0PEF1dG9Cb2R5UnVuPiwKICAgIGVwc01tOiBGbG9hdCA9IEJPRFlfU1BBTl9NQVRDSF9FUFNfTU0sCik6IExpc3Q8QXV0b0JvZHlTdWNjZXNzb3I+IHsKICAgIGZ1biBwYWlycyhnb25lOiBMaXN0PEF1dG9Cb2R5UnVuPiwgYXJyaXZlZDogTGlzdDxBdXRvQm9keVJ1bj4pOiBMaXN0PEF1dG9Cb2R5U3VjY2Vzc29yPiA9CiAgICAgICAgZ29uZS5tYXBOb3ROdWxsIHsgb2xkIC0+CiAgICAgICAgICAgIHZhbCBwYXJ0bmVyID0gYXJyaXZlZC5maWx0ZXIgeyBpdC5zYW1lU3BhbihvbGQsIGVwc01tKSB9LnNpbmdsZU9yTnVsbCgpID86IHJldHVybkBtYXBOb3ROdWxsIG51bGwKICAgICAgICAgICAgaWYgKGdvbmUuY291bnQgeyBpdC5zYW1lU3BhbihwYXJ0bmVyLCBlcHNNbSkgfSAhPSAxKSByZXR1cm5AbWFwTm90TnVsbCBudWxsCiAgICAgICAgICAgIEF1dG9Cb2R5U3VjY2Vzc29yKG9sZCwgcGFydG5lcikKICAgICAgICB9CgogICAgdmFsIGF1dG9BZnRlcklkcyA9IGF1dG9BZnRlci5tYXBUbyhIYXNoU2V0KCkpIHsgaXQuaWQgfQogICAgdmFsIGF1dG9CZWZvcmVJZHMgPSBhdXRvQmVmb3JlLm1hcFRvKEhhc2hTZXQoKSkgeyBpdC5pZCB9CiAgICB2YWwgZXhwbGljaXRBZnRlcklkcyA9IGV4cGxpY2l0QWZ0ZXIubWFwVG8oSGFzaFNldCgpKSB7IGl0LmlkIH0KICAgIHZhbCBleHBsaWNpdEJlZm9yZUlkcyA9IGV4cGxpY2l0QmVmb3JlLm1hcFRvKEhhc2hTZXQoKSkgeyBpdC5pZCB9CiAgICB2YWwgcHJvbW90aW9ucyA9IHBhaXJzKAogICAgICAgIGdvbmUgPSBhdXRvQmVmb3JlLmZpbHRlciB7IGl0LmlkICFpbiBhdXRvQWZ0ZXJJZHMgfSwKICAgICAgICBhcnJpdmVkID0gZXhwbGljaXRBZnRlci5maWx0ZXIgeyBpdC5pZCAhaW4gZXhwbGljaXRCZWZvcmVJZHMgfSwKICAgICkKICAgIHZhbCBkZW1vdGlvbnMgPSBwYWlycygKICAgICAgICBnb25lID0gZXhwbGljaXRCZWZvcmUuZmlsdGVyIHsgaXQuaWQgIWluIGV4cGxpY2l0QWZ0ZXJJZHMgfSwKICAgICAgICBhcnJpdmVkID0gYXV0b0FmdGVyLmZpbHRlciB7IGl0LmlkICFpbiBhdXRvQmVmb3JlSWRzIH0sCiAgICApCiAgICByZXR1cm4gcHJvbW90aW9ucyArIGRlbW90aW9ucwp9CgovKioKICogRXZlcnkgc3VjY2Vzc29yIG9uZSBlZGl0IHByb2R1Y2VkOiBhdXRvIHJ1bnMgcmUtaWRlbnRpZmllZCBieSBhIG5laWdoYm91cidzIGVkaXQKICogKFthdXRvQm9keVN1Y2Nlc3NvcnNdKSBhbmQgYm9kaWVzIHByb21vdGVkIG9yIGRlbW90ZWQgaW4gcGxhY2UgKFtib2R5SWRlbnRpdHlTd2Fwc10pLiBBbiBpZAogKiB0aGF0IGJvdGggd291bGQgY2xhaW0g4oCUIGFzIG9sZCBvciBhcyBuZXcg4oCUIHBhaXJzIG5vdGhpbmcsIHNvIHRoZSByZXN1bHQgc3RheXMgb25lLXRvLW9uZS4KICovCmZ1biBib2R5S2V5U3VjY2Vzc29ycygKICAgIGF1dG9CZWZvcmU6IExpc3Q8QXV0b0JvZHlSdW4+LAogICAgYXV0b0FmdGVyOiBMaXN0PEF1dG9Cb2R5UnVuPiwKICAgIGV4cGxpY2l0QmVmb3JlOiBMaXN0PEF1dG9Cb2R5UnVuPiwKICAgIGV4cGxpY2l0QWZ0ZXI6IExpc3Q8QXV0b0JvZHlSdW4+LAogICAgLyoqIFRoZSBlZGl0J3MgT0FMIGRlbHRhIChgYWZ0ZXIg4oiSIGJlZm9yZWApLCBmb3IgW2F1dG9Cb2R5U3VjY2Vzc29yc10nIHJpZ2lkLXNoaWZ0IHBhc3MuICovCiAgICBzaGlmdE1tOiBGbG9hdCA9IDBmLAopOiBMaXN0PEF1dG9Cb2R5U3VjY2Vzc29yPiB7CiAgICB2YWwgYWxsID0gYXV0b0JvZHlTdWNjZXNzb3JzKGF1dG9CZWZvcmUsIGF1dG9BZnRlciwgc2hpZnRNbSkgKwogICAgICAgIGJvZHlJZGVudGl0eVN3YXBzKGF1dG9CZWZvcmUsIGF1dG9BZnRlciwgZXhwbGljaXRCZWZvcmUsIGV4cGxpY2l0QWZ0ZXIpCiAgICB2YWwgb2xkQ291bnRzID0gYWxsLmdyb3VwaW5nQnkgeyBpdC5vbGRSdW4uaWQgfS5lYWNoQ291bnQoKQogICAgdmFsIG5ld0NvdW50cyA9IGFsbC5ncm91cGluZ0J5IHsgaXQubmV3UnVuLmlkIH0uZWFjaENvdW50KCkKICAgIHJldHVybiBhbGwuZmlsdGVyIHsgb2xkQ291bnRzW2l0Lm9sZFJ1bi5pZF0gPT0gMSAmJiBuZXdDb3VudHNbaXQubmV3UnVuLmlkXSA9PSAxIH0KfQoKLyoqIFRoZSBleHBsaWNpdCBib2RpZXMgb2YgW3NwZWNdIGFzIGJvZHkgcnVucyDigJQgdGhlaXIgU1RPUkVEIHNwYW5zLCBrZXllZCBieSB0aGVpciBpZHMuICovCmZ1biBzdG9yZWRCb2R5UnVucyhzcGVjOiBTaGFmdFNwZWMpOiBMaXN0PEF1dG9Cb2R5UnVuPiA9CiAgICBzcGVjLmJvZGllcy5tYXAgeyBBdXRvQm9keVJ1bihpdC5pZCwgaXQuc3RhcnRGcm9tQWZ0TW0sIGl0LnN0YXJ0RnJvbUFmdE1tICsgaXQubGVuZ3RoTW0pIH0KCi8qKgogKiBFdmVyeSBkb2N1bWVudCBjb2xsZWN0aW9uIGtleWVkIGJ5IGEgcmVzb2x2ZWQgY29tcG9uZW50IGlkIHRoYXQgY2FuIG5hbWUgYW4gYXV0byBib2R5LgogKiAoYHVuaXRfb3ZlcnJpZGVzYCBpcyBub3QgaGVyZTogdGhlICJQcmludHMgaW4iIGNoaXAgbGl2ZXMgb24gZXhwbGljaXQgY2FyZHMgb25seSwgc28gbm8gYXV0bwogKiBpZCBldmVyIHJlYWNoZXMgaXQuKQogKi8KZGF0YSBjbGFzcyBBdXRvS2V5ZWREYXRhKAogICAgdmFsIHJlYWRpbmdzOiBSdW5vdXRSZWFkaW5ncyA9IFJ1bm91dFJlYWRpbmdzKCksCiAgICB2YWwgcGxhY2VtZW50czogUnVub3V0U3RhdGlvblBsYWNlbWVudHMgPSBSdW5vdXRTdGF0aW9uUGxhY2VtZW50cygpLAogICAgdmFsIHN0YXRpb25Db3VudE92ZXJyaWRlczogTWFwPFN0cmluZywgSW50PiA9IGVtcHR5TWFwKCksCiAgICB2YWwgd2VhclJlY29yZDogV2VhclJlY29yZCA9IFdlYXJSZWNvcmQoKSwKKSB7CiAgICAvKiogRXZlcnkgY29tcG9uZW50IGlkIHRoaXMgZGF0YSBuYW1lcy4gKi8KICAgIGZ1biByZWZlcmVuY2VkSWRzKCk6IFNldDxTdHJpbmc+ID0gYnVpbGRTZXQgewogICAgICAgIHJlYWRpbmdzLnJlYWRpbmdzLmZvckVhY2ggeyBhZGQoaXQuY29tcG9uZW50SWQpIH0KICAgICAgICBwbGFjZW1lbnRzLnBsYWNlbWVudHMuZm9yRWFjaCB7IGFkZChpdC5jb21wb25lbnRJZCkgfQogICAgICAgIGFkZEFsbChzdGF0aW9uQ291bnRPdmVycmlkZXMua2V5cykKICAgICAgICB3ZWFyUmVjb3JkLnNwb3RzLmZvckVhY2ggeyBhZGQoaXQubGluZXJJZCkgfQogICAgICAgIHdlYXJSZWNvcmQucGl0cy5mb3JFYWNoIHsgYWRkKGl0LmNvbXBvbmVudElkKSB9CiAgICAgICAgd2VhclJlY29yZC5kaWFSZWFkaW5ncy5mb3JFYWNoIHsgYWRkKGl0LmNvbXBvbmVudElkKSB9CiAgICAgICAgd2VhclJlY29yZC5zdHJpcENvbXBvbmVudElkcz8ubGV0IHsgYWRkQWxsKGl0KSB9CiAgICB9CgogICAgLyoqCiAgICAgKiBUaGlzIGRhdGEgd2l0aCBlYWNoIHN1Y2Nlc3NvcidzIGtleXMgcmVuYW1lZCBvbGQg4oaSIG5ldy4KICAgICAqCiAgICAgKiAtIENvbXBvbmVudC1sb2NhbCBheGlhbCB2YWx1ZXMgKGRyYWdnZWQgc3RhdGlvbnMsIHdlYXItYXJlYSBzdGFydHMsIHBpdHMsIMOYIHJlYWRpbmdzKSBzaGlmdCBieQogICAgICogICBbQXV0b0JvZHlTdWNjZXNzb3IuYXhpYWxTaGlmdE1tXSBzbyBlYWNoIHN0YXlzIGF0IHRoZSBzYW1lIHNoYWZ0IHBvc2l0aW9uLiBBIHZhbHVlIHRoZQogICAgICogICBzaGlmdCBsZWF2ZXMgb3V0c2lkZSB0aGUgbmV3IHNwYW4gaXMgc3RvcmVkIGFzLWlzOiB0aGUgcmVuZGVyIGxheWVyIGFscmVhZHkgcHVsbHMgYQogICAgICogICBzdHJhbmRlZCBzdGF0aW9uIG9udG8gaXRzIHJ1biBhbmQgc2tpcHMgd2hhdCBkb2VzIG5vdCBmaXQ7IHN0b3JhZ2UgaXMgbmV2ZXIgY2xhbXBlZC4KICAgICAqIC0gQSBib2R5IHdob3NlIHN0YXRpb24gY291bnQgaXMgREVSSVZFRCAobm8gb3ZlcnJpZGUpIGFuZCB0aGF0IGNhcnJpZXMgcmVhZGluZ3Mgb3IKICAgICAqICAgZHJhZ2dlZCBzdGF0aW9ucyBrZWVwcyBpdHMgb2xkIGNvdW50IGFzIGFuIG92ZXJyaWRlIHdoZW4gdGhlIG5ldyBsZW5ndGggd291bGQgZGVyaXZlIGEKICAgICAqICAgZGlmZmVyZW50IG9uZSDigJQgcmVhZGluZ3MgYXJlIGtleWVkIGJ5IHN0YXRpb24gaW5kZXgsIHNvIGEgY291bnQgY2hhbmdlIHdvdWxkIHNsaWRlIGV2ZXJ5CiAgICAgKiAgIHR5cGVkIFRJUiBvbnRvIGFub3RoZXIgYnViYmxlICh0aGUgYGZyZWV6ZUxlZ2FjeVN0YXRpb25Db3VudHNgIHJlYXNvbmluZykuCiAgICAgKiAtIEEgc3VjY2Vzc29yIHdob3NlIG5ldyBpZCB0aGlzIGRhdGEgYWxyZWFkeSBuYW1lcyAoc3RhbGUga2V5cyBmcm9tIGFuIGVhcmxpZXIgc3RhdGUpIGlzCiAgICAgKiAgIHNraXBwZWQgcmF0aGVyIHRoYW4gbWVyZ2VkOiBtZXJnaW5nIHdvdWxkIHB1dCB0d28gc2V0cyBvZiB2YWx1ZXMgdW5kZXIgb25lIGtleSwgYW5kCiAgICAgKiAgIGRpc2NhcmRpbmcgZWl0aGVyIHdvdWxkIGRlbGV0ZSB0eXBlZCBtZWFzdXJlbWVudHMuCiAgICAgKi8KICAgIGZ1biByZWtleWVkRm9yKHN1Y2Nlc3NvcnM6IExpc3Q8QXV0b0JvZHlTdWNjZXNzb3I+KTogQXV0b0tleWVkRGF0YSB7CiAgICAgICAgaWYgKHN1Y2Nlc3NvcnMuaXNFbXB0eSgpKSByZXR1cm4gdGhpcwogICAgICAgIHZhbCB1c2VkID0gcmVmZXJlbmNlZElkcygpCiAgICAgICAgdmFsIGFwcGxpY2FibGUgPSBzdWNjZXNzb3JzLmZpbHRlciB7IGl0Lm9sZFJ1bi5pZCBpbiB1c2VkICYmIGl0Lm5ld1J1bi5pZCAhaW4gdXNlZCB9CiAgICAgICAgaWYgKGFwcGxpY2FibGUuaXNFbXB0eSgpKSByZXR1cm4gdGhpcwogICAgICAgIHZhbCBieU9sZCA9IGFwcGxpY2FibGUuYXNzb2NpYXRlQnkgeyBpdC5vbGRSdW4uaWQgfQoKICAgICAgICB2YWwgb3ZlcnJpZGVzID0gc3RhdGlvbkNvdW50T3ZlcnJpZGVzLnRvTXV0YWJsZU1hcCgpCiAgICAgICAgZm9yIChzIGluIGFwcGxpY2FibGUpIHsKICAgICAgICAgICAgdmFsIG9sZElkID0gcy5vbGRSdW4uaWQKICAgICAgICAgICAgdmFsIG5ld0lkID0gcy5uZXdSdW4uaWQKICAgICAgICAgICAgdmFsIGV4aXN0aW5nID0gb3ZlcnJpZGVzLnJlbW92ZShvbGRJZCkKICAgICAgICAgICAgaWYgKGV4aXN0aW5nICE9IG51bGwpIHsKICAgICAgICAgICAgICAgIG92ZXJyaWRlc1tuZXdJZF0gPSBleGlzdGluZwogICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgfQogICAgICAgICAgICB2YWwgaGFzU3RhdGlvbkRhdGEgPSByZWFkaW5ncy5yZWFkaW5ncy5hbnkgeyBpdC5jb21wb25lbnRJZCA9PSBvbGRJZCB9IHx8CiAgICAgICAgICAgICAgICBwbGFjZW1lbnRzLnBsYWNlbWVudHMuYW55IHsgaXQuY29tcG9uZW50SWQgPT0gb2xkSWQgfQogICAgICAgICAgICBpZiAoIWhhc1N0YXRpb25EYXRhKSBjb250aW51ZQogICAgICAgICAgICB2YWwgb2xkQ291bnQgPSBkZWZhdWx0U3RhdGlvbkNvdW50KFJ1bm91dENvbXBvbmVudEtpbmQuQk9EWSwgcy5vbGRSdW4ubGVuZ3RoTW0pCiAgICAgICAgICAgIHZhbCBuZXdDb3VudCA9IGRlZmF1bHRTdGF0aW9uQ291bnQoUnVub3V0Q29tcG9uZW50S2luZC5CT0RZLCBzLm5ld1J1bi5sZW5ndGhNbSkKICAgICAgICAgICAgaWYgKG9sZENvdW50ICE9IG5ld0NvdW50KSBvdmVycmlkZXNbbmV3SWRdID0gb2xkQ291bnQKICAgICAgICB9CgogICAgICAgIHJldHVybiBBdXRvS2V5ZWREYXRhKAogICAgICAgICAgICByZWFkaW5ncyA9IFJ1bm91dFJlYWRpbmdzKAogICAgICAgICAgICAgICAgcmVhZGluZ3MucmVhZGluZ3MubWFwIHsgciAtPgogICAgICAgICAgICAgICAgICAgIGJ5T2xkW3IuY29tcG9uZW50SWRdPy5sZXQgeyByLmNvcHkoY29tcG9uZW50SWQgPSBpdC5uZXdSdW4uaWQpIH0gPzogcgogICAgICAgICAgICAgICAgfQogICAgICAgICAgICApLAogICAgICAgICAgICBwbGFjZW1lbnRzID0gUnVub3V0U3RhdGlvblBsYWNlbWVudHMoCiAgICAgICAgICAgICAgICBwbGFjZW1lbnRzLnBsYWNlbWVudHMubWFwIHsgcCAtPgogICAgICAgICAgICAgICAgICAgIGJ5T2xkW3AuY29tcG9uZW50SWRdPy5sZXQgewogICAgICAgICAgICAgICAgICAgICAgICBwLmNvcHkoY29tcG9uZW50SWQgPSBpdC5uZXdSdW4uaWQsIGF4aWFsTW0gPSBwLmF4aWFsTW0gKyBpdC5heGlhbFNoaWZ0TW0pCiAgICAgICAgICAgICAgICAgICAgfSA/OiBwCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICksCiAgICAgICAgICAgIHN0YXRpb25Db3VudE92ZXJyaWRlcyA9IG92ZXJyaWRlcywKICAgICAgICAgICAgd2VhclJlY29yZCA9IHdlYXJSZWNvcmQuY29weSgKICAgICAgICAgICAgICAgIC8vIEEgd2VhciBhcmVhJ3MgaG9zdC1sb2NhbCBzdGFydCBzaGlmdHMgbGlrZSBhIHBpdCdzIHBvc2l0aW9uOyBpdHMgbGVuZ3RoIGlzCiAgICAgICAgICAgICAgICAvLyB0aGUgdXNlcidzIGFuZCBuZXZlciBjaGFuZ2VzLiBMaW5lci1ob3N0ZWQgYXJlYXMgbmFtZSBubyBib2R5IGFuZCBwYXNzIHRocm91Z2guCiAgICAgICAgICAgICAgICBzcG90cyA9IHdlYXJSZWNvcmQuc3BvdHMubWFwIHsgcyAtPgogICAgICAgICAgICAgICAgICAgIGJ5T2xkW3MubGluZXJJZF0/LmxldCB7CiAgICAgICAgICAgICAgICAgICAgICAgIHMuY29weShsaW5lcklkID0gaXQubmV3UnVuLmlkLCBzdGFydE1tID0gcy5zdGFydE1tICsgaXQuYXhpYWxTaGlmdE1tKQogICAgICAgICAgICAgICAgICAgIH0gPzogcwogICAgICAgICAgICAgICAgfSwKICAgICAgICAgICAgICAgIHBpdHMgPSB3ZWFyUmVjb3JkLnBpdHMubWFwIHsgcCAtPgogICAgICAgICAgICAgICAgICAgIGJ5T2xkW3AuY29tcG9uZW50SWRdPy5sZXQgewogICAgICAgICAgICAgICAgICAgICAgICBwLmNvcHkoY29tcG9uZW50SWQgPSBpdC5uZXdSdW4uaWQsIGF4aWFsTW0gPSBwLmF4aWFsTW0gKyBpdC5heGlhbFNoaWZ0TW0pCiAgICAgICAgICAgICAgICAgICAgfSA/OiBwCiAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgZGlhUmVhZGluZ3MgPSB3ZWFyUmVjb3JkLmRpYVJlYWRpbmdzLm1hcCB7IGQgLT4KICAgICAgICAgICAgICAgICAgICBieU9sZFtkLmNvbXBvbmVudElkXT8ubGV0IHsKICAgICAgICAgICAgICAgICAgICAgICAgZC5jb3B5KGNvbXBvbmVudElkID0gaXQubmV3UnVuLmlkLCBheGlhbE1tID0gZC5heGlhbE1tICsgaXQuYXhpYWxTaGlmdE1tKQogICAgICAgICAgICAgICAgICAgIH0gPzogZAogICAgICAgICAgICAgICAgfSwKICAgICAgICAgICAgICAgIHN0cmlwQ29tcG9uZW50SWRzID0gd2VhclJlY29yZC5zdHJpcENvbXBvbmVudElkcz8ubWFwIHsgaWQgLT4KICAgICAgICAgICAgICAgICAgICBieU9sZFtpZF0/Lm5ld1J1bj8uaWQgPzogaWQKICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICksCiAgICAgICAgKQogICAgfQp9Cg==
+package com.android.shaftschematic.geom
+
+import com.android.shaftschematic.model.RunoutReadings
+import com.android.shaftschematic.model.RunoutStationPlacements
+import com.android.shaftschematic.model.ShaftSpec
+import com.android.shaftschematic.model.WearRecord
+
+/**
+ * AutoBodyRekeyMath — keeps the measurements recorded on a bare-shaft (auto) body attached to
+ * it when a neighbouring component moves one of its ends.
+ *
+ * An auto body's id IS its span (`auto_body_<start>_<end>`), so lengthening the liner AFT of
+ * a gap by 7/16" gives the gap a new id, and every reading, dragged station, count override,
+ * wear area, pit and Ø reading keyed to the old id stops drawing (the render-layer orphan rule) — the
+ * typed TIRs silently leave the printed sheet (emulator QA). The id scheme itself is stored in
+ * every saved document, so instead of changing it the editor's ONE original-spec seam renames
+ * the keys whenever an edit gives an auto run a new id ([autoBodySuccessors] +
+ * [AutoKeyedData.rekeyedFor]).
+ *
+ * Only UNAMBIGUOUS successors are followed: a run split in two by an inserted component, or
+ * two runs merged by a removed one, has no single answer, so its data stays keyed to the old
+ * span — orphaned at render exactly as before, recoverable by Undo. Typed values (TIR, Ø) are
+ * never touched; only keys move, and component-local axial positions shift so each mark keeps
+ * its shaft position (or, on a gap an OAL change moved whole, its place in the gap).
+ *
+ * An OAL change moves every FWD-referenced part by the length delta (`withNewOal`), so a gap
+ * between two of them, or between one and the FWD end, moves WHOLE: `[a, b]` → `[a + d, b + d]`.
+ * Once `|d|` reaches the gap's length the old and new spans no longer overlap, and a gap next to
+ * it may overlap the old span instead, so [autoBodySuccessors] pairs rigidly-shifted spans first
+ * and only then falls back to overlap.
+ *
+ * The same transform carries a body through the two explicit actions that swap its identity
+ * without moving it ([bodyIdentitySwaps]): PROMOTING a bare-shaft run ("Explicit body" — a new
+ * stored body with a fresh id on exactly the run's span) and DEMOTING an explicit body (the auto
+ * run that then fills exactly its span). Without it, ticking "Explicit body" to add a keyway took
+ * every reading on that run off the sheet.
+ *
+ * Pure — no Android, no resolve: callers hand in the body runs before and after the edit.
+ */
+
+/**
+ * How closely two body spans must agree to be the SAME span across a promotion, a demotion or
+ * an OAL change's rigid shift — the 0.01 mm slop the bounds checks and [UNDERCUT_TOUCH_EPS_MM]
+ * use, wider than the float noise of a span re-derived as `start + (end − start)` or re-anchored
+ * by `withNewOal` at shaft scale.
+ */
+const val BODY_SPAN_MATCH_EPS_MM: Float = 0.01f
+
+/**
+ * One body component: its resolved (base) id and its shaft-space extent, mm. A bare-shaft run
+ * from `autoBodyRuns`, or an explicit body's stored span from [storedBodyRuns].
+ */
+data class AutoBodyRun(
+    val id: String,
+    val startMm: Float,
+    val endMm: Float,
+    /** Measured length — the summed drawn runs; equals `endMm − startMm` for one run. */
+    val lengthMm: Float = endMm - startMm,
+)
+
+/**
+ * [oldRun]'s data now belongs to [newRun]. [movedWhole] marks a run that moved rigidly with the
+ * parts bounding it (an OAL change carrying two FWD-referenced neighbours): its marks move with
+ * it rather than staying at their old shaft position.
+ */
+data class AutoBodySuccessor(
+    val oldRun: AutoBodyRun,
+    val newRun: AutoBodyRun,
+    val movedWhole: Boolean = false,
+) {
+    /**
+     * What a component-local axial value (measured from the AFT edge) gains. For a run whose
+     * edge moved under it, `oldStart − newStart`, so the value stays at the same SHAFT position.
+     * For a run that [movedWhole], 0: the gap and the parts bounding it moved together, so each
+     * mark keeps its place in the gap — holding the shaft position instead would leave every mark
+     * outside a gap shifted by more than its own length.
+     */
+    val axialShiftMm: Float get() = if (movedWhole) 0f else oldRun.startMm - newRun.startMm
+}
+
+private fun AutoBodyRun.overlaps(other: AutoBodyRun): Boolean =
+    startMm < other.endMm && other.startMm < endMm
+
+/**
+ * The auto runs whose id changed under one edit, paired with the run that inherits their data.
+ *
+ * Two passes over the runs of [before] whose id no longer resolves in [after] ("vanished") and
+ * the runs of [after] that are NEW ids, absent from [before] ("fresh"):
+ * 1. RIGID SHIFT, only when [shiftMm] ≠ 0 (the OAL delta of an OAL change; 0 for every other
+ *    edit): a vanished `[a, b]` pairs with the single fresh run equal to `[a + shiftMm,
+ *    b + shiftMm]` within [BODY_SPAN_MATCH_EPS_MM], one-to-one both ways. Such a pair
+ *    [AutoBodySuccessor.movedWhole].
+ * 2. OVERLAP, over the runs neither side claimed in pass 1: the successor is the single fresh
+ *    run that overlaps the vanished one and overlaps no other unclaimed vanished run. No
+ *    overlapping run (the gap was filled), two candidates (a split), or a candidate shared with
+ *    another vanished run (a merge) maps to nothing.
+ *
+ * The result is therefore one-to-one, and with [shiftMm] = 0 it is the overlap pass alone.
+ */
+fun autoBodySuccessors(
+    before: List<AutoBodyRun>,
+    after: List<AutoBodyRun>,
+    shiftMm: Float = 0f,
+): List<AutoBodySuccessor> {
+    val beforeIds = before.mapTo(HashSet()) { it.id }
+    val afterIds = after.mapTo(HashSet()) { it.id }
+    val vanished = before.filter { it.id !in afterIds }
+    if (vanished.isEmpty()) return emptyList()
+    val fresh = after.filter { it.id !in beforeIds }
+    if (fresh.isEmpty()) return emptyList()
+
+    val rigid = if (shiftMm == 0f) emptyList() else {
+        fun AutoBodyRun.shifted() = copy(startMm = startMm + shiftMm, endMm = endMm + shiftMm)
+        vanished.mapNotNull { old ->
+            val moved = old.shifted()
+            val candidate = fresh.filter { it.sameSpan(moved, BODY_SPAN_MATCH_EPS_MM) }.singleOrNull()
+                ?: return@mapNotNull null
+            if (vanished.count { it.shifted().sameSpan(candidate, BODY_SPAN_MATCH_EPS_MM) } != 1) {
+                return@mapNotNull null
+            }
+            AutoBodySuccessor(old, candidate, movedWhole = true)
+        }
+    }
+    val claimedOld = rigid.mapTo(HashSet()) { it.oldRun.id }
+    val claimedNew = rigid.mapTo(HashSet()) { it.newRun.id }
+    val openVanished = vanished.filter { it.id !in claimedOld }
+    val openFresh = fresh.filter { it.id !in claimedNew }
+
+    return rigid + openVanished.mapNotNull { old ->
+        val candidate = openFresh.filter { it.overlaps(old) }.singleOrNull() ?: return@mapNotNull null
+        if (openVanished.count { it.overlaps(candidate) } != 1) return@mapNotNull null
+        AutoBodySuccessor(old, candidate)
+    }
+}
+
+private fun AutoBodyRun.sameSpan(other: AutoBodyRun, epsMm: Float): Boolean =
+    kotlin.math.abs(startMm - other.startMm) <= epsMm && kotlin.math.abs(endMm - other.endMm) <= epsMm
+
+/**
+ * Bodies whose identity an edit swapped without moving them, paired with the body that takes
+ * over their data:
+ * - PROMOTION — an auto run that vanished, and a NEW explicit body (absent from
+ *   [explicitBefore]) whose stored span is that run's span;
+ * - DEMOTION — an explicit body that was removed, and a NEW auto run (absent from [autoBefore])
+ *   that now occupies exactly its stored span.
+ *
+ * Spans match within [epsMm]. A partner shared by two candidates, or two partners for one,
+ * pairs nothing. [explicitBefore]/[explicitAfter] are the STORED explicit bodies ([storedBodyRuns]).
+ */
+fun bodyIdentitySwaps(
+    autoBefore: List<AutoBodyRun>,
+    autoAfter: List<AutoBodyRun>,
+    explicitBefore: List<AutoBodyRun>,
+    explicitAfter: List<AutoBodyRun>,
+    epsMm: Float = BODY_SPAN_MATCH_EPS_MM,
+): List<AutoBodySuccessor> {
+    fun pairs(gone: List<AutoBodyRun>, arrived: List<AutoBodyRun>): List<AutoBodySuccessor> =
+        gone.mapNotNull { old ->
+            val partner = arrived.filter { it.sameSpan(old, epsMm) }.singleOrNull() ?: return@mapNotNull null
+            if (gone.count { it.sameSpan(partner, epsMm) } != 1) return@mapNotNull null
+            AutoBodySuccessor(old, partner)
+        }
+
+    val autoAfterIds = autoAfter.mapTo(HashSet()) { it.id }
+    val autoBeforeIds = autoBefore.mapTo(HashSet()) { it.id }
+    val explicitAfterIds = explicitAfter.mapTo(HashSet()) { it.id }
+    val explicitBeforeIds = explicitBefore.mapTo(HashSet()) { it.id }
+    val promotions = pairs(
+        gone = autoBefore.filter { it.id !in autoAfterIds },
+        arrived = explicitAfter.filter { it.id !in explicitBeforeIds },
+    )
+    val demotions = pairs(
+        gone = explicitBefore.filter { it.id !in explicitAfterIds },
+        arrived = autoAfter.filter { it.id !in autoBeforeIds },
+    )
+    return promotions + demotions
+}
+
+/**
+ * Every successor one edit produced: auto runs re-identified by a neighbour's edit
+ * ([autoBodySuccessors]) and bodies promoted or demoted in place ([bodyIdentitySwaps]). An id
+ * that both would claim — as old or as new — pairs nothing, so the result stays one-to-one.
+ */
+fun bodyKeySuccessors(
+    autoBefore: List<AutoBodyRun>,
+    autoAfter: List<AutoBodyRun>,
+    explicitBefore: List<AutoBodyRun>,
+    explicitAfter: List<AutoBodyRun>,
+    /** The edit's OAL delta (`after − before`), for [autoBodySuccessors]' rigid-shift pass. */
+    shiftMm: Float = 0f,
+): List<AutoBodySuccessor> {
+    val all = autoBodySuccessors(autoBefore, autoAfter, shiftMm) +
+        bodyIdentitySwaps(autoBefore, autoAfter, explicitBefore, explicitAfter)
+    val oldCounts = all.groupingBy { it.oldRun.id }.eachCount()
+    val newCounts = all.groupingBy { it.newRun.id }.eachCount()
+    return all.filter { oldCounts[it.oldRun.id] == 1 && newCounts[it.newRun.id] == 1 }
+}
+
+/** The explicit bodies of [spec] as body runs — their STORED spans, keyed by their ids. */
+fun storedBodyRuns(spec: ShaftSpec): List<AutoBodyRun> =
+    spec.bodies.map { AutoBodyRun(it.id, it.startFromAftMm, it.startFromAftMm + it.lengthMm) }
+
+/**
+ * Every document collection keyed by a resolved component id that can name an auto body.
+ * (`unit_overrides` is not here: the "Prints in" chip lives on explicit cards only, so no auto
+ * id ever reaches it.)
+ */
+data class AutoKeyedData(
+    val readings: RunoutReadings = RunoutReadings(),
+    val placements: RunoutStationPlacements = RunoutStationPlacements(),
+    val stationCountOverrides: Map<String, Int> = emptyMap(),
+    val wearRecord: WearRecord = WearRecord(),
+) {
+    /** Every component id this data names. */
+    fun referencedIds(): Set<String> = buildSet {
+        readings.readings.forEach { add(it.componentId) }
+        placements.placements.forEach { add(it.componentId) }
+        addAll(stationCountOverrides.keys)
+        wearRecord.spots.forEach { add(it.linerId) }
+        wearRecord.pits.forEach { add(it.componentId) }
+        wearRecord.diaReadings.forEach { add(it.componentId) }
+        wearRecord.stripComponentIds?.let { addAll(it) }
+    }
+
+    /**
+     * This data with each successor's keys renamed old → new.
+     *
+     * - Component-local axial values (dragged stations, wear-area starts, pits, Ø readings) shift by
+     *   [AutoBodySuccessor.axialShiftMm] so each stays at the same shaft position. A value the
+     *   shift leaves outside the new span is stored as-is: the render layer already pulls a
+     *   stranded station onto its run and skips what does not fit; storage is never clamped.
+     * - A body whose station count is DERIVED (no override) and that carries readings or
+     *   dragged stations keeps its old count as an override when the new length would derive a
+     *   different one — readings are keyed by station index, so a count change would slide every
+     *   typed TIR onto another bubble (the `freezeLegacyStationCounts` reasoning).
+     * - A successor whose new id this data already names (stale keys from an earlier state) is
+     *   skipped rather than merged: merging would put two sets of values under one key, and
+     *   discarding either would delete typed measurements.
+     */
+    fun rekeyedFor(successors: List<AutoBodySuccessor>): AutoKeyedData {
+        if (successors.isEmpty()) return this
+        val used = referencedIds()
+        val applicable = successors.filter { it.oldRun.id in used && it.newRun.id !in used }
+        if (applicable.isEmpty()) return this
+        val byOld = applicable.associateBy { it.oldRun.id }
+
+        val overrides = stationCountOverrides.toMutableMap()
+        for (s in applicable) {
+            val oldId = s.oldRun.id
+            val newId = s.newRun.id
+            val existing = overrides.remove(oldId)
+            if (existing != null) {
+                overrides[newId] = existing
+                continue
+            }
+            val hasStationData = readings.readings.any { it.componentId == oldId } ||
+                placements.placements.any { it.componentId == oldId }
+            if (!hasStationData) continue
+            val oldCount = defaultStationCount(RunoutComponentKind.BODY, s.oldRun.lengthMm)
+            val newCount = defaultStationCount(RunoutComponentKind.BODY, s.newRun.lengthMm)
+            if (oldCount != newCount) overrides[newId] = oldCount
+        }
+
+        return AutoKeyedData(
+            readings = RunoutReadings(
+                readings.readings.map { r ->
+                    byOld[r.componentId]?.let { r.copy(componentId = it.newRun.id) } ?: r
+                }
+            ),
+            placements = RunoutStationPlacements(
+                placements.placements.map { p ->
+                    byOld[p.componentId]?.let {
+                        p.copy(componentId = it.newRun.id, axialMm = p.axialMm + it.axialShiftMm)
+                    } ?: p
+                }
+            ),
+            stationCountOverrides = overrides,
+            wearRecord = wearRecord.copy(
+                // A wear area's host-local start shifts like a pit's position; its length is
+                // the user's and never changes. Liner-hosted areas name no body and pass through.
+                spots = wearRecord.spots.map { s ->
+                    byOld[s.linerId]?.let {
+                        s.copy(linerId = it.newRun.id, startMm = s.startMm + it.axialShiftMm)
+                    } ?: s
+                },
+                pits = wearRecord.pits.map { p ->
+                    byOld[p.componentId]?.let {
+                        p.copy(componentId = it.newRun.id, axialMm = p.axialMm + it.axialShiftMm)
+                    } ?: p
+                },
+                diaReadings = wearRecord.diaReadings.map { d ->
+                    byOld[d.componentId]?.let {
+                        d.copy(componentId = it.newRun.id, axialMm = d.axialMm + it.axialShiftMm)
+                    } ?: d
+                },
+                stripComponentIds = wearRecord.stripComponentIds?.map { id ->
+                    byOld[id]?.newRun?.id ?: id
+                },
+            ),
+        )
+    }
+}

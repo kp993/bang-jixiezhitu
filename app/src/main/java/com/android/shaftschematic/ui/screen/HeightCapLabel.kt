@@ -1,1 +1,23 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5zY3JlZW4KCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZW9tLlBST0ZJTEVfTUFYX1NIQUZUX0hFSUdIVF9QVAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2VvbS5QUk9GSUxFX01JTl9TSEFGVF9IRUlHSFRfUFQKaW1wb3J0IGphdmEudXRpbC5Mb2NhbGUKCi8qKgogKiBUaGUgZHJhd24taGVpZ2h0IGJhbmQsIHNwZWxsZWQgZm9yIHVzZXItZmFjaW5nIGNvcHkg4oCUIGAwLjXigLNgIOKApiBgMS414oCzYC4KICoKICogRXZlcnkgU2V0dGluZ3MgYmx1cmIsIEhlbHAgdG9waWMgYW5kIHNsaWRlciBjYXB0aW9uIHRoYXQgcXVvdGVzIGFuIGVuZCBvZiB0aGUgYmFuZCByZWFkcyBpdAogKiBmcm9tIGhlcmUsIHNvIG1vdmluZyB0aGUgY29uc3RhbnRzIG1vdmVzIHRoZSBjb3B5IHdpdGggdGhlbS4gVGhlIGNlaWxpbmcgaGFzIGFscmVhZHkgY2hhbmdlZAogKiB0d2ljZTsgYSBoYXJkLWNvZGVkIGZpZ3VyZSBsZWZ0IGJlaGluZCBpbiBhIGhlbHAgdG9waWMgaXMgYSBsaWUgdGhlIGJ1aWxkIGNhbm5vdCBjYXRjaC4KICovCnByaXZhdGUgZnVuIGluY2hMYWJlbChwdDogRmxvYXQpOiBTdHJpbmcgPQogICAgIiUuMmYiLmZvcm1hdChMb2NhbGUuVVMsIHB0IC8gNzJmKS50cmltRW5kKCcwJykudHJpbUVuZCgnLicpCgppbnRlcm5hbCB2YWwgSEVJR0hUX0NBUF9MQUJFTDogU3RyaW5nID0gaW5jaExhYmVsKFBST0ZJTEVfTUFYX1NIQUZUX0hFSUdIVF9QVCkgKyAi4oCzIgoKLyoqIFNhbWUgZmlndXJlIHdpdGggYSBzcGVsbGVkLW91dCB1bml0LCBmb3IgcHJvc2UgdGhhdCByZWFkcyAidXAgdG8gMS41IGluIGF0IG1vc3QiLiAqLwppbnRlcm5hbCB2YWwgSEVJR0hUX0NBUF9MQUJFTF9JTjogU3RyaW5nID0gaW5jaExhYmVsKFBST0ZJTEVfTUFYX1NIQUZUX0hFSUdIVF9QVCkgKyAiIGluIgoKLyoqIFRoZSBiYW5kJ3MgbmVhciBlbmQsIGZvciBwcm9zZSB0aGF0IHJlYWRzICIwLjUgaW4gdG8gMS41IGluIi4gKi8KaW50ZXJuYWwgdmFsIEhFSUdIVF9GTE9PUl9MQUJFTF9JTjogU3RyaW5nID0gaW5jaExhYmVsKFBST0ZJTEVfTUlOX1NIQUZUX0hFSUdIVF9QVCkgKyAiIGluIgo=
+package com.android.shaftschematic.ui.screen
+
+import com.android.shaftschematic.geom.PROFILE_MAX_SHAFT_HEIGHT_PT
+import com.android.shaftschematic.geom.PROFILE_MIN_SHAFT_HEIGHT_PT
+import java.util.Locale
+
+/**
+ * The drawn-height band, spelled for user-facing copy — `0.5″` … `1.5″`.
+ *
+ * Every Settings blurb, Help topic and slider caption that quotes an end of the band reads it
+ * from here, so moving the constants moves the copy with them. The ceiling has already changed
+ * twice; a hard-coded figure left behind in a help topic is a lie the build cannot catch.
+ */
+private fun inchLabel(pt: Float): String =
+    "%.2f".format(Locale.US, pt / 72f).trimEnd('0').trimEnd('.')
+
+internal val HEIGHT_CAP_LABEL: String = inchLabel(PROFILE_MAX_SHAFT_HEIGHT_PT) + "″"
+
+/** Same figure with a spelled-out unit, for prose that reads "up to 1.5 in at most". */
+internal val HEIGHT_CAP_LABEL_IN: String = inchLabel(PROFILE_MAX_SHAFT_HEIGHT_PT) + " in"
+
+/** The band's near end, for prose that reads "0.5 in to 1.5 in". */
+internal val HEIGHT_FLOOR_LABEL_IN: String = inchLabel(PROFILE_MIN_SHAFT_HEIGHT_PT) + " in"

@@ -1,1 +1,102 @@
-LyogU2hhZnRTY2hlbWF0aWMgVXNlciBNYW51YWwg4oCUIGluLWFwcCAoc2NyZWVuKSBzdHlsZXNoZWV0LCBsb2FkZWQgYWZ0ZXIgc3R5bGUuY3NzLgoKICAgVGhlIGFwcCBzaG93cyB0aGUgbWFudWFsIGFzIG9uZSByZWZsb3dpbmcgcGFnZSBpbiBhIFdlYlZpZXcgKGJ1aWxkLnB5IC0td2ViIHdyaXRlcyBpdCB0bwogICBhcHAvc3JjL21haW4vYXNzZXRzL21hbnVhbC8pLiBzdHlsZS5jc3Mgc3RheXMgdGhlIHByaW50IHN0eWxlc2hlZXQg4oCUIHByaW50aW5nIGZyb20gdGhlIGFwcAogICBrZWVwcyB0aGUgTGV0dGVyIHBhZ2UsIHRoZSBmdWxsLWJsZWVkIGNvdmVyIGFuZCB0aGUgcnVubmluZyBmb290ZXJzIOKAlCBzbyBldmVyeXRoaW5nIHRoYXQKICAgcmVmbG93cyBmb3IgYSBwaG9uZSBzaXRzIHVuZGVyIEBtZWRpYSBzY3JlZW4uIFRoZSBwYWdlIHN0YXlzIGxpZ2h0IGluIGEgZGFyayBhcHAgdGhlbWUsIGxpa2UKICAgdGhlIHdoaXRlIHNoZWV0IGNhbnZhc2VzOiBpdCBzaG93cyB0aGUgcHJpbnRlZCBzaGVldHMsIHdob3NlIGluayBpcyBkcmF3biBmb3Igd2hpdGUgcGFwZXIuCiovCgovKiBUaGUgd2ViIGNvbnRlbnRzIGNhcnJ5IG5vIHBhZ2UgbnVtYmVycywgb24gc2NyZWVuIG9yIGluIHByaW50LiAqLwoudG9jIC5yb3cgLmRvdHMsIC50b2MgLnJvdyAucCB7IGRpc3BsYXk6IG5vbmU7IH0KCkBtZWRpYSBzY3JlZW4gewogIGh0bWwgeyAtd2Via2l0LXRleHQtc2l6ZS1hZGp1c3Q6IDEwMCU7IH0KICBib2R5IHsKICAgIG1heC13aWR0aDogNzgwcHg7CiAgICBtYXJnaW46IDAgYXV0bzsKICAgIHBhZGRpbmc6IDAgMTZweCA1NnB4OwogICAgZm9udC1zaXplOiAxNnB4OwogICAgbGluZS1oZWlnaHQ6IDEuNTU7CiAgICBvdmVyZmxvdy13cmFwOiBicmVhay13b3JkOwogIH0KICA6dGFyZ2V0LCBbaWRdIHsgc2Nyb2xsLW1hcmdpbi10b3A6IDEycHg7IH0KCiAgLyogQ292ZXI6IHRoZSBwcmludCBjb3ZlciBpcyBhIGZpeGVkIExldHRlciBwYWdlOyBvbiBzY3JlZW4gaXQgaXMgYSBoZWFkZXIuICovCiAgLmNvdmVyIHsKICAgIHdpZHRoOiBhdXRvOyBoZWlnaHQ6IGF1dG87IG1hcmdpbjogMCAtMTZweDsgcGFkZGluZzogMjhweCAyMHB4IDA7CiAgfQogIC5jb3ZlciAudGl0bGVzLCAuY292ZXIgLnJ1bGUsIC5jb3ZlciAuYmFuZCB7IHBvc2l0aW9uOiBzdGF0aWM7IH0KICAuY292ZXIgLmtpY2tlciB7IGZvbnQtc2l6ZTogMTJweDsgfQogIC5jb3ZlciBoMSB7IGZvbnQtc2l6ZTogNDBweDsgbWFyZ2luOiAxMHB4IDA7IH0KICAuY292ZXIgLnN1YnRpdGxlIHsgZm9udC1zaXplOiAxN3B4OyB9CiAgLmNvdmVyIC5ydWxlIHsgd2lkdGg6IDgwcHg7IG1hcmdpbjogMjBweCAwIDA7IH0KICAuY292ZXIgLmJhbmQgeyBoZWlnaHQ6IGF1dG87IG1hcmdpbjogMjRweCAtMjBweCAwOyBwYWRkaW5nOiAxNnB4IDEycHg7IH0KICAuY292ZXIgLmJhbmQgaW1nIHsgd2lkdGg6IDEwMCU7IG1heC13aWR0aDogNzIwcHg7IH0KCiAgLyogQ29udGVudHMgKi8KICAuZnJvbnQgeyBtYXJnaW4tdG9wOiAyOHB4OyB9CiAgLmZyb250IGgxIHsgZm9udC1zaXplOiAyOHB4OyBtYXJnaW4tYm90dG9tOiAxNnB4OyBwYWRkaW5nLWJvdHRvbTogNnB4OyB9CiAgLnRvYyA+IGxpIHsgbWFyZ2luLWJvdHRvbTogMTRweDsgfQogIC50b2MgPiBsaSA+IGEgPiAucm93IHsgZm9udC1zaXplOiAxOHB4OyB9CiAgLnRvYyA+IGxpID4gYSA+IC5yb3cgLm51bSB7IHdpZHRoOiAyOHB4OyB9CiAgLnRvYyAuYXVkIHsgZm9udC1zaXplOiAxMHB4OyBtYXJnaW4tbGVmdDogOHB4OyB9CiAgLnRvYyB1bCB7IG1hcmdpbi1sZWZ0OiAyOHB4OyB9CiAgLnRvYyB1bCBsaSB7IGZvbnQtc2l6ZTogMTVweDsgbGluZS1oZWlnaHQ6IDEuNTsgbWFyZ2luOiA0cHggMDsgfQogIC50b2MgdWwgbGkgYSB7IGNvbG9yOiB2YXIoLS1uYXZ5LWluayk7IH0KICAuaG93dG8geyBmb250LXNpemU6IDE1cHg7IHBhZGRpbmc6IDEycHggMTZweDsgbWFyZ2luLXRvcDogMjRweDsgfQogIC5ob3d0byBoMiB7IGZvbnQtc2l6ZTogMTdweDsgfQoKICAvKiBDaGFwdGVyczogb25lIGNvbnRpbnVvdXMgcGFnZSwgZWFjaCBjaGFwdGVyIG9wZW5pbmcgdW5kZXIgYSBydWxlLiAqLwogIC5jaGFwdGVyIHsgbWFyZ2luLXRvcDogNDBweDsgcGFkZGluZy10b3A6IDhweDsgYm9yZGVyLXRvcDogM3B4IHNvbGlkIHZhcigtLW5hdnkpOyB9CiAgLmNoYXB0ZXIgPiAuY2hhcHRlci1udW0geyBmb250LXNpemU6IDEycHg7IG1hcmdpbi10b3A6IDE2cHg7IH0KICAuY2hhcHRlciA+IGgxIHsgZm9udC1zaXplOiAzMHB4OyB9CiAgLmNoYXB0ZXIgPiBoMTo6YWZ0ZXIgeyB3aWR0aDogNzJweDsgfQogIC5jaGFwdGVyIC5hdWRpZW5jZS10YWcgeyBmb250LXNpemU6IDEwcHg7IH0KICAubGVkZSB7IGZvbnQtc2l6ZTogMTdweDsgbWFyZ2luOiA4cHggMCAyNHB4OyBtYXgtd2lkdGg6IG5vbmU7IH0KICBoMiB7IGZvbnQtc2l6ZTogMjFweDsgbGluZS1oZWlnaHQ6IDEuMzsgbWFyZ2luOiAzMnB4IDAgOHB4OyBwYWRkaW5nLWJvdHRvbTogNHB4OyB9CiAgaDMgeyBmb250LXNpemU6IDE3cHg7IGxpbmUtaGVpZ2h0OiAxLjM1OyBtYXJnaW46IDIycHggMCA2cHg7IH0KICBoNCB7IGZvbnQtc2l6ZTogMTZweDsgbWFyZ2luOiAxNnB4IDAgNHB4OyB9CiAgcCB7IG1hcmdpbjogOHB4IDA7IH0KICB1bCwgb2wgeyBwYWRkaW5nLWxlZnQ6IDI0cHg7IG1hcmdpbjogOHB4IDAgMTJweDsgfQogIGxpIHsgbWFyZ2luOiA0cHggMDsgfQoKICBvbC5zdGVwcyA+IGxpIHsgcGFkZGluZy1sZWZ0OiAzNHB4OyBtYXJnaW46IDhweCAwOyB9CiAgb2wuc3RlcHMgPiBsaTo6YmVmb3JlIHsKICAgIHdpZHRoOiAyMnB4OyBoZWlnaHQ6IDIycHg7IG1hcmdpbjogMXB4IDAgMCAtMzRweDsgZm9udC1zaXplOiAxMnB4OyBsaW5lLWhlaWdodDogMjJweDsKICB9CgogIGFzaWRlIHsgZm9udC1zaXplOiAxNXB4OyBsaW5lLWhlaWdodDogMS41OyBwYWRkaW5nOiA4cHggMTRweCAxMHB4OyBtYXJnaW46IDE0cHggMDsgfQogIGFzaWRlIHAgeyBtYXJnaW46IDRweCAwOyB9CiAgYXNpZGU6OmJlZm9yZSB7IGZvbnQtc2l6ZTogMTFweDsgbWFyZ2luLWJvdHRvbTogMnB4OyB9CgogIC8qIEEgd2lkZSByZWZlcmVuY2UgdGFibGUgc2Nyb2xscyBzaWRld2F5cyBpbnNpZGUgaXRzIG93biBib3ggcmF0aGVyIHRoYW4gd2lkZW5pbmcgdGhlIHBhZ2UuICovCiAgdGFibGUucmVmIHsgZGlzcGxheTogYmxvY2s7IG92ZXJmbG93LXg6IGF1dG87IGZvbnQtc2l6ZTogMTRweDsgbGluZS1oZWlnaHQ6IDEuNDU7IG1hcmdpbjogMTJweCAwIDE4cHg7IH0KICB0YWJsZS5yZWYgdGhlYWQgdGggeyBmb250LXNpemU6IDEzcHg7IHBhZGRpbmc6IDZweCA4cHg7IH0KICB0YWJsZS5yZWYgdGQgeyBwYWRkaW5nOiA2cHggOHB4OyB9CiAgdGFibGUucmVmIHRkOmZpcnN0LWNoaWxkIHsgbWluLXdpZHRoOiA5NnB4OyB9CgogIGRsLnRlcm1zIGRkIHsgbWFyZ2luLWxlZnQ6IDE4cHg7IH0KICBkbC5nbG9zc2FyeSB7IGZvbnQtc2l6ZTogMTVweDsgbGluZS1oZWlnaHQ6IDEuNTsgY29sdW1uLWdhcDogMjhweDsgfQogIGRsLmdsb3NzYXJ5IGRkIHsgbWFyZ2luLWxlZnQ6IDE0cHg7IH0KCiAgZmlndXJlIHsgbWFyZ2luOiAxNnB4IDAgMjBweDsgfQogIGZpZ2NhcHRpb24geyBmb250LXNpemU6IDEzLjVweDsgbGluZS1oZWlnaHQ6IDEuNDU7IG1hcmdpbi10b3A6IDZweDsgfQogIGZpZ3VyZS5kZXRhaWwgaW1nLCBmaWd1cmUuaGFsZiBpbWcgeyBtYXgtaGVpZ2h0OiAyMjBweDsgfQogIGZpZ3VyZS5kZXRhaWwgZmlnY2FwdGlvbiB7IG1heC13aWR0aDogNTIwcHg7IH0KICBmaWd1cmUud2lkZS5wb3J0cmFpdCBpbWcgeyB3aWR0aDogYXV0bzsgbWF4LWhlaWdodDogNjQwcHg7IH0KICAuZmlncm93IHsgZmxleC13cmFwOiB3cmFwOyBnYXA6IDIwcHg7IG1hcmdpbjogMTZweCAwIDIwcHg7IH0KICAuZmlncm93IGZpZ3VyZS5oYWxmIHsgZmxleDogMSAxIDI0MHB4OyB9CgogIC5hbm5vdGF0ZWQgLm1hcmsgeyB3aWR0aDogMjBweDsgaGVpZ2h0OiAyMHB4OyBmb250LXNpemU6IDExcHg7IGxpbmUtaGVpZ2h0OiAyMHB4OyB9CiAgb2wubGVnZW5kIHsgZm9udC1zaXplOiAxNHB4OyBsaW5lLWhlaWdodDogMS40NTsgY29sdW1uLWdhcDogMjRweDsgfQogIG9sLmxlZ2VuZCA+IGxpIHsgcGFkZGluZy1sZWZ0OiAyOHB4OyBtaW4taGVpZ2h0OiAyMHB4OyBtYXJnaW4tYm90dG9tOiA2cHg7IH0KICBvbC5sZWdlbmQgPiBsaTo6YmVmb3JlIHsgd2lkdGg6IDE5cHg7IGhlaWdodDogMTlweDsgZm9udC1zaXplOiAxMC41cHg7IGxpbmUtaGVpZ2h0OiAxOXB4OyB9Cn0KCi8qIEEgcGhvbmUgaGVsZCB1cHJpZ2h0OiBvbmUgY29sdW1uIGZvciB0aGUgZ2xvc3NhcnkgYW5kIHRoZSBmaWd1cmUgbGVnZW5kcy4gKi8KQG1lZGlhIHNjcmVlbiBhbmQgKG1heC13aWR0aDogNTk5cHgpIHsKICBkbC5nbG9zc2FyeSwgb2wubGVnZW5kIHsgY29sdW1uczogMTsgfQogIC5jaGFwdGVyID4gaDEgeyBmb250LXNpemU6IDI2cHg7IH0KICAuY292ZXIgaDEgeyBmb250LXNpemU6IDM0cHg7IH0KfQo=
+/* ShaftSchematic User Manual — in-app (screen) stylesheet, loaded after style.css.
+
+   The app shows the manual as one reflowing page in a WebView (build.py --web writes it to
+   app/src/main/assets/manual/). style.css stays the print stylesheet — printing from the app
+   keeps the Letter page, the full-bleed cover and the running footers — so everything that
+   reflows for a phone sits under @media screen. The page stays light in a dark app theme, like
+   the white sheet canvases: it shows the printed sheets, whose ink is drawn for white paper.
+*/
+
+/* The web contents carry no page numbers, on screen or in print. */
+.toc .row .dots, .toc .row .p { display: none; }
+
+@media screen {
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 0 16px 56px;
+    font-size: 16px;
+    line-height: 1.55;
+    overflow-wrap: break-word;
+  }
+  :target, [id] { scroll-margin-top: 12px; }
+
+  /* Cover: the print cover is a fixed Letter page; on screen it is a header. */
+  .cover {
+    width: auto; height: auto; margin: 0 -16px; padding: 28px 20px 0;
+  }
+  .cover .titles, .cover .rule, .cover .band { position: static; }
+  .cover .kicker { font-size: 12px; }
+  .cover h1 { font-size: 40px; margin: 10px 0; }
+  .cover .subtitle { font-size: 17px; }
+  .cover .rule { width: 80px; margin: 20px 0 0; }
+  .cover .band { height: auto; margin: 24px -20px 0; padding: 16px 12px; }
+  .cover .band img { width: 100%; max-width: 720px; }
+
+  /* Contents */
+  .front { margin-top: 28px; }
+  .front h1 { font-size: 28px; margin-bottom: 16px; padding-bottom: 6px; }
+  .toc > li { margin-bottom: 14px; }
+  .toc > li > a > .row { font-size: 18px; }
+  .toc > li > a > .row .num { width: 28px; }
+  .toc .aud { font-size: 10px; margin-left: 8px; }
+  .toc ul { margin-left: 28px; }
+  .toc ul li { font-size: 15px; line-height: 1.5; margin: 4px 0; }
+  .toc ul li a { color: var(--navy-ink); }
+  .howto { font-size: 15px; padding: 12px 16px; margin-top: 24px; }
+  .howto h2 { font-size: 17px; }
+
+  /* Chapters: one continuous page, each chapter opening under a rule. */
+  .chapter { margin-top: 40px; padding-top: 8px; border-top: 3px solid var(--navy); }
+  .chapter > .chapter-num { font-size: 12px; margin-top: 16px; }
+  .chapter > h1 { font-size: 30px; }
+  .chapter > h1::after { width: 72px; }
+  .chapter .audience-tag { font-size: 10px; }
+  .lede { font-size: 17px; margin: 8px 0 24px; max-width: none; }
+  h2 { font-size: 21px; line-height: 1.3; margin: 32px 0 8px; padding-bottom: 4px; }
+  h3 { font-size: 17px; line-height: 1.35; margin: 22px 0 6px; }
+  h4 { font-size: 16px; margin: 16px 0 4px; }
+  p { margin: 8px 0; }
+  ul, ol { padding-left: 24px; margin: 8px 0 12px; }
+  li { margin: 4px 0; }
+
+  ol.steps > li { padding-left: 34px; margin: 8px 0; }
+  ol.steps > li::before {
+    width: 22px; height: 22px; margin: 1px 0 0 -34px; font-size: 12px; line-height: 22px;
+  }
+
+  aside { font-size: 15px; line-height: 1.5; padding: 8px 14px 10px; margin: 14px 0; }
+  aside p { margin: 4px 0; }
+  aside::before { font-size: 11px; margin-bottom: 2px; }
+
+  /* A wide reference table scrolls sideways inside its own box rather than widening the page. */
+  table.ref { display: block; overflow-x: auto; font-size: 14px; line-height: 1.45; margin: 12px 0 18px; }
+  table.ref thead th { font-size: 13px; padding: 6px 8px; }
+  table.ref td { padding: 6px 8px; }
+  table.ref td:first-child { min-width: 96px; }
+
+  dl.terms dd { margin-left: 18px; }
+  dl.glossary { font-size: 15px; line-height: 1.5; column-gap: 28px; }
+  dl.glossary dd { margin-left: 14px; }
+
+  figure { margin: 16px 0 20px; }
+  figcaption { font-size: 13.5px; line-height: 1.45; margin-top: 6px; }
+  figure.detail img, figure.half img { max-height: 220px; }
+  figure.detail figcaption { max-width: 520px; }
+  figure.wide.portrait img { width: auto; max-height: 640px; }
+  .figrow { flex-wrap: wrap; gap: 20px; margin: 16px 0 20px; }
+  .figrow figure.half { flex: 1 1 240px; }
+
+  .annotated .mark { width: 20px; height: 20px; font-size: 11px; line-height: 20px; }
+  ol.legend { font-size: 14px; line-height: 1.45; column-gap: 24px; }
+  ol.legend > li { padding-left: 28px; min-height: 20px; margin-bottom: 6px; }
+  ol.legend > li::before { width: 19px; height: 19px; font-size: 10.5px; line-height: 19px; }
+}
+
+/* A phone held upright: one column for the glossary and the figure legends. */
+@media screen and (max-width: 599px) {
+  dl.glossary, ol.legend { columns: 1; }
+  .chapter > h1 { font-size: 26px; }
+  .cover h1 { font-size: 34px; }
+}

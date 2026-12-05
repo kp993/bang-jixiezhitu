@@ -1,1 +1,148 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5zY3JlZW4KCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5kb2Muc3RyaXBTaGFmdERvY0V4dGVuc2lvbgppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuU2hhZnRQb3NpdGlvbgppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuU2hlZXREYXRlU2hlZXQKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnV0aWwuRG9jdW1lbnROYW1pbmcKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnV0aWwuZXhwb3J0UGRmRmlsZW5hbWUKCi8qKgogKiBEb2N1bWVudCBpZGVudGl0aWVzIGZvciB0aGUgQ29uc29saWRhdGVkIE91dHB1dCB0YWIgKGBFZGl0b3JUYWIuT1VUUFVUYCkg4oCUIHRoZSBzdXJmYWNlCiAqIHRoYXQgcHJldmlld3MvcHJpbnRzL2V4cG9ydHMgdGhlIGNvbnNvbGlkYXRlZCBzaGVldCBhbmQgYmF0Y2gtZXhwb3J0cyB0aGUgZnVsbCBkb2N1bWVudAogKiBzZXQuIEVhY2ggb3JpZ2luYWwgdGFiIChTY2hlbWF0aWMsIFJ1bm91dCwgV2VhciwgVW5kZXJjdXQpIGtlZXBzIGl0cyBvd24gaGFyZC13aXJlZAogKiBidXR0b25zIHByb2R1Y2luZyBpdHMgb3duIGRvY3VtZW50OyB0aGlzIGVudW0gbmFtZXMgZXZlcnkgZXhwb3J0YWJsZSBkb2N1bWVudCBvbmNlLCBzbwogKiBmaWxlbmFtZXMgYW5kIHRoZSBleHBvcnQtYWxsIHNldCBzdGF5IGNvbnNpc3RlbnQgZXZlcnl3aGVyZS4KICovCmVudW0gY2xhc3MgT3V0cHV0RG9jKAogICAgLyoqIFNob3J0IGxhYmVsIGZvciBjaGlwcy9jaGVja2JveCByb3dzLiAqLwogICAgdmFsIGxhYmVsOiBTdHJpbmcsCiAgICAvKiogRnVsbCBkb2N1bWVudCBuYW1lIGZvciBidXR0b24gdGV4dCBhbmQgcHJldmlldyB0aXRsZXMuICovCiAgICB2YWwgZG9jTmFtZTogU3RyaW5nLAogICAgLyoqIEZpbGVuYW1lIHN1ZmZpeCDigJQgbWF0Y2hlcyBlYWNoIGRvY3VtZW50J3MgaGlzdG9yaWNhbCBleHBvcnQgbmFtaW5nLiAqLwogICAgdmFsIGZpbGVuYW1lU3VmZml4OiBTdHJpbmcsCiAgICAvKioKICAgICAqIEZhbGxiYWNrIGZpbGVuYW1lIGJhc2Ugd2hlbiBjdXN0b21lci92ZXNzZWwvam9iIGFyZSBhbGwgYmxhbmsuIE9uZSB3b3JkIGZvciBldmVyeQogICAgICogZG9jdW1lbnQ6IHRoZSBzdWZmaXggYWxyZWFkeSBuYW1lcyB0aGUgc2hlZXQsIHNvIGEgcGVyLWRvY3VtZW50IGJhc2UgZG91YmxlZCBpdAogICAgICogKCJTY2hlbWF0aWNfc2NoZW1hdGljLnBkZiIpLgogICAgICovCiAgICB2YWwgZmFsbGJhY2tCYXNlOiBTdHJpbmcgPSBGQUxMQkFDS19GSUxFTkFNRV9CQVNFLAopIHsKICAgIENPTlNPTElEQVRFRCgiQ29uc29saWRhdGVkIiwgIkNvbnNvbGlkYXRlZCBTaGVldCIsICJjb25zb2xpZGF0ZWQiKSwKICAgIFJVTk9VVCgiUnVub3V0IiwgIlJ1bm91dCBTaGVldCIsICJydW5vdXQiKSwKICAgIFNDSEVNQVRJQygiU2NoZW1hdGljIiwgIlNjaGVtYXRpYyIsICJzY2hlbWF0aWMiKSwKICAgIFdFQVIoIldlYXIiLCAiV2VhciBEb2N1bWVudCIsICJ3ZWFyIiksCiAgICBVTkRFUkNVVCgiVW5kZXJjdXQiLCAiVW5kZXJjdXQgRHJhd2luZyIsICJ1bmRlcmN1dHMiKSwKfQoKLyoqIFRoZSAiRGF0ZSBvbiB0aGlzIHNoZWV0IiBzd2l0Y2ggZWFjaCBkb2N1bWVudCBmb2xsb3dzLCBmcm9tIGl0cyBvd24gdGFiIGFuZCBmcm9tIEV4cG9ydCBhbGwuICovCmludGVybmFsIHZhbCBPdXRwdXREb2MuZGF0ZVNoZWV0OiBTaGVldERhdGVTaGVldAogICAgZ2V0KCkgPSB3aGVuICh0aGlzKSB7CiAgICAgICAgT3V0cHV0RG9jLkNPTlNPTElEQVRFRCAtPiBTaGVldERhdGVTaGVldC5DT05TT0xJREFURUQKICAgICAgICBPdXRwdXREb2MuUlVOT1VUIC0+IFNoZWV0RGF0ZVNoZWV0LlJVTk9VVAogICAgICAgIE91dHB1dERvYy5TQ0hFTUFUSUMgLT4gU2hlZXREYXRlU2hlZXQuU0NIRU1BVElDCiAgICAgICAgT3V0cHV0RG9jLldFQVIgLT4gU2hlZXREYXRlU2hlZXQuV0VBUgogICAgICAgIE91dHB1dERvYy5VTkRFUkNVVCAtPiBTaGVldERhdGVTaGVldC5VTkRFUkNVVAogICAgfQoKLyoqCiAqIFRoZSAiRXhwb3J0IGFsbCIgY2hlY2tib3hlcycgc3RhcnRpbmcgc3RhdGUsIG9uZSBwZXIgW091dHB1dERvY10gaW4gZW51bSBvcmRlcjogZXZlcnkgZG9jdW1lbnQsCiAqIGV4Y2VwdCB0aGUgdW5kZXJjdXQgZHJhd2luZyB3aGVuIHRoZSBqb2IgcmVjb3JkcyBubyB1bmRlcmN1dCDigJQgaXQgd291bGQgcHJpbnQgYXMgYSBoYWxmLWJsYW5rCiAqIHdyaXRlLWluIHNoZWV0IHRoZSBiYXRjaCBkaWQgbm90IGFzayBmb3IgKG9uLWRldmljZSByZXBvcnQpLiBUaGUgYm94IHN0YXlzIHRpY2thYmxlIGZvciBhIGJsYW5rCiAqIHVuZGVyY3V0IHRlbXBsYXRlLgogKi8KaW50ZXJuYWwgZnVuIGRlZmF1bHRFeHBvcnRBbGxDaGVja3Moam9iSGFzVW5kZXJjdXRzOiBCb29sZWFuKTogTGlzdDxCb29sZWFuPiA9CiAgICBPdXRwdXREb2MuZW50cmllcy5tYXAgeyBpdCAhPSBPdXRwdXREb2MuVU5ERVJDVVQgfHwgam9iSGFzVW5kZXJjdXRzIH0KCi8qKiBCYXNlIG9mIGV2ZXJ5IGV4cG9ydCBmaWxlbmFtZSB3aGVuIHRoZSBqb2IgY2FycmllcyBubyBjdXN0b21lciwgdmVzc2VsIG9yIGpvYiBudW1iZXIuICovCmludGVybmFsIGNvbnN0IHZhbCBGQUxMQkFDS19GSUxFTkFNRV9CQVNFID0gIlNoYWZ0IgoKLyoqCiAqIFdoaWNoIGluZm9ybWF0aW9uIHRoZSBjb25zb2xpZGF0ZWQgc2hlZXQgY2FycmllcyAob24tZGV2aWNlIHJlcXVlc3Q6ICJzZWxlY3Qgd2hpY2ggSQogKiB3YW50IOKAlCB0aGUgc2NoZW1hdGljIGFuZCBydW5vdXRzIG9ubHksIHRoZSBzY2hlbWF0aWMgYW5kIHdlYXIsIGFsbCB0aHJlZSIpLiBUaGUKICogc2NoZW1hdGljJ3MgZGltZW5zaW9uIHJhaWxzIGFuZCBmb290ZXIgYXJlIGFsd2F5cyBvbjsgcnVub3V0IGJ1YmJsZXMvVElSIGFuZCB0aGUgd2VhcgogKiBtYXJrcy92YWx1ZXMgYXJlIGVhY2ggZWxlY3RhYmxlLiBNYXBzIHRvIGBjb21wb3NlUnVub3V0UGRmYCdzCiAqIGBpbmNsdWRlQnViYmxlc2AvYGluY2x1ZGVXZWFySW5mb2AgZmxhZ3MuIFtBTExdIGlzIHRoZSBkZWZhdWx0IOKAlCBhIG5vcm1hbCBpbnNwZWN0aW9uCiAqIHdhbnRzIHRoZSBjb21wbGV0ZSBzaGVldC4KICovCmVudW0gY2xhc3MgQ29uc29saWRhdGVkVmFyaWFudCgKICAgIHZhbCBsYWJlbDogU3RyaW5nLAogICAgdmFsIGluY2x1ZGVCdWJibGVzOiBCb29sZWFuLAogICAgdmFsIGluY2x1ZGVXZWFySW5mbzogQm9vbGVhbiwKKSB7CiAgICBBTEwoIkFsbCB0aHJlZSIsIGluY2x1ZGVCdWJibGVzID0gdHJ1ZSwgaW5jbHVkZVdlYXJJbmZvID0gdHJ1ZSksCiAgICBTQ0hFTUFUSUNfUlVOT1VUKCJTY2hlbWF0aWMgKyBSdW5vdXQiLCBpbmNsdWRlQnViYmxlcyA9IHRydWUsIGluY2x1ZGVXZWFySW5mbyA9IGZhbHNlKSwKICAgIFNDSEVNQVRJQ19XRUFSKCJTY2hlbWF0aWMgKyBXZWFyIiwgaW5jbHVkZUJ1YmJsZXMgPSBmYWxzZSwgaW5jbHVkZVdlYXJJbmZvID0gdHJ1ZSksCn0KCi8qKgogKiBFeHBvcnQgZmlsZW5hbWUgZm9yIGEgZG9jdW1lbnQ6CiAqIGB7PERvY3VtZW50TmFtaW5nIGJhc2U+IHwgZmFsbGJhY2t9X3tzdWZmaXh9W19CbGFua0RyYWZ0XS5wZGZgLgogKgogKiBUaGUgYmFzZSBpcyB0aGUgT05FIHRoZSBkb2N1bWVudCBpdHNlbGYgaXMgbmFtZWQgYnkg4oCUIGBEb2N1bWVudE5hbWluZy5zdWdnZXN0ZWRCYXNlTmFtZWAKICogKGBKb2IgLSBDdXN0b21lciAtIFZlc3NlbCAtIFNJREVgLCBldmVyeSBwYXJ0IHRocm91Z2ggYERvY3VtZW50TmFtaW5nLnNhbml0aXplUGFydGApLCBzbyBhCiAqIGAvYCwgYDpgIG9yIGAqYCBpbiBhIGN1c3RvbWVyIG5hbWUgY2FuIG5ldmVyIHJlYWNoIGEgZmlsZW5hbWUgYW5kIHRoZSBzY2hlbWF0aWMgZXhwb3J0ZWQKICogZnJvbSBpdHMgb3duIHRhYiBhbmQgZnJvbSBFeHBvcnQgYWxsIGxhbmQgdW5kZXIgdGhlIHNhbWUgbmFtZS4gQSBzZWNvbmQgam9pbiAocmF3IHBhcnRzLAogKiBgX2Agc2VwYXJhdG9ycykgb25jZSBsaXZlZCBoZXJlIGFuZCBzYW5pdGl6ZWQgbm90aGluZy4gVGhlIHN1ZmZpeGVzIGFyZSBlYWNoIGRvY3VtZW50J3MKICogaGlzdG9yaWNhbCBvbmVzIGFuZCB0aGUgam9pbiBpcyBgZXhwb3J0UGRmRmlsZW5hbWVgLCB0aGUgc2FtZSBvbmUgdGhlIEZpbmFsIGRyYXdpbmcgdXNlcy4KICoKICogW3NoYWZ0UG9zaXRpb25dIGlzIHJlcXVpcmVkLCBub3QgZGVmYXVsdGVkOiBhIHR3aW4tc2NyZXcgam9iIHJ1bnMgdHdvIHNoYWZ0cyB1bmRlciBPTkUgam9iCiAqIG51bWJlciwgc28gd2l0aG91dCB0aGUgc2lkZSBib3RoIG1hdGVzIHByb3Bvc2UgdGhlIHNhbWUgZmlsZW5hbWUgYW5kIHRoZSBzZWNvbmQgZXhwb3J0CiAqIHNpbGVudGx5IHJlcGxhY2VzIHRoZSBmaXJzdC4gVGhlIHNpZGUgaXMgdGhlIGxhc3QgcGFydCBvZiB0aGUgYmFzZSwgZHJvcHBlZCBlbnRpcmVseSBmb3IgYQogKiBzaWRlIHRoYXQgcHJpbnRzIG5vdGhpbmcsIGFuZCBuZXZlciBhIGZpbGVuYW1lIG9uIGl0cyBvd24uCiAqCiAqIEEgam9iIHdpdGggbm8gY3VzdG9tZXIsIHZlc3NlbCBvciBqb2IgbnVtYmVyIGlzIG5hbWVkIGJ5IGl0cyBzYXZlZCBbZG9jdW1lbnROYW1lXSBpbnN0ZWFkCiAqIChzYW5pdGl6ZWQgdGhlIHNhbWUgd2F5LCBgLnNoYWZ0YCBkcm9wcGVkKSwgYW5kIG9ubHkgYW4gdW5zYXZlZCwgdW5uYW1lZCBvbmUgZmFsbHMgYmFjayB0byB0aGUKICogZG9jdW1lbnQncyBbT3V0cHV0RG9jLmZhbGxiYWNrQmFzZV06IG5hbWluZyBldmVyeSBzdWNoIGV4cG9ydCBgU2hhZnRfPGRvYz4ucGRmYCB3b3VsZCBtYWtlIHR3bwogKiBqb2JzIGV4cG9ydGVkIHRvIG9uZSBmb2xkZXIgY29sbGlkZSwgd2l0aCBubyBmaWxlIHNheWluZyB3aGljaCBzaGFmdCBpdCB3YXMgKG9uLWRldmljZSByZXBvcnQpLgogKi8KaW50ZXJuYWwgZnVuIGJ1aWxkT3V0cHV0RmlsZW5hbWUoCiAgICBjdXN0b21lcjogU3RyaW5nLAogICAgdmVzc2VsOiBTdHJpbmcsCiAgICBqb2JOdW1iZXI6IFN0cmluZywKICAgIHNoYWZ0UG9zaXRpb246IFNoYWZ0UG9zaXRpb24sCiAgICBkb2M6IE91dHB1dERvYywKICAgIGJsYW5rRHJhZnQ6IEJvb2xlYW4gPSBmYWxzZSwKICAgIGRvY3VtZW50TmFtZTogU3RyaW5nPyA9IG51bGwsCik6IFN0cmluZyB7CiAgICB2YWwgYmFzZSA9IERvY3VtZW50TmFtaW5nLnN1Z2dlc3RlZEJhc2VOYW1lKAogICAgICAgIGpvYk51bWJlciA9IGpvYk51bWJlciwKICAgICAgICBjdXN0b21lciA9IGN1c3RvbWVyLAogICAgICAgIHZlc3NlbCA9IHZlc3NlbCwKICAgICAgICBzdWZmaXggPSBzaGFmdFBvc2l0aW9uLnByaW50YWJsZUxhYmVsT3JOdWxsKCksCiAgICApID86IGRvY3VtZW50TmFtZUZpbGVuYW1lQmFzZShkb2N1bWVudE5hbWUpID86IGRvYy5mYWxsYmFja0Jhc2UKICAgIHJldHVybiBleHBvcnRQZGZGaWxlbmFtZShiYXNlLCAiXyR7ZG9jLmZpbGVuYW1lU3VmZml4fSIsIGJsYW5rRHJhZnQpCn0KCi8qKgogKiBFeHBvcnQgZmlsZW5hbWUgZm9yIG9uZSBTRUNUSU9OIHNoZWV0OiB0aGUgZG9jdW1lbnQgYmFzZSBvZiBbYnVpbGRPdXRwdXRGaWxlbmFtZV0sIHRoZW4KICogYFtfRmluYWxdX3NlY3Rpb25fPG5hbWU+YCDigJQgdGhlIHNlY3Rpb24ncyBvd24gbmFtZSwgc2FuaXRpemVkIGxpa2UgZXZlcnkgb3RoZXIgcGFydCwgb3IKICogYHNlY3Rpb25gIHdoZW4gaXQgaGFzIG5vbmUuIEEgc2VjdGlvbiBvZiB0aGUgZmluYWwgZHJhd2luZyBjYXJyaWVzIGBfRmluYWxgIGxpa2UgZXZlcnkgc2hlZXQKICogdGhlIEZpbmFsIHRhYiBtYWtlcy4KICovCmludGVybmFsIGZ1biBidWlsZFNlY3Rpb25GaWxlbmFtZSgKICAgIGN1c3RvbWVyOiBTdHJpbmcsCiAgICB2ZXNzZWw6IFN0cmluZywKICAgIGpvYk51bWJlcjogU3RyaW5nLAogICAgc2hhZnRQb3NpdGlvbjogU2hhZnRQb3NpdGlvbiwKICAgIHNlY3Rpb25OYW1lOiBTdHJpbmcsCiAgICBmaW5hbDogQm9vbGVhbiwKICAgIGJsYW5rRHJhZnQ6IEJvb2xlYW4gPSBmYWxzZSwKICAgIGRvY3VtZW50TmFtZTogU3RyaW5nPyA9IG51bGwsCik6IFN0cmluZyB7CiAgICB2YWwgYmFzZSA9IERvY3VtZW50TmFtaW5nLnN1Z2dlc3RlZEJhc2VOYW1lKAogICAgICAgIGpvYk51bWJlciA9IGpvYk51bWJlciwKICAgICAgICBjdXN0b21lciA9IGN1c3RvbWVyLAogICAgICAgIHZlc3NlbCA9IHZlc3NlbCwKICAgICAgICBzdWZmaXggPSBzaGFmdFBvc2l0aW9uLnByaW50YWJsZUxhYmVsT3JOdWxsKCksCiAgICApID86IGRvY3VtZW50TmFtZUZpbGVuYW1lQmFzZShkb2N1bWVudE5hbWUpID86IEZBTExCQUNLX0ZJTEVOQU1FX0JBU0UKICAgIHZhbCBwYXJ0ID0gRG9jdW1lbnROYW1pbmcuc2FuaXRpemVQYXJ0KHNlY3Rpb25OYW1lKS5pZkJsYW5rIHsgInNlY3Rpb24iIH0KICAgIHJldHVybiBleHBvcnRQZGZGaWxlbmFtZShiYXNlLCAoaWYgKGZpbmFsKSAiX0ZpbmFsIiBlbHNlICIiKSArICJfc2VjdGlvbl8kcGFydCIsIGJsYW5rRHJhZnQpCn0KCi8qKiBBIHNhdmVkIGRvY3VtZW50J3MgbmFtZSBhcyBhIGZpbGVuYW1lIGJhc2Ug4oCUIHNhbml0aXplZCwgd2l0aG91dCBgLnNoYWZ0YCDigJQgb3IgbnVsbCB3aGVuIGJsYW5rLiAqLwppbnRlcm5hbCBmdW4gZG9jdW1lbnROYW1lRmlsZW5hbWVCYXNlKGRvY3VtZW50TmFtZTogU3RyaW5nPyk6IFN0cmluZz8gPQogICAgZG9jdW1lbnROYW1lCiAgICAgICAgPy50cmltKCkKICAgICAgICA/LmxldCg6OnN0cmlwU2hhZnREb2NFeHRlbnNpb24pCiAgICAgICAgPy5sZXQoRG9jdW1lbnROYW1pbmc6OnNhbml0aXplUGFydCkKICAgICAgICA/LnRha2VJZiB7IGl0LmlzTm90QmxhbmsoKSB9Cg==
+package com.android.shaftschematic.ui.screen
+
+import com.android.shaftschematic.doc.stripShaftDocExtension
+import com.android.shaftschematic.model.ShaftPosition
+import com.android.shaftschematic.model.SheetDateSheet
+import com.android.shaftschematic.util.DocumentNaming
+import com.android.shaftschematic.util.exportPdfFilename
+
+/**
+ * Document identities for the Consolidated Output tab (`EditorTab.OUTPUT`) — the surface
+ * that previews/prints/exports the consolidated sheet and batch-exports the full document
+ * set. Each original tab (Schematic, Runout, Wear, Undercut) keeps its own hard-wired
+ * buttons producing its own document; this enum names every exportable document once, so
+ * filenames and the export-all set stay consistent everywhere.
+ */
+enum class OutputDoc(
+    /** Short label for chips/checkbox rows. */
+    val label: String,
+    /** Full document name for button text and preview titles. */
+    val docName: String,
+    /** Filename suffix — matches each document's historical export naming. */
+    val filenameSuffix: String,
+    /**
+     * Fallback filename base when customer/vessel/job are all blank. One word for every
+     * document: the suffix already names the sheet, so a per-document base doubled it
+     * ("Schematic_schematic.pdf").
+     */
+    val fallbackBase: String = FALLBACK_FILENAME_BASE,
+) {
+    CONSOLIDATED("Consolidated", "Consolidated Sheet", "consolidated"),
+    RUNOUT("Runout", "Runout Sheet", "runout"),
+    SCHEMATIC("Schematic", "Schematic", "schematic"),
+    WEAR("Wear", "Wear Document", "wear"),
+    UNDERCUT("Undercut", "Undercut Drawing", "undercuts"),
+}
+
+/** The "Date on this sheet" switch each document follows, from its own tab and from Export all. */
+internal val OutputDoc.dateSheet: SheetDateSheet
+    get() = when (this) {
+        OutputDoc.CONSOLIDATED -> SheetDateSheet.CONSOLIDATED
+        OutputDoc.RUNOUT -> SheetDateSheet.RUNOUT
+        OutputDoc.SCHEMATIC -> SheetDateSheet.SCHEMATIC
+        OutputDoc.WEAR -> SheetDateSheet.WEAR
+        OutputDoc.UNDERCUT -> SheetDateSheet.UNDERCUT
+    }
+
+/**
+ * The "Export all" checkboxes' starting state, one per [OutputDoc] in enum order: every document,
+ * except the undercut drawing when the job records no undercut — it would print as a half-blank
+ * write-in sheet the batch did not ask for (on-device report). The box stays tickable for a blank
+ * undercut template.
+ */
+internal fun defaultExportAllChecks(jobHasUndercuts: Boolean): List<Boolean> =
+    OutputDoc.entries.map { it != OutputDoc.UNDERCUT || jobHasUndercuts }
+
+/** Base of every export filename when the job carries no customer, vessel or job number. */
+internal const val FALLBACK_FILENAME_BASE = "Shaft"
+
+/**
+ * Which information the consolidated sheet carries (on-device request: "select which I
+ * want — the schematic and runouts only, the schematic and wear, all three"). The
+ * schematic's dimension rails and footer are always on; runout bubbles/TIR and the wear
+ * marks/values are each electable. Maps to `composeRunoutPdf`'s
+ * `includeBubbles`/`includeWearInfo` flags. [ALL] is the default — a normal inspection
+ * wants the complete sheet.
+ */
+enum class ConsolidatedVariant(
+    val label: String,
+    val includeBubbles: Boolean,
+    val includeWearInfo: Boolean,
+) {
+    ALL("All three", includeBubbles = true, includeWearInfo = true),
+    SCHEMATIC_RUNOUT("Schematic + Runout", includeBubbles = true, includeWearInfo = false),
+    SCHEMATIC_WEAR("Schematic + Wear", includeBubbles = false, includeWearInfo = true),
+}
+
+/**
+ * Export filename for a document:
+ * `{<DocumentNaming base> | fallback}_{suffix}[_BlankDraft].pdf`.
+ *
+ * The base is the ONE the document itself is named by — `DocumentNaming.suggestedBaseName`
+ * (`Job - Customer - Vessel - SIDE`, every part through `DocumentNaming.sanitizePart`), so a
+ * `/`, `:` or `*` in a customer name can never reach a filename and the schematic exported
+ * from its own tab and from Export all land under the same name. A second join (raw parts,
+ * `_` separators) once lived here and sanitized nothing. The suffixes are each document's
+ * historical ones and the join is `exportPdfFilename`, the same one the Final drawing uses.
+ *
+ * [shaftPosition] is required, not defaulted: a twin-screw job runs two shafts under ONE job
+ * number, so without the side both mates propose the same filename and the second export
+ * silently replaces the first. The side is the last part of the base, dropped entirely for a
+ * side that prints nothing, and never a filename on its own.
+ *
+ * A job with no customer, vessel or job number is named by its saved [documentName] instead
+ * (sanitized the same way, `.shaft` dropped), and only an unsaved, unnamed one falls back to the
+ * document's [OutputDoc.fallbackBase]: naming every such export `Shaft_<doc>.pdf` would make two
+ * jobs exported to one folder collide, with no file saying which shaft it was (on-device report).
+ */
+internal fun buildOutputFilename(
+    customer: String,
+    vessel: String,
+    jobNumber: String,
+    shaftPosition: ShaftPosition,
+    doc: OutputDoc,
+    blankDraft: Boolean = false,
+    documentName: String? = null,
+): String {
+    val base = DocumentNaming.suggestedBaseName(
+        jobNumber = jobNumber,
+        customer = customer,
+        vessel = vessel,
+        suffix = shaftPosition.printableLabelOrNull(),
+    ) ?: documentNameFilenameBase(documentName) ?: doc.fallbackBase
+    return exportPdfFilename(base, "_${doc.filenameSuffix}", blankDraft)
+}
+
+/**
+ * Export filename for one SECTION sheet: the document base of [buildOutputFilename], then
+ * `[_Final]_section_<name>` — the section's own name, sanitized like every other part, or
+ * `section` when it has none. A section of the final drawing carries `_Final` like every sheet
+ * the Final tab makes.
+ */
+internal fun buildSectionFilename(
+    customer: String,
+    vessel: String,
+    jobNumber: String,
+    shaftPosition: ShaftPosition,
+    sectionName: String,
+    final: Boolean,
+    blankDraft: Boolean = false,
+    documentName: String? = null,
+): String {
+    val base = DocumentNaming.suggestedBaseName(
+        jobNumber = jobNumber,
+        customer = customer,
+        vessel = vessel,
+        suffix = shaftPosition.printableLabelOrNull(),
+    ) ?: documentNameFilenameBase(documentName) ?: FALLBACK_FILENAME_BASE
+    val part = DocumentNaming.sanitizePart(sectionName).ifBlank { "section" }
+    return exportPdfFilename(base, (if (final) "_Final" else "") + "_section_$part", blankDraft)
+}
+
+/** A saved document's name as a filename base — sanitized, without `.shaft` — or null when blank. */
+internal fun documentNameFilenameBase(documentName: String?): String? =
+    documentName
+        ?.trim()
+        ?.let(::stripShaftDocExtension)
+        ?.let(DocumentNaming::sanitizePart)
+        ?.takeIf { it.isNotBlank() }

@@ -1,1 +1,118 @@
-Ly8gZmlsZTogc2hhcmVkL3NyYy9jb21tb25NYWluL2tvdGxpbi9jb20vYW5kcm9pZC9zaGFmdHNjaGVtYXRpYy9nZW9tL0tleXdheVNwb29uTWF0aC5rdApwYWNrYWdlIGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLmdlb20KCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsLm1hdGhUb0RlZ3JlZXMKaW1wb3J0IGtvdGxpbi5tYXRoLmFzaW4KaW1wb3J0IGtvdGxpbi5tYXRoLnNxcnQKCi8qKgogKiAiU3Bvb25lZCIga2V5d2F5IHB1cmUgbWF0aCDigJQgdGhlIGNsb3NlZCAoTEVUKSBlbmQgb2YgYW4gb3BlbiBrZXl3YXkgb3BlbnMgaW50byBhbiBlbmxhcmdlZAogKiAqKmJvd2wqKiB0aGF0IG1lcmdlcyB3aXRoIHRoZSBzbG90IChhIGtleWhvbGUpLiBUaGUgc3RyYWlnaHQgc2xvdCB3YWxscyBydW4gdGFuZ2VudCBpbnRvIHRoZQogKiBib3dsIGFuZCB0aGUgU0VULWZhY2luZyBtb3V0aCB3ZWRnZSBpcyBsZWZ0IG9wZW4sIHNvIHRoZSBzbG90IGFuZCBjaXJjbGUgcmVhZCBhcyBvbmUgdm9pZC4KICogVGhpcyBtYXRjaGVzIHRoZSBzaG9wL0NBRCAic3Bvb25lZCIgY29udmVudGlvbiAoYSBsYXJnZXIgY2lyY2xlIGRyYXduIGF0IHRoZSBrZXl3YXkgZW5kKS4KICoKICogVGhlIGJvd2wgaXMgYW4gRUxMSVBTRSBpbiBkcmF3biBzcGFjZSB3aXRoIGl0cyBvd24geS1zZW1pIChbS2V5d2F5U3Bvb25Cb3dsLnJ5XSk6IHRoZSB4LXNlbWkKICogcmlkZXMgdGhlIHNsb3QncyBBWElBTCBoYWxmLXdpZHRoLCBhbmQgdGhlIHktc2VtaSBpcyB0aGUgc2xvdCdzIGRyYXduIGhhbGYtSEVJR0hUIHBsdXMgdGhlCiAqIGJvd2wncyBheGlhbCBwb2tlIHBhc3QgdGhlIExFVCB0aXAg4oCUIHNvIHRoZSBkcmF3biBjbGVhcmFuY2UgYXJvdW5kIHRoZSBzbG90IHJlYWRzIHVuaWZvcm0uCiAqIERlcml2aW5nIHRoZSB5LXNlbWkgYnkgc3RyZXRjaGluZyBhIHNoYWZ0LXNwYWNlIGNpcmNsZSBpbnN0ZWFkIGdhdmUgZWFjaCBheGlzIGl0cyBvd24gc2NhbGUncwogKiBjbGVhcmFuY2UsIGFuZCBvbiBhIGNvbXByZXNzZWQgc2hlZXQgKGRpYW1ldGVyIHNjYWxlIGZhciBhYm92ZSB0aGUgYXhpYWwgc2NhbGUpIHRoZSBib3dsIGRyZXcKICogdGFsbCwgd2l0aCBzZXZlcmFsIHRpbWVzIG1vcmUgZGF5bGlnaHQgYWJvdmUgdGhlIHNsb3Qgd2FsbHMgdGhhbiBwYXN0IHRoZSBtaWxsIGFyYwogKiAob24tZGV2aWNlIHJlcG9ydCkuCiAqCiAqIEtlcHQgYXMgc21hbGwsIGRlcGVuZGVuY3ktZnJlZSB0b3AtbGV2ZWwgZnVuY3Rpb25zIChubyBDb21wb3NlL0FuZHJvaWQgaW1wb3J0cywgYGdlb21gCiAqIHBhY2thZ2UpIHNvIHRoZSBnZW9tZXRyeSBpcyBkaXJlY3RseSB1bml0LXRlc3RhYmxlIGluIGEgcGxhaW4gSlZNIHRlc3Qg4oCUIHRoZSBzYW1lIHBvc3R1cmUgYXMKICogYGdlb20vV2VhclBpdE1hdGgua3RgIGFuZCBgZ2VvbS9SdW5vdXRSZWFkaW5nTWF0aC5rdGAuCiAqCiAqIFRoZSBib3dsIGlzIGRyYXduICoqaWRlbnRpY2FsbHkqKiBpbiBib3RoIGRyYXcgc2l0ZXMgKHRoZXkgbXVzdCBzdGF5IGluIGxvY2tzdGVwKToKICogLSBjYW52YXM6IGBTaGFmdFJlbmRlcmVyLmRyYXdLZXl3YXlTbG90YCAoQ29tcG9zZSBgRHJhd1Njb3BlYCksCiAqIC0gUERGOiBgU2hhZnRQZGZDb21wb3Nlci5kcmF3S2V5d2F5U2xvdFBkZmAgKGBhbmRyb2lkLmdyYXBoaWNzLkNhbnZhc2AvYFBhaW50YCkuCiAqCiAqIE9ubHkgbWVhbmluZ2Z1bCBmb3IgKipvcGVuKioga2V5d2F5cyAob2Zmc2V0IOKJiCAwKTsgY2FwdHVyZWQga2V5d2F5cyBpZ25vcmUgdGhlIHNwb29uIGZsYWcuCiAqLwoKLyoqCiAqIEJvd2wgZGlhbWV0ZXIgYXMgYSBtdWx0aXBsZSBvZiB0aGUga2V5d2F5IChzbG90KSB3aWR0aCDigJQgdGhlIEFYSUFMIHRlcm0uIFRoZSBib3dsIHJlYWRzIGFzIGEKICogcHJvbWluZW50IHJvdW5kIHBvY2tldCBtZXJnZWQgd2l0aCB0aGUgc2xvdCBlbmQsIG1hdGNoaW5nIHRoZSBzaG9wIHNrZXRjaC4gRHJhd2luZyBjb25zdGFudCwKICogdHVuYWJsZSBoZXJlLgogKi8KY29uc3QgdmFsIFNQT09OX0JPV0xfV0lEVEhfUkFUSU8gPSAyLjRmCgovKioKICogSG93IGZhciB0aGUgYm93bCBjZW50cmUgc2l0cyBmcm9tIHRoZSBMRVQgdGlwIHRvd2FyZCBTRVQsIGFzIGEgZnJhY3Rpb24gb2YgdGhlIGJvd2wgcmFkaXVzIOKAlAogKiBjb250cm9scyB3aGVyZSB0aGUgbWlsbCBzZW1pY2lyY2xlIGxhbmRzIGluc2lkZSB0aGUgY2lyY2xlOgogKiAtIGAwZmAg4oaSIGJvd2wgZmFyIGVkZ2UgaXMgdGFuZ2VudCBhdCB0aGUgTEVUIHRpcCAobWlsbCBlbmQgcmVhY2hlcyB0aGUgY2lyY2xlJ3MgZmFyIGVkZ2UpCiAqIC0gYDFmYCDihpIgYm93bCBpcyBjZW50cmVkIG9uIHRoZSBMRVQgdGlwIChtaWxsIGVuZCBydW5zIGhhbGZ3YXkgdGhyb3VnaCB0aGUgY2lyY2xlKQogKiAtIGAwLjVmYCAoZGVmYXVsdCkg4oaSIGhhbGZ3YXkgYmV0d2VlbiB0aGUgdHdvOiB0aGUgbWlsbCBlbmQgcnVucyB+wr4gdGhyb3VnaCBhbmQgdGhlIGNpcmNsZQogKiAgIHBva2VzIHBhc3QgdGhlIHRpcCBieSBoYWxmIGEgcmFkaXVzLgogKiBUaGUgcG9rZS1wYXN0IGRpc3RhbmNlIChgcmFkaXVzIMOXIHNoaWZ0UmF0aW9gKSBpcyBhbHNvIHRoZSBib3dsJ3MgZHJhd24gQ0xFQVJBTkNFIGFib3ZlIGFuZAogKiBiZWxvdyB0aGUgc2xvdCB3YWxscyDigJQgb25lIG51bWJlciwgc28gdGhlIHNwb29uIHJlYWRzIGVxdWFsbHkgdGlnaHQgYWxsIGFyb3VuZC4KICogRHJhd2luZyBjb25zdGFudCwgdHVuYWJsZSBoZXJlLgogKi8KY29uc3QgdmFsIFNQT09OX0JPV0xfTEVUX1NISUZUX1JBVElPID0gMC41ZgoKLyoqCiAqIFJlc29sdmVkIHNwb29uLWJvd2wgZ2VvbWV0cnksIGluIHRoZSBjYWxsZXIncyBkcmF3aW5nIHVuaXQgKHB4IGZvciBjYW52YXMsIHB0IGZvciBQREYpLgogKgogKiBAcHJvcGVydHkgY3ggICAgICAgICAgYm93bCBjZW50cmUgWCAob24gdGhlIGNlbnRyZWxpbmUpCiAqIEBwcm9wZXJ0eSByYWRpdXMgICAgICBib3dsIHgtc2VtaSAoYXhpYWwgaGFsZi1leHRlbnQpCiAqIEBwcm9wZXJ0eSByeSAgICAgICAgICBib3dsIHktc2VtaSAodHJhbnN2ZXJzZSBoYWxmLWV4dGVudCkg4oCUIGRyYXcgdGhlIG92YWwgYGN5IMKxIHJ5YAogKiBAcHJvcGVydHkgd2FsbEVuZFggICAgWCB3aGVyZSB0aGUgc3RyYWlnaHQgc2xvdCB3YWxscyBtZWV0IHRoZSBib3dsICh0aGVpciBMRVQtc2lkZSB0ZXJtaW51cykKICogQHByb3BlcnR5IGFyY1N0YXJ0RGVnIGRyYXdBcmMgc3RhcnQgYW5nbGUg4oCUIGRlZ3JlZXMsIDDCsCA9IDMgbydjbG9jaywgY2xvY2t3aXNlICh5LWRvd24pCiAqIEBwcm9wZXJ0eSBhcmNTd2VlcERlZyBkcmF3QXJjIHN3ZWVwIOKAlCB0aGUgbWFqb3IgYXJjIGFyb3VuZCB0aGUgZmFyIHNpZGUsIGV4Y2x1ZGluZyB0aGUgbW91dGggd2VkZ2UKICovCmRhdGEgY2xhc3MgS2V5d2F5U3Bvb25Cb3dsKAogICAgdmFsIGN4OiBGbG9hdCwKICAgIHZhbCByYWRpdXM6IEZsb2F0LAogICAgdmFsIHJ5OiBGbG9hdCwKICAgIHZhbCB3YWxsRW5kWDogRmxvYXQsCiAgICB2YWwgYXJjU3RhcnREZWc6IEZsb2F0LAogICAgdmFsIGFyY1N3ZWVwRGVnOiBGbG9hdCwKKQoKLyoqCiAqIENvbXB1dGUgdGhlIHNwb29uIGJvd2wgYXQgdGhlIGNsb3NlZCAoTEVUKSBlbmQgb2YgYSBrZXl3YXkgc2xvdC4KICoKICogVGhlIGJvd2wgY2VudHJlIGlzIG9mZnNldCBmcm9tIHRoZSBrZXl3YXkncyBMRVQgdGlwIChbbGV0WF0pIHRvd2FyZCBTRVQgYnkKICogW3NoaWZ0UmF0aW9dIMOXIHJhZGl1cyAoc2VlIFtTUE9PTl9CT1dMX0xFVF9TSElGVF9SQVRJT10pLCB3aGljaCBzZXRzIGhvdyBmYXIgdGhlIG1pbGwKICogc2VtaWNpcmNsZSBydW5zIGludG8gdGhlIGNpcmNsZSBhbmQga2VlcHMgdGhlIHR3byByb3VuZGVkIGVuZHMgY2xlYXIuIFRoZSB5LXNlbWkgaXMKICogW2hhbGZIXSArIHRoYXQgc2FtZSBwb2tlLXBhc3QgZGlzdGFuY2UsIHNvIHRoZSBkcmF3biBjbGVhcmFuY2UgYWJvdmUgdGhlIHdhbGxzIG1hdGNoZXMgdGhlCiAqIGRyYXduIGNsZWFyYW5jZSBwYXN0IHRoZSBtaWxsIGFyYyB3aGF0ZXZlciB0aGUgc2hlZXQncyB0d28gc2NhbGVzIGFyZS4KICoKICogYGRyYXdBcmNgIHN3ZWVwcyBhIFBBUkFNRVRSSUMgYW5nbGUsIHNvIHRoZSB3YWxsLXRhbmdlbnQgYW5nbGUgZGVyaXZlcyBmcm9tIHRoZSBkcmF3biByYXRpbwogKiBgaGFsZkggLyByeWAgYW5kIGhvbGRzIGV4YWN0bHkgb24gdGhlIGRyYXduIGVsbGlwc2UuCiAqCiAqIEBwYXJhbSBsZXRYICAgICAgIGZhci9jbG9zZWQgZW5kIG9mIHRoZSBzbG90IChrd0xldFgpIOKAlCB0aGUgTEVUIHRpcCB0aGUgYm93bCBpcyBvZmZzZXQgZnJvbQogKiBAcGFyYW0gZGlyICAgICAgICArMSB3aGVuIHRoZSBzbG90IGV4dGVuZHMgcmlnaHR3YXJkIChMRVQgdG8gdGhlIHJpZ2h0IG9mIFNFVCksIGVsc2Ug4oiSMQogKiBAcGFyYW0gaGFsZlcgICAgICBoYWxmIHRoZSBzbG90IHdpZHRoLCBBWElBTCB0ZXJtIChzYW1lIHVuaXQgYXMgW2xldFhdKQogKiBAcGFyYW0gaGFsZkggICAgICBoYWxmIHRoZSBzbG90J3MgZHJhd24gd2lkdGgsIFRSQU5TVkVSU0UgdGVybSAodGhlIGRpYW1ldGVyLXNjYWxlIGhhbGYtaGVpZ2h0KQogKiBAcGFyYW0gd2lkdGhSYXRpbyBib3dsIHgtZGlhbWV0ZXIgw7cgc2xvdCB3aWR0aAogKiBAcGFyYW0gc2hpZnRSYXRpbyBib3dsLWNlbnRyZSBvZmZzZXQgZnJvbSB0aGUgTEVUIHRpcCB0b3dhcmQgU0VULCDDtyBib3dsIHJhZGl1cwogKi8KZnVuIGtleXdheVNwb29uQm93bCgKICAgIGxldFg6IEZsb2F0LAogICAgZGlyOiBGbG9hdCwKICAgIGhhbGZXOiBGbG9hdCwKICAgIGhhbGZIOiBGbG9hdCwKICAgIHdpZHRoUmF0aW86IEZsb2F0ID0gU1BPT05fQk9XTF9XSURUSF9SQVRJTywKICAgIHNoaWZ0UmF0aW86IEZsb2F0ID0gU1BPT05fQk9XTF9MRVRfU0hJRlRfUkFUSU8sCik6IEtleXdheVNwb29uQm93bCB7CiAgICB2YWwgcmFkaXVzID0gaGFsZlcgKiB3aWR0aFJhdGlvCiAgICAvLyBDZW50cmUgc2l0cyBgc2hpZnRSYXRpb2AgcmFkaWkgYmFjayBmcm9tIHRoZSBMRVQgdGlwIHRvd2FyZCBTRVQgKHNoaWZ0UmF0aW89MSDihpIgY2VudHJlZCBvbiBpdCkuCiAgICB2YWwgY3ggPSBsZXRYIC0gZGlyICogcmFkaXVzICogKDFmIC0gc2hpZnRSYXRpbykKICAgIC8vIFVuaWZvcm0gZHJhd24gY2xlYXJhbmNlOiB0aGUgd2FsbHMnIGRheWxpZ2h0IGVxdWFscyB0aGUgYm93bCdzIHBva2UgcGFzdCB0aGUgTEVUIHRpcC4KICAgIHZhbCByeSA9IGhhbGZIICsgcmFkaXVzICogc2hpZnRSYXRpbwogICAgLy8gVGhlIHNsb3Qgd2FsbHMgKGF0IGN5IMKxIGhhbGZIKSBtZWV0IHRoZSBlbGxpcHNlIHdoZXJlIHNpbih0KSA9IGhhbGZIIC8gcnkuCiAgICB2YWwgd2FsbEZyYWMgPSBpZiAocnkgPiAwZikgKGhhbGZIIC8gcnkpLmNvZXJjZUluKDBmLCAxZikgZWxzZSAxZgogICAgdmFsIHdhbGxFbmRYID0gY3ggLSBkaXIgKiByYWRpdXMgKiBzcXJ0KCgxZiAtIHdhbGxGcmFjICogd2FsbEZyYWMpLmNvZXJjZUF0TGVhc3QoMGYpKQogICAgdmFsIHBoaSA9IG1hdGhUb0RlZ3JlZXMoYXNpbih3YWxsRnJhYy50b0RvdWJsZSgpKSkudG9GbG9hdCgpCiAgICAvLyBUaGUgbW91dGggKHNsb3Qgb3BlbmluZykgcG9pbnRzIGZyb20gdGhlIGJvd2wgYmFjayB0b3dhcmQgU0VUOiAxODDCsCB3aGVuIGRpciA+IDAsIGVsc2UgMMKwLgogICAgdmFsIG1vdXRoRGVnID0gaWYgKGRpciA+IDBmKSAxODBmIGVsc2UgMGYKICAgIHJldHVybiBLZXl3YXlTcG9vbkJvd2woCiAgICAgICAgY3ggPSBjeCwKICAgICAgICByYWRpdXMgPSByYWRpdXMsCiAgICAgICAgcnkgPSByeSwKICAgICAgICB3YWxsRW5kWCA9IHdhbGxFbmRYLAogICAgICAgIGFyY1N0YXJ0RGVnID0gbW91dGhEZWcgKyBwaGksCiAgICAgICAgYXJjU3dlZXBEZWcgPSAzNjBmIC0gMmYgKiBwaGksCiAgICApCn0K
+// file: shared/src/commonMain/kotlin/com/android/shaftschematic/geom/KeywaySpoonMath.kt
+package com.android.shaftschematic.geom
+
+import com.android.shaftschematic.util.mathToDegrees
+import kotlin.math.asin
+import kotlin.math.sqrt
+
+/**
+ * "Spooned" keyway pure math — the closed (LET) end of an open keyway opens into an enlarged
+ * **bowl** that merges with the slot (a keyhole). The straight slot walls run tangent into the
+ * bowl and the SET-facing mouth wedge is left open, so the slot and circle read as one void.
+ * This matches the shop/CAD "spooned" convention (a larger circle drawn at the keyway end).
+ *
+ * The bowl is an ELLIPSE in drawn space with its own y-semi ([KeywaySpoonBowl.ry]): the x-semi
+ * rides the slot's AXIAL half-width, and the y-semi is the slot's drawn half-HEIGHT plus the
+ * bowl's axial poke past the LET tip — so the drawn clearance around the slot reads uniform.
+ * Deriving the y-semi by stretching a shaft-space circle instead gave each axis its own scale's
+ * clearance, and on a compressed sheet (diameter scale far above the axial scale) the bowl drew
+ * tall, with several times more daylight above the slot walls than past the mill arc
+ * (on-device report).
+ *
+ * Kept as small, dependency-free top-level functions (no Compose/Android imports, `geom`
+ * package) so the geometry is directly unit-testable in a plain JVM test — the same posture as
+ * `geom/WearPitMath.kt` and `geom/RunoutReadingMath.kt`.
+ *
+ * The bowl is drawn **identically** in both draw sites (they must stay in lockstep):
+ * - canvas: `ShaftRenderer.drawKeywaySlot` (Compose `DrawScope`),
+ * - PDF: `ShaftPdfComposer.drawKeywaySlotPdf` (`android.graphics.Canvas`/`Paint`).
+ *
+ * Only meaningful for **open** keyways (offset ≈ 0); captured keyways ignore the spoon flag.
+ */
+
+/**
+ * Bowl diameter as a multiple of the keyway (slot) width — the AXIAL term. The bowl reads as a
+ * prominent round pocket merged with the slot end, matching the shop sketch. Drawing constant,
+ * tunable here.
+ */
+const val SPOON_BOWL_WIDTH_RATIO = 2.4f
+
+/**
+ * How far the bowl centre sits from the LET tip toward SET, as a fraction of the bowl radius —
+ * controls where the mill semicircle lands inside the circle:
+ * - `0f` → bowl far edge is tangent at the LET tip (mill end reaches the circle's far edge)
+ * - `1f` → bowl is centred on the LET tip (mill end runs halfway through the circle)
+ * - `0.5f` (default) → halfway between the two: the mill end runs ~¾ through and the circle
+ *   pokes past the tip by half a radius.
+ * The poke-past distance (`radius × shiftRatio`) is also the bowl's drawn CLEARANCE above and
+ * below the slot walls — one number, so the spoon reads equally tight all around.
+ * Drawing constant, tunable here.
+ */
+const val SPOON_BOWL_LET_SHIFT_RATIO = 0.5f
+
+/**
+ * Resolved spoon-bowl geometry, in the caller's drawing unit (px for canvas, pt for PDF).
+ *
+ * @property cx          bowl centre X (on the centreline)
+ * @property radius      bowl x-semi (axial half-extent)
+ * @property ry          bowl y-semi (transverse half-extent) — draw the oval `cy ± ry`
+ * @property wallEndX    X where the straight slot walls meet the bowl (their LET-side terminus)
+ * @property arcStartDeg drawArc start angle — degrees, 0° = 3 o'clock, clockwise (y-down)
+ * @property arcSweepDeg drawArc sweep — the major arc around the far side, excluding the mouth wedge
+ */
+data class KeywaySpoonBowl(
+    val cx: Float,
+    val radius: Float,
+    val ry: Float,
+    val wallEndX: Float,
+    val arcStartDeg: Float,
+    val arcSweepDeg: Float,
+)
+
+/**
+ * Compute the spoon bowl at the closed (LET) end of a keyway slot.
+ *
+ * The bowl centre is offset from the keyway's LET tip ([letX]) toward SET by
+ * [shiftRatio] × radius (see [SPOON_BOWL_LET_SHIFT_RATIO]), which sets how far the mill
+ * semicircle runs into the circle and keeps the two rounded ends clear. The y-semi is
+ * [halfH] + that same poke-past distance, so the drawn clearance above the walls matches the
+ * drawn clearance past the mill arc whatever the sheet's two scales are.
+ *
+ * `drawArc` sweeps a PARAMETRIC angle, so the wall-tangent angle derives from the drawn ratio
+ * `halfH / ry` and holds exactly on the drawn ellipse.
+ *
+ * @param letX       far/closed end of the slot (kwLetX) — the LET tip the bowl is offset from
+ * @param dir        +1 when the slot extends rightward (LET to the right of SET), else −1
+ * @param halfW      half the slot width, AXIAL term (same unit as [letX])
+ * @param halfH      half the slot's drawn width, TRANSVERSE term (the diameter-scale half-height)
+ * @param widthRatio bowl x-diameter ÷ slot width
+ * @param shiftRatio bowl-centre offset from the LET tip toward SET, ÷ bowl radius
+ */
+fun keywaySpoonBowl(
+    letX: Float,
+    dir: Float,
+    halfW: Float,
+    halfH: Float,
+    widthRatio: Float = SPOON_BOWL_WIDTH_RATIO,
+    shiftRatio: Float = SPOON_BOWL_LET_SHIFT_RATIO,
+): KeywaySpoonBowl {
+    val radius = halfW * widthRatio
+    // Centre sits `shiftRatio` radii back from the LET tip toward SET (shiftRatio=1 → centred on it).
+    val cx = letX - dir * radius * (1f - shiftRatio)
+    // Uniform drawn clearance: the walls' daylight equals the bowl's poke past the LET tip.
+    val ry = halfH + radius * shiftRatio
+    // The slot walls (at cy ± halfH) meet the ellipse where sin(t) = halfH / ry.
+    val wallFrac = if (ry > 0f) (halfH / ry).coerceIn(0f, 1f) else 1f
+    val wallEndX = cx - dir * radius * sqrt((1f - wallFrac * wallFrac).coerceAtLeast(0f))
+    val phi = mathToDegrees(asin(wallFrac.toDouble())).toFloat()
+    // The mouth (slot opening) points from the bowl back toward SET: 180° when dir > 0, else 0°.
+    val mouthDeg = if (dir > 0f) 180f else 0f
+    return KeywaySpoonBowl(
+        cx = cx,
+        radius = radius,
+        ry = ry,
+        wallEndX = wallEndX,
+        arcStartDeg = mouthDeg + phi,
+        arcSweepDeg = 360f - 2f * phi,
+    )
+}

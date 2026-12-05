@@ -1,1 +1,18 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS51dGlsCgppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuU2hhZnRTcGVjCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsLmJ1aWxkVGFwZXJUaXRsZUJ5SWQgYXMgYnVpbGRUYXBlclRpdGxlQnlJZFNoYXJlZAoKLyoqCiAqIERldGVybWluaXN0aWMgZGlzcGxheSB0aXRsZXMgZm9yIHRhcGVycy4KICoKICogUnVsZXM6CiAqIC0gRGlyZWN0aW9uIGlzIGJhc2VkIG9uIGRpYW1ldGVyIHRyZW5kIGFsb25nIEFGVOKGkkZXRDoKICogICAtIHN0YXJ0RGlhIDwgZW5kRGlhID0+ICJBRlQgVGFwZXIiIChTRVTihpJMRVQgYWxvbmcgQUZU4oaSRldEKQogKiAgIC0gc3RhcnREaWEgPiBlbmREaWEgPT4gIkZXRCBUYXBlciIgKExFVOKGklNFVCBhbG9uZyBBRlTihpJGV0QpCiAqIC0gTnVtYmVyaW5nIGlzIHNob3duIG9ubHkgd2hlbiBtb3JlIHRoYW4gb25lIHRhcGVyIHNoYXJlcyB0aGUgc2FtZSBkaXJlY3Rpb24uCiAqIC0gT3JkZXJpbmcgaXMgc3RhYmxlOiBzb3J0IGJ5IHN0YXJ0TW0gKEFGVOKGkkZXRCksIHRpZS1icmVhayBieSBzdGFibGUgaWQuCiAqLwpmdW4gYnVpbGRUYXBlclRpdGxlQnlJZChzcGVjOiBTaGFmdFNwZWMpOiBNYXA8U3RyaW5nLCBTdHJpbmc+IHsKICAgIHJldHVybiBidWlsZFRhcGVyVGl0bGVCeUlkU2hhcmVkKHNwZWMpCn0K
+package com.android.shaftschematic.ui.util
+
+import com.android.shaftschematic.model.ShaftSpec
+import com.android.shaftschematic.util.buildTaperTitleById as buildTaperTitleByIdShared
+
+/**
+ * Deterministic display titles for tapers.
+ *
+ * Rules:
+ * - Direction is based on diameter trend along AFT→FWD:
+ *   - startDia < endDia => "AFT Taper" (SET→LET along AFT→FWD)
+ *   - startDia > endDia => "FWD Taper" (LET→SET along AFT→FWD)
+ * - Numbering is shown only when more than one taper shares the same direction.
+ * - Ordering is stable: sort by startMm (AFT→FWD), tie-break by stable id.
+ */
+fun buildTaperTitleById(spec: ShaftSpec): Map<String, String> {
+    return buildTaperTitleByIdShared(spec)
+}

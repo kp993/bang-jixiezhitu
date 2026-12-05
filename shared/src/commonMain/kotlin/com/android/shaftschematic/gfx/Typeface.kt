@@ -1,1 +1,16 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZngKCi8qKiBBIGZvbnQgZmFjZSBhIFtQYWludF0gc2V0cyB0ZXh0IGluLiBgYW5kcm9pZC5ncmFwaGljcy5UeXBlZmFjZWAgb24gQW5kcm9pZC4gKi8KZXhwZWN0IG9wZW4gY2xhc3MgVHlwZWZhY2UKCi8qKgogKiBUaGUgcGxhdGZvcm0ncyBtZWRpdW0td2VpZ2h0IHNhbnMg4oCUIHRoZSBzdGFuZC1pbiBmb3IgYSBoZWF2aWVyIGJ1bmRsZWQgZmFjZSB0aGF0IGRpZCBub3QgbG9hZC4KICogYFR5cGVmYWNlLmNyZWF0ZSgic2Fucy1zZXJpZi1tZWRpdW0iLCBUeXBlZmFjZS5OT1JNQUwpYCBvbiBBbmRyb2lkLgogKi8KZXhwZWN0IGZ1biBmYWxsYmFja1NhbnNNZWRpdW1UeXBlZmFjZSgpOiBUeXBlZmFjZQoKLyoqCiAqIFRoZSBwbGF0Zm9ybSdzIHJlZ3VsYXIgc2FucyDigJQgdGhlIHN0YW5kLWluIGZvciBhIGJ1bmRsZWQgZmFjZSB0aGF0IGRpZCBub3QgbG9hZC4KICogYFR5cGVmYWNlLmNyZWF0ZShUeXBlZmFjZS5TQU5TX1NFUklGLCBUeXBlZmFjZS5OT1JNQUwpYCBvbiBBbmRyb2lkLgogKi8KZXhwZWN0IGZ1biBmYWxsYmFja1NhbnNUeXBlZmFjZSgpOiBUeXBlZmFjZQo=
+package com.android.shaftschematic.gfx
+
+/** A font face a [Paint] sets text in. `android.graphics.Typeface` on Android. */
+expect open class Typeface
+
+/**
+ * The platform's medium-weight sans — the stand-in for a heavier bundled face that did not load.
+ * `Typeface.create("sans-serif-medium", Typeface.NORMAL)` on Android.
+ */
+expect fun fallbackSansMediumTypeface(): Typeface
+
+/**
+ * The platform's regular sans — the stand-in for a bundled face that did not load.
+ * `Typeface.create(Typeface.SANS_SERIF, Typeface.NORMAL)` on Android.
+ */
+expect fun fallbackSansTypeface(): Typeface

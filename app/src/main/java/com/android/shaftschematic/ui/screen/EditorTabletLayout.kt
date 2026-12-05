@@ -1,1 +1,147 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5zY3JlZW4KCmltcG9ydCBrb3RsaW4ubWF0aC5hYnMKCi8qKgogKiBFZGl0b3JUYWJsZXRMYXlvdXQg4oCUIHRoZSBwdXJlIG51bWJlcnMgYmVoaW5kIHRoZSBTY2hlbWF0aWMgZWRpdG9yJ3MgRVhQQU5ERUQgKGxhbmRzY2FwZQogKiB0YWJsZXQpIGxheW91dDogdGhlIGRyYXdpbmcgYmFuZCBhY3Jvc3MgdGhlIHRvcCBhbmQgdGhlIHBlZWtpbmcgY29tcG9uZW50IGNhcm91c2VsIHVuZGVyIGl0LgogKgogKiBPbiBhIHBob25lIG9uZSBjYXJkIGZpbGxzIHRoZSBwYWdlci4gT24gYSB0YWJsZXQgdGhlIHBhZ2VyIGlzIHdpZGVyIHRoYW4gYSBjYXJkIHdhbnRzIHRvIGJlLAogKiBzbyB0aGUgQ1VSUkVOVCBjYXJkIHNpdHMgY2VudHJlZCBhdCBbQ0FST1VTRUxfUEVFS19QQUdFX1dJRFRIX0RQXSBhbmQgaXRzIG5laWdoYm91cnMgcGVlayBpbgogKiBvbiBlaXRoZXIgc2lkZSwgZmFkZWQgYW5kIHNsaWdodGx5IHNocnVuaywgc28gdGhlIG5leHQgYW5kIHByZXZpb3VzIGNvbXBvbmVudHMgYXJlIHZpc2libGUKICogYW5kIGEgdGFwIG9uIG9uZSBicmluZ3MgaXQgdG8gdGhlIGNlbnRyZS4gRXZlcnl0aGluZyBoZXJlIGlzIHBsYWluIGRwL2ZyYWN0aW9uIGFyaXRobWV0aWMKICogd2l0aCBubyBDb21wb3NlIGRlcGVuZGVuY3ksIHNvIGBFZGl0b3JUYWJsZXRMYXlvdXRUZXN0YCBwaW5zIGl0IG9uIHRoZSBKVk0uCiAqLwoKLyoqIFdpZHRoIG9mIHRoZSBjZW50cmVkIGNhcmQgaW4gYSBwZWVraW5nIGNhcm91c2VsLCBkcCDigJQgYSBsaXR0bGUgd2lkZXIgdGhhbiBhIHBob25lIGNhcmQuICovCmNvbnN0IHZhbCBDQVJPVVNFTF9QRUVLX1BBR0VfV0lEVEhfRFAgPSA1MjBmCgovKiogR2FwIGJldHdlZW4gdGhlIGNlbnRyZWQgY2FyZCBhbmQgZWFjaCBwZWVraW5nIG5laWdoYm91ciwgZHAuICovCmNvbnN0IHZhbCBDQVJPVVNFTF9QRUVLX1NQQUNJTkdfRFAgPSAxNmYKCi8qKiBUaGUgYWxwaGEgYSBuZWlnaGJvdXIgc2V0dGxlcyBhdCBvbmUgZnVsbCBwYWdlIG9mZiBjZW50cmU7IHRoZSBjZW50cmVkIGNhcmQgaXMgb3BhcXVlLiAqLwpjb25zdCB2YWwgQ0FST1VTRUxfUEVFS19ORUlHSEJPVVJfQUxQSEEgPSAwLjQ1ZgoKLyoqIFRoZSBzY2FsZSBhIG5laWdoYm91ciBzZXR0bGVzIGF0IG9uZSBmdWxsIHBhZ2Ugb2ZmIGNlbnRyZTsgdGhlIGNlbnRyZWQgY2FyZCBpcyBmdWxsIHNpemUuICovCmNvbnN0IHZhbCBDQVJPVVNFTF9QRUVLX05FSUdIQk9VUl9TQ0FMRSA9IDAuOTRmCgovKioKICogV2lkdGggb2YgdGhlIENPTlRST0xTIGluIHRoZSBjb2x1bW4gYmVzaWRlIHRoZSBkcmF3aW5nLCBkcC4gVGhlIGNvbHVtbiBpdHNlbGYgaXMgdGhpcyBwbHVzIHRoZQogKiBjYXJkIFNhdmUgYmFyJ3Mg4pyTL+KclyBhY3Rpb24gc2xvdCwgd2hpY2ggc2l0cyB0byB0aGUgcmlnaHQgb2YgdGhlIGJhcidzIHRleHQ7IHRoZSBhZGQgYnV0dG9uIGFuZAogKiB0aGUgd2FybmluZ3MgZmlsbCB0aGUgd2hvbGUgY29sdW1uLgogKi8KY29uc3QgdmFsIEVYUEFOREVEX1NJREVfQ09MVU1OX1dJRFRIX0RQID0gMjYwZgoKLyoqIEdhcCBiZXR3ZWVuIHRoZSBkcmF3aW5nIGFuZCB0aGF0IHNpZGUgY29sdW1uLCBkcC4gKi8KY29uc3QgdmFsIEVYUEFOREVEX0JBTkRfR0FQX0RQID0gMTZmCgovKioKICogVGhlIGhlaWdodCB0aGUgY29tcG9uZW50IHJlZ2lvbiB1bmRlciB0aGUgZHJhd2luZyBiYW5kIGtlZXBzIHdoaWxlIHRoZSBrZXlib2FyZCBpcyB1cCwgZHA6CiAqIHRoZSAiQ29tcG9uZW50cyIgaGVhZGluZywgdGhlIGNhcmQncyB0b3AsIGFuZCBvbmUgdHdvLXVwIGZpZWxkIHJvdyB3aXRoIGl0cyBsYWJlbCBhbmQgdGhlCiAqICJub3QgYXBwbGllZCIgbm90aWNlIGxpbmUgdW5kZXIgaXQuIFRoZSBiYW5kIHlpZWxkcyBoZWlnaHQgdG8gdGhlIGtleWJvYXJkIGRvd24gdG8gdGhpcy4KICovCmNvbnN0IHZhbCBFWFBBTkRFRF9DQVJPVVNFTF9NSU5fSEVJR0hUX0RQID0gMjIwZgoKLyoqIEhlaWdodCBvZiB0aGUgZmFkZSBhdCB0aGUgZm9vdCBvZiB0aGUgc2lkZSBjb2x1bW4gd2hpbGUgaXQgaGFzIG1vcmUgdG8gc2Nyb2xsIHRvLCBkcC4gKi8KY29uc3QgdmFsIEVYUEFOREVEX1NJREVfQ09MVU1OX0ZBREVfRFAgPSAyNGYKCi8qKgogKiBUaGUgY2FyZCB3aWR0aCBhIHBlZWtpbmcgcGFnZXIgdXNlczogW3JlcXVlc3RlZERwXSwgbmV2ZXIgd2lkZXIgdGhhbiB0aGUgcGFnZXIgaXRzZWxmIChhCiAqIG5hcnJvdyB0YWJsZXQgd2luZG93IHN0aWxsIHNob3dzIG9uZSB3aG9sZSBjYXJkKSBhbmQgbmV2ZXIgbmVnYXRpdmUuCiAqLwpmdW4gcGVla1BhZ2VXaWR0aERwKHBhZ2VyV2lkdGhEcDogRmxvYXQsIHJlcXVlc3RlZERwOiBGbG9hdCk6IEZsb2F0ID0KICAgIG1pbk9mKHJlcXVlc3RlZERwLCBwYWdlcldpZHRoRHApLmNvZXJjZUF0TGVhc3QoMGYpCgovKiogU2lkZSBwYWRkaW5nIHRoYXQgY2VudHJlcyBhIHBhZ2UgW3BhZ2VXaWR0aERwXSB3aWRlIGluIGEgcGFnZXIgW3BhZ2VyV2lkdGhEcF0gd2lkZS4gKi8KZnVuIHBlZWtTaWRlUGFkZGluZ0RwKHBhZ2VyV2lkdGhEcDogRmxvYXQsIHBhZ2VXaWR0aERwOiBGbG9hdCk6IEZsb2F0ID0KICAgICgocGFnZXJXaWR0aERwIC0gcGFnZVdpZHRoRHApIC8gMmYpLmNvZXJjZUF0TGVhc3QoMGYpCgovKioKICogSG93IGZhciBbcGFnZV0gc2l0cyBmcm9tIHRoZSBjZW50cmUsIGluIHBhZ2VzLCBjbGFtcGVkIHRvIGBbMCwgMV1gOiAwIGlzIHRoZSBjZW50cmVkIGNhcmQsCiAqIDEgYSBuZWlnaGJvdXIgZnVsbHkgb2ZmIGNlbnRyZS4gW2N1cnJlbnRQYWdlT2Zmc2V0RnJhY3Rpb25dIGlzIHRoZSBwYWdlcidzIG93biBzaWduZWQKICogZnJhY3Rpb24gKHBvc2l0aXZlIHdoaWxlIHNjcm9sbGluZyB0b3dhcmQgdGhlIG5leHQgcGFnZSksIHNvIGEgY2FyZCBzbGlkaW5nIGluIGJyaWdodGVucwogKiBjb250aW51b3VzbHkgYXMgdGhlIG9uZSBzbGlkaW5nIG91dCBmYWRlcy4KICovCmZ1biBwYWdlT2Zmc2V0RnJvbUNlbnRyZShwYWdlOiBJbnQsIGN1cnJlbnRQYWdlOiBJbnQsIGN1cnJlbnRQYWdlT2Zmc2V0RnJhY3Rpb246IEZsb2F0KTogRmxvYXQgPQogICAgYWJzKChjdXJyZW50UGFnZSAtIHBhZ2UpICsgY3VycmVudFBhZ2VPZmZzZXRGcmFjdGlvbikuY29lcmNlSW4oMGYsIDFmKQoKLyoqIEFscGhhIGZvciBhIGNhcmQgW29mZnNldF0gcGFnZXMgZnJvbSB0aGUgY2VudHJlIOKAlCAxIGF0IHRoZSBjZW50cmUsIFtDQVJPVVNFTF9QRUVLX05FSUdIQk9VUl9BTFBIQV0gb25lIHBhZ2Ugb2ZmLiAqLwpmdW4gbmVpZ2hib3VyQWxwaGEob2Zmc2V0OiBGbG9hdCk6IEZsb2F0ID0KICAgIDFmICsgKENBUk9VU0VMX1BFRUtfTkVJR0hCT1VSX0FMUEhBIC0gMWYpICogb2Zmc2V0LmNvZXJjZUluKDBmLCAxZikKCi8qKiBTY2FsZSBmb3IgYSBjYXJkIFtvZmZzZXRdIHBhZ2VzIGZyb20gdGhlIGNlbnRyZSDigJQgMSBhdCB0aGUgY2VudHJlLCBbQ0FST1VTRUxfUEVFS19ORUlHSEJPVVJfU0NBTEVdIG9uZSBwYWdlIG9mZi4gKi8KZnVuIG5laWdoYm91clNjYWxlKG9mZnNldDogRmxvYXQpOiBGbG9hdCA9CiAgICAxZiArIChDQVJPVVNFTF9QRUVLX05FSUdIQk9VUl9TQ0FMRSAtIDFmKSAqIG9mZnNldC5jb2VyY2VJbigwZiwgMWYpCgovKioKICogSGVpZ2h0IHRoZSBEUkFXSU5HIHdhbnRzIGluIHRoZSBiYW5kIGFjcm9zcyB0aGUgdG9wIG9mIHRoZSBFWFBBTkRFRCBlZGl0b3IsIGRwOiB0aGUgcHJldmlldwogKiBrZWVwcyBpdHMgW2FzcGVjdF0gKHdpZHRoIDogaGVpZ2h0KSBvdmVyIHdoYXRldmVyIHdpZHRoIGlzIGxlZnQgYmVzaWRlIHRoZSBzaWRlIGNvbHVtbiwgYmV0d2VlbgogKiBbZmxvb3JEcF0gYW5kIFtjYXBEcF0uIFRoZSBiYW5kIGl0c2VsZiBpcyB0aGUgbGFyZ2VyIG9mIHRoaXMgYW5kIHRoZSBzaWRlIGNvbHVtbidzIGNvbnRlbnQKICogKFtleHBhbmRlZEJhbmRIZWlnaHREcF0pLCBzbyB0aGUgc2lkZSBjb2x1bW4gaXMgbmV2ZXIgY2xpcHBlZCBzaG9ydCBvZiB0aGUgY2FwLgogKi8KZnVuIGV4cGFuZGVkRHJhd2luZ0JhbmRIZWlnaHREcCgKICAgIGNvbnRlbnRXaWR0aERwOiBGbG9hdCwKICAgIGFzcGVjdDogRmxvYXQsCiAgICBzaWRlQ29sdW1uV2lkdGhEcDogRmxvYXQgPSBFWFBBTkRFRF9TSURFX0NPTFVNTl9XSURUSF9EUCwKICAgIGdhcERwOiBGbG9hdCA9IEVYUEFOREVEX0JBTkRfR0FQX0RQLAogICAgZmxvb3JEcDogRmxvYXQsCiAgICBjYXBEcDogRmxvYXQsCik6IEZsb2F0IHsKICAgIHZhbCBwcmV2aWV3V2lkdGggPSAoY29udGVudFdpZHRoRHAgLSBzaWRlQ29sdW1uV2lkdGhEcCAtIGdhcERwKS5jb2VyY2VBdExlYXN0KDBmKQogICAgcmV0dXJuIChwcmV2aWV3V2lkdGggLyBhc3BlY3QpLmNvZXJjZUluKGZsb29yRHAsIGNhcERwKQp9CgovKioKICogSGVpZ2h0IG9mIHRoZSBkcmF3aW5nIGJhbmQsIGRwOiB0aGUgTEFSR0VSIG9mIHdoYXQgdGhlIGRyYXdpbmcgd2FudHMgKFtkcmF3aW5nRHBdLCBmcm9tCiAqIFtleHBhbmRlZERyYXdpbmdCYW5kSGVpZ2h0RHBdKSBhbmQgdGhlIHNpZGUgY29sdW1uJ3MgY29udGVudCAoW3NpZGVDb2x1bW5EcF0g4oCUIHRoZSBvdmVyYWxsCiAqIGxlbmd0aCBib3gsIHRoZSBhZGQgYnV0dG9uIGFuZCB0aGUgd2FybmluZ3MpLCBuZXZlciBvdmVyIFtjYXBEcF0uIEEgc2lkZSBjb2x1bW4gdGFsbGVyIHRoYW4gdGhlCiAqIGRyYXdpbmcgZ3Jvd3MgdGhlIGJhbmQgcmF0aGVyIHRoYW4gYmVpbmcgY2xpcHBlZCBtaWQtd2FybmluZyB1bmRlciBzcGFyZSBwYXBlciBiZXNpZGUgdGhlIHNoYWZ0CiAqIChvbi1kZXZpY2UgcmVwb3J0KTsgb25lIHRhbGxlciB0aGFuIHRoZSBjYXAgc2Nyb2xscyBpbnNpZGUgdGhlIGJhbmQsIHNvIGEgbG9uZyB3YXJuaW5nIGxpc3QgY2FuCiAqIHN0aWxsIG5ldmVyIHB1c2ggdGhlIGNhcm91c2VsIGJlbG93IHRoZSBjYXAuCiAqLwpmdW4gZXhwYW5kZWRCYW5kSGVpZ2h0RHAoZHJhd2luZ0RwOiBGbG9hdCwgc2lkZUNvbHVtbkRwOiBGbG9hdCwgY2FwRHA6IEZsb2F0KTogRmxvYXQgPQogICAgbWF4T2YoZHJhd2luZ0RwLCBzaWRlQ29sdW1uRHApLmNvZXJjZUF0TW9zdChjYXBEcCkuY29lcmNlQXRMZWFzdCgwZikKCi8qKgogKiBUaGUgYmFuZCdzIGhlaWdodCBvbmNlIHRoZSBrZXlib2FyZCBpcyB1cCwgZHAuIFtiYW5kRHBdIGlzIHRoZSBiYW5kIHdpdGggbm8ga2V5Ym9hcmQsCiAqIFt2aWV3cG9ydERwXSB0aGUgaGVpZ2h0IHRoZSBiYW5kIGFuZCB0aGUgY29tcG9uZW50IHJlZ2lvbiBzaGFyZSwgYW5kIFtpbWVEcF0gdGhlIGtleWJvYXJkJ3MKICogaW5zZXQgb3ZlciB0aGF0IHZpZXdwb3J0LiBXaXRoIHRoZSBrZXlib2FyZCB1cCB0aGUgYmFuZCBnaXZlcyB1cCBoZWlnaHQgc28gdGhlIGNvbXBvbmVudCByZWdpb24KICoga2VlcHMgW2Nhcm91c2VsTWluRHBdIOKAlCB0aGUgZm9jdXNlZCBmaWVsZCwgaXRzIGxhYmVsIGFuZCBpdHMgbm90aWNlIHN0YXkgYWJvdmUgdGhlIGtleWJvYXJkCiAqIChvbi1kZXZpY2UgcmVwb3J0OiB0aGUgYmFuZCBoZWxkIGl0cyBoZWlnaHQgYW5kIGxlZnQgdGhlIGNhcmQgfjY1IGRwKSDigJQgYnV0IG5ldmVyIGJlbG93CiAqIFtiYW5kTWluRHBdLCB0aGUgZHJhd2luZydzIG93biBmbG9vci4gTm8ga2V5Ym9hcmQgcmV0dXJucyBbYmFuZERwXSB1bmNoYW5nZWQsIGFuZCB0aGUgYmFuZCBvbmx5CiAqIGV2ZXIgc2hyaW5rcyBmb3Igb25lLgogKi8KZnVuIGV4cGFuZGVkQmFuZEhlaWdodFVuZGVySW1lRHAoCiAgICBiYW5kRHA6IEZsb2F0LAogICAgdmlld3BvcnREcDogRmxvYXQsCiAgICBpbWVEcDogRmxvYXQsCiAgICBjYXJvdXNlbE1pbkRwOiBGbG9hdCwKICAgIGJhbmRNaW5EcDogRmxvYXQsCik6IEZsb2F0IHsKICAgIGlmIChpbWVEcCA8PSAwZikgcmV0dXJuIGJhbmREcAogICAgdmFsIHJvb20gPSB2aWV3cG9ydERwIC0gaW1lRHAgLSBjYXJvdXNlbE1pbkRwCiAgICByZXR1cm4gbWluT2YoYmFuZERwLCByb29tLmNvZXJjZUF0TGVhc3QoYmFuZE1pbkRwKSkKfQoKLyoqCiAqIFRoZSB3aWRlc3QgdGhlIHByZXZpZXcgbWF5IGRyYXcgaW5zaWRlIGEgYmFuZCBbYmFuZElubmVyRHBdIHRhbGwsIGRwOiB0aGUgd2lkdGggdGhhdCBrZWVwcyBpdHMKICogW2FzcGVjdF0gYXQgdGhlIGJhbmQncyBoZWlnaHQgKG5ldmVyIG92ZXIgW2NhcERwXSkuIEEgYmFuZCBzaG9ydGVuZWQgZm9yIHRoZSBrZXlib2FyZCBuYXJyb3dzCiAqIHRoZSBkcmF3aW5nIHJhdGhlciB0aGFuIHN0cmV0Y2hpbmcgaXRzIGJveCB0byB0aGUgZnVsbCB3aWR0aCBhdCB0aGUgc2hvcnRlciBoZWlnaHQuCiAqLwpmdW4gZXhwYW5kZWRQcmV2aWV3TWF4V2lkdGhEcChiYW5kSW5uZXJEcDogRmxvYXQsIGFzcGVjdDogRmxvYXQsIGNhcERwOiBGbG9hdCk6IEZsb2F0ID0KICAgIG1pbk9mKGJhbmRJbm5lckRwLCBjYXBEcCkuY29lcmNlQXRMZWFzdCgwZikgKiBhc3BlY3QKCi8qKgogKiBIZWlnaHQgb2YgdGhlIGNvbXBvbmVudCBjYXJvdXNlbCBpbiBhIE1FRElVTSB3aW5kb3cncyBzY3JvbGxpbmcgY29sdW1uIChhIHBvcnRyYWl0IHRhYmxldCk6CiAqIHdoYXRldmVyIHRoZSBjb2x1bW4ncyB2aWV3cG9ydCBoYXMgbGVmdCBvbmNlIGV2ZXJ5dGhpbmcgYWJvdmUgdGhlIGNhcm91c2VsIGlzIGxhaWQgb3V0LCBzbyB0aGUKICogY2FyZCBydW5zIHRvIHRoZSBmb290IG9mIHRoZSBzY3JlZW4g4oCUIG5ldmVyIHVuZGVyIFtmbG9vcl0sIHRoZSBwaG9uZSdzIGZpeGVkIGhlaWdodCwgc28gYSBzaG9ydAogKiB3aW5kb3cgc2Nyb2xscyB0aGUgY29sdW1uIHJhdGhlciB0aGFuIHNxdWVlemluZyB0aGUgY2FyZC4gW2NvbnRlbnRIZWlnaHRdIGlzIHRoZSBjb2x1bW4ncyB3aG9sZQogKiBzY3JvbGxlZCBjb250ZW50IGFuZCBbY2Fyb3VzZWxIZWlnaHRdIHRoZSBjYXJvdXNlbCdzIHNoYXJlIG9mIGl0LCBib3RoIGZyb20gdGhlIHNhbWUgbGF5b3V0CiAqIHBhc3M7IGFueSBvbmUgdW5pdCAocHggb3IgZHApIHRocm91Z2hvdXQuCiAqLwpmdW4gbWVkaXVtQ2Fyb3VzZWxIZWlnaHQoCiAgICB2aWV3cG9ydEhlaWdodDogRmxvYXQsCiAgICBjb250ZW50SGVpZ2h0OiBGbG9hdCwKICAgIGNhcm91c2VsSGVpZ2h0OiBGbG9hdCwKICAgIGZsb29yOiBGbG9hdCwKKTogRmxvYXQgPSAodmlld3BvcnRIZWlnaHQgLSAoY29udGVudEhlaWdodCAtIGNhcm91c2VsSGVpZ2h0KSkuY29lcmNlQXRMZWFzdChmbG9vcikK
+package com.android.shaftschematic.ui.screen
+
+import kotlin.math.abs
+
+/**
+ * EditorTabletLayout — the pure numbers behind the Schematic editor's EXPANDED (landscape
+ * tablet) layout: the drawing band across the top and the peeking component carousel under it.
+ *
+ * On a phone one card fills the pager. On a tablet the pager is wider than a card wants to be,
+ * so the CURRENT card sits centred at [CAROUSEL_PEEK_PAGE_WIDTH_DP] and its neighbours peek in
+ * on either side, faded and slightly shrunk, so the next and previous components are visible
+ * and a tap on one brings it to the centre. Everything here is plain dp/fraction arithmetic
+ * with no Compose dependency, so `EditorTabletLayoutTest` pins it on the JVM.
+ */
+
+/** Width of the centred card in a peeking carousel, dp — a little wider than a phone card. */
+const val CAROUSEL_PEEK_PAGE_WIDTH_DP = 520f
+
+/** Gap between the centred card and each peeking neighbour, dp. */
+const val CAROUSEL_PEEK_SPACING_DP = 16f
+
+/** The alpha a neighbour settles at one full page off centre; the centred card is opaque. */
+const val CAROUSEL_PEEK_NEIGHBOUR_ALPHA = 0.45f
+
+/** The scale a neighbour settles at one full page off centre; the centred card is full size. */
+const val CAROUSEL_PEEK_NEIGHBOUR_SCALE = 0.94f
+
+/**
+ * Width of the CONTROLS in the column beside the drawing, dp. The column itself is this plus the
+ * card Save bar's ✓/✗ action slot, which sits to the right of the bar's text; the add button and
+ * the warnings fill the whole column.
+ */
+const val EXPANDED_SIDE_COLUMN_WIDTH_DP = 260f
+
+/** Gap between the drawing and that side column, dp. */
+const val EXPANDED_BAND_GAP_DP = 16f
+
+/**
+ * The height the component region under the drawing band keeps while the keyboard is up, dp:
+ * the "Components" heading, the card's top, and one two-up field row with its label and the
+ * "not applied" notice line under it. The band yields height to the keyboard down to this.
+ */
+const val EXPANDED_CAROUSEL_MIN_HEIGHT_DP = 220f
+
+/** Height of the fade at the foot of the side column while it has more to scroll to, dp. */
+const val EXPANDED_SIDE_COLUMN_FADE_DP = 24f
+
+/**
+ * The card width a peeking pager uses: [requestedDp], never wider than the pager itself (a
+ * narrow tablet window still shows one whole card) and never negative.
+ */
+fun peekPageWidthDp(pagerWidthDp: Float, requestedDp: Float): Float =
+    minOf(requestedDp, pagerWidthDp).coerceAtLeast(0f)
+
+/** Side padding that centres a page [pageWidthDp] wide in a pager [pagerWidthDp] wide. */
+fun peekSidePaddingDp(pagerWidthDp: Float, pageWidthDp: Float): Float =
+    ((pagerWidthDp - pageWidthDp) / 2f).coerceAtLeast(0f)
+
+/**
+ * How far [page] sits from the centre, in pages, clamped to `[0, 1]`: 0 is the centred card,
+ * 1 a neighbour fully off centre. [currentPageOffsetFraction] is the pager's own signed
+ * fraction (positive while scrolling toward the next page), so a card sliding in brightens
+ * continuously as the one sliding out fades.
+ */
+fun pageOffsetFromCentre(page: Int, currentPage: Int, currentPageOffsetFraction: Float): Float =
+    abs((currentPage - page) + currentPageOffsetFraction).coerceIn(0f, 1f)
+
+/** Alpha for a card [offset] pages from the centre — 1 at the centre, [CAROUSEL_PEEK_NEIGHBOUR_ALPHA] one page off. */
+fun neighbourAlpha(offset: Float): Float =
+    1f + (CAROUSEL_PEEK_NEIGHBOUR_ALPHA - 1f) * offset.coerceIn(0f, 1f)
+
+/** Scale for a card [offset] pages from the centre — 1 at the centre, [CAROUSEL_PEEK_NEIGHBOUR_SCALE] one page off. */
+fun neighbourScale(offset: Float): Float =
+    1f + (CAROUSEL_PEEK_NEIGHBOUR_SCALE - 1f) * offset.coerceIn(0f, 1f)
+
+/**
+ * Height the DRAWING wants in the band across the top of the EXPANDED editor, dp: the preview
+ * keeps its [aspect] (width : height) over whatever width is left beside the side column, between
+ * [floorDp] and [capDp]. The band itself is the larger of this and the side column's content
+ * ([expandedBandHeightDp]), so the side column is never clipped short of the cap.
+ */
+fun expandedDrawingBandHeightDp(
+    contentWidthDp: Float,
+    aspect: Float,
+    sideColumnWidthDp: Float = EXPANDED_SIDE_COLUMN_WIDTH_DP,
+    gapDp: Float = EXPANDED_BAND_GAP_DP,
+    floorDp: Float,
+    capDp: Float,
+): Float {
+    val previewWidth = (contentWidthDp - sideColumnWidthDp - gapDp).coerceAtLeast(0f)
+    return (previewWidth / aspect).coerceIn(floorDp, capDp)
+}
+
+/**
+ * Height of the drawing band, dp: the LARGER of what the drawing wants ([drawingDp], from
+ * [expandedDrawingBandHeightDp]) and the side column's content ([sideColumnDp] — the overall
+ * length box, the add button and the warnings), never over [capDp]. A side column taller than the
+ * drawing grows the band rather than being clipped mid-warning under spare paper beside the shaft
+ * (on-device report); one taller than the cap scrolls inside the band, so a long warning list can
+ * still never push the carousel below the cap.
+ */
+fun expandedBandHeightDp(drawingDp: Float, sideColumnDp: Float, capDp: Float): Float =
+    maxOf(drawingDp, sideColumnDp).coerceAtMost(capDp).coerceAtLeast(0f)
+
+/**
+ * The band's height once the keyboard is up, dp. [bandDp] is the band with no keyboard,
+ * [viewportDp] the height the band and the component region share, and [imeDp] the keyboard's
+ * inset over that viewport. With the keyboard up the band gives up height so the component region
+ * keeps [carouselMinDp] — the focused field, its label and its notice stay above the keyboard
+ * (on-device report: the band held its height and left the card ~65 dp) — but never below
+ * [bandMinDp], the drawing's own floor. No keyboard returns [bandDp] unchanged, and the band only
+ * ever shrinks for one.
+ */
+fun expandedBandHeightUnderImeDp(
+    bandDp: Float,
+    viewportDp: Float,
+    imeDp: Float,
+    carouselMinDp: Float,
+    bandMinDp: Float,
+): Float {
+    if (imeDp <= 0f) return bandDp
+    val room = viewportDp - imeDp - carouselMinDp
+    return minOf(bandDp, room.coerceAtLeast(bandMinDp))
+}
+
+/**
+ * The widest the preview may draw inside a band [bandInnerDp] tall, dp: the width that keeps its
+ * [aspect] at the band's height (never over [capDp]). A band shortened for the keyboard narrows
+ * the drawing rather than stretching its box to the full width at the shorter height.
+ */
+fun expandedPreviewMaxWidthDp(bandInnerDp: Float, aspect: Float, capDp: Float): Float =
+    minOf(bandInnerDp, capDp).coerceAtLeast(0f) * aspect
+
+/**
+ * Height of the component carousel in a MEDIUM window's scrolling column (a portrait tablet):
+ * whatever the column's viewport has left once everything above the carousel is laid out, so the
+ * card runs to the foot of the screen — never under [floor], the phone's fixed height, so a short
+ * window scrolls the column rather than squeezing the card. [contentHeight] is the column's whole
+ * scrolled content and [carouselHeight] the carousel's share of it, both from the same layout
+ * pass; any one unit (px or dp) throughout.
+ */
+fun mediumCarouselHeight(
+    viewportHeight: Float,
+    contentHeight: Float,
+    carouselHeight: Float,
+    floor: Float,
+): Float = (viewportHeight - (contentHeight - carouselHeight)).coerceAtLeast(floor)

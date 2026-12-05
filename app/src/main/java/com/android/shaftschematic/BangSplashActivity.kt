@@ -1,1 +1,21 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYwoKaW1wb3J0IGFuZHJvaWQuYXBwLkFjdGl2aXR5CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuSW50ZW50CmltcG9ydCBhbmRyb2lkLm9zLkJ1bmRsZQppbXBvcnQgYW5kcm9pZC5vcy5IYW5kbGVyCmltcG9ydCBhbmRyb2lkLm9zLkxvb3BlcgoKLyoqCiAqIOOAjOmCpuacuuaisOWItuWbvuOAjeWQr+WKqOmhte+8muaYvuekuiAxLjIg56eS44CM6YKmIC8g5py65qKw5Yi25Zu+44CN5ZCv5Yqo5Zu+5ZCO6L+b5YWl5Li755WM6Z2i44CCCiAqLwpjbGFzcyBCYW5nU3BsYXNoQWN0aXZpdHkgOiBBY3Rpdml0eSgpIHsKICAgIG92ZXJyaWRlIGZ1biBvbkNyZWF0ZShzYXZlZEluc3RhbmNlU3RhdGU6IEJ1bmRsZT8pIHsKICAgICAgICBzdXBlci5vbkNyZWF0ZShzYXZlZEluc3RhbmNlU3RhdGUpCiAgICAgICAgc2V0Q29udGVudFZpZXcoUi5sYXlvdXQuYWN0aXZpdHlfc3BsYXNoKQogICAgICAgIEhhbmRsZXIoTG9vcGVyLmdldE1haW5Mb29wZXIoKSkucG9zdERlbGF5ZWQoewogICAgICAgICAgICBzdGFydEFjdGl2aXR5KEludGVudCh0aGlzLCBNYWluQWN0aXZpdHk6OmNsYXNzLmphdmEpKQogICAgICAgICAgICBmaW5pc2goKQogICAgICAgIH0sIDEyMDBMKQogICAgfQp9Cg==
+package com.android.shaftschematic
+
+import android.app.Activity
+import android.content.Intent
+import android.os.Bundle
+import android.os.Handler
+import android.os.Looper
+
+/**
+ * 「邦机械制图」启动页：显示 1.2 秒「邦 / 机械制图」启动图后进入主界面。
+ */
+class BangSplashActivity : Activity() {
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        setContentView(R.layout.activity_splash)
+        Handler(Looper.getMainLooper()).postDelayed({
+            startActivity(Intent(this, MainActivity::class.java))
+            finish()
+        }, 1200L)
+    }
+}

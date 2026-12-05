@@ -1,1 +1,54 @@
-Ly8gZmlsZTogc2hhcmVkL3NyYy9jb21tb25NYWluL2tvdGxpbi9jb20vYW5kcm9pZC9zaGFmdHNjaGVtYXRpYy9nZW9tL1dlYXJEaWFNYXRoLmt0CnBhY2thZ2UgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2VvbQoKLyoqCiAqIFdlYXIgZGlhbWV0ZXItcmVhZGluZyBwdXJlIG1hdGgg4oCUIGhpdC10ZXN0aW5nIGFuZCBjb29yZGluYXRlIGhlbHBlcnMgc2hhcmVkIGJ5IHRoZQogKiBkZXRhaWwtb3ZlcmxheSB0YXAgaGFuZGxlciBhbmQgYm90aCBkcmF3IHNpdGVzIChjYW52YXMgKyBQREYpLCB3aXRoIG5vIENvbXBvc2UvQW5kcm9pZAogKiBpbXBvcnRzIHNvIGl0J3MgZGlyZWN0bHkgdW5pdC10ZXN0YWJsZSBvbiB0aGUgSlZNLiBTYW1lIHBvc3R1cmUgYXMgYFdlYXJQaXRNYXRoLmt0YC4KICoKICogQSByZWFkaW5nIGlzIGRyYXduIGFzIGEgKip3aXRuZXNzIHRpY2sqKiDigJQgYSB0aGluIHZlcnRpY2FsIGxpbmUgc3Bhbm5pbmcgdGhlIGNvbXBvbmVudCdzCiAqIGZ1bGwgZHJhd24gaGVpZ2h0IGF0IHRoZSByZWFkaW5nJ3MgYXhpYWwgc3RhdGlvbiDigJQgcGx1cyBhIGxlYWRlciBkb3duIHRvIHRoZSB2YWx1ZSBsYWJlbAogKiAoc2VlIGBnZW9tL1dlYXJEaWFDYWxsb3V0TGF5b3V0Lmt0YCBmb3IgdGhlIGxhYmVsIHNwcmVhZCArIGxlYWRlciByb3V0aW5nKS4gQm90aCBkcmF3CiAqIHNpdGVzIGJ1aWxkIHRoZSB0aWNrIGZyb20gdGhlIHNhbWUgc3RhdGlvbiB4IGFuZCBzZWdtZW50IHRvcC9ib3R0b207IG9ubHkgdGhlIGRyYXdpbmcgQVBJCiAqIGRpZmZlcnMuCiAqLwoKLyoqCiAqIENvbnZlcnQgYSBwaHlzaWNhbCBzaGFmdC1zcGFjZSBheGlhbCBwb3NpdGlvbiBbcGh5c2ljYWxNbV0gaW50byBhIGNvbXBvbmVudC1sb2NhbCBheGlhbAogKiB2YWx1ZSAoZnJvbSB0aGUgY29tcG9uZW50J3MgQUZUIGVkZ2UgW2NvbXBvbmVudFN0YXJ0TW1dKSDigJQgdGhlIGNhbm9uaWNhbAogKiBbY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuV2VhckRpYVJlYWRpbmcuYXhpYWxNbV0gc3RvcmFnZS4gTmV2ZXIgbmVnYXRpdmUuCiAqLwpmdW4gZGlhQXhpYWxMb2NhbE1tKHBoeXNpY2FsTW06IEZsb2F0LCBjb21wb25lbnRTdGFydE1tOiBGbG9hdCk6IEZsb2F0ID0KICAgIChwaHlzaWNhbE1tIC0gY29tcG9uZW50U3RhcnRNbSkuY29lcmNlQXRMZWFzdCgwZikKCi8qKgogKiBBIHJlYWRpbmcncyBkcmF3biB3aXRuZXNzIHRpY2sgaW4gZGVzdGluYXRpb24gdW5pdHMsIGZvciBoaXQtdGVzdGluZyBhIHRhcCBhZ2FpbnN0IHRoZQogKiByZWFkaW5ncyBhbHJlYWR5IG9uIHNjcmVlbi4gW2lkXSBpcyB0aGUgW2NvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLldlYXJEaWFSZWFkaW5nLmlkXTsKICogdGhlIHRpY2sgaXMgdGhlIHZlcnRpY2FsIHNlZ21lbnQgYChjeCwgdG9wWSnigJMoY3gsIGJvdFkpYC4KICovCmRhdGEgY2xhc3MgRGlhSGl0VGFyZ2V0KHZhbCBpZDogU3RyaW5nLCB2YWwgY3g6IEZsb2F0LCB2YWwgdG9wWTogRmxvYXQsIHZhbCBib3RZOiBGbG9hdCkKCi8qKgogKiBQaWNrIHRoZSBpZCBvZiB0aGUgcmVhZGluZyB3aG9zZSB3aXRuZXNzIHRpY2sgKGluZmxhdGVkIGJ5IFtwYWRQeF0gZm9yIGFuIGVhc3kgdG91Y2gKICogdGFyZ2V0KSBpcyBuZWFyZXN0IHRvIGAocHgsIHB5KWAsIG9yIGBudWxsYCB3aGVuIHRoZSB0YXAgbGFuZHMgb24gbm9uZS4gRGlzdGFuY2UgaXMKICogcG9pbnQtdG8tdmVydGljYWwtc2VnbWVudC4gVXNlZCBieSB0aGUgZGV0YWlsIG92ZXJsYXkgdG8gZGVjaWRlICJ0YXAgb24gYW4gZXhpc3RpbmcgdGljayDihpIKICogZWRpdCB0aGF0IHJlYWRpbmciIHZzICJ0YXAgb24gYmFyZSBtZXRhbCDihpIgcGxhY2UgYSBuZXcgb25lIi4KICovCmZ1biBwaWNrRGlhUmVhZGluZ0F0KHB4OiBGbG9hdCwgcHk6IEZsb2F0LCB0YXJnZXRzOiBMaXN0PERpYUhpdFRhcmdldD4sIHBhZFB4OiBGbG9hdCk6IFN0cmluZz8gewogICAgdmFyIGJlc3RJZDogU3RyaW5nPyA9IG51bGwKICAgIHZhciBiZXN0RGlzdFNxID0gRmxvYXQuTUFYX1ZBTFVFCiAgICBmb3IgKHQgaW4gdGFyZ2V0cykgewogICAgICAgIHZhbCBkeCA9IHB4IC0gdC5jeAogICAgICAgIHZhbCBkeSA9IHdoZW4gewogICAgICAgICAgICBweSA8IHQudG9wWSAtPiB0LnRvcFkgLSBweQogICAgICAgICAgICBweSA+IHQuYm90WSAtPiBweSAtIHQuYm90WQogICAgICAgICAgICBlbHNlIC0+IDBmCiAgICAgICAgfQogICAgICAgIHZhbCBkaXN0U3EgPSBkeCAqIGR4ICsgZHkgKiBkeQogICAgICAgIGlmIChkaXN0U3EgPD0gcGFkUHggKiBwYWRQeCAmJiBkaXN0U3EgPCBiZXN0RGlzdFNxKSB7CiAgICAgICAgICAgIGJlc3REaXN0U3EgPSBkaXN0U3EKICAgICAgICAgICAgYmVzdElkID0gdC5pZAogICAgICAgIH0KICAgIH0KICAgIHJldHVybiBiZXN0SWQKfQo=
+// file: shared/src/commonMain/kotlin/com/android/shaftschematic/geom/WearDiaMath.kt
+package com.android.shaftschematic.geom
+
+/**
+ * Wear diameter-reading pure math — hit-testing and coordinate helpers shared by the
+ * detail-overlay tap handler and both draw sites (canvas + PDF), with no Compose/Android
+ * imports so it's directly unit-testable on the JVM. Same posture as `WearPitMath.kt`.
+ *
+ * A reading is drawn as a **witness tick** — a thin vertical line spanning the component's
+ * full drawn height at the reading's axial station — plus a leader down to the value label
+ * (see `geom/WearDiaCalloutLayout.kt` for the label spread + leader routing). Both draw
+ * sites build the tick from the same station x and segment top/bottom; only the drawing API
+ * differs.
+ */
+
+/**
+ * Convert a physical shaft-space axial position [physicalMm] into a component-local axial
+ * value (from the component's AFT edge [componentStartMm]) — the canonical
+ * [com.android.shaftschematic.model.WearDiaReading.axialMm] storage. Never negative.
+ */
+fun diaAxialLocalMm(physicalMm: Float, componentStartMm: Float): Float =
+    (physicalMm - componentStartMm).coerceAtLeast(0f)
+
+/**
+ * A reading's drawn witness tick in destination units, for hit-testing a tap against the
+ * readings already on screen. [id] is the [com.android.shaftschematic.model.WearDiaReading.id];
+ * the tick is the vertical segment `(cx, topY)–(cx, botY)`.
+ */
+data class DiaHitTarget(val id: String, val cx: Float, val topY: Float, val botY: Float)
+
+/**
+ * Pick the id of the reading whose witness tick (inflated by [padPx] for an easy touch
+ * target) is nearest to `(px, py)`, or `null` when the tap lands on none. Distance is
+ * point-to-vertical-segment. Used by the detail overlay to decide "tap on an existing tick →
+ * edit that reading" vs "tap on bare metal → place a new one".
+ */
+fun pickDiaReadingAt(px: Float, py: Float, targets: List<DiaHitTarget>, padPx: Float): String? {
+    var bestId: String? = null
+    var bestDistSq = Float.MAX_VALUE
+    for (t in targets) {
+        val dx = px - t.cx
+        val dy = when {
+            py < t.topY -> t.topY - py
+            py > t.botY -> py - t.botY
+            else -> 0f
+        }
+        val distSq = dx * dx + dy * dy
+        if (distSq <= padPx * padPx && distSq < bestDistSq) {
+            bestDistSq = distSq
+            bestId = t.id
+        }
+    }
+    return bestId
+}

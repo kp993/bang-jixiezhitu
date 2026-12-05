@@ -1,1 +1,153 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZW9tCgppbXBvcnQga290bGluLm1hdGguYWJzCmltcG9ydCBrb3RsaW4ubWF0aC5tYXgKaW1wb3J0IGtvdGxpbi5tYXRoLm1pbgoKLyoqCiAqIFRoZSB1bmRlcmN1dCBzaGVldCdzICoqbGluZXIgb3V0bGluZSoqIChgUGRmUHJlZnMudW5kZXJjdXRMaW5lck91dGxpbmVgKTogYSBmaW5lIGRvdHRlZCB0cmFjZQogKiBvZiBlYWNoIGxpbmVyJ3MgT1JJR0lOQUwgZWRnZXMg4oCUIGl0cyBPRCBhbmQgaXRzIHR3byBlbmQgZmFjZXMg4oCUIG92ZXIgdGhlIHN0cmV0Y2hlcyB0aGUgY3V0cyBoYXZlCiAqIGVyYXNlZCwgc28gYSBjdXQgc3BsaXQgYmV0d2VlbiB0aGUgYm9keSBhbmQgYSBsaW5lciBzdGlsbCBzaG93cyB3aGVyZSB0aGUgbGluZXIgd2FzIChvbi1kZXZpY2UKICogcmVxdWVzdCkuIFB1cmUgZ2VvbWV0cnksIHNoYXJlZCBieSB0aGUgY2FudmFzIHBhc3MgKGB1aS9zY3JlZW4vVW5kZXJjdXRTaGFyZWREcmF3Lmt0YCkgYW5kIHRoZQogKiBQREYgY29tcG9zZXIgKGBwZGYvVW5kZXJjdXRQZGZDb21wb3Nlci5rdGApLCBzbyB0aGUgdHdvIGRyYXcgdGhlIHNhbWUgZG90dGVkIGxpbmVzIGZyb20gdGhlIHNhbWUKICogbnVtYmVycy4gRXZlcnkgdmFsdWUgaXMgc2hhZnQtc3BhY2UgbW07IHRoZSBjYWxsZXJzIG1hcCB4IGFuZCDDmCB0aHJvdWdoIHRoZWlyIG93biBzY2FsZXMgYW5kCiAqIG1pcnJvciBlYWNoIHBpZWNlIGFib3V0IHRoZSBjZW50cmVsaW5lLCBleGNlcHQgYSBbTGluZXJPdXRsaW5lRWRnZS5GVUxMX0ZBQ0VdLCB3aGljaCBhbHJlYWR5CiAqIHNwYW5zIGl0IGFzIG9uZSBsaW5lLgogKi8KCi8qKgogKiBBIGxpbmVyJ3Mgc2hhZnQtc3BhY2Ugc3BhbiBhbmQgT0Qg4oCUIHRoZSBvdXRsaW5lJ3MgaW5wdXQuIFtzdXJmYWNlXSBpcyB0aGUgbGluZXIncyBPV04gb3V0ZXIKICogc3VyZmFjZSBhZnQg4oaSIGZ3ZDogYSBzaW5nbGUgc2VnIGF0IFtvZE1tXSBmb3IgYSBzcXVhcmUgbGluZXIsIHRoZSByZWR1Y2VkIHNob3VsZGVyIHNlZ3MgYXQgYQogKiBzaG91bGRlcmVkIGVuZCAoYHVpL3Jlc29sdmVkL1N1cmZhY2VTZWdzLmt0YCdzIGBsaW5lclN1cmZhY2VTZWdzYCwgbW9kZWxsZWQgc3F1YXJlKSwgc28gdGhlCiAqIHJldHJhY2UgZm9sbG93cyB0aGUgc2hvdWxkZXIgc3RlcC4KICovCmRhdGEgY2xhc3MgVW5kZXJjdXRMaW5lck9kKAogICAgdmFsIGlkOiBTdHJpbmcsCiAgICB2YWwgc3RhcnRNbTogRmxvYXQsCiAgICB2YWwgZW5kTW06IEZsb2F0LAogICAgdmFsIG9kTW06IEZsb2F0LAogICAgdmFsIHN1cmZhY2U6IExpc3Q8U3VyZmFjZVNlZz4gPSBsaXN0T2YoU3VyZmFjZVNlZyhzdGFydE1tLCBlbmRNbSwgb2RNbSwgb2RNbSkpLAopCgovKiogV2hpY2ggb3JpZ2luYWwgbGluZXIgZWRnZSBhIFtMaW5lck91dGxpbmVTZWddIHJldHJhY2VzLiAqLwplbnVtIGNsYXNzIExpbmVyT3V0bGluZUVkZ2UgewogICAgLyoqIFRoZSBPRCBsaW5lIChvciBhIHNob3VsZGVyJ3MgcmVkdWNlZCBPRCksIGF4aWFsIGZyb20gYHgwTW1gIHRvIGB4MU1tYCBhdCBgZGlhME1tYC4gKi8KICAgIFNVUkZBQ0UsCgogICAgLyoqIEEgc2hvdWxkZXIgc3RlcCBpbnNpZGUgdGhlIGxpbmVyLCByYWRpYWwgYXQgYHgwTW1gIGZyb20gYGRpYTBNbWAgdXAgdG8gYGRpYTFNbWAuICovCiAgICBTVEVQLAoKICAgIC8qKgogICAgICogQW4gZW5kIGZhY2UgYSBjdXQgcmFuIGFjcm9zcywgT05FIGZ1bGwtaGVpZ2h0IGxpbmUgYXQgYHgwTW1gICg9IGB4MU1tYCkgZnJvbSB0aGUgdG9wIE9EIHRvCiAgICAgKiB0aGUgYm90dG9tIE9EIChgZGlhME1tYCA9IGBkaWExTW1gID0gdGhlIGxpbmVyJ3Mgc3VyZmFjZSDDmCBhdCB0aGF0IGVuZCksIHN0cmFpZ2h0IHRocm91Z2gKICAgICAqIHRoZSBib2R5IGNyb3NzLXNlY3Rpb24g4oCUIG5ldmVyIG1pcnJvcmVkIGludG8gdHdvIHBpZWNlcy4KICAgICAqLwogICAgRlVMTF9GQUNFLAp9CgovKioKICogVGhlIGxpbmVyIG91dGxpbmUncyBsaW5lIHBhdHRlcm4sIGluIHNoZWV0IHBvaW50czogYSBQSEFOVE9NIGxpbmUg4oCUIG9uZSBsb25nIGRhc2gsIHR3byBzaG9ydCDigJQKICogdGhlIGRyYWZ0aW5nIGNvbnZlbnRpb24gZm9yIG1hdGVyaWFsIHRoYXQgaGFzIGJlZW4gbWFjaGluZWQgYXdheSAob24tZGV2aWNlIGRpcmVjdGlvbjogYSBkb3R0ZWQKICogbGluZSBhbHJlYWR5IG1lYW5zIGEgaGlkZGVuIGVkZ2Ugb24gYSBzY2hlbWF0aWMpLiBPbiwgb2ZmLCBvbiwgb2Zm4oCmIGZyb20gYSBwaWVjZSdzIHN0YXJ0LCBzbwogKiBldmVyeSBwaWVjZSBvcGVucyBvbiBpdHMgbG9uZyBkYXNoLiBPTkUgcGF0dGVybiBiZWhpbmQgdGhlIHByaW50ZWQgc2hlZXQgYW5kIHRoZSBjYW52YXNlcywgd2hpY2gKICogc2NhbGUgaXQgYnkgdGhlaXIgb3duIGRyYXduIHNpemUgKFtsaW5lck91dGxpbmVQYXR0ZXJuXSkuCiAqLwp2YWwgTElORVJfT1VUTElORV9QSEFOVE9NX1BUOiBMaXN0PEZsb2F0PiA9IGxpc3RPZig3ZiwgMmYsIDEuNWYsIDJmLCAxLjVmLCAyZikKCi8qKiBbTElORVJfT1VUTElORV9QSEFOVE9NX1BUXSBhdCBbc2NhbGVdIGRyYXduIHVuaXRzIHBlciBzaGVldCBwb2ludC4gKi8KZnVuIGxpbmVyT3V0bGluZVBhdHRlcm4oc2NhbGU6IEZsb2F0ID0gMWYpOiBGbG9hdEFycmF5ID0KICAgIEZsb2F0QXJyYXkoTElORVJfT1VUTElORV9QSEFOVE9NX1BULnNpemUpIHsgTElORVJfT1VUTElORV9QSEFOVE9NX1BUW2l0XSAqIHNjYWxlIH0KCi8qKgogKiBXaGF0IHRoZSBzaGVldCdzIGxlZ2VuZCBjYWxscyB0aGUgcGhhbnRvbSByZXRyYWNlLiAiU2hhZnQiLCBub3QgImxpbmVyIjogdGhlIHNhbWUgbGluZSBhbHNvCiAqIHJldHJhY2VzIGEgYmxlbmQgYW5kIHRoZSBib2R5IHN1cmZhY2UgYmVzaWRlIGEgbGluZXIgdGhhdCBhIGN1dCB0b29rIGF3YXkgKG9uLWRldmljZSByZXF1ZXN0KS4KICovCmNvbnN0IHZhbCBMSU5FUl9PVVRMSU5FX0xFR0VORCA9ICJPcmlnaW5hbCBzaGFmdCBzdXJmYWNlIgoKLyoqCiAqIE9uZSBkb3R0ZWQgcGllY2UuIEEgW0xpbmVyT3V0bGluZUVkZ2UuU1VSRkFDRV0gcGllY2UgcnVucyBgeDBNbSDihpIgeDFNbWAgYXQgYGRpYTBNbWAKICogKGA9PSBkaWExTW1gKTsgYSBbTGluZXJPdXRsaW5lRWRnZS5TVEVQXSBzdGFuZHMgYXQgYHgwTW1gIGZyb20gYGRpYTBNbWAgdG8gYGRpYTFNbWAsIG1pcnJvcmVkCiAqIGFib3V0IHRoZSBjZW50cmVsaW5lOyBhIFtMaW5lck91dGxpbmVFZGdlLkZVTExfRkFDRV0gc3RhbmRzIGF0IGB4ME1tYCBhY3Jvc3MgdGhlIHdob2xlIMOYCiAqIGBkaWExTW1gLCB0b3AgdG8gYm90dG9tLCBhcyBvbmUgbGluZS4KICovCmRhdGEgY2xhc3MgTGluZXJPdXRsaW5lU2VnKAogICAgdmFsIGVkZ2U6IExpbmVyT3V0bGluZUVkZ2UsCiAgICB2YWwgeDBNbTogRmxvYXQsCiAgICB2YWwgeDFNbTogRmxvYXQsCiAgICB2YWwgZGlhME1tOiBGbG9hdCwKICAgIHZhbCBkaWExTW06IEZsb2F0LAopCgovKioKICogVGhlIGRvdHRlZCBwaWVjZXMgdGhhdCByZXRyYWNlIFtsaW5lcl0ncyBvcmlnaW5hbCBvdXRsaW5lIHdoZXJlIFtub3RjaGVzXSBlcmFzZWQgaXQg4oCUIEVSQVNFRAogKiBTVFJFVENIRVMgT05MWTogYSBsaW5lciBubyBjdXQgdG91Y2hlcyB5aWVsZHMgbm90aGluZywgc28gaXRzIG93biBzb2xpZCBvdXRsaW5lIGlzIG5ldmVyCiAqIGRvdWJsZWQuCiAqCiAqIC0gKipPRCoqOiB0aGUgdW5pb24gb2YgZXZlcnkgbm90Y2gncyBzcGFuIGNsaXBwZWQgdG8gdGhlIGxpbmVyIChhIG5lc3RlZCBjdXQgYWRkcyBub3RoaW5nIGl0cwogKiAgIHBhcmVudCBkaWQgbm90IGFscmVhZHkgZXJhc2UpLCBzcGxpdCBvdmVyIHRoZSBsaW5lcidzIG93biBbVW5kZXJjdXRMaW5lck9kLnN1cmZhY2VdIHNvIGVhY2gKICogICBzdHJldGNoIHNpdHMgYXQgdGhhdCBzZWcncyDDmCDigJQgdGhlIHNob3VsZGVyIE9EIG92ZXIgYSBzaG91bGRlciDigJQgYW5kIGEgbWVyZ2VkIHN0cmV0Y2ggdGhhdCBydW5zCiAqICAgYWNyb3NzIGEgc2hvdWxkZXIgc3RlcCByZXRyYWNlcyB0aGUgc3RlcCBhcyBhIFtMaW5lck91dGxpbmVFZGdlLlNURVBdLgogKiAtICoqRW5kIGZhY2VzKio6IGEgbm90Y2ggcnVubmluZyBBQ1JPU1MgYSBsaW5lciBlZGdlIChwYXN0IGl0IGJ5IG1vcmUgdGhhbiBbZXBzTW1dIG9uIGJvdGgKICogICBzaWRlcykgZXJhc2VzIHRoYXQgZmFjZSwgYW5kIHRoZSBmYWNlIGlzIHJldHJhY2VkIGFzIE9ORSBbTGluZXJPdXRsaW5lRWRnZS5GVUxMX0ZBQ0VdIOKAlCB0aGUKICogICBsaW5lcidzIHN1cmZhY2Ugw5ggYXQgdGhhdCBlbmQgKHRoZSBzaG91bGRlciBPRCBvbiBhIHNob3VsZGVyZWQgZW5kKSwgdG9wIE9EIHRvIGJvdHRvbSBPRCwKICogICBzdHJhaWdodCB0aHJvdWdoIHRoZSBib2R5IGNyb3NzLXNlY3Rpb24g4oCUIHNvIHRoZSBsaW5lcidzIGFjdHVhbCBlbmQgcGxhY2VtZW50IHJlYWRzIGF0IGEKICogICBnbGFuY2UgKG9uLWRldmljZSByZXF1ZXN0KS4gTmVpdGhlciB0aGUgY3V0IGZsb29ycyBub3IgdGhlIHN0b2NrJ3Mgw5ggb3V0c2lkZSB0aGUgZWRnZSBib3VuZAogKiAgIGl0OiB0cmltbWVkIHRvIHRoZSBzZWF0LCBhIGZhY2Ugb3ZlciBhIHNlYXQgYSBoYWlyIHVuZGVyIHRoZSBPRCB3b3VsZCBiZSBhIGZldyBwaXhlbHMgdGFsbAogKiAgIGFuZCByZWFkIGFzIG1pc3NpbmcgKG9uLWRldmljZSByZXBvcnQpLiBUd28gY3V0cyBCVVRURUQgYXQgdGhlIGVkZ2UsIG9uZSBlYWNoIHNpZGUsIGVyYXNlIHRoZQogKiAgIGZhY2UganVzdCB0aGUgc2FtZSDigJQgdGhlaXIgc2hhcmVkIGVkZ2UgZHJhd3Mgb25seSB0aGUgc3RlcCBiZXR3ZWVuIHRoZWlyIHR3byBmbG9vcnMg4oCUIHNvIGl0CiAqICAgaXMgcmV0cmFjZWQgdG9vIChvbi1kZXZpY2UgcmVwb3J0OiB0aGUgc3R1YiBiZXR3ZWVuIHRoZSBsaW5lciBPRCBhbmQgdGhlIGhpZ2hlciBmbG9vciBkcmV3IGFzCiAqICAgYSBmYWludCBzbGl2ZXIsIG5vdCB0aGUgcGhhbnRvbSBsaW5lKS4gQSBub3RjaCBtZXJlbHkgZW5kaW5nIGF0IHRoZSBlZGdlIHdpdGggbm90aGluZyBjdXQgb24KICogICB0aGUgb3RoZXIgc2lkZSBkcmF3cyBpdHMgb3duIHNlY3Rpb24gZmFjZSB0aGVyZSBhbmQgZXJhc2VzIG5vdGhpbmcgb2YgdGhlIGxpbmVyJ3MsIHNvIG5vIGZhY2UKICogICBpcyByZXRyYWNlZDsgbm9yIGlzIG9uZSBhdCBhbiBlZGdlIG5vIGN1dCByZWFjaGVzLCB3aGVyZSB0aGUgcmVhbCBmYWNlIHN0aWxsIHN0YW5kcy4KICovCmZ1biBsaW5lck91dGxpbmVTZWdtZW50cygKICAgIGxpbmVyOiBVbmRlcmN1dExpbmVyT2QsCiAgICBub3RjaGVzOiBMaXN0PFVuZGVyY3V0Tm90Y2g+LAogICAgZXBzTW06IEZsb2F0ID0gVU5ERVJDVVRfVE9VQ0hfRVBTX01NLAopOiBMaXN0PExpbmVyT3V0bGluZVNlZz4gewogICAgaWYgKGxpbmVyLmVuZE1tIDw9IGxpbmVyLnN0YXJ0TW0gfHwgbGluZXIub2RNbSA8PSAwZikgcmV0dXJuIGVtcHR5TGlzdCgpCiAgICB2YWwgc3VyZmFjZSA9IGxpbmVyLnN1cmZhY2UuZmlsdGVyIHsgaXQuZW5kTW0gPiBpdC5zdGFydE1tIH0uc29ydGVkQnkgeyBpdC5zdGFydE1tIH0KICAgICAgICAuaWZFbXB0eSB7IGxpc3RPZihTdXJmYWNlU2VnKGxpbmVyLnN0YXJ0TW0sIGxpbmVyLmVuZE1tLCBsaW5lci5vZE1tLCBsaW5lci5vZE1tKSkgfQogICAgZnVuIHNlZ0RpYShzOiBTdXJmYWNlU2VnKSA9IG1heChzLmRpYVN0YXJ0TW0sIHMuZGlhRW5kTW0pCiAgICB2YWwgb3V0ID0gbXV0YWJsZUxpc3RPZjxMaW5lck91dGxpbmVTZWc+KCkKCiAgICAvLyBNZXJnZWQgZXJhc2VkIHN0cmV0Y2hlcyBvZiB0aGUgbGluZXIncyBzcGFuLgogICAgdmFsIG1lcmdlZCA9IG11dGFibGVMaXN0T2Y8UGFpcjxGbG9hdCwgRmxvYXQ+PigpCiAgICBub3RjaGVzCiAgICAgICAgLm1hcCB7IG1heChpdC5zdGFydE1tLCBsaW5lci5zdGFydE1tKSB0byBtaW4oaXQuZW5kTW0sIGxpbmVyLmVuZE1tKSB9CiAgICAgICAgLmZpbHRlciB7IChhLCBiKSAtPiBiIC0gYSA+IGVwc01tIH0KICAgICAgICAuc29ydGVkQnkgeyBpdC5maXJzdCB9CiAgICAgICAgLmZvckVhY2ggeyAoYSwgYikgLT4KICAgICAgICAgICAgdmFsIGxhc3QgPSBtZXJnZWQubGFzdE9yTnVsbCgpCiAgICAgICAgICAgIGlmIChsYXN0ICE9IG51bGwgJiYgYSA8PSBsYXN0LnNlY29uZCArIGVwc01tKSBtZXJnZWRbbWVyZ2VkLmxhc3RJbmRleF0gPSBsYXN0LmZpcnN0IHRvIG1heChsYXN0LnNlY29uZCwgYikKICAgICAgICAgICAgZWxzZSBtZXJnZWQgKz0gYSB0byBiCiAgICAgICAgfQoKICAgIGZvciAoKGEsIGIpIGluIG1lcmdlZCkgewogICAgICAgIHN1cmZhY2UuZm9yRWFjaCB7IHMgLT4KICAgICAgICAgICAgdmFsIHgwID0gbWF4KGEsIHMuc3RhcnRNbSkKICAgICAgICAgICAgdmFsIHgxID0gbWluKGIsIHMuZW5kTW0pCiAgICAgICAgICAgIGlmICh4MSAtIHgwID4gZXBzTW0pIG91dCArPSBMaW5lck91dGxpbmVTZWcoTGluZXJPdXRsaW5lRWRnZS5TVVJGQUNFLCB4MCwgeDEsIHNlZ0RpYShzKSwgc2VnRGlhKHMpKQogICAgICAgIH0KICAgICAgICBmb3IgKGkgaW4gMCB1bnRpbCBzdXJmYWNlLnNpemUgLSAxKSB7CiAgICAgICAgICAgIHZhbCB4ID0gc3VyZmFjZVtpXS5lbmRNbQogICAgICAgICAgICB2YWwgZDAgPSBzZWdEaWEoc3VyZmFjZVtpXSkKICAgICAgICAgICAgdmFsIGQxID0gc2VnRGlhKHN1cmZhY2VbaSArIDFdKQogICAgICAgICAgICBpZiAoYWJzKGQxIC0gZDApID4gZXBzTW0gJiYgYSA8IHggLSBlcHNNbSAmJiBiID4geCArIGVwc01tKSB7CiAgICAgICAgICAgICAgICBvdXQgKz0gTGluZXJPdXRsaW5lU2VnKExpbmVyT3V0bGluZUVkZ2UuU1RFUCwgeCwgeCwgbWluKGQwLCBkMSksIG1heChkMCwgZDEpKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIGZ1biBmYWNlKGVkZ2VNbTogRmxvYXQsIG9kTW06IEZsb2F0KSB7CiAgICAgICAgdmFsIGNyb3NzZWQgPSBub3RjaGVzLmFueSB7IGl0LnN0YXJ0TW0gPCBlZGdlTW0gLSBlcHNNbSAmJiBpdC5lbmRNbSA+IGVkZ2VNbSArIGVwc01tIH0KICAgICAgICB2YWwgYnV0dGVkID0gbm90Y2hlcy5hbnkgeyBhYnMoaXQuZW5kTW0gLSBlZGdlTW0pIDw9IGVwc01tICYmIGl0LnN0YXJ0TW0gPCBlZGdlTW0gLSBlcHNNbSB9ICYmCiAgICAgICAgICAgIG5vdGNoZXMuYW55IHsgYWJzKGl0LnN0YXJ0TW0gLSBlZGdlTW0pIDw9IGVwc01tICYmIGl0LmVuZE1tID4gZWRnZU1tICsgZXBzTW0gfQogICAgICAgIGlmIChjcm9zc2VkIHx8IGJ1dHRlZCkgewogICAgICAgICAgICBvdXQgKz0gTGluZXJPdXRsaW5lU2VnKExpbmVyT3V0bGluZUVkZ2UuRlVMTF9GQUNFLCBlZGdlTW0sIGVkZ2VNbSwgb2RNbSwgb2RNbSkKICAgICAgICB9CiAgICB9CiAgICBmYWNlKGxpbmVyLnN0YXJ0TW0sIHNlZ0RpYShzdXJmYWNlLmZpcnN0KCkpKQogICAgZmFjZShsaW5lci5lbmRNbSwgc2VnRGlhKHN1cmZhY2UubGFzdCgpKSkKICAgIHJldHVybiBvdXQKfQo=
+package com.android.shaftschematic.geom
+
+import kotlin.math.abs
+import kotlin.math.max
+import kotlin.math.min
+
+/**
+ * The undercut sheet's **liner outline** (`PdfPrefs.undercutLinerOutline`): a fine dotted trace
+ * of each liner's ORIGINAL edges — its OD and its two end faces — over the stretches the cuts have
+ * erased, so a cut split between the body and a liner still shows where the liner was (on-device
+ * request). Pure geometry, shared by the canvas pass (`ui/screen/UndercutSharedDraw.kt`) and the
+ * PDF composer (`pdf/UndercutPdfComposer.kt`), so the two draw the same dotted lines from the same
+ * numbers. Every value is shaft-space mm; the callers map x and Ø through their own scales and
+ * mirror each piece about the centreline, except a [LinerOutlineEdge.FULL_FACE], which already
+ * spans it as one line.
+ */
+
+/**
+ * A liner's shaft-space span and OD — the outline's input. [surface] is the liner's OWN outer
+ * surface aft → fwd: a single seg at [odMm] for a square liner, the reduced shoulder segs at a
+ * shouldered end (`ui/resolved/SurfaceSegs.kt`'s `linerSurfaceSegs`, modelled square), so the
+ * retrace follows the shoulder step.
+ */
+data class UndercutLinerOd(
+    val id: String,
+    val startMm: Float,
+    val endMm: Float,
+    val odMm: Float,
+    val surface: List<SurfaceSeg> = listOf(SurfaceSeg(startMm, endMm, odMm, odMm)),
+)
+
+/** Which original liner edge a [LinerOutlineSeg] retraces. */
+enum class LinerOutlineEdge {
+    /** The OD line (or a shoulder's reduced OD), axial from `x0Mm` to `x1Mm` at `dia0Mm`. */
+    SURFACE,
+
+    /** A shoulder step inside the liner, radial at `x0Mm` from `dia0Mm` up to `dia1Mm`. */
+    STEP,
+
+    /**
+     * An end face a cut ran across, ONE full-height line at `x0Mm` (= `x1Mm`) from the top OD to
+     * the bottom OD (`dia0Mm` = `dia1Mm` = the liner's surface Ø at that end), straight through
+     * the body cross-section — never mirrored into two pieces.
+     */
+    FULL_FACE,
+}
+
+/**
+ * The liner outline's line pattern, in sheet points: a PHANTOM line — one long dash, two short —
+ * the drafting convention for material that has been machined away (on-device direction: a dotted
+ * line already means a hidden edge on a schematic). On, off, on, off… from a piece's start, so
+ * every piece opens on its long dash. ONE pattern behind the printed sheet and the canvases, which
+ * scale it by their own drawn size ([linerOutlinePattern]).
+ */
+val LINER_OUTLINE_PHANTOM_PT: List<Float> = listOf(7f, 2f, 1.5f, 2f, 1.5f, 2f)
+
+/** [LINER_OUTLINE_PHANTOM_PT] at [scale] drawn units per sheet point. */
+fun linerOutlinePattern(scale: Float = 1f): FloatArray =
+    FloatArray(LINER_OUTLINE_PHANTOM_PT.size) { LINER_OUTLINE_PHANTOM_PT[it] * scale }
+
+/**
+ * What the sheet's legend calls the phantom retrace. "Shaft", not "liner": the same line also
+ * retraces a blend and the body surface beside a liner that a cut took away (on-device request).
+ */
+const val LINER_OUTLINE_LEGEND = "Original shaft surface"
+
+/**
+ * One dotted piece. A [LinerOutlineEdge.SURFACE] piece runs `x0Mm → x1Mm` at `dia0Mm`
+ * (`== dia1Mm`); a [LinerOutlineEdge.STEP] stands at `x0Mm` from `dia0Mm` to `dia1Mm`, mirrored
+ * about the centreline; a [LinerOutlineEdge.FULL_FACE] stands at `x0Mm` across the whole Ø
+ * `dia1Mm`, top to bottom, as one line.
+ */
+data class LinerOutlineSeg(
+    val edge: LinerOutlineEdge,
+    val x0Mm: Float,
+    val x1Mm: Float,
+    val dia0Mm: Float,
+    val dia1Mm: Float,
+)
+
+/**
+ * The dotted pieces that retrace [liner]'s original outline where [notches] erased it — ERASED
+ * STRETCHES ONLY: a liner no cut touches yields nothing, so its own solid outline is never
+ * doubled.
+ *
+ * - **OD**: the union of every notch's span clipped to the liner (a nested cut adds nothing its
+ *   parent did not already erase), split over the liner's own [UndercutLinerOd.surface] so each
+ *   stretch sits at that seg's Ø — the shoulder OD over a shoulder — and a merged stretch that runs
+ *   across a shoulder step retraces the step as a [LinerOutlineEdge.STEP].
+ * - **End faces**: a notch running ACROSS a liner edge (past it by more than [epsMm] on both
+ *   sides) erases that face, and the face is retraced as ONE [LinerOutlineEdge.FULL_FACE] — the
+ *   liner's surface Ø at that end (the shoulder OD on a shouldered end), top OD to bottom OD,
+ *   straight through the body cross-section — so the liner's actual end placement reads at a
+ *   glance (on-device request). Neither the cut floors nor the stock's Ø outside the edge bound
+ *   it: trimmed to the seat, a face over a seat a hair under the OD would be a few pixels tall
+ *   and read as missing (on-device report). Two cuts BUTTED at the edge, one each side, erase the
+ *   face just the same — their shared edge draws only the step between their two floors — so it
+ *   is retraced too (on-device report: the stub between the liner OD and the higher floor drew as
+ *   a faint sliver, not the phantom line). A notch merely ending at the edge with nothing cut on
+ *   the other side draws its own section face there and erases nothing of the liner's, so no face
+ *   is retraced; nor is one at an edge no cut reaches, where the real face still stands.
+ */
+fun linerOutlineSegments(
+    liner: UndercutLinerOd,
+    notches: List<UndercutNotch>,
+    epsMm: Float = UNDERCUT_TOUCH_EPS_MM,
+): List<LinerOutlineSeg> {
+    if (liner.endMm <= liner.startMm || liner.odMm <= 0f) return emptyList()
+    val surface = liner.surface.filter { it.endMm > it.startMm }.sortedBy { it.startMm }
+        .ifEmpty { listOf(SurfaceSeg(liner.startMm, liner.endMm, liner.odMm, liner.odMm)) }
+    fun segDia(s: SurfaceSeg) = max(s.diaStartMm, s.diaEndMm)
+    val out = mutableListOf<LinerOutlineSeg>()
+
+    // Merged erased stretches of the liner's span.
+    val merged = mutableListOf<Pair<Float, Float>>()
+    notches
+        .map { max(it.startMm, liner.startMm) to min(it.endMm, liner.endMm) }
+        .filter { (a, b) -> b - a > epsMm }
+        .sortedBy { it.first }
+        .forEach { (a, b) ->
+            val last = merged.lastOrNull()
+            if (last != null && a <= last.second + epsMm) merged[merged.lastIndex] = last.first to max(last.second, b)
+            else merged += a to b
+        }
+
+    for ((a, b) in merged) {
+        surface.forEach { s ->
+            val x0 = max(a, s.startMm)
+            val x1 = min(b, s.endMm)
+            if (x1 - x0 > epsMm) out += LinerOutlineSeg(LinerOutlineEdge.SURFACE, x0, x1, segDia(s), segDia(s))
+        }
+        for (i in 0 until surface.size - 1) {
+            val x = surface[i].endMm
+            val d0 = segDia(surface[i])
+            val d1 = segDia(surface[i + 1])
+            if (abs(d1 - d0) > epsMm && a < x - epsMm && b > x + epsMm) {
+                out += LinerOutlineSeg(LinerOutlineEdge.STEP, x, x, min(d0, d1), max(d0, d1))
+            }
+        }
+    }
+
+    fun face(edgeMm: Float, odMm: Float) {
+        val crossed = notches.any { it.startMm < edgeMm - epsMm && it.endMm > edgeMm + epsMm }
+        val butted = notches.any { abs(it.endMm - edgeMm) <= epsMm && it.startMm < edgeMm - epsMm } &&
+            notches.any { abs(it.startMm - edgeMm) <= epsMm && it.endMm > edgeMm + epsMm }
+        if (crossed || butted) {
+            out += LinerOutlineSeg(LinerOutlineEdge.FULL_FACE, edgeMm, edgeMm, odMm, odMm)
+        }
+    }
+    face(liner.startMm, segDia(surface.first()))
+    face(liner.endMm, segDia(surface.last()))
+    return out
+}

@@ -1,1 +1,53 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5zY3JlZW4KCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkFycmFuZ2VtZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkJveAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Sb3cKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuZmlsbE1heFdpZHRoCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9zYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LmRwCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsLlVuaXRTeXN0ZW0KaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnV0aWwuaXNMZW5ndGhUZXh0CmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsLnRvTW1Pck51bGwKaW1wb3J0IGtvdGxpbi5tYXRoLmFicwoKLyoqCiAqIFRoZSDDmCB0b2xlcmFuY2Ugcm93IOKAlCB0d28gZmllbGRzIHNpZGUgYnkgc2lkZSwgdGhlIHVwcGVyIChgK2ApIGFuZCBsb3dlciAoYOKIkmApIGRldmlhdGlvbiDigJQgdGhhdAogKiBzaXRzIGRpcmVjdGx5IHVuZGVyIHRoZSDDmCBmaWVsZCBvbiB0aGUgbGluZXIgY2FyZCwgdGhlIGV4cGxpY2l0LWJvZHkgY2FyZCwgYEFkZExpbmVyRGlhbG9nYCBhbmQKICogYEFkZEJvZHlEaWFsb2dgIChhZGQtZGlhbG9nIHBhcml0eTogaXQgaXMgdmFsdWUgZW50cnkpLiBUaGUgZmllbGRzIGFyZSBzbG90cyBiZWNhdXNlIGEgY2FyZAogKiBjb21taXRzIG9uIGJsdXIgdGhyb3VnaCBgQ29tbWl0TnVtYCB3aGlsZSBhIGRpYWxvZyBob2xkcyBpdHMgdGV4dCB1bnRpbCBBZGQ7IHRoZSBsYXlvdXQsIHRoZQogKiBsYWJlbHMgYW5kIHRoZSByZWFkaW5nIG9mIHRoZSB0ZXh0IGFyZSBkZWNpZGVkIGhlcmUsIG9uY2UsIGZvciBhbGwgZm91ciBzdXJmYWNlcy4KICoKICogQm90aCB2YWx1ZXMgYXJlIE1BR05JVFVERVMgaW4gdGhlIGRvY3VtZW50IHVuaXQsIHN0b3JlZCB2ZXJiYXRpbSBpbiBtbTsgYmxhbmsgcmVhZHMgYXMgMCAobm8KICogdG9sZXJhbmNlIG9uIHRoYXQgc2lkZSkuIFRoZXkgcHJpbnQgYXMgYSBzdGFja2VkIHRvbGVyYW5jZSBhZnRlciB0aGUgw5ggY2FsbG91dCdzIHZhbHVlLgogKi8KQENvbXBvc2FibGUKaW50ZXJuYWwgZnVuIERpYVRvbGVyYW5jZVJvdygKICAgIHBsdXM6IEBDb21wb3NhYmxlIChNb2RpZmllcikgLT4gVW5pdCwKICAgIG1pbnVzOiBAQ29tcG9zYWJsZSAoTW9kaWZpZXIpIC0+IFVuaXQsCikgewogICAgUm93KE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpLCBob3Jpem9udGFsQXJyYW5nZW1lbnQgPSBBcnJhbmdlbWVudC5zcGFjZWRCeSg4LmRwKSkgewogICAgICAgIEJveChNb2RpZmllci53ZWlnaHQoMWYpKSB7IHBsdXMoTW9kaWZpZXIuZmlsbE1heFdpZHRoKCkpIH0KICAgICAgICBCb3goTW9kaWZpZXIud2VpZ2h0KDFmKSkgeyBtaW51cyhNb2RpZmllci5maWxsTWF4V2lkdGgoKSkgfQogICAgfQp9CgovKiogVGhlIHVwcGVyLWRldmlhdGlvbiBmaWVsZCdzIGxhYmVsLiAqLwppbnRlcm5hbCBmdW4gZGlhVG9sUGx1c0xhYmVsKHVuaXQ6IFVuaXRTeXN0ZW0pOiBTdHJpbmcgPSAiw5ggdG9sICsgKCR7YWJicih1bml0KX0pIgoKLyoqIFRoZSBsb3dlci1kZXZpYXRpb24gZmllbGQncyBsYWJlbC4gKi8KaW50ZXJuYWwgZnVuIGRpYVRvbE1pbnVzTGFiZWwodW5pdDogVW5pdFN5c3RlbSk6IFN0cmluZyA9ICLDmCB0b2wg4oiSICgke2FiYnIodW5pdCl9KSIKCi8qKiBBIHN0b3JlZCBkZXZpYXRpb24gYXMgaXRzIGZpZWxkIHNob3dzIGl0OiBibGFuayBmb3Igbm9uZSwgZWxzZSB0aGUgZG9jdW1lbnQtdW5pdCB2YWx1ZS4gKi8KaW50ZXJuYWwgZnVuIGRpYVRvbEZpZWxkVGV4dChtbTogRmxvYXQsIHVuaXQ6IFVuaXRTeXN0ZW0pOiBTdHJpbmcgPSBpZiAobW0gPiAwZikgZGlzcChtbSwgdW5pdCkgZWxzZSAiIgoKLyoqIFdoYXQgYSB0b2xlcmFuY2UgZmllbGQgYWNjZXB0czogYmxhbmsgKG5vIHRvbGVyYW5jZSBvbiB0aGF0IHNpZGUpIG9yIGEgbGVuZ3RoLiAqLwppbnRlcm5hbCBmdW4gaXNEaWFUb2xUZXh0KHJhdzogU3RyaW5nKTogQm9vbGVhbiA9IHJhdy5pc0JsYW5rKCkgfHwgaXNMZW5ndGhUZXh0KHJhdykKCi8qKgogKiBBIHRvbGVyYW5jZSBmaWVsZCdzIHRleHQgaW4gbW0g4oCUIGJsYW5rIGlzIDA7IG51bGwgd2hlbiBpdCBkb2VzIG5vdCByZWFkLiBUaGUgZmllbGQgaG9sZHMgYQogKiBtYWduaXR1ZGUsIHNvIGEgc2lnbiB0eXBlZCBvdXQgb2YgaGFiaXQgKGAtLjAwMmAgaW4gdGhlIGDiiJJgIGZpZWxkKSByZWFkcyBhcyB0aGUgc2FtZSBkZXZpYXRpb24uCiAqLwppbnRlcm5hbCBmdW4gZGlhVG9sTW1Pck51bGwocmF3OiBTdHJpbmcsIHVuaXQ6IFVuaXRTeXN0ZW0pOiBGbG9hdD8gPQogICAgaWYgKHJhdy5pc0JsYW5rKCkpIDBmIGVsc2UgdG9NbU9yTnVsbChyYXcsIHVuaXQpPy5sZXQgeyBhYnMoaXQpIH0K
+package com.android.shaftschematic.ui.screen
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.unit.dp
+import com.android.shaftschematic.util.UnitSystem
+import com.android.shaftschematic.util.isLengthText
+import com.android.shaftschematic.util.toMmOrNull
+import kotlin.math.abs
+
+/**
+ * The Ø tolerance row — two fields side by side, the upper (`+`) and lower (`−`) deviation — that
+ * sits directly under the Ø field on the liner card, the explicit-body card, `AddLinerDialog` and
+ * `AddBodyDialog` (add-dialog parity: it is value entry). The fields are slots because a card
+ * commits on blur through `CommitNum` while a dialog holds its text until Add; the layout, the
+ * labels and the reading of the text are decided here, once, for all four surfaces.
+ *
+ * Both values are MAGNITUDES in the document unit, stored verbatim in mm; blank reads as 0 (no
+ * tolerance on that side). They print as a stacked tolerance after the Ø callout's value.
+ */
+@Composable
+internal fun DiaToleranceRow(
+    plus: @Composable (Modifier) -> Unit,
+    minus: @Composable (Modifier) -> Unit,
+) {
+    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+        Box(Modifier.weight(1f)) { plus(Modifier.fillMaxWidth()) }
+        Box(Modifier.weight(1f)) { minus(Modifier.fillMaxWidth()) }
+    }
+}
+
+/** The upper-deviation field's label. */
+internal fun diaTolPlusLabel(unit: UnitSystem): String = "Ø tol + (${abbr(unit)})"
+
+/** The lower-deviation field's label. */
+internal fun diaTolMinusLabel(unit: UnitSystem): String = "Ø tol − (${abbr(unit)})"
+
+/** A stored deviation as its field shows it: blank for none, else the document-unit value. */
+internal fun diaTolFieldText(mm: Float, unit: UnitSystem): String = if (mm > 0f) disp(mm, unit) else ""
+
+/** What a tolerance field accepts: blank (no tolerance on that side) or a length. */
+internal fun isDiaTolText(raw: String): Boolean = raw.isBlank() || isLengthText(raw)
+
+/**
+ * A tolerance field's text in mm — blank is 0; null when it does not read. The field holds a
+ * magnitude, so a sign typed out of habit (`-.002` in the `−` field) reads as the same deviation.
+ */
+internal fun diaTolMmOrNull(raw: String, unit: UnitSystem): Float? =
+    if (raw.isBlank()) 0f else toMmOrNull(raw, unit)?.let { abs(it) }

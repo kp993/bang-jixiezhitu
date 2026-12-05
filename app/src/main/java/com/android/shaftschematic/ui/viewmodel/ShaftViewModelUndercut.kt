@@ -1,1 +1,272 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS52aWV3bW9kZWwKCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZW9tLlVOREVSQ1VUX0VYQUdHRVJBVElPTl9NQVhfRlJBQwppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2VvbS5VbmRlcmN1dFN0cmlwCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbC5VbmRlcmN1dAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuVW5kZXJjdXRQYWdlT3JpZW50YXRpb24KaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLlVuZGVyY3V0T3ZlcmFsbFRvCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbC5VbmRlcmN1dFJhaWxTdHlsZQppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuVW5kZXJjdXRSZWNvcmQKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLlVuZGVyY3V0UmVmZXJlbmNlCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbC5VbmRlcmN1dFNldERhdHVtCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy51cGRhdGUKCi8qKgogKiBTaGFmdFZpZXdNb2RlbFVuZGVyY3V0IOKAlCBleHRlbnNpb24gZnVuY3Rpb25zIGZvciBldmVyeSB1bmRlcmN1dC1yZWNvcmQgbXV0YXRvcjogdGhlIGN1dAogKiBzcGFucyB0aGVtc2VsdmVzLCB0aGVpciBhdXRob3JlZCAiTWVhc3VyZSBmcm9tIiByZWZlcmVuY2UsIGFuZCB0aGUgc2hlZXQncyBkcmF3bi1kZXB0aAogKiBleGFnZ2VyYXRpb24uCiAqCiAqIEV4dHJhY3RlZCBmcm9tIFNoYWZ0Vmlld01vZGVsIHRvIGtlZXAgdGhlIHJlZmVyZW5jZS1vbmx5IFtVbmRlcmN1dFJlY29yZF0ncyBlZGl0aW5nCiAqIGdyb3VwZWQgYnkgY29uY2Vybi4gQWxsIGZ1bmN0aW9ucyBhcmUgZXh0ZW5zaW9ucyBvbiBTaGFmdFZpZXdNb2RlbCBhbmQgYWNjZXNzCiAqIGludGVybmFsLXZpc2liaWxpdHkgYmFja2luZyBmaWVsZHMgZGVjbGFyZWQgaW4gdGhlIHByaW1hcnkgY2xhc3MgZmlsZS4KICovCgovKioKICogUmVjb3JkIGEgbmV3IHVuZGVyY3V0IHNlY3Rpb24gYXQgW3N0YXJ0RnJvbUFmdE1tXSAoY2Fub25pY2FsIHNoYWZ0IHNwYWNlKSB3aXRoCiAqIFtsZW5ndGhNbV0gYW5kIMOYIHVuZW50ZXJlZCAoMCkuIFJldHVybnMgdGhlIG5ldyB1bmRlcmN1dCdzIGlkIHNvIHRoZSBjYWxsZXIgY2FuCiAqIGltbWVkaWF0ZWx5IG9wZW4gaXRzIGRldGFpbCBvdmVybGF5LgogKgogKiBbcmVmZXJlbmNlXS9bcmVmZXJlbmNlTGluZXJJZF0gYXJlIHRoZSBhdXRob3JpbmcgcmVmZXJlbmNlIHRoZSBkaXN0YW5jZSB3YXMgZW50ZXJlZAogKiBhZ2FpbnN0IOKAlCBkaXNwbGF5IG1ldGFkYXRhIG9ubHksIHN0b3JlZCB2ZXJiYXRpbS4gVGhleSBkZWZhdWx0IHRvIHRoZSBTRVQtYmFzZWQKICogcG9zdHVyZSAoW1VuZGVyY3V0UmVmZXJlbmNlLkFGVF9TRVRdLCBubyBsaW5lcikgdXNlZCBieSB0aGUgdGFiJ3MgZ2xvYmFsICJBZGQKICogdW5kZXJjdXQiIGJ1dHRvbjsgYWRkaW5nIGZyb20gaW5zaWRlIGEgbGluZXIncyBkZXRhaWwgc3RyaXAgcGFzc2VzIHRoYXQgbGluZXIncwogKiBgTElORVJfKmAgcmVmZXJlbmNlIGluc3RlYWQsIGFuZCBhIG5ldyBjdXQgbWVhc3VyZWQgZnJvbSB0aGUgY3V0IGl0IHNpdHMgaW5zaWRlIHBhc3NlcyBhCiAqIGBQQVJFTlRfKmAgcmVmZXJlbmNlIHdpdGggdGhhdCBjdXQncyBpZCBhcyBbcmVmZXJlbmNlQ3V0SWRdIChzdG9yZWQgdmVyYmF0aW0pLgogKi8KZnVuIFNoYWZ0Vmlld01vZGVsLmFkZFVuZGVyY3V0KAogICAgc3RhcnRGcm9tQWZ0TW06IEZsb2F0LAogICAgbGVuZ3RoTW06IEZsb2F0LAogICAgcmVmZXJlbmNlOiBVbmRlcmN1dFJlZmVyZW5jZSA9IFVuZGVyY3V0UmVmZXJlbmNlLkFGVF9TRVQsCiAgICByZWZlcmVuY2VMaW5lcklkOiBTdHJpbmcgPSAiIiwKICAgIHJlZmVyZW5jZUN1dElkOiBTdHJpbmcgPSAiIiwKKTogU3RyaW5nIHsKICAgIHZhbCB1bmRlcmN1dCA9IFVuZGVyY3V0KAogICAgICAgIHN0YXJ0RnJvbUFmdE1tID0gc3RhcnRGcm9tQWZ0TW0sCiAgICAgICAgbGVuZ3RoTW0gPSBsZW5ndGhNbSwKICAgICAgICBkaWFNbSA9IDBmLAogICAgICAgIGF1dGhvcmVkUmVmZXJlbmNlID0gcmVmZXJlbmNlLAogICAgICAgIHJlZmVyZW5jZUxpbmVySWQgPSByZWZlcmVuY2VMaW5lcklkLAogICAgICAgIHJlZmVyZW5jZUN1dElkID0gcmVmZXJlbmNlQ3V0SWQsCiAgICApCiAgICBfdW5kZXJjdXRSZWNvcmQudXBkYXRlIHsgcmVjIC0+IHJlYy5jb3B5KHVuZGVyY3V0cyA9IHJlYy51bmRlcmN1dHMgKyB1bmRlcmN1dCkgfQogICAgcmV0dXJuIHVuZGVyY3V0LmlkCn0KCi8qKgogKiBSZXBsYWNlIGFuIGV4aXN0aW5nIHVuZGVyY3V0J3MgZmllbGRzIGJ5IFtpZF0uIEZpZWxkcyBhcmUgc3RvcmVkICoqdmVyYmF0aW0qKiDigJQgZ29sZGVuCiAqIHJ1bGU6IG5vIHNuYXAvcm91bmQvZGVyaXZlIGV2ZXIgcmV3cml0ZXMgYSB0eXBlZCB2YWx1ZSwgaW5jbHVkaW5nIFtkaWFNbV0gKDAgPSBwbGFjZWQsCiAqIG5vdCB5ZXQgbWVhc3VyZWQpLiBOby1vcCBpZiB0aGUgaWQgaXMgbm90IGZvdW5kLgogKi8KZnVuIFNoYWZ0Vmlld01vZGVsLnVwZGF0ZVVuZGVyY3V0KGlkOiBTdHJpbmcsIHN0YXJ0RnJvbUFmdE1tOiBGbG9hdCwgbGVuZ3RoTW06IEZsb2F0LCBkaWFNbTogRmxvYXQsIG5vdGU6IFN0cmluZykgewogICAgX3VuZGVyY3V0UmVjb3JkLnVwZGF0ZSB7IHJlYyAtPgogICAgICAgIHJlYy5jb3B5KAogICAgICAgICAgICB1bmRlcmN1dHMgPSByZWMudW5kZXJjdXRzLm1hcCB7IHUgLT4KICAgICAgICAgICAgICAgIGlmICh1LmlkICE9IGlkKSB1IGVsc2UgdS5jb3B5KAogICAgICAgICAgICAgICAgICAgIHN0YXJ0RnJvbUFmdE1tID0gc3RhcnRGcm9tQWZ0TW0sCiAgICAgICAgICAgICAgICAgICAgbGVuZ3RoTW0gPSBsZW5ndGhNbSwKICAgICAgICAgICAgICAgICAgICBkaWFNbSA9IGRpYU1tLAogICAgICAgICAgICAgICAgICAgIG5vdGUgPSBub3RlLAogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CiAgICAgICAgKQogICAgfQp9CgovKioKICogVXBkYXRlIGFuIHVuZGVyY3V0J3MgYXV0aG9yZWQgIk1lYXN1cmUgZnJvbSIgcmVmZXJlbmNlIGJ5IFtpZF0uIERpc3BsYXktb25seSDigJQgc2FtZQogKiBwYXR0ZXJuIGFzIFt1cGRhdGVXZWFyU3BvdFJlZmVyZW5jZV06IGl0IG5ldmVyIHRvdWNoZXMgW1VuZGVyY3V0LnN0YXJ0RnJvbUFmdE1tXSwKICogb25seSB3aGljaCByZWZlcmVuY2UgcG9pbnQgdGhlICJEaXN0YW5jZSIgZmllbGQgcmUtcHJvamVjdHMgYWdhaW5zdC4KICoKICogW3JlZmVyZW5jZUxpbmVySWRdIGlzIHRoZSBsaW5lciB0aGUgZGlzdGFuY2UgY29udmVydHMgYWdhaW5zdCBmb3IgdGhlIGBMSU5FUl8qYAogKiByZWZlcmVuY2VzIGFuZCBbcmVmZXJlbmNlQ3V0SWRdIHRoZSBjdXQgaXQgY29udmVydHMgYWdhaW5zdCBmb3IgdGhlIGBQQVJFTlRfKmAgb25lczsgYWxsCiAqIHRocmVlIHZhbHVlcyBhcmUgc3RvcmVkICoqdmVyYmF0aW0qKi4gQ2FsbGVycyBwYXNzIGVtcHR5IGlkcyBmb3IgdGhlIHJlZmVyZW5jZXMgdGhhdCBkbyBub3QKICogdXNlIHRoZW0sIHNvIHN3aXRjaGluZyB0byBhIFMuRS5ULiBhbHNvIGRyb3BzIGEgc3RhbGUgbGluZXIgb3IgcGFyZW50IGtleS4KICovCmZ1biBTaGFmdFZpZXdNb2RlbC51cGRhdGVVbmRlcmN1dFJlZmVyZW5jZSgKICAgIGlkOiBTdHJpbmcsCiAgICByZWZlcmVuY2U6IFVuZGVyY3V0UmVmZXJlbmNlLAogICAgcmVmZXJlbmNlTGluZXJJZDogU3RyaW5nID0gIiIsCiAgICByZWZlcmVuY2VDdXRJZDogU3RyaW5nID0gIiIsCikgewogICAgX3VuZGVyY3V0UmVjb3JkLnVwZGF0ZSB7IHJlYyAtPgogICAgICAgIHJlYy5jb3B5KAogICAgICAgICAgICB1bmRlcmN1dHMgPSByZWMudW5kZXJjdXRzLm1hcCB7IHUgLT4KICAgICAgICAgICAgICAgIGlmICh1LmlkICE9IGlkIHx8CiAgICAgICAgICAgICAgICAgICAgKHUuYXV0aG9yZWRSZWZlcmVuY2UgPT0gcmVmZXJlbmNlICYmIHUucmVmZXJlbmNlTGluZXJJZCA9PSByZWZlcmVuY2VMaW5lcklkICYmCiAgICAgICAgICAgICAgICAgICAgICAgIHUucmVmZXJlbmNlQ3V0SWQgPT0gcmVmZXJlbmNlQ3V0SWQpCiAgICAgICAgICAgICAgICApIHUKICAgICAgICAgICAgICAgIGVsc2UgdS5jb3B5KAogICAgICAgICAgICAgICAgICAgIGF1dGhvcmVkUmVmZXJlbmNlID0gcmVmZXJlbmNlLAogICAgICAgICAgICAgICAgICAgIHJlZmVyZW5jZUxpbmVySWQgPSByZWZlcmVuY2VMaW5lcklkLAogICAgICAgICAgICAgICAgICAgIHJlZmVyZW5jZUN1dElkID0gcmVmZXJlbmNlQ3V0SWQsCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0KICAgICAgICApCiAgICB9Cn0KCi8qKgogKiBSZW1vdmUgYW4gdW5kZXJjdXQgYnkgW2lkXS4gQ29uZmlybS1mcmVlLCBhcyBhdXRob3JlZCBpbiBpdHMgZWRpdCBjYXJkIOKAlCB0aGUgZGV0YWlsIHBhZ2UncwogKiBkZWxldGUgb2ZmZXJzIGFuIFVuZG8gc25hY2tiYXIgdGhhdCBoYW5kcyB0aGUgcmVtb3ZlZCBjdXQgdG8gW3Jlc3RvcmVVbmRlcmN1dF0uCiAqLwpmdW4gU2hhZnRWaWV3TW9kZWwucmVtb3ZlVW5kZXJjdXQoaWQ6IFN0cmluZykgewogICAgX3VuZGVyY3V0UmVjb3JkLnVwZGF0ZSB7IHJlYyAtPiByZWMuY29weSh1bmRlcmN1dHMgPSByZWMudW5kZXJjdXRzLmZpbHRlck5vdCB7IGl0LmlkID09IGlkIH0pIH0KfQoKLyoqCiAqIFB1dCBhIGRlbGV0ZWQgdW5kZXJjdXQgYmFjayAqKnZlcmJhdGltKiog4oCUIHRoZSBzYW1lIFtVbmRlcmN1dF0gb2JqZWN0LCBpZCBhbmQgZXZlcnkgc3RvcmVkCiAqIHZhbHVlIGluY2x1ZGVkIChnb2xkZW4gcnVsZSkg4oCUIGF0IFtpbmRleF0sIGl0cyBwb3NpdGlvbiBpbiB0aGUgcmVjb3JkIGJlZm9yZSByZW1vdmFsLCBvciBhdAogKiB0aGUgZW5kIHdoZW4gW2luZGV4XSBpcyBvdXQgb2YgcmFuZ2UuIEEgbm8tb3Agd2hlbiBhIGN1dCB3aXRoIFt1XSdzIGlkIGlzIGFscmVhZHkgcHJlc2VudCwgc28gYQogKiBzbmFja2JhciBVbmRvIHRoYXQgbGFuZHMgYWZ0ZXIgYSBoaXN0b3J5IFVuZG8gYWxyZWFkeSByZXN0b3JlZCB0aGUgY3V0IGNhbm5vdCBkdXBsaWNhdGUgaXQuCiAqCiAqIFRoaXMgcmVzdG9yZXMgdGhlIENVVCwgbm90IGEgaGlzdG9yeSBzdGVwOiB0aGUgc2Vzc2lvbiBoaXN0b3J5IGNvYWxlc2NlcyBlZGl0cyB0aGF0IGxhbmQKICogd2l0aGluIGl0cyB3aW5kb3csIHNvIHN0ZXBwaW5nIGJhY2sgY291bGQgYWxzbyByZXZlcnQgYW4gZWRpdCBtYWRlIGp1c3QgYmVmb3JlIHRoZSBkZWxldGUuCiAqLwpmdW4gU2hhZnRWaWV3TW9kZWwucmVzdG9yZVVuZGVyY3V0KHU6IFVuZGVyY3V0LCBpbmRleDogSW50KSB7CiAgICBfdW5kZXJjdXRSZWNvcmQudXBkYXRlIHsgcmVjIC0+CiAgICAgICAgaWYgKHJlYy51bmRlcmN1dHMuYW55IHsgaXQuaWQgPT0gdS5pZCB9KSByZWMKICAgICAgICBlbHNlIHsKICAgICAgICAgICAgdmFsIGxpc3QgPSByZWMudW5kZXJjdXRzLnRvTXV0YWJsZUxpc3QoKQogICAgICAgICAgICBpZiAoaW5kZXggaW4gMC4ubGlzdC5zaXplKSBsaXN0LmFkZChpbmRleCwgdSkgZWxzZSBsaXN0LmFkZCh1KQogICAgICAgICAgICByZWMuY29weSh1bmRlcmN1dHMgPSBsaXN0KQogICAgICAgIH0KICAgIH0KfQoKLyoqCiAqIFNldCB0aGlzIHNoZWV0J3MgZHJhd24tZGVwdGggZXhhZ2dlcmF0aW9uIChbVW5kZXJjdXRSZWNvcmQuZXhhZ2dlcmF0aW9uRnJhY10pLCBjbGFtcGVkCiAqIHRvIGAwLi5gW1VOREVSQ1VUX0VYQUdHRVJBVElPTl9NQVhfRlJBQ10uIERpc3BsYXktb25seSBzdHlsaW5nIGZvciB0aGUgdW5kZXJjdXQKICogZHJhd2luZzogdGhlIHNoZWV0J3MgZGVlcGVzdCBjdXQgZHJhd3MgYXQgdGhpcyBmcmFjdGlvbiBvZiBpdHMgbG9jYWwgc3VyZmFjZSDDmCBhbmQKICogc2hhbGxvd2VyIGN1dHMgc2NhbGUgcmVsYXRpdmUgdG8gaXQgKGBub3JtYWxpemVkTm90Y2hGbG9vckRpYU1tYCkuIEl0IG5ldmVyIHRvdWNoZXMgYQogKiBzdG9yZWQgb3IgcHJpbnRlZCDDmCwgc28gdGhlIGdvbGRlbiBydWxlIGlzIHVudG91Y2hlZCDigJQgYnV0IGl0IGlzIHBlci1kb2N1bWVudCwgc28gaXQKICogbGl2ZXMgaW4gdGhlIHJlY29yZCByYXRoZXIgdGhhbiBpbiBhcHAgcHJlZnMuCiAqLwpmdW4gU2hhZnRWaWV3TW9kZWwuc2V0VW5kZXJjdXRFeGFnZ2VyYXRpb24oZnJhYzogRmxvYXQpIHsKICAgIHZhbCBjbGFtcGVkID0gZnJhYy5jb2VyY2VJbigwZiwgVU5ERVJDVVRfRVhBR0dFUkFUSU9OX01BWF9GUkFDKQogICAgX3VuZGVyY3V0UmVjb3JkLnVwZGF0ZSB7IHJlYyAtPgogICAgICAgIGlmIChyZWMuZXhhZ2dlcmF0aW9uRnJhYyA9PSBjbGFtcGVkKSByZWMgZWxzZSByZWMuY29weShleGFnZ2VyYXRpb25GcmFjID0gY2xhbXBlZCkKICAgIH0KfQoKLyoqCiAqIFNldCB0aGlzIHNoZWV0J3MgIkRyYXcgdG8gdGhlIHNoYWZ0IGVuZCIgZml0IChbVW5kZXJjdXRSZWNvcmQuZHJhd1RvU2V0XSk6IGEgbGluZXIgc3RyaXAgd2l0aGluCiAqIGBVTkRFUkNVVF9TRVRfUkVBQ0hfTU1gIG9mIGFuIFMuRS5ULiBjaGFpbnMgb3V0IHRvIGl0LCBkcmF3cyBvbiB0byB0aGUgc2hhZnQncyBwaHlzaWNhbCBlbmQsIGFuZAogKiBkaW1lbnNpb25zIHRoZSBydW4gZnJvbSB0aGUgbGFzdCBjdXQgdG8gdGhlIFMuRS5ULiBEaXNwbGF5L2RpbWVuc2lvbmluZyBvbmx5IOKAlCBubyBzdG9yZWQgY3V0CiAqIG1vdmVzIOKAlCBhbmQgcGVyLWRvY3VtZW50LCBzbyBpdCBsaXZlcyBpbiB0aGUKICogcmVjb3JkIHJhdGhlciB0aGFuIGluIGFwcCBwcmVmcy4KICovCmZ1biBTaGFmdFZpZXdNb2RlbC5zZXRVbmRlcmN1dERyYXdUb1NldCh2OiBCb29sZWFuKSB7CiAgICBfdW5kZXJjdXRSZWNvcmQudXBkYXRlIHsgcmVjIC0+CiAgICAgICAgaWYgKHJlYy5kcmF3VG9TZXQgPT0gdikgcmVjIGVsc2UgcmVjLmNvcHkoZHJhd1RvU2V0ID0gdikKICAgIH0KfQoKLyoqCiAqIFBpbiB0aGlzIHNoZWV0J3MgIk92ZXJhbGwgZGltZW5zaW9uIiBjaG9pY2UgKFtVbmRlcmN1dFJlY29yZC5zaG93VG90YWxSYWlsXSk6IHdoZXRoZXIgZWFjaAogKiBzZWN0aW9uJ3Mgc3RyaXAgcHJpbnRzIHRoZSB0b3RhbCByYWlsIGFjcm9zcyBpdHMgdG9wLWxldmVsIGN1dHMuIFdyaXRpbmcgYSB2YWx1ZSBwaW5zIFRISVMgam9iCiAqIGFnYWluc3QgdGhlIFNldHRpbmdzIOKGkiBQREYgRXhwb3J0IGRlZmF1bHQgKGBQZGZQcmVmcy51bmRlcmN1dFRvdGFsUmFpbGApOyBgbnVsbGAgcmV0dXJucyBpdCB0bwogKiBmb2xsb3dpbmcgdGhhdCBkZWZhdWx0LiBEaW1lbnNpb25pbmcgb25seSDigJQgbm8gc3RvcmVkIGN1dCBtb3Zlcy4gQSBuby1vcCB3aGVuIHVuY2hhbmdlZC4KICovCmZ1biBTaGFmdFZpZXdNb2RlbC5zZXRVbmRlcmN1dFNob3dUb3RhbFJhaWwodjogQm9vbGVhbj8pIHsKICAgIF91bmRlcmN1dFJlY29yZC51cGRhdGUgeyByZWMgLT4KICAgICAgICBpZiAocmVjLnNob3dUb3RhbFJhaWwgPT0gdikgcmVjIGVsc2UgcmVjLmNvcHkoc2hvd1RvdGFsUmFpbCA9IHYpCiAgICB9Cn0KCi8qKgogKiBTZXQgdGhpcyBzaGVldCdzIHBhZ2Ugc2hhcGUgKFtVbmRlcmN1dFJlY29yZC5wYWdlT3JpZW50YXRpb25dKTogQVVUTyBwcmludHMgb25lIHNlY3Rpb24KICogbGFuZHNjYXBlIGFuZCB0aHJlZSBvciBtb3JlIHN0YWNrZWQgb24gYSBwb3J0cmFpdCBwYWdlOyBMQU5EU0NBUEUvUE9SVFJBSVQgZm9yY2UgdGhhdCBzaGFwZS4KICogTGF5b3V0IG9ubHkg4oCUIG5vIHN0b3JlZCBjdXQgbW92ZXMg4oCUIGFuZCBhIGZpdCBmb3IgdGhpcyBqb2IncyBzZWN0aW9uIGNvdW50LCBzbyBpdCBpcwogKiBwZXItZG9jdW1lbnQgYW5kIGxpdmVzIGluIHRoZSByZWNvcmQgcmF0aGVyIHRoYW4gaW4gYXBwIHByZWZzLiBBIG5vLW9wIHdoZW4gdW5jaGFuZ2VkLgogKi8KZnVuIFNoYWZ0Vmlld01vZGVsLnNldFVuZGVyY3V0UGFnZU9yaWVudGF0aW9uKG86IFVuZGVyY3V0UGFnZU9yaWVudGF0aW9uKSB7CiAgICBfdW5kZXJjdXRSZWNvcmQudXBkYXRlIHsgcmVjIC0+CiAgICAgICAgaWYgKHJlYy5wYWdlT3JpZW50YXRpb24gPT0gbykgcmVjIGVsc2UgcmVjLmNvcHkocGFnZU9yaWVudGF0aW9uID0gbykKICAgIH0KfQoKLyoqCiAqIFNldCB3aGljaCBTLkUuVC4gdGhpcyBzaGVldCdzIHN0cmlwcyBtZWFzdXJlIHRvIChbVW5kZXJjdXRSZWNvcmQuc2V0RGF0dW1dKSDigJQgdGhlIHN0cmlwIHRpdGxlcwogKiBhbmQgdGhlIGxlYWQgZGltZW5zaW9uIGF0IGVhY2ggc3RyaXAncyBlZGdlIGZvbGxvdyBpdCB0b2dldGhlci4gRGltZW5zaW9uaW5nIG9ubHkg4oCUIG5vIHN0b3JlZAogKiBjdXQgbW92ZXMg4oCUIGFuZCBhIGZpdCBmb3IgdGhpcyBqb2IsIHNvIHBlci1kb2N1bWVudC4gQSBuby1vcCB3aGVuIHVuY2hhbmdlZC4KICovCmZ1biBTaGFmdFZpZXdNb2RlbC5zZXRVbmRlcmN1dFNldERhdHVtKGQ6IFVuZGVyY3V0U2V0RGF0dW0pIHsKICAgIF91bmRlcmN1dFJlY29yZC51cGRhdGUgeyByZWMgLT4KICAgICAgICBpZiAocmVjLnNldERhdHVtID09IGQpIHJlYyBlbHNlIHJlYy5jb3B5KHNldERhdHVtID0gZCkKICAgIH0KfQoKLyoqCiAqIFNldCB3aGVyZSB0aGlzIHNoZWV0J3Mgb3ZlcmFsbCBkaW1lbnNpb24gZW5kcyAoW1VuZGVyY3V0UmVjb3JkLm92ZXJhbGxUb10pOiB0aGUgbGluZXIncyBmYXIgZW5kCiAqIG9yIHRoZSBlbmQgb2YgdGhlIGN1dHMuIERpbWVuc2lvbmluZyBvbmx5IOKAlCBubyBzdG9yZWQgY3V0IG1vdmVzIOKAlCBwZXItZG9jdW1lbnQuIEEgbm8tb3Agd2hlbgogKiB1bmNoYW5nZWQuCiAqLwpmdW4gU2hhZnRWaWV3TW9kZWwuc2V0VW5kZXJjdXRPdmVyYWxsVG8odG86IFVuZGVyY3V0T3ZlcmFsbFRvKSB7CiAgICBfdW5kZXJjdXRSZWNvcmQudXBkYXRlIHsgcmVjIC0+CiAgICAgICAgaWYgKHJlYy5vdmVyYWxsVG8gPT0gdG8pIHJlYyBlbHNlIHJlYy5jb3B5KG92ZXJhbGxUbyA9IHRvKQogICAgfQp9CgovKioKICogU2V0IGhvdyB0aGlzIHNoZWV0J3Mgc3RyaXBzIGRpbWVuc2lvbiB0aGVpciBjdXRzIChbVW5kZXJjdXRSZWNvcmQucmFpbFN0eWxlXSk6IHRoZSBjaGFpbiwgb3IgZWFjaAogKiBjdXQncyBzdGFydCBmcm9tIHRoZSBTLkUuVC4gd2l0aCB0aGUgY3V0IGxlbmd0aHMgb24gdGhlIGNoYWluIHVuZGVyIHRoZW0uIERpbWVuc2lvbmluZyBvbmx5IOKAlCBubwogKiBzdG9yZWQgY3V0IG1vdmVzIOKAlCBhbmQgYSBmaXQgZm9yIHRoaXMgam9iLCBzbyBwZXItZG9jdW1lbnQuIEEgbm8tb3Agd2hlbiB1bmNoYW5nZWQuCiAqLwpmdW4gU2hhZnRWaWV3TW9kZWwuc2V0VW5kZXJjdXRSYWlsU3R5bGUoc3R5bGU6IFVuZGVyY3V0UmFpbFN0eWxlKSB7CiAgICBfdW5kZXJjdXRSZWNvcmQudXBkYXRlIHsgcmVjIC0+CiAgICAgICAgaWYgKHJlYy5yYWlsU3R5bGUgPT0gc3R5bGUpIHJlYyBlbHNlIHJlYy5jb3B5KHJhaWxTdHlsZSA9IHN0eWxlKQogICAgfQp9CgovKioKICogU2V0IHdoZXRoZXIgdGhpcyBzaGVldCdzIGxpbmVyIHN0cmlwcyBkaW1lbnNpb24gYm90aCBsaW5lciBlbmRzIGZyb20gdGhlIFMuRS5ULgogKiAoW1VuZGVyY3V0UmVjb3JkLmxpbmVyRW5kc0Zyb21TZXRdKS4gRGltZW5zaW9uaW5nIG9ubHkg4oCUIG5vIHN0b3JlZCBjdXQgbW92ZXMg4oCUIGFuZCBhIGZpdCBmb3IgdGhpcwogKiBqb2IsIHNvIHBlci1kb2N1bWVudC4gQSBuby1vcCB3aGVuIHVuY2hhbmdlZC4KICovCmZ1biBTaGFmdFZpZXdNb2RlbC5zZXRVbmRlcmN1dExpbmVyRW5kc0Zyb21TZXQob246IEJvb2xlYW4pIHsKICAgIF91bmRlcmN1dFJlY29yZC51cGRhdGUgeyByZWMgLT4KICAgICAgICBpZiAocmVjLmxpbmVyRW5kc0Zyb21TZXQgPT0gb24pIHJlYyBlbHNlIHJlYy5jb3B5KGxpbmVyRW5kc0Zyb21TZXQgPSBvbikKICAgIH0KfQoKLyoqCiAqIFNldCBob3cgZmFyIHRoZSBwcmludGVkIHN0cmlwcyBtYXkgY29tcHJlc3MgdGhlaXIgbG9uZyBzdHJldGNoZXMKICogKFtVbmRlcmN1dFJlY29yZC5sb25nQ29tcHJlc3NGcmFjXSwgY2xhbXBlZCB0byAwLi5bVU5ERVJDVVRfTE9OR19DT01QUkVTU19NQVhfRlJBQ10pLiBEcmF3aW5nCiAqIG9ubHkg4oCUIG5vIHN0b3JlZCBjdXQgbW92ZXMg4oCUIGFuZCBhIGZpdCBmb3IgdGhpcyBqb2IsIHNvIHBlci1kb2N1bWVudC4gQSBuby1vcCB3aGVuIHVuY2hhbmdlZC4KICovCmZ1biBTaGFmdFZpZXdNb2RlbC5zZXRVbmRlcmN1dExvbmdDb21wcmVzcyhmcmFjOiBGbG9hdCkgewogICAgdmFsIGYgPSBmcmFjLmNvZXJjZUluKDBmLCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbC5VTkRFUkNVVF9MT05HX0NPTVBSRVNTX01BWF9GUkFDKQogICAgX3VuZGVyY3V0UmVjb3JkLnVwZGF0ZSB7IHJlYyAtPiBpZiAocmVjLmxvbmdDb21wcmVzc0ZyYWMgPT0gZikgcmVjIGVsc2UgcmVjLmNvcHkobG9uZ0NvbXByZXNzRnJhYyA9IGYpIH0KfQoKLyoqCiAqIFB1dCBbc3RyaXBdIG9uIHRoZSBwcmludGVkIHNoZWV0IG9yIGxlYXZlIGl0IG9mZiAoIlNlY3Rpb25zIHRvIHByaW50IiksIHBlciBqb2IuIEEgbGluZXIgc3RyaXAKICogaXMga2V5ZWQgYnkgaXRzIGxpbmVyIGlkIChbVW5kZXJjdXRSZWNvcmQuZXhjbHVkZWRMaW5lcklkc10pOyBhIGJhcmUtc2hhZnQgc3RyaXAgYnkgaXRzIG1lbWJlcgogKiBjdXRzIChbVW5kZXJjdXRSZWNvcmQuZXhjbHVkZWRGcmVlQ3V0SWRzXSkg4oCUIGxlYXZpbmcgaXQgb2ZmIGxpc3RzIGV2ZXJ5IG1lbWJlciwgcHJpbnRpbmcgaXQKICogYWdhaW4gdW5saXN0cyB0aGVtIGFsbC4gT25seSB0aGUgaWRzIHRoaXMgc3RyaXAgbmFtZXMgYXJlIHRvdWNoZWQsIHNvIG90aGVyIGVudHJpZXMg4oCUIG9ycGhhbnMKICogaW5jbHVkZWQg4oCUIHN0YXkgYXMgdGhleSBhcmUuIEEgbm8tb3Agd2hlbiB0aGUgc3RyaXAgYWxyZWFkeSByZWFkcyBbcHJpbnRlZF0uCiAqLwpmdW4gU2hhZnRWaWV3TW9kZWwuc2V0VW5kZXJjdXRTZWN0aW9uUHJpbnRlZChzdHJpcDogVW5kZXJjdXRTdHJpcCwgcHJpbnRlZDogQm9vbGVhbikgewogICAgX3VuZGVyY3V0UmVjb3JkLnVwZGF0ZSB7IHJlYyAtPgogICAgICAgIHdoZW4gKHN0cmlwKSB7CiAgICAgICAgICAgIGlzIFVuZGVyY3V0U3RyaXAuTGluZXJTdHJpcCAtPiB7CiAgICAgICAgICAgICAgICB2YWwgbGlzdGVkID0gc3RyaXAubGluZXJJZCBpbiByZWMuZXhjbHVkZWRMaW5lcklkcwogICAgICAgICAgICAgICAgd2hlbiB7CiAgICAgICAgICAgICAgICAgICAgcHJpbnRlZCAmJiBsaXN0ZWQgLT4gcmVjLmNvcHkoZXhjbHVkZWRMaW5lcklkcyA9IHJlYy5leGNsdWRlZExpbmVySWRzIC0gc3RyaXAubGluZXJJZCkKICAgICAgICAgICAgICAgICAgICAhcHJpbnRlZCAmJiAhbGlzdGVkIC0+IHJlYy5jb3B5KGV4Y2x1ZGVkTGluZXJJZHMgPSByZWMuZXhjbHVkZWRMaW5lcklkcyArIHN0cmlwLmxpbmVySWQpCiAgICAgICAgICAgICAgICAgICAgZWxzZSAtPiByZWMKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBpcyBVbmRlcmN1dFN0cmlwLkZyZWVTdHJpcCAtPiB7CiAgICAgICAgICAgICAgICB2YWwgaWRzID0gc3RyaXAudW5kZXJjdXRJZHMKICAgICAgICAgICAgICAgIGlmIChwcmludGVkKSB7CiAgICAgICAgICAgICAgICAgICAgaWYgKGlkcy5ub25lIHsgaXQgaW4gcmVjLmV4Y2x1ZGVkRnJlZUN1dElkcyB9KSByZWMKICAgICAgICAgICAgICAgICAgICBlbHNlIHJlYy5jb3B5KGV4Y2x1ZGVkRnJlZUN1dElkcyA9IHJlYy5leGNsdWRlZEZyZWVDdXRJZHMuZmlsdGVyTm90IHsgaXQgaW4gaWRzIH0pCiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIHZhbCBtaXNzaW5nID0gaWRzLmZpbHRlck5vdCB7IGl0IGluIHJlYy5leGNsdWRlZEZyZWVDdXRJZHMgfQogICAgICAgICAgICAgICAgICAgIGlmIChtaXNzaW5nLmlzRW1wdHkoKSkgcmVjIGVsc2UgcmVjLmNvcHkoZXhjbHVkZWRGcmVlQ3V0SWRzID0gcmVjLmV4Y2x1ZGVkRnJlZUN1dElkcyArIG1pc3NpbmcpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9Cn0K
+package com.android.shaftschematic.ui.viewmodel
+
+import com.android.shaftschematic.geom.UNDERCUT_EXAGGERATION_MAX_FRAC
+import com.android.shaftschematic.geom.UndercutStrip
+import com.android.shaftschematic.model.Undercut
+import com.android.shaftschematic.model.UndercutPageOrientation
+import com.android.shaftschematic.model.UndercutOverallTo
+import com.android.shaftschematic.model.UndercutRailStyle
+import com.android.shaftschematic.model.UndercutRecord
+import com.android.shaftschematic.model.UndercutReference
+import com.android.shaftschematic.model.UndercutSetDatum
+import kotlinx.coroutines.flow.update
+
+/**
+ * ShaftViewModelUndercut — extension functions for every undercut-record mutator: the cut
+ * spans themselves, their authored "Measure from" reference, and the sheet's drawn-depth
+ * exaggeration.
+ *
+ * Extracted from ShaftViewModel to keep the reference-only [UndercutRecord]'s editing
+ * grouped by concern. All functions are extensions on ShaftViewModel and access
+ * internal-visibility backing fields declared in the primary class file.
+ */
+
+/**
+ * Record a new undercut section at [startFromAftMm] (canonical shaft space) with
+ * [lengthMm] and Ø unentered (0). Returns the new undercut's id so the caller can
+ * immediately open its detail overlay.
+ *
+ * [reference]/[referenceLinerId] are the authoring reference the distance was entered
+ * against — display metadata only, stored verbatim. They default to the SET-based
+ * posture ([UndercutReference.AFT_SET], no liner) used by the tab's global "Add
+ * undercut" button; adding from inside a liner's detail strip passes that liner's
+ * `LINER_*` reference instead, and a new cut measured from the cut it sits inside passes a
+ * `PARENT_*` reference with that cut's id as [referenceCutId] (stored verbatim).
+ */
+fun ShaftViewModel.addUndercut(
+    startFromAftMm: Float,
+    lengthMm: Float,
+    reference: UndercutReference = UndercutReference.AFT_SET,
+    referenceLinerId: String = "",
+    referenceCutId: String = "",
+): String {
+    val undercut = Undercut(
+        startFromAftMm = startFromAftMm,
+        lengthMm = lengthMm,
+        diaMm = 0f,
+        authoredReference = reference,
+        referenceLinerId = referenceLinerId,
+        referenceCutId = referenceCutId,
+    )
+    _undercutRecord.update { rec -> rec.copy(undercuts = rec.undercuts + undercut) }
+    return undercut.id
+}
+
+/**
+ * Replace an existing undercut's fields by [id]. Fields are stored **verbatim** — golden
+ * rule: no snap/round/derive ever rewrites a typed value, including [diaMm] (0 = placed,
+ * not yet measured). No-op if the id is not found.
+ */
+fun ShaftViewModel.updateUndercut(id: String, startFromAftMm: Float, lengthMm: Float, diaMm: Float, note: String) {
+    _undercutRecord.update { rec ->
+        rec.copy(
+            undercuts = rec.undercuts.map { u ->
+                if (u.id != id) u else u.copy(
+                    startFromAftMm = startFromAftMm,
+                    lengthMm = lengthMm,
+                    diaMm = diaMm,
+                    note = note,
+                )
+            }
+        )
+    }
+}
+
+/**
+ * Update an undercut's authored "Measure from" reference by [id]. Display-only — same
+ * pattern as [updateWearSpotReference]: it never touches [Undercut.startFromAftMm],
+ * only which reference point the "Distance" field re-projects against.
+ *
+ * [referenceLinerId] is the liner the distance converts against for the `LINER_*`
+ * references and [referenceCutId] the cut it converts against for the `PARENT_*` ones; all
+ * three values are stored **verbatim**. Callers pass empty ids for the references that do not
+ * use them, so switching to a S.E.T. also drops a stale liner or parent key.
+ */
+fun ShaftViewModel.updateUndercutReference(
+    id: String,
+    reference: UndercutReference,
+    referenceLinerId: String = "",
+    referenceCutId: String = "",
+) {
+    _undercutRecord.update { rec ->
+        rec.copy(
+            undercuts = rec.undercuts.map { u ->
+                if (u.id != id ||
+                    (u.authoredReference == reference && u.referenceLinerId == referenceLinerId &&
+                        u.referenceCutId == referenceCutId)
+                ) u
+                else u.copy(
+                    authoredReference = reference,
+                    referenceLinerId = referenceLinerId,
+                    referenceCutId = referenceCutId,
+                )
+            }
+        )
+    }
+}
+
+/**
+ * Remove an undercut by [id]. Confirm-free, as authored in its edit card — the detail page's
+ * delete offers an Undo snackbar that hands the removed cut to [restoreUndercut].
+ */
+fun ShaftViewModel.removeUndercut(id: String) {
+    _undercutRecord.update { rec -> rec.copy(undercuts = rec.undercuts.filterNot { it.id == id }) }
+}
+
+/**
+ * Put a deleted undercut back **verbatim** — the same [Undercut] object, id and every stored
+ * value included (golden rule) — at [index], its position in the record before removal, or at
+ * the end when [index] is out of range. A no-op when a cut with [u]'s id is already present, so a
+ * snackbar Undo that lands after a history Undo already restored the cut cannot duplicate it.
+ *
+ * This restores the CUT, not a history step: the session history coalesces edits that land
+ * within its window, so stepping back could also revert an edit made just before the delete.
+ */
+fun ShaftViewModel.restoreUndercut(u: Undercut, index: Int) {
+    _undercutRecord.update { rec ->
+        if (rec.undercuts.any { it.id == u.id }) rec
+        else {
+            val list = rec.undercuts.toMutableList()
+            if (index in 0..list.size) list.add(index, u) else list.add(u)
+            rec.copy(undercuts = list)
+        }
+    }
+}
+
+/**
+ * Set this sheet's drawn-depth exaggeration ([UndercutRecord.exaggerationFrac]), clamped
+ * to `0..`[UNDERCUT_EXAGGERATION_MAX_FRAC]. Display-only styling for the undercut
+ * drawing: the sheet's deepest cut draws at this fraction of its local surface Ø and
+ * shallower cuts scale relative to it (`normalizedNotchFloorDiaMm`). It never touches a
+ * stored or printed Ø, so the golden rule is untouched — but it is per-document, so it
+ * lives in the record rather than in app prefs.
+ */
+fun ShaftViewModel.setUndercutExaggeration(frac: Float) {
+    val clamped = frac.coerceIn(0f, UNDERCUT_EXAGGERATION_MAX_FRAC)
+    _undercutRecord.update { rec ->
+        if (rec.exaggerationFrac == clamped) rec else rec.copy(exaggerationFrac = clamped)
+    }
+}
+
+/**
+ * Set this sheet's "Draw to the shaft end" fit ([UndercutRecord.drawToSet]): a liner strip within
+ * `UNDERCUT_SET_REACH_MM` of an S.E.T. chains out to it, draws on to the shaft's physical end, and
+ * dimensions the run from the last cut to the S.E.T. Display/dimensioning only — no stored cut
+ * moves — and per-document, so it lives in the
+ * record rather than in app prefs.
+ */
+fun ShaftViewModel.setUndercutDrawToSet(v: Boolean) {
+    _undercutRecord.update { rec ->
+        if (rec.drawToSet == v) rec else rec.copy(drawToSet = v)
+    }
+}
+
+/**
+ * Pin this sheet's "Overall dimension" choice ([UndercutRecord.showTotalRail]): whether each
+ * section's strip prints the total rail across its top-level cuts. Writing a value pins THIS job
+ * against the Settings → PDF Export default (`PdfPrefs.undercutTotalRail`); `null` returns it to
+ * following that default. Dimensioning only — no stored cut moves. A no-op when unchanged.
+ */
+fun ShaftViewModel.setUndercutShowTotalRail(v: Boolean?) {
+    _undercutRecord.update { rec ->
+        if (rec.showTotalRail == v) rec else rec.copy(showTotalRail = v)
+    }
+}
+
+/**
+ * Set this sheet's page shape ([UndercutRecord.pageOrientation]): AUTO prints one section
+ * landscape and three or more stacked on a portrait page; LANDSCAPE/PORTRAIT force that shape.
+ * Layout only — no stored cut moves — and a fit for this job's section count, so it is
+ * per-document and lives in the record rather than in app prefs. A no-op when unchanged.
+ */
+fun ShaftViewModel.setUndercutPageOrientation(o: UndercutPageOrientation) {
+    _undercutRecord.update { rec ->
+        if (rec.pageOrientation == o) rec else rec.copy(pageOrientation = o)
+    }
+}
+
+/**
+ * Set which S.E.T. this sheet's strips measure to ([UndercutRecord.setDatum]) — the strip titles
+ * and the lead dimension at each strip's edge follow it together. Dimensioning only — no stored
+ * cut moves — and a fit for this job, so per-document. A no-op when unchanged.
+ */
+fun ShaftViewModel.setUndercutSetDatum(d: UndercutSetDatum) {
+    _undercutRecord.update { rec ->
+        if (rec.setDatum == d) rec else rec.copy(setDatum = d)
+    }
+}
+
+/**
+ * Set where this sheet's overall dimension ends ([UndercutRecord.overallTo]): the liner's far end
+ * or the end of the cuts. Dimensioning only — no stored cut moves — per-document. A no-op when
+ * unchanged.
+ */
+fun ShaftViewModel.setUndercutOverallTo(to: UndercutOverallTo) {
+    _undercutRecord.update { rec ->
+        if (rec.overallTo == to) rec else rec.copy(overallTo = to)
+    }
+}
+
+/**
+ * Set how this sheet's strips dimension their cuts ([UndercutRecord.railStyle]): the chain, or each
+ * cut's start from the S.E.T. with the cut lengths on the chain under them. Dimensioning only — no
+ * stored cut moves — and a fit for this job, so per-document. A no-op when unchanged.
+ */
+fun ShaftViewModel.setUndercutRailStyle(style: UndercutRailStyle) {
+    _undercutRecord.update { rec ->
+        if (rec.railStyle == style) rec else rec.copy(railStyle = style)
+    }
+}
+
+/**
+ * Set whether this sheet's liner strips dimension both liner ends from the S.E.T.
+ * ([UndercutRecord.linerEndsFromSet]). Dimensioning only — no stored cut moves — and a fit for this
+ * job, so per-document. A no-op when unchanged.
+ */
+fun ShaftViewModel.setUndercutLinerEndsFromSet(on: Boolean) {
+    _undercutRecord.update { rec ->
+        if (rec.linerEndsFromSet == on) rec else rec.copy(linerEndsFromSet = on)
+    }
+}
+
+/**
+ * Set how far the printed strips may compress their long stretches
+ * ([UndercutRecord.longCompressFrac], clamped to 0..[UNDERCUT_LONG_COMPRESS_MAX_FRAC]). Drawing
+ * only — no stored cut moves — and a fit for this job, so per-document. A no-op when unchanged.
+ */
+fun ShaftViewModel.setUndercutLongCompress(frac: Float) {
+    val f = frac.coerceIn(0f, com.android.shaftschematic.model.UNDERCUT_LONG_COMPRESS_MAX_FRAC)
+    _undercutRecord.update { rec -> if (rec.longCompressFrac == f) rec else rec.copy(longCompressFrac = f) }
+}
+
+/**
+ * Put [strip] on the printed sheet or leave it off ("Sections to print"), per job. A liner strip
+ * is keyed by its liner id ([UndercutRecord.excludedLinerIds]); a bare-shaft strip by its member
+ * cuts ([UndercutRecord.excludedFreeCutIds]) — leaving it off lists every member, printing it
+ * again unlists them all. Only the ids this strip names are touched, so other entries — orphans
+ * included — stay as they are. A no-op when the strip already reads [printed].
+ */
+fun ShaftViewModel.setUndercutSectionPrinted(strip: UndercutStrip, printed: Boolean) {
+    _undercutRecord.update { rec ->
+        when (strip) {
+            is UndercutStrip.LinerStrip -> {
+                val listed = strip.linerId in rec.excludedLinerIds
+                when {
+                    printed && listed -> rec.copy(excludedLinerIds = rec.excludedLinerIds - strip.linerId)
+                    !printed && !listed -> rec.copy(excludedLinerIds = rec.excludedLinerIds + strip.linerId)
+                    else -> rec
+                }
+            }
+            is UndercutStrip.FreeStrip -> {
+                val ids = strip.undercutIds
+                if (printed) {
+                    if (ids.none { it in rec.excludedFreeCutIds }) rec
+                    else rec.copy(excludedFreeCutIds = rec.excludedFreeCutIds.filterNot { it in ids })
+                } else {
+                    val missing = ids.filterNot { it in rec.excludedFreeCutIds }
+                    if (missing.isEmpty()) rec else rec.copy(excludedFreeCutIds = rec.excludedFreeCutIds + missing)
+                }
+            }
+        }
+    }
+}

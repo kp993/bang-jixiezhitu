@@ -1,1 +1,159 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZW9tCgppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuS2V5d2F5U3BhbgppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuU2hhZnRTcGVjCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbC5rZXl3YXlBYnNTcGFuTW0KCi8qKgogKiBPTkUgYnVpbGRlciBmb3IgdGhlIFtQcm9maWxlRmVhdHVyZVNwYW5dIGxpc3QgdGhhdCBmZWVkcyBbc29sdmVNYXhQcm9maWxlU2NhbGVdIC8KICogW2J1aWxkQ29tcHJlc3NlZFByb2ZpbGVYTWFwXS4gVGhlIHNjaGVtYXRpYyBjb21wb3NlciwgdGhlIHJ1bm91dC9jb25zb2xpZGF0ZWQgY29tcG9zZXIsCiAqIGFuZCB0aGUgVUkncyBsaW5lci1jb21wcmVzc2lvbiBlc3RpbWF0b3IgYWxsIGNvbnN1bWUgdGhlIHNhbWUgc3RydWN0dXJlIGFuZCBwcmV2aW91c2x5CiAqIGVhY2ggYnVpbHQgaXQgYnkgaGFuZCDigJQgdGhlIGVzdGltYXRvciBtaXJyb3JpbmcgdGhlIGNvbXBvc2VycyAiYnkgY29udmVudGlvbiBvbmx5Iiwgd2hpY2gKICogaXMgZXhhY3RseSBob3cgYSBmbG9vciB0d2VhayBvbiBvbmUgc2hlZXQgc2lsZW50bHkgYnJlYWtzIHRoZSBrZXB0LSUgcmVhZG91dC4KICoKICogVGhlIHBlci1zaGVldCBkaWZmZXJlbmNlcyBhcmUgdGhlIHBhcmFtZXRlcnMgYW5kIG5vdGhpbmcgZWxzZToKICogLSBbbGluZXJGbG9vclB0XS9bdGhyZWFkRmxvb3JQdF0g4oCUIHRoZSBzY2hlbWF0aWMgdXNlcyB0aGUgTEVBTiBgU0NIRU1BVElDX01JTl8qYCBmbG9vcnMKICogICAoaXRzIHZhbHVlcyBsaXZlIG9uIHJhaWxzIGFuZCBjYWxsb3V0cywgc28gcHJvcG9ydGlvbiB3aW5zKSwgdGhlIHJ1bm91dC9jb25zb2xpZGF0ZWQKICogICBzaGVldCBhbmQgdGhlIGVzdGltYXRvciBrZWVwIHRoZSB3cml0YWJsZSBgUFJPRklMRV9NSU5fKmAgZmxvb3JzLgogKiAtIFtsaW5lck1pbkZyYWNPZlRydWVdIOKAlCB0aGUgcGVyLWpvYiAiTGluZXIgY29tcHJlc3Npb24iIHJhaXNlIChiZXN0LWVmZm9ydCwgzrstZml0dGVkOwogKiAgIHRoZSBkcmF3biBoZWlnaHQgbmV2ZXIgeWllbGRzIHRvIGl0KS4gSXQgZ292ZXJucyB0aGUgVEFQRVJTIHRvbyAoW3RhcGVyTWluRnJhY09mVHJ1ZV0pLAogKiAgIHNvIHRoZSB0d28gbWVhc3VyZWQga2luZHMgZm9yZXNob3J0ZW4gdG9nZXRoZXIuCiAqCiAqIFN0cnVjdHVyZSBzaGFyZWQgYnkgZXZlcnkgY29uc3VtZXI6CiAqIC0gVGFwZXJzOiByYXRpby1wcmVzZXJ2aW5nIGZyYWN0aW9uLW9mLXRydWUgZmxvb3IsIE5PIGZsYXQgZmxvb3IgKHR3byB2ZXJ5IGRpZmZlcmVudAogKiAgIHRhcGVyIGxlbmd0aHMgbXVzdCBuZXZlciBkcmF3IGVxdWFsIOKAlCBvbi1kZXZpY2UgZGlyZWN0aW9uKTsgdGhlIGRyYXduIGhlaWdodCBuZXZlcgogKiAgIHlpZWxkcyB0byBpdC4gVGhlIGZyYWN0aW9uIGlzIHRoZSBsaW5lciByZXF1ZXN0LCBmbG9vcmVkIGF0CiAqICAgW1BST0ZJTEVfVEFQRVJfTUlOX0ZSQUNfT0ZfVFJVRV0g4oCUIG9uZSBjb250cm9sLCBvbmUgzrssIHNvIHRhcGVycyBhbmQgbGluZXJzIGtlZXAgdGhlCiAqICAgc2FtZSBmcmFjdGlvbiBvZiB0cnVlIGxlbmd0aCB3aGVyZXZlciB0aGUgcmVxdWVzdCBjbGVhcnMgdGhhdCBiYXNlbGluZS4KICogLSBMaW5lcnM6IGNvbXByZXNzIGluIFNJWkUgb25seSBhYm92ZSB0aGVpciBmbGF0IGZsb29yIOKAlCBwcm9wb3J0aW9uYWwgZm9yZXNob3J0ZW5pbmcsCiAqICAgbmV2ZXIgYSBib2R5LXN0eWxlIFMtYnJlYWsgY3V0b3V0IChvbi1kZXZpY2UgY2xhcmlmaWNhdGlvbikuCiAqIC0gVGhyZWFkczogZmxhdCBmbG9vciAodGhlIGhhdGNoZWQgc3R1YiBzdGF5cyBsZWdpYmxlKS4KICogLSBCb2R5LWtleXdheSB3aW5kb3dzIHBpbiBhdCB0cnVlIHNjYWxlIChba2V5d2F5UGlubmVkQm9keVNwYW5zXSkuCiAqIC0gQm9kaWVzIHRoYXQgb3B0ZWQgb3V0IG9mIGNvbXByZXNzaW9uIHBpbiB3aG9sZSAoW2NvbXByZXNzT3B0T3V0Qm9keVNwYW5zXSkuCiAqIC0gQ291cGxlciBib2x0LXJvdyB3aW5kb3dzIHBpbiBhdCB0cnVlIHNjYWxlIChbYm9sdFJvd1Bpbm5lZFNwYW5zXSkg4oCUIHRoZSBrZXl3YXktd2luZG93CiAqICAgcnVsZSBhcHBsaWVkIHRvIHRoZSBvdGhlciBmZWF0dXJlIHdob3NlIGRyYXduIGdlb21ldHJ5IGlzIHNpemVkIG9uIHRoZSBkaWFtZXRlciBzY2FsZS4KICoKICogVGFwZXJzL2xpbmVycy90aHJlYWRzIHJlYWQgdGhlIHNhbWUgZnJvbSBhIHN0b3JlZCBzcGVjIGFuZCBhIGB3aXRoUmVzb2x2ZWRCb2RpZXNgIGNvcHkKICogKG9ubHkgYm9kaWVzIGFyZSByZXBsYWNlZCksIHNvIGNhbGxlcnMgbWF5IHBhc3MgZWl0aGVyLgogKi8KZnVuIHByb2ZpbGVGZWF0dXJlU3BhbnMoCiAgICBzcGVjOiBTaGFmdFNwZWMsCiAgICBsaW5lckZsb29yUHQ6IEZsb2F0LAogICAgdGhyZWFkRmxvb3JQdDogRmxvYXQsCiAgICBsaW5lck1pbkZyYWNPZlRydWU6IEZsb2F0LAopOiBMaXN0PFByb2ZpbGVGZWF0dXJlU3Bhbj4gPSBidWlsZExpc3QgewogICAgdmFsIHRhcGVyRnJhYyA9IHRhcGVyTWluRnJhY09mVHJ1ZShsaW5lck1pbkZyYWNPZlRydWUpCiAgICBzcGVjLnRhcGVycy5mb3JFYWNoIHsKICAgICAgICBhZGQoCiAgICAgICAgICAgIFByb2ZpbGVGZWF0dXJlU3BhbigKICAgICAgICAgICAgICAgIGl0LnN0YXJ0RnJvbUFmdE1tLCBpdC5zdGFydEZyb21BZnRNbSArIGl0Lmxlbmd0aE1tLCAwZiwKICAgICAgICAgICAgICAgIG1pbldpZHRoRnJhY09mVHJ1ZSA9IHRhcGVyRnJhYywKICAgICAgICAgICAgKQogICAgICAgICkKICAgIH0KICAgIHNwZWMubGluZXJzLmZvckVhY2ggewogICAgICAgIGFkZCgKICAgICAgICAgICAgUHJvZmlsZUZlYXR1cmVTcGFuKAogICAgICAgICAgICAgICAgaXQuc3RhcnRGcm9tQWZ0TW0sIGl0LnN0YXJ0RnJvbUFmdE1tICsgaXQubGVuZ3RoTW0sIGxpbmVyRmxvb3JQdCwKICAgICAgICAgICAgICAgIG1pbldpZHRoRnJhY09mVHJ1ZSA9IGxpbmVyTWluRnJhY09mVHJ1ZSwKICAgICAgICAgICAgKQogICAgICAgICkKICAgIH0KICAgIHNwZWMudGhyZWFkcy5mb3JFYWNoIHsKICAgICAgICBhZGQoUHJvZmlsZUZlYXR1cmVTcGFuKGl0LnN0YXJ0RnJvbUFmdE1tLCBpdC5zdGFydEZyb21BZnRNbSArIGl0Lmxlbmd0aE1tLCB0aHJlYWRGbG9vclB0KSkKICAgIH0KICAgIGFkZEFsbChrZXl3YXlQaW5uZWRCb2R5U3BhbnMoc3BlYykpCiAgICBhZGRBbGwoY29tcHJlc3NPcHRPdXRCb2R5U3BhbnMoc3BlYykpCiAgICBhZGRBbGwoYm9sdFJvd1Bpbm5lZFNwYW5zKHNwZWMpKQp9CgovKioKICogVGhlIHByb3RlY3RlZCBheGlhbCB3aW5kb3cgYXJvdW5kIGVhY2ggY291cGxlciBib2x0IHJvdzogdGhlIHJvdydzIG93biBmb290cHJpbnQgKGZpcnN0CiAqIGhvbGUgY2VudGVyIOKIkiBob2xlIHJhZGl1cyDigKYgbGFzdCBob2xlIGNlbnRlciArIGhvbGUgcmFkaXVzKSBwYWRkZWQgYnkgb25lIGhvbGUgZGlhbWV0ZXIgYXQKICogZWFjaCBlbmQsIGNsYW1wZWQgdG8gdGhlIHNoYWZ0LiBUaGUgYm9keS1rZXl3YXkgd2luZG93IHJ1bGUgKFtib2R5S2V5d2F5UHJvdGVjdGVkU3BhbnNNbV0pCiAqIGFwcGxpZWQgdG8gYm9sdCBob2xlczogdGhlIGNpcmNsZXMgYXJlIHNpemVkIG9uIHRoZSBESUFNRVRFUiBzY2FsZSB3aGlsZSB0aGVpciBjZW50ZXJzIHJpZGUKICogdGhlIGF4aWFsIG1hcCwgc28gaW5zaWRlIGEgY29tcHJlc3NlZCBib2R5IGEgMeKAsy1vbi0z4oCzIHJvdyBwcmludGVkIGFzIGFuIG92ZXJsYXBwaW5nIGNoYWluCiAqIGFuZCB0aGUgUy1icmVhayBnYXAgY291bGQgbGFuZCBvbiB0aGUgcm93IChtYW51YWwtZmlndXJlIHJlcG9ydCkuIFRoZSB3aW5kb3cg4oCUIG5ldmVyIHRoZQogKiBob3N0IGJvZHkg4oCUIHBpbnMgYXQgdHJ1ZSBzY2FsZSBhbmQgaXMgd2hhdCB0aGUgYnJlYWsgZ2FwIHN0ZWVycyBjbGVhciBvZi4gQSBjcm9zcy1kcmlsbGVkCiAqIGhvbGUncyB3aW5kb3cgaXMgdGhlIHNhbWUgY29uc3RydWN0aW9uIChpdHMgY2lyY2xlIG9yIGhpZGRlbiBib3JlIGlzIG9uZSBob2xlIHdpZGUpLgogKgogKiBEcmF3LW9ubHksIGxpa2UgZXZlcnl0aGluZyBhYm91dCBhIGJvbHQgcm93OiB0aGUgd2luZG93IHJlYWNoZXMgbmVpdGhlciBPQUwsIGJvZHkKICogcmVzb2x1dGlvbiBub3IgY29sbGlzaW9uLiBTbG90cyBwYXNzIHRocm91Z2ggcmVzb2x1dGlvbiB2ZXJiYXRpbSwgc28gc3RvcmVkIGFuZCByZXNvbHZlZAogKiBzcGVjcyByZWFkIHRoZSBzYW1lIGhlcmUuCiAqLwpmdW4gYm9sdFJvd1Byb3RlY3RlZFNwYW5zTW0oc3BlYzogU2hhZnRTcGVjKTogTGlzdDxLZXl3YXlTcGFuPiA9CiAgICBzcGVjLmNvdXBsZXJCb2x0U2xvdHMubWFwTm90TnVsbCB7IHMgLT4KICAgICAgICBpZiAocy5ob2xlRGlhTW0gPD0gMGYgfHwgcy5jb3VudCA8IDEpIHJldHVybkBtYXBOb3ROdWxsIG51bGwKICAgICAgICB2YWwgcmVhY2ggPSBzLmhvbGVEaWFNbSAqIDEuNWYgICAvLyBob2xlIHJhZGl1cyArIG9uZSBob2xlIGRpYW1ldGVyIG9mIHBhZGRpbmcKICAgICAgICB2YWwgbG8gPSAocy5jZW50ZXJNbUF0KDApIC0gcmVhY2gpLmNvZXJjZUF0TGVhc3QoMGYpCiAgICAgICAgdmFsIGhpUmF3ID0gcy5jZW50ZXJNbUF0KHMuY291bnQgLSAxKSArIHJlYWNoCiAgICAgICAgdmFsIGhpID0gaWYgKHNwZWMub3ZlcmFsbExlbmd0aE1tID4gMGYpIGhpUmF3LmNvZXJjZUF0TW9zdChzcGVjLm92ZXJhbGxMZW5ndGhNbSkgZWxzZSBoaVJhdwogICAgICAgIGlmIChoaSAtIGxvIDw9IDFlLTRmKSBudWxsIGVsc2UgS2V5d2F5U3Bhbihsb01tID0gbG8sIGhpTW0gPSBoaSkKICAgIH0KCi8qKgogKiBUcnVlLXdpZHRoIHBpbnMgZm9yIHRoZSBib2x0LXJvdyB3aW5kb3dzIG9mIFtzcGVjXSAoW2JvbHRSb3dQcm90ZWN0ZWRTcGFuc01tXSkg4oCUIHRoZQogKiBrZXl3YXktd2luZG93IHBpbiBmb3IgYm9sdCBob2xlcy4gQ29udHJpYnV0ZWQgYnkgdGhlIE9ORSBidWlsZGVyIGFib3ZlIHNvIHRoZSBzY2hlbWF0aWMsIHRoZQogKiBydW5vdXQvY29uc29saWRhdGVkIHNoZWV0IGFuZCB0aGUgVUkncyBzY2FsZSBlc3RpbWF0b3IgYWxsIHBpbiB0aGUgc3BhbiB0aGUgaG9sZXMgZHJhdyBpbi4KICovCmZ1biBib2x0Um93UGlubmVkU3BhbnMoc3BlYzogU2hhZnRTcGVjKTogTGlzdDxQcm9maWxlRmVhdHVyZVNwYW4+ID0KICAgIGJvbHRSb3dQcm90ZWN0ZWRTcGFuc01tKHNwZWMpLm1hcCB7CiAgICAgICAgUHJvZmlsZUZlYXR1cmVTcGFuKGl0LmxvTW0sIGl0LmhpTW0sIEZsb2F0Lk1BWF9WQUxVRSkKICAgIH0KCi8qKgogKiBUcnVlLXdpZHRoIHBpbnMgZm9yIGV2ZXJ5IHN0b3JlZCBib2R5IHdob3NlIGF1dGhvciB0dXJuZWQgY29tcHJlc3Npb24gb2ZmCiAqIChbY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuQm9keS5jb21wcmVzc09uRHJhd2luZ10gZmFsc2Ug4oCUIHRoZSBkZWZhdWx0IGEgbmV3bHkKICogYXV0aG9yZWQgZXhwbGljaXQgYm9keSBpcyBjcmVhdGVkIHdpdGgpLiBVbmxpa2UgYSBrZXl3YXkgcGluLCB3aGljaCBwcm90ZWN0cyBvbmx5IHRoZQogKiBzbG90J3MgcGFkZGVkIHdpbmRvdywgdGhpcyBwaW5zIHRoZSBib2R5J3MgKip3aG9sZSoqIHN0b3JlZCBzcGFuOiB0aGUgcG9pbnQgaXMgdGhhdCBhCiAqIG5hbWVkIHNlY3Rpb24gcmVhZHMgYXQgaXRzIHRydWUgcHJvcG9ydGlvbiBlbmQgdG8gZW5kLgogKgogKiBUaGUgY29uc2VxdWVuY2UgaXMgdGhlIHBpbiBwcm90b2NvbCdzLCBhbmQgaXQgaXMgdGhlIHJlYXNvbiB0aGUgY2FyZCBjYXJyaWVzIGEKICogIkNvbXByZXNzIG9uIGRyYXdpbmciIGNoZWNrYm94OiBhIHBpbm5lZCBzcGFuIGRlbWFuZHMgZnVsbCB3aWR0aCBhdCB0aGUgc29sdmVkIHNjYWxlLCBzbwogKiB0aGUgZHJhd24gSEVJR0hUIHlpZWxkcyBhcm91bmQgaXQgKFtzb2x2ZU1heFByb2ZpbGVTY2FsZV0pLiBPcHRpbmcgYSB2ZXJ5IGxvbmcgYm9keSBvdXQKICogb24gYSBsb25nIHNoYWZ0IHRoZXJlZm9yZSBzaHJpbmtzIHRoZSB3aG9sZSBkcmF3aW5nLCBhbmQgcmUtdGlja2luZyB0aGUgYm94IGlzIHRoZSBlc2NhcGUKICogaGF0Y2guIEFVVE8gZmlsbCBzcGFucyBhcmUgbmV2ZXIgb3B0ZWQgb3V0IOKAlCBiYXJlIHNoYWZ0IGlzIHRoZSBnaXZlIHRoYXQgZnVuZHMgZXZlcnkKICogb3RoZXIgc3BhbidzIHByb3BvcnRpb24g4oCUIGFuZCB0aGV5IGNhcnJ5IG5vIHN0b3JlZCBib2R5IHRvIHJlYWQgaGVyZSBhbnl3YXkuCiAqCiAqIFJlYWRzICoqU1RPUkVEKiogYm9kaWVzLCBsaWtlIFtrZXl3YXlQaW5uZWRCb2R5U3BhbnNdOiB0aGlzIG11c3QgYmUgb25lIG9mIHRoZSBzcGFucyB0aGUKICogc2luZ2xlIGJ1aWxkZXIgYWJvdmUgY29udHJpYnV0ZXMsIG9yIHRoZSBVSSdzIGtlcHQtJSBlc3RpbWF0b3IgZHJpZnRzIGZyb20gdGhlIHNoZWV0cy4KICovCmZ1biBjb21wcmVzc09wdE91dEJvZHlTcGFucyhzcGVjOiBTaGFmdFNwZWMpOiBMaXN0PFByb2ZpbGVGZWF0dXJlU3Bhbj4gPQogICAgc3BlYy5ib2RpZXMubWFwTm90TnVsbCB7IGIgLT4KICAgICAgICBpZiAoYi5jb21wcmVzc09uRHJhd2luZyB8fCBiLmxlbmd0aE1tIDw9IDBmKSByZXR1cm5AbWFwTm90TnVsbCBudWxsCiAgICAgICAgUHJvZmlsZUZlYXR1cmVTcGFuKGIuc3RhcnRGcm9tQWZ0TW0sIGIuc3RhcnRGcm9tQWZ0TW0gKyBiLmxlbmd0aE1tLCBGbG9hdC5NQVhfVkFMVUUpCiAgICB9CgovKioKICogVGhlIHByb3RlY3RlZCBheGlhbCB3aW5kb3cgYXJvdW5kIGVhY2ggYm9keSBrZXl3YXk6IHRoZSBzbG90J3Mgb3duIHNwYW4KICogKFtrZXl3YXlBYnNTcGFuTW1dKSBwYWRkZWQgYnkgb25lIGtleXdheSB3aWR0aCBhdCBlYWNoIGVuZCAobWlsbCBhcmMgKyBzcG9vbi1ib3dsCiAqIG92ZXJoYW5nKSwgY2xhbXBlZCB0byB0aGUgaG9zdCBib2R5LiBUaGlzIHdpbmRvdyDigJQgTk9UIHRoZSB3aG9sZSBib2R5IOKAlCBpcyB3aGF0IHBpbnMgYXQKICogdHJ1ZSBzY2FsZSBhbmQgd2hhdCB0aGUgUy1icmVhayBnYXAgbXVzdCBzdGVlciBjbGVhciBvZjogYSA5NSUtc2hhZnQgYm9keSBtdXN0IHN0YXkgZnJlZQogKiB0byBjb21wcmVzcyBhbmQgYnJlYWsgb3IgYSBsb25nIHNoYWZ0IGNhbm5vdCByZW5kZXIgYXQgYWxsIChvbi1kZXZpY2UgcmVwb3J0KSwgd2hpbGUgdGhlCiAqIHNsb3QgaXRzZWxmIG11c3QgbmV2ZXIgZm9yZXNob3J0ZW4uCiAqCiAqIFJlYWRzICoqU1RPUkVEKiogYm9kaWVzOiBhIHJlc29sdmVkIGJvZHkgY2FycmllcyBubyBrZXl3YXkgZmllbGRzIChgYm9keUZvclBkZmAgYnVpbGRzCiAqIGRyYXdhYmxlIGdlb21ldHJ5IG9ubHkpLCBzbyBmaWx0ZXJpbmcgYSByZXNvbHZlZCBsaXN0IHNpbGVudGx5IHlpZWxkcyBub3RoaW5nLgogKi8KZnVuIGJvZHlLZXl3YXlQcm90ZWN0ZWRTcGFuc01tKHNwZWM6IFNoYWZ0U3BlYyk6IExpc3Q8S2V5d2F5U3Bhbj4gPQogICAgc3BlYy5ib2RpZXMubWFwTm90TnVsbCB7IGIgLT4KICAgICAgICB2YWwgc3BhbiA9IGIua2V5d2F5QWJzU3Bhbk1tKCkgPzogcmV0dXJuQG1hcE5vdE51bGwgbnVsbAogICAgICAgIHZhbCBwYWQgPSBiLmtleXdheVdpZHRoTW0KICAgICAgICBLZXl3YXlTcGFuKAogICAgICAgICAgICBsb01tID0gKHNwYW4ubG9NbSAtIHBhZCkuY29lcmNlQXRMZWFzdChiLnN0YXJ0RnJvbUFmdE1tKSwKICAgICAgICAgICAgaGlNbSA9IChzcGFuLmhpTW0gKyBwYWQpLmNvZXJjZUF0TW9zdChiLnN0YXJ0RnJvbUFmdE1tICsgYi5sZW5ndGhNbSksCiAgICAgICAgKQogICAgfQoKLyoqCiAqIFRydWUtd2lkdGggcGlucyBmb3IgdGhlIGJvZHkta2V5d2F5IHdpbmRvd3Mgb2YgW3NwZWNdIOKAlCBhIHNsb3QgZHJhd24gb24gYSBmb3Jlc2hvcnRlbmVkCiAqIGJvZHkgaXMgbm90IHJlYWwgZ2VvbWV0cnksIHNvIHRoZSBzbG90J3MgcGFkZGVkIHdpbmRvdyAoW2JvZHlLZXl3YXlQcm90ZWN0ZWRTcGFuc01tXSkKICogZGVtYW5kcyBmdWxsIHdpZHRoIGFuZCB0aGUgbGF5b3V0IHlpZWxkcyBhcm91bmQgaXQuIERlbGliZXJhdGVseSB0aGUgV0lORE9XLCBuZXZlciB0aGUKICogd2hvbGUgaG9zdCBib2R5IChzZWUgdGhhdCBoZWxwZXIncyBkb2MpLiBTaGFyZWQgYnkgdGhlIHNjaGVtYXRpYywgdGhlIHJ1bm91dC9jb25zb2xpZGF0ZWQKICogc2hlZXQsIGFuZCB0aGUgVUkncyBzY2FsZSBlc3RpbWF0b3Igc28gdGhlIHNwYW4gdGhhdCBwaW5zIGlzIGV4YWN0bHkgdGhlIHNwYW4gdGhlIHNsb3QKICogZHJhd3MgaW4uCiAqLwpmdW4ga2V5d2F5UGlubmVkQm9keVNwYW5zKHNwZWM6IFNoYWZ0U3BlYyk6IExpc3Q8UHJvZmlsZUZlYXR1cmVTcGFuPiA9CiAgICBib2R5S2V5d2F5UHJvdGVjdGVkU3BhbnNNbShzcGVjKS5tYXAgewogICAgICAgIFByb2ZpbGVGZWF0dXJlU3BhbihpdC5sb01tLCBpdC5oaU1tLCBGbG9hdC5NQVhfVkFMVUUpCiAgICB9Cg==
+package com.android.shaftschematic.geom
+
+import com.android.shaftschematic.model.KeywaySpan
+import com.android.shaftschematic.model.ShaftSpec
+import com.android.shaftschematic.model.keywayAbsSpanMm
+
+/**
+ * ONE builder for the [ProfileFeatureSpan] list that feeds [solveMaxProfileScale] /
+ * [buildCompressedProfileXMap]. The schematic composer, the runout/consolidated composer,
+ * and the UI's liner-compression estimator all consume the same structure and previously
+ * each built it by hand — the estimator mirroring the composers "by convention only", which
+ * is exactly how a floor tweak on one sheet silently breaks the kept-% readout.
+ *
+ * The per-sheet differences are the parameters and nothing else:
+ * - [linerFloorPt]/[threadFloorPt] — the schematic uses the LEAN `SCHEMATIC_MIN_*` floors
+ *   (its values live on rails and callouts, so proportion wins), the runout/consolidated
+ *   sheet and the estimator keep the writable `PROFILE_MIN_*` floors.
+ * - [linerMinFracOfTrue] — the per-job "Liner compression" raise (best-effort, λ-fitted;
+ *   the drawn height never yields to it). It governs the TAPERS too ([taperMinFracOfTrue]),
+ *   so the two measured kinds foreshorten together.
+ *
+ * Structure shared by every consumer:
+ * - Tapers: ratio-preserving fraction-of-true floor, NO flat floor (two very different
+ *   taper lengths must never draw equal — on-device direction); the drawn height never
+ *   yields to it. The fraction is the liner request, floored at
+ *   [PROFILE_TAPER_MIN_FRAC_OF_TRUE] — one control, one λ, so tapers and liners keep the
+ *   same fraction of true length wherever the request clears that baseline.
+ * - Liners: compress in SIZE only above their flat floor — proportional foreshortening,
+ *   never a body-style S-break cutout (on-device clarification).
+ * - Threads: flat floor (the hatched stub stays legible).
+ * - Body-keyway windows pin at true scale ([keywayPinnedBodySpans]).
+ * - Bodies that opted out of compression pin whole ([compressOptOutBodySpans]).
+ * - Coupler bolt-row windows pin at true scale ([boltRowPinnedSpans]) — the keyway-window
+ *   rule applied to the other feature whose drawn geometry is sized on the diameter scale.
+ *
+ * Tapers/liners/threads read the same from a stored spec and a `withResolvedBodies` copy
+ * (only bodies are replaced), so callers may pass either.
+ */
+fun profileFeatureSpans(
+    spec: ShaftSpec,
+    linerFloorPt: Float,
+    threadFloorPt: Float,
+    linerMinFracOfTrue: Float,
+): List<ProfileFeatureSpan> = buildList {
+    val taperFrac = taperMinFracOfTrue(linerMinFracOfTrue)
+    spec.tapers.forEach {
+        add(
+            ProfileFeatureSpan(
+                it.startFromAftMm, it.startFromAftMm + it.lengthMm, 0f,
+                minWidthFracOfTrue = taperFrac,
+            )
+        )
+    }
+    spec.liners.forEach {
+        add(
+            ProfileFeatureSpan(
+                it.startFromAftMm, it.startFromAftMm + it.lengthMm, linerFloorPt,
+                minWidthFracOfTrue = linerMinFracOfTrue,
+            )
+        )
+    }
+    spec.threads.forEach {
+        add(ProfileFeatureSpan(it.startFromAftMm, it.startFromAftMm + it.lengthMm, threadFloorPt))
+    }
+    addAll(keywayPinnedBodySpans(spec))
+    addAll(compressOptOutBodySpans(spec))
+    addAll(boltRowPinnedSpans(spec))
+}
+
+/**
+ * The protected axial window around each coupler bolt row: the row's own footprint (first
+ * hole center − hole radius … last hole center + hole radius) padded by one hole diameter at
+ * each end, clamped to the shaft. The body-keyway window rule ([bodyKeywayProtectedSpansMm])
+ * applied to bolt holes: the circles are sized on the DIAMETER scale while their centers ride
+ * the axial map, so inside a compressed body a 1″-on-3″ row printed as an overlapping chain
+ * and the S-break gap could land on the row (manual-figure report). The window — never the
+ * host body — pins at true scale and is what the break gap steers clear of. A cross-drilled
+ * hole's window is the same construction (its circle or hidden bore is one hole wide).
+ *
+ * Draw-only, like everything about a bolt row: the window reaches neither OAL, body
+ * resolution nor collision. Slots pass through resolution verbatim, so stored and resolved
+ * specs read the same here.
+ */
+fun boltRowProtectedSpansMm(spec: ShaftSpec): List<KeywaySpan> =
+    spec.couplerBoltSlots.mapNotNull { s ->
+        if (s.holeDiaMm <= 0f || s.count < 1) return@mapNotNull null
+        val reach = s.holeDiaMm * 1.5f   // hole radius + one hole diameter of padding
+        val lo = (s.centerMmAt(0) - reach).coerceAtLeast(0f)
+        val hiRaw = s.centerMmAt(s.count - 1) + reach
+        val hi = if (spec.overallLengthMm > 0f) hiRaw.coerceAtMost(spec.overallLengthMm) else hiRaw
+        if (hi - lo <= 1e-4f) null else KeywaySpan(loMm = lo, hiMm = hi)
+    }
+
+/**
+ * True-width pins for the bolt-row windows of [spec] ([boltRowProtectedSpansMm]) — the
+ * keyway-window pin for bolt holes. Contributed by the ONE builder above so the schematic, the
+ * runout/consolidated sheet and the UI's scale estimator all pin the span the holes draw in.
+ */
+fun boltRowPinnedSpans(spec: ShaftSpec): List<ProfileFeatureSpan> =
+    boltRowProtectedSpansMm(spec).map {
+        ProfileFeatureSpan(it.loMm, it.hiMm, Float.MAX_VALUE)
+    }
+
+/**
+ * True-width pins for every stored body whose author turned compression off
+ * ([com.android.shaftschematic.model.Body.compressOnDrawing] false — the default a newly
+ * authored explicit body is created with). Unlike a keyway pin, which protects only the
+ * slot's padded window, this pins the body's **whole** stored span: the point is that a
+ * named section reads at its true proportion end to end.
+ *
+ * The consequence is the pin protocol's, and it is the reason the card carries a
+ * "Compress on drawing" checkbox: a pinned span demands full width at the solved scale, so
+ * the drawn HEIGHT yields around it ([solveMaxProfileScale]). Opting a very long body out
+ * on a long shaft therefore shrinks the whole drawing, and re-ticking the box is the escape
+ * hatch. AUTO fill spans are never opted out — bare shaft is the give that funds every
+ * other span's proportion — and they carry no stored body to read here anyway.
+ *
+ * Reads **STORED** bodies, like [keywayPinnedBodySpans]: this must be one of the spans the
+ * single builder above contributes, or the UI's kept-% estimator drifts from the sheets.
+ */
+fun compressOptOutBodySpans(spec: ShaftSpec): List<ProfileFeatureSpan> =
+    spec.bodies.mapNotNull { b ->
+        if (b.compressOnDrawing || b.lengthMm <= 0f) return@mapNotNull null
+        ProfileFeatureSpan(b.startFromAftMm, b.startFromAftMm + b.lengthMm, Float.MAX_VALUE)
+    }
+
+/**
+ * The protected axial window around each body keyway: the slot's own span
+ * ([keywayAbsSpanMm]) padded by one keyway width at each end (mill arc + spoon-bowl
+ * overhang), clamped to the host body. This window — NOT the whole body — is what pins at
+ * true scale and what the S-break gap must steer clear of: a 95%-shaft body must stay free
+ * to compress and break or a long shaft cannot render at all (on-device report), while the
+ * slot itself must never foreshorten.
+ *
+ * Reads **STORED** bodies: a resolved body carries no keyway fields (`bodyForPdf` builds
+ * drawable geometry only), so filtering a resolved list silently yields nothing.
+ */
+fun bodyKeywayProtectedSpansMm(spec: ShaftSpec): List<KeywaySpan> =
+    spec.bodies.mapNotNull { b ->
+        val span = b.keywayAbsSpanMm() ?: return@mapNotNull null
+        val pad = b.keywayWidthMm
+        KeywaySpan(
+            loMm = (span.loMm - pad).coerceAtLeast(b.startFromAftMm),
+            hiMm = (span.hiMm + pad).coerceAtMost(b.startFromAftMm + b.lengthMm),
+        )
+    }
+
+/**
+ * True-width pins for the body-keyway windows of [spec] — a slot drawn on a foreshortened
+ * body is not real geometry, so the slot's padded window ([bodyKeywayProtectedSpansMm])
+ * demands full width and the layout yields around it. Deliberately the WINDOW, never the
+ * whole host body (see that helper's doc). Shared by the schematic, the runout/consolidated
+ * sheet, and the UI's scale estimator so the span that pins is exactly the span the slot
+ * draws in.
+ */
+fun keywayPinnedBodySpans(spec: ShaftSpec): List<ProfileFeatureSpan> =
+    bodyKeywayProtectedSpansMm(spec).map {
+        ProfileFeatureSpan(it.loMm, it.hiMm, Float.MAX_VALUE)
+    }

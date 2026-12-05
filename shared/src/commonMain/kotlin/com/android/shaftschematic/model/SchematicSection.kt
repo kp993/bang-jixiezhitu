@@ -1,1 +1,28 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbAoKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5TZXJpYWxOYW1lCmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uU2VyaWFsaXphYmxlCgovKioKICogT25lIHNlY3Rpb24gc2hlZXQgb2YgYSBqb2I6IGEgc3RyZXRjaCBvZiB0aGUgc2hhZnQgcHJpbnRlZCBhbG9uZSwgYXMgaXRzIG93biBkb2N1bWVudCDigJQgdGhlCiAqIHNob3AncyAiRldEIGVuZCBmaW5pc2giIHNrZXRjaCAob24tZGV2aWNlIHJlcXVlc3QpLgogKgogKiBQcmludCBtZXRhZGF0YSwgbmV2ZXIgZ2VvbWV0cnk6IGEgc2VjdGlvbiBuYW1lcyB0aGUgY29tcG9uZW50cyBpdCBydW5zIGJldHdlZW4gYW5kIG5vdGhpbmcKICogZWxzZSwgc28gaXQgcmVhY2hlcyBuZWl0aGVyIHRoZSBvdmVyYWxsIGxlbmd0aCwgcmVzb2x1dGlvbiBub3IgY29sbGlzaW9uLCBhbmQgbm8gdmFsdWUgdHlwZWQKICogaW50byBhIGNvbXBvbmVudCBpcyB0b3VjaGVkIGJ5IGl0LiBbZmlyc3RJZF0gLyBbbGFzdElkXSBhcmUgU1RPUkVEIGNvbXBvbmVudCBpZHMgKGEgdGFwZXIsCiAqIHRocmVhZCwgbGluZXIgb3IgZXhwbGljaXQgYm9keSk7IG51bGwgbWVhbnMgImZyb20gdGhlIEFGVCBlbmQiIC8gInRvIHRoZSBGV0QgZW5kIi4gVGhlIHdpbmRvdwogKiB0aGV5IHJlc29sdmUgdG8gaXMgZGVyaXZlZCBlYWNoIHRpbWUgdGhlIHNoZWV0IGlzIG1hZGUgKGByZXNvbHZlU2hlZXRTZWN0aW9uYCksIHNvIGEgc2VjdGlvbgogKiBmb2xsb3dzIGl0cyBjb21wb25lbnRzIHRocm91Z2ggZXZlcnkgZWRpdC4gQSBzZWN0aW9uIG5hbWluZyBhIGNvbXBvbmVudCB0aGF0IG5vIGxvbmdlcgogKiBleGlzdHMgaXMga2VwdCBhbmQgc2ltcGx5IGNhbm5vdCBwcmludCB1bnRpbCBpdCBpcyBwb2ludGVkIGF0IG9uZSB0aGF0IGRvZXMg4oCUIG5ldmVyIHBydW5lZC4KICoKICogW2ZpbmFsXSBuYW1lcyB0aGUgZHJhd2luZyB0aGUgc2VjdGlvbiBpcyBvZjogdGhlIG9yaWdpbmFsIHNjaGVtYXRpYyAoZmFsc2UpIG9yIHRoZSBGaW5hbAogKiBzY2hlbWF0aWMuIFtuYW1lXSBwcmludHMgYXMgdGhlIHNoZWV0J3MgdGl0bGUgYW5kIG5hbWVzIGl0cyBmaWxlLgogKi8KQFNlcmlhbGl6YWJsZQpkYXRhIGNsYXNzIFNjaGVtYXRpY1NlY3Rpb24oCiAgICB2YWwgaWQ6IFN0cmluZywKICAgIHZhbCBuYW1lOiBTdHJpbmcgPSAiIiwKICAgIEBTZXJpYWxOYW1lKCJmaXJzdF9pZCIpIHZhbCBmaXJzdElkOiBTdHJpbmc/ID0gbnVsbCwKICAgIEBTZXJpYWxOYW1lKCJsYXN0X2lkIikgdmFsIGxhc3RJZDogU3RyaW5nPyA9IG51bGwsCiAgICB2YWwgZmluYWw6IEJvb2xlYW4gPSBmYWxzZSwKKQo=
+package com.android.shaftschematic.model
+
+import kotlinx.serialization.SerialName
+import kotlinx.serialization.Serializable
+
+/**
+ * One section sheet of a job: a stretch of the shaft printed alone, as its own document — the
+ * shop's "FWD end finish" sketch (on-device request).
+ *
+ * Print metadata, never geometry: a section names the components it runs between and nothing
+ * else, so it reaches neither the overall length, resolution nor collision, and no value typed
+ * into a component is touched by it. [firstId] / [lastId] are STORED component ids (a taper,
+ * thread, liner or explicit body); null means "from the AFT end" / "to the FWD end". The window
+ * they resolve to is derived each time the sheet is made (`resolveSheetSection`), so a section
+ * follows its components through every edit. A section naming a component that no longer
+ * exists is kept and simply cannot print until it is pointed at one that does — never pruned.
+ *
+ * [final] names the drawing the section is of: the original schematic (false) or the Final
+ * schematic. [name] prints as the sheet's title and names its file.
+ */
+@Serializable
+data class SchematicSection(
+    val id: String,
+    val name: String = "",
+    @SerialName("first_id") val firstId: String? = null,
+    @SerialName("last_id") val lastId: String? = null,
+    val final: Boolean = false,
+)

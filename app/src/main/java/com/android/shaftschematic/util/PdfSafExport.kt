@@ -1,1 +1,113 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQ29sb3IKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuUGFpbnQKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MucGRmLlBkZkRvY3VtZW50CmltcG9ydCBhbmRyb2lkLm5ldC5VcmkKaW1wb3J0IGFuZHJvaWQucHJvdmlkZXIuRG9jdW1lbnRzQ29udHJhY3QKCi8qKgogKiBQZGZTYWZFeHBvcnQg4oCUIHRoZSBPTkUgaGFyZGVuZWQgU0FGIHdyaXRlIHBhdGggZm9yIGV2ZXJ5IFBERiBleHBvcnQgc3VyZmFjZQogKiAoc2NoZW1hdGljLCBydW5vdXQsIHdlYXIsIHVuZGVyY3V0LCBjb25zb2xpZGF0ZWQgb3V0cHV0LCBiYXRjaCBleHBvcnQpLgogKgogKiBIYXJkZW5pbmcgcnVsZTogYSBjb21wb3NlciB0aHJvdyBtdXN0IG5ldmVyIGxlYXZlIGEgdHJ1bmNhdGVkL3Vub3BlbmFibGUgZmlsZSBiZWhpbmQuCiAqIFRoZSBwYWdlIGlzIHJlcGFpbnRlZCBhcyBhIHZhbGlkIGVycm9yIHBhZ2UgKHdoaXRlIGJhY2tncm91bmQsICJQREYgZXhwb3J0IGZhaWxlZCIgKwogKiB0aGUgZXhjZXB0aW9uIGxpbmUpIGFuZCBzdGlsbCBmaW5pc2hlZC93cml0dGVuLCBzbyB0aGUgb3V0cHV0IGFsd2F5cyBvcGVucyBhbmQgc2hvd3MKICogd2hhdCBmYWlsZWQuIENhbGxlcnMgZ2V0IGBmYWxzZWAgYmFjayB0byBza2lwIHN1Y2Nlc3Mtb25seSBmb2xsb3ctdXBzIChhY2hpZXZlbWVudHMsCiAqIGF1dG8tb3BlbikuCiAqCiAqIFRoYXQgcmVjb3ZlcnkgaXMgYWxzbyB3aHkgZXZlcnkgYnJhbmNoIGhlcmUgbGVhdmVzIGEgYnJlYWRjcnVtYjogdGhlIHVzZXIgaXMgc2hvd24gYSBwYWdlCiAqIHNheWluZyB0aGUgZXhwb3J0IGZhaWxlZCwgYW5kIHRoZSB0aHJvd2FibGUgYmVoaW5kIGl0IHdvdWxkIG90aGVyd2lzZSBiZSBzd2FsbG93ZWQgd2hvbGUuIEl0CiAqIGdvZXMgdG8gW0FwcExvZ10gKGV2aWRlbmNlIGEgdGVzdGVyIGNhbiBtYWlsIGJhY2spIGFuZCB0byBbQ3Jhc2hSZXBvcnRlcl0gYXMgYSBub24tZmF0YWwuCiAqLwoKLyoqCiAqIENvbXBvc2Ugb25lIFVTIExldHRlciBwYWdlIHZpYSBbY29tcG9zZVBhZ2VdIGFuZCB3cml0ZSB0aGUgZG9jdW1lbnQgdG8gW3VyaV0uIFRoZSBwYWdlIGlzCiAqIFtvcmllbnRhdGlvbl0ncyBzaXplIOKAlCBsYW5kc2NhcGUgYnkgZGVmYXVsdC4KICoKICogQHJldHVybiBgdHJ1ZWAgd2hlbiBbY29tcG9zZVBhZ2VdIHN1Y2NlZWRlZCBhbmQgdGhlIHJlYWwgZG9jdW1lbnQgd2FzIHdyaXR0ZW47IGBmYWxzZWAKICogICB3aGVuIHRoZSBlcnJvciBwYWdlIHdhcyB3cml0dGVuIGluIGl0cyBwbGFjZSwgb3IgdGhlIHN0cmVhbS93cml0ZSBpdHNlbGYgZmFpbGVkLgogKi8KZnVuIHdyaXRlU2hhZnRQZGZUb1VyaSgKICAgIGNvbnRleHQ6IENvbnRleHQsCiAgICB1cmk6IFVyaSwKICAgIG9yaWVudGF0aW9uOiBQZGZQYWdlT3JpZW50YXRpb24gPSBQZGZQYWdlT3JpZW50YXRpb24uTEFORFNDQVBFLAogICAgY29tcG9zZVBhZ2U6IChQZGZEb2N1bWVudC5QYWdlKSAtPiBVbml0LAopOiBCb29sZWFuIHsKICAgIC8vIEJyZWFkY3J1bWJzIG5hbWUgdGhlIGRvY3VtZW50IG9ubHkgYnkgaXRzIGxhc3QgcGF0aCBzZWdtZW50OiBlbm91Z2ggdG8gbGluZSBhbiBleHBvcnQgdXAKICAgIC8vIHdpdGggd2hhdCB0aGUgdXNlciB3YXMgZG9pbmcsIHdpdGhvdXQgY2FycnlpbmcgdGhlIHJlc3Qgb2YgYSBwcm92aWRlciBVUkkgaW50byBhIHNoYXJlZCBsb2cuCiAgICB2YWwgbGFiZWwgPSB1cmkubGFzdFBhdGhTZWdtZW50ID86ICIodW5uYW1lZCkiCiAgICB2YXIgY29tcG9zZWQgPSBmYWxzZQogICAgQXBwTG9nLmkoUERGX0VYUE9SVF9UQUcsICJleHBvcnQgc3RhcnQgJGxhYmVsIikKICAgIHJ1bkNhdGNoaW5nIHsKICAgICAgICBjb250ZXh0LmNvbnRlbnRSZXNvbHZlci5vcGVuT3V0cHV0U3RyZWFtKHVyaSk/LnVzZSB7IG91dCAtPgogICAgICAgICAgICB2YWwgZG9jID0gUGRmRG9jdW1lbnQoKQogICAgICAgICAgICB0cnkgewogICAgICAgICAgICAgICAgdmFsIHBhZ2VJbmZvID0gUGRmRG9jdW1lbnQuUGFnZUluZm8uQnVpbGRlcihvcmllbnRhdGlvbi53aWR0aFB0LCBvcmllbnRhdGlvbi5oZWlnaHRQdCwgMSkuY3JlYXRlKCkKICAgICAgICAgICAgICAgIHZhbCBwYWdlID0gZG9jLnN0YXJ0UGFnZShwYWdlSW5mbykKICAgICAgICAgICAgICAgIGNvbXBvc2VkID0gdHJ5IHsKICAgICAgICAgICAgICAgICAgICBjb21wb3NlUGFnZShwYWdlKQogICAgICAgICAgICAgICAgICAgIHRydWUKICAgICAgICAgICAgICAgIH0gY2F0Y2ggKHQ6IFRocm93YWJsZSkgewogICAgICAgICAgICAgICAgICAgIC8vIFRoZSBlcnJvciBwYWdlIGlzIGFsbCB0aGUgdXNlciBzZWVzOyB3aXRob3V0IHRoZXNlIHR3byBsaW5lcyB0aGUgdGhyb3cgdGhhdAogICAgICAgICAgICAgICAgICAgIC8vIGNhdXNlZCBpdCBsZWF2ZXMgbm8gdHJhY2UgYW55d2hlcmUuCiAgICAgICAgICAgICAgICAgICAgQXBwTG9nLmUoUERGX0VYUE9SVF9UQUcsICJjb21wb3NlciB0aHJldywgZXJyb3IgcGFnZSB3cml0dGVuIGZvciAkbGFiZWwiLCB0KQogICAgICAgICAgICAgICAgICAgIENyYXNoUmVwb3J0ZXIucmVjb3JkTm9uRmF0YWwodCkKICAgICAgICAgICAgICAgICAgICBkcmF3UGRmRXJyb3JQYWdlKHBhZ2UsIHQpCiAgICAgICAgICAgICAgICAgICAgZmFsc2UKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGRvYy5maW5pc2hQYWdlKHBhZ2UpCiAgICAgICAgICAgICAgICBkb2Mud3JpdGVUbyhvdXQpCiAgICAgICAgICAgIH0gZmluYWxseSB7CiAgICAgICAgICAgICAgICB0cnkgeyBvdXQuZmx1c2goKSB9IGNhdGNoIChfOiBUaHJvd2FibGUpIHt9CiAgICAgICAgICAgICAgICBkb2MuY2xvc2UoKQogICAgICAgICAgICB9CiAgICAgICAgfSA/OiBydW4gewogICAgICAgICAgICBBcHBMb2cuZShQREZfRVhQT1JUX1RBRywgImV4cG9ydCBmYWlsZWQsIG5vIG91dHB1dCBzdHJlYW0gZm9yICRsYWJlbCIpCiAgICAgICAgICAgIHJldHVybiBmYWxzZQogICAgICAgIH0KICAgIH0ub25GYWlsdXJlIHsgdCAtPgogICAgICAgIEFwcExvZy5lKFBERl9FWFBPUlRfVEFHLCAiZXhwb3J0IHdyaXRlIGZhaWxlZCBmb3IgJGxhYmVsIiwgdCkKICAgICAgICByZXR1cm4gZmFsc2UKICAgIH0KICAgIGlmIChjb21wb3NlZCkgQXBwTG9nLmkoUERGX0VYUE9SVF9UQUcsICJleHBvcnQgb2sgJGxhYmVsIikKICAgIHJldHVybiBjb21wb3NlZAp9Cgpwcml2YXRlIGNvbnN0IHZhbCBQREZfRVhQT1JUX1RBRyA9ICJQZGZFeHBvcnQiCgovKiogUGFpbnQgdGhlIG5ldmVyLXRydW5jYXRlZCBlcnJvciBwYWdlOiB0aGUgZmlsZSBvcGVucyBhbmQgc2F5cyB3aGF0IGZhaWxlZC4gKi8KZnVuIGRyYXdQZGZFcnJvclBhZ2UocGFnZTogUGRmRG9jdW1lbnQuUGFnZSwgdDogVGhyb3dhYmxlKSB7CiAgICB2YWwgY2FudmFzID0gcGFnZS5jYW52YXMKICAgIGNhbnZhcy5kcmF3Q29sb3IoQ29sb3IuV0hJVEUpCiAgICB2YWwgcGFpbnQgPSBQYWludChQYWludC5BTlRJX0FMSUFTX0ZMQUcpLmFwcGx5IHsKICAgICAgICBjb2xvciA9IENvbG9yLkJMQUNLCiAgICAgICAgdGV4dFNpemUgPSAxNGYKICAgIH0KICAgIGNhbnZhcy5kcmF3VGV4dCgiUERGIGV4cG9ydCBmYWlsZWQiLCA0OGYsIDk2ZiwgcGFpbnQpCiAgICBjYW52YXMuZHJhd1RleHQoIiR7dC5qYXZhQ2xhc3Muc2ltcGxlTmFtZX06ICR7dC5tZXNzYWdlID86ICIobm8gbWVzc2FnZSkifSIsIDQ4ZiwgMTIwZiwgcGFpbnQpCn0KCi8qKgogKiBDcmVhdGUgYSBuZXcgUERGIGRvY3VtZW50IGluc2lkZSBhIFNBRiB0cmVlICh0aGUgZm9sZGVyIHBpY2tlZCB2aWEKICogYEFjdGl2aXR5UmVzdWx0Q29udHJhY3RzLk9wZW5Eb2N1bWVudFRyZWVgKSDigJQgdGhlIGJhdGNoICJFeHBvcnQgYWxsIiBwYXRoLiBUaGUgcHJvdmlkZXIKICogbWF5IHVuaXF1aWZ5IFtkaXNwbGF5TmFtZV0gKGUuZy4gYXBwZW5kICIoMSkiKSB3aGVuIGEgZmlsZSBhbHJlYWR5IGV4aXN0czsgdGhlIHJldHVybmVkCiAqIHVyaSBpcyB0aGUgYWN0dWFsIGRvY3VtZW50LiBOdWxsIHdoZW4gY3JlYXRpb24gZmFpbHMuCiAqLwpmdW4gY3JlYXRlUGRmSW5UcmVlKGNvbnRleHQ6IENvbnRleHQsIHRyZWVVcmk6IFVyaSwgZGlzcGxheU5hbWU6IFN0cmluZyk6IFVyaT8gewogICAgdmFsIGNyZWF0ZWQgPSBydW5DYXRjaGluZyB7CiAgICAgICAgdmFsIHBhcmVudERvYyA9IERvY3VtZW50c0NvbnRyYWN0LmJ1aWxkRG9jdW1lbnRVcmlVc2luZ1RyZWUoCiAgICAgICAgICAgIHRyZWVVcmksIERvY3VtZW50c0NvbnRyYWN0LmdldFRyZWVEb2N1bWVudElkKHRyZWVVcmkpLAogICAgICAgICkKICAgICAgICBEb2N1bWVudHNDb250cmFjdC5jcmVhdGVEb2N1bWVudCgKICAgICAgICAgICAgY29udGV4dC5jb250ZW50UmVzb2x2ZXIsIHBhcmVudERvYywgImFwcGxpY2F0aW9uL3BkZiIsIGRpc3BsYXlOYW1lLAogICAgICAgICkKICAgIH0ub25GYWlsdXJlIHsgdCAtPgogICAgICAgIEFwcExvZy5lKFBERl9FWFBPUlRfVEFHLCAiY291bGQgbm90IGNyZWF0ZSAkZGlzcGxheU5hbWUgaW4gdGhlIHBpY2tlZCBmb2xkZXIiLCB0KQogICAgICAgIHJldHVybiBudWxsCiAgICB9LmdldE9yTnVsbCgpCgogICAgaWYgKGNyZWF0ZWQgPT0gbnVsbCkgQXBwTG9nLmUoUERGX0VYUE9SVF9UQUcsICJ0aGUgZm9sZGVyIHJlZnVzZWQgdG8gY3JlYXRlICRkaXNwbGF5TmFtZSIpCiAgICByZXR1cm4gY3JlYXRlZAp9Cg==
+package com.android.shaftschematic.util
+
+import android.content.Context
+import android.graphics.Color
+import android.graphics.Paint
+import android.graphics.pdf.PdfDocument
+import android.net.Uri
+import android.provider.DocumentsContract
+
+/**
+ * PdfSafExport — the ONE hardened SAF write path for every PDF export surface
+ * (schematic, runout, wear, undercut, consolidated output, batch export).
+ *
+ * Hardening rule: a composer throw must never leave a truncated/unopenable file behind.
+ * The page is repainted as a valid error page (white background, "PDF export failed" +
+ * the exception line) and still finished/written, so the output always opens and shows
+ * what failed. Callers get `false` back to skip success-only follow-ups (achievements,
+ * auto-open).
+ *
+ * That recovery is also why every branch here leaves a breadcrumb: the user is shown a page
+ * saying the export failed, and the throwable behind it would otherwise be swallowed whole. It
+ * goes to [AppLog] (evidence a tester can mail back) and to [CrashReporter] as a non-fatal.
+ */
+
+/**
+ * Compose one US Letter page via [composePage] and write the document to [uri]. The page is
+ * [orientation]'s size — landscape by default.
+ *
+ * @return `true` when [composePage] succeeded and the real document was written; `false`
+ *   when the error page was written in its place, or the stream/write itself failed.
+ */
+fun writeShaftPdfToUri(
+    context: Context,
+    uri: Uri,
+    orientation: PdfPageOrientation = PdfPageOrientation.LANDSCAPE,
+    composePage: (PdfDocument.Page) -> Unit,
+): Boolean {
+    // Breadcrumbs name the document only by its last path segment: enough to line an export up
+    // with what the user was doing, without carrying the rest of a provider URI into a shared log.
+    val label = uri.lastPathSegment ?: "(unnamed)"
+    var composed = false
+    AppLog.i(PDF_EXPORT_TAG, "export start $label")
+    runCatching {
+        context.contentResolver.openOutputStream(uri)?.use { out ->
+            val doc = PdfDocument()
+            try {
+                val pageInfo = PdfDocument.PageInfo.Builder(orientation.widthPt, orientation.heightPt, 1).create()
+                val page = doc.startPage(pageInfo)
+                composed = try {
+                    composePage(page)
+                    true
+                } catch (t: Throwable) {
+                    // The error page is all the user sees; without these two lines the throw that
+                    // caused it leaves no trace anywhere.
+                    AppLog.e(PDF_EXPORT_TAG, "composer threw, error page written for $label", t)
+                    CrashReporter.recordNonFatal(t)
+                    drawPdfErrorPage(page, t)
+                    false
+                }
+                doc.finishPage(page)
+                doc.writeTo(out)
+            } finally {
+                try { out.flush() } catch (_: Throwable) {}
+                doc.close()
+            }
+        } ?: run {
+            AppLog.e(PDF_EXPORT_TAG, "export failed, no output stream for $label")
+            return false
+        }
+    }.onFailure { t ->
+        AppLog.e(PDF_EXPORT_TAG, "export write failed for $label", t)
+        return false
+    }
+    if (composed) AppLog.i(PDF_EXPORT_TAG, "export ok $label")
+    return composed
+}
+
+private const val PDF_EXPORT_TAG = "PdfExport"
+
+/** Paint the never-truncated error page: the file opens and says what failed. */
+fun drawPdfErrorPage(page: PdfDocument.Page, t: Throwable) {
+    val canvas = page.canvas
+    canvas.drawColor(Color.WHITE)
+    val paint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
+        color = Color.BLACK
+        textSize = 14f
+    }
+    canvas.drawText("PDF export failed", 48f, 96f, paint)
+    canvas.drawText("${t.javaClass.simpleName}: ${t.message ?: "(no message)"}", 48f, 120f, paint)
+}
+
+/**
+ * Create a new PDF document inside a SAF tree (the folder picked via
+ * `ActivityResultContracts.OpenDocumentTree`) — the batch "Export all" path. The provider
+ * may uniquify [displayName] (e.g. append "(1)") when a file already exists; the returned
+ * uri is the actual document. Null when creation fails.
+ */
+fun createPdfInTree(context: Context, treeUri: Uri, displayName: String): Uri? {
+    val created = runCatching {
+        val parentDoc = DocumentsContract.buildDocumentUriUsingTree(
+            treeUri, DocumentsContract.getTreeDocumentId(treeUri),
+        )
+        DocumentsContract.createDocument(
+            context.contentResolver, parentDoc, "application/pdf", displayName,
+        )
+    }.onFailure { t ->
+        AppLog.e(PDF_EXPORT_TAG, "could not create $displayName in the picked folder", t)
+        return null
+    }.getOrNull()
+
+    if (created == null) AppLog.e(PDF_EXPORT_TAG, "the folder refused to create $displayName")
+    return created
+}

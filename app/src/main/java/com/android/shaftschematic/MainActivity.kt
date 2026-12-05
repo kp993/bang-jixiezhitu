@@ -1,1 +1,109 @@
-Ly8gZmlsZTogYXBwL3NyYy9tYWluL2phdmEvY29tL2FuZHJvaWQvc2hhZnRzY2hlbWF0aWMvTWFpbkFjdGl2aXR5Lmt0CnBhY2thZ2UgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMKCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5zY3JlZW4uTG9jYWxUYXBlclJhdGVQZXJGb290CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLkNvbG9yCmltcG9ydCBhbmRyb2lkLm9zLkJ1bmRsZQppbXBvcnQgYW5kcm9pZHguYWN0aXZpdHkuQ29tcG9uZW50QWN0aXZpdHkKaW1wb3J0IGFuZHJvaWR4LmFjdGl2aXR5LmNvbXBvc2Uuc2V0Q29udGVudAppbXBvcnQgYW5kcm9pZHguYWN0aXZpdHkuU3lzdGVtQmFyU3R5bGUKaW1wb3J0IGFuZHJvaWR4LmFjdGl2aXR5LmVuYWJsZUVkZ2VUb0VkZ2UKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlN1cmZhY2UKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NpdGlvbkxvY2FsUHJvdmlkZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5MYXVuY2hlZEVmZmVjdAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLlNpZGVFZmZlY3QKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5jb2xsZWN0QXNTdGF0ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLmdldFZhbHVlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUucmVtZW1iZXIKaW1wb3J0IGFuZHJvaWR4LmxpZmVjeWNsZS52aWV3bW9kZWwuY29tcG9zZS52aWV3TW9kZWwKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLmRhdGEuU2V0dGluZ3NTdG9yZQppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudWkuYWRhcHRpdmUuYmFzZUFjdGl2aXR5T3JpZW50YXRpb24KaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnVpLmlucHV0LkZvY3VzUGFya2luZ1Jvb3QKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnVpLmlucHV0LkxvY2FsRnJhY3Rpb25LZXlFbmFibGVkCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5uYXYuQXBwTmF2CmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS50aGVtZS5TaGFmdFNjaGVtYXRpY1RoZW1lCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS50aGVtZS5pc0FwcERhcmtUaGVtZQppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudWkudmlld21vZGVsLlNoYWZ0Vmlld01vZGVsCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS52aWV3bW9kZWwuU2hhZnRWaWV3TW9kZWxGYWN0b3J5CmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsLkluY2hGaWVsZERpc3BsYXkKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnV0aWwuVW5pdFN5c3RlbQoKLyoqCiAqIE1haW5BY3Rpdml0eQogKgogKiBQdXJwb3NlCiAqIFNpbmdsZS1hY3Rpdml0eSBob3N0IGZvciB0aGUgQ29tcG9zZSBVSS4gQ3JlYXRlcyB0aGUgYXBwLXNjb3BlZCBbU2hhZnRWaWV3TW9kZWxdCiAqIHVzaW5nIG91ciBmYWN0b3J5IChyZXF1aXJlZCBiZWNhdXNlIHRoZSBWaWV3TW9kZWwgZXh0ZW5kcyBBbmRyb2lkVmlld01vZGVsKQogKiBhbmQgcGFzc2VzIGl0IHRvIHRoZSBuYXZpZ2F0aW9uIGdyYXBoLCB3cmFwcGVkIGluIHRoZSB1c2VyLXNlbGVjdGVkIHRoZW1lCiAqIChTZXR0aW5ncyDihpIgQXBwZWFyYW5jZSkuCiAqCiAqIENvbnRyYWN0CiAqIC0gTm8gYnVzaW5lc3MgbG9naWMgaGVyZS4KICogLSBEbyBub3QgcGVyZm9ybSBmaWxlIEkvTyBvciBTQUYgd29yayBoZXJlLgogKiAtIFZpZXdNb2RlbCBpcyBjcmVhdGVkIG9uY2UgcGVyIEFjdGl2aXR5IGFuZCBoYW5kZWQgdG8gQXBwTmF2LgogKi8KLyoqCiAqIFRoZSB0aHJlZS1idXR0b24gbmF2aWdhdGlvbiBiYXIncyBzY3JpbXMg4oCUIGBlbmFibGVFZGdlVG9FZGdlYCdzIG93biBkZWZhdWx0cywgcmVzdGF0ZWQgYmVjYXVzZQogKiB0aGUgbGlicmFyeSBrZWVwcyB0aGVtIHByaXZhdGUuIEdlc3R1cmUgbmF2aWdhdGlvbiBkcmF3cyBubyBzY3JpbS4KICovCnByaXZhdGUgdmFsIE5BVl9CQVJfTElHSFRfU0NSSU0gPSBDb2xvci5hcmdiKDB4ZTYsIDB4RkYsIDB4RkYsIDB4RkYpCnByaXZhdGUgdmFsIE5BVl9CQVJfREFSS19TQ1JJTSA9IENvbG9yLmFyZ2IoMHg4MCwgMHgxYiwgMHgxYiwgMHgxYikKCmNsYXNzIE1haW5BY3Rpdml0eSA6IENvbXBvbmVudEFjdGl2aXR5KCkgewogICAgb3ZlcnJpZGUgZnVuIG9uQ3JlYXRlKHNhdmVkSW5zdGFuY2VTdGF0ZTogQnVuZGxlPykgewogICAgICAgIHN1cGVyLm9uQ3JlYXRlKHNhdmVkSW5zdGFuY2VTdGF0ZSkKICAgICAgICAvLyBUaGUgbWFuaWZlc3QgZGVjbGFyZXMgcG9ydHJhaXQsIHRoZSBwaG9uZSBsb2NrLiBBIG1hbmlmZXN0IHJlc291cmNlIGNhbm5vdCB2YXJ5IGJ5CiAgICAgICAgLy8gY29uZmlndXJhdGlvbiAobGludCBNYW5pZmVzdFJlc291cmNlOiBhIHZhbHVlcy1zdzYwMGRwIG92ZXJyaWRlIHRoZXJlIGlzIHNpbXBseSBuZXZlcgogICAgICAgIC8vIHJlYWQpLCBzbyB0aGUgcGVyLWRldmljZSBiYXNlIG9yaWVudGF0aW9uIGlzIGFwcGxpZWQgaGVyZSBmcm9tIHRoZSBPTkUgcmVzb3VyY2UgdGhlCiAgICAgICAgLy8gcm90YXRpb24tdW5sb2NraW5nIHNjcmVlbnMgcmVzdG9yZS4gT24gYSB0YWJsZXQgdGhpcyBsaWZ0cyB0aGUgbG9jayBiZWZvcmUgdGhlIGZpcnN0CiAgICAgICAgLy8gZnJhbWU7IG9uIGEgcGhvbmUgaXQgaXMgdGhlIHZhbHVlIGFscmVhZHkgaW4gZm9yY2UuCiAgICAgICAgcmVxdWVzdGVkT3JpZW50YXRpb24gPSBiYXNlQWN0aXZpdHlPcmllbnRhdGlvbigpCiAgICAgICAgZW5hYmxlRWRnZVRvRWRnZSgpCgogICAgICAgIHNldENvbnRlbnQgewogICAgICAgICAgICAvLyBJTVBPUlRBTlQ6IHVzZSB0aGUgZmFjdG9yeSBzbyBBbmRyb2lkVmlld01vZGVsIHJlY2VpdmVzIEFwcGxpY2F0aW9uCiAgICAgICAgICAgIHZhbCB2bTogU2hhZnRWaWV3TW9kZWwgPSB2aWV3TW9kZWwoZmFjdG9yeSA9IFNoYWZ0Vmlld01vZGVsRmFjdG9yeSkKICAgICAgICAgICAgdmFsIHRoZW1lTW9kZSBieSB2bS50aGVtZU1vZGUuY29sbGVjdEFzU3RhdGUoKQogICAgICAgICAgICB2YWwgaGlnaENvbnRyYXN0IGJ5IHZtLmhpZ2hDb250cmFzdC5jb2xsZWN0QXNTdGF0ZSgpCiAgICAgICAgICAgIC8vIFRoZSBiYXIgaWNvbnMgZm9sbG93IHRoZSBBUFAncyB0aGVtZSwgbm90IHRoZSBzeXN0ZW0nczogdGhlIGJhcmUgYGVuYWJsZUVkZ2VUb0VkZ2UoKWAKICAgICAgICAgICAgLy8gYWJvdmUgZm9sbG93cyB0aGUgc3lzdGVtIG5pZ2h0IG1vZGUsIHdoaWNoIGxlZnQgZGFyayBjbG9jayBhbmQgc3RhdHVzIGljb25zIG9uIHRoZQogICAgICAgICAgICAvLyBEYXJrIGFuZCBIaWdoLWNvbnRyYXN0IERhcmsgYXBwIGJhcnMgKG9uLWRldmljZSByZXBvcnQpIGFuZCB3b3VsZCBkbyB0aGUgcmV2ZXJzZQogICAgICAgICAgICAvLyB1bmRlciBhIExpZ2h0IGFwcCB0aGVtZSBvbiBhIGRhcmstbW9kZSBkZXZpY2UuIFJlLWFwcGxpZWQgd2hlbmV2ZXIgdGhlIGNob2ljZSBmbGlwcy4KICAgICAgICAgICAgdmFsIGRhcmtUaGVtZSA9IGlzQXBwRGFya1RoZW1lKHRoZW1lTW9kZSkKICAgICAgICAgICAgTGF1bmNoZWRFZmZlY3QoZGFya1RoZW1lKSB7CiAgICAgICAgICAgICAgICBlbmFibGVFZGdlVG9FZGdlKAogICAgICAgICAgICAgICAgICAgIHN0YXR1c0JhclN0eWxlID0gaWYgKGRhcmtUaGVtZSkgewogICAgICAgICAgICAgICAgICAgICAgICBTeXN0ZW1CYXJTdHlsZS5kYXJrKENvbG9yLlRSQU5TUEFSRU5UKQogICAgICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgICAgIFN5c3RlbUJhclN0eWxlLmxpZ2h0KENvbG9yLlRSQU5TUEFSRU5ULCBDb2xvci5UUkFOU1BBUkVOVCkKICAgICAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgICAgIG5hdmlnYXRpb25CYXJTdHlsZSA9IGlmIChkYXJrVGhlbWUpIHsKICAgICAgICAgICAgICAgICAgICAgICAgU3lzdGVtQmFyU3R5bGUuZGFyayhOQVZfQkFSX0RBUktfU0NSSU0pCiAgICAgICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICAgICAgU3lzdGVtQmFyU3R5bGUubGlnaHQoTkFWX0JBUl9MSUdIVF9TQ1JJTSwgTkFWX0JBUl9EQVJLX1NDUklNKQogICAgICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0KICAgICAgICAgICAgU2hhZnRTY2hlbWF0aWNUaGVtZSh0aGVtZU1vZGUgPSB0aGVtZU1vZGUsIGhpZ2hDb250cmFzdCA9IGhpZ2hDb250cmFzdCkgewogICAgICAgICAgICAgICAgU3VyZmFjZSB7CiAgICAgICAgICAgICAgICAgICAgRm9jdXNQYXJraW5nUm9vdCB7CiAgICAgICAgICAgICAgICAgICAgICAgIC8vIFRoZSBPTkUgd3JpdGVyIG9mIHRoZSBpbmNoLWZpZWxkIGRpc3BsYXkgbWlycm9yIHRoZSBudW1iZXIgZmllbGRzIHJlYWQuCiAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBpbmNoRmllbGRTdHlsZUZsb3cgPSByZW1lbWJlciB7IFNldHRpbmdzU3RvcmUuaW5jaEZpZWxkU3R5bGVGbG93KGFwcGxpY2F0aW9uQ29udGV4dCkgfQogICAgICAgICAgICAgICAgICAgICAgICB2YWwgaW5jaEZpZWxkU3R5bGUgYnkgaW5jaEZpZWxkU3R5bGVGbG93LmNvbGxlY3RBc1N0YXRlKGluaXRpYWwgPSBJbmNoRmllbGREaXNwbGF5LnN0eWxlKQogICAgICAgICAgICAgICAgICAgICAgICBTaWRlRWZmZWN0IHsgSW5jaEZpZWxkRGlzcGxheS51cGRhdGUoaW5jaEZpZWxkU3R5bGUpIH0KICAgICAgICAgICAgICAgICAgICAgICAgLy8gRnJhY3Rpb25zIGFyZSBpbmNoIGVudHJ5OiBhIG1pbGxpbWV0cmUgZG9jdW1lbnQncyBmaWVsZHMgc2hvdyBubyAiLyIga2V5LgogICAgICAgICAgICAgICAgICAgICAgICB2YWwgdW5pdCBieSB2bS51bml0LmNvbGxlY3RBc1N0YXRlKCkKICAgICAgICAgICAgICAgICAgICAgICAgLy8gV2hlcmUgdGhlIHRhcGVyIHJhdGUgZmllbGRzJyAiUmF0ZSBhcyIgY2hpcHMgb3BlbiAoYFBkZlByZWZzLnRhcGVyUmF0ZVBlckZvb3RgKS4KICAgICAgICAgICAgICAgICAgICAgICAgdmFsIHRhcGVyUmF0ZVBlckZvb3QgYnkgdm0ucGRmVGFwZXJSYXRlUGVyRm9vdC5jb2xsZWN0QXNTdGF0ZSgpCiAgICAgICAgICAgICAgICAgICAgICAgIENvbXBvc2l0aW9uTG9jYWxQcm92aWRlcigKICAgICAgICAgICAgICAgICAgICAgICAgICAgIExvY2FsRnJhY3Rpb25LZXlFbmFibGVkIHByb3ZpZGVzICh1bml0ID09IFVuaXRTeXN0ZW0uSU5DSEVTKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIExvY2FsVGFwZXJSYXRlUGVyRm9vdCBwcm92aWRlcyB0YXBlclJhdGVQZXJGb290LAogICAgICAgICAgICAgICAgICAgICAgICApIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIEFwcE5hdih2bSA9IHZtKQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQp9Cg==
+// file: app/src/main/java/com/android/shaftschematic/MainActivity.kt
+package com.android.shaftschematic
+
+import com.android.shaftschematic.ui.screen.LocalTaperRatePerFoot
+import android.graphics.Color
+import android.os.Bundle
+import androidx.activity.ComponentActivity
+import androidx.activity.compose.setContent
+import androidx.activity.SystemBarStyle
+import androidx.activity.enableEdgeToEdge
+import androidx.compose.material3.Surface
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.SideEffect
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.remember
+import androidx.lifecycle.viewmodel.compose.viewModel
+import com.android.shaftschematic.data.SettingsStore
+import com.android.shaftschematic.ui.adaptive.baseActivityOrientation
+import com.android.shaftschematic.ui.input.FocusParkingRoot
+import com.android.shaftschematic.ui.input.LocalFractionKeyEnabled
+import com.android.shaftschematic.ui.nav.AppNav
+import com.android.shaftschematic.ui.theme.ShaftSchematicTheme
+import com.android.shaftschematic.ui.theme.isAppDarkTheme
+import com.android.shaftschematic.ui.viewmodel.ShaftViewModel
+import com.android.shaftschematic.ui.viewmodel.ShaftViewModelFactory
+import com.android.shaftschematic.util.InchFieldDisplay
+import com.android.shaftschematic.util.UnitSystem
+
+/**
+ * MainActivity
+ *
+ * Purpose
+ * Single-activity host for the Compose UI. Creates the app-scoped [ShaftViewModel]
+ * using our factory (required because the ViewModel extends AndroidViewModel)
+ * and passes it to the navigation graph, wrapped in the user-selected theme
+ * (Settings → Appearance).
+ *
+ * Contract
+ * - No business logic here.
+ * - Do not perform file I/O or SAF work here.
+ * - ViewModel is created once per Activity and handed to AppNav.
+ */
+/**
+ * The three-button navigation bar's scrims — `enableEdgeToEdge`'s own defaults, restated because
+ * the library keeps them private. Gesture navigation draws no scrim.
+ */
+private val NAV_BAR_LIGHT_SCRIM = Color.argb(0xe6, 0xFF, 0xFF, 0xFF)
+private val NAV_BAR_DARK_SCRIM = Color.argb(0x80, 0x1b, 0x1b, 0x1b)
+
+class MainActivity : ComponentActivity() {
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        // The manifest declares portrait, the phone lock. A manifest resource cannot vary by
+        // configuration (lint ManifestResource: a values-sw600dp override there is simply never
+        // read), so the per-device base orientation is applied here from the ONE resource the
+        // rotation-unlocking screens restore. On a tablet this lifts the lock before the first
+        // frame; on a phone it is the value already in force.
+        requestedOrientation = baseActivityOrientation()
+        enableEdgeToEdge()
+
+        setContent {
+            // IMPORTANT: use the factory so AndroidViewModel receives Application
+            val vm: ShaftViewModel = viewModel(factory = ShaftViewModelFactory)
+            val themeMode by vm.themeMode.collectAsState()
+            val highContrast by vm.highContrast.collectAsState()
+            // The bar icons follow the APP's theme, not the system's: the bare `enableEdgeToEdge()`
+            // above follows the system night mode, which left dark clock and status icons on the
+            // Dark and High-contrast Dark app bars (on-device report) and would do the reverse
+            // under a Light app theme on a dark-mode device. Re-applied whenever the choice flips.
+            val darkTheme = isAppDarkTheme(themeMode)
+            LaunchedEffect(darkTheme) {
+                enableEdgeToEdge(
+                    statusBarStyle = if (darkTheme) {
+                        SystemBarStyle.dark(Color.TRANSPARENT)
+                    } else {
+                        SystemBarStyle.light(Color.TRANSPARENT, Color.TRANSPARENT)
+                    },
+                    navigationBarStyle = if (darkTheme) {
+                        SystemBarStyle.dark(NAV_BAR_DARK_SCRIM)
+                    } else {
+                        SystemBarStyle.light(NAV_BAR_LIGHT_SCRIM, NAV_BAR_DARK_SCRIM)
+                    },
+                )
+            }
+            ShaftSchematicTheme(themeMode = themeMode, highContrast = highContrast) {
+                Surface {
+                    FocusParkingRoot {
+                        // The ONE writer of the inch-field display mirror the number fields read.
+                        val inchFieldStyleFlow = remember { SettingsStore.inchFieldStyleFlow(applicationContext) }
+                        val inchFieldStyle by inchFieldStyleFlow.collectAsState(initial = InchFieldDisplay.style)
+                        SideEffect { InchFieldDisplay.update(inchFieldStyle) }
+                        // Fractions are inch entry: a millimetre document's fields show no "/" key.
+                        val unit by vm.unit.collectAsState()
+                        // Where the taper rate fields' "Rate as" chips open (`PdfPrefs.taperRatePerFoot`).
+                        val taperRatePerFoot by vm.pdfTaperRatePerFoot.collectAsState()
+                        CompositionLocalProvider(
+                            LocalFractionKeyEnabled provides (unit == UnitSystem.INCHES),
+                            LocalTaperRatePerFoot provides taperRatePerFoot,
+                        ) {
+                            AppNav(vm = vm)
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

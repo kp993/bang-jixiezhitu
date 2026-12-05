@@ -1,1 +1,18 @@
-IyBTaGFmdFNjaGVtYXRpYyDigJMgQUkgQWdlbnQgSW5zdHJ1Y3Rpb25zCgpUaGUgcHJvamVjdCdzIGNvbnZlbnRpb25zIGFuZCBjcml0aWNhbCBpbnZhcmlhbnRzIGxpdmUgaW4gKipvbmUqKiBmaWxlOiBgQ0xBVURFLm1kYCBhdCB0aGUKcmVwbyByb290LiBSZWFkIGl0IGluIGZ1bGwgYmVmb3JlIGVkaXRpbmcgYW55dGhpbmc7IGV2ZXJ5IHJ1bGUgaW4gaXQgYXBwbGllcyB0byBhbnkgY29kaW5nCmFnZW50LiBUaGlzIGZpbGUgaXMgZGVsaWJlcmF0ZWx5IG9ubHkgYSBwb2ludGVyIOKAlCBhIHNlY29uZCBjb3B5IG9mIHRoZSBydWxlcyBkcmlmdGVkIGZyb20gdGhlCmZpcnN0IHdpdGhpbiB3ZWVrcywgYW5kIGEgcnVsZSBwcmVzZW50IGluIG9uZSBjb3B5IG9ubHkgaXMgYSBydWxlIGhhbGYgdGhlIGFnZW50cyBuZXZlciBzZWUuCgpBdXRob3JpdGF0aXZlIHNvdXJjZXMsIGluIG9yZGVyOgoKMS4gYENMQVVERS5tZGAg4oCUIHByb2plY3QgY29udmVudGlvbnMgYW5kIGNyaXRpY2FsIGludmFyaWFudHMgKG1tLWNhbm9uaWNhbCBtb2RlbCwgdW5pdAogICBjb252ZXJzaW9uIG9ubHkgYXQgdGhlIFVJIGVkZ2UsIHRoZSBnb2xkZW4gcnVsZSB0aGF0IHVzZXIgaW5wdXRzIGFyZSBuZXZlciByZXdyaXR0ZW4sCiAgIGFkZC1kaWFsb2cgLyBjYXJvdXNlbC1jYXJkIHBhcml0eSwgcmVmZXJlbmNlLW9ubHkgZmVhdHVyZXMsIGRyYXctYm90aC1zaXRlcyBydWxlcykuCjIuIGBkb2NzL2NvbnRyYWN0cy9JTkRFWC5tZGAg4oCUIHBlci1zdWJzeXN0ZW0gY29udHJhY3QgZG9jcy4gUmVhZCB0aGUgcmVsZXZhbnQgb25lIGJlZm9yZQogICBlZGl0aW5nIGEgc3Vic3lzdGVtLCBhbmQgdXBkYXRlIGl0IGluIHRoZSBzYW1lIGNoYW5nZSBpZiBiZWhhdmlvciBjaGFuZ2VzLgozLiBgQ09OVFJJQlVUSU5HLm1kYCDigJQgYXJjaGl0ZWN0dXJlIG92ZXJ2aWV3IGFuZCBjb2RpbmcgZ3VpZGVsaW5lcy4KNC4gYGRvY3MvU1RZTEVfR1VJREUubWRgIOKAlCBjb21tZW50IGNvbnZlbnRpb25zLgoKQ29tbWl0IHBvbGljeTogZG8gbm90IGF1dG8tY29tbWl0OyB0aGUgdXNlciByZXZpZXdzIGV2ZXJ5IGNoYW5nZSBiZWZvcmUgaXQgbGFuZHMuCg==
+# ShaftSchematic – AI Agent Instructions
+
+The project's conventions and critical invariants live in **one** file: `CLAUDE.md` at the
+repo root. Read it in full before editing anything; every rule in it applies to any coding
+agent. This file is deliberately only a pointer — a second copy of the rules drifted from the
+first within weeks, and a rule present in one copy only is a rule half the agents never see.
+
+Authoritative sources, in order:
+
+1. `CLAUDE.md` — project conventions and critical invariants (mm-canonical model, unit
+   conversion only at the UI edge, the golden rule that user inputs are never rewritten,
+   add-dialog / carousel-card parity, reference-only features, draw-both-sites rules).
+2. `docs/contracts/INDEX.md` — per-subsystem contract docs. Read the relevant one before
+   editing a subsystem, and update it in the same change if behavior changes.
+3. `CONTRIBUTING.md` — architecture overview and coding guidelines.
+4. `docs/STYLE_GUIDE.md` — comment conventions.
+
+Commit policy: do not auto-commit; the user reviews every change before it lands.

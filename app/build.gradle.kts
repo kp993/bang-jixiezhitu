@@ -1,1 +1,231 @@
-cGx1Z2lucyB7CiAgICBhbGlhcyhsaWJzLnBsdWdpbnMuYW5kcm9pZC5hcHBsaWNhdGlvbikKICAgIGFsaWFzKGxpYnMucGx1Z2lucy5rb3RsaW4uYW5kcm9pZCkKICAgIGFsaWFzKGxpYnMucGx1Z2lucy5rb3RsaW4uY29tcG9zZSkKICAgIGFsaWFzKGxpYnMucGx1Z2lucy5rb3RsaW4uc2VyaWFsaXphdGlvbikKfQoKLy8gRmlyZWJhc2UgaXMgb3B0aW9uYWwgY29uZmlndXJhdGlvbi4gYGFwcC9nb29nbGUtc2VydmljZXMuanNvbmAgYmVsb25ncyB0byB0aGUgRmlyZWJhc2UgcHJvamVjdAovLyBhbmQgaXMgZGVsaWJlcmF0ZWx5IG5vdCBpbiB0aGUgcmVwbyAoc2VlIC5naXRpZ25vcmUpOyBDSSBtYXRlcmlhbGl6ZXMgaXQgZnJvbSBhIHNlY3JldC4gQXBwbHlpbmcKLy8gdGhlIHR3byBHb29nbGUgcGx1Z2lucyB1bmNvbmRpdGlvbmFsbHkgd291bGQgZmFpbCBldmVyeSBidWlsZCB0aGF0IGhhcyBubyBqc29uIOKAlCBpbmNsdWRpbmcgZXZlcnkKLy8gY2xvbmUgYW55Ym9keSBtYWtlcyDigJQgc28gdGhleSBhcmUgYXBwbGllZCBvbmx5IHdoZW4gdGhlIGZpbGUgaXMgYWN0dWFsbHkgaGVyZS4gVGhlIENyYXNobHl0aWNzCi8vIFNESyBpdHNlbGYgaXMgYSBwbGFpbiBkZXBlbmRlbmN5OiB3aXRob3V0IGEganNvbiwgRmlyZWJhc2VBcHAgbmV2ZXIgaW5pdGlhbGl6ZXMgYW5kCi8vIGB1dGlsL0NyYXNoUmVwb3J0ZXJgIG5vLW9wcy4KaWYgKGZpbGUoImdvb2dsZS1zZXJ2aWNlcy5qc29uIikuZXhpc3RzKCkpIHsKICAgIGFwcGx5KHBsdWdpbiA9ICJjb20uZ29vZ2xlLmdtcy5nb29nbGUtc2VydmljZXMiKQogICAgYXBwbHkocGx1Z2luID0gImNvbS5nb29nbGUuZmlyZWJhc2UuY3Jhc2hseXRpY3MiKQp9Cgp2YWwgZ2l0U2hhOiBTdHJpbmcgPSB0cnkgewogICAgcHJvdmlkZXJzLmV4ZWMgewogICAgICAgIGNvbW1hbmRMaW5lKCJnaXQiLCAicmV2LXBhcnNlIiwgIi0tc2hvcnQiLCAiSEVBRCIpCiAgICB9LnN0YW5kYXJkT3V0cHV0LmFzVGV4dC5nZXQoKS50cmltKCkKfSBjYXRjaCAoXzogRXhjZXB0aW9uKSB7ICJ1bmtub3duIiB9Cgp2YWwgZ2l0Q291bnQ6IEludCA9IHRyeSB7CiAgICBwcm92aWRlcnMuZXhlYyB7CiAgICAgICAgY29tbWFuZExpbmUoImdpdCIsICJyZXYtbGlzdCIsICItLWNvdW50IiwgIkhFQUQiKQogICAgfS5zdGFuZGFyZE91dHB1dC5hc1RleHQuZ2V0KCkudHJpbSgpLnRvSW50KCkKfSBjYXRjaCAoXzogRXhjZXB0aW9uKSB7IDEgfQoKLy8gQSBzaGFsbG93IGNsb25lIHJlcG9ydHMgYSBjb21taXQgY291bnQgb2YgMSwgd2hpY2ggc2lsZW50bHkgZnJlZXplcyB0aGUgdmVyc2lvbgovLyBhdCB2ZXJzaW9uQmFzZSArIDEgZm9yIGV2ZXJ5IGRpc3RyaWJ1dGVkIGJ1aWxkLiBDSSBtdXN0IGNoZWNrIG91dCB3aXRoCi8vIGZldGNoLWRlcHRoOiAwIChzZWUgLmdpdGh1Yi93b3JrZmxvd3MvZGlzdHJpYnV0ZS55bWwpOyBmYWlsIGxvdWRseSBpZiBpdCBkaWRuJ3QuCnZhbCBpc1NoYWxsb3dDbG9uZTogQm9vbGVhbiA9IHRyeSB7CiAgICBwcm92aWRlcnMuZXhlYyB7CiAgICAgICAgY29tbWFuZExpbmUoImdpdCIsICJyZXYtcGFyc2UiLCAiLS1pcy1zaGFsbG93LXJlcG9zaXRvcnkiKQogICAgfS5zdGFuZGFyZE91dHB1dC5hc1RleHQuZ2V0KCkudHJpbSgpID09ICJ0cnVlIgp9IGNhdGNoIChfOiBFeGNlcHRpb24pIHsgZmFsc2UgfQoKaWYgKGlzU2hhbGxvd0Nsb25lICYmIFN5c3RlbS5nZXRlbnYoIkNJIikgPT0gInRydWUiKSB7CiAgICB0aHJvdyBHcmFkbGVFeGNlcHRpb24oCiAgICAgICAgIlNoYWxsb3cgZ2l0IGNsb25lIGluIENJOiB2ZXJzaW9uQ29kZSB3b3VsZCBiZSBzdHVjayBhdCB2ZXJzaW9uQmFzZSArIDEuICIgKwogICAgICAgICAgICAiVXNlIGZldGNoLWRlcHRoOiAwIGluIHRoZSBjaGVja291dCBzdGVwLiIKICAgICkKfQoKLy8gTWFudWFsIHZlcnNpb24gZmxvb3IuIGdpdENvdW50IGFsb25lIGNhbiBzaHJpbmsgKGdpdCBhYnNlbnQgZmFsbHMgYmFjayB0byAxKSwKLy8gd2hpY2ggZGlzdHJpYnV0aW9uIGNoYW5uZWxzIHJlamVjdCBhcyBhIGRvd25ncmFkZS4KLy8gQnVtcCB0aGlzIHdoZW4gYSBkaXN0cmlidXRlZCBidWlsZCBtdXN0IHN1cGVyc2VkZSBhbGwgcHJldmlvdXNseSBpbnN0YWxsZWQgb25lcy4KdmFsIHZlcnNpb25CYXNlID0gMzIwCgphbmRyb2lkIHsKICAgIG5hbWVzcGFjZSA9ICJjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYyIKICAgIGNvbXBpbGVTZGsgPSAzNgoKICAgIHNpZ25pbmdDb25maWdzIHsKICAgICAgICAvLyBTaGFyZWQgZGVidWcga2V5c3RvcmUg4oCUIGNvbW1pdHRlZCB0byByZXBvIHNvIGFsbCBtYWNoaW5lcyBzaWduIHdpdGggdGhlIHNhbWUga2V5LgogICAgICAgIC8vIEFuZHJvaWQgd2lsbCB0cmVhdCBpbnN0YWxscyBmcm9tIGFueSBtYWNoaW5lIGFzIHVwZGF0ZXMgcmF0aGVyIHRoYW4gcmVpbnN0YWxscy4KICAgICAgICAvLyBEZWJ1ZyBrZXlzdG9yZSBjcmVkZW50aWFscyBhcmUgcHVibGljIGtub3dsZWRnZSBhbmQgbm90IHNlbnNpdGl2ZS4KICAgICAgICBjcmVhdGUoInNoYXJlZCIpIHsKICAgICAgICAgICAgc3RvcmVGaWxlID0gZmlsZSgiLi4vZGVidWcua2V5c3RvcmUiKQogICAgICAgICAgICBzdG9yZVBhc3N3b3JkID0gImFuZHJvaWQiCiAgICAgICAgICAgIGtleUFsaWFzID0gImFuZHJvaWRkZWJ1Z2tleSIKICAgICAgICAgICAga2V5UGFzc3dvcmQgPSAiYW5kcm9pZCIKICAgICAgICB9CiAgICB9CgogICAgZGVmYXVsdENvbmZpZyB7CiAgICAgICAgYXBwbGljYXRpb25JZCA9ICJjb20uYmFuZy5qaXhpZXpoaXR1IgogICAgICAgIG1pblNkayA9IDI4CiAgICAgICAgdGFyZ2V0U2RrID0gMzYKICAgICAgICB2ZXJzaW9uQ29kZSA9IHZlcnNpb25CYXNlICsgZ2l0Q291bnQKICAgICAgICB2ZXJzaW9uTmFtZSA9ICIxLjMuJHt2ZXJzaW9uQmFzZSArIGdpdENvdW50fSIKICAgICAgICBidWlsZENvbmZpZ0ZpZWxkKCJTdHJpbmciLCAiR0lUX1NIQSIsICJcIiRnaXRTaGFcIiIpCgogICAgICAgIHRlc3RJbnN0cnVtZW50YXRpb25SdW5uZXIgPSAiYW5kcm9pZHgudGVzdC5ydW5uZXIuQW5kcm9pZEpVbml0UnVubmVyIgogICAgfQoKICAgIGJ1aWxkVHlwZXMgewogICAgICAgIGRlYnVnIHsKICAgICAgICAgICAgc2lnbmluZ0NvbmZpZyA9IHNpZ25pbmdDb25maWdzLmdldEJ5TmFtZSgic2hhcmVkIikKICAgICAgICB9CiAgICAgICAgcmVsZWFzZSB7CiAgICAgICAgICAgIHNpZ25pbmdDb25maWcgPSBzaWduaW5nQ29uZmlncy5nZXRCeU5hbWUoInNoYXJlZCIpCiAgICAgICAgICAgIGlzTWluaWZ5RW5hYmxlZCA9IGZhbHNlCiAgICAgICAgICAgIHByb2d1YXJkRmlsZXMoCiAgICAgICAgICAgICAgICBnZXREZWZhdWx0UHJvZ3VhcmRGaWxlKCJwcm9ndWFyZC1hbmRyb2lkLW9wdGltaXplLnR4dCIpLAogICAgICAgICAgICAgICAgInByb2d1YXJkLXJ1bGVzLnBybyIKICAgICAgICAgICAgKQogICAgICAgIH0KICAgIH0KCiAgICBjb21waWxlT3B0aW9ucyB7CiAgICAgICAgc291cmNlQ29tcGF0aWJpbGl0eSA9IEphdmFWZXJzaW9uLlZFUlNJT05fMTcKICAgICAgICB0YXJnZXRDb21wYXRpYmlsaXR5ID0gSmF2YVZlcnNpb24uVkVSU0lPTl8xNwogICAgfQoKICAgIC8vIEtvdGxpbiB0YXJnZXQgaXMgY29uZmlndXJlZCB2aWEga290bGluIHsgY29tcGlsZXJPcHRpb25zIHsgLi4uIH0gfSBiZWxvdy4KCiAgICBidWlsZEZlYXR1cmVzIHsKICAgICAgICBjb21wb3NlID0gdHJ1ZQogICAgICAgIGJ1aWxkQ29uZmlnID0gdHJ1ZQogICAgfQogICAgLy8gTm8gY29tcG9zZU9wdGlvbnMgd2l0aCBLb3RsaW4gMi54CgogICAgdGVzdE9wdGlvbnMgewogICAgICAgIHVuaXRUZXN0cyB7CiAgICAgICAgICAgIC8vIFJvYm9sZWN0cmljIG5lZWRzIHJlYWwgbWVyZ2VkIHJlc291cmNlcyBhbmQgYSByZWFsIG1hbmlmZXN0IHRvIGluZmxhdGUgdGhlCiAgICAgICAgICAgIC8vIGhvc3QgYWN0aXZpdHkgdGhhdCBDb21wb3NlIFVJIHRlc3RzIHJlbmRlciBpbnRvLgogICAgICAgICAgICBpc0luY2x1ZGVBbmRyb2lkUmVzb3VyY2VzID0gdHJ1ZQogICAgICAgICAgICAvLyBNYW51YWxBc3NldHNUZXN0IGZpbmdlcnByaW50cyB0aGUgbWFudWFsJ3Mgc291cmNlczsgZGVjbGFyaW5nIHRoZW0gYXMgaW5wdXRzCiAgICAgICAgICAgIC8vIHJlLXJ1bnMgaXQgYWZ0ZXIgYW4gZWRpdCB1bmRlciBkb2NzL21hbnVhbC8gaW5zdGVhZCBvZiByZXBvcnRpbmcgdXAgdG8gZGF0ZS4KICAgICAgICAgICAgYWxsIHsgdGVzdCAtPgogICAgICAgICAgICAgICAgdGVzdC5pbnB1dHMuZmlsZXMoCiAgICAgICAgICAgICAgICAgICAgZmlsZVRyZWUocm9vdFByb2plY3QuZmlsZSgiZG9jcy9tYW51YWwiKSkgewogICAgICAgICAgICAgICAgICAgICAgICBpbmNsdWRlKCJzcmMvKioiLCAiZmlndXJlcy8qLnBuZyIsICJzdHlsZS5jc3MiLCAid2ViLmNzcyIsICJidWlsZC5weSIpCiAgICAgICAgICAgICAgICAgICAgfSwKICAgICAgICAgICAgICAgICkud2l0aFByb3BlcnR5TmFtZSgibWFudWFsU291cmNlcyIpLndpdGhQYXRoU2Vuc2l0aXZpdHkoUGF0aFNlbnNpdGl2aXR5LlJFTEFUSVZFKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQp9Cgprb3RsaW4gewogICAgY29tcGlsZXJPcHRpb25zIHsKICAgICAgICBqdm1UYXJnZXQuc2V0KG9yZy5qZXRicmFpbnMua290bGluLmdyYWRsZS5kc2wuSnZtVGFyZ2V0LkpWTV8xNykKICAgIH0KfQoKZGVwZW5kZW5jaWVzIHsKICAgIC8vIC0tLSBQbGF0Zm9ybS1mcmVlIGNvcmUgKG1vZGVsLCBnZW9tZXRyeSwgZG9jdW1lbnQgY29kZWMsIGZvcm1hdHRpbmcpIOKAlCBLb3RsaW4gTXVsdGlwbGF0Zm9ybS4KICAgIGltcGxlbWVudGF0aW9uKHByb2plY3QoIjpzaGFyZWQiKSkKCiAgICAvLyAtLS0gQ29yZSAvIEFwcENvbXBhdCAoaWYgeW91IHN0aWxsIHVzZSBhbnkgVmlldy1iYXNlZCBzY3JlZW5zKQogICAgaW1wbGVtZW50YXRpb24obGlicy5hbmRyb2lkeC5hcHBjb21wYXQpCiAgICBpbXBsZW1lbnRhdGlvbihsaWJzLmFuZHJvaWR4LmNvcmUua3R4KQoKICAgIC8vIC0tLSBBY3Rpdml0eSAvIExpZmVjeWNsZQogICAgaW1wbGVtZW50YXRpb24obGlicy5hbmRyb2lkeC5hY3Rpdml0eS5jb21wb3NlKQogICAgaW1wbGVtZW50YXRpb24obGlicy5hbmRyb2lkeC5saWZlY3ljbGUucnVudGltZS5jb21wb3NlKQogICAgaW1wbGVtZW50YXRpb24obGlicy5hbmRyb2lkeC5hY3Rpdml0eS5rdHgpICAgICAgICAgICAgICAgLy8gZm9yIHZpZXdNb2RlbHMoKQogICAgaW1wbGVtZW50YXRpb24obGlicy5hbmRyb2lkeC5saWZlY3ljbGUucnVudGltZS5rdHgpCiAgICBpbXBsZW1lbnRhdGlvbihsaWJzLmtvdGxpbnguY29yb3V0aW5lcy5hbmRyb2lkKQogICAgaW1wbGVtZW50YXRpb24obGlicy5rb3RsaW54LnNlcmlhbGl6YXRpb24uanNvbikKICAgIGltcGxlbWVudGF0aW9uKGxpYnMuYW5kcm9pZHguZGF0YXN0b3JlLnByZWZlcmVuY2VzKQoKICAgIC8vIENvbXBvc2UgQk9NIGNvbnRyb2xzIHZlcnNpb25zIG9mIENvbXBvc2UgYXJ0aWZhY3RzIGJlbG93CiAgICBpbXBsZW1lbnRhdGlvbihwbGF0Zm9ybShsaWJzLmFuZHJvaWR4LmNvbXBvc2UuYm9tKSkKCiAgICAvLyBDb21wb3NlIFVJCiAgICBpbXBsZW1lbnRhdGlvbihsaWJzLmFuZHJvaWR4LmNvbXBvc2UudWkpCiAgICBpbXBsZW1lbnRhdGlvbihsaWJzLmFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MpCiAgICBpbXBsZW1lbnRhdGlvbihsaWJzLmFuZHJvaWR4LmNvbXBvc2UudWkudG9vbGluZy5wcmV2aWV3KQogICAgaW1wbGVtZW50YXRpb24obGlicy5hbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMykKICAgIGltcGxlbWVudGF0aW9uKGxpYnMuYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbC5pY29ucy5leHRlbmRlZCkKICAgIGltcGxlbWVudGF0aW9uKGxpYnMuYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uKQogICAgaW1wbGVtZW50YXRpb24obGlicy5hbmRyb2lkeC5uYXZpZ2F0aW9uLmNvbXBvc2UpCgogICAgLy8gTWF0ZXJpYWwgKFZpZXcgc3lzdGVtKSDigJQgb25seSBpZiB5b3UgYWN0dWFsbHkgdXNlIFZpZXdzOyBvdGhlcndpc2UgeW91IGNhbiByZW1vdmUKICAgIGltcGxlbWVudGF0aW9uKGxpYnMubWF0ZXJpYWwpCgogICAgLy8gLS0tIENyYXNoIHJlcG9ydGluZy4gVW5jb25kaXRpb25hbDogdGhlIGNsYXNzZXMgbXVzdCBjb21waWxlIGFuZCBsaW5rIG9uIGV2ZXJ5IGJ1aWxkLgogICAgLy8gV2hldGhlciB0aGV5IGRvIGFueXRoaW5nIGlzIGRlY2lkZWQgYXQgcnVudGltZSBieSBDcmFzaFJlcG9ydGVyIChGaXJlYmFzZSBpbml0aWFsaXplZCBvciBub3QpLgogICAgaW1wbGVtZW50YXRpb24ocGxhdGZvcm0obGlicy5maXJlYmFzZS5ib20pKQogICAgaW1wbGVtZW50YXRpb24obGlicy5maXJlYmFzZS5jcmFzaGx5dGljcykKCiAgICAvLyAtLS0gRGVidWcgLyBUb29saW5nCiAgICBkZWJ1Z0ltcGxlbWVudGF0aW9uKGxpYnMuYW5kcm9pZHguY29tcG9zZS51aS50b29saW5nKQogICAgZGVidWdJbXBsZW1lbnRhdGlvbihsaWJzLmFuZHJvaWR4LmNvbXBvc2UudWkudGVzdC5tYW5pZmVzdCkKCiAgICAvLyAtLS0gVGVzdAogICAgdGVzdEltcGxlbWVudGF0aW9uKGxpYnMuanVuaXQpCgogICAgLy8gQ29tcG9zZSBVSSB0ZXN0cyBydW4gb24gdGhlIEpWTSB1bmRlciBSb2JvbGVjdHJpYyDigJQgbm8gZGV2aWNlLCBubyBlbXVsYXRvciwgc28gdGhleQogICAgLy8gcnVuIGluIENJIGFsb25nc2lkZSB0aGUgcGxhaW4gdW5pdCB0ZXN0cy4gU2VlIGB0ZXN0T3B0aW9uc2AgYmVsb3cuCiAgICB0ZXN0SW1wbGVtZW50YXRpb24obGlicy5yb2JvbGVjdHJpYykKICAgIHRlc3RJbXBsZW1lbnRhdGlvbihsaWJzLmFuZHJvaWR4Lmp1bml0KQogICAgdGVzdEltcGxlbWVudGF0aW9uKHBsYXRmb3JtKGxpYnMuYW5kcm9pZHguY29tcG9zZS5ib20pKQogICAgdGVzdEltcGxlbWVudGF0aW9uKGxpYnMuYW5kcm9pZHguY29tcG9zZS51aS50ZXN0Lmp1bml0NCkKICAgIC8vIHVpLXRlc3QtbWFuaWZlc3QgKHRoZSBlbXB0eSBDb21wb25lbnRBY3Rpdml0eSB0aGVzZSB0ZXN0cyBob3N0IGludG8pIGFscmVhZHkgY29tZXMgaW4KICAgIC8vIHZpYSBkZWJ1Z0ltcGxlbWVudGF0aW9uIGFib3ZlOyB0ZXN0RGVidWdVbml0VGVzdCBwaWNrcyBpdCB1cCBmcm9tIHRoZSBkZWJ1ZyB2YXJpYW50LgoKICAgIGFuZHJvaWRUZXN0SW1wbGVtZW50YXRpb24obGlicy5hbmRyb2lkeC5qdW5pdCkKICAgIGFuZHJvaWRUZXN0SW1wbGVtZW50YXRpb24obGlicy5hbmRyb2lkeC5lc3ByZXNzby5jb3JlKQogICAgYW5kcm9pZFRlc3RJbXBsZW1lbnRhdGlvbihwbGF0Zm9ybShsaWJzLmFuZHJvaWR4LmNvbXBvc2UuYm9tKSkKICAgIGFuZHJvaWRUZXN0SW1wbGVtZW50YXRpb24obGlicy5hbmRyb2lkeC5jb21wb3NlLnVpLnRlc3QuanVuaXQ0KQp9CgovLyDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIAKLy8gU2FmZXR5IGd1YXJkOiBwcmV2ZW50IGFjY2lkZW50YWwgb24tZGV2aWNlIGluc3RydW1lbnRhdGlvbiB0ZXN0IHJ1bnMKLy8KLy8gUmF0aW9uYWxlOgovLyBSdW5uaW5nIGNvbm5lY3RlZCBpbnN0cnVtZW50YXRpb24gdGVzdHMgKGUuZy4gYGNvbm5lY3RlZEFuZHJvaWRUZXN0YCkgb24gYQovLyBwZXJzb25hbCBkZXZpY2UgY2FuIHVuaW5zdGFsbC9yZWluc3RhbGwgdGhlIGFwcCBhbmQgd2lwZSBpdHMgaW50ZXJuYWwgc3RvcmFnZS4KLy8gV2UgbWFrZSB0aGVzZSB0YXNrcyBvcHQtaW4uCi8vCi8vIE9wdC1pbiB2aWEgb25lIG9mOgovLyAgIC0gYC1QYWxsb3dDb25uZWN0ZWRBbmRyb2lkVGVzdHM9dHJ1ZWAKLy8gICAtIGVudiB2YXIgYEFMTE9XX0NPTk5FQ1RFRF9BTkRST0lEX1RFU1RTPTFgCi8vCi8vIFRoaXMgZG9lcyBOT1QgYWZmZWN0IG5vcm1hbCBkZWJ1ZyBidWlsZHMgKGBhc3NlbWJsZURlYnVnYCwgQW5kcm9pZCBTdHVkaW8gUnVuKS4KLy8g4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSACmdyYWRsZS50YXNrR3JhcGgud2hlblJlYWR5KAogICAgb2JqZWN0IDogZ3Jvb3Z5LmxhbmcuQ2xvc3VyZTxVbml0Pih0aGlzKSB7CiAgICAgICAgQFN1cHByZXNzKCJ1bnVzZWQiKQogICAgICAgIGZ1biBkb0NhbGwoZ3JhcGg6IG9yZy5ncmFkbGUuYXBpLmV4ZWN1dGlvbi5UYXNrRXhlY3V0aW9uR3JhcGgpIHsKICAgICAgICAgICAgdmFsIHdpbGxSdW5Db25uZWN0ZWRUZXN0cyA9IGdyYXBoLmFsbFRhc2tzLmFueSB7IHRhc2s6IG9yZy5ncmFkbGUuYXBpLlRhc2sgLT4KICAgICAgICAgICAgICAgIHZhbCBuYW1lID0gdGFzay5uYW1lCiAgICAgICAgICAgICAgICAvLyBUeXBpY2FsIHRhc2tzOiBjb25uZWN0ZWRBbmRyb2lkVGVzdCwgY29ubmVjdGVkRGVidWdBbmRyb2lkVGVzdCwgY29ubmVjdGVkQ2hlY2sKICAgICAgICAgICAgICAgIG5hbWUuZXF1YWxzKCJjb25uZWN0ZWRBbmRyb2lkVGVzdCIsIGlnbm9yZUNhc2UgPSB0cnVlKSB8fAogICAgICAgICAgICAgICAgICAgIG5hbWUuZXF1YWxzKCJjb25uZWN0ZWRDaGVjayIsIGlnbm9yZUNhc2UgPSB0cnVlKSB8fAogICAgICAgICAgICAgICAgICAgIChuYW1lLmNvbnRhaW5zKCJjb25uZWN0ZWQiLCBpZ25vcmVDYXNlID0gdHJ1ZSkgJiYgbmFtZS5jb250YWlucygiQW5kcm9pZFRlc3QiLCBpZ25vcmVDYXNlID0gdHJ1ZSkpCiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIGlmICh3aWxsUnVuQ29ubmVjdGVkVGVzdHMpIHsKICAgICAgICAgICAgICAgIHZhbCBhbGxvd1Byb3AgPSAocHJvamVjdC5maW5kUHJvcGVydHkoImFsbG93Q29ubmVjdGVkQW5kcm9pZFRlc3RzIikgYXMgU3RyaW5nPykKICAgICAgICAgICAgICAgIHZhbCBhbGxvdyA9IGFsbG93UHJvcC5lcXVhbHMoInRydWUiLCBpZ25vcmVDYXNlID0gdHJ1ZSkgfHwKICAgICAgICAgICAgICAgICAgICAoU3lzdGVtLmdldGVudigiQUxMT1dfQ09OTkVDVEVEX0FORFJPSURfVEVTVFMiKSA9PSAiMSIpCgogICAgICAgICAgICAgICAgaWYgKCFhbGxvdykgewogICAgICAgICAgICAgICAgICAgIHRocm93IEdyYWRsZUV4Y2VwdGlvbigKICAgICAgICAgICAgICAgICAgICAgICAgIkJsb2NrZWQgY29ubmVjdGVkLWRldmljZSBpbnN0cnVtZW50YXRpb24gdGVzdHMgYnkgZGVmYXVsdC4gIiArCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAiVGhlc2UgY2FuIHVuaW5zdGFsbC9yZWluc3RhbGwgdGhlIGFwcCBhbmQgd2lwZSBpbnRlcm5hbCBzYXZlcy4gIiArCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAiVG8gcnVuIGFueXdheSwgcGFzcyAtUGFsbG93Q29ubmVjdGVkQW5kcm9pZFRlc3RzPXRydWUgIiArCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAib3Igc2V0IEFMTE9XX0NPTk5FQ1RFRF9BTkRST0lEX1RFU1RTPTEuIgogICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KKQo=
+plugins {
+    alias(libs.plugins.android.application)
+    alias(libs.plugins.kotlin.android)
+    alias(libs.plugins.kotlin.compose)
+    alias(libs.plugins.kotlin.serialization)
+}
+
+// Firebase is optional configuration. `app/google-services.json` belongs to the Firebase project
+// and is deliberately not in the repo (see .gitignore); CI materializes it from a secret. Applying
+// the two Google plugins unconditionally would fail every build that has no json — including every
+// clone anybody makes — so they are applied only when the file is actually here. The Crashlytics
+// SDK itself is a plain dependency: without a json, FirebaseApp never initializes and
+// `util/CrashReporter` no-ops.
+if (file("google-services.json").exists()) {
+    apply(plugin = "com.google.gms.google-services")
+    apply(plugin = "com.google.firebase.crashlytics")
+}
+
+val gitSha: String = try {
+    providers.exec {
+        commandLine("git", "rev-parse", "--short", "HEAD")
+    }.standardOutput.asText.get().trim()
+} catch (_: Exception) { "unknown" }
+
+val gitCount: Int = try {
+    providers.exec {
+        commandLine("git", "rev-list", "--count", "HEAD")
+    }.standardOutput.asText.get().trim().toInt()
+} catch (_: Exception) { 1 }
+
+// A shallow clone reports a commit count of 1, which silently freezes the version
+// at versionBase + 1 for every distributed build. CI must check out with
+// fetch-depth: 0 (see .github/workflows/distribute.yml); fail loudly if it didn't.
+val isShallowClone: Boolean = try {
+    providers.exec {
+        commandLine("git", "rev-parse", "--is-shallow-repository")
+    }.standardOutput.asText.get().trim() == "true"
+} catch (_: Exception) { false }
+
+if (isShallowClone && System.getenv("CI") == "true") {
+    throw GradleException(
+        "Shallow git clone in CI: versionCode would be stuck at versionBase + 1. " +
+            "Use fetch-depth: 0 in the checkout step."
+    )
+}
+
+// Manual version floor. gitCount alone can shrink (git absent falls back to 1),
+// which distribution channels reject as a downgrade.
+// Bump this when a distributed build must supersede all previously installed ones.
+val versionBase = 320
+
+android {
+    namespace = "com.android.shaftschematic"
+    compileSdk = 36
+
+    signingConfigs {
+        // Shared debug keystore — committed to repo so all machines sign with the same key.
+        // Android will treat installs from any machine as updates rather than reinstalls.
+        // Debug keystore credentials are public knowledge and not sensitive.
+        create("shared") {
+            storeFile = file("../debug.keystore")
+            storePassword = "android"
+            keyAlias = "androiddebugkey"
+            keyPassword = "android"
+        }
+    }
+
+    defaultConfig {
+        applicationId = "com.bang.jixiezhitu"
+        minSdk = 28
+        targetSdk = 36
+        versionCode = versionBase + gitCount
+        versionName = "1.3.${versionBase + gitCount}"
+        buildConfigField("String", "GIT_SHA", "\"$gitSha\"")
+
+        testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    buildTypes {
+        debug {
+            signingConfig = signingConfigs.getByName("shared")
+        }
+        release {
+            signingConfig = signingConfigs.getByName("shared")
+            isMinifyEnabled = false
+            proguardFiles(
+                getDefaultProguardFile("proguard-android-optimize.txt"),
+                "proguard-rules.pro"
+            )
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+
+    // Kotlin target is configured via kotlin { compilerOptions { ... } } below.
+
+    buildFeatures {
+        compose = true
+        buildConfig = true
+    }
+    // No composeOptions with Kotlin 2.x
+
+    testOptions {
+        unitTests {
+            // Robolectric needs real merged resources and a real manifest to inflate the
+            // host activity that Compose UI tests render into.
+            isIncludeAndroidResources = true
+            // ManualAssetsTest fingerprints the manual's sources; declaring them as inputs
+            // re-runs it after an edit under docs/manual/ instead of reporting up to date.
+            all { test ->
+                test.inputs.files(
+                    fileTree(rootProject.file("docs/manual")) {
+                        include("src/**", "figures/*.png", "style.css", "web.css", "build.py")
+                    },
+                ).withPropertyName("manualSources").withPathSensitivity(PathSensitivity.RELATIVE)
+            }
+        }
+    }
+}
+
+kotlin {
+    compilerOptions {
+        jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17)
+    }
+}
+
+dependencies {
+    // --- Platform-free core (model, geometry, document codec, formatting) — Kotlin Multiplatform.
+    implementation(project(":shared"))
+
+    // --- Core / AppCompat (if you still use any View-based screens)
+    implementation(libs.androidx.appcompat)
+    implementation(libs.androidx.core.ktx)
+
+    // --- Activity / Lifecycle
+    implementation(libs.androidx.activity.compose)
+    implementation(libs.androidx.lifecycle.runtime.compose)
+    implementation(libs.androidx.activity.ktx)               // for viewModels()
+    implementation(libs.androidx.lifecycle.runtime.ktx)
+    implementation(libs.kotlinx.coroutines.android)
+    implementation(libs.kotlinx.serialization.json)
+    implementation(libs.androidx.datastore.preferences)
+
+    // Compose BOM controls versions of Compose artifacts below
+    implementation(platform(libs.androidx.compose.bom))
+
+    // Compose UI
+    implementation(libs.androidx.compose.ui)
+    implementation(libs.androidx.compose.ui.graphics)
+    implementation(libs.androidx.compose.ui.tooling.preview)
+    implementation(libs.androidx.compose.material3)
+    implementation(libs.androidx.compose.material.icons.extended)
+    implementation(libs.androidx.compose.foundation)
+    implementation(libs.androidx.navigation.compose)
+
+    // Material (View system) — only if you actually use Views; otherwise you can remove
+    implementation(libs.material)
+
+    // --- Crash reporting. Unconditional: the classes must compile and link on every build.
+    // Whether they do anything is decided at runtime by CrashReporter (Firebase initialized or not).
+    implementation(platform(libs.firebase.bom))
+    implementation(libs.firebase.crashlytics)
+
+    // --- Debug / Tooling
+    debugImplementation(libs.androidx.compose.ui.tooling)
+    debugImplementation(libs.androidx.compose.ui.test.manifest)
+
+    // --- Test
+    testImplementation(libs.junit)
+
+    // Compose UI tests run on the JVM under Robolectric — no device, no emulator, so they
+    // run in CI alongside the plain unit tests. See `testOptions` below.
+    testImplementation(libs.robolectric)
+    testImplementation(libs.androidx.junit)
+    testImplementation(platform(libs.androidx.compose.bom))
+    testImplementation(libs.androidx.compose.ui.test.junit4)
+    // ui-test-manifest (the empty ComponentActivity these tests host into) already comes in
+    // via debugImplementation above; testDebugUnitTest picks it up from the debug variant.
+
+    androidTestImplementation(libs.androidx.junit)
+    androidTestImplementation(libs.androidx.espresso.core)
+    androidTestImplementation(platform(libs.androidx.compose.bom))
+    androidTestImplementation(libs.androidx.compose.ui.test.junit4)
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// Safety guard: prevent accidental on-device instrumentation test runs
+//
+// Rationale:
+// Running connected instrumentation tests (e.g. `connectedAndroidTest`) on a
+// personal device can uninstall/reinstall the app and wipe its internal storage.
+// We make these tasks opt-in.
+//
+// Opt-in via one of:
+//   - `-PallowConnectedAndroidTests=true`
+//   - env var `ALLOW_CONNECTED_ANDROID_TESTS=1`
+//
+// This does NOT affect normal debug builds (`assembleDebug`, Android Studio Run).
+// ─────────────────────────────────────────────────────────────────────────────
+gradle.taskGraph.whenReady(
+    object : groovy.lang.Closure<Unit>(this) {
+        @Suppress("unused")
+        fun doCall(graph: org.gradle.api.execution.TaskExecutionGraph) {
+            val willRunConnectedTests = graph.allTasks.any { task: org.gradle.api.Task ->
+                val name = task.name
+                // Typical tasks: connectedAndroidTest, connectedDebugAndroidTest, connectedCheck
+                name.equals("connectedAndroidTest", ignoreCase = true) ||
+                    name.equals("connectedCheck", ignoreCase = true) ||
+                    (name.contains("connected", ignoreCase = true) && name.contains("AndroidTest", ignoreCase = true))
+            }
+
+            if (willRunConnectedTests) {
+                val allowProp = (project.findProperty("allowConnectedAndroidTests") as String?)
+                val allow = allowProp.equals("true", ignoreCase = true) ||
+                    (System.getenv("ALLOW_CONNECTED_ANDROID_TESTS") == "1")
+
+                if (!allow) {
+                    throw GradleException(
+                        "Blocked connected-device instrumentation tests by default. " +
+                            "These can uninstall/reinstall the app and wipe internal saves. " +
+                            "To run anyway, pass -PallowConnectedAndroidTests=true " +
+                            "or set ALLOW_CONNECTED_ANDROID_TESTS=1."
+                    )
+                }
+            }
+        }
+    }
+)

@@ -1,1 +1,77 @@
-IyA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0KIyBHcmFkbGUgLyBCdWlsZCBvdXRwdXQKIyA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0KLmdyYWRsZS8KYnVpbGQvCiovYnVpbGQvCiFncmFkbGUvd3JhcHBlci9ncmFkbGUtd3JhcHBlci5qYXIKCiMgTG9jYWwgY29uZmlndXJhdGlvbiAobWFjaGluZS1zcGVjaWZpYykKbG9jYWwucHJvcGVydGllcwoKIyA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0KIyBJREUgLyBQcm9qZWN0IGZpbGVzCiMgPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09Ci5pZGVhLwoqLmltbAoKIyAoT3B0aW9uYWwgZmluZXItZ3JhaW5lZCAuaWRlYSBpZ25vcmVzIGlmIHlvdSBwcmVmZXIpCiMgLmlkZWEvY2FjaGVzLwojIC5pZGVhL2xpYnJhcmllcy8KIyAuaWRlYS9tb2R1bGVzLnhtbAojIC5pZGVhL3dvcmtzcGFjZS54bWwKIyAuaWRlYS9uYXZFZGl0b3IueG1sCiMgLmlkZWEvYXNzZXRXaXphcmRTZXR0aW5ncy54bWwKCiMgPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09CiMgQW5kcm9pZCBTdHVkaW8gc3BlY2lmaWNzCiMgPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09CmNhcHR1cmVzLwouZXh0ZXJuYWxOYXRpdmVCdWlsZC8KLmN4eC8KCiMgPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09CiMgQXJ0aWZhY3RzICh3ZSBkb24ndCBjb21taXQgYnVpbHQgYXBwcykKIyA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0KKi5hcGsKKi5hcF8gICAgICAgICMgTGVnYWN5CiouYWFiCiouYWFyCiouZGV4CiouY2xhc3MKCiMgR2VuZXJhdGVkIHNpZ25pbmcgLyBwcm9maWxpbmcgc3R1ZmYKKi5ocHJvZgoKIyA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0KIyBLZXlzdG9yZSAvIHNpZ25pbmcgc2VjcmV0cwojID09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQoqLmprcwoqLmtleXN0b3JlCioucGVtCiMgRXhjZXB0aW9uOiBzaGFyZWQgZGVidWcga2V5c3RvcmUgaXMgaW50ZW50aW9uYWxseSB0cmFja2VkIHNvIGFsbCBtYWNoaW5lcwojIHNpZ24gd2l0aCB0aGUgc2FtZSBrZXkgKGFsbG93cyBPVEEgdXBkYXRlcyB3aXRob3V0IHJlaW5zdGFsbCkuCiFkZWJ1Zy5rZXlzdG9yZQoKIyA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0KIyBHb29nbGUgLyBGaXJlYmFzZSBjb25maWcKIyA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0KIyBCZWxvbmdzIHRvIHRoZSBGaXJlYmFzZSBwcm9qZWN0LCBub3QgdG8gdGhpcyBwdWJsaWMgcmVwby4gQ0kgd3JpdGVzIGFwcC9nb29nbGUtc2VydmljZXMuanNvbgojIGZyb20gdGhlIEdPT0dMRV9TRVJWSUNFU19KU09OIHNlY3JldDsgYSBsb2NhbCBjbG9uZSBzaW1wbHkgYnVpbGRzIHdpdGhvdXQgQ3Jhc2hseXRpY3MuCmdvb2dsZS1zZXJ2aWNlcy5qc29uCmFwcC9nb29nbGUtc2VydmljZXMuanNvbgpnb29nbGUtc2VydmljZXMucGxpc3QKCiMgPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09CiMgTG9ncwojID09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQoqLmxvZwoKIyA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0KIyBPUyAvIE1pc2MganVuawojID09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQouRFNfU3RvcmUKVGh1bWJzLmRiCgojIEtvdGxpbiBjb21waWxlciBzZXNzaW9uL2J1aWxkIGFydGlmYWN0cwoua290bGluLwo=
+# =======================================
+# Gradle / Build output
+# =======================================
+.gradle/
+build/
+*/build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Local configuration (machine-specific)
+local.properties
+
+# =======================================
+# IDE / Project files
+# =======================================
+.idea/
+*.iml
+
+# (Optional finer-grained .idea ignores if you prefer)
+# .idea/caches/
+# .idea/libraries/
+# .idea/modules.xml
+# .idea/workspace.xml
+# .idea/navEditor.xml
+# .idea/assetWizardSettings.xml
+
+# =======================================
+# Android Studio specifics
+# =======================================
+captures/
+.externalNativeBuild/
+.cxx/
+
+# =======================================
+# Artifacts (we don't commit built apps)
+# =======================================
+*.apk
+*.ap_        # Legacy
+*.aab
+*.aar
+*.dex
+*.class
+
+# Generated signing / profiling stuff
+*.hprof
+
+# =======================================
+# Keystore / signing secrets
+# =======================================
+*.jks
+*.keystore
+*.pem
+# Exception: shared debug keystore is intentionally tracked so all machines
+# sign with the same key (allows OTA updates without reinstall).
+!debug.keystore
+
+# =======================================
+# Google / Firebase config
+# =======================================
+# Belongs to the Firebase project, not to this public repo. CI writes app/google-services.json
+# from the GOOGLE_SERVICES_JSON secret; a local clone simply builds without Crashlytics.
+google-services.json
+app/google-services.json
+google-services.plist
+
+# =======================================
+# Logs
+# =======================================
+*.log
+
+# =======================================
+# OS / Misc junk
+# =======================================
+.DS_Store
+Thumbs.db
+
+# Kotlin compiler session/build artifacts
+.kotlin/

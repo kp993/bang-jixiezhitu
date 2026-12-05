@@ -1,1 +1,97 @@
-Ly8gZmlsZTogYXBwL3NyYy9tYWluL2phdmEvY29tL2FuZHJvaWQvc2hhZnRzY2hlbWF0aWMvdWkvc2NyZWVuL1RhcGVyUmF0ZUVudHJ5Q2hpcHMua3QKcGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5zY3JlZW4KCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uQm9yZGVyU3Ryb2tlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmZpbGxNYXhXaWR0aAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuRmlsdGVyQ2hpcAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuRmlsdGVyQ2hpcERlZmF1bHRzCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5NYXRlcmlhbFRoZW1lCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9zYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLmNvbXBvc2l0aW9uTG9jYWxPZgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5Db2xvcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5wbGF0Zm9ybS50ZXN0VGFnCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuZHAKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnV0aWwuVGFwZXJSYXRlRW50cnkKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnVpLnRoZW1lLnN0cm9uZ0NoaXBDb250YWluZXIKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnVpLnRoZW1lLnN0cm9uZ0NoaXBMYWJlbAoKLyoqCiAqIGBQZGZQcmVmcy50YXBlclJhdGVQZXJGb290YCBhcyB0aGUgcmF0ZSBmaWVsZHMgc2VlIGl0IOKAlCB3aGVyZSB0aGVpciAiUmF0ZSBhcyIgY2hpcHMgb3BlbiB3aGVuIGEKICogdGFwZXIgaGFzIG5vIHR5cGVkIG5vdGF0aW9uIG9mIGl0cyBvd24uIFRoZSBhcHAgcm9vdCBwcm92aWRlcyB0aGUgbGl2ZSBwcmVmOyB0aGUgZGVmYXVsdAogKiAoYGZhbHNlYCwgdGhlIHJhdGlvKSBpcyB3aGF0IGEgZmllbGQgb3V0c2lkZSB0aGF0IHByb3ZpZGVyIOKAlCBhIHRlc3Qg4oCUIGdldHMsIHNvIGEgdGVzdCBob3N0IGtlZXBzCiAqIHRoZSBmaWVsZHMgaXQgYWx3YXlzIGhhZC4KICovCnZhbCBMb2NhbFRhcGVyUmF0ZVBlckZvb3QgPSBjb21wb3NpdGlvbkxvY2FsT2YgeyBmYWxzZSB9CgovKiogTGFiZWwgb2YgYSByYXRlIGZpZWxkIHJlYWQgdW5kZXIgW2VudHJ5XSDigJQgdGhlIHJhdGlvIG9uZSBpcyB0aGUgbGFiZWwgdGhlIGZpZWxkIGFsd2F5cyBoYWQuICovCmludGVybmFsIGZ1biB0YXBlclJhdGVGaWVsZExhYmVsKGVudHJ5OiBUYXBlclJhdGVFbnRyeSk6IFN0cmluZyA9IHdoZW4gKGVudHJ5KSB7CiAgICBUYXBlclJhdGVFbnRyeS5SQVRJTyAtPiAiUmF0ZSAoMToxMiwgMy80XCIvZnQsIG9yIGRlY2ltYWwpIgogICAgVGFwZXJSYXRlRW50cnkuUEVSX0ZPT1QgLT4gIlJhdGUsIGluY2hlcyBwZXIgZm9vdCAoMyAzLzQpIgp9CgovKiogTGFiZWwgb2YgdGhlIHRhcGVyIGNhbGN1bGF0b3IncyByYXRlIGZpZWxkLCBhIGhhbGYtd2lkdGggYm94IGJlc2lkZSBMZW5ndGguICovCmludGVybmFsIGZ1biB0YXBlckNhbGNSYXRlRmllbGRMYWJlbChlbnRyeTogVGFwZXJSYXRlRW50cnkpOiBTdHJpbmcgPSB3aGVuIChlbnRyeSkgewogICAgVGFwZXJSYXRlRW50cnkuUkFUSU8gLT4gIlRhcGVyIHJhdGUiCiAgICAvLyBTaG9ydCBlbm91Z2ggZm9yIHRoZSBoYWxmLXdpZHRoIGJveCBvbiBhIHBob25lOyAiVGFwZXIgcmF0ZSAoaW4vZnQpIiB3cmFwcGVkIHRoZXJlLgogICAgVGFwZXJSYXRlRW50cnkuUEVSX0ZPT1QgLT4gIlJhdGUgKGluL2Z0KSIKfQoKcHJpdmF0ZSB2YWwgUkFURV9FTlRSWV9PUFRJT05TID0gbGlzdE9mKFRhcGVyUmF0ZUVudHJ5LlJBVElPIHRvICIxOk4iLCBUYXBlclJhdGVFbnRyeS5QRVJfRk9PVCB0byAiaW4vZnQiKQoKLyoqCiAqICJSYXRlIGFzOiAxOk4gfCBpbi9mdCIg4oCUIGhvdyBhIGJhcmUgbnVtYmVyIHR5cGVkIGluIHRoZSByYXRlIGZpZWxkIGlzIHJlYWQKICogKGB1dGlsL1RhcGVyUmF0ZU5vdGF0aW9uLmt0YCkuIE9ORSByb3cgYmVoaW5kIHRoZSB0YXBlciBjYXJkLCBgQWRkVGFwZXJEaWFsb2dgIGFuZCB0aGUgdGFwZXIKICogY2FsY3VsYXRvciwgc2hvd24gb25seSBvbiBhbiBpbmNoIGRyYXdpbmcgKHBlciBmb290IGlzIGluY2ggbm90YXRpb24pLiBBIHNwZWxsaW5nIHRoYXQgbmFtZXMKICogaXRzIG5vdGF0aW9uIChgMToxMmAsIGAzLzQiL2Z0YCkgcmVhZHMgdGhlIHNhbWUgdW5kZXIgZWl0aGVyIGNoaXAsIGFuZCBzd2l0Y2hpbmcgbmV2ZXIKICogcmV3cml0ZXMgdGhlIGZpZWxkJ3MgdGV4dC4KICoKICogW2xhYmVsQWJvdmVdIGRyYXdzIHRoZSByb3cgaW4gdGhlIGNhbGN1bGF0b3JzJyBjaGlwIGxvb2sgKFtDaGlwUm93XTogbGFiZWwgYWJvdmUsIG91dGxpbmVkCiAqIGVxdWFsLXdpZHRoIGNoaXBzKSwgc28gaXQgbWF0Y2hlcyB0aGUgY2FsY3VsYXRvcidzIFVuaXRzIHJvdyBkaXJlY3RseSBhYm92ZSBpdDsgdGhlIGNhcmQgYW5kCiAqIHRoZSBBZGQgZGlhbG9nIGtlZXAgdGhlIGlubGluZSAiUmF0ZSBhczoiIHJvdyB0aGF0IG1hdGNoZXMgdGhlaXIgb3RoZXIgY2hpcCByb3dzLgogKi8KQENvbXBvc2FibGUKaW50ZXJuYWwgZnVuIFRhcGVyUmF0ZUVudHJ5Q2hpcHMoCiAgICBlbnRyeTogVGFwZXJSYXRlRW50cnksCiAgICBvblNlbGVjdDogKFRhcGVyUmF0ZUVudHJ5KSAtPiBVbml0LAogICAgdGFnUHJlZml4OiBTdHJpbmcsCiAgICBsYWJlbEFib3ZlOiBCb29sZWFuID0gZmFsc2UsCikgewogICAgZnVuIHRhZ09mKHZhbHVlOiBUYXBlclJhdGVFbnRyeSkgPSAiJHt0YWdQcmVmaXh9X3JhdGVfYXNfJHt2YWx1ZS5uYW1lLmxvd2VyY2FzZSgpfSIKICAgIGlmIChsYWJlbEFib3ZlKSB7CiAgICAgICAgQ2hpcFJvdygKICAgICAgICAgICAgbGFiZWwgPSAiUmF0ZSBhcyIsCiAgICAgICAgICAgIG9wdGlvbnMgPSBSQVRFX0VOVFJZX09QVElPTlMubWFwIHsgaXQuZmlyc3QgfSwKICAgICAgICAgICAgc2VsZWN0ZWQgPSBlbnRyeSwKICAgICAgICAgICAgbGFiZWxPZiA9IHsgdiAtPiBSQVRFX0VOVFJZX09QVElPTlMuZmlyc3QgeyBpdC5maXJzdCA9PSB2IH0uc2Vjb25kIH0sCiAgICAgICAgICAgIHRhZ09mID0geyB0YWdPZihpdCkgfSwKICAgICAgICAgICAgb25TZWxlY3QgPSBvblNlbGVjdCwKICAgICAgICApCiAgICAgICAgcmV0dXJuCiAgICB9CiAgICB2YWwgY29sb3JzID0gRmlsdGVyQ2hpcERlZmF1bHRzLmZpbHRlckNoaXBDb2xvcnMoCiAgICAgICAgc2VsZWN0ZWRDb250YWluZXJDb2xvciA9IHN0cm9uZ0NoaXBDb250YWluZXIoKSwKICAgICAgICBzZWxlY3RlZExhYmVsQ29sb3IgPSBzdHJvbmdDaGlwTGFiZWwoKSwKICAgICAgICBjb250YWluZXJDb2xvciA9IENvbG9yLlRyYW5zcGFyZW50LAogICAgICAgIGxhYmVsQ29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm9uU3VyZmFjZSwKICAgICkKICAgIENoaXBGbG93Um93KE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpKSB7CiAgICAgICAgVGV4dCgKICAgICAgICAgICAgIlJhdGUgYXM6IiwKICAgICAgICAgICAgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkuYm9keU1lZGl1bSwKICAgICAgICAgICAgY29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm9uU3VyZmFjZVZhcmlhbnQsCiAgICAgICAgKQogICAgICAgIFJBVEVfRU5UUllfT1BUSU9OUy5mb3JFYWNoIHsgKHZhbHVlLCBsYWJlbCkgLT4KICAgICAgICAgICAgdmFsIHNlbGVjdGVkID0gZW50cnkgPT0gdmFsdWUKICAgICAgICAgICAgRmlsdGVyQ2hpcCgKICAgICAgICAgICAgICAgIHNlbGVjdGVkID0gc2VsZWN0ZWQsCiAgICAgICAgICAgICAgICBvbkNsaWNrID0geyBvblNlbGVjdCh2YWx1ZSkgfSwKICAgICAgICAgICAgICAgIGxhYmVsID0geyBDaGlwTGFiZWwobGFiZWwpIH0sCiAgICAgICAgICAgICAgICBjb2xvcnMgPSBjb2xvcnMsCiAgICAgICAgICAgICAgICBib3JkZXIgPSBCb3JkZXJTdHJva2UoMS5kcCwgaWYgKHNlbGVjdGVkKSBzdHJvbmdDaGlwQ29udGFpbmVyKCkgZWxzZSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm91dGxpbmUpLAogICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci50ZXN0VGFnKHRhZ09mKHZhbHVlKSksCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICB9Cn0K
+// file: app/src/main/java/com/android/shaftschematic/ui/screen/TaperRateEntryChips.kt
+package com.android.shaftschematic.ui.screen
+
+import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.material3.FilterChip
+import androidx.compose.material3.FilterChipDefaults
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.compositionLocalOf
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.unit.dp
+import com.android.shaftschematic.util.TaperRateEntry
+import com.android.shaftschematic.ui.theme.strongChipContainer
+import com.android.shaftschematic.ui.theme.strongChipLabel
+
+/**
+ * `PdfPrefs.taperRatePerFoot` as the rate fields see it — where their "Rate as" chips open when a
+ * taper has no typed notation of its own. The app root provides the live pref; the default
+ * (`false`, the ratio) is what a field outside that provider — a test — gets, so a test host keeps
+ * the fields it always had.
+ */
+val LocalTaperRatePerFoot = compositionLocalOf { false }
+
+/** Label of a rate field read under [entry] — the ratio one is the label the field always had. */
+internal fun taperRateFieldLabel(entry: TaperRateEntry): String = when (entry) {
+    TaperRateEntry.RATIO -> "Rate (1:12, 3/4\"/ft, or decimal)"
+    TaperRateEntry.PER_FOOT -> "Rate, inches per foot (3 3/4)"
+}
+
+/** Label of the taper calculator's rate field, a half-width box beside Length. */
+internal fun taperCalcRateFieldLabel(entry: TaperRateEntry): String = when (entry) {
+    TaperRateEntry.RATIO -> "Taper rate"
+    // Short enough for the half-width box on a phone; "Taper rate (in/ft)" wrapped there.
+    TaperRateEntry.PER_FOOT -> "Rate (in/ft)"
+}
+
+private val RATE_ENTRY_OPTIONS = listOf(TaperRateEntry.RATIO to "1:N", TaperRateEntry.PER_FOOT to "in/ft")
+
+/**
+ * "Rate as: 1:N | in/ft" — how a bare number typed in the rate field is read
+ * (`util/TaperRateNotation.kt`). ONE row behind the taper card, `AddTaperDialog` and the taper
+ * calculator, shown only on an inch drawing (per foot is inch notation). A spelling that names
+ * its notation (`1:12`, `3/4"/ft`) reads the same under either chip, and switching never
+ * rewrites the field's text.
+ *
+ * [labelAbove] draws the row in the calculators' chip look ([ChipRow]: label above, outlined
+ * equal-width chips), so it matches the calculator's Units row directly above it; the card and
+ * the Add dialog keep the inline "Rate as:" row that matches their other chip rows.
+ */
+@Composable
+internal fun TaperRateEntryChips(
+    entry: TaperRateEntry,
+    onSelect: (TaperRateEntry) -> Unit,
+    tagPrefix: String,
+    labelAbove: Boolean = false,
+) {
+    fun tagOf(value: TaperRateEntry) = "${tagPrefix}_rate_as_${value.name.lowercase()}"
+    if (labelAbove) {
+        ChipRow(
+            label = "Rate as",
+            options = RATE_ENTRY_OPTIONS.map { it.first },
+            selected = entry,
+            labelOf = { v -> RATE_ENTRY_OPTIONS.first { it.first == v }.second },
+            tagOf = { tagOf(it) },
+            onSelect = onSelect,
+        )
+        return
+    }
+    val colors = FilterChipDefaults.filterChipColors(
+        selectedContainerColor = strongChipContainer(),
+        selectedLabelColor = strongChipLabel(),
+        containerColor = Color.Transparent,
+        labelColor = MaterialTheme.colorScheme.onSurface,
+    )
+    ChipFlowRow(Modifier.fillMaxWidth()) {
+        Text(
+            "Rate as:",
+            style = MaterialTheme.typography.bodyMedium,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+        )
+        RATE_ENTRY_OPTIONS.forEach { (value, label) ->
+            val selected = entry == value
+            FilterChip(
+                selected = selected,
+                onClick = { onSelect(value) },
+                label = { ChipLabel(label) },
+                colors = colors,
+                border = BorderStroke(1.dp, if (selected) strongChipContainer() else MaterialTheme.colorScheme.outline),
+                modifier = Modifier.testTag(tagOf(value)),
+            )
+        }
+    }
+}

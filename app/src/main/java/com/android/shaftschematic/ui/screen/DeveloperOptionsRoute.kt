@@ -1,1 +1,361 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5zY3JlZW4KCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkFycmFuZ2VtZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkNvbHVtbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Sb3cKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuU3BhY2VyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmZpbGxNYXhXaWR0aAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5oZWlnaHRJbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5wYWRkaW5nCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LndpZHRoCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ucmVtZW1iZXJTY3JvbGxTdGF0ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnZlcnRpY2FsU2Nyb2xsCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsLmljb25zLkljb25zCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsLmljb25zLmF1dG9taXJyb3JlZC5maWxsZWQuQXJyb3dCYWNrCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5BbGVydERpYWxvZwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuRXhwZXJpbWVudGFsTWF0ZXJpYWwzQXBpCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5Ib3Jpem9udGFsRGl2aWRlcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuSWNvbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuSWNvbkJ1dHRvbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuTGlzdEl0ZW0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLk1hdGVyaWFsVGhlbWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLk91dGxpbmVkQnV0dG9uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5TY2FmZm9sZAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuU25hY2tiYXJIb3N0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5TbmFja2Jhckhvc3RTdGF0ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuU3dpdGNoCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0QnV0dG9uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5Ub3BBcHBCYXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuY29sbGVjdEFzU3RhdGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5nZXRWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLm11dGFibGVTdGF0ZU9mCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUucmVtZW1iZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5yZW1lbWJlckNvcm91dGluZVNjb3BlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuc2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuQWxpZ25tZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnBsYXRmb3JtLnRlc3RUYWcKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5mb250LkZvbnRGYW1pbHkKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuQnVpbGRDb25maWcKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnV0aWwuQXBwTG9nCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsLkNyYXNoUmVwb3J0ZXIKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnVpLnZpZXdtb2RlbC5TaGFmdFZpZXdNb2RlbAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudWkudmlld21vZGVsLioKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5sYXVuY2gKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnVpLmFkYXB0aXZlLnJlYWRhYmxlV2lkdGgKCi8qKiBIb3cgbWFueSBicmVhZGNydW1icyB0aGUgb24tZGV2aWNlIHZpZXdlciBzaG93czsgdGhlIGZpbGVzIHRoZW1zZWx2ZXMgaG9sZCBmYXIgbW9yZS4gKi8KcHJpdmF0ZSBjb25zdCB2YWwgTE9HX1RBSUxfTElORVMgPSAzMDAKCkBPcHRJbihFeHBlcmltZW50YWxNYXRlcmlhbDNBcGk6OmNsYXNzKQpAQ29tcG9zYWJsZQpmdW4gRGV2ZWxvcGVyT3B0aW9uc1JvdXRlKAogICAgdm06IFNoYWZ0Vmlld01vZGVsLAogICAgb25CYWNrOiAoKSAtPiBVbml0LAopIHsKICAgIHZhbCBkZXZPcHRpb25zRW5hYmxlZCBieSB2bS5kZXZPcHRpb25zRW5hYmxlZC5jb2xsZWN0QXNTdGF0ZSgpCiAgICB2YWwgc2hvd09hbERlYnVnTGFiZWwgYnkgdm0uc2hvd09hbERlYnVnTGFiZWwuY29sbGVjdEFzU3RhdGUoKQogICAgdmFsIHNob3dPYWxJblByZXZpZXdCb3ggYnkgdm0uc2hvd09hbEluUHJldmlld0JveC5jb2xsZWN0QXNTdGF0ZSgpCgogICAgdmFsIHNob3dDb21wb25lbnREZWJ1Z0xhYmVscyBieSB2bS5zaG93Q29tcG9uZW50RGVidWdMYWJlbHMuY29sbGVjdEFzU3RhdGUoKQogICAgdmFsIHNob3dSZW5kZXJMYXlvdXREZWJ1Z092ZXJsYXkgYnkgdm0uc2hvd1JlbmRlckxheW91dERlYnVnT3ZlcmxheS5jb2xsZWN0QXNTdGF0ZSgpCiAgICB2YWwgc2hvd1JlbmRlck9hbE1hcmtlcnMgYnkgdm0uc2hvd1JlbmRlck9hbE1hcmtlcnMuY29sbGVjdEFzU3RhdGUoKQogICAgdmFsIHNob3dEaW1EZWJ1Z092ZXJsYXkgYnkgdm0uc2hvd0RpbURlYnVnT3ZlcmxheS5jb2xsZWN0QXNTdGF0ZSgpCiAgICB2YWwgdmVyYm9zZUxvZ2dpbmdFbmFibGVkIGJ5IHZtLnZlcmJvc2VMb2dnaW5nRW5hYmxlZC5jb2xsZWN0QXNTdGF0ZSgpCgogICAgdmFsIHZlcmJvc2VMb2dnaW5nUmVuZGVyIGJ5IHZtLnZlcmJvc2VMb2dnaW5nUmVuZGVyLmNvbGxlY3RBc1N0YXRlKCkKICAgIHZhbCB2ZXJib3NlTG9nZ2luZ09hbCBieSB2bS52ZXJib3NlTG9nZ2luZ09hbC5jb2xsZWN0QXNTdGF0ZSgpCiAgICB2YWwgdmVyYm9zZUxvZ2dpbmdQZGYgYnkgdm0udmVyYm9zZUxvZ2dpbmdQZGYuY29sbGVjdEFzU3RhdGUoKQogICAgdmFsIHZlcmJvc2VMb2dnaW5nSW8gYnkgdm0udmVyYm9zZUxvZ2dpbmdJby5jb2xsZWN0QXNTdGF0ZSgpCgogICAgdmFsIHNjb3BlID0gcmVtZW1iZXJDb3JvdXRpbmVTY29wZSgpCiAgICB2YWwgc25hY2tiYXJIb3N0U3RhdGUgPSByZW1lbWJlciB7IFNuYWNrYmFySG9zdFN0YXRlKCkgfQoKICAgIHZhciBjb25maXJtQ3Jhc2ggYnkgcmVtZW1iZXIgeyBtdXRhYmxlU3RhdGVPZihmYWxzZSkgfQogICAgdmFyIGxvZ1RhaWwgYnkgcmVtZW1iZXIgeyBtdXRhYmxlU3RhdGVPZjxMaXN0PFN0cmluZz4/PihudWxsKSB9CgogICAgU2NhZmZvbGQoCiAgICAgICAgdG9wQmFyID0gewogICAgICAgICAgICBUb3BBcHBCYXIoCiAgICAgICAgICAgICAgICB0aXRsZSA9IHsgVGV4dCgiRGV2ZWxvcGVyIE9wdGlvbnMiKSB9LAogICAgICAgICAgICAgICAgbmF2aWdhdGlvbkljb24gPSB7CiAgICAgICAgICAgICAgICAgICAgSWNvbkJ1dHRvbihvbkNsaWNrID0gb25CYWNrKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIEljb24oSWNvbnMuQXV0b01pcnJvcmVkLkZpbGxlZC5BcnJvd0JhY2ssIGNvbnRlbnREZXNjcmlwdGlvbiA9ICJCYWNrIikKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICkKICAgICAgICB9LAogICAgICAgIHNuYWNrYmFySG9zdCA9IHsgU25hY2tiYXJIb3N0KHNuYWNrYmFySG9zdFN0YXRlKSB9CiAgICApIHsgcGFkIC0+CiAgICAgICAgdmFsIHNjcm9sbFN0YXRlID0gcmVtZW1iZXJTY3JvbGxTdGF0ZSgpCiAgICAgICAgQ29sdW1uKAogICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyCiAgICAgICAgICAgICAgICAucGFkZGluZyhwYWQpCiAgICAgICAgICAgICAgICAudmVydGljYWxTY3JvbGwoc2Nyb2xsU3RhdGUpCiAgICAgICAgICAgICAgICAucmVhZGFibGVXaWR0aCgpCiAgICAgICAgICAgICAgICAucGFkZGluZygxNi5kcCksCiAgICAgICAgICAgIHZlcnRpY2FsQXJyYW5nZW1lbnQgPSBBcnJhbmdlbWVudC5zcGFjZWRCeSgxMi5kcCkKICAgICAgICApIHsKICAgICAgICAgICAgRGV2U3dpdGNoUm93KAogICAgICAgICAgICAgICAgbGFiZWwgPSAiRW5hYmxlIERldmVsb3BlciBPcHRpb25zIiwKICAgICAgICAgICAgICAgIHN1cHBvcnRpbmcgPSAiVHVybmluZyB0aGlzIG9mZiBoaWRlcyB0aGlzIHNjcmVlbiBhbmQgY2xlYXJzIGV2ZXJ5IHN3aXRjaCBiZWxvdy4iLAogICAgICAgICAgICAgICAgY2hlY2tlZCA9IGRldk9wdGlvbnNFbmFibGVkLAogICAgICAgICAgICAgICAgb25DaGVja2VkQ2hhbmdlID0gewogICAgICAgICAgICAgICAgICAgIGlmICghaXQpIHsKICAgICAgICAgICAgICAgICAgICAgICAgdm0uc2V0RGV2T3B0aW9uc0VuYWJsZWQoZmFsc2UpCiAgICAgICAgICAgICAgICAgICAgICAgIG9uQmFjaygpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfSwKICAgICAgICAgICAgICAgIHRlc3RUYWcgPSAiZGV2X21hc3Rlcl9zd2l0Y2giLAogICAgICAgICAgICApCgogICAgICAgICAgICBIb3Jpem9udGFsRGl2aWRlcigpCgogICAgICAgICAgICBUZXh0KCJEZWJ1ZyBvdmVybGF5cyIsIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LnRpdGxlTWVkaXVtKQoKICAgICAgICAgICAgRGV2U3dpdGNoUm93KAogICAgICAgICAgICAgICAgbGFiZWwgPSAiT0FMIGRlYnVnIGxhYmVsIiwKICAgICAgICAgICAgICAgIHN1cHBvcnRpbmcgPSAiUGh5c2ljYWwgLyBlZmZlY3RpdmUgLyBjb3ZlcmVkIGxlbmd0aCB1bmRlciB0aGUgc3RhcnQgY2FyZCdzIE92ZXJhbGwgTGVuZ3RoLiIsCiAgICAgICAgICAgICAgICBjaGVja2VkID0gc2hvd09hbERlYnVnTGFiZWwsCiAgICAgICAgICAgICAgICBvbkNoZWNrZWRDaGFuZ2UgPSB7IHZtLnNldFNob3dPYWxEZWJ1Z0xhYmVsKGl0KSB9LAogICAgICAgICAgICApCgogICAgICAgICAgICBEZXZTd2l0Y2hSb3coCiAgICAgICAgICAgICAgICBsYWJlbCA9ICJPQUwgYmFkZ2UgaW4gcHJldmlldyBib3giLAogICAgICAgICAgICAgICAgc3VwcG9ydGluZyA9ICJNZWFzdXJlZCBzcGFuIGJhZGdlIG92ZXIgdGhlIHRvcC1sZWZ0IG9mIHRoZSBwcmV2aWV3LiIsCiAgICAgICAgICAgICAgICBjaGVja2VkID0gc2hvd09hbEluUHJldmlld0JveCwKICAgICAgICAgICAgICAgIG9uQ2hlY2tlZENoYW5nZSA9IHsgdm0uc2V0U2hvd09hbEluUHJldmlld0JveChpdCkgfSwKICAgICAgICAgICAgKQoKICAgICAgICAgICAgRGV2U3dpdGNoUm93KAogICAgICAgICAgICAgICAgbGFiZWwgPSAiQ29tcG9uZW50IGRlYnVnIGxhYmVscyIsCiAgICAgICAgICAgICAgICBzdXBwb3J0aW5nID0gIlJlc29sdmVkIGlkIGFuZCBzdGFydC9lbmQgbW0gb24gZXZlcnkgY2Fyb3VzZWwgY2FyZC4iLAogICAgICAgICAgICAgICAgY2hlY2tlZCA9IHNob3dDb21wb25lbnREZWJ1Z0xhYmVscywKICAgICAgICAgICAgICAgIG9uQ2hlY2tlZENoYW5nZSA9IHsgdm0uc2V0U2hvd0NvbXBvbmVudERlYnVnTGFiZWxzKGl0KSB9LAogICAgICAgICAgICApCgogICAgICAgICAgICBEZXZTd2l0Y2hSb3coCiAgICAgICAgICAgICAgICBsYWJlbCA9ICJSZW5kZXIgbGF5b3V0IG92ZXJsYXkiLAogICAgICAgICAgICAgICAgc3VwcG9ydGluZyA9ICJMYXlvdXQgbWV0cmljcyBwbHVzIHRoZSBwcmV2aWV3J3Mgb3duIHpvb20gYW5kIHBhbi4iLAogICAgICAgICAgICAgICAgY2hlY2tlZCA9IHNob3dSZW5kZXJMYXlvdXREZWJ1Z092ZXJsYXksCiAgICAgICAgICAgICAgICBvbkNoZWNrZWRDaGFuZ2UgPSB7IHZtLnNldFNob3dSZW5kZXJMYXlvdXREZWJ1Z092ZXJsYXkoaXQpIH0sCiAgICAgICAgICAgICkKCiAgICAgICAgICAgIERldlN3aXRjaFJvdygKICAgICAgICAgICAgICAgIGxhYmVsID0gIlJlbmRlciBPQUwgbWFya2VycyIsCiAgICAgICAgICAgICAgICBzdXBwb3J0aW5nID0gIlZlcnRpY2FsIHJ1bGVzIGF0IHRoZSBtZWFzdXJlZCBPQUwgd2luZG93J3MgdHdvIGVuZHMuIiwKICAgICAgICAgICAgICAgIGNoZWNrZWQgPSBzaG93UmVuZGVyT2FsTWFya2VycywKICAgICAgICAgICAgICAgIG9uQ2hlY2tlZENoYW5nZSA9IHsgdm0uc2V0U2hvd1JlbmRlck9hbE1hcmtlcnMoaXQpIH0sCiAgICAgICAgICAgICkKCiAgICAgICAgICAgIERldlN3aXRjaFJvdygKICAgICAgICAgICAgICAgIGxhYmVsID0gIkRpbWVuc2lvbiBkZWJ1ZyBvdmVybGF5IiwKICAgICAgICAgICAgICAgIHN1cHBvcnRpbmcgPSAiVGllciBvcmlnaW4gcnVsZSBhbmQgdGhlIGxpbmVyIHNwYW5zIHRoZSBQREYgd291bGQgZGltZW5zaW9uLiIsCiAgICAgICAgICAgICAgICBjaGVja2VkID0gc2hvd0RpbURlYnVnT3ZlcmxheSwKICAgICAgICAgICAgICAgIG9uQ2hlY2tlZENoYW5nZSA9IHsgdm0uc2V0U2hvd0RpbURlYnVnT3ZlcmxheShpdCkgfSwKICAgICAgICAgICAgKQoKICAgICAgICAgICAgSG9yaXpvbnRhbERpdmlkZXIoKQoKICAgICAgICAgICAgVGV4dCgiVmVyYm9zZSBsb2dnaW5nIiwgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkudGl0bGVNZWRpdW0pCiAgICAgICAgICAgIFRleHQoCiAgICAgICAgICAgICAgICAiR29lcyB0byBsb2djYXQgb25seSDigJQgYSBkZXZpY2Ugd2l0aCBhIGNhYmxlIGF0dGFjaGVkLiBCcmVhZGNydW1icyBhIHRlc3RlciAiICsKICAgICAgICAgICAgICAgICAgICAiY2FuIHNlbmQgYmFjayBhcmUgYWx3YXlzIG9uIGFuZCBsaXZlIHVuZGVyIERpYWdub3N0aWNzIGJlbG93LiIsCiAgICAgICAgICAgICAgICBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5ib2R5U21hbGwsCiAgICAgICAgICAgICAgICBjb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUub25TdXJmYWNlVmFyaWFudCwKICAgICAgICAgICAgKQoKICAgICAgICAgICAgRGV2U3dpdGNoUm93KAogICAgICAgICAgICAgICAgbGFiZWwgPSAiRW5hYmxlIHZlcmJvc2UgbG9nZ2luZyIsCiAgICAgICAgICAgICAgICBzdXBwb3J0aW5nID0gIk1hc3RlciBzd2l0Y2gg4oCUIGV2ZXJ5IGNhdGVnb3J5IGJlbG93IGlzIHNpbGVudCB3aXRob3V0IGl0LiIsCiAgICAgICAgICAgICAgICBjaGVja2VkID0gdmVyYm9zZUxvZ2dpbmdFbmFibGVkLAogICAgICAgICAgICAgICAgb25DaGVja2VkQ2hhbmdlID0geyB2bS5zZXRWZXJib3NlTG9nZ2luZ0VuYWJsZWQoaXQpIH0sCiAgICAgICAgICAgICkKCiAgICAgICAgICAgIC8vIERpc2FibGVkIHJhdGhlciB0aGFuIGhpZGRlbjogYSBjYXRlZ29yeSBsZWZ0IG9uIHN0YXlzIG9uLCBhbmQgYSBzd2l0Y2ggdGhhdAogICAgICAgICAgICAvLyB2YW5pc2hlcyB3aGVuIGl0cyBtYXN0ZXIgZ29lcyBvZmYgcmVhZHMgYXMgYSBzZXR0aW5nIHRoYXQgd2FzIGxvc3QuCiAgICAgICAgICAgIERldlN3aXRjaFJvdygKICAgICAgICAgICAgICAgIGxhYmVsID0gIlJlbmRlciAvIGxheW91dCIsCiAgICAgICAgICAgICAgICBzdXBwb3J0aW5nID0gIlByZXZpZXcgbGF5b3V0IG1ldHJpY3MsIG9uY2UgcGVyIGNoYW5nZS4iLAogICAgICAgICAgICAgICAgY2hlY2tlZCA9IHZlcmJvc2VMb2dnaW5nUmVuZGVyLAogICAgICAgICAgICAgICAgb25DaGVja2VkQ2hhbmdlID0geyB2bS5zZXRWZXJib3NlTG9nZ2luZ1JlbmRlcihpdCkgfSwKICAgICAgICAgICAgICAgIGVuYWJsZWQgPSB2ZXJib3NlTG9nZ2luZ0VuYWJsZWQsCiAgICAgICAgICAgICkKCiAgICAgICAgICAgIERldlN3aXRjaFJvdygKICAgICAgICAgICAgICAgIGxhYmVsID0gIk9BTCAvIHRocmVhZHMiLAogICAgICAgICAgICAgICAgc3VwcG9ydGluZyA9ICJNZWFzdXJlZCBPQUwgd2luZG93IGFzIHRoZSBwcmV2aWV3IHJlZHJhd3MgaXQuIiwKICAgICAgICAgICAgICAgIGNoZWNrZWQgPSB2ZXJib3NlTG9nZ2luZ09hbCwKICAgICAgICAgICAgICAgIG9uQ2hlY2tlZENoYW5nZSA9IHsgdm0uc2V0VmVyYm9zZUxvZ2dpbmdPYWwoaXQpIH0sCiAgICAgICAgICAgICAgICBlbmFibGVkID0gdmVyYm9zZUxvZ2dpbmdFbmFibGVkLAogICAgICAgICAgICApCgogICAgICAgICAgICBEZXZTd2l0Y2hSb3coCiAgICAgICAgICAgICAgICBsYWJlbCA9ICJQREYgZXhwb3J0IiwKICAgICAgICAgICAgICAgIHN1cHBvcnRpbmcgPSAiQ29tcG9zZXIgYW5kIHByaW50IHBpcGVsaW5lIHN0ZXBzLiIsCiAgICAgICAgICAgICAgICBjaGVja2VkID0gdmVyYm9zZUxvZ2dpbmdQZGYsCiAgICAgICAgICAgICAgICBvbkNoZWNrZWRDaGFuZ2UgPSB7IHZtLnNldFZlcmJvc2VMb2dnaW5nUGRmKGl0KSB9LAogICAgICAgICAgICAgICAgZW5hYmxlZCA9IHZlcmJvc2VMb2dnaW5nRW5hYmxlZCwKICAgICAgICAgICAgKQoKICAgICAgICAgICAgRGV2U3dpdGNoUm93KAogICAgICAgICAgICAgICAgbGFiZWwgPSAiU3RvcmFnZSAvIFNBRiIsCiAgICAgICAgICAgICAgICBzdXBwb3J0aW5nID0gIkRvY3VtZW50IHNhdmVzLCB0aGUgYmFja3VwIG1pcnJvciwgYW5kIHRlbXBsYXRlIHN0b3JhZ2UuIiwKICAgICAgICAgICAgICAgIGNoZWNrZWQgPSB2ZXJib3NlTG9nZ2luZ0lvLAogICAgICAgICAgICAgICAgb25DaGVja2VkQ2hhbmdlID0geyB2bS5zZXRWZXJib3NlTG9nZ2luZ0lvKGl0KSB9LAogICAgICAgICAgICAgICAgZW5hYmxlZCA9IHZlcmJvc2VMb2dnaW5nRW5hYmxlZCwKICAgICAgICAgICAgKQoKICAgICAgICAgICAgSG9yaXpvbnRhbERpdmlkZXIoKQoKICAgICAgICAgICAgVGV4dCgiRGlhZ25vc3RpY3MiLCBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS50aXRsZU1lZGl1bSkKCiAgICAgICAgICAgIExpc3RJdGVtKAogICAgICAgICAgICAgICAgaGVhZGxpbmVDb250ZW50ID0geyBUZXh0KCJCdWlsZCIpIH0sCiAgICAgICAgICAgICAgICBzdXBwb3J0aW5nQ29udGVudCA9IHsKICAgICAgICAgICAgICAgICAgICBUZXh0KAogICAgICAgICAgICAgICAgICAgICAgICAidiR7QnVpbGRDb25maWcuVkVSU0lPTl9OQU1FfSAoJHtCdWlsZENvbmZpZy5WRVJTSU9OX0NPREV9KSDigKIgIiArCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAiJHtCdWlsZENvbmZpZy5HSVRfU0hBfSDigKIgJHtCdWlsZENvbmZpZy5CVUlMRF9UWVBFfSIsCiAgICAgICAgICAgICAgICAgICAgICAgIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmJvZHlTbWFsbCwKICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5maWxsTWF4V2lkdGgoKS50ZXN0VGFnKCJkZXZfYnVpbGRfcm93IiksCiAgICAgICAgICAgICkKCiAgICAgICAgICAgIExpc3RJdGVtKAogICAgICAgICAgICAgICAgaGVhZGxpbmVDb250ZW50ID0geyBUZXh0KCJDcmFzaCByZXBvcnRpbmciKSB9LAogICAgICAgICAgICAgICAgc3VwcG9ydGluZ0NvbnRlbnQgPSB7CiAgICAgICAgICAgICAgICAgICAgVGV4dCgKICAgICAgICAgICAgICAgICAgICAgICAgaWYgKENyYXNoUmVwb3J0ZXIuaXNBY3RpdmUpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICJBY3RpdmUg4oCUIGNyYXNoZXMgYW5kIHJlY29yZGVkIG5vbi1mYXRhbHMgcmVhY2ggQ3Jhc2hseXRpY3MuIgogICAgICAgICAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgIkluYWN0aXZlIOKAlCB0aGlzIGJ1aWxkIHNoaXBwZWQgd2l0aG91dCBhIEZpcmViYXNlIGNvbmZpZ3VyYXRpb24uIgogICAgICAgICAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgICAgICAgICBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5ib2R5U21hbGwsCiAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgfSwKICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIuZmlsbE1heFdpZHRoKCkudGVzdFRhZygiZGV2X2NyYXNoX3N0YXR1c19yb3ciKSwKICAgICAgICAgICAgKQoKICAgICAgICAgICAgT3V0bGluZWRCdXR0b24oCiAgICAgICAgICAgICAgICBvbkNsaWNrID0gewogICAgICAgICAgICAgICAgICAgIEFwcExvZy5pKCJEZXZPcHRpb25zIiwgInRlc3Qgbm9uLWZhdGFsIHJlY29yZGVkIikKICAgICAgICAgICAgICAgICAgICBDcmFzaFJlcG9ydGVyLnJlY29yZE5vbkZhdGFsKAogICAgICAgICAgICAgICAgICAgICAgICBSdW50aW1lRXhjZXB0aW9uKCJEZXZlbG9wZXIgT3B0aW9ucyB0ZXN0IG5vbi1mYXRhbCIpCiAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgIHNjb3BlLmxhdW5jaCB7CiAgICAgICAgICAgICAgICAgICAgICAgIHNuYWNrYmFySG9zdFN0YXRlLmN1cnJlbnRTbmFja2JhckRhdGE/LmRpc21pc3MoKQogICAgICAgICAgICAgICAgICAgICAgICBzbmFja2Jhckhvc3RTdGF0ZS5zaG93U25hY2tiYXIoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpZiAoQ3Jhc2hSZXBvcnRlci5pc0FjdGl2ZSkgIlRlc3Qgbm9uLWZhdGFsIHNlbnQgdG8gQ3Jhc2hseXRpY3MuIgogICAgICAgICAgICAgICAgICAgICAgICAgICAgZWxzZSAiQ3Jhc2ggcmVwb3J0aW5nIGlzIGluYWN0aXZlIOKAlCBicmVhZGNydW1iIHdyaXR0ZW4gb25seS4iCiAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5maWxsTWF4V2lkdGgoKS50ZXN0VGFnKCJkZXZfdGVzdF9ub25mYXRhbCIpLAogICAgICAgICAgICApIHsgVGV4dCgiUmVjb3JkIHRlc3Qgbm9uLWZhdGFsIikgfQoKICAgICAgICAgICAgT3V0bGluZWRCdXR0b24oCiAgICAgICAgICAgICAgICBvbkNsaWNrID0geyBsb2dUYWlsID0gQXBwTG9nLnRhaWwoTE9HX1RBSUxfTElORVMpIH0sCiAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpLnRlc3RUYWcoImRldl92aWV3X2JyZWFkY3J1bWJzIiksCiAgICAgICAgICAgICkgeyBUZXh0KCJWaWV3IHJlY2VudCBicmVhZGNydW1icyIpIH0KCiAgICAgICAgICAgIC8vIExhc3QgaW4gdGhlIHNlY3Rpb246IHRoZSBvbmUgY29udHJvbCBoZXJlIHRoYXQgZW5kcyB0aGUgcHJvY2Vzcy4KICAgICAgICAgICAgT3V0bGluZWRCdXR0b24oCiAgICAgICAgICAgICAgICBvbkNsaWNrID0geyBjb25maXJtQ3Jhc2ggPSB0cnVlIH0sCiAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpLnRlc3RUYWcoImRldl9mb3JjZV9jcmFzaCIpLAogICAgICAgICAgICApIHsgVGV4dCgiRm9yY2UgYSB0ZXN0IGNyYXNoIikgfQoKICAgICAgICAgICAgSG9yaXpvbnRhbERpdmlkZXIoKQogICAgICAgIH0KICAgIH0KCiAgICBpZiAoY29uZmlybUNyYXNoKSB7CiAgICAgICAgQWxlcnREaWFsb2coCiAgICAgICAgICAgIG9uRGlzbWlzc1JlcXVlc3QgPSB7IGNvbmZpcm1DcmFzaCA9IGZhbHNlIH0sCiAgICAgICAgICAgIHRpdGxlID0geyBUZXh0KCJDcmFzaCB0aGUgYXBwPyIpIH0sCiAgICAgICAgICAgIHRleHQgPSB7CiAgICAgICAgICAgICAgICBUZXh0KAogICAgICAgICAgICAgICAgICAgICJFbmRzIHRoZSBwcm9jZXNzIG9uIHB1cnBvc2UsIHNvIHRoZSBjcmFzaCBoYW5kbGVyIGFuZCBDcmFzaGx5dGljcyBjYW4gYmUgIiArCiAgICAgICAgICAgICAgICAgICAgICAgICJ2ZXJpZmllZCBlbmQgdG8gZW5kLiBVbnNhdmVkIHdvcmsgaW4gdGhlIG9wZW4gZG9jdW1lbnQgaXMgbG9zdC4iCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0sCiAgICAgICAgICAgIGNvbmZpcm1CdXR0b24gPSB7CiAgICAgICAgICAgICAgICBUZXh0QnV0dG9uKAogICAgICAgICAgICAgICAgICAgIG9uQ2xpY2sgPSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGNvbmZpcm1DcmFzaCA9IGZhbHNlCiAgICAgICAgICAgICAgICAgICAgICAgIEFwcExvZy53KCJEZXZPcHRpb25zIiwgImZvcmNlZCB0ZXN0IGNyYXNoIikKICAgICAgICAgICAgICAgICAgICAgICAgdGhyb3cgUnVudGltZUV4Y2VwdGlvbigiRGV2ZWxvcGVyIE9wdGlvbnMgZm9yY2VkIHRlc3QgY3Jhc2giKQogICAgICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci50ZXN0VGFnKCJkZXZfZm9yY2VfY3Jhc2hfY29uZmlybSIpLAogICAgICAgICAgICAgICAgKSB7IFRleHQoIkNyYXNoIikgfQogICAgICAgICAgICB9LAogICAgICAgICAgICBkaXNtaXNzQnV0dG9uID0gewogICAgICAgICAgICAgICAgVGV4dEJ1dHRvbihvbkNsaWNrID0geyBjb25maXJtQ3Jhc2ggPSBmYWxzZSB9KSB7IFRleHQoIkNhbmNlbCIpIH0KICAgICAgICAgICAgfSwKICAgICAgICApCiAgICB9CgogICAgbG9nVGFpbD8ubGV0IHsgbGluZXMgLT4KICAgICAgICBBbGVydERpYWxvZygKICAgICAgICAgICAgb25EaXNtaXNzUmVxdWVzdCA9IHsgbG9nVGFpbCA9IG51bGwgfSwKICAgICAgICAgICAgdGl0bGUgPSB7IFRleHQoIlJlY2VudCBicmVhZGNydW1icyIpIH0sCiAgICAgICAgICAgIHRleHQgPSB7CiAgICAgICAgICAgICAgICBpZiAobGluZXMuaXNFbXB0eSgpKSB7CiAgICAgICAgICAgICAgICAgICAgVGV4dCgiTm8gYnJlYWRjcnVtYnMgeWV0IG9uIHRoaXMgZGV2aWNlLiIpCiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIENvbHVtbigKICAgICAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllcgogICAgICAgICAgICAgICAgICAgICAgICAgICAgLmhlaWdodEluKG1heCA9IDM2MC5kcCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIC52ZXJ0aWNhbFNjcm9sbChyZW1lbWJlclNjcm9sbFN0YXRlKCkpCiAgICAgICAgICAgICAgICAgICAgKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGxpbmVzLmZvckVhY2ggeyBsaW5lIC0+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBUZXh0KAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGxpbmUsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkuYm9keVNtYWxsLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGZvbnRGYW1pbHkgPSBGb250RmFtaWx5Lk1vbm9zcGFjZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfSwKICAgICAgICAgICAgY29uZmlybUJ1dHRvbiA9IHsKICAgICAgICAgICAgICAgIFRleHRCdXR0b24ob25DbGljayA9IHsgbG9nVGFpbCA9IG51bGwgfSkgeyBUZXh0KCJDbG9zZSIpIH0KICAgICAgICAgICAgfSwKICAgICAgICApCiAgICB9Cn0KCkBDb21wb3NhYmxlCnByaXZhdGUgZnVuIERldlN3aXRjaFJvdygKICAgIGxhYmVsOiBTdHJpbmcsCiAgICBzdXBwb3J0aW5nOiBTdHJpbmcsCiAgICBjaGVja2VkOiBCb29sZWFuLAogICAgb25DaGVja2VkQ2hhbmdlOiAoQm9vbGVhbikgLT4gVW5pdCwKICAgIGVuYWJsZWQ6IEJvb2xlYW4gPSB0cnVlLAogICAgdGVzdFRhZzogU3RyaW5nPyA9IG51bGwsCikgewogICAgUm93KAogICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIKICAgICAgICAgICAgLmZpbGxNYXhXaWR0aCgpCiAgICAgICAgICAgIC50aGVuKGlmICh0ZXN0VGFnICE9IG51bGwpIE1vZGlmaWVyLnRlc3RUYWcodGVzdFRhZykgZWxzZSBNb2RpZmllciksCiAgICAgICAgdmVydGljYWxBbGlnbm1lbnQgPSBBbGlnbm1lbnQuQ2VudGVyVmVydGljYWxseQogICAgKSB7CiAgICAgICAgU3dpdGNoKAogICAgICAgICAgICBjaGVja2VkID0gY2hlY2tlZCwKICAgICAgICAgICAgb25DaGVja2VkQ2hhbmdlID0gb25DaGVja2VkQ2hhbmdlLAogICAgICAgICAgICBlbmFibGVkID0gZW5hYmxlZCwKICAgICAgICApCiAgICAgICAgU3BhY2VyKE1vZGlmaWVyLndpZHRoKDguZHApKQogICAgICAgIENvbHVtbihNb2RpZmllci5maWxsTWF4V2lkdGgoKSkgewogICAgICAgICAgICBUZXh0KGxhYmVsKQogICAgICAgICAgICBUZXh0KAogICAgICAgICAgICAgICAgc3VwcG9ydGluZywKICAgICAgICAgICAgICAgIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmJvZHlTbWFsbCwKICAgICAgICAgICAgICAgIGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2VWYXJpYW50LAogICAgICAgICAgICApCiAgICAgICAgfQogICAgfQp9Cg==
+package com.android.shaftschematic.ui.screen
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.ArrowBack
+import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.HorizontalDivider
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.ListItem
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.Scaffold
+import androidx.compose.material3.SnackbarHost
+import androidx.compose.material3.SnackbarHostState
+import androidx.compose.material3.Switch
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.material3.TopAppBar
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.text.font.FontFamily
+import androidx.compose.ui.unit.dp
+import com.android.shaftschematic.BuildConfig
+import com.android.shaftschematic.util.AppLog
+import com.android.shaftschematic.util.CrashReporter
+import com.android.shaftschematic.ui.viewmodel.ShaftViewModel
+import com.android.shaftschematic.ui.viewmodel.*
+import kotlinx.coroutines.launch
+import com.android.shaftschematic.ui.adaptive.readableWidth
+
+/** How many breadcrumbs the on-device viewer shows; the files themselves hold far more. */
+private const val LOG_TAIL_LINES = 300
+
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+fun DeveloperOptionsRoute(
+    vm: ShaftViewModel,
+    onBack: () -> Unit,
+) {
+    val devOptionsEnabled by vm.devOptionsEnabled.collectAsState()
+    val showOalDebugLabel by vm.showOalDebugLabel.collectAsState()
+    val showOalInPreviewBox by vm.showOalInPreviewBox.collectAsState()
+
+    val showComponentDebugLabels by vm.showComponentDebugLabels.collectAsState()
+    val showRenderLayoutDebugOverlay by vm.showRenderLayoutDebugOverlay.collectAsState()
+    val showRenderOalMarkers by vm.showRenderOalMarkers.collectAsState()
+    val showDimDebugOverlay by vm.showDimDebugOverlay.collectAsState()
+    val verboseLoggingEnabled by vm.verboseLoggingEnabled.collectAsState()
+
+    val verboseLoggingRender by vm.verboseLoggingRender.collectAsState()
+    val verboseLoggingOal by vm.verboseLoggingOal.collectAsState()
+    val verboseLoggingPdf by vm.verboseLoggingPdf.collectAsState()
+    val verboseLoggingIo by vm.verboseLoggingIo.collectAsState()
+
+    val scope = rememberCoroutineScope()
+    val snackbarHostState = remember { SnackbarHostState() }
+
+    var confirmCrash by remember { mutableStateOf(false) }
+    var logTail by remember { mutableStateOf<List<String>?>(null) }
+
+    Scaffold(
+        topBar = {
+            TopAppBar(
+                title = { Text("Developer Options") },
+                navigationIcon = {
+                    IconButton(onClick = onBack) {
+                        Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "Back")
+                    }
+                }
+            )
+        },
+        snackbarHost = { SnackbarHost(snackbarHostState) }
+    ) { pad ->
+        val scrollState = rememberScrollState()
+        Column(
+            modifier = Modifier
+                .padding(pad)
+                .verticalScroll(scrollState)
+                .readableWidth()
+                .padding(16.dp),
+            verticalArrangement = Arrangement.spacedBy(12.dp)
+        ) {
+            DevSwitchRow(
+                label = "Enable Developer Options",
+                supporting = "Turning this off hides this screen and clears every switch below.",
+                checked = devOptionsEnabled,
+                onCheckedChange = {
+                    if (!it) {
+                        vm.setDevOptionsEnabled(false)
+                        onBack()
+                    }
+                },
+                testTag = "dev_master_switch",
+            )
+
+            HorizontalDivider()
+
+            Text("Debug overlays", style = MaterialTheme.typography.titleMedium)
+
+            DevSwitchRow(
+                label = "OAL debug label",
+                supporting = "Physical / effective / covered length under the start card's Overall Length.",
+                checked = showOalDebugLabel,
+                onCheckedChange = { vm.setShowOalDebugLabel(it) },
+            )
+
+            DevSwitchRow(
+                label = "OAL badge in preview box",
+                supporting = "Measured span badge over the top-left of the preview.",
+                checked = showOalInPreviewBox,
+                onCheckedChange = { vm.setShowOalInPreviewBox(it) },
+            )
+
+            DevSwitchRow(
+                label = "Component debug labels",
+                supporting = "Resolved id and start/end mm on every carousel card.",
+                checked = showComponentDebugLabels,
+                onCheckedChange = { vm.setShowComponentDebugLabels(it) },
+            )
+
+            DevSwitchRow(
+                label = "Render layout overlay",
+                supporting = "Layout metrics plus the preview's own zoom and pan.",
+                checked = showRenderLayoutDebugOverlay,
+                onCheckedChange = { vm.setShowRenderLayoutDebugOverlay(it) },
+            )
+
+            DevSwitchRow(
+                label = "Render OAL markers",
+                supporting = "Vertical rules at the measured OAL window's two ends.",
+                checked = showRenderOalMarkers,
+                onCheckedChange = { vm.setShowRenderOalMarkers(it) },
+            )
+
+            DevSwitchRow(
+                label = "Dimension debug overlay",
+                supporting = "Tier origin rule and the liner spans the PDF would dimension.",
+                checked = showDimDebugOverlay,
+                onCheckedChange = { vm.setShowDimDebugOverlay(it) },
+            )
+
+            HorizontalDivider()
+
+            Text("Verbose logging", style = MaterialTheme.typography.titleMedium)
+            Text(
+                "Goes to logcat only — a device with a cable attached. Breadcrumbs a tester " +
+                    "can send back are always on and live under Diagnostics below.",
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+
+            DevSwitchRow(
+                label = "Enable verbose logging",
+                supporting = "Master switch — every category below is silent without it.",
+                checked = verboseLoggingEnabled,
+                onCheckedChange = { vm.setVerboseLoggingEnabled(it) },
+            )
+
+            // Disabled rather than hidden: a category left on stays on, and a switch that
+            // vanishes when its master goes off reads as a setting that was lost.
+            DevSwitchRow(
+                label = "Render / layout",
+                supporting = "Preview layout metrics, once per change.",
+                checked = verboseLoggingRender,
+                onCheckedChange = { vm.setVerboseLoggingRender(it) },
+                enabled = verboseLoggingEnabled,
+            )
+
+            DevSwitchRow(
+                label = "OAL / threads",
+                supporting = "Measured OAL window as the preview redraws it.",
+                checked = verboseLoggingOal,
+                onCheckedChange = { vm.setVerboseLoggingOal(it) },
+                enabled = verboseLoggingEnabled,
+            )
+
+            DevSwitchRow(
+                label = "PDF export",
+                supporting = "Composer and print pipeline steps.",
+                checked = verboseLoggingPdf,
+                onCheckedChange = { vm.setVerboseLoggingPdf(it) },
+                enabled = verboseLoggingEnabled,
+            )
+
+            DevSwitchRow(
+                label = "Storage / SAF",
+                supporting = "Document saves, the backup mirror, and template storage.",
+                checked = verboseLoggingIo,
+                onCheckedChange = { vm.setVerboseLoggingIo(it) },
+                enabled = verboseLoggingEnabled,
+            )
+
+            HorizontalDivider()
+
+            Text("Diagnostics", style = MaterialTheme.typography.titleMedium)
+
+            ListItem(
+                headlineContent = { Text("Build") },
+                supportingContent = {
+                    Text(
+                        "v${BuildConfig.VERSION_NAME} (${BuildConfig.VERSION_CODE}) • " +
+                            "${BuildConfig.GIT_SHA} • ${BuildConfig.BUILD_TYPE}",
+                        style = MaterialTheme.typography.bodySmall,
+                    )
+                },
+                modifier = Modifier.fillMaxWidth().testTag("dev_build_row"),
+            )
+
+            ListItem(
+                headlineContent = { Text("Crash reporting") },
+                supportingContent = {
+                    Text(
+                        if (CrashReporter.isActive) {
+                            "Active — crashes and recorded non-fatals reach Crashlytics."
+                        } else {
+                            "Inactive — this build shipped without a Firebase configuration."
+                        },
+                        style = MaterialTheme.typography.bodySmall,
+                    )
+                },
+                modifier = Modifier.fillMaxWidth().testTag("dev_crash_status_row"),
+            )
+
+            OutlinedButton(
+                onClick = {
+                    AppLog.i("DevOptions", "test non-fatal recorded")
+                    CrashReporter.recordNonFatal(
+                        RuntimeException("Developer Options test non-fatal")
+                    )
+                    scope.launch {
+                        snackbarHostState.currentSnackbarData?.dismiss()
+                        snackbarHostState.showSnackbar(
+                            if (CrashReporter.isActive) "Test non-fatal sent to Crashlytics."
+                            else "Crash reporting is inactive — breadcrumb written only."
+                        )
+                    }
+                },
+                modifier = Modifier.fillMaxWidth().testTag("dev_test_nonfatal"),
+            ) { Text("Record test non-fatal") }
+
+            OutlinedButton(
+                onClick = { logTail = AppLog.tail(LOG_TAIL_LINES) },
+                modifier = Modifier.fillMaxWidth().testTag("dev_view_breadcrumbs"),
+            ) { Text("View recent breadcrumbs") }
+
+            // Last in the section: the one control here that ends the process.
+            OutlinedButton(
+                onClick = { confirmCrash = true },
+                modifier = Modifier.fillMaxWidth().testTag("dev_force_crash"),
+            ) { Text("Force a test crash") }
+
+            HorizontalDivider()
+        }
+    }
+
+    if (confirmCrash) {
+        AlertDialog(
+            onDismissRequest = { confirmCrash = false },
+            title = { Text("Crash the app?") },
+            text = {
+                Text(
+                    "Ends the process on purpose, so the crash handler and Crashlytics can be " +
+                        "verified end to end. Unsaved work in the open document is lost."
+                )
+            },
+            confirmButton = {
+                TextButton(
+                    onClick = {
+                        confirmCrash = false
+                        AppLog.w("DevOptions", "forced test crash")
+                        throw RuntimeException("Developer Options forced test crash")
+                    },
+                    modifier = Modifier.testTag("dev_force_crash_confirm"),
+                ) { Text("Crash") }
+            },
+            dismissButton = {
+                TextButton(onClick = { confirmCrash = false }) { Text("Cancel") }
+            },
+        )
+    }
+
+    logTail?.let { lines ->
+        AlertDialog(
+            onDismissRequest = { logTail = null },
+            title = { Text("Recent breadcrumbs") },
+            text = {
+                if (lines.isEmpty()) {
+                    Text("No breadcrumbs yet on this device.")
+                } else {
+                    Column(
+                        modifier = Modifier
+                            .heightIn(max = 360.dp)
+                            .verticalScroll(rememberScrollState())
+                    ) {
+                        lines.forEach { line ->
+                            Text(
+                                line,
+                                style = MaterialTheme.typography.bodySmall,
+                                fontFamily = FontFamily.Monospace,
+                            )
+                        }
+                    }
+                }
+            },
+            confirmButton = {
+                TextButton(onClick = { logTail = null }) { Text("Close") }
+            },
+        )
+    }
+}
+
+@Composable
+private fun DevSwitchRow(
+    label: String,
+    supporting: String,
+    checked: Boolean,
+    onCheckedChange: (Boolean) -> Unit,
+    enabled: Boolean = true,
+    testTag: String? = null,
+) {
+    Row(
+        modifier = Modifier
+            .fillMaxWidth()
+            .then(if (testTag != null) Modifier.testTag(testTag) else Modifier),
+        verticalAlignment = Alignment.CenterVertically
+    ) {
+        Switch(
+            checked = checked,
+            onCheckedChange = onCheckedChange,
+            enabled = enabled,
+        )
+        Spacer(Modifier.width(8.dp))
+        Column(Modifier.fillMaxWidth()) {
+            Text(label)
+            Text(
+                supporting,
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+        }
+    }
+}

@@ -1,1 +1,19 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5yZXNvbHZlZAoKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLmdlb20uV2VhckFyZWFIb3N0CgovKioKICogVGhlIGNvbXBvbmVudHMgdGhhdCBjYW4gY2Fycnkgd2VhciBhcmVhcywgZnJvbSB0aGUgcmVzb2x2ZWQgbGlzdDogZXZlcnkgbGluZXIgYW5kIGV2ZXJ5IGRyYXduCiAqIGJvZHkgcnVuIChleHBsaWNpdCBvciBiYXJlIHNoYWZ0KSwga2V5ZWQgYnkgcmVzb2x2ZWQgY29tcG9uZW50IGlkIOKAlCB0aGUgaWRlbnRpdHkgYSB3ZWFyIHBpdAogKiB1c2VzLiBUYXBlcnMgYW5kIHRocmVhZHMgaG9zdCBub25lLiBUaGUgc2luZ2xlIHJlc29sdmVkIOKGkiBbV2VhckFyZWFIb3N0XSBtYXBwaW5nIGJlaGluZCBldmVyeQogKiB3aG9sZS1zaGFmdCB3ZWFyLWFyZWEgZHJhdyBzaXRlLgogKi8KZnVuIHdlYXJBcmVhSG9zdHMoY29tcG9uZW50czogTGlzdDxSZXNvbHZlZENvbXBvbmVudD4pOiBMaXN0PFdlYXJBcmVhSG9zdD4gPQogICAgY29tcG9uZW50cy5tYXBOb3ROdWxsIHsgaXQuYXNXZWFyQXJlYUhvc3QoKSB9CgovKiogVGhpcyBjb21wb25lbnQgYXMgYSB3ZWFyLWFyZWEgaG9zdCwgb3IgbnVsbCB3aGVuIGl0cyBraW5kIGNhcnJpZXMgbm9uZS4gKi8KZnVuIFJlc29sdmVkQ29tcG9uZW50LmFzV2VhckFyZWFIb3N0KCk6IFdlYXJBcmVhSG9zdD8gPSB3aGVuICh0aGlzKSB7CiAgICBpcyBSZXNvbHZlZExpbmVyIC0+IFdlYXJBcmVhSG9zdChpZCwgc3RhcnRNbVBoeXNpY2FsLCBlbmRNbVBoeXNpY2FsIC0gc3RhcnRNbVBoeXNpY2FsLCBvZE1tLCBpc0xpbmVyID0gdHJ1ZSkKICAgIGlzIFJlc29sdmVkQm9keSAtPiBXZWFyQXJlYUhvc3QoaWQsIHN0YXJ0TW1QaHlzaWNhbCwgZW5kTW1QaHlzaWNhbCAtIHN0YXJ0TW1QaHlzaWNhbCwgZGlhTW0sIGlzTGluZXIgPSBmYWxzZSkKICAgIGVsc2UgLT4gbnVsbAp9Cg==
+package com.android.shaftschematic.ui.resolved
+
+import com.android.shaftschematic.geom.WearAreaHost
+
+/**
+ * The components that can carry wear areas, from the resolved list: every liner and every drawn
+ * body run (explicit or bare shaft), keyed by resolved component id — the identity a wear pit
+ * uses. Tapers and threads host none. The single resolved → [WearAreaHost] mapping behind every
+ * whole-shaft wear-area draw site.
+ */
+fun wearAreaHosts(components: List<ResolvedComponent>): List<WearAreaHost> =
+    components.mapNotNull { it.asWearAreaHost() }
+
+/** This component as a wear-area host, or null when its kind carries none. */
+fun ResolvedComponent.asWearAreaHost(): WearAreaHost? = when (this) {
+    is ResolvedLiner -> WearAreaHost(id, startMmPhysical, endMmPhysical - startMmPhysical, odMm, isLiner = true)
+    is ResolvedBody -> WearAreaHost(id, startMmPhysical, endMmPhysical - startMmPhysical, diaMm, isLiner = false)
+    else -> null
+}

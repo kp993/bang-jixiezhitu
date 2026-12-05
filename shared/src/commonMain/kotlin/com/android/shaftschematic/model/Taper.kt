@@ -1,1 +1,103 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbAoKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5TZXJpYWxpemFibGUKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnV0aWwucmFuZG9tVXVpZFN0cmluZwppbXBvcnQga290bGluLm1hdGgubWF4CgovKioKICogTGluZWFyIHRhcGVyIGJldHdlZW4gdHdvIGRpYW1ldGVycy4KICoKICogVW5pdHM6ICoqbW0qKiAobWlsbGltZXRlcnMpLgogKgogKiBAcHJvcGVydHkgc3RhcnRGcm9tQWZ0TW0gRGlzdGFuY2UgZnJvbSBBRlQgZmFjZSB0b3dhcmQgRldEIHdoZXJlIHRoZSB0YXBlciBzdGFydHMuCiAqIEBwcm9wZXJ0eSBsZW5ndGhNbSBBeGlhbCBsZW5ndGggb2YgdGhlIHRhcGVyLgogKiBAcHJvcGVydHkgc3RhcnREaWFNbSBEaWFtZXRlciBhdCB0aGUgdGFwZXIncyBzdGFydC4KICogQHByb3BlcnR5IGVuZERpYU1tIERpYW1ldGVyIGF0IHRoZSB0YXBlcidzIGVuZC4KICogQHByb3BlcnR5IGtleXdheVdpZHRoTW0gT3B0aW9uYWwga2V5d2F5IHdpZHRoICgwID0gbm9uZSkuCiAqIEBwcm9wZXJ0eSBrZXl3YXlEZXB0aE1tIE9wdGlvbmFsIGtleXdheSBkZXB0aCAoMCA9IG5vbmUpLgogKiBAcHJvcGVydHkga2V5d2F5TGVuZ3RoTW0gT3B0aW9uYWwga2V5d2F5IGxlbmd0aCAoMCA9IG5vbmUpLgogKiBAcHJvcGVydHkga2V5d2F5T2Zmc2V0RnJvbVNldE1tIEF4aWFsIGRpc3RhbmNlIGZyb20gU0VUIGZhY2UgdG8gdGhlIHN0YXJ0IG9mIHRoZSBrZXl3YXkgc2xvdC4KICogICAwID0gb3BlbiBrZXl3YXkgKHN0YXJ0cyBhdCBTRVQgZmFjZSwgb3Blbi1lbmRlZCB0aGVyZSkuCiAqICAgPiAwID0gY2FwdHVyZWQga2V5d2F5IChpbnNldCBmcm9tIHRoZSBTLkUuVC4sIG1pbGwgYXJjcyBhdCBib3RoIGVuZHMpLiAiQ2FwdHVyZWQiIGlzIHRoZQogKiAgIHNob3AgdGVybTsgaXQgaXMgZGVyaXZlZCBmcm9tIHRoaXMgdmFsdWUgYWxvbmUsIG5ldmVyIHN0b3JlZCBhcyBhIHNlcGFyYXRlIGZsYWcuCiAqIEBwcm9wZXJ0eSBrZXl3YXlTcG9vbmVkIFdoZXRoZXIgdGhlIG9wZW4ga2V5d2F5J3MgY2xvc2VkIChMRVQpIGVuZCBpcyBzcG9vbmVkIOKAlCBhbiBlbmxhcmdlZAogKiAgIGNpcmNsZSBkcmF3biBhcm91bmQgdGhlIG1pbGwgZW5kICh3aGljaCBzdGF5cyBhcyBhbiBpbm5lciByZWZlcmVuY2UgbGluZSkuCiAqICAgSWdub3JlZCB3aGVuIFtrZXl3YXlPZmZzZXRGcm9tU2V0TW1dID4gMCAoY2FwdHVyZWQga2V5d2F5cyBoYXZlIG5vIG9wZW4gZW5kIHRvIHJlZmVyZW5jZSkuCiAqIEBwcm9wZXJ0eSBzaG93TmFtZU9uRHJhd2luZyBXaGV0aGVyIHRoaXMgdGFwZXIncyBuYW1lIHByaW50cyBhcyBhIGNvbXBvbmVudCBsYWJlbCB1bmRlciB0aGUKICogICBzY2hlbWF0aWMuIFRyaS1zdGF0ZSwgZHJhdy1vbmx5IOKAlCBtaXJyb3JzIFtjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbC5Cb2R5LnNob3dOYW1lT25EcmF3aW5nXToKICogICBgbnVsbGAgKGRlZmF1bHQpIGZvbGxvd3MgdGhlIFNldHRpbmdzIHN3aXRjaCwgZXhwbGljaXQgYHRydWVgL2BmYWxzZWAgb3ZlcnJpZGVzIGl0IGVpdGhlcgogKiAgIHdheTsgbmV2ZXIgcmV3cml0ZXMgW2xhYmVsXSwgbmV2ZXIgdG91Y2hlcyBnZW9tZXRyeS4KICogQHByb3BlcnR5IHNoYWRlT25EcmF3aW5nIFdoZXRoZXIgdGhpcyB0YXBlciBkcmF3cyB3aXRoIHRoZSBncmV5IHNoYWRlIGZpbGwuIFRyaS1zdGF0ZSwKICogICBkcmF3LW9ubHkg4oCUIG1pcnJvcnMgW2NvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLkJvZHkuc2hhZGVPbkRyYXdpbmddOiBgbnVsbGAKICogICAoZGVmYXVsdCkgZm9sbG93cyB0aGUga2luZCdzIFNldHRpbmdzIGNoZWNrYm94IChgUGRmUHJlZnMuc2hhZGVkVGFwZXJzYCksIGFuIGV4cGxpY2l0CiAqICAgYHRydWVgIHNoYWRlcyBUSElTIHRhcGVyIHdpdGggdGhhdCBjaGVja2JveCBvZmYsIGFuIGV4cGxpY2l0IGBmYWxzZWAgbGVhdmVzIGl0IGJhcmUgd2l0aAogKiAgIHRoZSBjaGVja2JveCBvbi4gUmVhZCBvbmx5IGJ5IHRoZSBzY2hlbWF0aWMgYW5kIHRoZSBydW5vdXQvY29uc29saWRhdGVkIHNoZWV0OyB0aGUgd2VhcgogKiAgIGFuZCB1bmRlcmN1dCBkb2N1bWVudHMga2VlcCBvbmUgZmlsbCBwZXIga2luZC4KICogQHByb3BlcnR5IHRhcGVyUmF0ZU1hbnVhbCBUaGUgY2FyZCdzIC8gQWRkIGRpYWxvZydzIFJhdGUgbW9kZSwgYXMgdGhlIHVzZXIgY2hvc2UgaXQ6IGB0cnVlYCA9CiAqICAgTWFudWFsICh0aGUgdHlwZWQgW3RhcGVyUmF0ZVRleHRdIGlzIGtlcHQgdGhyb3VnaCBnZW9tZXRyeSBlZGl0cyksIGBmYWxzZWAgPSBBdXRvICh0aGUgcmF0ZQogKiAgIGZvbGxvd3MgTGVuZ3RoICsgU0VUICsgTEVUKS4gYG51bGxgIOKAlCBldmVyeSB0YXBlciBzYXZlZCBiZWZvcmUgdGhlIGZpZWxkIGV4aXN0ZWQg4oCUIHNlZWRzIHRoZQogKiAgIG1vZGUgZnJvbSB0aGUgdGV4dCB0aGUgd2F5IHRoZSBjYXJkIGFsd2F5cyBkaWQgKGJsYW5rIG9yIGVxdWFsIHRvIHRoZSBjb21wdXRlZCByYXRlIOKHkiBBdXRvKS4KICogICBTdG9yZWQgYmVjYXVzZSBhIE1hbnVhbCBgMToxMmAgdGhhdCBoYXBwZW5lZCB0byBlcXVhbCB0aGUgY29tcHV0ZWQgcmF0ZSBjYW1lIGJhY2sgYXMgQXV0bwogKiAgIGFmdGVyIGEgcmVvcGVuLCBhbmQgdGhlIG5leHQgTGVuZ3RoIGVkaXQgcmVwbGFjZWQgdGhlIHR5cGVkIHJhdGUgd2l0aCBgMToxMy4wMjlgIChlbXVsYXRvcgogKiAgIFFBKS4gTW9kZSBvbmx5IOKAlCBuZXZlciBnZW9tZXRyeS4KICovCkBTZXJpYWxpemFibGUKZGF0YSBjbGFzcyBUYXBlcigKICAgIG92ZXJyaWRlIHZhbCBpZDogU3RyaW5nID0gcmFuZG9tVXVpZFN0cmluZygpLAogICAgb3ZlcnJpZGUgdmFsIHN0YXJ0RnJvbUFmdE1tOiBGbG9hdCA9IDBmLAogICAgb3ZlcnJpZGUgdmFsIGxlbmd0aE1tOiBGbG9hdCA9IDBmLAogICAgdmFsIHN0YXJ0RGlhTW06IEZsb2F0ID0gMGYsCiAgICB2YWwgZW5kRGlhTW06IEZsb2F0ID0gMGYsCiAgICB2YWwga2V5d2F5V2lkdGhNbTogRmxvYXQgPSAwZiwKICAgIHZhbCBrZXl3YXlEZXB0aE1tOiBGbG9hdCA9IDBmLAogICAgdmFsIGtleXdheUxlbmd0aE1tOiBGbG9hdCA9IDBmLAogICAgdmFsIGtleXdheU9mZnNldEZyb21TZXRNbTogRmxvYXQgPSAwZiwKICAgIHZhbCBrZXl3YXlTcG9vbmVkOiBCb29sZWFuID0gZmFsc2UsCiAgICB2YWwgdGFwZXJSYXRlVGV4dDogU3RyaW5nID0gIiIsCiAgICB2YWwgYXV0aG9yZWRSZWZlcmVuY2U6IExpbmVyQXV0aG9yZWRSZWZlcmVuY2UgPSBMaW5lckF1dGhvcmVkUmVmZXJlbmNlLkFGVCwKICAgIC8qKiBPcHRpb25hbCB1c2VyLWRlZmluZWQgbGFiZWwgZm9yIGRpc3BsYXkgKG5vdCB1c2VkIGZvciBnZW9tZXRyeSkuICovCiAgICB2YWwgbGFiZWw6IFN0cmluZz8gPSBudWxsLAogICAgdmFsIHNob3dOYW1lT25EcmF3aW5nOiBCb29sZWFuPyA9IG51bGwsCiAgICB2YWwgc2hhZGVPbkRyYXdpbmc6IEJvb2xlYW4/ID0gbnVsbCwKICAgIHZhbCB0YXBlclJhdGVNYW51YWw6IEJvb2xlYW4/ID0gbnVsbCwKKSA6IFNlZ21lbnQKCi8qKiBCYXNpYyBpbnZhcmlhbnRzIGZvciBhIFRhcGVyLiAqLwpmdW4gVGFwZXIuaXNWYWxpZChvdmVyYWxsTGVuZ3RoTW06IEZsb2F0KTogQm9vbGVhbiA9CiAgICBpc1dpdGhpbihvdmVyYWxsTGVuZ3RoTW0pICYmCiAgICAgICAgc3RhcnREaWFNbSA+PSAwZiAmJgogICAgICAgIGVuZERpYU1tID49IDBmICYmCiAgICAgICAga2V5d2F5V2lkdGhNbSA+PSAwZiAmJgogICAgICAgIGtleXdheURlcHRoTW0gPj0gMGYgJiYKICAgICAgICBrZXl3YXlMZW5ndGhNbSA+PSAwZiAmJgogICAgICAgIGtleXdheU9mZnNldEZyb21TZXRNbSA+PSAwZiAmJgogICAgICAgIChrZXl3YXlPZmZzZXRGcm9tU2V0TW0gKyBrZXl3YXlMZW5ndGhNbSkgPD0gbGVuZ3RoTW0KCi8qKiBUcnVlIGlmIHRoaXMgdGFwZXIgaGFzIGEga2V5d2F5IGRlZmluZWQgKGFsbCB0aHJlZSBkaW1lbnNpb25zIG5vbi16ZXJvKS4gKi8KdmFsIFRhcGVyLmhhc0tleXdheTogQm9vbGVhbiBnZXQoKSA9IGtleXdheVdpZHRoTW0gPiAwZiAmJiBrZXl3YXlEZXB0aE1tID4gMGYgJiYga2V5d2F5TGVuZ3RoTW0gPiAwZgoKLyoqCiAqIFRydWUgaWYgQU5ZIGtleXdheSBkaW1lbnNpb24gKFcsIEQgb3IgTCkgaXMgZW50ZXJlZC4gQSBoYWxmLXR5cGVkIGtleXdheSDigJQgb25lIG9yIHR3bwogKiBvZiB0aGUgdGhyZWUg4oCUIGlzIG5vdCB5ZXQgYSBrZXl3YXkgKFtoYXNLZXl3YXldIG5lZWRzIGFsbCB0aHJlZSkgYnV0IGl0IElTIGF1dGhvcmVkCiAqIHdvcmssIHNvIGEgY2FyZCBrZWVwcyBpdHMga2V5d2F5IHNlY3Rpb24gb3BlbiBmb3IgaXQ6IGNvbGxhcHNpbmcgdGhlIHNlY3Rpb24gd291bGQgaGlkZQogKiB0eXBlZCB2YWx1ZXMgKGdvbGRlbiBydWxlKS4KICovCnZhbCBUYXBlci5oYXNBbnlLZXl3YXlWYWx1ZTogQm9vbGVhbiBnZXQoKSA9IGtleXdheVdpZHRoTW0gPiAwZiB8fCBrZXl3YXlEZXB0aE1tID4gMGYgfHwga2V5d2F5TGVuZ3RoTW0gPiAwZgoKLyoqCiAqIEFic29sdXRlIEFGVC1vcmlnaW4gYXhpYWwgc3BhbiBvZiB0aGlzIHRhcGVyJ3Mga2V5d2F5LCBvciBudWxsIHdoZW4gdGhlIHRhcGVyIGhhcyBubwogKiBrZXl3YXkuIFRoZSBrZXl3YXkgaXMgcmVmZXJlbmNlZCBmcm9tIHRoZSBTRVQgZmFjZSAodGhlIHNtYWxsZXItZGlhbWV0ZXIgZW5kKSBhbmQKICogZXh0ZW5kcyB0b3dhcmQgTEVULiBNaXJyb3JzIFtCb2R5LmtleXdheUFic1NwYW5NbV0gZm9yIGtleXdheSBjbG9ja2luZyBsb2dpYy4KICovCmZ1biBUYXBlci5rZXl3YXlBYnNTcGFuTW0oKTogS2V5d2F5U3Bhbj8gewogICAgaWYgKCFoYXNLZXl3YXkpIHJldHVybiBudWxsCiAgICB2YWwgc2V0QXRTdGFydCA9IHN0YXJ0RGlhTW0gPD0gZW5kRGlhTW0KICAgIHZhbCBzZXRYID0gaWYgKHNldEF0U3RhcnQpIHN0YXJ0RnJvbUFmdE1tIGVsc2Ugc3RhcnRGcm9tQWZ0TW0gKyBsZW5ndGhNbQogICAgdmFsIGRpciAgPSBpZiAoc2V0QXRTdGFydCkgMWYgZWxzZSAtMWYKICAgIHZhbCBrd1NldCA9IHNldFggKyBkaXIgKiBrZXl3YXlPZmZzZXRGcm9tU2V0TW0KICAgIHZhbCBrd0xldCA9IGt3U2V0ICsgZGlyICoga2V5d2F5TGVuZ3RoTW0KICAgIHJldHVybiBLZXl3YXlTcGFuKG1pbk9mKGt3U2V0LCBrd0xldCksIG1heE9mKGt3U2V0LCBrd0xldCkpCn0KCi8qKiBNYXhpbXVtIGRpYW1ldGVyIGFjcm9zcyB0aGUgdGFwZXIgc3Bhbi4gKi8KdmFsIFRhcGVyLm1heERpYU1tOiBGbG9hdCBnZXQoKSA9IG1heChzdGFydERpYU1tLCBlbmREaWFNbSkK
+package com.android.shaftschematic.model
+
+import kotlinx.serialization.Serializable
+import com.android.shaftschematic.util.randomUuidString
+import kotlin.math.max
+
+/**
+ * Linear taper between two diameters.
+ *
+ * Units: **mm** (millimeters).
+ *
+ * @property startFromAftMm Distance from AFT face toward FWD where the taper starts.
+ * @property lengthMm Axial length of the taper.
+ * @property startDiaMm Diameter at the taper's start.
+ * @property endDiaMm Diameter at the taper's end.
+ * @property keywayWidthMm Optional keyway width (0 = none).
+ * @property keywayDepthMm Optional keyway depth (0 = none).
+ * @property keywayLengthMm Optional keyway length (0 = none).
+ * @property keywayOffsetFromSetMm Axial distance from SET face to the start of the keyway slot.
+ *   0 = open keyway (starts at SET face, open-ended there).
+ *   > 0 = captured keyway (inset from the S.E.T., mill arcs at both ends). "Captured" is the
+ *   shop term; it is derived from this value alone, never stored as a separate flag.
+ * @property keywaySpooned Whether the open keyway's closed (LET) end is spooned — an enlarged
+ *   circle drawn around the mill end (which stays as an inner reference line).
+ *   Ignored when [keywayOffsetFromSetMm] > 0 (captured keyways have no open end to reference).
+ * @property showNameOnDrawing Whether this taper's name prints as a component label under the
+ *   schematic. Tri-state, draw-only — mirrors [com.android.shaftschematic.model.Body.showNameOnDrawing]:
+ *   `null` (default) follows the Settings switch, explicit `true`/`false` overrides it either
+ *   way; never rewrites [label], never touches geometry.
+ * @property shadeOnDrawing Whether this taper draws with the grey shade fill. Tri-state,
+ *   draw-only — mirrors [com.android.shaftschematic.model.Body.shadeOnDrawing]: `null`
+ *   (default) follows the kind's Settings checkbox (`PdfPrefs.shadedTapers`), an explicit
+ *   `true` shades THIS taper with that checkbox off, an explicit `false` leaves it bare with
+ *   the checkbox on. Read only by the schematic and the runout/consolidated sheet; the wear
+ *   and undercut documents keep one fill per kind.
+ * @property taperRateManual The card's / Add dialog's Rate mode, as the user chose it: `true` =
+ *   Manual (the typed [taperRateText] is kept through geometry edits), `false` = Auto (the rate
+ *   follows Length + SET + LET). `null` — every taper saved before the field existed — seeds the
+ *   mode from the text the way the card always did (blank or equal to the computed rate ⇒ Auto).
+ *   Stored because a Manual `1:12` that happened to equal the computed rate came back as Auto
+ *   after a reopen, and the next Length edit replaced the typed rate with `1:13.029` (emulator
+ *   QA). Mode only — never geometry.
+ */
+@Serializable
+data class Taper(
+    override val id: String = randomUuidString(),
+    override val startFromAftMm: Float = 0f,
+    override val lengthMm: Float = 0f,
+    val startDiaMm: Float = 0f,
+    val endDiaMm: Float = 0f,
+    val keywayWidthMm: Float = 0f,
+    val keywayDepthMm: Float = 0f,
+    val keywayLengthMm: Float = 0f,
+    val keywayOffsetFromSetMm: Float = 0f,
+    val keywaySpooned: Boolean = false,
+    val taperRateText: String = "",
+    val authoredReference: LinerAuthoredReference = LinerAuthoredReference.AFT,
+    /** Optional user-defined label for display (not used for geometry). */
+    val label: String? = null,
+    val showNameOnDrawing: Boolean? = null,
+    val shadeOnDrawing: Boolean? = null,
+    val taperRateManual: Boolean? = null,
+) : Segment
+
+/** Basic invariants for a Taper. */
+fun Taper.isValid(overallLengthMm: Float): Boolean =
+    isWithin(overallLengthMm) &&
+        startDiaMm >= 0f &&
+        endDiaMm >= 0f &&
+        keywayWidthMm >= 0f &&
+        keywayDepthMm >= 0f &&
+        keywayLengthMm >= 0f &&
+        keywayOffsetFromSetMm >= 0f &&
+        (keywayOffsetFromSetMm + keywayLengthMm) <= lengthMm
+
+/** True if this taper has a keyway defined (all three dimensions non-zero). */
+val Taper.hasKeyway: Boolean get() = keywayWidthMm > 0f && keywayDepthMm > 0f && keywayLengthMm > 0f
+
+/**
+ * True if ANY keyway dimension (W, D or L) is entered. A half-typed keyway — one or two
+ * of the three — is not yet a keyway ([hasKeyway] needs all three) but it IS authored
+ * work, so a card keeps its keyway section open for it: collapsing the section would hide
+ * typed values (golden rule).
+ */
+val Taper.hasAnyKeywayValue: Boolean get() = keywayWidthMm > 0f || keywayDepthMm > 0f || keywayLengthMm > 0f
+
+/**
+ * Absolute AFT-origin axial span of this taper's keyway, or null when the taper has no
+ * keyway. The keyway is referenced from the SET face (the smaller-diameter end) and
+ * extends toward LET. Mirrors [Body.keywayAbsSpanMm] for keyway clocking logic.
+ */
+fun Taper.keywayAbsSpanMm(): KeywaySpan? {
+    if (!hasKeyway) return null
+    val setAtStart = startDiaMm <= endDiaMm
+    val setX = if (setAtStart) startFromAftMm else startFromAftMm + lengthMm
+    val dir  = if (setAtStart) 1f else -1f
+    val kwSet = setX + dir * keywayOffsetFromSetMm
+    val kwLet = kwSet + dir * keywayLengthMm
+    return KeywaySpan(minOf(kwSet, kwLet), maxOf(kwSet, kwLet))
+}
+
+/** Maximum diameter across the taper span. */
+val Taper.maxDiaMm: Float get() = max(startDiaMm, endDiaMm)

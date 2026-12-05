@@ -1,1 +1,255 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZngKCi8vIFRoZSBncmFwaGljcyBsYXllciBvbiBpT1M6IHBsYWluIEtvdGxpbiBzdGF0ZSBob2xkZXJzLiBQaXhlbHMgYW5kIHRleHQgbWV0cmljcyBjb21lIGZyb20gdGhlCi8vIGlPUyBob3N0LCB3aGljaCBzdXBwbGllcyBhIFtDYW52YXNCYWNrZW5kXSBmb3IgZWFjaCBjYW52YXMgaXQgaGFuZHMgdGhlIGRyYXdpbmcgY29kZSBhbmQgb25lCi8vIHByb2Nlc3Mtd2lkZSBbVGV4dE1lYXN1cmVyXSB0aHJvdWdoIFtUZXh0TWVhc3VyZW1lbnRdIOKAlCBib3RoIGltcGxlbWVudGVkIGFnYWluc3QKLy8gQ29yZUdyYXBoaWNzIC8gQ29yZVRleHQuCgovKioKICogUmVjZWl2ZXMgZXZlcnkgZHJhdyBhbmQgc3RhdGUgY2FsbCBhbiBpT1MgW0NhbnZhc10gbWFrZXMsIGluIG9yZGVyLiBUaGUgaU9TIGhvc3QgaW1wbGVtZW50cyBpdAogKiBhZ2FpbnN0IGEgQ29yZUdyYXBoaWNzIGNvbnRleHQ7IFtzYXZlXSByZXR1cm5zIHRoZSBzYXZlIGNvdW50IGJlZm9yZSB0aGUgc2F2ZSwgYXMKICogW0NhbnZhcy5zYXZlXSBwcm9taXNlcy4KICovCmludGVyZmFjZSBDYW52YXNCYWNrZW5kIHsKICAgIGZ1biBkcmF3TGluZShzdGFydFg6IEZsb2F0LCBzdGFydFk6IEZsb2F0LCBzdG9wWDogRmxvYXQsIHN0b3BZOiBGbG9hdCwgcGFpbnQ6IFBhaW50KQogICAgZnVuIGRyYXdUZXh0KHRleHQ6IFN0cmluZywgeDogRmxvYXQsIHk6IEZsb2F0LCBwYWludDogUGFpbnQpCiAgICBmdW4gZHJhd1BhdGgocGF0aDogUGF0aCwgcGFpbnQ6IFBhaW50KQogICAgZnVuIGRyYXdSZWN0KGxlZnQ6IEZsb2F0LCB0b3A6IEZsb2F0LCByaWdodDogRmxvYXQsIGJvdHRvbTogRmxvYXQsIHBhaW50OiBQYWludCkKICAgIGZ1biBkcmF3QXJjKG92YWw6IFJlY3RGLCBzdGFydEFuZ2xlOiBGbG9hdCwgc3dlZXBBbmdsZTogRmxvYXQsIHVzZUNlbnRlcjogQm9vbGVhbiwgcGFpbnQ6IFBhaW50KQogICAgZnVuIGRyYXdDaXJjbGUoY3g6IEZsb2F0LCBjeTogRmxvYXQsIHJhZGl1czogRmxvYXQsIHBhaW50OiBQYWludCkKICAgIGZ1biBkcmF3T3ZhbChvdmFsOiBSZWN0RiwgcGFpbnQ6IFBhaW50KQogICAgZnVuIGRyYXdDb2xvcihjb2xvcjogSW50KQogICAgZnVuIHNhdmUoKTogSW50CiAgICBmdW4gcmVzdG9yZSgpCiAgICBmdW4gcmVzdG9yZVRvQ291bnQoc2F2ZUNvdW50OiBJbnQpCiAgICBmdW4gY2xpcFJlY3QobGVmdDogRmxvYXQsIHRvcDogRmxvYXQsIHJpZ2h0OiBGbG9hdCwgYm90dG9tOiBGbG9hdCk6IEJvb2xlYW4KICAgIGZ1biBjbGlwUGF0aChwYXRoOiBQYXRoKTogQm9vbGVhbgogICAgZnVuIHJvdGF0ZShkZWdyZWVzOiBGbG9hdCwgcHg6IEZsb2F0LCBweTogRmxvYXQpCiAgICBmdW4gdHJhbnNsYXRlKGR4OiBGbG9hdCwgZHk6IEZsb2F0KQp9CgovKioKICogTWVhc3VyZXMgdGV4dCBhcyBhIFtQYWludF0gd291bGQgc2V0IGl0IChpdHMgdHlwZWZhY2UsIHNpemUsIGZha2UtYm9sZCBhbmQgYWxpZ25tZW50LWZyZWUKICogYWR2YW5jZSkuIFN1cHBsaWVkIGJ5IHRoZSBpT1MgaG9zdCBhZ2FpbnN0IENvcmVUZXh0LgogKi8KaW50ZXJmYWNlIFRleHRNZWFzdXJlciB7CiAgICAvKiogVGhlIGFkdmFuY2Ugd2lkdGggb2YgW3RleHRdLiAqLwogICAgZnVuIG1lYXN1cmVUZXh0KHBhaW50OiBQYWludCwgdGV4dDogU3RyaW5nKTogRmxvYXQKCiAgICAvKiogVGhlIGZhY2UncyBhc2NlbnQgKG5lZ2F0aXZlLCBhYm92ZSB0aGUgYmFzZWxpbmUpIGFuZCBkZXNjZW50IChwb3NpdGl2ZSkgYXQgdGhlIHBhaW50J3Mgc2l6ZS4gKi8KICAgIGZ1biBmb250TWV0cmljcyhwYWludDogUGFpbnQsIGludG86IEZvbnRNZXRyaWNzKQoKICAgIC8qKiBUaGUgdGlnaHQgaW50ZWdlciBib3VuZHMgb2YgYHRleHRbc3RhcnQsIGVuZClgIHJlbGF0aXZlIHRvIHRoZSBiYXNlbGluZSBvcmlnaW4uICovCiAgICBmdW4gdGV4dEJvdW5kcyhwYWludDogUGFpbnQsIHRleHQ6IFN0cmluZywgc3RhcnQ6IEludCwgZW5kOiBJbnQsIGludG86IFJlY3QpCn0KCi8qKiBUaGUgcHJvY2Vzcy13aWRlIFtUZXh0TWVhc3VyZXJdIGV2ZXJ5IGlPUyBbUGFpbnRdIG1lYXN1cmVzIHRocm91Z2g7IHRoZSBob3N0IGluc3RhbGxzIGl0IGF0IHN0YXJ0dXAuICovCm9iamVjdCBUZXh0TWVhc3VyZW1lbnQgewogICAgdmFyIG1lYXN1cmVyOiBUZXh0TWVhc3VyZXI/ID0gbnVsbAoKICAgIGludGVybmFsIGZ1biByZXF1aXJlKCk6IFRleHRNZWFzdXJlciA9CiAgICAgICAgbWVhc3VyZXIgPzogZXJyb3IoIk5vIFRleHRNZWFzdXJlciBpbnN0YWxsZWQ6IHRoZSBpT1MgaG9zdCBtdXN0IHNldCBUZXh0TWVhc3VyZW1lbnQubWVhc3VyZXIiKQp9CgphY3R1YWwgb3BlbiBjbGFzcyBDYW52YXMocHJpdmF0ZSB2YWwgYmFja2VuZDogQ2FudmFzQmFja2VuZCkgewogICAgYWN0dWFsIGZ1biBkcmF3TGluZShzdGFydFg6IEZsb2F0LCBzdGFydFk6IEZsb2F0LCBzdG9wWDogRmxvYXQsIHN0b3BZOiBGbG9hdCwgcGFpbnQ6IFBhaW50KSA9CiAgICAgICAgYmFja2VuZC5kcmF3TGluZShzdGFydFgsIHN0YXJ0WSwgc3RvcFgsIHN0b3BZLCBwYWludCkKICAgIGFjdHVhbCBmdW4gZHJhd1RleHQodGV4dDogU3RyaW5nLCB4OiBGbG9hdCwgeTogRmxvYXQsIHBhaW50OiBQYWludCkgPSBiYWNrZW5kLmRyYXdUZXh0KHRleHQsIHgsIHksIHBhaW50KQogICAgYWN0dWFsIGZ1biBkcmF3UGF0aChwYXRoOiBQYXRoLCBwYWludDogUGFpbnQpID0gYmFja2VuZC5kcmF3UGF0aChwYXRoLCBwYWludCkKICAgIGFjdHVhbCBmdW4gZHJhd1JlY3QobGVmdDogRmxvYXQsIHRvcDogRmxvYXQsIHJpZ2h0OiBGbG9hdCwgYm90dG9tOiBGbG9hdCwgcGFpbnQ6IFBhaW50KSA9CiAgICAgICAgYmFja2VuZC5kcmF3UmVjdChsZWZ0LCB0b3AsIHJpZ2h0LCBib3R0b20sIHBhaW50KQogICAgYWN0dWFsIGZ1biBkcmF3UmVjdChyZWN0OiBSZWN0RiwgcGFpbnQ6IFBhaW50KSA9CiAgICAgICAgYmFja2VuZC5kcmF3UmVjdChyZWN0LmxlZnQsIHJlY3QudG9wLCByZWN0LnJpZ2h0LCByZWN0LmJvdHRvbSwgcGFpbnQpCiAgICBhY3R1YWwgZnVuIGRyYXdBcmMob3ZhbDogUmVjdEYsIHN0YXJ0QW5nbGU6IEZsb2F0LCBzd2VlcEFuZ2xlOiBGbG9hdCwgdXNlQ2VudGVyOiBCb29sZWFuLCBwYWludDogUGFpbnQpID0KICAgICAgICBiYWNrZW5kLmRyYXdBcmMob3ZhbCwgc3RhcnRBbmdsZSwgc3dlZXBBbmdsZSwgdXNlQ2VudGVyLCBwYWludCkKICAgIGFjdHVhbCBmdW4gZHJhd0NpcmNsZShjeDogRmxvYXQsIGN5OiBGbG9hdCwgcmFkaXVzOiBGbG9hdCwgcGFpbnQ6IFBhaW50KSA9IGJhY2tlbmQuZHJhd0NpcmNsZShjeCwgY3ksIHJhZGl1cywgcGFpbnQpCiAgICBhY3R1YWwgZnVuIGRyYXdPdmFsKG92YWw6IFJlY3RGLCBwYWludDogUGFpbnQpID0gYmFja2VuZC5kcmF3T3ZhbChvdmFsLCBwYWludCkKICAgIGFjdHVhbCBmdW4gZHJhd0NvbG9yKGNvbG9yOiBJbnQpID0gYmFja2VuZC5kcmF3Q29sb3IoY29sb3IpCgogICAgYWN0dWFsIGZ1biBzYXZlKCk6IEludCA9IGJhY2tlbmQuc2F2ZSgpCiAgICBhY3R1YWwgZnVuIHJlc3RvcmUoKSA9IGJhY2tlbmQucmVzdG9yZSgpCiAgICBhY3R1YWwgZnVuIHJlc3RvcmVUb0NvdW50KHNhdmVDb3VudDogSW50KSA9IGJhY2tlbmQucmVzdG9yZVRvQ291bnQoc2F2ZUNvdW50KQogICAgYWN0dWFsIGZ1biBjbGlwUmVjdChsZWZ0OiBGbG9hdCwgdG9wOiBGbG9hdCwgcmlnaHQ6IEZsb2F0LCBib3R0b206IEZsb2F0KTogQm9vbGVhbiA9CiAgICAgICAgYmFja2VuZC5jbGlwUmVjdChsZWZ0LCB0b3AsIHJpZ2h0LCBib3R0b20pCiAgICBhY3R1YWwgZnVuIGNsaXBQYXRoKHBhdGg6IFBhdGgpOiBCb29sZWFuID0gYmFja2VuZC5jbGlwUGF0aChwYXRoKQogICAgYWN0dWFsIGZ1biByb3RhdGUoZGVncmVlczogRmxvYXQsIHB4OiBGbG9hdCwgcHk6IEZsb2F0KSA9IGJhY2tlbmQucm90YXRlKGRlZ3JlZXMsIHB4LCBweSkKICAgIGFjdHVhbCBmdW4gdHJhbnNsYXRlKGR4OiBGbG9hdCwgZHk6IEZsb2F0KSA9IGJhY2tlbmQudHJhbnNsYXRlKGR4LCBkeSkKfQoKLyoqIEEgYmFja2VuZCB0aGF0IGRyYXdzIG5vdGhpbmcgYW5kIG9ubHkga2VlcHMgdGhlIHNhdmUgY291bnQg4oCUIGZvciBkcnkgcGFzc2VzIHRoYXQgbWVhc3VyZS4gKi8KcHJpdmF0ZSBjbGFzcyBEaXNjYXJkaW5nQ2FudmFzQmFja2VuZCA6IENhbnZhc0JhY2tlbmQgewogICAgcHJpdmF0ZSB2YXIgc2F2ZUNvdW50ID0gMQogICAgb3ZlcnJpZGUgZnVuIGRyYXdMaW5lKHN0YXJ0WDogRmxvYXQsIHN0YXJ0WTogRmxvYXQsIHN0b3BYOiBGbG9hdCwgc3RvcFk6IEZsb2F0LCBwYWludDogUGFpbnQpIHt9CiAgICBvdmVycmlkZSBmdW4gZHJhd1RleHQodGV4dDogU3RyaW5nLCB4OiBGbG9hdCwgeTogRmxvYXQsIHBhaW50OiBQYWludCkge30KICAgIG92ZXJyaWRlIGZ1biBkcmF3UGF0aChwYXRoOiBQYXRoLCBwYWludDogUGFpbnQpIHt9CiAgICBvdmVycmlkZSBmdW4gZHJhd1JlY3QobGVmdDogRmxvYXQsIHRvcDogRmxvYXQsIHJpZ2h0OiBGbG9hdCwgYm90dG9tOiBGbG9hdCwgcGFpbnQ6IFBhaW50KSB7fQogICAgb3ZlcnJpZGUgZnVuIGRyYXdBcmMob3ZhbDogUmVjdEYsIHN0YXJ0QW5nbGU6IEZsb2F0LCBzd2VlcEFuZ2xlOiBGbG9hdCwgdXNlQ2VudGVyOiBCb29sZWFuLCBwYWludDogUGFpbnQpIHt9CiAgICBvdmVycmlkZSBmdW4gZHJhd0NpcmNsZShjeDogRmxvYXQsIGN5OiBGbG9hdCwgcmFkaXVzOiBGbG9hdCwgcGFpbnQ6IFBhaW50KSB7fQogICAgb3ZlcnJpZGUgZnVuIGRyYXdPdmFsKG92YWw6IFJlY3RGLCBwYWludDogUGFpbnQpIHt9CiAgICBvdmVycmlkZSBmdW4gZHJhd0NvbG9yKGNvbG9yOiBJbnQpIHt9CiAgICBvdmVycmlkZSBmdW4gc2F2ZSgpOiBJbnQgPSBzYXZlQ291bnQrKwogICAgb3ZlcnJpZGUgZnVuIHJlc3RvcmUoKSB7IGlmIChzYXZlQ291bnQgPiAxKSBzYXZlQ291bnQtLSB9CiAgICBvdmVycmlkZSBmdW4gcmVzdG9yZVRvQ291bnQoc2F2ZUNvdW50OiBJbnQpIHsgdGhpcy5zYXZlQ291bnQgPSBzYXZlQ291bnQuY29lcmNlQXRMZWFzdCgxKSB9CiAgICBvdmVycmlkZSBmdW4gY2xpcFJlY3QobGVmdDogRmxvYXQsIHRvcDogRmxvYXQsIHJpZ2h0OiBGbG9hdCwgYm90dG9tOiBGbG9hdCk6IEJvb2xlYW4gPSB0cnVlCiAgICBvdmVycmlkZSBmdW4gY2xpcFBhdGgocGF0aDogUGF0aCk6IEJvb2xlYW4gPSB0cnVlCiAgICBvdmVycmlkZSBmdW4gcm90YXRlKGRlZ3JlZXM6IEZsb2F0LCBweDogRmxvYXQsIHB5OiBGbG9hdCkge30KICAgIG92ZXJyaWRlIGZ1biB0cmFuc2xhdGUoZHg6IEZsb2F0LCBkeTogRmxvYXQpIHt9Cn0KCmFjdHVhbCBmdW4gPFI+IHdpdGhBcmdiU2NyYXRjaENhbnZhcyh3aWR0aDogSW50LCBoZWlnaHQ6IEludCwgYmxvY2s6IChDYW52YXMpIC0+IFIpOiBSID0KICAgIGJsb2NrKENhbnZhcyhEaXNjYXJkaW5nQ2FudmFzQmFja2VuZCgpKSkKCmFjdHVhbCBmdW4gYWxwaGFTY3JhdGNoQ2FudmFzKHdpZHRoOiBJbnQsIGhlaWdodDogSW50KTogQ2FudmFzID0gQ2FudmFzKERpc2NhcmRpbmdDYW52YXNCYWNrZW5kKCkpCgphY3R1YWwgZW51bSBjbGFzcyBQYWludFN0eWxlIHsgRklMTCwgU1RST0tFLCBGSUxMX0FORF9TVFJPS0UgfQoKYWN0dWFsIGVudW0gY2xhc3MgUGFpbnRBbGlnbiB7IExFRlQsIENFTlRFUiwgUklHSFQgfQoKYWN0dWFsIGVudW0gY2xhc3MgUGFpbnRDYXAgeyBCVVRULCBST1VORCwgU1FVQVJFIH0KCmFjdHVhbCBvcGVuIGNsYXNzIEZvbnRNZXRyaWNzIHsKICAgIHZhciBhc2NlbnQ6IEZsb2F0ID0gMGYKICAgIHZhciBkZXNjZW50OiBGbG9hdCA9IDBmCn0KCmFjdHVhbCB2YWwgRm9udE1ldHJpY3MuYXNjZW50OiBGbG9hdCBnZXQoKSA9IHRoaXMuYXNjZW50CmFjdHVhbCB2YWwgRm9udE1ldHJpY3MuZGVzY2VudDogRmxvYXQgZ2V0KCkgPSB0aGlzLmRlc2NlbnQKCi8qKiBBIG5hbWVkIGZvbnQgZmFjZTsgdGhlIGlPUyBob3N0IHJlc29sdmVzIFtuYW1lXSB0byBhIENvcmVUZXh0IGZvbnQuICovCmFjdHVhbCBvcGVuIGNsYXNzIFR5cGVmYWNlKHZhbCBuYW1lOiBTdHJpbmcpCgphY3R1YWwgZnVuIGZhbGxiYWNrU2Fuc01lZGl1bVR5cGVmYWNlKCk6IFR5cGVmYWNlID0gVHlwZWZhY2UoInNhbnMtc2VyaWYtbWVkaXVtIikKCmFjdHVhbCBmdW4gZmFsbGJhY2tTYW5zVHlwZWZhY2UoKTogVHlwZWZhY2UgPSBUeXBlZmFjZSgic2Fucy1zZXJpZiIpCgphY3R1YWwgb3BlbiBjbGFzcyBQYXRoRWZmZWN0CgphY3R1YWwgb3BlbiBjbGFzcyBEYXNoUGF0aEVmZmVjdCBhY3R1YWwgY29uc3RydWN0b3IodmFsIGludGVydmFsczogRmxvYXRBcnJheSwgdmFsIHBoYXNlOiBGbG9hdCkgOiBQYXRoRWZmZWN0KCkKCi8qKiBPbmUgcmVjb3JkZWQgW1BhdGhdIHNlZ21lbnQuICovCnNlYWxlZCBjbGFzcyBQYXRoU2VnbWVudCB7CiAgICBkYXRhIGNsYXNzIE1vdmVUbyh2YWwgeDogRmxvYXQsIHZhbCB5OiBGbG9hdCkgOiBQYXRoU2VnbWVudCgpCiAgICBkYXRhIGNsYXNzIExpbmVUbyh2YWwgeDogRmxvYXQsIHZhbCB5OiBGbG9hdCkgOiBQYXRoU2VnbWVudCgpCiAgICBkYXRhIGNsYXNzIEN1YmljVG8oCiAgICAgICAgdmFsIHgxOiBGbG9hdCwgdmFsIHkxOiBGbG9hdCwgdmFsIHgyOiBGbG9hdCwgdmFsIHkyOiBGbG9hdCwgdmFsIHgzOiBGbG9hdCwgdmFsIHkzOiBGbG9hdCwKICAgICkgOiBQYXRoU2VnbWVudCgpCiAgICBkYXRhIG9iamVjdCBDbG9zZSA6IFBhdGhTZWdtZW50KCkKfQoKLyoqIFRoZSBvdXRsaW5lIGFzIHRoZSBzZWdtZW50cyBpdCB3YXMgYnVpbHQgZnJvbSwgaW4gb3JkZXIsIGZvciB0aGUgYmFja2VuZCB0byByZXBsYXkuICovCmFjdHVhbCBvcGVuIGNsYXNzIFBhdGggewogICAgcHJpdmF0ZSB2YWwgcmVjb3JkZWQgPSBtdXRhYmxlTGlzdE9mPFBhdGhTZWdtZW50PigpCgogICAgdmFsIHNlZ21lbnRzOiBMaXN0PFBhdGhTZWdtZW50PiBnZXQoKSA9IHJlY29yZGVkCgogICAgYWN0dWFsIGNvbnN0cnVjdG9yKCkKCiAgICBhY3R1YWwgY29uc3RydWN0b3Ioc3JjOiBQYXRoPykgewogICAgICAgIGlmIChzcmMgIT0gbnVsbCkgcmVjb3JkZWQgKz0gc3JjLnJlY29yZGVkCiAgICB9CgogICAgYWN0dWFsIGZ1biBtb3ZlVG8oeDogRmxvYXQsIHk6IEZsb2F0KSB7IHJlY29yZGVkICs9IFBhdGhTZWdtZW50Lk1vdmVUbyh4LCB5KSB9CiAgICBhY3R1YWwgZnVuIGxpbmVUbyh4OiBGbG9hdCwgeTogRmxvYXQpIHsgcmVjb3JkZWQgKz0gUGF0aFNlZ21lbnQuTGluZVRvKHgsIHkpIH0KICAgIGFjdHVhbCBmdW4gY3ViaWNUbyh4MTogRmxvYXQsIHkxOiBGbG9hdCwgeDI6IEZsb2F0LCB5MjogRmxvYXQsIHgzOiBGbG9hdCwgeTM6IEZsb2F0KSB7CiAgICAgICAgcmVjb3JkZWQgKz0gUGF0aFNlZ21lbnQuQ3ViaWNUbyh4MSwgeTEsIHgyLCB5MiwgeDMsIHkzKQogICAgfQogICAgYWN0dWFsIGZ1biBjbG9zZSgpIHsgcmVjb3JkZWQgKz0gUGF0aFNlZ21lbnQuQ2xvc2UgfQp9CgphY3R1YWwgb3BlbiBjbGFzcyBSZWN0RiBhY3R1YWwgY29uc3RydWN0b3IoCiAgICB2YXIgbGVmdDogRmxvYXQsCiAgICB2YXIgdG9wOiBGbG9hdCwKICAgIHZhciByaWdodDogRmxvYXQsCiAgICB2YXIgYm90dG9tOiBGbG9hdCwKKSB7CiAgICBhY3R1YWwgZnVuIHdpZHRoKCk6IEZsb2F0ID0gcmlnaHQgLSBsZWZ0CiAgICBhY3R1YWwgZnVuIGhlaWdodCgpOiBGbG9hdCA9IGJvdHRvbSAtIHRvcAp9CgphY3R1YWwgdmFsIFJlY3RGLmxlZnQ6IEZsb2F0IGdldCgpID0gdGhpcy5sZWZ0CmFjdHVhbCB2YWwgUmVjdEYudG9wOiBGbG9hdCBnZXQoKSA9IHRoaXMudG9wCmFjdHVhbCB2YWwgUmVjdEYucmlnaHQ6IEZsb2F0IGdldCgpID0gdGhpcy5yaWdodAphY3R1YWwgdmFsIFJlY3RGLmJvdHRvbTogRmxvYXQgZ2V0KCkgPSB0aGlzLmJvdHRvbQoKYWN0dWFsIGNsYXNzIFJlY3QgYWN0dWFsIGNvbnN0cnVjdG9yKCkgewogICAgdmFyIGxlZnQ6IEludCA9IDAKICAgIHZhciB0b3A6IEludCA9IDAKICAgIHZhciByaWdodDogSW50ID0gMAogICAgdmFyIGJvdHRvbTogSW50ID0gMAp9CgphY3R1YWwgdmFsIFJlY3QudG9wOiBJbnQgZ2V0KCkgPSB0aGlzLnRvcAphY3R1YWwgdmFsIFJlY3QuYm90dG9tOiBJbnQgZ2V0KCkgPSB0aGlzLmJvdHRvbQoKLyoqCiAqIFBhaW50IHN0YXRlLiBEZWZhdWx0cyBhcmUgQW5kcm9pZCdzOiAxMiBwdCB0ZXh0LCBoYWlybGluZSBzdHJva2UsIGZpbGwgc3R5bGUsIG9wYXF1ZSBibGFjaywgbGVmdAogKiBhbGlnbmVkLCBidXR0IGNhcHMuIFRoZSBjb3B5IGNvbnN0cnVjdG9yIGNvcGllcyBldmVyeSBmaWVsZDsgW3NldEFscGhhXSByZXBsYWNlcyBvbmx5IHRoZSBhbHBoYQogKiBjaGFubmVsIG9mIHRoZSBjb2xvdXIuIFRleHQgaXMgbWVhc3VyZWQgdGhyb3VnaCBbVGV4dE1lYXN1cmVtZW50XS4KICovCmFjdHVhbCBvcGVuIGNsYXNzIFBhaW50IHsKICAgIHByaXZhdGUgdmFyIGZsYWdzOiBJbnQgPSAwCiAgICBwcml2YXRlIHZhciB0ZXh0U2l6ZVZhbHVlOiBGbG9hdCA9IDEyZgogICAgcHJpdmF0ZSB2YXIgc3Ryb2tlV2lkdGhWYWx1ZTogRmxvYXQgPSAwZgogICAgcHJpdmF0ZSB2YXIgc3R5bGVWYWx1ZTogUGFpbnRTdHlsZSA9IFBhaW50U3R5bGUuRklMTAogICAgcHJpdmF0ZSB2YXIgY29sb3JWYWx1ZTogSW50ID0gQ29sb3IuQkxBQ0sKICAgIHByaXZhdGUgdmFyIHRleHRBbGlnblZhbHVlOiBQYWludEFsaWduID0gUGFpbnRBbGlnbi5MRUZUCiAgICBwcml2YXRlIHZhciB0eXBlZmFjZVZhbHVlOiBUeXBlZmFjZT8gPSBudWxsCiAgICBwcml2YXRlIHZhciBmYWtlQm9sZFRleHQ6IEJvb2xlYW4gPSBmYWxzZQogICAgcHJpdmF0ZSB2YXIgc3Ryb2tlQ2FwVmFsdWU6IFBhaW50Q2FwID0gUGFpbnRDYXAuQlVUVAogICAgcHJpdmF0ZSB2YXIgcGF0aEVmZmVjdFZhbHVlOiBQYXRoRWZmZWN0PyA9IG51bGwKCiAgICBhY3R1YWwgY29uc3RydWN0b3IoKQoKICAgIGFjdHVhbCBjb25zdHJ1Y3RvcihmbGFnczogSW50KSB7CiAgICAgICAgdGhpcy5mbGFncyA9IGZsYWdzCiAgICB9CgogICAgYWN0dWFsIGNvbnN0cnVjdG9yKHBhaW50OiBQYWludCkgewogICAgICAgIGZsYWdzID0gcGFpbnQuZmxhZ3MKICAgICAgICB0ZXh0U2l6ZVZhbHVlID0gcGFpbnQudGV4dFNpemVWYWx1ZQogICAgICAgIHN0cm9rZVdpZHRoVmFsdWUgPSBwYWludC5zdHJva2VXaWR0aFZhbHVlCiAgICAgICAgc3R5bGVWYWx1ZSA9IHBhaW50LnN0eWxlVmFsdWUKICAgICAgICBjb2xvclZhbHVlID0gcGFpbnQuY29sb3JWYWx1ZQogICAgICAgIHRleHRBbGlnblZhbHVlID0gcGFpbnQudGV4dEFsaWduVmFsdWUKICAgICAgICB0eXBlZmFjZVZhbHVlID0gcGFpbnQudHlwZWZhY2VWYWx1ZQogICAgICAgIGZha2VCb2xkVGV4dCA9IHBhaW50LmZha2VCb2xkVGV4dAogICAgICAgIHN0cm9rZUNhcFZhbHVlID0gcGFpbnQuc3Ryb2tlQ2FwVmFsdWUKICAgICAgICBwYXRoRWZmZWN0VmFsdWUgPSBwYWludC5wYXRoRWZmZWN0VmFsdWUKICAgIH0KCiAgICBhY3R1YWwgZnVuIGdldFRleHRTaXplKCk6IEZsb2F0ID0gdGV4dFNpemVWYWx1ZQogICAgYWN0dWFsIGZ1biBzZXRUZXh0U2l6ZSh0ZXh0U2l6ZTogRmxvYXQpIHsgdGV4dFNpemVWYWx1ZSA9IHRleHRTaXplIH0KICAgIGFjdHVhbCBmdW4gZ2V0U3Ryb2tlV2lkdGgoKTogRmxvYXQgPSBzdHJva2VXaWR0aFZhbHVlCiAgICBhY3R1YWwgZnVuIHNldFN0cm9rZVdpZHRoKHdpZHRoOiBGbG9hdCkgeyBzdHJva2VXaWR0aFZhbHVlID0gd2lkdGggfQogICAgYWN0dWFsIGZ1biBnZXRTdHlsZSgpOiBQYWludFN0eWxlID0gc3R5bGVWYWx1ZQogICAgYWN0dWFsIGZ1biBzZXRTdHlsZShzdHlsZTogUGFpbnRTdHlsZSkgeyBzdHlsZVZhbHVlID0gc3R5bGUgfQogICAgYWN0dWFsIGZ1biBnZXRDb2xvcigpOiBJbnQgPSBjb2xvclZhbHVlCiAgICBhY3R1YWwgZnVuIHNldENvbG9yKGNvbG9yOiBJbnQpIHsgY29sb3JWYWx1ZSA9IGNvbG9yIH0KICAgIGFjdHVhbCBmdW4gZ2V0QWxwaGEoKTogSW50ID0gY29sb3JWYWx1ZSB1c2hyIDI0CiAgICBhY3R1YWwgZnVuIHNldEFscGhhKGE6IEludCkgeyBjb2xvclZhbHVlID0gKGNvbG9yVmFsdWUgYW5kIDB4MDBGRkZGRkYpIG9yICgoYSBhbmQgMHhGRikgc2hsIDI0KSB9CiAgICBhY3R1YWwgZnVuIGdldFRleHRBbGlnbigpOiBQYWludEFsaWduID0gdGV4dEFsaWduVmFsdWUKICAgIGFjdHVhbCBmdW4gc2V0VGV4dEFsaWduKGFsaWduOiBQYWludEFsaWduKSB7IHRleHRBbGlnblZhbHVlID0gYWxpZ24gfQogICAgYWN0dWFsIGZ1biBnZXRUeXBlZmFjZSgpOiBUeXBlZmFjZT8gPSB0eXBlZmFjZVZhbHVlCiAgICBhY3R1YWwgZnVuIHNldFR5cGVmYWNlKHR5cGVmYWNlOiBUeXBlZmFjZT8pOiBUeXBlZmFjZT8gewogICAgICAgIHR5cGVmYWNlVmFsdWUgPSB0eXBlZmFjZQogICAgICAgIHJldHVybiB0eXBlZmFjZQogICAgfQogICAgYWN0dWFsIGZ1biBpc0FudGlBbGlhcygpOiBCb29sZWFuID0gZmxhZ3MgYW5kIEFOVElfQUxJQVNfRkxBRyAhPSAwCiAgICBhY3R1YWwgZnVuIHNldEFudGlBbGlhcyhhYTogQm9vbGVhbikgewogICAgICAgIGZsYWdzID0gaWYgKGFhKSBmbGFncyBvciBBTlRJX0FMSUFTX0ZMQUcgZWxzZSBmbGFncyBhbmQgQU5USV9BTElBU19GTEFHLmludigpCiAgICB9CiAgICBhY3R1YWwgZnVuIGlzRmFrZUJvbGRUZXh0KCk6IEJvb2xlYW4gPSBmYWtlQm9sZFRleHQKICAgIGFjdHVhbCBmdW4gc2V0RmFrZUJvbGRUZXh0KGZha2VCb2xkVGV4dDogQm9vbGVhbikgeyB0aGlzLmZha2VCb2xkVGV4dCA9IGZha2VCb2xkVGV4dCB9CiAgICBhY3R1YWwgZnVuIGdldFN0cm9rZUNhcCgpOiBQYWludENhcCA9IHN0cm9rZUNhcFZhbHVlCiAgICBhY3R1YWwgZnVuIHNldFN0cm9rZUNhcChjYXA6IFBhaW50Q2FwKSB7IHN0cm9rZUNhcFZhbHVlID0gY2FwIH0KICAgIGFjdHVhbCBmdW4gZ2V0UGF0aEVmZmVjdCgpOiBQYXRoRWZmZWN0PyA9IHBhdGhFZmZlY3RWYWx1ZQogICAgYWN0dWFsIGZ1biBzZXRQYXRoRWZmZWN0KGVmZmVjdDogUGF0aEVmZmVjdD8pOiBQYXRoRWZmZWN0PyB7CiAgICAgICAgcGF0aEVmZmVjdFZhbHVlID0gZWZmZWN0CiAgICAgICAgcmV0dXJuIGVmZmVjdAogICAgfQogICAgYWN0dWFsIGZ1biBnZXRGb250TWV0cmljcygpOiBGb250TWV0cmljcyA9IEZvbnRNZXRyaWNzKCkuYWxzbyB7IFRleHRNZWFzdXJlbWVudC5yZXF1aXJlKCkuZm9udE1ldHJpY3ModGhpcywgaXQpIH0KCiAgICBhY3R1YWwgZnVuIG1lYXN1cmVUZXh0KHRleHQ6IFN0cmluZyk6IEZsb2F0ID0gVGV4dE1lYXN1cmVtZW50LnJlcXVpcmUoKS5tZWFzdXJlVGV4dCh0aGlzLCB0ZXh0KQogICAgYWN0dWFsIGZ1biBnZXRUZXh0Qm91bmRzKHRleHQ6IFN0cmluZywgc3RhcnQ6IEludCwgZW5kOiBJbnQsIGJvdW5kczogUmVjdCkgPQogICAgICAgIFRleHRNZWFzdXJlbWVudC5yZXF1aXJlKCkudGV4dEJvdW5kcyh0aGlzLCB0ZXh0LCBzdGFydCwgZW5kLCBib3VuZHMpCn0K
+package com.android.shaftschematic.gfx
+
+// The graphics layer on iOS: plain Kotlin state holders. Pixels and text metrics come from the
+// iOS host, which supplies a [CanvasBackend] for each canvas it hands the drawing code and one
+// process-wide [TextMeasurer] through [TextMeasurement] — both implemented against
+// CoreGraphics / CoreText.
+
+/**
+ * Receives every draw and state call an iOS [Canvas] makes, in order. The iOS host implements it
+ * against a CoreGraphics context; [save] returns the save count before the save, as
+ * [Canvas.save] promises.
+ */
+interface CanvasBackend {
+    fun drawLine(startX: Float, startY: Float, stopX: Float, stopY: Float, paint: Paint)
+    fun drawText(text: String, x: Float, y: Float, paint: Paint)
+    fun drawPath(path: Path, paint: Paint)
+    fun drawRect(left: Float, top: Float, right: Float, bottom: Float, paint: Paint)
+    fun drawArc(oval: RectF, startAngle: Float, sweepAngle: Float, useCenter: Boolean, paint: Paint)
+    fun drawCircle(cx: Float, cy: Float, radius: Float, paint: Paint)
+    fun drawOval(oval: RectF, paint: Paint)
+    fun drawColor(color: Int)
+    fun save(): Int
+    fun restore()
+    fun restoreToCount(saveCount: Int)
+    fun clipRect(left: Float, top: Float, right: Float, bottom: Float): Boolean
+    fun clipPath(path: Path): Boolean
+    fun rotate(degrees: Float, px: Float, py: Float)
+    fun translate(dx: Float, dy: Float)
+}
+
+/**
+ * Measures text as a [Paint] would set it (its typeface, size, fake-bold and alignment-free
+ * advance). Supplied by the iOS host against CoreText.
+ */
+interface TextMeasurer {
+    /** The advance width of [text]. */
+    fun measureText(paint: Paint, text: String): Float
+
+    /** The face's ascent (negative, above the baseline) and descent (positive) at the paint's size. */
+    fun fontMetrics(paint: Paint, into: FontMetrics)
+
+    /** The tight integer bounds of `text[start, end)` relative to the baseline origin. */
+    fun textBounds(paint: Paint, text: String, start: Int, end: Int, into: Rect)
+}
+
+/** The process-wide [TextMeasurer] every iOS [Paint] measures through; the host installs it at startup. */
+object TextMeasurement {
+    var measurer: TextMeasurer? = null
+
+    internal fun require(): TextMeasurer =
+        measurer ?: error("No TextMeasurer installed: the iOS host must set TextMeasurement.measurer")
+}
+
+actual open class Canvas(private val backend: CanvasBackend) {
+    actual fun drawLine(startX: Float, startY: Float, stopX: Float, stopY: Float, paint: Paint) =
+        backend.drawLine(startX, startY, stopX, stopY, paint)
+    actual fun drawText(text: String, x: Float, y: Float, paint: Paint) = backend.drawText(text, x, y, paint)
+    actual fun drawPath(path: Path, paint: Paint) = backend.drawPath(path, paint)
+    actual fun drawRect(left: Float, top: Float, right: Float, bottom: Float, paint: Paint) =
+        backend.drawRect(left, top, right, bottom, paint)
+    actual fun drawRect(rect: RectF, paint: Paint) =
+        backend.drawRect(rect.left, rect.top, rect.right, rect.bottom, paint)
+    actual fun drawArc(oval: RectF, startAngle: Float, sweepAngle: Float, useCenter: Boolean, paint: Paint) =
+        backend.drawArc(oval, startAngle, sweepAngle, useCenter, paint)
+    actual fun drawCircle(cx: Float, cy: Float, radius: Float, paint: Paint) = backend.drawCircle(cx, cy, radius, paint)
+    actual fun drawOval(oval: RectF, paint: Paint) = backend.drawOval(oval, paint)
+    actual fun drawColor(color: Int) = backend.drawColor(color)
+
+    actual fun save(): Int = backend.save()
+    actual fun restore() = backend.restore()
+    actual fun restoreToCount(saveCount: Int) = backend.restoreToCount(saveCount)
+    actual fun clipRect(left: Float, top: Float, right: Float, bottom: Float): Boolean =
+        backend.clipRect(left, top, right, bottom)
+    actual fun clipPath(path: Path): Boolean = backend.clipPath(path)
+    actual fun rotate(degrees: Float, px: Float, py: Float) = backend.rotate(degrees, px, py)
+    actual fun translate(dx: Float, dy: Float) = backend.translate(dx, dy)
+}
+
+/** A backend that draws nothing and only keeps the save count — for dry passes that measure. */
+private class DiscardingCanvasBackend : CanvasBackend {
+    private var saveCount = 1
+    override fun drawLine(startX: Float, startY: Float, stopX: Float, stopY: Float, paint: Paint) {}
+    override fun drawText(text: String, x: Float, y: Float, paint: Paint) {}
+    override fun drawPath(path: Path, paint: Paint) {}
+    override fun drawRect(left: Float, top: Float, right: Float, bottom: Float, paint: Paint) {}
+    override fun drawArc(oval: RectF, startAngle: Float, sweepAngle: Float, useCenter: Boolean, paint: Paint) {}
+    override fun drawCircle(cx: Float, cy: Float, radius: Float, paint: Paint) {}
+    override fun drawOval(oval: RectF, paint: Paint) {}
+    override fun drawColor(color: Int) {}
+    override fun save(): Int = saveCount++
+    override fun restore() { if (saveCount > 1) saveCount-- }
+    override fun restoreToCount(saveCount: Int) { this.saveCount = saveCount.coerceAtLeast(1) }
+    override fun clipRect(left: Float, top: Float, right: Float, bottom: Float): Boolean = true
+    override fun clipPath(path: Path): Boolean = true
+    override fun rotate(degrees: Float, px: Float, py: Float) {}
+    override fun translate(dx: Float, dy: Float) {}
+}
+
+actual fun <R> withArgbScratchCanvas(width: Int, height: Int, block: (Canvas) -> R): R =
+    block(Canvas(DiscardingCanvasBackend()))
+
+actual fun alphaScratchCanvas(width: Int, height: Int): Canvas = Canvas(DiscardingCanvasBackend())
+
+actual enum class PaintStyle { FILL, STROKE, FILL_AND_STROKE }
+
+actual enum class PaintAlign { LEFT, CENTER, RIGHT }
+
+actual enum class PaintCap { BUTT, ROUND, SQUARE }
+
+actual open class FontMetrics {
+    var ascent: Float = 0f
+    var descent: Float = 0f
+}
+
+actual val FontMetrics.ascent: Float get() = this.ascent
+actual val FontMetrics.descent: Float get() = this.descent
+
+/** A named font face; the iOS host resolves [name] to a CoreText font. */
+actual open class Typeface(val name: String)
+
+actual fun fallbackSansMediumTypeface(): Typeface = Typeface("sans-serif-medium")
+
+actual fun fallbackSansTypeface(): Typeface = Typeface("sans-serif")
+
+actual open class PathEffect
+
+actual open class DashPathEffect actual constructor(val intervals: FloatArray, val phase: Float) : PathEffect()
+
+/** One recorded [Path] segment. */
+sealed class PathSegment {
+    data class MoveTo(val x: Float, val y: Float) : PathSegment()
+    data class LineTo(val x: Float, val y: Float) : PathSegment()
+    data class CubicTo(
+        val x1: Float, val y1: Float, val x2: Float, val y2: Float, val x3: Float, val y3: Float,
+    ) : PathSegment()
+    data object Close : PathSegment()
+}
+
+/** The outline as the segments it was built from, in order, for the backend to replay. */
+actual open class Path {
+    private val recorded = mutableListOf<PathSegment>()
+
+    val segments: List<PathSegment> get() = recorded
+
+    actual constructor()
+
+    actual constructor(src: Path?) {
+        if (src != null) recorded += src.recorded
+    }
+
+    actual fun moveTo(x: Float, y: Float) { recorded += PathSegment.MoveTo(x, y) }
+    actual fun lineTo(x: Float, y: Float) { recorded += PathSegment.LineTo(x, y) }
+    actual fun cubicTo(x1: Float, y1: Float, x2: Float, y2: Float, x3: Float, y3: Float) {
+        recorded += PathSegment.CubicTo(x1, y1, x2, y2, x3, y3)
+    }
+    actual fun close() { recorded += PathSegment.Close }
+}
+
+actual open class RectF actual constructor(
+    var left: Float,
+    var top: Float,
+    var right: Float,
+    var bottom: Float,
+) {
+    actual fun width(): Float = right - left
+    actual fun height(): Float = bottom - top
+}
+
+actual val RectF.left: Float get() = this.left
+actual val RectF.top: Float get() = this.top
+actual val RectF.right: Float get() = this.right
+actual val RectF.bottom: Float get() = this.bottom
+
+actual class Rect actual constructor() {
+    var left: Int = 0
+    var top: Int = 0
+    var right: Int = 0
+    var bottom: Int = 0
+}
+
+actual val Rect.top: Int get() = this.top
+actual val Rect.bottom: Int get() = this.bottom
+
+/**
+ * Paint state. Defaults are Android's: 12 pt text, hairline stroke, fill style, opaque black, left
+ * aligned, butt caps. The copy constructor copies every field; [setAlpha] replaces only the alpha
+ * channel of the colour. Text is measured through [TextMeasurement].
+ */
+actual open class Paint {
+    private var flags: Int = 0
+    private var textSizeValue: Float = 12f
+    private var strokeWidthValue: Float = 0f
+    private var styleValue: PaintStyle = PaintStyle.FILL
+    private var colorValue: Int = Color.BLACK
+    private var textAlignValue: PaintAlign = PaintAlign.LEFT
+    private var typefaceValue: Typeface? = null
+    private var fakeBoldText: Boolean = false
+    private var strokeCapValue: PaintCap = PaintCap.BUTT
+    private var pathEffectValue: PathEffect? = null
+
+    actual constructor()
+
+    actual constructor(flags: Int) {
+        this.flags = flags
+    }
+
+    actual constructor(paint: Paint) {
+        flags = paint.flags
+        textSizeValue = paint.textSizeValue
+        strokeWidthValue = paint.strokeWidthValue
+        styleValue = paint.styleValue
+        colorValue = paint.colorValue
+        textAlignValue = paint.textAlignValue
+        typefaceValue = paint.typefaceValue
+        fakeBoldText = paint.fakeBoldText
+        strokeCapValue = paint.strokeCapValue
+        pathEffectValue = paint.pathEffectValue
+    }
+
+    actual fun getTextSize(): Float = textSizeValue
+    actual fun setTextSize(textSize: Float) { textSizeValue = textSize }
+    actual fun getStrokeWidth(): Float = strokeWidthValue
+    actual fun setStrokeWidth(width: Float) { strokeWidthValue = width }
+    actual fun getStyle(): PaintStyle = styleValue
+    actual fun setStyle(style: PaintStyle) { styleValue = style }
+    actual fun getColor(): Int = colorValue
+    actual fun setColor(color: Int) { colorValue = color }
+    actual fun getAlpha(): Int = colorValue ushr 24
+    actual fun setAlpha(a: Int) { colorValue = (colorValue and 0x00FFFFFF) or ((a and 0xFF) shl 24) }
+    actual fun getTextAlign(): PaintAlign = textAlignValue
+    actual fun setTextAlign(align: PaintAlign) { textAlignValue = align }
+    actual fun getTypeface(): Typeface? = typefaceValue
+    actual fun setTypeface(typeface: Typeface?): Typeface? {
+        typefaceValue = typeface
+        return typeface
+    }
+    actual fun isAntiAlias(): Boolean = flags and ANTI_ALIAS_FLAG != 0
+    actual fun setAntiAlias(aa: Boolean) {
+        flags = if (aa) flags or ANTI_ALIAS_FLAG else flags and ANTI_ALIAS_FLAG.inv()
+    }
+    actual fun isFakeBoldText(): Boolean = fakeBoldText
+    actual fun setFakeBoldText(fakeBoldText: Boolean) { this.fakeBoldText = fakeBoldText }
+    actual fun getStrokeCap(): PaintCap = strokeCapValue
+    actual fun setStrokeCap(cap: PaintCap) { strokeCapValue = cap }
+    actual fun getPathEffect(): PathEffect? = pathEffectValue
+    actual fun setPathEffect(effect: PathEffect?): PathEffect? {
+        pathEffectValue = effect
+        return effect
+    }
+    actual fun getFontMetrics(): FontMetrics = FontMetrics().also { TextMeasurement.require().fontMetrics(this, it) }
+
+    actual fun measureText(text: String): Float = TextMeasurement.require().measureText(this, text)
+    actual fun getTextBounds(text: String, start: Int, end: Int, bounds: Rect) =
+        TextMeasurement.require().textBounds(this, text, start, end, bounds)
+}

@@ -1,1 +1,248 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5zY3JlZW4KCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS51dGlsLk1VU1RfQkVfTk9OX05FR0FUSVZFX01TRwppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudXRpbC5pc0xlbmd0aFRleHQKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnV0aWwucGFyc2VGcmFjdGlvbk9yRGVjaW1hbAoKLyoqCiAqIEZpbGU6IEFkZERpYWxvZ0dhdGVzLmt0CiAqIExheWVyOiBVSSDihpIgU2NyZWVuCiAqCiAqIENvbmZpcm0tYnV0dG9uIGVuYWJsZW1lbnQgZm9yIHRoZSBBZGQgZGlhbG9ncywgZXh0cmFjdGVkIGZyb20gdGhlIGNvbXBvc2FibGVzIGluCiAqIGBBZGRDb21wb25lbnREaWFsb2dzLmt0YCBzbyB0aGUgZ2F0ZXMgY2FuIGJlIHVuaXQtdGVzdGVkIHdpdGhvdXQgYSBDb21wb3NlIGhhcm5lc3MuCiAqCiAqIFRoZXNlIGFyZSB0aGUgKmJsb2NraW5nKiBnYXRlcyBvbmx5IOKAlCB0aGV5IGRlY2lkZSB3aGV0aGVyICJBZGQiIGlzIHRhcHBhYmxlIGF0IGFsbC4KICogTm9uLWJsb2NraW5nIGFkdmlzb3JpZXMgKGNvbGxpc2lvbiB3YXJuaW5ncywgdGhlICJBZGQgQW55d2F5PyIgY29uZmlybWF0aW9uKSBydW4gYWZ0ZXIKICogdGhlIGJ1dHRvbiBpcyBwcmVzc2VkIGFuZCBhcmUgZGVsaWJlcmF0ZWx5IG5vdCBtb2RlbGxlZCBoZXJlLgogKgogKiBBbGwgbWVhc3VyZW1lbnRzIGFyZSBjYW5vbmljYWwgbWlsbGltZXRlcnMuIEVhY2ggZ2F0ZSB0YWtlcyBhbHJlYWR5LXBhcnNlZCB2YWx1ZXMsIHNvIGEKICogZmllbGQgdGhhdCBmYWlsZWQgdG8gcGFyc2UgYXJyaXZlcyBhcyBhIHNlbnRpbmVsIChgLTFmYCBmb3IgYW4gdW5yZXNvbHZhYmxlIHN0YXJ0LCBgMGZgCiAqIGZvciBhbiB1bnBhcnNlZCBsZW5ndGgvZGlhbWV0ZXIpIGFuZCBmYWlscyB0aGUgZ2F0ZSBuYXR1cmFsbHkuCiAqLwoKLyoqIEEgRldELW1lYXN1cmVkIGxpbmVyIG9yIHRhcGVyIHdob3NlIGxlbmd0aCB3b3VsZCBjYXJyeSBpdCBwYXN0IHRoZSBBRlQgZmFjZS4gKi8KY29uc3QgdmFsIEFERF9QQVNUX0FGVF9FTkRfTVNHID0gIlJ1bnMgcGFzdCB0aGUgQUZUIGVuZCBvZiB0aGUgc2hhZnQiCgovKioKICogVGhlIExpbmVyL1RhcGVyIGRpYWxvZ3MnIHBoeXNpY2FsIHN0YXJ0IChtbSBmcm9tIEFGVCkgZm9yIHRoZSB0eXBlZCBbZW50ZXJlZE1tXTogYXMgdHlwZWQgZnJvbQogKiBBRlQ7IGBPQUwg4oiSIGVudGVyZWQg4oiSIGxlbmd0aGAgZnJvbSBGV0QuIGAtMWZgIHdoZW4gdGhlIGVudHJ5IGlzIHVudXNhYmxlIOKAlCBub3QgZW50ZXJlZCB5ZXQsIG9yCiAqIGEgRldEIGVudHJ5IHRoYXQgd291bGQgcHV0IHRoZSBzdGFydCBiZWZvcmUgdGhlIEFGVCBmYWNlLCB3aGljaCBpcyByZWZ1c2VkCiAqIChbQUREX1BBU1RfQUZUX0VORF9NU0ddLCBbYWRkRGlhbG9nRndkU3RhcnRQYXN0QWZ0XSkgcmF0aGVyIHRoYW4gY2xhbXBlZCB0byAwOiBhIGNsYW1wIHN0b3JlcwogKiBhIGRpZmZlcmVudCBGV0QgZGlzdGFuY2UgZnJvbSB0aGUgb25lIHR5cGVkLiBXaXRoIG5vIE9BTCB5ZXQgYSBGV0QgZGlzdGFuY2UgaGFzIG5vIGZhY2UgdG8KICogbWVhc3VyZSBmcm9tLCBhbmQgdGhlIHN0YXJ0IGlzIHBsYWNlZCBhdCAwLgogKi8KZnVuIGFkZERpYWxvZ1BoeXNTdGFydE1tKGlzRndkOiBCb29sZWFuLCBlbnRlcmVkTW06IEZsb2F0LCBsZW5ndGhNbTogRmxvYXQsIG9hbE1tOiBGbG9hdCk6IEZsb2F0IHsKICAgIGlmICghaXNGd2QpIHJldHVybiBlbnRlcmVkTW0KICAgIGlmIChlbnRlcmVkTW0gPCAwZiB8fCBsZW5ndGhNbSA8PSAwZikgcmV0dXJuIC0xZgogICAgaWYgKG9hbE1tIDw9IDBmKSByZXR1cm4gMGYKICAgIHZhbCBzdGFydCA9IG9hbE1tIC0gZW50ZXJlZE1tIC0gbGVuZ3RoTW0KICAgIHJldHVybiB3aGVuIHsKICAgICAgICBzdGFydCA+PSAwZiAtPiBzdGFydAogICAgICAgIHN0YXJ0ID4gLTFlLTNmIC0+IDBmCiAgICAgICAgZWxzZSAtPiAtMWYKICAgIH0KfQoKLyoqIFRydWUgd2hlbiBhIEZXRC1tZWFzdXJlZCBbZW50ZXJlZE1tXSArIFtsZW5ndGhNbV0gd291bGQgcmVhY2ggcGFzdCB0aGUgQUZUIGZhY2UuICovCmZ1biBhZGREaWFsb2dGd2RTdGFydFBhc3RBZnQoaXNGd2Q6IEJvb2xlYW4sIGVudGVyZWRNbTogRmxvYXQsIGxlbmd0aE1tOiBGbG9hdCwgb2FsTW06IEZsb2F0KTogQm9vbGVhbiA9CiAgICBpc0Z3ZCAmJiBvYWxNbSA+IDBmICYmIGVudGVyZWRNbSA+PSAwZiAmJiBsZW5ndGhNbSA+IDBmICYmIG9hbE1tIC0gZW50ZXJlZE1tIC0gbGVuZ3RoTW0gPD0gLTFlLTNmCgovKioKICogIk11c3QgYmUg4omlIDAiIHVuZGVyIGEgU3RhcnQgdGhhdCByZWFkcyBhcyBhIG5lZ2F0aXZlIG51bWJlciAoW2VudGVyZWRNbV0sIG51bGwgd2hlbiB0aGUgdGV4dCBpcwogKiBibGFuayBvciB1bnJlYWRhYmxlIOKAlCB0aG9zZSBoYXZlIHRoZWlyIG93biBoYW5kbGluZykuIFRoZSBudW1iZXIgcGFkIGhhcyBhIGAtYCBhbmQgdGhlIGRpYWxvZ3MKICogZmlsdGVyIG5vdGhpbmcsIHNvIGEgdHlwZWQgYC01YCBvdGhlcndpc2UgbGVmdCBBZGQgZGlzYWJsZWQgd2l0aCBub3RoaW5nIG1hcmtlZC4gVGhlIGNhcmRzJwogKiB3b3JkaW5nIGZvciB0aGUgc2FtZSByZWZ1c2FsIChbTVVTVF9CRV9OT05fTkVHQVRJVkVfTVNHXSkuCiAqLwpmdW4gYWRkRGlhbG9nTmVnYXRpdmVTdGFydEVycm9yKGVudGVyZWRNbTogRmxvYXQ/KTogU3RyaW5nPyA9CiAgICBpZiAoZW50ZXJlZE1tICE9IG51bGwgJiYgZW50ZXJlZE1tIDwgMGYpIE1VU1RfQkVfTk9OX05FR0FUSVZFX01TRyBlbHNlIG51bGwKCi8qKgogKiBXaGV0aGVyIGV2ZXJ5IG9wdGlvbmFsIG51bWVyaWMgZmllbGQgYW4gQWRkIGRpYWxvZyBTSE9XUyBpcyBibGFuayBvciByZWFkcyBhcyBhIGxlbmd0aCDigJQgdGhlCiAqIGZpZWxkcyBvdXRzaWRlIHRoZSByZXF1aXJlZCBzZXQgKGtleXdheSBXL0QvTC9pbnNldCwgYmxlbmQgYW5kIHNlYWwtYXJlYSBsZW5ndGhzLCByZWxpZWYgbGVuZ3RoCiAqIGFuZCDDmCwgc2hvdWxkZXIgbGVuZ3RoIGFuZCDDmCwgdGhlIHRhcGVyJ3MgUy5FLlQuL0wuRS5ULikuIEEgZmllbGQgc2hvd2luZyAiTm90IGEgbnVtYmVyIiBob2xkcwogKiBBZGQsIGFzIGEgcmVxdWlyZWQgZmllbGQgZG9lczogc3VibWl0dGluZyBpdCB3b3VsZCBzdG9yZSAwIGluIHBsYWNlIG9mIHRoZSB0eXBlZCB2YWx1ZS4gQSBudWxsCiAqIGVudHJ5IGlzIGEgZmllbGQgd2hvc2Ugc2VjdGlvbiBpcyBoaWRkZW4gKGtleXdheSB1bnRpY2tlZCwgcmVsaWVmIG9mZiwgc2VhbCB1bnRpY2tlZCkgYW5kIG5ldmVyCiAqIGdhdGVzOyBibGFuayBzdGF5cyBhbGxvd2VkLCBhcyBiZWZvcmUuCiAqLwpmdW4gb3B0aW9uYWxFbnRyaWVzUmVhZGFibGUodGV4dHM6IExpc3Q8U3RyaW5nPz4pOiBCb29sZWFuID0KICAgIHRleHRzLmFsbCB7IGl0ID09IG51bGwgfHwgaXQuaXNCbGFuaygpIHx8IGlzTGVuZ3RoVGV4dChpdCkgfQoKLyoqIFRoZSBrZXl3YXkgc2VjdGlvbidzIGZpZWxkcyBmb3IgW29wdGlvbmFsRW50cmllc1JlYWRhYmxlXTogbm9uZSB3aGlsZSB0aGUgZ2F0ZSBpcyBvZmYuICovCmZ1biBrZXl3YXlFbnRyeVRleHRzKAogICAgZW5hYmxlZDogQm9vbGVhbiwKICAgIGNhcHR1cmVkOiBCb29sZWFuLAogICAgd2lkdGhUZXh0OiBTdHJpbmcsCiAgICBkZXB0aFRleHQ6IFN0cmluZywKICAgIGxlbmd0aFRleHQ6IFN0cmluZywKICAgIGluc2V0VGV4dDogU3RyaW5nLAopOiBMaXN0PFN0cmluZz8+ID0KICAgIGlmICghZW5hYmxlZCkgZW1wdHlMaXN0KCkKICAgIGVsc2UgbGlzdE9mKHdpZHRoVGV4dCwgZGVwdGhUZXh0LCBsZW5ndGhUZXh0LCBpbnNldFRleHQudGFrZUlmIHsgY2FwdHVyZWQgfSkKCi8qKiBUaGUgdGhyZWFkLXJlbGllZiBzZWN0aW9uJ3MgZmllbGRzIGZvciBbb3B0aW9uYWxFbnRyaWVzUmVhZGFibGVdOiBub25lIHdoaWxlIGl0IGlzIG9mZi4gKi8KZnVuIHRocmVhZFJlbGllZkVudHJ5VGV4dHMob246IEJvb2xlYW4sIGxlbmd0aFRleHQ6IFN0cmluZywgZGlhVGV4dDogU3RyaW5nKTogTGlzdDxTdHJpbmc/PiA9CiAgICBpZiAob24pIGxpc3RPZihsZW5ndGhUZXh0LCBkaWFUZXh0KSBlbHNlIGVtcHR5TGlzdCgpCgovKiogQWRkIEJvZHk6IG5lZWRzIGEgcGxhY2VhYmxlIHN0YXJ0IGFuZCBwb3NpdGl2ZSBsZW5ndGggYW5kIGRpYW1ldGVyLiAqLwpmdW4gYm9keUFkZEVuYWJsZWQoc3RhcnRNbTogRmxvYXQsIGxlbmd0aE1tOiBGbG9hdCwgZGlhTW06IEZsb2F0KTogQm9vbGVhbiA9CiAgICBzdGFydE1tID49IDBmICYmIGxlbmd0aE1tID4gMGYgJiYgZGlhTW0gPiAwZgoKLyoqCiAqIEFkZCBMaW5lcjogYXMgYm9keSwgcGx1cyBbc3RhcnRFcnJvcl0gZnJvbSB0aGUgQUZUL0ZXRCBzdGFydC1vdmVybGFwIHZhbGlkYXRvci4gQSBGV0QtCiAqIHJlZmVyZW5jZWQgc3RhcnQgdGhhdCByZXNvbHZlcyBvZmYgdGhlIHNoYWZ0IGFycml2ZXMgYXMgYSBuZWdhdGl2ZSBbcGh5c1N0YXJ0TW1dLgogKi8KZnVuIGxpbmVyQWRkRW5hYmxlZCgKICAgIHBoeXNTdGFydE1tOiBGbG9hdCwKICAgIGxlbmd0aE1tOiBGbG9hdCwKICAgIG9kTW06IEZsb2F0LAogICAgc3RhcnRFcnJvcjogU3RyaW5nPwopOiBCb29sZWFuID0KICAgIHBoeXNTdGFydE1tID49IDBmICYmIGxlbmd0aE1tID4gMGYgJiYgb2RNbSA+IDBmICYmIHN0YXJ0RXJyb3IgPT0gbnVsbAoKLyoqCiAqIEFkZCBUaHJlYWQ6IGFuIGV4Y2x1ZGVkIHRocmVhZCAoYGNvdW50SW5PYWwgPT0gZmFsc2VgKSBoYW5ncyBvZmYgdGhlIHNoYWZ0IGVuZCBhbmQgaGFzIG5vCiAqIG1lYW5pbmdmdWwgc3RhcnQsIHNvIGl0cyBzdGFydCBpcyBub3QgZ2F0ZWQg4oCUIHRoZSBBRlQvRldEIGNoaXAgcG9zaXRpb25zIGl0IGluc3RlYWQuCiAqLwpmdW4gdGhyZWFkQWRkRW5hYmxlZCgKICAgIGNvdW50SW5PYWw6IEJvb2xlYW4sCiAgICBzdGFydE1tOiBGbG9hdCwKICAgIGxlbmd0aE1tOiBGbG9hdCwKICAgIG1ham9yRGlhTW06IEZsb2F0LAogICAgdHBpOiBGbG9hdCwKICAgIHN0YXJ0RXJyb3I6IFN0cmluZz8KKTogQm9vbGVhbiA9CiAgICAoIWNvdW50SW5PYWwgfHwgc3RhcnRNbSA+PSAwZikgJiYKICAgICAgICBsZW5ndGhNbSA+IDBmICYmIG1ham9yRGlhTW0gPiAwZiAmJiB0cGkgPiAwZiAmJiBzdGFydEVycm9yID09IG51bGwKCi8qKgogKiBBZGQgQ291cGxlciBCb2x0IFNsb3Q6IHNwYWNpbmcgb25seSBtYXR0ZXJzIGZvciBhIG11bHRpLWhvbGUgcGF0dGVybiwgYW5kIGRlcHRoIG9ubHkgZm9yCiAqIGEgYmxpbmQgaG9sZSDigJQgZ2F0aW5nIG9uIGVpdGhlciB1bmNvbmRpdGlvbmFsbHkgd291bGQgYmxvY2sgdmFsaWQgc2luZ2xlL3Rocm91Z2ggc2xvdHMuCiAqLwpmdW4gY291cGxlckJvbHRTbG90QWRkRW5hYmxlZCgKICAgIHBoeXNTdGFydE1tOiBGbG9hdCwKICAgIGhvbGVEaWFNbTogRmxvYXQsCiAgICBjb3VudDogSW50LAogICAgc3BhY2luZ01tOiBGbG9hdCwKICAgIHRocm91Z2g6IEJvb2xlYW4sCiAgICBkZXB0aE1tOiBGbG9hdCwKICAgIGJvdW5kc0Vycm9yOiBTdHJpbmc/Cik6IEJvb2xlYW4gPQogICAgcGh5c1N0YXJ0TW0gPj0gMGYgJiYgaG9sZURpYU1tID4gMGYgJiYgY291bnQgPj0gMSAmJgogICAgICAgIChjb3VudCA9PSAxIHx8IHNwYWNpbmdNbSA+IDBmKSAmJgogICAgICAgICh0aHJvdWdoIHx8IGRlcHRoTW0gPiAwZikgJiYKICAgICAgICBib3VuZHNFcnJvciA9PSBudWxsCgovKioKICogUGh5c2ljYWwgcG9zaXRpb24gKGZyb20gQUZULCBtbSkgb2YgYSBjb3VwbGVyIGJvbHQgcm93J3MgYWZ0LW1vc3QgaG9sZSBjZW50ZXIuIFtlbnRlcmVkTW1dIGlzCiAqIHRoZSB0eXBlZCBkaXN0YW5jZSBmcm9tIHRoZSBjaG9zZW4gZmFjZSB0byB0aGUgTkVBUkVTVCBob2xlIGNlbnRlcjsgbWVhc3VyZWQgZnJvbSBGV0QgaXQKICogbG9jYXRlcyB0aGUgZndkLW1vc3QgaG9sZSBhbmQgdGhlIHJvdyBleHRlbmRzIGFmdC4gYC0xZmAgd2hlbiB0aGUgZW50cnkgaXMgdW51c2FibGUuCiAqLwpmdW4gY291cGxlckJvbHRTbG90UGh5c1N0YXJ0TW0oCiAgICBvYWxNbTogRmxvYXQsCiAgICBpc0Z3ZDogQm9vbGVhbiwKICAgIGVudGVyZWRNbTogRmxvYXQsCiAgICBjb3VudDogSW50LAogICAgc3BhY2luZ01tOiBGbG9hdCwKKTogRmxvYXQgewogICAgaWYgKGVudGVyZWRNbSA8IDBmKSByZXR1cm4gLTFmCiAgICBpZiAoIWlzRndkKSByZXR1cm4gZW50ZXJlZE1tCiAgICB2YWwgcm93U3Bhbk1tID0gKGNvdW50IC0gMSkuY29lcmNlQXRMZWFzdCgwKSAqIHNwYWNpbmdNbS5jb2VyY2VBdExlYXN0KDBmKQogICAgcmV0dXJuIChvYWxNbSAtIGVudGVyZWRNbSAtIHJvd1NwYW5NbSkuY29lcmNlQXRMZWFzdCgwZikKfQoKLyoqCiAqIEV2ZXJ5IGhvbGUgKGNlbnRlciDCsSByYWRpdXMpIG11c3QgbGllIG9uIHRoZSBzaGFmdCDigJQgbWlycm9ycyBgQ291cGxlckJvbHRTbG90LmlzVmFsaWQoKWAuCiAqIE9ubHkgY2hlY2tlZCBvbmNlIGFuIE9BTCBleGlzdHMgYW5kIHRoZSByb3cgaXMgZnVsbHkgZW50ZXJlZDsgbnVsbCB3aGVuIHRoZSByb3cgZml0cy4KICovCmZ1biBjb3VwbGVyQm9sdFNsb3RCb3VuZHNFcnJvcigKICAgIG9hbE1tOiBGbG9hdCwKICAgIHBoeXNTdGFydE1tOiBGbG9hdCwKICAgIGhvbGVEaWFNbTogRmxvYXQsCiAgICBjb3VudDogSW50LAogICAgc3BhY2luZ01tOiBGbG9hdCwKKTogU3RyaW5nPyB7CiAgICBpZiAoIShvYWxNbSA+IDBmICYmIHBoeXNTdGFydE1tID49IDBmICYmIGhvbGVEaWFNbSA+IDBmICYmIGNvdW50ID49IDEpKSByZXR1cm4gbnVsbAogICAgdmFsIHJvd1NwYW5NbSA9IChjb3VudCAtIDEpLmNvZXJjZUF0TGVhc3QoMCkgKiBzcGFjaW5nTW0uY29lcmNlQXRMZWFzdCgwZikKICAgIHZhbCBsYXN0Q2VudGVyTW0gPSBwaHlzU3RhcnRNbSArIHJvd1NwYW5NbQogICAgdmFsIGVwcyA9IDFlLTNmCiAgICByZXR1cm4gd2hlbiB7CiAgICAgICAgcGh5c1N0YXJ0TW0gLSBob2xlRGlhTW0gKiAwLjVmIDwgLWVwcyAtPiBCT0xUX1JPV19QQVNUX0FGVF9NU0cKICAgICAgICBsYXN0Q2VudGVyTW0gKyBob2xlRGlhTW0gKiAwLjVmID4gb2FsTW0gKyBlcHMgLT4gIlJvdyBleHRlbmRzIHBhc3QgdGhlIGVuZCBvZiB0aGUgc2hhZnQiCiAgICAgICAgZWxzZSAtPiBudWxsCiAgICB9Cn0KCi8qKiBBIGJvbHQgcm93IHdob3NlIGFmdC1tb3N0IGhvbGUgd291bGQgc2l0IGJlZm9yZSB0aGUgQUZUIGZhY2UuICovCmNvbnN0IHZhbCBCT0xUX1JPV19QQVNUX0FGVF9NU0cgPSAiUm93IGV4dGVuZHMgcGFzdCB0aGUgQUZUIGVuZCBvZiB0aGUgc2hhZnQiCgovKiogVGhlIGJvbHQtc2xvdCBDb3VudCBydWxlLCBvbiB0aGUgY2FyZCBhbmQgaW4gYEFkZENvdXBsZXJCb2x0U2xvdERpYWxvZ2AgYWxpa2UuICovCmNvbnN0IHZhbCBCT0xUX1NMT1RfQ09VTlRfTVNHID0gIk11c3QgYmUgYSB3aG9sZSBudW1iZXIg4omlIDEiCgovKiogQSB0eXBlZCBib2x0LXNsb3QgY291bnQ6IGEgd2hvbGUgbnVtYmVyIOKJpSAxLCBvciBudWxsLiBOZXZlciBjb2VyY2VkIOKAlCBgMGAgaXMgbm90IGAxYC4gKi8KZnVuIGJvbHRTbG90Q291bnRPck51bGwodGV4dDogU3RyaW5nKTogSW50PyA9IHRleHQudHJpbSgpLnRvSW50T3JOdWxsKCk/LnRha2VJZiB7IGl0ID49IDEgfQoKLyoqCiAqIFdoeSBhIHR5cGVkIGJvbHQtc2xvdCBDb3VudCBjYW5ub3QgYmUgdXNlZCDigJQgW0JPTFRfU0xPVF9DT1VOVF9NU0ddIGZvciBhIG51bWJlciB0aGF0IGlzIG5vdCBhCiAqIHdob2xlIG51bWJlciDiiaUgMSAoYDBgLCBgMi41YCwgYDEvMmApLiBOdWxsIGZvciBhIHZhbGlkIGNvdW50LCBmb3IgYmxhbmssIGFuZCBmb3IgdGV4dCB0aGF0IGlzCiAqIG5vdCBhIG51bWJlciBhdCBhbGwgKHRoZSBmaWVsZCdzIG93biAibm90IGEgbnVtYmVyIiBjb3ZlcnMgdGhhdCkuIFNoYXJlZCBieSB0aGUgY2FyZCdzCiAqIHZhbGlkYXRvciBhbmQgdGhlIGRpYWxvZydzIGVycm9yIGxpbmUsIHNvIGAwYCBpcyByZWZ1c2VkIGFuZCBuYW1lZCBvbiBib3RoIGluc3RlYWQgb2YgYmVpbmcKICogc3RvcmVkIGFzIDEgYnkgdGhlIGRpYWxvZyBhbmQgZHJvcHBlZCB3aXRob3V0IGEgd29yZCBieSB0aGUgY2FyZCAoZW11bGF0b3IgUUEpLgogKi8KZnVuIGJvbHRTbG90Q291bnRFcnJvcih0ZXh0OiBTdHJpbmcpOiBTdHJpbmc/ID0gd2hlbiB7CiAgICB0ZXh0LmlzQmxhbmsoKSB8fCBwYXJzZUZyYWN0aW9uT3JEZWNpbWFsKHRleHQpID09IG51bGwgLT4gbnVsbAogICAgYm9sdFNsb3RDb3VudE9yTnVsbCh0ZXh0KSA9PSBudWxsIC0+IEJPTFRfU0xPVF9DT1VOVF9NU0cKICAgIGVsc2UgLT4gbnVsbAp9CgovKioKICogVGhlIHBvc2l0aW9uIChtbSBmcm9tIHRoZSBjaG9zZW4gZmFjZSB0byB0aGUgbmVhcmVzdCBob2xlIGNlbnRlcikgYEFkZENvdXBsZXJCb2x0U2xvdERpYWxvZ2AKICogb3BlbnMgd2l0aCwgc28gaXQgb3BlbnMgb24gYSByb3cgdGhhdCBGSVRTIGFuZCAiQWRkIiBpcyBsaXZlLiBGcm9tIEZXRCDigJQgdGhlIGRlZmF1bHQg4oCUIGEKICogc2VlZCBvZiAwIHB1dCB0aGUgaG9sZSBjZW50ZXIgb24gdGhlIHNoYWZ0IGVuZCwgaGFsZiB0aGUgaG9sZSBodW5nIG9mZiBpdCwgYW5kIHRoZSBkaWFsb2cKICogb3BlbmVkIHJlZCB3aXRoICJBZGQiIGRpc2FibGVkIChvbi1kZXZpY2UgcmVwb3J0KS4gVGhlIHNlZWQgaXMgW2Zyb21GYWNlTW1dICgxIGluKSBvciBvbmUKICogaG9sZSDDmCwgd2hpY2hldmVyIGlzIGxhcmdlcjsgZnJvbSBBRlQgdGhlIHN1Z2dlc3RlZCBzdGFydCAodGhlIGVuZCBvZiB0aGUgbGFzdCBjb21wb25lbnQpIGlzCiAqIGtlcHQgd2hlbmV2ZXIgdGhlIHJvdyBmaXRzIHRoZXJlLgogKi8KZnVuIGNvdXBsZXJCb2x0U2xvdFNlZWRNbSgKICAgIG9hbE1tOiBGbG9hdCwKICAgIGlzRndkOiBCb29sZWFuLAogICAgc3VnZ2VzdGVkQWZ0U3RhcnRNbTogRmxvYXQsCiAgICBob2xlRGlhTW06IEZsb2F0LAogICAgY291bnQ6IEludCwKICAgIHNwYWNpbmdNbTogRmxvYXQsCiAgICBmcm9tRmFjZU1tOiBGbG9hdCwKKTogRmxvYXQgewogICAgdmFsIGZhY2VTZWVkID0gbWF4T2YoZnJvbUZhY2VNbSwgaG9sZURpYU1tKQogICAgaWYgKGlzRndkKSByZXR1cm4gZmFjZVNlZWQKICAgIHZhbCBmaXRzID0gc3VnZ2VzdGVkQWZ0U3RhcnRNbSA+PSAwZiAmJiBjb3VwbGVyQm9sdFNsb3RCb3VuZHNFcnJvcigKICAgICAgICBvYWxNbSwgc3VnZ2VzdGVkQWZ0U3RhcnRNbSwgaG9sZURpYU1tLCBjb3VudCwgc3BhY2luZ01tLAogICAgKSA9PSBudWxsICYmIHN1Z2dlc3RlZEFmdFN0YXJ0TW0gLSBob2xlRGlhTW0gKiAwLjVmID49IDBmCiAgICByZXR1cm4gaWYgKGZpdHMpIHN1Z2dlc3RlZEFmdFN0YXJ0TW0gZWxzZSBmYWNlU2VlZAp9CgovKioKICogQWRkIFRhcGVyOiBzdGFydCBhbmQgbGVuZ3RoIGFzIHVzdWFsLCBwbHVzIHR3byByYXRlLXNwZWNpZmljIGNvbmRpdGlvbnMuCiAqCiAqIEBwYXJhbSBhdXRvUmF0ZSB0cnVlIHdoZW4gdGhlIHJhdGUgaXMgZGVyaXZlZCBmcm9tIExlbmd0aCArIFNFVCArIExFVCByYXRoZXIgdGhhbiB0eXBlZC4KICogQHBhcmFtIGF1dG9SYXRlSXNzdWUgbm9uLW51bGwgd2hlbiBBdXRvIGNhbm5vdCBkZXJpdmUgKG9ubHkgb25lIGVuZCBkaWFtZXRlciBnaXZlbikuCiAqIEBwYXJhbSBtYW51YWxSYXRlQmxvY2sgbm9uLW51bGwgd2hlbiBhIHR5cGVkIHJhdGUgaXMgdW51c2FibGUuIE9ubHkgY29uc3VsdGVkIGluIE1hbnVhbC4KICogQHBhcmFtIGhhc0JvdGhFbmRzIGJvdGggU0VUIGFuZCBMRVQgZW50ZXJlZCDigJQgZGlhbWV0ZXJzIG5lZWQgbm8gZGVyaXZhdGlvbi4KICogQHBhcmFtIGhhc0V4YWN0bHlPbmVFbmQgZXhhY3RseSBvbmUgb2YgU0VUL0xFVCBlbnRlcmVkIOKAlCB0aGUgb3RoZXIgbXVzdCBjb21lIGZyb20gdGhlIHJhdGUuCiAqIEBwYXJhbSBtYW51YWxSYXRlUGFyc2VzIHRoZSB0eXBlZCByYXRlIHBhcnNlcyB1bmFtYmlndW91c2x5LiBBIGJhcmUgIjEiIGRvZXMgbm90IGNvdW50OgogKiAgIGl0IGlzIHRvbyBhbWJpZ3VvdXMgdG8gZGVyaXZlIGEgZGlhbWV0ZXIgZnJvbSwgc28gZGVyaXZpbmcgdGhlIG1pc3NpbmcgZW5kIG5lZWRzIGEgcmVhbAogKiAgIHJhdGUuIENhbGxlcnMgcGFzcyBgcGFyc2VUYXBlclJhdGVUZXh0KHJhdGVUZXh0LCBhbGxvd0FtYmlndW91c0JhcmVPbmUgPSBmYWxzZSkgIT0gbnVsbGAuCiAqLwpmdW4gdGFwZXJBZGRFbmFibGVkKAogICAgcGh5c1N0YXJ0TW06IEZsb2F0LAogICAgbGVuZ3RoTW06IEZsb2F0LAogICAgYXV0b1JhdGU6IEJvb2xlYW4sCiAgICBhdXRvUmF0ZUlzc3VlOiBTdHJpbmc/LAogICAgbWFudWFsUmF0ZUJsb2NrOiBTdHJpbmc/LAogICAgaGFzQm90aEVuZHM6IEJvb2xlYW4sCiAgICBoYXNFeGFjdGx5T25lRW5kOiBCb29sZWFuLAogICAgbWFudWFsUmF0ZVBhcnNlczogQm9vbGVhbgopOiBCb29sZWFuIHsKICAgIHZhbCByYXRlTW9kZVZhbGlkID0gaWYgKGF1dG9SYXRlKSBhdXRvUmF0ZUlzc3VlID09IG51bGwgZWxzZSBtYW51YWxSYXRlQmxvY2sgPT0gbnVsbAogICAgdmFsIGNhblJlc29sdmVEaWFtZXRlcnMgPQogICAgICAgIGhhc0JvdGhFbmRzIHx8IChoYXNFeGFjdGx5T25lRW5kICYmICFhdXRvUmF0ZSAmJiBtYW51YWxSYXRlUGFyc2VzKQogICAgcmV0dXJuIHBoeXNTdGFydE1tID49IDBmICYmIGxlbmd0aE1tID4gMGYgJiYgcmF0ZU1vZGVWYWxpZCAmJiBjYW5SZXNvbHZlRGlhbWV0ZXJzCn0K
+package com.android.shaftschematic.ui.screen
+
+import com.android.shaftschematic.ui.util.MUST_BE_NON_NEGATIVE_MSG
+import com.android.shaftschematic.util.isLengthText
+import com.android.shaftschematic.util.parseFractionOrDecimal
+
+/**
+ * File: AddDialogGates.kt
+ * Layer: UI → Screen
+ *
+ * Confirm-button enablement for the Add dialogs, extracted from the composables in
+ * `AddComponentDialogs.kt` so the gates can be unit-tested without a Compose harness.
+ *
+ * These are the *blocking* gates only — they decide whether "Add" is tappable at all.
+ * Non-blocking advisories (collision warnings, the "Add Anyway?" confirmation) run after
+ * the button is pressed and are deliberately not modelled here.
+ *
+ * All measurements are canonical millimeters. Each gate takes already-parsed values, so a
+ * field that failed to parse arrives as a sentinel (`-1f` for an unresolvable start, `0f`
+ * for an unparsed length/diameter) and fails the gate naturally.
+ */
+
+/** A FWD-measured liner or taper whose length would carry it past the AFT face. */
+const val ADD_PAST_AFT_END_MSG = "Runs past the AFT end of the shaft"
+
+/**
+ * The Liner/Taper dialogs' physical start (mm from AFT) for the typed [enteredMm]: as typed from
+ * AFT; `OAL − entered − length` from FWD. `-1f` when the entry is unusable — not entered yet, or
+ * a FWD entry that would put the start before the AFT face, which is refused
+ * ([ADD_PAST_AFT_END_MSG], [addDialogFwdStartPastAft]) rather than clamped to 0: a clamp stores
+ * a different FWD distance from the one typed. With no OAL yet a FWD distance has no face to
+ * measure from, and the start is placed at 0.
+ */
+fun addDialogPhysStartMm(isFwd: Boolean, enteredMm: Float, lengthMm: Float, oalMm: Float): Float {
+    if (!isFwd) return enteredMm
+    if (enteredMm < 0f || lengthMm <= 0f) return -1f
+    if (oalMm <= 0f) return 0f
+    val start = oalMm - enteredMm - lengthMm
+    return when {
+        start >= 0f -> start
+        start > -1e-3f -> 0f
+        else -> -1f
+    }
+}
+
+/** True when a FWD-measured [enteredMm] + [lengthMm] would reach past the AFT face. */
+fun addDialogFwdStartPastAft(isFwd: Boolean, enteredMm: Float, lengthMm: Float, oalMm: Float): Boolean =
+    isFwd && oalMm > 0f && enteredMm >= 0f && lengthMm > 0f && oalMm - enteredMm - lengthMm <= -1e-3f
+
+/**
+ * "Must be ≥ 0" under a Start that reads as a negative number ([enteredMm], null when the text is
+ * blank or unreadable — those have their own handling). The number pad has a `-` and the dialogs
+ * filter nothing, so a typed `-5` otherwise left Add disabled with nothing marked. The cards'
+ * wording for the same refusal ([MUST_BE_NON_NEGATIVE_MSG]).
+ */
+fun addDialogNegativeStartError(enteredMm: Float?): String? =
+    if (enteredMm != null && enteredMm < 0f) MUST_BE_NON_NEGATIVE_MSG else null
+
+/**
+ * Whether every optional numeric field an Add dialog SHOWS is blank or reads as a length — the
+ * fields outside the required set (keyway W/D/L/inset, blend and seal-area lengths, relief length
+ * and Ø, shoulder length and Ø, the taper's S.E.T./L.E.T.). A field showing "Not a number" holds
+ * Add, as a required field does: submitting it would store 0 in place of the typed value. A null
+ * entry is a field whose section is hidden (keyway unticked, relief off, seal unticked) and never
+ * gates; blank stays allowed, as before.
+ */
+fun optionalEntriesReadable(texts: List<String?>): Boolean =
+    texts.all { it == null || it.isBlank() || isLengthText(it) }
+
+/** The keyway section's fields for [optionalEntriesReadable]: none while the gate is off. */
+fun keywayEntryTexts(
+    enabled: Boolean,
+    captured: Boolean,
+    widthText: String,
+    depthText: String,
+    lengthText: String,
+    insetText: String,
+): List<String?> =
+    if (!enabled) emptyList()
+    else listOf(widthText, depthText, lengthText, insetText.takeIf { captured })
+
+/** The thread-relief section's fields for [optionalEntriesReadable]: none while it is off. */
+fun threadReliefEntryTexts(on: Boolean, lengthText: String, diaText: String): List<String?> =
+    if (on) listOf(lengthText, diaText) else emptyList()
+
+/** Add Body: needs a placeable start and positive length and diameter. */
+fun bodyAddEnabled(startMm: Float, lengthMm: Float, diaMm: Float): Boolean =
+    startMm >= 0f && lengthMm > 0f && diaMm > 0f
+
+/**
+ * Add Liner: as body, plus [startError] from the AFT/FWD start-overlap validator. A FWD-
+ * referenced start that resolves off the shaft arrives as a negative [physStartMm].
+ */
+fun linerAddEnabled(
+    physStartMm: Float,
+    lengthMm: Float,
+    odMm: Float,
+    startError: String?
+): Boolean =
+    physStartMm >= 0f && lengthMm > 0f && odMm > 0f && startError == null
+
+/**
+ * Add Thread: an excluded thread (`countInOal == false`) hangs off the shaft end and has no
+ * meaningful start, so its start is not gated — the AFT/FWD chip positions it instead.
+ */
+fun threadAddEnabled(
+    countInOal: Boolean,
+    startMm: Float,
+    lengthMm: Float,
+    majorDiaMm: Float,
+    tpi: Float,
+    startError: String?
+): Boolean =
+    (!countInOal || startMm >= 0f) &&
+        lengthMm > 0f && majorDiaMm > 0f && tpi > 0f && startError == null
+
+/**
+ * Add Coupler Bolt Slot: spacing only matters for a multi-hole pattern, and depth only for
+ * a blind hole — gating on either unconditionally would block valid single/through slots.
+ */
+fun couplerBoltSlotAddEnabled(
+    physStartMm: Float,
+    holeDiaMm: Float,
+    count: Int,
+    spacingMm: Float,
+    through: Boolean,
+    depthMm: Float,
+    boundsError: String?
+): Boolean =
+    physStartMm >= 0f && holeDiaMm > 0f && count >= 1 &&
+        (count == 1 || spacingMm > 0f) &&
+        (through || depthMm > 0f) &&
+        boundsError == null
+
+/**
+ * Physical position (from AFT, mm) of a coupler bolt row's aft-most hole center. [enteredMm] is
+ * the typed distance from the chosen face to the NEAREST hole center; measured from FWD it
+ * locates the fwd-most hole and the row extends aft. `-1f` when the entry is unusable.
+ */
+fun couplerBoltSlotPhysStartMm(
+    oalMm: Float,
+    isFwd: Boolean,
+    enteredMm: Float,
+    count: Int,
+    spacingMm: Float,
+): Float {
+    if (enteredMm < 0f) return -1f
+    if (!isFwd) return enteredMm
+    val rowSpanMm = (count - 1).coerceAtLeast(0) * spacingMm.coerceAtLeast(0f)
+    return (oalMm - enteredMm - rowSpanMm).coerceAtLeast(0f)
+}
+
+/**
+ * Every hole (center ± radius) must lie on the shaft — mirrors `CouplerBoltSlot.isValid()`.
+ * Only checked once an OAL exists and the row is fully entered; null when the row fits.
+ */
+fun couplerBoltSlotBoundsError(
+    oalMm: Float,
+    physStartMm: Float,
+    holeDiaMm: Float,
+    count: Int,
+    spacingMm: Float,
+): String? {
+    if (!(oalMm > 0f && physStartMm >= 0f && holeDiaMm > 0f && count >= 1)) return null
+    val rowSpanMm = (count - 1).coerceAtLeast(0) * spacingMm.coerceAtLeast(0f)
+    val lastCenterMm = physStartMm + rowSpanMm
+    val eps = 1e-3f
+    return when {
+        physStartMm - holeDiaMm * 0.5f < -eps -> BOLT_ROW_PAST_AFT_MSG
+        lastCenterMm + holeDiaMm * 0.5f > oalMm + eps -> "Row extends past the end of the shaft"
+        else -> null
+    }
+}
+
+/** A bolt row whose aft-most hole would sit before the AFT face. */
+const val BOLT_ROW_PAST_AFT_MSG = "Row extends past the AFT end of the shaft"
+
+/** The bolt-slot Count rule, on the card and in `AddCouplerBoltSlotDialog` alike. */
+const val BOLT_SLOT_COUNT_MSG = "Must be a whole number ≥ 1"
+
+/** A typed bolt-slot count: a whole number ≥ 1, or null. Never coerced — `0` is not `1`. */
+fun boltSlotCountOrNull(text: String): Int? = text.trim().toIntOrNull()?.takeIf { it >= 1 }
+
+/**
+ * Why a typed bolt-slot Count cannot be used — [BOLT_SLOT_COUNT_MSG] for a number that is not a
+ * whole number ≥ 1 (`0`, `2.5`, `1/2`). Null for a valid count, for blank, and for text that is
+ * not a number at all (the field's own "not a number" covers that). Shared by the card's
+ * validator and the dialog's error line, so `0` is refused and named on both instead of being
+ * stored as 1 by the dialog and dropped without a word by the card (emulator QA).
+ */
+fun boltSlotCountError(text: String): String? = when {
+    text.isBlank() || parseFractionOrDecimal(text) == null -> null
+    boltSlotCountOrNull(text) == null -> BOLT_SLOT_COUNT_MSG
+    else -> null
+}
+
+/**
+ * The position (mm from the chosen face to the nearest hole center) `AddCouplerBoltSlotDialog`
+ * opens with, so it opens on a row that FITS and "Add" is live. From FWD — the default — a
+ * seed of 0 put the hole center on the shaft end, half the hole hung off it, and the dialog
+ * opened red with "Add" disabled (on-device report). The seed is [fromFaceMm] (1 in) or one
+ * hole Ø, whichever is larger; from AFT the suggested start (the end of the last component) is
+ * kept whenever the row fits there.
+ */
+fun couplerBoltSlotSeedMm(
+    oalMm: Float,
+    isFwd: Boolean,
+    suggestedAftStartMm: Float,
+    holeDiaMm: Float,
+    count: Int,
+    spacingMm: Float,
+    fromFaceMm: Float,
+): Float {
+    val faceSeed = maxOf(fromFaceMm, holeDiaMm)
+    if (isFwd) return faceSeed
+    val fits = suggestedAftStartMm >= 0f && couplerBoltSlotBoundsError(
+        oalMm, suggestedAftStartMm, holeDiaMm, count, spacingMm,
+    ) == null && suggestedAftStartMm - holeDiaMm * 0.5f >= 0f
+    return if (fits) suggestedAftStartMm else faceSeed
+}
+
+/**
+ * Add Taper: start and length as usual, plus two rate-specific conditions.
+ *
+ * @param autoRate true when the rate is derived from Length + SET + LET rather than typed.
+ * @param autoRateIssue non-null when Auto cannot derive (only one end diameter given).
+ * @param manualRateBlock non-null when a typed rate is unusable. Only consulted in Manual.
+ * @param hasBothEnds both SET and LET entered — diameters need no derivation.
+ * @param hasExactlyOneEnd exactly one of SET/LET entered — the other must come from the rate.
+ * @param manualRateParses the typed rate parses unambiguously. A bare "1" does not count:
+ *   it is too ambiguous to derive a diameter from, so deriving the missing end needs a real
+ *   rate. Callers pass `parseTaperRateText(rateText, allowAmbiguousBareOne = false) != null`.
+ */
+fun taperAddEnabled(
+    physStartMm: Float,
+    lengthMm: Float,
+    autoRate: Boolean,
+    autoRateIssue: String?,
+    manualRateBlock: String?,
+    hasBothEnds: Boolean,
+    hasExactlyOneEnd: Boolean,
+    manualRateParses: Boolean
+): Boolean {
+    val rateModeValid = if (autoRate) autoRateIssue == null else manualRateBlock == null
+    val canResolveDiameters =
+        hasBothEnds || (hasExactlyOneEnd && !autoRate && manualRateParses)
+    return physStartMm >= 0f && lengthMm > 0f && rateModeValid && canResolveDiameters
+}

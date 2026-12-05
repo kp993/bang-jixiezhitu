@@ -1,1 +1,115 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5wZGYuZGltCgppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2VvbS5EZXRlcm1pbmlzdGljVGllckFzc2lnbmVyCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsLkR1YWxMYWJlbAppbXBvcnQga290bGluLm1hdGguYWJzCmltcG9ydCBrb3RsaW4ubWF0aC5yb3VuZFRvTG9uZwoKcHJpdmF0ZSBjb25zdCB2YWwgREVEVVBFX0VQU19NTTogRG91YmxlID0gMWUtMwoKLyoqIENsYXNzaWZpY2F0aW9uIGZvciBheGlhbCBkaW1lbnNpb24gdGllcmluZyAobW0tc3BhY2UpLiAqLwplbnVtIGNsYXNzIFNwYW5LaW5kIHsgREFUVU0sIExPQ0FMLCBPQUwgfQoKLyoqCiAqIEEgc2luZ2xlIGRpbWVuc2lvbiBsaW5lIGZyb20geDHihpJ4MiB3aXRoIGl0cyB2YWx1ZS4KICogeCB2YWx1ZXMgYXJlIGluIG1lYXN1cmVtZW50LXNwYWNlIG1pbGxpbWV0ZXJzLgogKgogKiBbbGFiZWxdIGNhcnJpZXMgdGhlIHR3byB0ZXJtcyBvZiBhIGR1YWwgdmFsdWUgc2VwYXJhdGVseSByYXRoZXIgdGhhbiBwcmUtam9pbmVkLCBiZWNhdXNlIGEKICogc3RhY2tlZCBsYXlvdXQgaGFzIHRvIHNldCB0aGVtIG9uIHR3byBsaW5lcyAoYHV0aWwvRHVhbExhYmVsLmt0YCkuIEEgc2luZ2xlLXVuaXQgc2hlZXQgaXMgYQogKiBbRHVhbExhYmVsXSB3aXRoIG5vIHNlY29uZGFyeSBhbmQgcmVuZGVycyBieXRlLWlkZW50aWNhbGx5IHRvIHRoZSBwbGFpbiBzdHJpbmcgaXQgcmVwbGFjZWQuCiAqLwpkYXRhIGNsYXNzIERpbVNwYW4oCiAgICB2YWwgeDFNbTogRG91YmxlLAogICAgdmFsIHgyTW06IERvdWJsZSwKICAgIHZhbCBsYWJlbDogRHVhbExhYmVsLAogICAgdmFsIGtpbmQ6IFNwYW5LaW5kID0gU3BhbktpbmQuTE9DQUwsCikKCmRhdGEgY2xhc3MgUmFpbFNwYW4odmFsIHJhaWw6IEludCwgdmFsIHNwYW46IERpbVNwYW4pCgovKioKICogUGFja3MgZGltZW5zaW9uIHNwYW5zIGludG8gc3RhY2tlZCByYWlscyB1c2luZyBkZXRlcm1pbmlzdGljLCBsZWZ0LXRvLXJpZ2h0IHRpZXJpbmcuCiAqCiAqIFRpZXJpbmcgaXMgcHVyZWx5IGdlb21ldHJpYyAobW0tc3BhY2UpIGFuZCBmb2xsb3dzIG1hY2hpbmlzdCBjb252ZW50aW9uczoKICogLSBMT0NBTCBzcGFucyBodWcgbG93IHJhaWxzLgogKiAtIERBVFVNIHNwYW5zIHN0YWlyLXN0ZXAgYWJvdmUgdG8gYXZvaWQgY3Jvc3Npbmcvb3ZlcmxhcC4KICogLSBFbmRwb2ludHMgdG91Y2hpbmcgYXJlIGFsbG93ZWQuCiAqLwpjbGFzcyBSYWlsUGxhbm5lciB7CiAgICAvKioKICAgICAqIEFzc2lnbiByYWlscyBmb3Igc3BhbnMuIFdoZW4gW3RpZXJPcmlnaW5NbV0gaXMgcHJvdmlkZWQsIHRpZXJpbmcgdXNlcyBkaXN0YW5jZSBmcm9tCiAgICAgKiB0aGF0IG9yaWdpbiAoQUZUPTAsIEZXRD1PQUwpIHdoaWxlIGtlZXBpbmcgdGhlIG9yaWdpbmFsIHNwYW4gY29vcmRpbmF0ZXMgZm9yIGRyYXdpbmcuCiAgICAgKi8KICAgIGZ1biBhc3NpZ25BbGwoc3BhbnM6IExpc3Q8RGltU3Bhbj4sIHRpZXJPcmlnaW5NbTogRG91YmxlPyA9IG51bGwpOiBMaXN0PFJhaWxTcGFuPiB7CiAgICAgICAgdmFsIHVuaXF1ZSA9IGRlZHVwZUV4YWN0U3BhbnMoc3BhbnMpCiAgICAgICAgdmFsIHRpZXJlZCA9IERldGVybWluaXN0aWNUaWVyQXNzaWduZXIuYXNzaWduKAogICAgICAgICAgICBzcGFucyA9IHVuaXF1ZSwKICAgICAgICAgICAgc3RhcnRNbSA9IHsgc3BhbiAtPgogICAgICAgICAgICAgICAgdmFsIGEgPSB0aWVyaW5nQ29vcmQoc3Bhbi54MU1tLCB0aWVyT3JpZ2luTW0pCiAgICAgICAgICAgICAgICB2YWwgYiA9IHRpZXJpbmdDb29yZChzcGFuLngyTW0sIHRpZXJPcmlnaW5NbSkKICAgICAgICAgICAgICAgIG1pbk9mKGEsIGIpCiAgICAgICAgICAgIH0sCiAgICAgICAgICAgIGVuZE1tID0geyBzcGFuIC0+CiAgICAgICAgICAgICAgICB2YWwgYSA9IHRpZXJpbmdDb29yZChzcGFuLngxTW0sIHRpZXJPcmlnaW5NbSkKICAgICAgICAgICAgICAgIHZhbCBiID0gdGllcmluZ0Nvb3JkKHNwYW4ueDJNbSwgdGllck9yaWdpbk1tKQogICAgICAgICAgICAgICAgbWF4T2YoYSwgYikKICAgICAgICAgICAgfSwKICAgICAgICAgICAga2luZCA9IHsgaXQua2luZC50b0dlb21LaW5kKCkgfSwKICAgICAgICApCgogICAgICAgIHJldHVybiB0aWVyZWQubWFwIHsgUmFpbFNwYW4ocmFpbCA9IGl0LnRpZXIsIHNwYW4gPSBpdC5pdGVtKSB9CiAgICB9Cn0KCnByaXZhdGUgZnVuIHRpZXJpbmdDb29yZCh4TW06IERvdWJsZSwgdGllck9yaWdpbk1tOiBEb3VibGU/KTogRG91YmxlIHsKICAgIHJldHVybiBpZiAodGllck9yaWdpbk1tID09IG51bGwpIHhNbSBlbHNlIGFicyh4TW0gLSB0aWVyT3JpZ2luTW0pCn0KCnByaXZhdGUgZnVuIGRlZHVwZUV4YWN0U3BhbnMoc3BhbnM6IExpc3Q8RGltU3Bhbj4pOiBMaXN0PERpbVNwYW4+IHsKICAgIGlmIChzcGFucy5zaXplIDw9IDEpIHJldHVybiBzcGFucwoKICAgIGZ1biBxKHg6IERvdWJsZSk6IExvbmcgPSAoeCAvIERFRFVQRV9FUFNfTU0pLnJvdW5kVG9Mb25nKCkKCiAgICBkYXRhIGNsYXNzIEtleSgKICAgICAgICB2YWwgYTogTG9uZywKICAgICAgICB2YWwgYjogTG9uZywKICAgICAgICB2YWwgbGFiZWw6IER1YWxMYWJlbCwKICAgICkKCiAgICBmdW4gcHJlZmVyKGE6IFNwYW5LaW5kLCBiOiBTcGFuS2luZCk6IFNwYW5LaW5kIHsKICAgICAgICAvLyBQcmVmZXIgYSBMT0NBTCByZXByZXNlbnRhdGlvbiB3aGVuIHR3byBkaWZmZXJlbnQgc291cmNlcyBwcm9kdWNlIHRoZSBzYW1lIHNwYW4sCiAgICAgICAgLy8gc28gdGhlIHNwYW4gc3RheXMgb24gbG93IHJhaWxzIGFuZCBkb2Vzbid0IGZvcmNlIHN0YWlyLXN0ZXBwaW5nLgogICAgICAgIGZ1biBzY29yZShrOiBTcGFuS2luZCkgPSB3aGVuIChrKSB7CiAgICAgICAgICAgIFNwYW5LaW5kLkxPQ0FMIC0+IDIKICAgICAgICAgICAgU3BhbktpbmQuREFUVU0gLT4gMQogICAgICAgICAgICBTcGFuS2luZC5PQUwgLT4gMAogICAgICAgIH0KICAgICAgICByZXR1cm4gaWYgKHNjb3JlKGEpID49IHNjb3JlKGIpKSBhIGVsc2UgYgogICAgfQoKICAgIHZhbCBieUtleSA9IExpbmtlZEhhc2hNYXA8S2V5LCBEaW1TcGFuPihzcGFucy5zaXplKQoKICAgIGZvciAocyBpbiBzcGFucykgewogICAgICAgIHZhbCBsbyA9IG1pbk9mKHMueDFNbSwgcy54Mk1tKQogICAgICAgIHZhbCBoaSA9IG1heE9mKHMueDFNbSwgcy54Mk1tKQogICAgICAgIHZhbCBrZXkgPSBLZXkocShsbyksIHEoaGkpLCBzLmxhYmVsKQoKICAgICAgICB2YWwgZXhpc3RpbmcgPSBieUtleVtrZXldCiAgICAgICAgaWYgKGV4aXN0aW5nID09IG51bGwpIHsKICAgICAgICAgICAgYnlLZXlba2V5XSA9IHMKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICB2YWwga2VlcEtpbmQgPSBwcmVmZXIoZXhpc3Rpbmcua2luZCwgcy5raW5kKQogICAgICAgICAgICBpZiAoa2VlcEtpbmQgIT0gZXhpc3Rpbmcua2luZCkgewogICAgICAgICAgICAgICAgYnlLZXlba2V5XSA9IGlmIChrZWVwS2luZCA9PSBzLmtpbmQpIHMgZWxzZSBleGlzdGluZwogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIHJldHVybiBieUtleS52YWx1ZXMudG9MaXN0KCkKfQoKcHJpdmF0ZSBmdW4gU3BhbktpbmQudG9HZW9tS2luZCgpOiBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZW9tLlNwYW5LaW5kID0gd2hlbiAodGhpcykgewogICAgU3BhbktpbmQuREFUVU0gLT4gY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2VvbS5TcGFuS2luZC5EQVRVTQogICAgU3BhbktpbmQuTE9DQUwgLT4gY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2VvbS5TcGFuS2luZC5MT0NBTAogICAgU3BhbktpbmQuT0FMIC0+IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLmdlb20uU3BhbktpbmQuT0FMCn0K
+package com.android.shaftschematic.pdf.dim
+
+import com.android.shaftschematic.geom.DeterministicTierAssigner
+import com.android.shaftschematic.util.DualLabel
+import kotlin.math.abs
+import kotlin.math.roundToLong
+
+private const val DEDUPE_EPS_MM: Double = 1e-3
+
+/** Classification for axial dimension tiering (mm-space). */
+enum class SpanKind { DATUM, LOCAL, OAL }
+
+/**
+ * A single dimension line from x1→x2 with its value.
+ * x values are in measurement-space millimeters.
+ *
+ * [label] carries the two terms of a dual value separately rather than pre-joined, because a
+ * stacked layout has to set them on two lines (`util/DualLabel.kt`). A single-unit sheet is a
+ * [DualLabel] with no secondary and renders byte-identically to the plain string it replaced.
+ */
+data class DimSpan(
+    val x1Mm: Double,
+    val x2Mm: Double,
+    val label: DualLabel,
+    val kind: SpanKind = SpanKind.LOCAL,
+)
+
+data class RailSpan(val rail: Int, val span: DimSpan)
+
+/**
+ * Packs dimension spans into stacked rails using deterministic, left-to-right tiering.
+ *
+ * Tiering is purely geometric (mm-space) and follows machinist conventions:
+ * - LOCAL spans hug low rails.
+ * - DATUM spans stair-step above to avoid crossing/overlap.
+ * - Endpoints touching are allowed.
+ */
+class RailPlanner {
+    /**
+     * Assign rails for spans. When [tierOriginMm] is provided, tiering uses distance from
+     * that origin (AFT=0, FWD=OAL) while keeping the original span coordinates for drawing.
+     */
+    fun assignAll(spans: List<DimSpan>, tierOriginMm: Double? = null): List<RailSpan> {
+        val unique = dedupeExactSpans(spans)
+        val tiered = DeterministicTierAssigner.assign(
+            spans = unique,
+            startMm = { span ->
+                val a = tieringCoord(span.x1Mm, tierOriginMm)
+                val b = tieringCoord(span.x2Mm, tierOriginMm)
+                minOf(a, b)
+            },
+            endMm = { span ->
+                val a = tieringCoord(span.x1Mm, tierOriginMm)
+                val b = tieringCoord(span.x2Mm, tierOriginMm)
+                maxOf(a, b)
+            },
+            kind = { it.kind.toGeomKind() },
+        )
+
+        return tiered.map { RailSpan(rail = it.tier, span = it.item) }
+    }
+}
+
+private fun tieringCoord(xMm: Double, tierOriginMm: Double?): Double {
+    return if (tierOriginMm == null) xMm else abs(xMm - tierOriginMm)
+}
+
+private fun dedupeExactSpans(spans: List<DimSpan>): List<DimSpan> {
+    if (spans.size <= 1) return spans
+
+    fun q(x: Double): Long = (x / DEDUPE_EPS_MM).roundToLong()
+
+    data class Key(
+        val a: Long,
+        val b: Long,
+        val label: DualLabel,
+    )
+
+    fun prefer(a: SpanKind, b: SpanKind): SpanKind {
+        // Prefer a LOCAL representation when two different sources produce the same span,
+        // so the span stays on low rails and doesn't force stair-stepping.
+        fun score(k: SpanKind) = when (k) {
+            SpanKind.LOCAL -> 2
+            SpanKind.DATUM -> 1
+            SpanKind.OAL -> 0
+        }
+        return if (score(a) >= score(b)) a else b
+    }
+
+    val byKey = LinkedHashMap<Key, DimSpan>(spans.size)
+
+    for (s in spans) {
+        val lo = minOf(s.x1Mm, s.x2Mm)
+        val hi = maxOf(s.x1Mm, s.x2Mm)
+        val key = Key(q(lo), q(hi), s.label)
+
+        val existing = byKey[key]
+        if (existing == null) {
+            byKey[key] = s
+        } else {
+            val keepKind = prefer(existing.kind, s.kind)
+            if (keepKind != existing.kind) {
+                byKey[key] = if (keepKind == s.kind) s else existing
+            }
+        }
+    }
+
+    return byKey.values.toList()
+}
+
+private fun SpanKind.toGeomKind(): com.android.shaftschematic.geom.SpanKind = when (this) {
+    SpanKind.DATUM -> com.android.shaftschematic.geom.SpanKind.DATUM
+    SpanKind.LOCAL -> com.android.shaftschematic.geom.SpanKind.LOCAL
+    SpanKind.OAL -> com.android.shaftschematic.geom.SpanKind.OAL
+}

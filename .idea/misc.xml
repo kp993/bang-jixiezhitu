@@ -1,1 +1,9 @@
-PHByb2plY3QgdmVyc2lvbj0iNCI+CiAgPGNvbXBvbmVudCBuYW1lPSJFeHRlcm5hbFN0b3JhZ2VDb25maWd1cmF0aW9uTWFuYWdlciIgZW5hYmxlZD0idHJ1ZSIgLz4KICA8Y29tcG9uZW50IG5hbWU9IlByb2plY3RSb290TWFuYWdlciIgdmVyc2lvbj0iMiIgbGFuZ3VhZ2VMZXZlbD0iSkRLXzIxIiBkZWZhdWx0PSJ0cnVlIiBwcm9qZWN0LWpkay1uYW1lPSJqYnItMjEiIHByb2plY3QtamRrLXR5cGU9IkphdmFTREsiPgogICAgPG91dHB1dCB1cmw9ImZpbGU6Ly8kUFJPSkVDVF9ESVIkL2J1aWxkL2NsYXNzZXMiIC8+CiAgPC9jb21wb25lbnQ+CiAgPGNvbXBvbmVudCBuYW1lPSJQcm9qZWN0VHlwZSI+CiAgICA8b3B0aW9uIG5hbWU9ImlkIiB2YWx1ZT0iQW5kcm9pZCIgLz4KICA8L2NvbXBvbmVudD4KPC9wcm9qZWN0Pg==
+<project version="4">
+  <component name="ExternalStorageConfigurationManager" enabled="true" />
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_21" default="true" project-jdk-name="jbr-21" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/build/classes" />
+  </component>
+  <component name="ProjectType">
+    <option name="id" value="Android" />
+  </component>
+</project>

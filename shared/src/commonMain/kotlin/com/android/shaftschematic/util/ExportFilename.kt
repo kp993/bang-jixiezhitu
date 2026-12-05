@@ -1,1 +1,18 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsCgovKioKICogRXhwb3J0RmlsZW5hbWUg4oCUIHRoZSBvbmUgam9pbiBiZWhpbmQgYW4gZXhwb3J0ZWQgUERGJ3MgbmFtZS4KICoKICogYDxiYXNlPjxkcmF3aW5nU3VmZml4PltfQmxhbmtEcmFmdF0ucGRmYC4gVGhlIGRyYXdpbmcgc3VmZml4IG5hbWVzIFdISUNIIGRyYXdpbmcgb2YgdGhlCiAqIGRvY3VtZW50IGEgc2hlZXQgaXMgKCJfRmluYWwiLCAiX0ZpbmFsX1J1bm91dCIpOyB0aGUgYmxhbmstZHJhZnQgbWFya2VyIGFsd2F5cyBjb21lcyBsYXN0LAogKiBzbyBhIHdyaXRlLWluIGNvcHkgb2YgYW55IGRyYXdpbmcgcmVhZHMgYXMgdGhhdCBkcmF3aW5nIHBsdXMgIl9CbGFua0RyYWZ0IiByYXRoZXIgdGhhbgogKiBidXJ5aW5nIHRoZSBkcmF3aW5nJ3MgaWRlbnRpdHkgaW4gdGhlIG1pZGRsZSBvZiB0aGUgbmFtZS4KICoKICogUHVyZSDigJQgbm8gQW5kcm9pZCwgbm8gZm9ybWF0dGluZyBkZWNpc2lvbnMgb2YgaXRzIG93bi4gVGhlIGJhc2UgY29tZXMgZnJvbQogKiBgRG9jdW1lbnROYW1pbmcuc3VnZ2VzdGVkQmFzZU5hbWVgIChvciBhIGNhbGxlcidzIGZhbGxiYWNrKSBhbmQgaXMgdXNlZCB2ZXJiYXRpbS4KICovCmZ1biBleHBvcnRQZGZGaWxlbmFtZSgKICAgIGJhc2U6IFN0cmluZywKICAgIGRyYXdpbmdTdWZmaXg6IFN0cmluZyA9ICIiLAogICAgYmxhbmtEcmFmdDogQm9vbGVhbiA9IGZhbHNlLAopOiBTdHJpbmcgPSBiYXNlICsgZHJhd2luZ1N1ZmZpeCArIChpZiAoYmxhbmtEcmFmdCkgIl9CbGFua0RyYWZ0IiBlbHNlICIiKSArICIucGRmIgo=
+package com.android.shaftschematic.util
+
+/**
+ * ExportFilename — the one join behind an exported PDF's name.
+ *
+ * `<base><drawingSuffix>[_BlankDraft].pdf`. The drawing suffix names WHICH drawing of the
+ * document a sheet is ("_Final", "_Final_Runout"); the blank-draft marker always comes last,
+ * so a write-in copy of any drawing reads as that drawing plus "_BlankDraft" rather than
+ * burying the drawing's identity in the middle of the name.
+ *
+ * Pure — no Android, no formatting decisions of its own. The base comes from
+ * `DocumentNaming.suggestedBaseName` (or a caller's fallback) and is used verbatim.
+ */
+fun exportPdfFilename(
+    base: String,
+    drawingSuffix: String = "",
+    blankDraft: Boolean = false,
+): String = base + drawingSuffix + (if (blankDraft) "_BlankDraft" else "") + ".pdf"

@@ -1,1 +1,26 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbAoKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5TZXJpYWxpemFibGUKCi8qKgogKiBIb3cgYSBibGVuZGVkIGZhY2UgZWFzZXMgYmV0d2VlbiBpdHMgb3duIGRpYW1ldGVyIGFuZCBpdHMgbmVpZ2hib3VyJ3MuCiAqCiAqIEEgKipibGVuZCoqIGlzIGEgbWFjaGluZWQgc21vb3RoIHRyYW5zaXRpb24gYmV0d2VlbiB0d28gZGlhbWV0ZXJzIOKAlCBubyBzcXVhcmUgc2hvdWxkZXIKICogYW5kIG5vIGRpbWVuc2lvbmVkIHRhcGVyIHJhdGUuIEl0IGlzIGEgc2lsaG91ZXR0ZSBmZWF0dXJlIG9ubHk6IGl0IGNhcnJpZXMgbm8gZGltZW5zaW9uCiAqIHJhaWwgYW5kIG5vIGZvb3RlciByb3csIHNvIG5vIHZhbHVlIGhlcmUgZXZlciByZWFjaGVzIGEgcHJpbnRlZCBudW1iZXIuCiAqCiAqIFRoZSBkcmF3biBjdXJ2ZSBmb3IgZWFjaCBlbnRyeSBpcyBidWlsdCBieSBgZ2VvbS9CbGVuZFByb2ZpbGVNYXRoLmt0YCAoYGVhc2VBZnRGcmFjYCAvCiAqIGBlYXNlRndkRnJhY2Ag4oaSIFtjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZW9tLmJsZW5kUG9seWxpbmVdKTsgdGhpcyBlbnVtIGNhcnJpZXMgb25seQogKiB0aGUgc3RvcmVkIGNob2ljZS4KICovCkBTZXJpYWxpemFibGUKZW51bSBjbGFzcyBCbGVuZFByb2ZpbGUgewogICAgLyoqIFB1cmUgUy1jdXJ2ZTogdGFuZ2VudCBhdCBCT1RIIGVuZHMsIGluZmxlY3Rpb24gYXQgbWlkLXNwYW4uIE5vIGNvcm5lciBhbnl3aGVyZS4gKi8KICAgIE9HRUUsCgogICAgLyoqIFRhbmdlbnQgYXQgdGhlIExBUkdFIGVuZCBvbmx5OyB0aGUgc21hbGwgZW5kIG1lZXRzIGl0cyBuZWlnaGJvdXIgYXQgYSBjb3JuZXIuICovCiAgICBGSUxMRVQsCgogICAgLyoqIFN0cmFpZ2h0IGNvbmUgdGhyb3VnaCB0aGUgbWlkZGxlIHdpdGggYm90aCBjb3JuZXJzIGVhc2VkLiAqLwogICAgRUFTRURfQ09ORSwKfQo=
+package com.android.shaftschematic.model
+
+import kotlinx.serialization.Serializable
+
+/**
+ * How a blended face eases between its own diameter and its neighbour's.
+ *
+ * A **blend** is a machined smooth transition between two diameters — no square shoulder
+ * and no dimensioned taper rate. It is a silhouette feature only: it carries no dimension
+ * rail and no footer row, so no value here ever reaches a printed number.
+ *
+ * The drawn curve for each entry is built by `geom/BlendProfileMath.kt` (`easeAftFrac` /
+ * `easeFwdFrac` → [com.android.shaftschematic.geom.blendPolyline]); this enum carries only
+ * the stored choice.
+ */
+@Serializable
+enum class BlendProfile {
+    /** Pure S-curve: tangent at BOTH ends, inflection at mid-span. No corner anywhere. */
+    OGEE,
+
+    /** Tangent at the LARGE end only; the small end meets its neighbour at a corner. */
+    FILLET,
+
+    /** Straight cone through the middle with both corners eased. */
+    EASED_CONE,
+}

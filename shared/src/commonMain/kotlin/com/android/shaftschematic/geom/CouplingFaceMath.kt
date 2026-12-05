@@ -1,1 +1,89 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZW9tCgovKioKICogQ291cGxpbmdGYWNlTWF0aCDigJQgcHVyZSBsYXlvdXQgZm9yIHRoZSAqKmNvdXBsaW5nIGVuZCB2aWV3KiogcHJpbnRlZCBvbiB0aGUgcnVub3V0IHNoZWV0cy4KICoKICogVGhlIHNob3BzIGhhbmQtZHJhdyB0aGUgY291cGxpbmcgbG9va2luZyBmb3J3YXJkOiBhbiBvdXRlciBjaXJjbGUgYXQgdGhlIGNvdXBsaW5nIE9ELCBhbgogKiBpbm5lciBjaXJjbGUgYXQgdGhlIHBpbG90IChyZWdpc3RlcikgYm9yZSB3aXRoIGl0cyBrZXlzZWF0IGF0IDEyIG8nY2xvY2ssIGFuZCB0aGUgcGlsb3QKICogcnVub3V0IHdyaXR0ZW4gaW5zaWRlIGl0LiBUaGlzIGZpbGUgb3ducyBldmVyeSByYXRpbyBpbiB0aGF0IHBpY3R1cmUsIHNvIHRoZSBjb21wb3NlciBhbmQKICogdGhlIHVuaXQgdGVzdCByZWFkIHRoZSBzYW1lIG51bWJlcnMgYW5kIHRoZSBkcmF3aW5nIGNhbiBiZSByZWFzb25lZCBhYm91dCB3aXRob3V0IGEgQ2FudmFzLgogKgogKiBObyBBbmRyb2lkIGltcG9ydHMg4oCUIHNhbWUgcG9zdHVyZSBhcyBgUnVub3V0UmVhZGluZ01hdGhgL2BXZWFyUGl0TWF0aGA6IGdlb21ldHJ5IGlzIHNoYXJlZCwKICogYHBkZmAgbWF5IGRlcGVuZCBvbiBgZ2VvbWAsIG5ldmVyIHRoZSByZXZlcnNlLgogKgogKiBBbGwgcmFkaWkgYXJlIGluIHRoZSBjYWxsZXIncyB1bml0cyAodGhlIGNvbXBvc2VyIHdvcmtzIGluIFBERiBwb2ludHMpOyBhbmdsZXMgYXJlIGRlZ3JlZXMKICogaW4gdGhlIHNjcmVlbiBjb252ZW50aW9uLCBgLTkwYCA9IDEyIG8nY2xvY2ssIGluY3JlYXNpbmcgY2xvY2t3aXNlLgogKi8KCi8qKiBQaWxvdCAocmVnaXN0ZXIpIGJvcmUgcmFkaXVzIGFzIGEgZnJhY3Rpb24gb2YgdGhlIGNvdXBsaW5nIE9EIHJhZGl1cy4gKi8KY29uc3QgdmFsIENPVVBMSU5HX1BJTE9UX0ZSQUMgPSAwLjQ0ZgoKLyoqCiAqIENvdXBsaW5nIGtleXNlYXQgYXQgMTIgbydjbG9jaywgYXMgZnJhY3Rpb25zIG9mIHRoZSBwaWxvdCByYWRpdXM6IGFuIGFyYyBnYXAgb2YgaGFsZi13aWR0aAogKiBbQ09VUExJTkdfS0VZV0FZX1NMT1RfSEFMRl9GUkFDXSBpbiB0aGUgcGlsb3QgY2lyY2xlIHdpdGggdHdvIHdhbGxzIHJ1bm5pbmcgKipvdXR3YXJkKiogdG8KICogW0NPVVBMSU5HX0tFWVdBWV9ERVBUSF9GUkFDXSBwYXN0IHRoZSByaW0sIGNsb3NlZCBieSBhIGZsYXQgY2FwIOKAlCBhIHNtYWxsIGJveCBzaXR0aW5nIG9uIHRvcAogKiBvZiB0aGUgYm9yZSwgb3BlbiBpbnRvIGl0LgogKgogKiBUaGUgZGlyZWN0aW9uIGlzIGRlbGliZXJhdGVseSAqKm9wcG9zaXRlKiogdGhlIHJ1bm91dCBidWJibGUgZ2x5cGgncyBpbndhcmQgc2xvdDogdGhlIGtleQogKiBzaXRzIGJldHdlZW4gc2hhZnQgYW5kIGh1Yiwgc28gdGhlIHNoYWZ0IGNhcnJpZXMgYSBrZXl3YXkgY3V0IGludG8gaXQgd2hpbGUgdGhlIGNvdXBsaW5nCiAqIGNhcnJpZXMgYSBrZXlzZWF0IGN1dCBpbnRvIHRoZSBzdXJyb3VuZGluZyBodWIgbWF0ZXJpYWwuIERvIG5vdCB1bmlmeSB0aGUgdHdvIGNvbnN0cnVjdGlvbnMuCiAqCiAqIFRoZSBkZXB0aCBpcyBtb2Rlc3QgZW5vdWdoIHRoYXQgdGhlIGNhcCBhbHdheXMgY2xlYXJzIHRoZSBib2x0IGNpcmNsZSdzIGhvbGVzCiAqIChgcGlsb3RSICsgZGVwdGggPCBib2x0Q2lyY2xlUiDiiJIgYm9sdEhvbGVSYCwgcGlubmVkIGJ5IGBDb3VwbGluZ0ZhY2VNYXRoVGVzdGApLgogKi8KY29uc3QgdmFsIENPVVBMSU5HX0tFWVdBWV9TTE9UX0hBTEZfRlJBQyA9IDAuMjJmCmNvbnN0IHZhbCBDT1VQTElOR19LRVlXQVlfREVQVEhfRlJBQyA9IDAuMjVmCgovKiogQm9sdCBob2xlIHJhZGl1cyBhcyBhIGZyYWN0aW9uIG9mIHRoZSBjb3VwbGluZyBPRCByYWRpdXMuICovCmNvbnN0IHZhbCBDT1VQTElOR19CT0xUX0hPTEVfRlJBQyA9IDAuMTBmCgovKioKICogRXZlcnkgY2lyY2xlIGluIHRoZSBjb3VwbGluZyBlbmQgdmlldywgcmVzb2x2ZWQgZnJvbSB0aGUgb25lIGlucHV0IHRoZSBjYWxsZXIgY2hvb3NlcyAodGhlCiAqIGRyYXduIE9EIHJhZGl1cykgcGx1cyB0aGUgYm9sdCBjb3VudC4KICoKICogQHByb3BlcnR5IG91dGVyUiBDb3VwbGluZyBPRCByYWRpdXMuCiAqIEBwcm9wZXJ0eSBwaWxvdFIgUGlsb3QvcmVnaXN0ZXIgYm9yZSByYWRpdXMuCiAqIEBwcm9wZXJ0eSBrZXl3YXlTbG90SGFsZiBIYWxmLXdpZHRoIG9mIHRoZSBrZXlzZWF0IGJveCBzdHJhZGRsaW5nIHRoZSBwaWxvdCByaW0gYXQgMTIgbydjbG9jay4KICogQHByb3BlcnR5IGtleXdheURlcHRoIEhvdyBmYXIgdGhhdCBib3ggc3RhbmRzICoqb3V0d2FyZCoqIHBhc3QgdGhlIHBpbG90IHJpbSAoaW50byB0aGUgaHViKS4KICogQHByb3BlcnR5IGJvbHRDaXJjbGVSIFJhZGl1cyBvZiB0aGUgKGRhc2hlZCkgYm9sdCBjaXJjbGUg4oCUIG1pZHdheSBiZXR3ZWVuIHBpbG90IGFuZCBPRC4KICogQHByb3BlcnR5IGJvbHRIb2xlUiBSYWRpdXMgb2Ygb25lIGJvbHQgaG9sZS4KICogQHByb3BlcnR5IGJvbHRBbmdsZURlZ3MgQm9sdCBob2xlIGFuZ2xlcywgZW1wdHkgd2hlbiB0aGUgY291cGxpbmcgaGFzIG5vIGJvbHQgZGF0YS4KICovCmRhdGEgY2xhc3MgQ291cGxpbmdGYWNlTGF5b3V0KAogICAgdmFsIG91dGVyUjogRmxvYXQsCiAgICB2YWwgcGlsb3RSOiBGbG9hdCwKICAgIHZhbCBrZXl3YXlTbG90SGFsZjogRmxvYXQsCiAgICB2YWwga2V5d2F5RGVwdGg6IEZsb2F0LAogICAgdmFsIGJvbHRDaXJjbGVSOiBGbG9hdCwKICAgIHZhbCBib2x0SG9sZVI6IEZsb2F0LAogICAgdmFsIGJvbHRBbmdsZURlZ3M6IExpc3Q8RmxvYXQ+LAopCgovKioKICogTGF5IG91dCBhIGNvdXBsaW5nIGVuZCB2aWV3IG9mIGRyYXduIHJhZGl1cyBbb3V0ZXJSXSB3aXRoIFtib2x0Q291bnRdIGJvbHQgaG9sZXMuCiAqCiAqIEJvbHRzIGFyZSBldmVubHkgcGl0Y2hlZCBhbmQgcm90YXRlZCBieSAqKmhhbGYgYSBwaXRjaCoqIG9mZiAxMiBvJ2Nsb2NrLCBzbyBubyBob2xlIGV2ZXIKICogbGFuZHMgYmVoaW5kIHRoZSBrZXlzZWF0IOKAlCB3aXRoIHRoZSBib3ggc3Bhbm5pbmcgcm91Z2hseSDCsTEzwrAgb2YgdGhlIHBpbG90IHJpbSwgdGhlIG5lYXJlc3QKICogYm9sdCBzaXRzIGEgaGFsZiBwaXRjaCAoYDE4MMKwL2NvdW50YCkgYXdheSwgY2xlYXIgYXQgZXZlcnkgY291bnQgYSBjb3VwbGluZyByZWFsaXN0aWNhbGx5CiAqIGNhcnJpZXMuIEEgW2JvbHRDb3VudF0gYmVsb3cgMSB5aWVsZHMgbm8gYm9sdCBjaXJjbGUgYXQgYWxsOiB0aGUgcGxhaW4gdHdvLWNpcmNsZSBmYWNlLAogKiB3aGljaCBpcyB0aGUgaGFuZC1za2V0Y2ggbWluaW11bS4KICovCmZ1biBjb3VwbGluZ0ZhY2VMYXlvdXQob3V0ZXJSOiBGbG9hdCwgYm9sdENvdW50OiBJbnQpOiBDb3VwbGluZ0ZhY2VMYXlvdXQgewogICAgdmFsIHIgPSBvdXRlclIuY29lcmNlQXRMZWFzdCgwZikKICAgIHZhbCBwaWxvdFIgPSByICogQ09VUExJTkdfUElMT1RfRlJBQwogICAgdmFsIGFuZ2xlcyA9IGlmIChib2x0Q291bnQgPCAxKSB7CiAgICAgICAgZW1wdHlMaXN0KCkKICAgIH0gZWxzZSB7CiAgICAgICAgdmFsIHBpdGNoID0gMzYwZiAvIGJvbHRDb3VudAogICAgICAgIExpc3QoYm9sdENvdW50KSB7IGkgLT4gLTkwZiArIHBpdGNoICogKGkgKyAwLjVmKSB9CiAgICB9CiAgICByZXR1cm4gQ291cGxpbmdGYWNlTGF5b3V0KAogICAgICAgIG91dGVyUiA9IHIsCiAgICAgICAgcGlsb3RSID0gcGlsb3RSLAogICAgICAgIGtleXdheVNsb3RIYWxmID0gcGlsb3RSICogQ09VUExJTkdfS0VZV0FZX1NMT1RfSEFMRl9GUkFDLAogICAgICAgIGtleXdheURlcHRoID0gcGlsb3RSICogQ09VUExJTkdfS0VZV0FZX0RFUFRIX0ZSQUMsCiAgICAgICAgYm9sdENpcmNsZVIgPSAociArIHBpbG90UikgLyAyZiwKICAgICAgICBib2x0SG9sZVIgPSByICogQ09VUExJTkdfQk9MVF9IT0xFX0ZSQUMsCiAgICAgICAgYm9sdEFuZ2xlRGVncyA9IGFuZ2xlcywKICAgICkKfQo=
+package com.android.shaftschematic.geom
+
+/**
+ * CouplingFaceMath — pure layout for the **coupling end view** printed on the runout sheets.
+ *
+ * The shops hand-draw the coupling looking forward: an outer circle at the coupling OD, an
+ * inner circle at the pilot (register) bore with its keyseat at 12 o'clock, and the pilot
+ * runout written inside it. This file owns every ratio in that picture, so the composer and
+ * the unit test read the same numbers and the drawing can be reasoned about without a Canvas.
+ *
+ * No Android imports — same posture as `RunoutReadingMath`/`WearPitMath`: geometry is shared,
+ * `pdf` may depend on `geom`, never the reverse.
+ *
+ * All radii are in the caller's units (the composer works in PDF points); angles are degrees
+ * in the screen convention, `-90` = 12 o'clock, increasing clockwise.
+ */
+
+/** Pilot (register) bore radius as a fraction of the coupling OD radius. */
+const val COUPLING_PILOT_FRAC = 0.44f
+
+/**
+ * Coupling keyseat at 12 o'clock, as fractions of the pilot radius: an arc gap of half-width
+ * [COUPLING_KEYWAY_SLOT_HALF_FRAC] in the pilot circle with two walls running **outward** to
+ * [COUPLING_KEYWAY_DEPTH_FRAC] past the rim, closed by a flat cap — a small box sitting on top
+ * of the bore, open into it.
+ *
+ * The direction is deliberately **opposite** the runout bubble glyph's inward slot: the key
+ * sits between shaft and hub, so the shaft carries a keyway cut into it while the coupling
+ * carries a keyseat cut into the surrounding hub material. Do not unify the two constructions.
+ *
+ * The depth is modest enough that the cap always clears the bolt circle's holes
+ * (`pilotR + depth < boltCircleR − boltHoleR`, pinned by `CouplingFaceMathTest`).
+ */
+const val COUPLING_KEYWAY_SLOT_HALF_FRAC = 0.22f
+const val COUPLING_KEYWAY_DEPTH_FRAC = 0.25f
+
+/** Bolt hole radius as a fraction of the coupling OD radius. */
+const val COUPLING_BOLT_HOLE_FRAC = 0.10f
+
+/**
+ * Every circle in the coupling end view, resolved from the one input the caller chooses (the
+ * drawn OD radius) plus the bolt count.
+ *
+ * @property outerR Coupling OD radius.
+ * @property pilotR Pilot/register bore radius.
+ * @property keywaySlotHalf Half-width of the keyseat box straddling the pilot rim at 12 o'clock.
+ * @property keywayDepth How far that box stands **outward** past the pilot rim (into the hub).
+ * @property boltCircleR Radius of the (dashed) bolt circle — midway between pilot and OD.
+ * @property boltHoleR Radius of one bolt hole.
+ * @property boltAngleDegs Bolt hole angles, empty when the coupling has no bolt data.
+ */
+data class CouplingFaceLayout(
+    val outerR: Float,
+    val pilotR: Float,
+    val keywaySlotHalf: Float,
+    val keywayDepth: Float,
+    val boltCircleR: Float,
+    val boltHoleR: Float,
+    val boltAngleDegs: List<Float>,
+)
+
+/**
+ * Lay out a coupling end view of drawn radius [outerR] with [boltCount] bolt holes.
+ *
+ * Bolts are evenly pitched and rotated by **half a pitch** off 12 o'clock, so no hole ever
+ * lands behind the keyseat — with the box spanning roughly ±13° of the pilot rim, the nearest
+ * bolt sits a half pitch (`180°/count`) away, clear at every count a coupling realistically
+ * carries. A [boltCount] below 1 yields no bolt circle at all: the plain two-circle face,
+ * which is the hand-sketch minimum.
+ */
+fun couplingFaceLayout(outerR: Float, boltCount: Int): CouplingFaceLayout {
+    val r = outerR.coerceAtLeast(0f)
+    val pilotR = r * COUPLING_PILOT_FRAC
+    val angles = if (boltCount < 1) {
+        emptyList()
+    } else {
+        val pitch = 360f / boltCount
+        List(boltCount) { i -> -90f + pitch * (i + 0.5f) }
+    }
+    return CouplingFaceLayout(
+        outerR = r,
+        pilotR = pilotR,
+        keywaySlotHalf = pilotR * COUPLING_KEYWAY_SLOT_HALF_FRAC,
+        keywayDepth = pilotR * COUPLING_KEYWAY_DEPTH_FRAC,
+        boltCircleR = (r + pilotR) / 2f,
+        boltHoleR = r * COUPLING_BOLT_HOLE_FRAC,
+        boltAngleDegs = angles,
+    )
+}

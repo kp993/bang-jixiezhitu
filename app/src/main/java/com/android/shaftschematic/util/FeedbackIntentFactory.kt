@@ -1,1 +1,187 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNsaXBEYXRhCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ2xpcERlc2NyaXB0aW9uCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dAppbXBvcnQgYW5kcm9pZC5jb250ZW50LkludGVudAppbXBvcnQgYW5kcm9pZC5jb250ZW50LnBtLlBhY2thZ2VNYW5hZ2VyCmltcG9ydCBhbmRyb2lkLm5ldC5VcmkKaW1wb3J0IGFuZHJvaWQub3MuQnVpbGQKaW1wb3J0IGFuZHJvaWQub3MuRW52aXJvbm1lbnQKaW1wb3J0IGFuZHJvaWR4LmNvcmUuY29udGVudC5GaWxlUHJvdmlkZXIKaW1wb3J0IGphdmEuaW8uRmlsZQoKb2JqZWN0IEZlZWRiYWNrSW50ZW50RmFjdG9yeSB7CiAgICBjb25zdCB2YWwgRkVFREJBQ0tfRU1BSUw6IFN0cmluZyA9ICJjaHJpc2ptZW5kb3phQGdtYWlsLmNvbSIKCiAgICBjb25zdCB2YWwgU1VCSkVDVDogU3RyaW5nID0gIlNoYWZ0U2NoZW1hdGljIEZlZWRiYWNrIgoKICAgIC8qKiBTZXR0aW5ncyDihpIgRGF0YSDihpIgIlNoYXJlIGRpYWdub3N0aWMgbG9ncyIuICovCiAgICBjb25zdCB2YWwgRElBR05PU1RJQ1NfU1VCSkVDVDogU3RyaW5nID0gIlNoYWZ0U2NoZW1hdGljIERpYWdub3N0aWMgTG9ncyIKCiAgICBmdW4gYnVpbGRCb2R5KAogICAgICAgIGNvbnRleHQ6IENvbnRleHQsCiAgICAgICAgdW5pdDogVW5pdFN5c3RlbSwKICAgICAgICBzY3JlZW46IFN0cmluZywKICAgICAgICBzZWxlY3RlZFNhdmVOYW1lOiBTdHJpbmc/CiAgICApOiBTdHJpbmcgewogICAgICAgIHZhbCAodmVyc2lvbk5hbWUsIHZlcnNpb25Db2RlKSA9IGFwcFZlcnNpb24oY29udGV4dCkKICAgICAgICB2YWwgZGV2aWNlID0gIiR7QnVpbGQuTUFOVUZBQ1RVUkVSfSAke0J1aWxkLk1PREVMfSIudHJpbSgpCiAgICAgICAgdmFsIHNkayA9IEJ1aWxkLlZFUlNJT04uU0RLX0lOVAogICAgICAgIHZhbCB1bml0cyA9IHdoZW4gKHVuaXQpIHsKICAgICAgICAgICAgVW5pdFN5c3RlbS5JTkNIRVMgLT4gImluIgogICAgICAgICAgICBlbHNlIC0+ICJtbSIKICAgICAgICB9CgogICAgICAgIHJldHVybiBidWlsZFN0cmluZyB7CiAgICAgICAgICAgIGFwcGVuZExpbmUoIlNoYWZ0U2NoZW1hdGljIEZlZWRiYWNrIikKICAgICAgICAgICAgYXBwZW5kTGluZSgpCiAgICAgICAgICAgIGFwcGVuZExpbmUoIkFwcCBWZXJzaW9uOiAkdmVyc2lvbk5hbWUgKCR2ZXJzaW9uQ29kZSkiKQogICAgICAgICAgICBhcHBlbmRMaW5lKCJEZXZpY2U6ICRkZXZpY2UiKQogICAgICAgICAgICBhcHBlbmRMaW5lKCJBbmRyb2lkOiAkc2RrIikKICAgICAgICAgICAgYXBwZW5kTGluZSgiVW5pdHM6ICR1bml0cyIpCiAgICAgICAgICAgIGFwcGVuZExpbmUoIlNjcmVlbjogJHNjcmVlbiIpCiAgICAgICAgICAgIGFwcGVuZExpbmUoIlNlbGVjdGVkIHNhdmUgKGlmIGFueSk6ICR7c2VsZWN0ZWRTYXZlTmFtZSA/OiAiIn0iKQogICAgICAgICAgICBhcHBlbmRMaW5lKCkKICAgICAgICAgICAgYXBwZW5kTGluZSgiU3RlcHMgdG8gcmVwcm9kdWNlOiIpCiAgICAgICAgICAgIGFwcGVuZExpbmUoIjEpIikKICAgICAgICAgICAgYXBwZW5kTGluZSgiMikiKQogICAgICAgICAgICBhcHBlbmRMaW5lKCIzKSIpCiAgICAgICAgICAgIGFwcGVuZExpbmUoKQogICAgICAgICAgICBhcHBlbmRMaW5lKCJFeHBlY3RlZDoiKQogICAgICAgICAgICBhcHBlbmRMaW5lKCJBY3R1YWw6IikKICAgICAgICAgICAgYXBwZW5kTGluZSgpCiAgICAgICAgICAgIGFwcGVuZExpbmUoIk5vdGVzOiIpCiAgICAgICAgICAgIGFwcGVuZExpbmUoKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gY3JlYXRlKAogICAgICAgIGNvbnRleHQ6IENvbnRleHQsCiAgICAgICAgc2NyZWVuOiBTdHJpbmcsCiAgICAgICAgdW5pdDogVW5pdFN5c3RlbSwKICAgICAgICBzZWxlY3RlZFNhdmVOYW1lOiBTdHJpbmc/ID0gbnVsbCwKICAgICAgICBhdHRhY2htZW50czogTGlzdDxVcmk+ID0gZW1wdHlMaXN0KCksCiAgICApOiBJbnRlbnQgewogICAgICAgIHZhbCBib2R5ID0gYnVpbGRCb2R5KGNvbnRleHQgPSBjb250ZXh0LCB1bml0ID0gdW5pdCwgc2NyZWVuID0gc2NyZWVuLCBzZWxlY3RlZFNhdmVOYW1lID0gc2VsZWN0ZWRTYXZlTmFtZSkKICAgICAgICByZXR1cm4gY3JlYXRlUmF3KHRvRW1haWwgPSBGRUVEQkFDS19FTUFJTCwgc3ViamVjdCA9IFNVQkpFQ1QsIGJvZHkgPSBib2R5LCBhdHRhY2htZW50cyA9IGF0dGFjaG1lbnRzKQogICAgfQoKICAgIC8qKgogICAgICogVGhlIG1haWwgYm9keSB0aGF0IHJpZGVzIHRoZSBkaWFnbm9zdGljIGxvZ3M6IHdoaWNoIGJ1aWxkIGFuZCB3aGljaCBkZXZpY2Ugd3JvdGUgdGhlbS4KICAgICAqIFRoZSBsaW5lcyBhIGxvZyBpcyB1c2VsZXNzIHdpdGhvdXQsIGFuZCBub3RoaW5nIG1vcmUg4oCUIHRoZSBldmlkZW5jZSBpcyBpbiB0aGUgYXR0YWNobWVudHMsCiAgICAgKiBhbmQgdGhpcyBpcyBub3QgYSBwbGFjZSB0byByZXN0YXRlIGl0LgogICAgICovCiAgICBmdW4gYnVpbGREaWFnbm9zdGljc0JvZHkoY29udGV4dDogQ29udGV4dCwgYXR0YWNoZWRGaWxlTmFtZXM6IExpc3Q8U3RyaW5nPik6IFN0cmluZyB7CiAgICAgICAgdmFsICh2ZXJzaW9uTmFtZSwgdmVyc2lvbkNvZGUpID0gYXBwVmVyc2lvbihjb250ZXh0KQogICAgICAgIHZhbCBkZXZpY2UgPSAiJHtCdWlsZC5NQU5VRkFDVFVSRVJ9ICR7QnVpbGQuTU9ERUx9Ii50cmltKCkKCiAgICAgICAgcmV0dXJuIGJ1aWxkU3RyaW5nIHsKICAgICAgICAgICAgYXBwZW5kTGluZSgiU2hhZnRTY2hlbWF0aWMgZGlhZ25vc3RpYyBsb2dzIikKICAgICAgICAgICAgYXBwZW5kTGluZSgpCiAgICAgICAgICAgIGFwcGVuZExpbmUoIkFwcCBWZXJzaW9uOiAkdmVyc2lvbk5hbWUgKCR2ZXJzaW9uQ29kZSkiKQogICAgICAgICAgICBhcHBlbmRMaW5lKCJEZXZpY2U6ICRkZXZpY2UiKQogICAgICAgICAgICBhcHBlbmRMaW5lKCJBbmRyb2lkOiAke0J1aWxkLlZFUlNJT04uU0RLX0lOVH0iKQogICAgICAgICAgICBhcHBlbmRMaW5lKCJBdHRhY2hlZDogJHthdHRhY2hlZEZpbGVOYW1lcy5qb2luVG9TdHJpbmcoIiwgIikuaWZCbGFuayB7ICIobm9uZSkiIH19IikKICAgICAgICAgICAgYXBwZW5kTGluZSgpCiAgICAgICAgICAgIGFwcGVuZExpbmUoIldoYXQgd2VudCB3cm9uZzoiKQogICAgICAgICAgICBhcHBlbmRMaW5lKCkKICAgICAgICB9CiAgICB9CgogICAgLyoqIFRoZSBzaGFyZSBpbnRlbnQgZm9yIFthdHRhY2htZW50c10sIHRoZSBhcHAncyBsb2cgZmlsZXMuICovCiAgICBmdW4gY3JlYXRlRGlhZ25vc3RpY3MoCiAgICAgICAgY29udGV4dDogQ29udGV4dCwKICAgICAgICBhdHRhY2hlZEZpbGVOYW1lczogTGlzdDxTdHJpbmc+LAogICAgICAgIGF0dGFjaG1lbnRzOiBMaXN0PFVyaT4sCiAgICApOiBJbnRlbnQgPSBjcmVhdGVSYXcoCiAgICAgICAgdG9FbWFpbCA9IEZFRURCQUNLX0VNQUlMLAogICAgICAgIHN1YmplY3QgPSBESUFHTk9TVElDU19TVUJKRUNULAogICAgICAgIGJvZHkgPSBidWlsZERpYWdub3N0aWNzQm9keShjb250ZXh0LCBhdHRhY2hlZEZpbGVOYW1lcyksCiAgICAgICAgYXR0YWNobWVudHMgPSBhdHRhY2htZW50cywKICAgICkKCiAgICBmdW4gY3JlYXRlUmF3KAogICAgICAgIHRvRW1haWw6IFN0cmluZywKICAgICAgICBzdWJqZWN0OiBTdHJpbmcsCiAgICAgICAgYm9keTogU3RyaW5nLAogICAgICAgIGF0dGFjaG1lbnRzOiBMaXN0PFVyaT4KICAgICk6IEludGVudCB7CiAgICAgICAgcmV0dXJuIGlmIChhdHRhY2htZW50cy5pc0VtcHR5KCkpIHsKICAgICAgICAgICAgSW50ZW50KEludGVudC5BQ1RJT05fU0VORFRPKQogICAgICAgICAgICAgICAgLnNldERhdGEoVXJpLnBhcnNlKCJtYWlsdG86IikpCiAgICAgICAgICAgICAgICAucHV0RXh0cmEoSW50ZW50LkVYVFJBX0VNQUlMLCBhcnJheU9mKHRvRW1haWwpKQogICAgICAgICAgICAgICAgLnB1dEV4dHJhKEludGVudC5FWFRSQV9TVUJKRUNULCBzdWJqZWN0KQogICAgICAgICAgICAgICAgLnB1dEV4dHJhKEludGVudC5FWFRSQV9URVhULCBib2R5KQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHZhbCBsaXN0ID0gQXJyYXlMaXN0PFVyaT4oYXR0YWNobWVudHMpCiAgICAgICAgICAgIEludGVudChJbnRlbnQuQUNUSU9OX1NFTkRfTVVMVElQTEUpCiAgICAgICAgICAgICAgICAuc2V0VHlwZSgibWVzc2FnZS9yZmM4MjIiKQogICAgICAgICAgICAgICAgLnB1dEV4dHJhKEludGVudC5FWFRSQV9FTUFJTCwgYXJyYXlPZih0b0VtYWlsKSkKICAgICAgICAgICAgICAgIC5wdXRFeHRyYShJbnRlbnQuRVhUUkFfU1VCSkVDVCwgc3ViamVjdCkKICAgICAgICAgICAgICAgIC5wdXRFeHRyYShJbnRlbnQuRVhUUkFfVEVYVCwgYm9keSkKICAgICAgICAgICAgICAgIC5wdXRQYXJjZWxhYmxlQXJyYXlMaXN0RXh0cmEoSW50ZW50LkVYVFJBX1NUUkVBTSwgbGlzdCkKICAgICAgICAgICAgICAgIC5hZGRGbGFncyhJbnRlbnQuRkxBR19HUkFOVF9SRUFEX1VSSV9QRVJNSVNTSU9OKQogICAgICAgICAgICAgICAgLmFwcGx5IHsgc2V0Q2xpcERhdGFGb3JVcmlzKGxpc3QpIH0KICAgICAgICB9CiAgICB9CgogICAgZnVuIHVyaUZvckZpbGUoY29udGV4dDogQ29udGV4dCwgZmlsZTogRmlsZSk6IFVyaSA9IEZpbGVQcm92aWRlci5nZXRVcmlGb3JGaWxlKAogICAgICAgIGNvbnRleHQsCiAgICAgICAgIiR7Y29udGV4dC5wYWNrYWdlTmFtZX0uZmlsZXByb3ZpZGVyIiwKICAgICAgICBmaWxlCiAgICApCgogICAgLyoqIEJlc3QtZWZmb3J0OiByZXR1cm5zIGEgVVJJIGZvciB0aGUgbmV3ZXN0IFBERiBpbiBhcHAtc2NvcGVkIERvY3VtZW50cywgaWYgYW55LiAqLwogICAgZnVuIGxhdGVzdFBkZkF0dGFjaG1lbnQoY29udGV4dDogQ29udGV4dCk6IFVyaT8gewogICAgICAgIHZhbCBkb2NzRGlyID0gY29udGV4dC5nZXRFeHRlcm5hbEZpbGVzRGlyKEVudmlyb25tZW50LkRJUkVDVE9SWV9ET0NVTUVOVFMpID86IHJldHVybiBudWxsCiAgICAgICAgdmFsIHBkZiA9IGRvY3NEaXIKICAgICAgICAgICAgLmxpc3RGaWxlcygpCiAgICAgICAgICAgID8uYXNTZXF1ZW5jZSgpCiAgICAgICAgICAgID8uZmlsdGVyIHsgaXQuaXNGaWxlICYmIGl0LmV4dGVuc2lvbi5lcXVhbHMoInBkZiIsIGlnbm9yZUNhc2UgPSB0cnVlKSB9CiAgICAgICAgICAgID8ubWF4QnlPck51bGwgeyBpdC5sYXN0TW9kaWZpZWQoKSB9CiAgICAgICAgICAgID86IHJldHVybiBudWxsCiAgICAgICAgcmV0dXJuIHJ1bkNhdGNoaW5nIHsgdXJpRm9yRmlsZShjb250ZXh0LCBwZGYpIH0uZ2V0T3JOdWxsKCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBhcHBWZXJzaW9uKGNvbnRleHQ6IENvbnRleHQpOiBQYWlyPFN0cmluZywgTG9uZz4gewogICAgICAgIHJldHVybiB0cnkgewogICAgICAgICAgICB2YWwgcG0gPSBjb250ZXh0LnBhY2thZ2VNYW5hZ2VyCiAgICAgICAgICAgIHZhbCBwa2cgPSBjb250ZXh0LnBhY2thZ2VOYW1lCiAgICAgICAgICAgIHZhbCBwaSA9IGlmIChCdWlsZC5WRVJTSU9OLlNES19JTlQgPj0gMzMpIHsKICAgICAgICAgICAgICAgIHBtLmdldFBhY2thZ2VJbmZvKHBrZywgUGFja2FnZU1hbmFnZXIuUGFja2FnZUluZm9GbGFncy5vZigwKSkKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIEBTdXBwcmVzcygiREVQUkVDQVRJT04iKQogICAgICAgICAgICAgICAgcG0uZ2V0UGFja2FnZUluZm8ocGtnLCAwKQogICAgICAgICAgICB9CiAgICAgICAgICAgIHZhbCBuYW1lID0gcGkudmVyc2lvbk5hbWUgPzogIjAiCiAgICAgICAgICAgIHZhbCBjb2RlID0gaWYgKEJ1aWxkLlZFUlNJT04uU0RLX0lOVCA+PSAyOCkgewogICAgICAgICAgICAgICAgcGkubG9uZ1ZlcnNpb25Db2RlCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBAU3VwcHJlc3MoIkRFUFJFQ0FUSU9OIikKICAgICAgICAgICAgICAgIHBpLnZlcnNpb25Db2RlLnRvTG9uZygpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgbmFtZSB0byBjb2RlCiAgICAgICAgfSBjYXRjaCAoXzogVGhyb3dhYmxlKSB7CiAgICAgICAgICAgICIwIiB0byAwTAogICAgICAgIH0KICAgIH0KCiAgICAvKioKICAgICAqIENhcnJpZXMgdGhlIGF0dGFjaG1lbnRzIGluIHRoZSBjbGlwIGFzIHdlbGwgYXMgdGhlIGV4dHJhcywgc28gdGhlIGdyYW50IGZsYWcgcmVhY2hlcwogICAgICogd2hpY2hldmVyIGFwcCB0aGUgY2hvb3NlciBwaWNrcy4KICAgICAqCiAgICAgKiBUaGUgbWltZSB0eXBlcyBjb21lIGZyb20gdGhlIGludGVudCBpdHNlbGYgYW5kIE5FVkVSIGZyb20gYSBbQ2xpcERhdGEubmV3VXJpXSBsb29rdXA6CiAgICAgKiB0aGF0IGhlbHBlciBkZXJlZmVyZW5jZXMgaXRzIGBDb250ZW50UmVzb2x2ZXJgIGZvciBldmVyeSBgY29udGVudDovL2AgVVJJLCBzbyBhIG51bGwKICAgICAqIHJlc29sdmVyIHRoZXJlIGlzIGFuIE5QRSBvbiBleGFjdGx5IHRoZSBhdHRhY2htZW50cyB0aGlzIHNoaXBzIOKAlCBGaWxlUHJvdmlkZXIgVVJJcyBhcmUKICAgICAqIGFsd2F5cyBgY29udGVudDovL2AuIFRoZSBleHBsaWNpdC1kZXNjcmlwdGlvbiBjb25zdHJ1Y3Rpb24gYmVsb3cgaXMgdGhlIG9uZSBBT1NQJ3Mgb3duCiAgICAgKiBgSW50ZW50Lm1pZ3JhdGVFeHRyYVN0cmVhbVRvQ2xpcERhdGFgIHVzZXMuCiAgICAgKi8KICAgIHByaXZhdGUgZnVuIEludGVudC5zZXRDbGlwRGF0YUZvclVyaXModXJpczogTGlzdDxVcmk+KSB7CiAgICAgICAgaWYgKHVyaXMuaXNFbXB0eSgpKSByZXR1cm4KICAgICAgICB2YWwgbWltZVR5cGVzID0gYXJyYXlPZih0eXBlID86IENsaXBEZXNjcmlwdGlvbi5NSU1FVFlQRV9URVhUX1VSSUxJU1QpCiAgICAgICAgdmFsIGNsaXAgPSBDbGlwRGF0YSgiYXR0YWNobWVudCIsIG1pbWVUeXBlcywgQ2xpcERhdGEuSXRlbSh1cmlzLmZpcnN0KCkpKQogICAgICAgIHVyaXMuZHJvcCgxKS5mb3JFYWNoIHsgY2xpcC5hZGRJdGVtKENsaXBEYXRhLkl0ZW0oaXQpKSB9CiAgICAgICAgY2xpcERhdGEgPSBjbGlwCiAgICB9Cn0K
+package com.android.shaftschematic.util
+
+import android.content.ClipData
+import android.content.ClipDescription
+import android.content.Context
+import android.content.Intent
+import android.content.pm.PackageManager
+import android.net.Uri
+import android.os.Build
+import android.os.Environment
+import androidx.core.content.FileProvider
+import java.io.File
+
+object FeedbackIntentFactory {
+    const val FEEDBACK_EMAIL: String = "chrisjmendoza@gmail.com"
+
+    const val SUBJECT: String = "ShaftSchematic Feedback"
+
+    /** Settings → Data → "Share diagnostic logs". */
+    const val DIAGNOSTICS_SUBJECT: String = "ShaftSchematic Diagnostic Logs"
+
+    fun buildBody(
+        context: Context,
+        unit: UnitSystem,
+        screen: String,
+        selectedSaveName: String?
+    ): String {
+        val (versionName, versionCode) = appVersion(context)
+        val device = "${Build.MANUFACTURER} ${Build.MODEL}".trim()
+        val sdk = Build.VERSION.SDK_INT
+        val units = when (unit) {
+            UnitSystem.INCHES -> "in"
+            else -> "mm"
+        }
+
+        return buildString {
+            appendLine("ShaftSchematic Feedback")
+            appendLine()
+            appendLine("App Version: $versionName ($versionCode)")
+            appendLine("Device: $device")
+            appendLine("Android: $sdk")
+            appendLine("Units: $units")
+            appendLine("Screen: $screen")
+            appendLine("Selected save (if any): ${selectedSaveName ?: ""}")
+            appendLine()
+            appendLine("Steps to reproduce:")
+            appendLine("1)")
+            appendLine("2)")
+            appendLine("3)")
+            appendLine()
+            appendLine("Expected:")
+            appendLine("Actual:")
+            appendLine()
+            appendLine("Notes:")
+            appendLine()
+        }
+    }
+
+    fun create(
+        context: Context,
+        screen: String,
+        unit: UnitSystem,
+        selectedSaveName: String? = null,
+        attachments: List<Uri> = emptyList(),
+    ): Intent {
+        val body = buildBody(context = context, unit = unit, screen = screen, selectedSaveName = selectedSaveName)
+        return createRaw(toEmail = FEEDBACK_EMAIL, subject = SUBJECT, body = body, attachments = attachments)
+    }
+
+    /**
+     * The mail body that rides the diagnostic logs: which build and which device wrote them.
+     * The lines a log is useless without, and nothing more — the evidence is in the attachments,
+     * and this is not a place to restate it.
+     */
+    fun buildDiagnosticsBody(context: Context, attachedFileNames: List<String>): String {
+        val (versionName, versionCode) = appVersion(context)
+        val device = "${Build.MANUFACTURER} ${Build.MODEL}".trim()
+
+        return buildString {
+            appendLine("ShaftSchematic diagnostic logs")
+            appendLine()
+            appendLine("App Version: $versionName ($versionCode)")
+            appendLine("Device: $device")
+            appendLine("Android: ${Build.VERSION.SDK_INT}")
+            appendLine("Attached: ${attachedFileNames.joinToString(", ").ifBlank { "(none)" }}")
+            appendLine()
+            appendLine("What went wrong:")
+            appendLine()
+        }
+    }
+
+    /** The share intent for [attachments], the app's log files. */
+    fun createDiagnostics(
+        context: Context,
+        attachedFileNames: List<String>,
+        attachments: List<Uri>,
+    ): Intent = createRaw(
+        toEmail = FEEDBACK_EMAIL,
+        subject = DIAGNOSTICS_SUBJECT,
+        body = buildDiagnosticsBody(context, attachedFileNames),
+        attachments = attachments,
+    )
+
+    fun createRaw(
+        toEmail: String,
+        subject: String,
+        body: String,
+        attachments: List<Uri>
+    ): Intent {
+        return if (attachments.isEmpty()) {
+            Intent(Intent.ACTION_SENDTO)
+                .setData(Uri.parse("mailto:"))
+                .putExtra(Intent.EXTRA_EMAIL, arrayOf(toEmail))
+                .putExtra(Intent.EXTRA_SUBJECT, subject)
+                .putExtra(Intent.EXTRA_TEXT, body)
+        } else {
+            val list = ArrayList<Uri>(attachments)
+            Intent(Intent.ACTION_SEND_MULTIPLE)
+                .setType("message/rfc822")
+                .putExtra(Intent.EXTRA_EMAIL, arrayOf(toEmail))
+                .putExtra(Intent.EXTRA_SUBJECT, subject)
+                .putExtra(Intent.EXTRA_TEXT, body)
+                .putParcelableArrayListExtra(Intent.EXTRA_STREAM, list)
+                .addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
+                .apply { setClipDataForUris(list) }
+        }
+    }
+
+    fun uriForFile(context: Context, file: File): Uri = FileProvider.getUriForFile(
+        context,
+        "${context.packageName}.fileprovider",
+        file
+    )
+
+    /** Best-effort: returns a URI for the newest PDF in app-scoped Documents, if any. */
+    fun latestPdfAttachment(context: Context): Uri? {
+        val docsDir = context.getExternalFilesDir(Environment.DIRECTORY_DOCUMENTS) ?: return null
+        val pdf = docsDir
+            .listFiles()
+            ?.asSequence()
+            ?.filter { it.isFile && it.extension.equals("pdf", ignoreCase = true) }
+            ?.maxByOrNull { it.lastModified() }
+            ?: return null
+        return runCatching { uriForFile(context, pdf) }.getOrNull()
+    }
+
+    private fun appVersion(context: Context): Pair<String, Long> {
+        return try {
+            val pm = context.packageManager
+            val pkg = context.packageName
+            val pi = if (Build.VERSION.SDK_INT >= 33) {
+                pm.getPackageInfo(pkg, PackageManager.PackageInfoFlags.of(0))
+            } else {
+                @Suppress("DEPRECATION")
+                pm.getPackageInfo(pkg, 0)
+            }
+            val name = pi.versionName ?: "0"
+            val code = if (Build.VERSION.SDK_INT >= 28) {
+                pi.longVersionCode
+            } else {
+                @Suppress("DEPRECATION")
+                pi.versionCode.toLong()
+            }
+            name to code
+        } catch (_: Throwable) {
+            "0" to 0L
+        }
+    }
+
+    /**
+     * Carries the attachments in the clip as well as the extras, so the grant flag reaches
+     * whichever app the chooser picks.
+     *
+     * The mime types come from the intent itself and NEVER from a [ClipData.newUri] lookup:
+     * that helper dereferences its `ContentResolver` for every `content://` URI, so a null
+     * resolver there is an NPE on exactly the attachments this ships — FileProvider URIs are
+     * always `content://`. The explicit-description construction below is the one AOSP's own
+     * `Intent.migrateExtraStreamToClipData` uses.
+     */
+    private fun Intent.setClipDataForUris(uris: List<Uri>) {
+        if (uris.isEmpty()) return
+        val mimeTypes = arrayOf(type ?: ClipDescription.MIMETYPE_TEXT_URILIST)
+        val clip = ClipData("attachment", mimeTypes, ClipData.Item(uris.first()))
+        uris.drop(1).forEach { clip.addItem(ClipData.Item(it)) }
+        clipData = clip
+    }
+}

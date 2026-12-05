@@ -1,1 +1,360 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5wZGYKCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZW9tLkRpbWVuc2lvblJhaWxMYXlvdXQKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLmdlb20uVW5kZXJjdXRTcGFuTW0KaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnV0aWwuRHVhbExhYmVsCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5zZXR0aW5ncy5QREZfQVJST1dfU0laRV9ERUZBVUxUX1BUCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsLlVuaXRTeXN0ZW0KCi8qKgogKiBPbmUgdW5kZXJjdXQgc3RyaXAncyBheGlhbCBtYXA6IHN0cmlwIG1tIOKGkiBkcmF3aW5nIHgsIGFuZCBiYWNrLgogKgogKiBBIHN0cmlwIGlzIGRyYXduIHRvIHNjYWxlIChbbGluZWFyXSkgdW50aWwgaXRzIGRpbWVuc2lvbiB2YWx1ZXMgc3RhcnQgc3RhY2tpbmcgb24gZWFjaCBvdGhlcgogKiAoW3VuZGVyY3V0UmFpbHNDcm93ZGVkXSkg4oCUIGEgcnVuIG9mIHNob3J0IGN1dHMgYXQgdGhlIGVuZCBvZiBhIGxvbmcgc2VjdGlvbiwgZWFjaCBhIHNsaXZlciBhdAogKiB0aGUgc2VjdGlvbidzIHNjYWxlLCB3aXRoIGl0cyB2YWx1ZSBwdXNoZWQgb2ZmIGl0cyBsaW5lIG9udG8gYSBuZWlnaGJvdXIncy4gU3VjaCBhIHN0cmlwIGlzCiAqIGRyYXduIHRocm91Z2ggYSBQSUVDRVdJU0UtbGluZWFyIG1hcCBpbnN0ZWFkIChbZml0VW5kZXJjdXRTdHJpcFhNYXBdKTogZXZlcnkgc2hvcnQgZGltZW5zaW9uZWQKICogc3RyZXRjaCBpcyBnaXZlbiB0aGUgd2lkdGggaXRzIG93biB2YWx1ZSBuZWVkcyB0byBzZWF0IGluIGl0cyBsaW5lLCBhbmQgdGhlIGxvbmcgc3RyZXRjaGVzCiAqIGdpdmUgdGhhdCB3aWR0aCB1cCBpbiBwcm9wb3J0aW9uIHRvIHRoZWlyIGxlbmd0aC4gVGhlIG51bWJlcnMgb24gdGhlIHJhaWwgYXJlIHRoZSBzdG9yZWQKICogbGVuZ3RocyBlaXRoZXIgd2F5OyBvbmx5IHRoZSBkcmF3biBwcm9wb3J0aW9ucyBtb3ZlLCB0aGUgd2F5IGEgaGFuZCBza2V0Y2ggZHJhd3MgYSA5LzE2IiBjdXQKICogd2lkZSBlbm91Z2ggdG8gd3JpdGUgaW4uCiAqCiAqIFRoZSBwaWVjZXdpc2UgbWFwIGlzIHRoZSBERVRBSUwgQ0FOVkFTJ3Mgb25seSAoW3BsYW5VbmRlcmN1dFN0cmlwWE1hcF0pIOKAlCBhbiBpbnB1dCBzdXJmYWNlLAogKiB3aGVyZSByZWFkaW5nIGV2ZXJ5IHZhbHVlIG1hdHRlcnMgbW9yZSB0aGFuIHByb3BvcnRpb24uIEEgcHJpbnRlZCBzdHJpcCBpcyBhbHdheXMgdGhlIGxpbmVhcgogKiBtYXAuIEVpdGhlciB3YXkgT05FIG1hcCBzdGFuZHMgYmVoaW5kIGV2ZXJ5dGhpbmcgYSBzdHJpcCBkcmF3cyBhbG9uZyBpdHMgbGVuZ3RoOiBwcm9maWxlLAogKiBub3RjaGVzLCBsaW5lciBvdXRsaW5lLCByYWlscywgw5ggbGVhZGVycywgY3V0IG51bWJlcnMgYW5kIHRoZSBjYW52YXMgdGFwLiBSYWRpaSBuZXZlciBnbwogKiB0aHJvdWdoIGl0LgogKi8KY2xhc3MgVW5kZXJjdXRTdHJpcFhNYXAgcHJpdmF0ZSBjb25zdHJ1Y3RvcigKICAgIHByaXZhdGUgdmFsIGtub3RzTW06IEZsb2F0QXJyYXksCiAgICBwcml2YXRlIHZhbCBrbm90c1g6IEZsb2F0QXJyYXksCiAgICAvKiogVGhlIHN0cmlwJ3MgdG8tc2NhbGUgeCBwZXIgbW0g4oCUIHRoZSB3aG9sZSBtYXAgd2hlbiBbaXNMaW5lYXJdLCBhbmQgdGhlIHNjYWxlIG91dHNpZGUgaXQuICovCiAgICB2YWwgbGluZWFyU2NhbGU6IEZsb2F0LAogICAgdmFsIGlzTGluZWFyOiBCb29sZWFuLAogICAgLyoqCiAgICAgKiBFdmVyeSBkcmF3biBzdHJldGNoIGtlZXBzIGl0cyB0cnVlIHByb3BvcnRpb24gdG8gdGhlIG90aGVycy4gRmFsc2Ugb25jZSBhIG1hcCBoYXMgbW92ZWQgYQogICAgICogc3RyZXRjaCBvZmYgc2NhbGUgKFtwaWVjZXdpc2VdKTsgYSBicmVhayBnYXAgYWxvbmUgKFt3aXRoQnJlYWtHYXBdKSBsZWF2ZXMgaXQgYXMgaXQgd2FzIOKAlAogICAgICogdGhlIFMtYnJlYWsgcGFpciBzYXlzIHRoZSBzaGFmdCBpcyBicm9rZW4gdGhlcmUuCiAgICAgKi8KICAgIHZhbCB0b1NjYWxlOiBCb29sZWFuID0gaXNMaW5lYXIsCikgewogICAgdmFsIHN0YXJ0TW06IEZsb2F0IGdldCgpID0ga25vdHNNbS5maXJzdCgpCiAgICB2YWwgZW5kTW06IEZsb2F0IGdldCgpID0ga25vdHNNbS5sYXN0KCkKICAgIHZhbCBzdGFydFg6IEZsb2F0IGdldCgpID0ga25vdHNYLmZpcnN0KCkKICAgIHZhbCBlbmRYOiBGbG9hdCBnZXQoKSA9IGtub3RzWC5sYXN0KCkKCiAgICAvKiogRHJhd2luZyB4IG9mIHN0cmlwIHN0YXRpb24gW21tXS4gUGFzdCBlaXRoZXIgZW5kIHRoZSBtYXAgY29udGludWVzIGF0IFtsaW5lYXJTY2FsZV0uICovCiAgICBmdW4geEF0KG1tOiBGbG9hdCk6IEZsb2F0IHsKICAgICAgICBpZiAoaXNMaW5lYXIgfHwgbW0gPD0gc3RhcnRNbSkgcmV0dXJuIHN0YXJ0WCArIChtbSAtIHN0YXJ0TW0pICogbGluZWFyU2NhbGUKICAgICAgICBpZiAobW0gPj0gZW5kTW0pIHJldHVybiBlbmRYICsgKG1tIC0gZW5kTW0pICogbGluZWFyU2NhbGUKICAgICAgICB2YXIgaSA9IDAKICAgICAgICB3aGlsZSAoaSA8IGtub3RzTW0uc2l6ZSAtIDIgJiYgbW0gPiBrbm90c01tW2kgKyAxXSkgaSsrCiAgICAgICAgdmFsIGxlbiA9IGtub3RzTW1baSArIDFdIC0ga25vdHNNbVtpXQogICAgICAgIGlmIChsZW4gPD0gMGYpIHJldHVybiBrbm90c1hbaV0KICAgICAgICByZXR1cm4ga25vdHNYW2ldICsgKG1tIC0ga25vdHNNbVtpXSkgLyBsZW4gKiAoa25vdHNYW2kgKyAxXSAtIGtub3RzWFtpXSkKICAgIH0KCiAgICAvKiogVGhlIHN0cmlwIHN0YXRpb24gZHJhd24gYXQgW3hdIOKAlCBbeEF0XSdzIGludmVyc2UuICovCiAgICBmdW4gbW1BdCh4OiBGbG9hdCk6IEZsb2F0IHsKICAgICAgICBpZiAobGluZWFyU2NhbGUgPD0gMGYpIHJldHVybiBzdGFydE1tCiAgICAgICAgaWYgKGlzTGluZWFyIHx8IHggPD0gc3RhcnRYKSByZXR1cm4gc3RhcnRNbSArICh4IC0gc3RhcnRYKSAvIGxpbmVhclNjYWxlCiAgICAgICAgaWYgKHggPj0gZW5kWCkgcmV0dXJuIGVuZE1tICsgKHggLSBlbmRYKSAvIGxpbmVhclNjYWxlCiAgICAgICAgdmFyIGkgPSAwCiAgICAgICAgd2hpbGUgKGkgPCBrbm90c1guc2l6ZSAtIDIgJiYgeCA+IGtub3RzWFtpICsgMV0pIGkrKwogICAgICAgIHZhbCB3ID0ga25vdHNYW2kgKyAxXSAtIGtub3RzWFtpXQogICAgICAgIGlmICh3IDw9IDBmKSByZXR1cm4ga25vdHNNbVtpXQogICAgICAgIHJldHVybiBrbm90c01tW2ldICsgKHggLSBrbm90c1hbaV0pIC8gdyAqIChrbm90c01tW2kgKyAxXSAtIGtub3RzTW1baV0pCiAgICB9CgogICAgLyoqCiAgICAgKiBUaGUgc3RhdGlvbnMgc3RyaWN0bHkgaW5zaWRlIGAoYU1tLCBiTW0pYCB3aGVyZSB0aGUgbWFwIGNoYW5nZXMgc2NhbGUsIEFGVCDihpIgRldELiBBIHNsb3BlZAogICAgICogc3VyZmFjZSAoYSB0YXBlcikgY3Jvc3Npbmcgb25lIGlzIGRyYXduIGFzIGEgcG9seWxpbmUgdGhyb3VnaCB0aGVtLCBzbyBpdCBtZWV0cyBhIGN1dCdzIGZhY2UKICAgICAqIGF0IHRoZSBmYWNlJ3Mgb3duIGhlaWdodC4gRW1wdHkgb24gYSBsaW5lYXIgbWFwLgogICAgICovCiAgICBmdW4ga25vdHNJbnNpZGUoYU1tOiBGbG9hdCwgYk1tOiBGbG9hdCk6IExpc3Q8RmxvYXQ+ID0KICAgICAgICBpZiAoaXNMaW5lYXIpIGVtcHR5TGlzdCgpIGVsc2Uga25vdHNNbS5maWx0ZXIgeyBpdCA+IGFNbSArIEtOT1RfRVBTX01NICYmIGl0IDwgYk1tIC0gS05PVF9FUFNfTU0gfQoKICAgIC8qKgogICAgICogVGhpcyBtYXAgd2l0aCBbZ2FwTGVuTW1dIG9mIHNoYWZ0IG9wZW5lZCBhdCBzdGF0aW9uIFthdE1tXSBhbmQgZHJhd24gW3dpZHRoWF0gd2lkZTogdGhpcyBtYXAKICAgICAqIHdhcyBidWlsdCBvdmVyIHRoZSBzdHJpcCB3aXRoIHRoYXQgc3RyZXRjaCBjbG9zZWQgdXAgKGV2ZXJ5IHN0YXRpb24gcGFzdCBbYXRNbV0gbW92ZWQgYmFjawogICAgICogYnkgW2dhcExlbk1tXSk7IHRoZSByZXN1bHQgbWFwcyByZWFsIHN0YXRpb25zIOKAlCB1cCB0byBbYXRNbV0gYXMgYmVmb3JlLCB0aGUgZ2FwCiAgICAgKiBgW2F0TW0sIGF0TW0gKyBnYXBMZW5NbV1gIGFjcm9zcyBbd2lkdGhYXSwgYW5kIGV2ZXJ5dGhpbmcgcGFzdCBpdCBbd2lkdGhYXSBmdXJ0aGVyIG9uLgogICAgICovCiAgICBmdW4gd2l0aEJyZWFrR2FwKGF0TW06IEZsb2F0LCBnYXBMZW5NbTogRmxvYXQsIHdpZHRoWDogRmxvYXQpOiBVbmRlcmN1dFN0cmlwWE1hcCB7CiAgICAgICAgaWYgKGdhcExlbk1tIDw9IDBmKSByZXR1cm4gdGhpcwogICAgICAgIHZhbCB4QXRHYXAgPSB4QXQoYXRNbSkKICAgICAgICB2YWwgYmVmb3JlID0ga25vdHNNbS5pbmRpY2VzLmZpbHRlciB7IGtub3RzTW1baXRdIDwgYXRNbSAtIEtOT1RfRVBTX01NIH0KICAgICAgICB2YWwgYWZ0ZXIgPSBrbm90c01tLmluZGljZXMuZmlsdGVyIHsga25vdHNNbVtpdF0gPiBhdE1tICsgS05PVF9FUFNfTU0gfQogICAgICAgIHZhbCBtbSA9IGJlZm9yZS5tYXAgeyBrbm90c01tW2l0XSB9ICsgbGlzdE9mKGF0TW0sIGF0TW0gKyBnYXBMZW5NbSkgKyBhZnRlci5tYXAgeyBrbm90c01tW2l0XSArIGdhcExlbk1tIH0KICAgICAgICB2YWwgeHMgPSBiZWZvcmUubWFwIHsga25vdHNYW2l0XSB9ICsgbGlzdE9mKHhBdEdhcCwgeEF0R2FwICsgd2lkdGhYKSArIGFmdGVyLm1hcCB7IGtub3RzWFtpdF0gKyB3aWR0aFggfQogICAgICAgIHJldHVybiBVbmRlcmN1dFN0cmlwWE1hcChtbS50b0Zsb2F0QXJyYXkoKSwgeHMudG9GbG9hdEFycmF5KCksIGxpbmVhclNjYWxlLCBpc0xpbmVhciA9IGZhbHNlLCB0b1NjYWxlID0gdG9TY2FsZSkKICAgIH0KCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBpbnRlcm5hbCBjb25zdCB2YWwgS05PVF9FUFNfTU0gPSAxZS0zZgoKICAgICAgICAvKiogVGhlIHRvLXNjYWxlIG1hcDogYHN0YXJ0WCArIChtbSDiiJIgc3RhcnRNbSkgw5cgc2NhbGVgLiAqLwogICAgICAgIGZ1biBsaW5lYXIoc3RhcnRNbTogRmxvYXQsIGVuZE1tOiBGbG9hdCwgc3RhcnRYOiBGbG9hdCwgc2NhbGU6IEZsb2F0KTogVW5kZXJjdXRTdHJpcFhNYXAgPQogICAgICAgICAgICBVbmRlcmN1dFN0cmlwWE1hcCgKICAgICAgICAgICAgICAgIGZsb2F0QXJyYXlPZihzdGFydE1tLCBlbmRNbSksCiAgICAgICAgICAgICAgICBmbG9hdEFycmF5T2Yoc3RhcnRYLCBzdGFydFggKyAoZW5kTW0gLSBzdGFydE1tKSAqIHNjYWxlKSwKICAgICAgICAgICAgICAgIHNjYWxlLCBpc0xpbmVhciA9IHRydWUsCiAgICAgICAgICAgICkKCiAgICAgICAgaW50ZXJuYWwgZnVuIHBpZWNld2lzZShrbm90c01tOiBGbG9hdEFycmF5LCBrbm90c1g6IEZsb2F0QXJyYXksIGxpbmVhclNjYWxlOiBGbG9hdCk6IFVuZGVyY3V0U3RyaXBYTWFwID0KICAgICAgICAgICAgVW5kZXJjdXRTdHJpcFhNYXAoa25vdHNNbSwga25vdHNYLCBsaW5lYXJTY2FsZSwgaXNMaW5lYXIgPSBmYWxzZSkKICAgIH0KfQoKLyoqIEEgZGltZW5zaW9uZWQgc3RyZXRjaCBgW3N0YXJ0TW0sIGVuZE1tXWAgdGhhdCBtdXN0IGRyYXcgYXQgbGVhc3QgW21pbldpZHRoXSB3aWRlLiAqLwpkYXRhIGNsYXNzIFVuZGVyY3V0WEZsb29yKHZhbCBzdGFydE1tOiBGbG9hdCwgdmFsIGVuZE1tOiBGbG9hdCwgdmFsIG1pbldpZHRoOiBGbG9hdCkKCi8qKgogKiBXaGV0aGVyIGEgc3RyaXAncyBwbGFubmVkIHJhaWxzIGFyZSBDUk9XREVEOiBvbiBzb21lIHJhaWwgbGluZSBhIHZhbHVlIHRoYXQgY291bGQgbm90IHNlYXQgaW4KICogaXRzIG93biBsaW5lIGFsc28gY291bGQgbm90IHRha2UgdGhlIGZpcnN0IHJvdyBiZXNpZGUgaXQsIGJlY2F1c2UgYSBuZWlnaGJvdXIncyB2YWx1ZSBpcwogKiBhbHJlYWR5IHRoZXJlLiBPbmUgc2hvcnQgY3V0IG9uIGEgbG9uZyBsaW5lciBpcyBub3QgY3Jvd2RlZCDigJQgaXRzIHZhbHVlIHNpdHMgb3ZlciBpdCBhbmQgcmVhZHMKICogYXMgaXRzIG93bjsgYSBydW4gb2YgdGhlbSBpcy4KICovCmZ1biB1bmRlcmN1dFJhaWxzQ3Jvd2RlZChyYWlsczogVW5kZXJjdXRTdHJpcFJhaWxzKTogQm9vbGVhbiA9CiAgICAobGlzdE9mKHJhaWxzLmNoYWluV2l0aExlYWQpICsgcmFpbHMubmVzdGVkKS5hbnkgeyBsaW5lIC0+IGxpbmUuYW55IHsgIWl0LnNlYXRzSW5CcmVhayAmJiBpdC5sYWJlbFJvdyA+IDAgfSB9CgovKioKICogVGhlIHBpZWNld2lzZSBtYXAgb3ZlciBgW2RyYXdTdGFydE1tLCBkcmF3RW5kTW1dYCwgc3RhcnRpbmcgYXQgW3N0YXJ0WF0gYW5kIGV4YWN0bHkgYXMgd2lkZSBhcwogKiB0aGUgdG8tc2NhbGUgZHJhd2luZyAoYGxlbmd0aCDDlyBsaW5lYXJTY2FsZWApIOKAlCB0aGUgc3RyaXAga2VlcHMgaXRzIHBsYWNlIGFuZCBpdHMgZW5kcy4KICoKICogLSBUaGUgc3RvY2sgb3V0c2lkZSB0aGUgY2hhaW4gYFtjaGFpblN0YXJ0TW0sIGNoYWluRW5kTW1dYCBrZWVwcyBpdHMgdG8tc2NhbGUgd2lkdGg6IHRoZSBTLWJyZWFrCiAqICAgcm9vbSBhbmQgdGhlIFMuRS5ULiBsZWFkJ3Mgcm9vbSB3ZXJlIGJvdGggc2l6ZWQgZm9yIGl0LgogKiAtIEluc2lkZSB0aGUgY2hhaW4gZWFjaCBvZiBbZmxvb3JzXSBkcmF3cyBhdCBsZWFzdCBpdHMgYG1pbldpZHRoYC4gVGhlIHN0cmV0Y2hlcyB0aGF0IGZhbGwgc2hvcnQKICogICB0byBzY2FsZSBhbGwgdGFrZSBPTkUgd2lkdGgg4oCUIHRoZSB3aWRlc3Qgb2YgdGhlaXIgbmVlZHMg4oCUIHNvIGEgbG9uZ2VyIHNob3J0IGN1dCBuZXZlciBkcmF3cwogKiAgIG5hcnJvd2VyIHRoYW4gYSBzaG9ydGVyIG9uZSBiZWNhdXNlIGl0cyB2YWx1ZSBoYXBwZW5zIHRvIGhhdmUgZmV3ZXIgZGlnaXRzLiBOZXN0ZWQgc3RyZXRjaGVzCiAqICAgYXJlIGZsb29yZWQgZmlyc3QsIGlubmVybW9zdCBvdXQsIHNvIGEgcGFyZW50IGlzIGF0IGxlYXN0IGFzIHdpZGUgYXMgd2hhdCBpdCBob2xkcy4KICogLSBFdmVyeXRoaW5nIGVsc2Ugc2hhcmVzIHRoZSByZW1haW5pbmcgd2lkdGggaW4gcHJvcG9ydGlvbiB0byBpdHMgdHJ1ZSBsZW5ndGgsIHNvIHRoZSBsb25nCiAqICAgc2VjdGlvbnMga2VlcCB0aGVpciByZWxhdGl2ZSBsZW5ndGhzLgogKiAtIFRoZSBzdHJldGNoZXMgdGhhdCBhcmUgTk9UIHNob3J0IGtlZXAgYXQgbGVhc3QgW1VOREVSQ1VUX1hfTE9OR19NSU5fRlJBQ10gb2YgdGhlIGNoYWluJ3Mgd2lkdGgKICogICBiZXR3ZWVuIHRoZW0gKG9uLWRldmljZSByZXBvcnQ6IGEgMzEgMTUvMTYiIGN1dCBkcmV3IHRoZSBzYW1lIHdpZHRoIGFzIHRoZSA5LzE2IiBzbGl2ZXJzCiAqICAgYmVzaWRlIGl0IOKAlCAiaXQncyB0aW55LCB0aGF0J3Mgd3JvbmciKTsgdGhlIHNob3J0IG9uZXMnIHNoYXJlZCB3aWR0aCBpcyBjdXQgZG93biB0byBsZWF2ZSBpdC4KICogLSBGbG9vcnMgdGhhdCBjYW5ub3QgYWxsIGZpdCBhcmUgc2NhbGVkIGRvd24gdG9nZXRoZXI7IHRoZSB2YWx1ZXMgdGhhdCB0aGVuIGRvIG5vdCBzZWF0IGZhbGwKICogICBiYWNrIGFib3ZlIHRoZWlyIGxpbmUgZXhhY3RseSBhcyBvbiBhIHRvLXNjYWxlIHN0cmlwLgogKgogKiBSZXR1cm5zIHRoZSBsaW5lYXIgbWFwIHdoZW4gbm8gZmxvb3IgYmluZHMuCiAqLwpmdW4gZml0VW5kZXJjdXRTdHJpcFhNYXAoCiAgICBkcmF3U3RhcnRNbTogRmxvYXQsCiAgICBkcmF3RW5kTW06IEZsb2F0LAogICAgc3RhcnRYOiBGbG9hdCwKICAgIGxpbmVhclNjYWxlOiBGbG9hdCwKICAgIGNoYWluU3RhcnRNbTogRmxvYXQsCiAgICBjaGFpbkVuZE1tOiBGbG9hdCwKICAgIGZsb29yczogTGlzdDxVbmRlcmN1dFhGbG9vcj4sCik6IFVuZGVyY3V0U3RyaXBYTWFwIHsKICAgIHZhbCBsaW5lYXIgPSBVbmRlcmN1dFN0cmlwWE1hcC5saW5lYXIoZHJhd1N0YXJ0TW0sIGRyYXdFbmRNbSwgc3RhcnRYLCBsaW5lYXJTY2FsZSkKICAgIHZhbCBlcHMgPSBVbmRlcmN1dFN0cmlwWE1hcC5LTk9UX0VQU19NTQogICAgaWYgKGRyYXdFbmRNbSAtIGRyYXdTdGFydE1tIDw9IGVwcyB8fCBsaW5lYXJTY2FsZSA8PSAwZiB8fCBmbG9vcnMuaXNFbXB0eSgpKSByZXR1cm4gbGluZWFyCgogICAgdmFsIGtub3RzID0gKGZsb29ycy5mbGF0TWFwIHsgbGlzdE9mKGl0LnN0YXJ0TW0sIGl0LmVuZE1tKSB9ICsgbGlzdE9mKGRyYXdTdGFydE1tLCBkcmF3RW5kTW0sIGNoYWluU3RhcnRNbSwgY2hhaW5FbmRNbSkpCiAgICAgICAgLm1hcCB7IGl0LmNvZXJjZUluKGRyYXdTdGFydE1tLCBkcmF3RW5kTW0pIH0KICAgICAgICAuc29ydGVkKCkKICAgICAgICAuZm9sZChtdXRhYmxlTGlzdE9mPEZsb2F0PigpKSB7IGFjYywgayAtPiBpZiAoYWNjLmlzRW1wdHkoKSB8fCBrIC0gYWNjLmxhc3QoKSA+IGVwcykgYWNjICs9IGs7IGFjYyB9CiAgICAvLyBUaGUgZm9sZCBrZWVwcyB0aGUgZmlyc3Qgb2YgYSBuZWFyLWR1cGxpY2F0ZSBwYWlyLCBzbyBwaW4gdGhlIGxhc3Qga25vdCB0byB0aGUgZHJhdyBlbmQuCiAgICBrbm90c1trbm90cy5sYXN0SW5kZXhdID0gZHJhd0VuZE1tCiAgICB2YWwgbiA9IGtub3RzLnNpemUgLSAxCiAgICBpZiAobiA8IDIpIHJldHVybiBsaW5lYXIKCiAgICB2YWwgbGVuID0gRmxvYXRBcnJheShuKSB7IGtub3RzW2l0ICsgMV0gLSBrbm90c1tpdF0gfQogICAgdmFsIGxpbiA9IEZsb2F0QXJyYXkobikgeyBsZW5baXRdICogbGluZWFyU2NhbGUgfQogICAgdmFsIGlzUGFkID0gQm9vbGVhbkFycmF5KG4pIHsgaSAtPgogICAgICAgIHZhbCBtaWQgPSAoa25vdHNbaV0gKyBrbm90c1tpICsgMV0pICogMC41ZgogICAgICAgIG1pZCA8IGNoYWluU3RhcnRNbSB8fCBtaWQgPiBjaGFpbkVuZE1tCiAgICB9CiAgICBmdW4gYXRvbXNPZihmOiBVbmRlcmN1dFhGbG9vcik6IExpc3Q8SW50PiA9ICgwIHVudGlsIG4pLmZpbHRlciB7IGkgLT4KICAgICAgICB2YWwgbWlkID0gKGtub3RzW2ldICsga25vdHNbaSArIDFdKSAqIDAuNWYKICAgICAgICAhaXNQYWRbaV0gJiYgbWlkID4gZi5zdGFydE1tICYmIG1pZCA8IGYuZW5kTW0KICAgIH0KICAgIGZ1biBsaW5lYXJXaWR0aChmOiBVbmRlcmN1dFhGbG9vcik6IEZsb2F0ID0gYXRvbXNPZihmKS5zdW1PZiB7IGxpbltpdF0udG9Eb3VibGUoKSB9LnRvRmxvYXQoKQoKICAgIHZhbCBzaG9ydCA9IGZsb29ycy5maWx0ZXIgeyBsaW5lYXJXaWR0aChpdCkgPCBpdC5taW5XaWR0aCB9CiAgICBpZiAoc2hvcnQuaXNFbXB0eSgpKSByZXR1cm4gbGluZWFyCiAgICB2YWwgc2hvcnRXaWR0aCA9IHNob3J0Lm1heE9mIHsgaXQubWluV2lkdGggfQogICAgdmFsIHNob3J0U2V0ID0gc2hvcnQudG9TZXQoKQoKICAgIHZhbCBmbG9vciA9IEZsb2F0QXJyYXkobikKICAgIGZsb29ycy5zb3J0ZWRCeSB7IGl0LmVuZE1tIC0gaXQuc3RhcnRNbSB9LmZvckVhY2ggeyBmIC0+CiAgICAgICAgdmFsIGF0b21zID0gYXRvbXNPZihmKQogICAgICAgIHZhbCBzcGFuID0gYXRvbXMuc3VtT2YgeyBsZW5baXRdLnRvRG91YmxlKCkgfS50b0Zsb2F0KCkKICAgICAgICBpZiAoYXRvbXMuaXNFbXB0eSgpIHx8IHNwYW4gPD0gMGYpIHJldHVybkBmb3JFYWNoCiAgICAgICAgdmFsIG5lZWQgPSBpZiAoZiBpbiBzaG9ydFNldCkgc2hvcnRXaWR0aCBlbHNlIGYubWluV2lkdGgKICAgICAgICB2YWwgaGF2ZSA9IGF0b21zLnN1bU9mIHsgZmxvb3JbaXRdLnRvRG91YmxlKCkgfS50b0Zsb2F0KCkKICAgICAgICBpZiAoaGF2ZSA8IG5lZWQpIGF0b21zLmZvckVhY2ggeyBmbG9vcltpdF0gKz0gKG5lZWQgLSBoYXZlKSAqIGxlbltpdF0gLyBzcGFuIH0KICAgIH0KCiAgICB2YWwgY2hhaW4gPSAoMCB1bnRpbCBuKS5maWx0ZXIgeyAhaXNQYWRbaXRdIH0KICAgIHZhbCBjaGFpbldpZHRoID0gY2hhaW4uc3VtT2YgeyBsaW5baXRdLnRvRG91YmxlKCkgfS50b0Zsb2F0KCkKICAgIGlmIChjaGFpbldpZHRoIDw9IDBmKSByZXR1cm4gbGluZWFyCiAgICAvLyBUaGUgbG9uZyBzdHJldGNoZXMgc3RheSB2aXNpYmx5IGxvbmc6IHRoZSBzaG9ydCBvbmVzIG1heSB0YWtlIG9ubHkgd2hhdCBsZWF2ZXMgdGhlIHJlc3QKICAgIC8vIFtVTkRFUkNVVF9YX0xPTkdfTUlOX0ZSQUNdIG9mIHRoZSBjaGFpbiAob3IgdGhlaXIgdG8tc2NhbGUgd2lkdGgsIHdoZW4gdGhhdCBpcyBsZXNzKS4KICAgIHZhbCBzaG9ydEF0b21zID0gc2hvcnQuZmxhdE1hcCB7IGF0b21zT2YoaXQpIH0udG9TZXQoKQogICAgdmFsIGxvbmdMaW4gPSBjaGFpbi5maWx0ZXIgeyBpdCAhaW4gc2hvcnRBdG9tcyB9LnN1bU9mIHsgbGluW2l0XS50b0RvdWJsZSgpIH0udG9GbG9hdCgpCiAgICB2YWwgc2hvcnRCdWRnZXQgPSBjaGFpbldpZHRoIC0gbWluT2YobG9uZ0xpbiwgVU5ERVJDVVRfWF9MT05HX01JTl9GUkFDICogY2hhaW5XaWR0aCkKICAgIHZhbCBzaG9ydFN1bSA9IHNob3J0QXRvbXMuc3VtT2YgeyBmbG9vcltpdF0udG9Eb3VibGUoKSB9LnRvRmxvYXQoKQogICAgaWYgKHNob3J0U3VtID4gc2hvcnRCdWRnZXQgJiYgc2hvcnRTdW0gPiAwZikgc2hvcnRBdG9tcy5mb3JFYWNoIHsgZmxvb3JbaXRdICo9IHNob3J0QnVkZ2V0IC8gc2hvcnRTdW0gfQogICAgdmFsIGZsb29yU3VtID0gY2hhaW4uc3VtT2YgeyBmbG9vcltpdF0udG9Eb3VibGUoKSB9LnRvRmxvYXQoKQogICAgaWYgKGZsb29yU3VtID4gY2hhaW5XaWR0aCkgY2hhaW4uZm9yRWFjaCB7IGZsb29yW2l0XSAqPSBjaGFpbldpZHRoIC8gZmxvb3JTdW0gfQoKICAgIC8vIFdhdGVyLWZpbGw6IHBpbiBldmVyeSBzdHJldGNoIGl0cyBmbG9vciBiaW5kcywgc2hhcmUgdGhlIHJlc3QgYnkgdHJ1ZSBsZW5ndGguCiAgICB2YWwgcGlubmVkID0gQm9vbGVhbkFycmF5KG4pCiAgICB2YXIgc2NhbGUgPSBsaW5lYXJTY2FsZQogICAgd2hpbGUgKHRydWUpIHsKICAgICAgICB2YWwgcGlubmVkV2lkdGggPSBjaGFpbi5maWx0ZXIgeyBwaW5uZWRbaXRdIH0uc3VtT2YgeyBmbG9vcltpdF0udG9Eb3VibGUoKSB9LnRvRmxvYXQoKQogICAgICAgIHZhbCBmcmVlTGVuID0gY2hhaW4uZmlsdGVyIHsgIXBpbm5lZFtpdF0gfS5zdW1PZiB7IGxlbltpdF0udG9Eb3VibGUoKSB9LnRvRmxvYXQoKQogICAgICAgIGlmIChmcmVlTGVuIDw9IDBmKSBicmVhawogICAgICAgIHNjYWxlID0gKChjaGFpbldpZHRoIC0gcGlubmVkV2lkdGgpIC8gZnJlZUxlbikuY29lcmNlQXRMZWFzdCgwZikKICAgICAgICB2YWwgbmV3bHkgPSBjaGFpbi5maWx0ZXIgeyAhcGlubmVkW2l0XSAmJiBsZW5baXRdICogc2NhbGUgPCBmbG9vcltpdF0gfQogICAgICAgIGlmIChuZXdseS5pc0VtcHR5KCkpIGJyZWFrCiAgICAgICAgbmV3bHkuZm9yRWFjaCB7IHBpbm5lZFtpdF0gPSB0cnVlIH0KICAgIH0KICAgIHZhbCB3aWR0aCA9IEZsb2F0QXJyYXkobikgeyBpIC0+CiAgICAgICAgd2hlbiB7CiAgICAgICAgICAgIGlzUGFkW2ldIC0+IGxpbltpXQogICAgICAgICAgICBwaW5uZWRbaV0gLT4gZmxvb3JbaV0KICAgICAgICAgICAgZWxzZSAtPiBsZW5baV0gKiBzY2FsZQogICAgICAgIH0KICAgIH0KICAgIC8vIEV2ZXJ5IHN0cmV0Y2ggcGlubmVkOiBzcHJlYWQgYW55IHJvdW5kaW5nIHJlbWFpbmRlciBzbyB0aGUgc3RyaXAga2VlcHMgaXRzIGV4YWN0IHdpZHRoLgogICAgdmFsIGRyYXduID0gY2hhaW4uc3VtT2YgeyB3aWR0aFtpdF0udG9Eb3VibGUoKSB9LnRvRmxvYXQoKQogICAgaWYgKGRyYXduID4gMGYpIGNoYWluLmZvckVhY2ggeyB3aWR0aFtpdF0gKj0gY2hhaW5XaWR0aCAvIGRyYXduIH0KCiAgICB2YWwgeHMgPSBGbG9hdEFycmF5KG4gKyAxKQogICAgeHNbMF0gPSBzdGFydFgKICAgIGZvciAoaSBpbiAwIHVudGlsIG4pIHhzW2kgKyAxXSA9IHhzW2ldICsgd2lkdGhbaV0KICAgIHJldHVybiBVbmRlcmN1dFN0cmlwWE1hcC5waWVjZXdpc2Uoa25vdHMudG9GbG9hdEFycmF5KCksIHhzLCBsaW5lYXJTY2FsZSkKfQoKLyoqCiAqIFRoZSBkZXRhaWwgY2FudmFzJ3MgeCBtYXAuIEEgUFJJTlRFRCBzdHJpcCBuZXZlciB0YWtlcyBpdDogdGhlIHNoZWV0IHNob3dzIHRoZSB3b3JrIGRvbmUgYXQgaXRzCiAqIHRydWUgcHJvcG9ydGlvbnMgKG9uLWRldmljZSBydWxpbmcpLCBzbyBgcGxhblVuZGVyY3V0RGV0YWlsU3RyaXBgIGFsd2F5cyBtYXBzIHRvIHNjYWxlIGFuZCBhCiAqIGNyb3dkZWQgc2hlZXQgdGFrZXMgZmFsbGJhY2sgcm93cyBpbnN0ZWFkLgogKgogKiBQbGFucyB0aGUgcmFpbHMgb24gdGhlIHRvLXNjYWxlIG1hcCBmaXJzdCAoW3BsYW5VbmRlcmN1dFN0cmlwUmFpbHNdLCB0aGUgc2FtZSBhcmd1bWVudHMgdGhlCiAqIGNhbGxlciB0aGVuIHBsYW5zIGl0cyByZWFsIHJhaWxzIHdpdGgpOyBhIHN0cmlwIHdob3NlIHZhbHVlcyBkbyBub3QgY3Jvd2QKICogKFt1bmRlcmN1dFJhaWxzQ3Jvd2RlZF0pIGtlZXBzIHRoYXQgbWFwLCBzbyBpdCBkcmF3cyBleGFjdGx5IGFzIGl0IGFsd2F5cyBoYXMuIEEgY3Jvd2RlZCBzdHJpcAogKiBnZXRzIFtmaXRVbmRlcmN1dFN0cmlwWE1hcF0gd2l0aCBhIGZsb29yIHVuZGVyIGV2ZXJ5IGNoYWluIGFuZCBuZXN0ZWQgc3BhbjogaXRzIHZhbHVlJ3Mgd2lkdGgKICogcGx1cyB0aGUgYnJlYWsncyBwYWRkaW5nIGFuZCB0d28gYXJyb3doZWFkcyDigJQgdGhlIHdpZHRoIGF0IHdoaWNoIGBsYXlvdXRXZWFyU3RyaXBSYWlsYCBzZWF0cyBpdC4KICogQmFzZWxpbmUgcmFpbHMgKEZyb20gUy5FLlQuLCBsaW5lciBlbmRzKSBuZWVkIG5vIGZsb29yOiBlYWNoIGlzIGl0cyBvd24gbGluZSwgc28gdGhleSBuZXZlciBjcm93ZC4KICoKICogW3N0YXJ0WF0gLyBbbGluZWFyU2NhbGVdIGFyZSB0aGUgY2FsbGVyJ3MgdG8tc2NhbGUgbGF5b3V0IChwYWdlIHBvaW50cyBvciBjYW52YXMgcGl4ZWxzKTsKICogW2xhYmVsV2lkdGhdLCBbc2NhbGVdIGFuZCBbYXJyb3dTaXplUHRdIGFyZSBleGFjdGx5IHdoYXQgdGhlIHJhaWwgcGxhbiBpcyBoYW5kZWQsIHNpbmNlIHRoZQogKiBmbG9vciBhbmQgdGhlIHNlYXQgdGVzdCBtdXN0IGFncmVlLgogKi8KZnVuIHBsYW5VbmRlcmN1dFN0cmlwWE1hcCgKICAgIGRyYXdTdGFydE1tOiBGbG9hdCwKICAgIGRyYXdFbmRNbTogRmxvYXQsCiAgICBzdGFydFg6IEZsb2F0LAogICAgbGluZWFyU2NhbGU6IEZsb2F0LAogICAgY2hhaW5TdGFydE1tOiBGbG9hdCwKICAgIGNoYWluRW5kTW06IEZsb2F0LAogICAgc3BhbnM6IExpc3Q8VW5kZXJjdXRTcGFuTW0+LAogICAgdW5pdDogVW5pdFN5c3RlbSwKICAgIGR1YWw6IEJvb2xlYW4sCiAgICBzcGxpdEF0TW06IExpc3Q8RmxvYXQ+LAogICAgc3RhcnRlZFN0cmlwOiBCb29sZWFuLAogICAgbGFiZWxXaWR0aDogKER1YWxMYWJlbCkgLT4gRmxvYXQsCiAgICBzY2FsZTogRmxvYXQgPSAxZiwKICAgIGFycm93U2l6ZVB0OiBGbG9hdCA9IFBERl9BUlJPV19TSVpFX0RFRkFVTFRfUFQsCiAgICBzZXRMZWFkOiBVbmRlcmN1dFNldExlYWQ/ID0gbnVsbCwKICAgIHNob3dUb3RhbDogQm9vbGVhbiA9IHRydWUsCiAgICAvKiogVGhlIGpvYidzICJEaW1lbnNpb25zIiBhcmUgRnJvbSBTLkUuVC46IHRoZSByYWlscyBwbGFubmVkIGhlcmUgYXJlIHRoZSBzdHJpcCdzIG93bi4gKi8KICAgIGZyb21TZXQ6IEJvb2xlYW4gPSBmYWxzZSwKICAgIC8qKiAiTGluZXIgZW5kcyBmcm9tIFMuRS5ULiIgb24gYSBsaW5lciBzdHJpcDogdGhlIHJhaWxzIHBsYW5uZWQgaGVyZSBhcmUgdGhlIHN0cmlwJ3Mgb3duLiAqLwogICAgbGluZXJFbmRzOiBVbmRlcmN1dExpbmVyU3Bhbk1tPyA9IG51bGwsCiAgICAvKiogW3BsYW5VbmRlcmN1dFN0cmlwUmFpbHNdJyBgb3ZlcmFsbExpbmVyYC4gKi8KICAgIG92ZXJhbGxMaW5lcjogVW5kZXJjdXRMaW5lclNwYW5NbT8gPSBudWxsLAogICAgLyoqIFtwbGFuVW5kZXJjdXRTdHJpcFJhaWxzXScgYG5lc3RlZFJvd3NgIOKAlCB0aGUgcmFpbHMgcGxhbm5lZCBoZXJlIGFyZSB0aGUgc3RyaXAncyBvd24uICovCiAgICBuZXN0ZWRSb3dzOiBCb29sZWFuID0gZmFsc2UsCiAgICAvKiogW3BsYW5VbmRlcmN1dFN0cmlwUmFpbHNdJyBgb3ZlcmFsbEZyb21TZXRgLiAqLwogICAgb3ZlcmFsbEZyb21TZXQ6IEJvb2xlYW4gPSBmYWxzZSwKKTogVW5kZXJjdXRTdHJpcFhNYXAgewogICAgdmFsIGxpbmVhciA9IFVuZGVyY3V0U3RyaXBYTWFwLmxpbmVhcihkcmF3U3RhcnRNbSwgZHJhd0VuZE1tLCBzdGFydFgsIGxpbmVhclNjYWxlKQogICAgaWYgKHN0YXJ0ZWRTdHJpcCB8fCBzcGFucy5pc0VtcHR5KCkpIHJldHVybiBsaW5lYXIKICAgIHZhbCByYWlscyA9IHBsYW5VbmRlcmN1dFN0cmlwUmFpbHMoCiAgICAgICAgY2hhaW5TdGFydE1tLCBjaGFpbkVuZE1tLCBzcGFucywgdW5pdCwgZHVhbCwgc3BsaXRBdE1tLCBzdGFydGVkU3RyaXAsCiAgICAgICAgeEF0ID0gbGluZWFyOjp4QXQsIGxhYmVsV2lkdGggPSBsYWJlbFdpZHRoLCBzY2FsZSA9IHNjYWxlLCBhcnJvd1NpemVQdCA9IGFycm93U2l6ZVB0LAogICAgICAgIHNldExlYWQgPSBzZXRMZWFkLCBzaG93VG90YWwgPSBzaG93VG90YWwsIGZyb21TZXQgPSBmcm9tU2V0LCBsaW5lckVuZHMgPSBsaW5lckVuZHMsCiAgICAgICAgbmVzdGVkUm93cyA9IG5lc3RlZFJvd3MsIG92ZXJhbGxGcm9tU2V0ID0gb3ZlcmFsbEZyb21TZXQsIG92ZXJhbGxMaW5lciA9IG92ZXJhbGxMaW5lciwKICAgICkKICAgIGlmICghdW5kZXJjdXRSYWlsc0Nyb3dkZWQocmFpbHMpKSByZXR1cm4gbGluZWFyCiAgICB2YWwgc2VhdFJvb20gPSAoMmYgKiAoRElNX0JSRUFLX1RFWFRfUEFEX1BUICsgYXJyb3dTaXplUHQpICsgVU5ERVJDVVRfWF9GTE9PUl9TTEFDS19QVCkgKiBzY2FsZQogICAgdmFsIGZsb29ycyA9IChyYWlscy5jaGFpblNwYW5zICsgcmFpbHMubmVzdGVkU3BhbnMuZmxhdHRlbigpKS5tYXAgeyBzIC0+CiAgICAgICAgVW5kZXJjdXRYRmxvb3IobWluT2Yocy5zdGFydE1tLCBzLmVuZE1tKSwgbWF4T2Yocy5zdGFydE1tLCBzLmVuZE1tKSwgbGFiZWxXaWR0aChzLmxhYmVsKSArIHNlYXRSb29tKQogICAgfQogICAgcmV0dXJuIGZpdFVuZGVyY3V0U3RyaXBYTWFwKGRyYXdTdGFydE1tLCBkcmF3RW5kTW0sIHN0YXJ0WCwgbGluZWFyU2NhbGUsIGNoYWluU3RhcnRNbSwgY2hhaW5FbmRNbSwgZmxvb3JzKQp9CgovKioKICogVGhlIFBSSU5URUQgc3RyaXAncyAiQ29tcHJlc3MgbG9uZyBzZWN0aW9ucyIgbWFwIChgVW5kZXJjdXRSZWNvcmQubG9uZ0NvbXByZXNzRnJhY2AsIG9uLWRldmljZQogKiByZXF1ZXN0OiBsZXQgdGhlIHVzZXIgY2hvb3NlIGhvdyBmYXIgdGhlIGxvbmcgYXJlYXMgY29tcHJlc3Mgc28gdGhlIHNtYWxsIGN1dHMgYXJlIGVhc2llciB0bwogKiBzZWUpLiBFdmVyeSBzdHJldGNoIGJldHdlZW4gdHdvIHNob3VsZGVycyAoW2VkZ2VzTW1dKSBpbnNpZGUgdGhlIGNoYWluIGtlZXBzIGl0cyBsZW5ndGggdXAgdG8KICogW1VOREVSQ1VUX0xPTkdfU0VDVElPTl9GUkFDXSBvZiB0aGUgY2hhaW47IG9ubHkgdGhlIEVYQ0VTUyBwYXN0IHRoYXQgaXMgc2hvcnRlbmVkLCBieSBbZnJhY10uCiAqIFRoZSBjaGFpbiBrZWVwcyBpdHMgZHJhd24gd2lkdGgsIHNvIGV2ZXJ5dGhpbmcgaW4gaXQgZHJhd3MgbGFyZ2VyIGJ5IG9uZSBmYWN0b3I6IGN1dHMgc2hvcnRlcgogKiB0aGFuIHRoZSB0aHJlc2hvbGQgc3RheSBpbiB0cnVlIHByb3BvcnRpb24gdG8gZWFjaCBvdGhlciwgYSBsb25nZXIgc3RyZXRjaCBhbHdheXMgZHJhd3MgbG9uZ2VyCiAqIHRoYW4gYSBzaG9ydGVyIG9uZSwgYW5kIHRoZSBzdG9jayBvdXRzaWRlIHRoZSBjaGFpbiBzdGF5cyB0byBzY2FsZSAoYnJlYWsgcm9vbSwgUy5FLlQuIGxlYWQpLgogKgogKiBSZXR1cm5zIHRoZSBsaW5lYXIgbWFwIHdoZW4gW2ZyYWNdIGlzIDAgb3Igbm90aGluZyBtb3ZlcyBieSBbVU5ERVJDVVRfWF9NT1ZFRF9FUFNdIOKAlCB0aGUgc2hlZXQKICogdGhlbiBpcyB0byBzY2FsZSBhbmQgcHJpbnRzIG5vICJOb3QgdG8gc2NhbGUiIG5vdGUuCiAqLwpmdW4gY29tcHJlc3NMb25nVW5kZXJjdXRTdHJpcFhNYXAoCiAgICBkcmF3U3RhcnRNbTogRmxvYXQsCiAgICBkcmF3RW5kTW06IEZsb2F0LAogICAgc3RhcnRYOiBGbG9hdCwKICAgIGxpbmVhclNjYWxlOiBGbG9hdCwKICAgIGNoYWluU3RhcnRNbTogRmxvYXQsCiAgICBjaGFpbkVuZE1tOiBGbG9hdCwKICAgIGVkZ2VzTW06IExpc3Q8RmxvYXQ+LAogICAgZnJhYzogRmxvYXQsCik6IFVuZGVyY3V0U3RyaXBYTWFwIHsKICAgIHZhbCBsaW5lYXIgPSBVbmRlcmN1dFN0cmlwWE1hcC5saW5lYXIoZHJhd1N0YXJ0TW0sIGRyYXdFbmRNbSwgc3RhcnRYLCBsaW5lYXJTY2FsZSkKICAgIHZhbCBlcHMgPSBVbmRlcmN1dFN0cmlwWE1hcC5LTk9UX0VQU19NTQogICAgdmFsIGNoYWluTGVuID0gY2hhaW5FbmRNbSAtIGNoYWluU3RhcnRNbQogICAgaWYgKGZyYWMgPD0gMGYgfHwgbGluZWFyU2NhbGUgPD0gMGYgfHwgY2hhaW5MZW4gPD0gZXBzIHx8IGRyYXdFbmRNbSAtIGRyYXdTdGFydE1tIDw9IGVwcykgcmV0dXJuIGxpbmVhcgogICAgdmFsIGtlZXAgPSAxZiAtIGZyYWMuY29lcmNlQXRNb3N0KDFmKQogICAgdmFsIGtub3RzID0gKGVkZ2VzTW0uZmlsdGVyIHsgaXQgPiBjaGFpblN0YXJ0TW0gJiYgaXQgPCBjaGFpbkVuZE1tIH0gKyBsaXN0T2YoZHJhd1N0YXJ0TW0sIGRyYXdFbmRNbSwgY2hhaW5TdGFydE1tLCBjaGFpbkVuZE1tKSkKICAgICAgICAubWFwIHsgaXQuY29lcmNlSW4oZHJhd1N0YXJ0TW0sIGRyYXdFbmRNbSkgfQogICAgICAgIC5zb3J0ZWQoKQogICAgICAgIC5mb2xkKG11dGFibGVMaXN0T2Y8RmxvYXQ+KCkpIHsgYWNjLCBrIC0+IGlmIChhY2MuaXNFbXB0eSgpIHx8IGsgLSBhY2MubGFzdCgpID4gZXBzKSBhY2MgKz0gazsgYWNjIH0KICAgIGtub3RzW2tub3RzLmxhc3RJbmRleF0gPSBkcmF3RW5kTW0KICAgIHZhbCBuID0ga25vdHMuc2l6ZSAtIDEKICAgIGlmIChuIDwgMikgcmV0dXJuIGxpbmVhcgogICAgdmFsIHRocmVzaG9sZCA9IFVOREVSQ1VUX0xPTkdfU0VDVElPTl9GUkFDICogY2hhaW5MZW4KICAgIHZhbCBsZW4gPSBGbG9hdEFycmF5KG4pIHsga25vdHNbaXQgKyAxXSAtIGtub3RzW2l0XSB9CiAgICB2YWwgaXNQYWQgPSBCb29sZWFuQXJyYXkobikgeyBpIC0+CiAgICAgICAgdmFsIG1pZCA9IChrbm90c1tpXSArIGtub3RzW2kgKyAxXSkgKiAwLjVmCiAgICAgICAgbWlkIDwgY2hhaW5TdGFydE1tIHx8IG1pZCA+IGNoYWluRW5kTW0KICAgIH0KICAgIHZhbCBlZmYgPSBGbG9hdEFycmF5KG4pIHsgaSAtPiBpZiAobGVuW2ldIDw9IHRocmVzaG9sZCkgbGVuW2ldIGVsc2UgdGhyZXNob2xkICsgKGxlbltpXSAtIHRocmVzaG9sZCkgKiBrZWVwIH0KICAgIHZhbCBjaGFpbiA9ICgwIHVudGlsIG4pLmZpbHRlciB7ICFpc1BhZFtpdF0gfQogICAgdmFsIGNoYWluV2lkdGggPSBjaGFpbi5zdW1PZiB7IChsZW5baXRdICogbGluZWFyU2NhbGUpLnRvRG91YmxlKCkgfS50b0Zsb2F0KCkKICAgIHZhbCBlZmZTdW0gPSBjaGFpbi5zdW1PZiB7IGVmZltpdF0udG9Eb3VibGUoKSB9LnRvRmxvYXQoKQogICAgaWYgKGVmZlN1bSA8PSAwZikgcmV0dXJuIGxpbmVhcgogICAgdmFsIHhzID0gRmxvYXRBcnJheShuICsgMSkKICAgIHhzWzBdID0gc3RhcnRYCiAgICB2YXIgbW92ZWQgPSAwZgogICAgZm9yIChpIGluIDAgdW50aWwgbikgewogICAgICAgIHhzW2kgKyAxXSA9IHhzW2ldICsgaWYgKGlzUGFkW2ldKSBsZW5baV0gKiBsaW5lYXJTY2FsZSBlbHNlIGNoYWluV2lkdGggKiBlZmZbaV0gLyBlZmZTdW0KICAgICAgICBtb3ZlZCA9IG1heE9mKG1vdmVkLCBrb3RsaW4ubWF0aC5hYnMoeHNbaSArIDFdIC0gbGluZWFyLnhBdChrbm90c1tpICsgMV0pKSkKICAgIH0KICAgIGlmIChtb3ZlZCA8IFVOREVSQ1VUX1hfTU9WRURfRVBTKSByZXR1cm4gbGluZWFyCiAgICByZXR1cm4gVW5kZXJjdXRTdHJpcFhNYXAucGllY2V3aXNlKGtub3RzLnRvRmxvYXRBcnJheSgpLCB4cywgbGluZWFyU2NhbGUpCn0KCi8qKiBBIHN0cmV0Y2ggbG9uZ2VyIHRoYW4gdGhpcyBzaGFyZSBvZiBpdHMgY2hhaW4gaXMgYSAibG9uZyBzZWN0aW9uIjogb25seSBpdHMgZXhjZXNzIGNvbXByZXNzZXMuICovCmNvbnN0IHZhbCBVTkRFUkNVVF9MT05HX1NFQ1RJT05fRlJBQyA9IDAuMTBmCgovKiogQSBjb21wcmVzc2VkIG1hcCB0aGF0IG1vdmVzIG5vIHN0YXRpb24gdGhpcyBmYXIgKGRyYXdpbmcgdW5pdHMpIGlzIHRoZSB0by1zY2FsZSBtYXAuICovCnByaXZhdGUgY29uc3QgdmFsIFVOREVSQ1VUX1hfTU9WRURfRVBTID0gMC4yNWYKCi8qKgogKiBUaGUgbGVhc3Qgc2hhcmUgb2YgYSBjcm93ZGVkIGNoYWluJ3MgZHJhd24gd2lkdGggaXRzIGxvbmcgKHVuZmxvb3JlZC1zaG9ydCkgc3RyZXRjaGVzIGtlZXAKICogYmV0d2VlbiB0aGVtLCBzbyB0aGUgYmlnIHNlY3Rpb24gc3RpbGwgcmVhZHMgYXMgdGhlIGJpZyBvbmUgYmVzaWRlIHdpZGVuZWQgc2xpdmVycy4KICovCmNvbnN0IHZhbCBVTkRFUkNVVF9YX0xPTkdfTUlOX0ZSQUMgPSAwLjQ1ZgoKLyoqIFNsYWNrIG92ZXIgdGhlIGV4YWN0IHNlYXQgd2lkdGgsIHNvIGZsb2F0IHJvdW5kaW5nIG5ldmVyIGxlYXZlcyBhIGZsb29yZWQgdmFsdWUgdW5zZWF0ZWQuICovCnByaXZhdGUgY29uc3QgdmFsIFVOREVSQ1VUX1hfRkxPT1JfU0xBQ0tfUFQgPSBEaW1lbnNpb25SYWlsTGF5b3V0LkFSUk9XX0NMRUFSICsgMWYK
+package com.android.shaftschematic.pdf
+
+import com.android.shaftschematic.geom.DimensionRailLayout
+import com.android.shaftschematic.geom.UndercutSpanMm
+import com.android.shaftschematic.util.DualLabel
+import com.android.shaftschematic.settings.PDF_ARROW_SIZE_DEFAULT_PT
+import com.android.shaftschematic.util.UnitSystem
+
+/**
+ * One undercut strip's axial map: strip mm → drawing x, and back.
+ *
+ * A strip is drawn to scale ([linear]) until its dimension values start stacking on each other
+ * ([undercutRailsCrowded]) — a run of short cuts at the end of a long section, each a sliver at
+ * the section's scale, with its value pushed off its line onto a neighbour's. Such a strip is
+ * drawn through a PIECEWISE-linear map instead ([fitUndercutStripXMap]): every short dimensioned
+ * stretch is given the width its own value needs to seat in its line, and the long stretches
+ * give that width up in proportion to their length. The numbers on the rail are the stored
+ * lengths either way; only the drawn proportions move, the way a hand sketch draws a 9/16" cut
+ * wide enough to write in.
+ *
+ * The piecewise map is the DETAIL CANVAS's only ([planUndercutStripXMap]) — an input surface,
+ * where reading every value matters more than proportion. A printed strip is always the linear
+ * map. Either way ONE map stands behind everything a strip draws along its length: profile,
+ * notches, liner outline, rails, Ø leaders, cut numbers and the canvas tap. Radii never go
+ * through it.
+ */
+class UndercutStripXMap private constructor(
+    private val knotsMm: FloatArray,
+    private val knotsX: FloatArray,
+    /** The strip's to-scale x per mm — the whole map when [isLinear], and the scale outside it. */
+    val linearScale: Float,
+    val isLinear: Boolean,
+    /**
+     * Every drawn stretch keeps its true proportion to the others. False once a map has moved a
+     * stretch off scale ([piecewise]); a break gap alone ([withBreakGap]) leaves it as it was —
+     * the S-break pair says the shaft is broken there.
+     */
+    val toScale: Boolean = isLinear,
+) {
+    val startMm: Float get() = knotsMm.first()
+    val endMm: Float get() = knotsMm.last()
+    val startX: Float get() = knotsX.first()
+    val endX: Float get() = knotsX.last()
+
+    /** Drawing x of strip station [mm]. Past either end the map continues at [linearScale]. */
+    fun xAt(mm: Float): Float {
+        if (isLinear || mm <= startMm) return startX + (mm - startMm) * linearScale
+        if (mm >= endMm) return endX + (mm - endMm) * linearScale
+        var i = 0
+        while (i < knotsMm.size - 2 && mm > knotsMm[i + 1]) i++
+        val len = knotsMm[i + 1] - knotsMm[i]
+        if (len <= 0f) return knotsX[i]
+        return knotsX[i] + (mm - knotsMm[i]) / len * (knotsX[i + 1] - knotsX[i])
+    }
+
+    /** The strip station drawn at [x] — [xAt]'s inverse. */
+    fun mmAt(x: Float): Float {
+        if (linearScale <= 0f) return startMm
+        if (isLinear || x <= startX) return startMm + (x - startX) / linearScale
+        if (x >= endX) return endMm + (x - endX) / linearScale
+        var i = 0
+        while (i < knotsX.size - 2 && x > knotsX[i + 1]) i++
+        val w = knotsX[i + 1] - knotsX[i]
+        if (w <= 0f) return knotsMm[i]
+        return knotsMm[i] + (x - knotsX[i]) / w * (knotsMm[i + 1] - knotsMm[i])
+    }
+
+    /**
+     * The stations strictly inside `(aMm, bMm)` where the map changes scale, AFT → FWD. A sloped
+     * surface (a taper) crossing one is drawn as a polyline through them, so it meets a cut's face
+     * at the face's own height. Empty on a linear map.
+     */
+    fun knotsInside(aMm: Float, bMm: Float): List<Float> =
+        if (isLinear) emptyList() else knotsMm.filter { it > aMm + KNOT_EPS_MM && it < bMm - KNOT_EPS_MM }
+
+    /**
+     * This map with [gapLenMm] of shaft opened at station [atMm] and drawn [widthX] wide: this map
+     * was built over the strip with that stretch closed up (every station past [atMm] moved back
+     * by [gapLenMm]); the result maps real stations — up to [atMm] as before, the gap
+     * `[atMm, atMm + gapLenMm]` across [widthX], and everything past it [widthX] further on.
+     */
+    fun withBreakGap(atMm: Float, gapLenMm: Float, widthX: Float): UndercutStripXMap {
+        if (gapLenMm <= 0f) return this
+        val xAtGap = xAt(atMm)
+        val before = knotsMm.indices.filter { knotsMm[it] < atMm - KNOT_EPS_MM }
+        val after = knotsMm.indices.filter { knotsMm[it] > atMm + KNOT_EPS_MM }
+        val mm = before.map { knotsMm[it] } + listOf(atMm, atMm + gapLenMm) + after.map { knotsMm[it] + gapLenMm }
+        val xs = before.map { knotsX[it] } + listOf(xAtGap, xAtGap + widthX) + after.map { knotsX[it] + widthX }
+        return UndercutStripXMap(mm.toFloatArray(), xs.toFloatArray(), linearScale, isLinear = false, toScale = toScale)
+    }
+
+    companion object {
+        internal const val KNOT_EPS_MM = 1e-3f
+
+        /** The to-scale map: `startX + (mm − startMm) × scale`. */
+        fun linear(startMm: Float, endMm: Float, startX: Float, scale: Float): UndercutStripXMap =
+            UndercutStripXMap(
+                floatArrayOf(startMm, endMm),
+                floatArrayOf(startX, startX + (endMm - startMm) * scale),
+                scale, isLinear = true,
+            )
+
+        internal fun piecewise(knotsMm: FloatArray, knotsX: FloatArray, linearScale: Float): UndercutStripXMap =
+            UndercutStripXMap(knotsMm, knotsX, linearScale, isLinear = false)
+    }
+}
+
+/** A dimensioned stretch `[startMm, endMm]` that must draw at least [minWidth] wide. */
+data class UndercutXFloor(val startMm: Float, val endMm: Float, val minWidth: Float)
+
+/**
+ * Whether a strip's planned rails are CROWDED: on some rail line a value that could not seat in
+ * its own line also could not take the first row beside it, because a neighbour's value is
+ * already there. One short cut on a long liner is not crowded — its value sits over it and reads
+ * as its own; a run of them is.
+ */
+fun undercutRailsCrowded(rails: UndercutStripRails): Boolean =
+    (listOf(rails.chainWithLead) + rails.nested).any { line -> line.any { !it.seatsInBreak && it.labelRow > 0 } }
+
+/**
+ * The piecewise map over `[drawStartMm, drawEndMm]`, starting at [startX] and exactly as wide as
+ * the to-scale drawing (`length × linearScale`) — the strip keeps its place and its ends.
+ *
+ * - The stock outside the chain `[chainStartMm, chainEndMm]` keeps its to-scale width: the S-break
+ *   room and the S.E.T. lead's room were both sized for it.
+ * - Inside the chain each of [floors] draws at least its `minWidth`. The stretches that fall short
+ *   to scale all take ONE width — the widest of their needs — so a longer short cut never draws
+ *   narrower than a shorter one because its value happens to have fewer digits. Nested stretches
+ *   are floored first, innermost out, so a parent is at least as wide as what it holds.
+ * - Everything else shares the remaining width in proportion to its true length, so the long
+ *   sections keep their relative lengths.
+ * - The stretches that are NOT short keep at least [UNDERCUT_X_LONG_MIN_FRAC] of the chain's width
+ *   between them (on-device report: a 31 15/16" cut drew the same width as the 9/16" slivers
+ *   beside it — "it's tiny, that's wrong"); the short ones' shared width is cut down to leave it.
+ * - Floors that cannot all fit are scaled down together; the values that then do not seat fall
+ *   back above their line exactly as on a to-scale strip.
+ *
+ * Returns the linear map when no floor binds.
+ */
+fun fitUndercutStripXMap(
+    drawStartMm: Float,
+    drawEndMm: Float,
+    startX: Float,
+    linearScale: Float,
+    chainStartMm: Float,
+    chainEndMm: Float,
+    floors: List<UndercutXFloor>,
+): UndercutStripXMap {
+    val linear = UndercutStripXMap.linear(drawStartMm, drawEndMm, startX, linearScale)
+    val eps = UndercutStripXMap.KNOT_EPS_MM
+    if (drawEndMm - drawStartMm <= eps || linearScale <= 0f || floors.isEmpty()) return linear
+
+    val knots = (floors.flatMap { listOf(it.startMm, it.endMm) } + listOf(drawStartMm, drawEndMm, chainStartMm, chainEndMm))
+        .map { it.coerceIn(drawStartMm, drawEndMm) }
+        .sorted()
+        .fold(mutableListOf<Float>()) { acc, k -> if (acc.isEmpty() || k - acc.last() > eps) acc += k; acc }
+    // The fold keeps the first of a near-duplicate pair, so pin the last knot to the draw end.
+    knots[knots.lastIndex] = drawEndMm
+    val n = knots.size - 1
+    if (n < 2) return linear
+
+    val len = FloatArray(n) { knots[it + 1] - knots[it] }
+    val lin = FloatArray(n) { len[it] * linearScale }
+    val isPad = BooleanArray(n) { i ->
+        val mid = (knots[i] + knots[i + 1]) * 0.5f
+        mid < chainStartMm || mid > chainEndMm
+    }
+    fun atomsOf(f: UndercutXFloor): List<Int> = (0 until n).filter { i ->
+        val mid = (knots[i] + knots[i + 1]) * 0.5f
+        !isPad[i] && mid > f.startMm && mid < f.endMm
+    }
+    fun linearWidth(f: UndercutXFloor): Float = atomsOf(f).sumOf { lin[it].toDouble() }.toFloat()
+
+    val short = floors.filter { linearWidth(it) < it.minWidth }
+    if (short.isEmpty()) return linear
+    val shortWidth = short.maxOf { it.minWidth }
+    val shortSet = short.toSet()
+
+    val floor = FloatArray(n)
+    floors.sortedBy { it.endMm - it.startMm }.forEach { f ->
+        val atoms = atomsOf(f)
+        val span = atoms.sumOf { len[it].toDouble() }.toFloat()
+        if (atoms.isEmpty() || span <= 0f) return@forEach
+        val need = if (f in shortSet) shortWidth else f.minWidth
+        val have = atoms.sumOf { floor[it].toDouble() }.toFloat()
+        if (have < need) atoms.forEach { floor[it] += (need - have) * len[it] / span }
+    }
+
+    val chain = (0 until n).filter { !isPad[it] }
+    val chainWidth = chain.sumOf { lin[it].toDouble() }.toFloat()
+    if (chainWidth <= 0f) return linear
+    // The long stretches stay visibly long: the short ones may take only what leaves the rest
+    // [UNDERCUT_X_LONG_MIN_FRAC] of the chain (or their to-scale width, when that is less).
+    val shortAtoms = short.flatMap { atomsOf(it) }.toSet()
+    val longLin = chain.filter { it !in shortAtoms }.sumOf { lin[it].toDouble() }.toFloat()
+    val shortBudget = chainWidth - minOf(longLin, UNDERCUT_X_LONG_MIN_FRAC * chainWidth)
+    val shortSum = shortAtoms.sumOf { floor[it].toDouble() }.toFloat()
+    if (shortSum > shortBudget && shortSum > 0f) shortAtoms.forEach { floor[it] *= shortBudget / shortSum }
+    val floorSum = chain.sumOf { floor[it].toDouble() }.toFloat()
+    if (floorSum > chainWidth) chain.forEach { floor[it] *= chainWidth / floorSum }
+
+    // Water-fill: pin every stretch its floor binds, share the rest by true length.
+    val pinned = BooleanArray(n)
+    var scale = linearScale
+    while (true) {
+        val pinnedWidth = chain.filter { pinned[it] }.sumOf { floor[it].toDouble() }.toFloat()
+        val freeLen = chain.filter { !pinned[it] }.sumOf { len[it].toDouble() }.toFloat()
+        if (freeLen <= 0f) break
+        scale = ((chainWidth - pinnedWidth) / freeLen).coerceAtLeast(0f)
+        val newly = chain.filter { !pinned[it] && len[it] * scale < floor[it] }
+        if (newly.isEmpty()) break
+        newly.forEach { pinned[it] = true }
+    }
+    val width = FloatArray(n) { i ->
+        when {
+            isPad[i] -> lin[i]
+            pinned[i] -> floor[i]
+            else -> len[i] * scale
+        }
+    }
+    // Every stretch pinned: spread any rounding remainder so the strip keeps its exact width.
+    val drawn = chain.sumOf { width[it].toDouble() }.toFloat()
+    if (drawn > 0f) chain.forEach { width[it] *= chainWidth / drawn }
+
+    val xs = FloatArray(n + 1)
+    xs[0] = startX
+    for (i in 0 until n) xs[i + 1] = xs[i] + width[i]
+    return UndercutStripXMap.piecewise(knots.toFloatArray(), xs, linearScale)
+}
+
+/**
+ * The detail canvas's x map. A PRINTED strip never takes it: the sheet shows the work done at its
+ * true proportions (on-device ruling), so `planUndercutDetailStrip` always maps to scale and a
+ * crowded sheet takes fallback rows instead.
+ *
+ * Plans the rails on the to-scale map first ([planUndercutStripRails], the same arguments the
+ * caller then plans its real rails with); a strip whose values do not crowd
+ * ([undercutRailsCrowded]) keeps that map, so it draws exactly as it always has. A crowded strip
+ * gets [fitUndercutStripXMap] with a floor under every chain and nested span: its value's width
+ * plus the break's padding and two arrowheads — the width at which `layoutWearStripRail` seats it.
+ * Baseline rails (From S.E.T., liner ends) need no floor: each is its own line, so they never crowd.
+ *
+ * [startX] / [linearScale] are the caller's to-scale layout (page points or canvas pixels);
+ * [labelWidth], [scale] and [arrowSizePt] are exactly what the rail plan is handed, since the
+ * floor and the seat test must agree.
+ */
+fun planUndercutStripXMap(
+    drawStartMm: Float,
+    drawEndMm: Float,
+    startX: Float,
+    linearScale: Float,
+    chainStartMm: Float,
+    chainEndMm: Float,
+    spans: List<UndercutSpanMm>,
+    unit: UnitSystem,
+    dual: Boolean,
+    splitAtMm: List<Float>,
+    startedStrip: Boolean,
+    labelWidth: (DualLabel) -> Float,
+    scale: Float = 1f,
+    arrowSizePt: Float = PDF_ARROW_SIZE_DEFAULT_PT,
+    setLead: UndercutSetLead? = null,
+    showTotal: Boolean = true,
+    /** The job's "Dimensions" are From S.E.T.: the rails planned here are the strip's own. */
+    fromSet: Boolean = false,
+    /** "Liner ends from S.E.T." on a liner strip: the rails planned here are the strip's own. */
+    linerEnds: UndercutLinerSpanMm? = null,
+    /** [planUndercutStripRails]' `overallLiner`. */
+    overallLiner: UndercutLinerSpanMm? = null,
+    /** [planUndercutStripRails]' `nestedRows` — the rails planned here are the strip's own. */
+    nestedRows: Boolean = false,
+    /** [planUndercutStripRails]' `overallFromSet`. */
+    overallFromSet: Boolean = false,
+): UndercutStripXMap {
+    val linear = UndercutStripXMap.linear(drawStartMm, drawEndMm, startX, linearScale)
+    if (startedStrip || spans.isEmpty()) return linear
+    val rails = planUndercutStripRails(
+        chainStartMm, chainEndMm, spans, unit, dual, splitAtMm, startedStrip,
+        xAt = linear::xAt, labelWidth = labelWidth, scale = scale, arrowSizePt = arrowSizePt,
+        setLead = setLead, showTotal = showTotal, fromSet = fromSet, linerEnds = linerEnds,
+        nestedRows = nestedRows, overallFromSet = overallFromSet, overallLiner = overallLiner,
+    )
+    if (!undercutRailsCrowded(rails)) return linear
+    val seatRoom = (2f * (DIM_BREAK_TEXT_PAD_PT + arrowSizePt) + UNDERCUT_X_FLOOR_SLACK_PT) * scale
+    val floors = (rails.chainSpans + rails.nestedSpans.flatten()).map { s ->
+        UndercutXFloor(minOf(s.startMm, s.endMm), maxOf(s.startMm, s.endMm), labelWidth(s.label) + seatRoom)
+    }
+    return fitUndercutStripXMap(drawStartMm, drawEndMm, startX, linearScale, chainStartMm, chainEndMm, floors)
+}
+
+/**
+ * The PRINTED strip's "Compress long sections" map (`UndercutRecord.longCompressFrac`, on-device
+ * request: let the user choose how far the long areas compress so the small cuts are easier to
+ * see). Every stretch between two shoulders ([edgesMm]) inside the chain keeps its length up to
+ * [UNDERCUT_LONG_SECTION_FRAC] of the chain; only the EXCESS past that is shortened, by [frac].
+ * The chain keeps its drawn width, so everything in it draws larger by one factor: cuts shorter
+ * than the threshold stay in true proportion to each other, a longer stretch always draws longer
+ * than a shorter one, and the stock outside the chain stays to scale (break room, S.E.T. lead).
+ *
+ * Returns the linear map when [frac] is 0 or nothing moves by [UNDERCUT_X_MOVED_EPS] — the sheet
+ * then is to scale and prints no "Not to scale" note.
+ */
+fun compressLongUndercutStripXMap(
+    drawStartMm: Float,
+    drawEndMm: Float,
+    startX: Float,
+    linearScale: Float,
+    chainStartMm: Float,
+    chainEndMm: Float,
+    edgesMm: List<Float>,
+    frac: Float,
+): UndercutStripXMap {
+    val linear = UndercutStripXMap.linear(drawStartMm, drawEndMm, startX, linearScale)
+    val eps = UndercutStripXMap.KNOT_EPS_MM
+    val chainLen = chainEndMm - chainStartMm
+    if (frac <= 0f || linearScale <= 0f || chainLen <= eps || drawEndMm - drawStartMm <= eps) return linear
+    val keep = 1f - frac.coerceAtMost(1f)
+    val knots = (edgesMm.filter { it > chainStartMm && it < chainEndMm } + listOf(drawStartMm, drawEndMm, chainStartMm, chainEndMm))
+        .map { it.coerceIn(drawStartMm, drawEndMm) }
+        .sorted()
+        .fold(mutableListOf<Float>()) { acc, k -> if (acc.isEmpty() || k - acc.last() > eps) acc += k; acc }
+    knots[knots.lastIndex] = drawEndMm
+    val n = knots.size - 1
+    if (n < 2) return linear
+    val threshold = UNDERCUT_LONG_SECTION_FRAC * chainLen
+    val len = FloatArray(n) { knots[it + 1] - knots[it] }
+    val isPad = BooleanArray(n) { i ->
+        val mid = (knots[i] + knots[i + 1]) * 0.5f
+        mid < chainStartMm || mid > chainEndMm
+    }
+    val eff = FloatArray(n) { i -> if (len[i] <= threshold) len[i] else threshold + (len[i] - threshold) * keep }
+    val chain = (0 until n).filter { !isPad[it] }
+    val chainWidth = chain.sumOf { (len[it] * linearScale).toDouble() }.toFloat()
+    val effSum = chain.sumOf { eff[it].toDouble() }.toFloat()
+    if (effSum <= 0f) return linear
+    val xs = FloatArray(n + 1)
+    xs[0] = startX
+    var moved = 0f
+    for (i in 0 until n) {
+        xs[i + 1] = xs[i] + if (isPad[i]) len[i] * linearScale else chainWidth * eff[i] / effSum
+        moved = maxOf(moved, kotlin.math.abs(xs[i + 1] - linear.xAt(knots[i + 1])))
+    }
+    if (moved < UNDERCUT_X_MOVED_EPS) return linear
+    return UndercutStripXMap.piecewise(knots.toFloatArray(), xs, linearScale)
+}
+
+/** A stretch longer than this share of its chain is a "long section": only its excess compresses. */
+const val UNDERCUT_LONG_SECTION_FRAC = 0.10f
+
+/** A compressed map that moves no station this far (drawing units) is the to-scale map. */
+private const val UNDERCUT_X_MOVED_EPS = 0.25f
+
+/**
+ * The least share of a crowded chain's drawn width its long (unfloored-short) stretches keep
+ * between them, so the big section still reads as the big one beside widened slivers.
+ */
+const val UNDERCUT_X_LONG_MIN_FRAC = 0.45f
+
+/** Slack over the exact seat width, so float rounding never leaves a floored value unseated. */
+private const val UNDERCUT_X_FLOOR_SLACK_PT = DimensionRailLayout.ARROW_CLEAR + 1f

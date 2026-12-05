@@ -1,1 +1,103 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS50aGVtZQoKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MuQ29sb3IKCnZhbCBQdXJwbGU0MCA9IENvbG9yKDB4RkY2NjUwYTQpCnZhbCBQdXJwbGVHcmV5NDAgPSBDb2xvcigweEZGNjI1YjcxKQp2YWwgUGluazQwID0gQ29sb3IoMHhGRjdENTI2MCkKCi8vIOKUgOKUgCBBZHZpc29yeSAoY2F1dGlvbikgdGllciDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIAKLy8gVGhlIGFwcCBydW5zIGEgdGhyZWUtcnVuZyBzZXZlcml0eSBsYWRkZXIg4oCUIGVycm9yIC8gY2F1dGlvbiAvIG5ldXRyYWwg4oCUIGFuZCBtYXBzIHRoZSBjYXV0aW9uCi8vIHJ1bmcgb250byBgdGVydGlhcnlDb250YWluZXJgIChwZXItY2FyZCB3YXJuaW5nIGNoaXBzIGFuZCB0aGUgYWR2aXNvcnkgd2FybmluZ3MgYmFubmVyIHN0ZXAKLy8gZXJyb3JDb250YWluZXIg4oaSIHRlcnRpYXJ5Q29udGFpbmVyIOKGkiBzdXJmYWNlKS4gTGVhdmluZyB0aGF0IHJvbGUgdW5hc3NpZ25lZCBtYWtlcyBldmVyeSBzY2hlbWUKLy8gaW5oZXJpdCBNMydzIGJhc2VsaW5lIGAjRkZEOEU0YCDigJQgYSBwYWxlIFBJTksgc2l0dGluZyBhIGZldyBkZWdyZWVzIG9mIGh1ZSBmcm9tCi8vIGBlcnJvckNvbnRhaW5lcmAsIHdoaWNoIHB1dHMgY2F1dGlvbiBhbmQgZXJyb3IgYXQgYWxtb3N0IHRoZSBzYW1lIGNvbG91ciBhbmQgbWFrZXMgYW4gYWR2aXNvcnkKLy8gYmFubmVyIHJlYWQgYXMgYW4gZXJyb3IgKG9uLWRldmljZSByZXBvcnQpLgovLwovLyBBbWJlciBpbnN0ZWFkOiB1bm1pc3Rha2FibHkgY2F1dGlvbiwgdW5taXN0YWthYmx5IG5vdCBkYW5nZXIsIGFuZCBmYXIgZnJvbSB0aGUgYXBwJ3MgcHVycGxlCi8vIHByaW1hcnkuIGB0ZXJ0aWFyeWAgaXRzZWxmIGlzIGRlbGliZXJhdGVseSBOT1QgdG91Y2hlZCDigJQgaXQgaXMgdGhlIHByZXZpZXctY29sb3IgIkJyb256ZSIKLy8gcHJlc2V0IChgUHJldmlld0NvbG9yUHJlc2V0LkJST05aRWAg4oaSIGBzY2hlbWUudGVydGlhcnlgKSBhbmQgaXRzIGxpZ2h0IHZhbHVlIGlzIHBpbm5lZCBpbgovLyBgU2hlZXRJbmsuTGluZXJUaW50YC4KdmFsIFdhcm5BbWJlckxpZ2h0ID0gQ29sb3IoMHhGRkZGRTJBOSkKdmFsIE9uV2FybkFtYmVyTGlnaHQgPSBDb2xvcigweEZGNEEzMjAwKQovLyBEYXJrOiBhIGRlZXAgYW1iZXIgdGhhdCBzaXRzIGp1c3QgQkVMT1cgdGhlIGNhcmQncyBsaWdodG5lc3MsIHNvIHRoZSBkYXJrIGxhZGRlciBzdGVwcyBpbgovLyBsaWdodG5lc3MgYXMgd2VsbCBhcyBodWUg4oCUIGNhdXRpb24gdW5kZXIgdGhlIG5ldXRyYWwgY2FyZCwgZXJyb3IgKFtEYXJrRXJyb3JDb250YWluZXJdKSBhYm92ZQovLyBpdC4gQSBwcm90YW5vcGUgc2VlcyBNMydzIGRhcmsgZXJyb3IgcmVkIGFuZCBhbiBhbWJlciBvZiBlcXVhbCBsaWdodG5lc3MgYXMgb25lIG9saXZlLgp2YWwgV2FybkFtYmVyRGFyayA9IENvbG9yKDB4RkYzRTJGMDApCnZhbCBPbldhcm5BbWJlckRhcmsgPSBDb2xvcigweEZGRkZERkEwKQoKLy8g4pSA4pSAIERhcmsgc2NoZW1lOiBuZXV0cmFsIGdyZXkgZ3JvdW5kIOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgAovLyBUaGUgZGFyayBzY2hlbWUgc2V0cyBldmVyeSBncm91bmQgcm9sZSBpdHNlbGYgaW5zdGVhZCBvZiBpbmhlcml0aW5nIE0zJ3MgYmFzZWxpbmUKLy8gcHVycGxlLWJsYWNrLCBvbiB3aGljaCB0aGUgZWRpdG9yIHByZXZpZXcncyBsaW5lciBhbmQgdGFwZXIgZmlsbHMgc2FuayBpbnRvIHRoZSBncm91bmQKLy8gKG9uLWRldmljZSByZXBvcnQpLiBUaGUgZ3JvdW5kIGlzIGEgbmV1dHJhbCBkYXJrIGdyZXkgd2l0aCBhIHN0ZWVsLWJsdWUgYWNjZW50LiBDb250YWluZXJzIHN0ZXAKLy8gdXAgaW4gbGlnaHRuZXNzIGZyb20gTG93ZXN0IHRvIEhpZ2hlc3QsIGFuZCB0aGUgc3VyZmFjZSB0aW50IGlzIGEgbmV1dHJhbCBncmV5IHNvIHRvbmFsCi8vIGVsZXZhdGlvbiBsaWdodGVucyBhIHN1cmZhY2Ugd2l0aG91dCB0aW50aW5nIGl0Lgp2YWwgRGFya0dyZXlCYWNrZ3JvdW5kID0gQ29sb3IoMHhGRjFGMjAyMykKdmFsIERhcmtHcmV5T25CYWNrZ3JvdW5kID0gQ29sb3IoMHhGRkU4RThFQSkKdmFsIERhcmtHcmV5U3VyZmFjZURpbSA9IENvbG9yKDB4RkYxQTFCMUQpCnZhbCBEYXJrR3JleVN1cmZhY2VCcmlnaHQgPSBDb2xvcigweEZGM0EzQjQwKQp2YWwgRGFya0dyZXlTdXJmYWNlQ29udGFpbmVyTG93ZXN0ID0gQ29sb3IoMHhGRjE4MTkxQikKdmFsIERhcmtHcmV5U3VyZmFjZUNvbnRhaW5lckxvdyA9IENvbG9yKDB4RkYyMzI0MjcpCnZhbCBEYXJrR3JleVN1cmZhY2VDb250YWluZXIgPSBDb2xvcigweEZGMjcyODJDKQp2YWwgRGFya0dyZXlTdXJmYWNlQ29udGFpbmVySGlnaCA9IENvbG9yKDB4RkYzMDMxMzYpCnZhbCBEYXJrR3JleVN1cmZhY2VDb250YWluZXJIaWdoZXN0ID0gQ29sb3IoMHhGRjNBM0I0MSkKdmFsIERhcmtHcmV5U3VyZmFjZVZhcmlhbnQgPSBDb2xvcigweEZGM0EzQjQxKQovLyA3OjEgb24gdGhlIGBzdXJmYWNlVmFyaWFudGAgY2Fyb3VzZWwgY2FyZCwgd2hlcmUgZXZlcnkgZmllbGQgbGFiZWwgc2l0cy4KdmFsIERhcmtHcmV5T25TdXJmYWNlVmFyaWFudCA9IENvbG9yKDB4RkZDRENFRDUpCi8vIFRoZSB0aW50IHN0YXlzIHRoZSBwcmV2aW91cyBvblN1cmZhY2VWYXJpYW50OiBhIG5ldXRyYWwgZ3JleSwgc28gZWxldmF0aW9uIG5ldmVyIHRpbnRzLgp2YWwgRGFya0dyZXlTdXJmYWNlVGludCA9IENvbG9yKDB4RkZDNkM3Q0UpCnZhbCBEYXJrR3JleU91dGxpbmUgPSBDb2xvcigweEZGOUE5QkE0KQovLyBEaXZpZGVycyBhbmQgZGVmYXVsdCBjaGlwIGJvcmRlcnM6IHZpc2libGUgb24gdGhlIGdyb3VuZCAoMi40OjEpIHdpdGhvdXQgcnVsaW5nIHRoZSBwYWdlLgp2YWwgRGFya0dyZXlPdXRsaW5lVmFyaWFudCA9IENvbG9yKDB4RkY1QTVCNjIpCnZhbCBEYXJrR3JleUludmVyc2VTdXJmYWNlID0gQ29sb3IoMHhGRkUzRTNFNikKdmFsIERhcmtHcmV5SW52ZXJzZU9uU3VyZmFjZSA9IENvbG9yKDB4RkYyRjMwMzMpCgovLyBEYXJrIGB0ZXJ0aWFyeWAg4oCUIHRoZSBwcmV2aWV3LWNvbG9yICJCcm9uemUiIHByZXNldCBvbiB0aGUgZ3JleSBncm91bmQ6IGEgd2FybSBicm9uemUgdGhhdAovLyByZWFkcyBhcyBicm9uemUgYmVzaWRlIHRoZSBuZXV0cmFsIFN0ZWVsIGZpbGwuIEJlc2lkZXMgdGhhdCBwcmVzZXQgKGFuZCB0aGUgQ3VzdG9tICJUZXJ0aWFyeSIKLy8gcm9sZSkgb25seSB0aGUgZGV2ZWxvcGVyIGRpbWVuc2lvbi1kZWJ1ZyBvdmVybGF5IHJlYWRzIGB0ZXJ0aWFyeWAuCnZhbCBEYXJrQnJvbnplID0gQ29sb3IoMHhGRkUyQjM2QikKdmFsIE9uRGFya0Jyb256ZSA9IENvbG9yKDB4RkY0NTJCMDApCgovLyBEYXJrIGFjY2VudDogYSBzdGVlbCBibHVlLiBMYXZlbmRlciBmaWxsZWQgYnV0dG9ucyByZWFkIGFzIGdsYXJpbmcgc2xhYnMgb24gdGhlIGdyZXksIGFuZCBhCi8vIGNvb2wgYmx1ZSBzaXRzIGZhciBmcm9tIGV2ZXJ5IG90aGVyIGh1ZSB0aGUgYXBwIGNhcnJpZXMgbWVhbmluZyBpbiDigJQgYnJvbnplIGxpbmVycywgYW1iZXIKLy8gY2F1dGlvbiwgcmVkIGVycm9yIOKAlCBmb3Igbm9ybWFsIGFuZCBjb2xvdXItZGVmaWNpZW50IHZpc2lvbiBhbGlrZS4gVG9uZSB+NzAgcmF0aGVyIHRoYW4gTTMncwovLyA4MCBhbmQgbG93IGluIGNocm9tYSwgc28gYSBmdWxsLXdpZHRoIGZpbGxlZCBidXR0b24gaXMgYSBjYWxtIGJsb2NrOyA3LjE6MSBvbiB0aGUgZ3JvdW5kLgp2YWwgRGFya1N0ZWVsQmx1ZSA9IENvbG9yKDB4RkY4QUFFRDgpCnZhbCBPbkRhcmtTdGVlbEJsdWUgPSBDb2xvcigweEZGMEIyODQ4KQp2YWwgRGFya1N0ZWVsQmx1ZUNvbnRhaW5lciA9IENvbG9yKDB4RkYyQzRBNkIpCnZhbCBPbkRhcmtTdGVlbEJsdWVDb250YWluZXIgPSBDb2xvcigweEZGRDZFNUZBKQovLyBUaGUgYWNjZW50IG9uIHRoZSBsaWdodCBpbnZlcnNlIHN1cmZhY2Ug4oCUIHRoZSBzbmFja2JhcidzIGFjdGlvbi4KdmFsIERhcmtJbnZlcnNlU3RlZWxCbHVlID0gQ29sb3IoMHhGRjJGNUY5QSkKdmFsIERhcmtTbGF0ZSA9IENvbG9yKDB4RkZCNEMxRDEpCnZhbCBPbkRhcmtTbGF0ZSA9IENvbG9yKDB4RkYxRTJCM0EpCnZhbCBEYXJrU2xhdGVDb250YWluZXIgPSBDb2xvcigweEZGMzQ0NjVCKQp2YWwgT25EYXJrU2xhdGVDb250YWluZXIgPSBDb2xvcigweEZGRDlFNUYzKQoKLy8gRGFyayBlcnJvciBjb250YWluZXI6IGEgcmVkIExJR0hURVIgdGhhbiB0aGUgY2FyZCwgc28gZXJyb3Igc3RhbmRzIGFib3ZlIHRoZSBuZXV0cmFsIGNhcmQgaW4KLy8gbGlnaHRuZXNzIGFzIGNhdXRpb24gKFtXYXJuQW1iZXJEYXJrXSkgc3RhbmRzIGJlbG93IGl0IOKAlCB0aGUgdHdvIHN0aWxsIHBhcnQgdW5kZXIgcHJvdGFub3BpYS4KdmFsIERhcmtFcnJvckNvbnRhaW5lciA9IENvbG9yKDB4RkZBNTJBMjIpCnZhbCBPbkRhcmtFcnJvckNvbnRhaW5lciA9IENvbG9yKDB4RkZGRkZGRkYpCgovLyBUaGUg4pyTIHRoYXQgYWNjZXB0cyBhbiBlZGl0LCBvbiBhIGRhcmsgZ3JvdW5kOiB0aGUgbGlnaHQgdGhlbWUncyAjMkU3RDMyIGlzIDMuMjoxIHRoZXJlLgp2YWwgQWNjZXB0R3JlZW5EYXJrID0gQ29sb3IoMHhGRjgxQzk5NSkKCi8vIOKUgOKUgCBIaWdoLWNvbnRyYXN0IHBhbGV0dGUg4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSACi8vIFB1cmUgYmxhY2svd2hpdGUgZ3JvdW5kcyB3aXRoIG9uZSBzdHJvbmcgYWNjZW50IHBlciBzY2hlbWUuIFRoZSBhY2NlbnRzIG11c3QgcmVhZAovLyBvbiBCT1RIIHRoZSBzY2hlbWUncyBvd24gc3VyZmFjZXMgYW5kIHRoZSBwYXBlci13aGl0ZSBzaGVldCBjYW52YXNlcyAodW5kZXJjdXQgLwovLyB3ZWFyIC8gcnVub3V0KSwgd2hpY2ggc3RheSB3aGl0ZSBpbiBldmVyeSB0aGVtZSDigJQgdGhhdCBydWxlcyBvdXQgd2hpdGUtaXNoIGFjY2VudHMKLy8gaW4gdGhlIGRhcmsgc2NoZW1lIGFuZCBwYWxlIGFjY2VudHMgaW4gdGhlIGxpZ2h0IG9uZS4KCi8vIExpZ2h0IHNjaGVtZSBhY2NlbnQ6IGRlZXAgc2F0dXJhdGVkIGJsdWUg4oCUIHJlYWRzIG9uIHdoaXRlIHN1cmZhY2VzIGFuZCB0aGUgd2hpdGUgc2hlZXQuCnZhbCBIY0JsdWUgPSBDb2xvcigweEZGMEIzRUM4KQoKLy8gRGFyayBzY2hlbWUgYWNjZW50OiBzdHJvbmcgYW1iZXIg4oCUIHJlYWRzIG9uIGJsYWNrIHN1cmZhY2VzIGFuZCwgYXQgZnVsbCBzYXR1cmF0aW9uLAovLyBzdGlsbCBjYXJyaWVzIG9uIHRoZSB3aGl0ZSBzaGVldCBjYW52YXNlcy4KdmFsIEhjQW1iZXIgPSBDb2xvcigweEZGRkZDNDAwKQoKLy8gV2FybSBhY2NlbnQgKHRlcnRpYXJ5KSBwZXIgc2NoZW1lIOKAlCB0aGUgcHJldmlldy1jb2xvciAiQnJvbnplIiBwcmVzZXQgcmVzb2x2ZXMgdG8KLy8gdGVydGlhcnksIHNvIHRoZXNlIGtlZXAgdGhhdCBwcmVzZXQgbGVnaWJsZSBpbiBoaWdoIGNvbnRyYXN0Lgp2YWwgSGNCcm9uemVEYXJrID0gQ29sb3IoMHhGRjVDM0QwMCkKdmFsIEhjQnJvbnplQnJpZ2h0ID0gQ29sb3IoMHhGRkZGQjMwMCkKCnZhbCBIY0Vycm9yTGlnaHQgPSBDb2xvcigweEZGOUYwMDAwKQp2YWwgSGNFcnJvckRhcmsgPSBDb2xvcigweEZGRkY1MjUyKQo=
+package com.android.shaftschematic.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+val Purple40 = Color(0xFF6650a4)
+val PurpleGrey40 = Color(0xFF625b71)
+val Pink40 = Color(0xFF7D5260)
+
+// ── Advisory (caution) tier ──────────────────────────────────────────────────
+// The app runs a three-rung severity ladder — error / caution / neutral — and maps the caution
+// rung onto `tertiaryContainer` (per-card warning chips and the advisory warnings banner step
+// errorContainer → tertiaryContainer → surface). Leaving that role unassigned makes every scheme
+// inherit M3's baseline `#FFD8E4` — a pale PINK sitting a few degrees of hue from
+// `errorContainer`, which puts caution and error at almost the same colour and makes an advisory
+// banner read as an error (on-device report).
+//
+// Amber instead: unmistakably caution, unmistakably not danger, and far from the app's purple
+// primary. `tertiary` itself is deliberately NOT touched — it is the preview-color "Bronze"
+// preset (`PreviewColorPreset.BRONZE` → `scheme.tertiary`) and its light value is pinned in
+// `SheetInk.LinerTint`.
+val WarnAmberLight = Color(0xFFFFE2A9)
+val OnWarnAmberLight = Color(0xFF4A3200)
+// Dark: a deep amber that sits just BELOW the card's lightness, so the dark ladder steps in
+// lightness as well as hue — caution under the neutral card, error ([DarkErrorContainer]) above
+// it. A protanope sees M3's dark error red and an amber of equal lightness as one olive.
+val WarnAmberDark = Color(0xFF3E2F00)
+val OnWarnAmberDark = Color(0xFFFFDFA0)
+
+// ── Dark scheme: neutral grey ground ─────────────────────────────────────────
+// The dark scheme sets every ground role itself instead of inheriting M3's baseline
+// purple-black, on which the editor preview's liner and taper fills sank into the ground
+// (on-device report). The ground is a neutral dark grey with a steel-blue accent. Containers step
+// up in lightness from Lowest to Highest, and the surface tint is a neutral grey so tonal
+// elevation lightens a surface without tinting it.
+val DarkGreyBackground = Color(0xFF1F2023)
+val DarkGreyOnBackground = Color(0xFFE8E8EA)
+val DarkGreySurfaceDim = Color(0xFF1A1B1D)
+val DarkGreySurfaceBright = Color(0xFF3A3B40)
+val DarkGreySurfaceContainerLowest = Color(0xFF18191B)
+val DarkGreySurfaceContainerLow = Color(0xFF232427)
+val DarkGreySurfaceContainer = Color(0xFF27282C)
+val DarkGreySurfaceContainerHigh = Color(0xFF303136)
+val DarkGreySurfaceContainerHighest = Color(0xFF3A3B41)
+val DarkGreySurfaceVariant = Color(0xFF3A3B41)
+// 7:1 on the `surfaceVariant` carousel card, where every field label sits.
+val DarkGreyOnSurfaceVariant = Color(0xFFCDCED5)
+// The tint stays the previous onSurfaceVariant: a neutral grey, so elevation never tints.
+val DarkGreySurfaceTint = Color(0xFFC6C7CE)
+val DarkGreyOutline = Color(0xFF9A9BA4)
+// Dividers and default chip borders: visible on the ground (2.4:1) without ruling the page.
+val DarkGreyOutlineVariant = Color(0xFF5A5B62)
+val DarkGreyInverseSurface = Color(0xFFE3E3E6)
+val DarkGreyInverseOnSurface = Color(0xFF2F3033)
+
+// Dark `tertiary` — the preview-color "Bronze" preset on the grey ground: a warm bronze that
+// reads as bronze beside the neutral Steel fill. Besides that preset (and the Custom "Tertiary"
+// role) only the developer dimension-debug overlay reads `tertiary`.
+val DarkBronze = Color(0xFFE2B36B)
+val OnDarkBronze = Color(0xFF452B00)
+
+// Dark accent: a steel blue. Lavender filled buttons read as glaring slabs on the grey, and a
+// cool blue sits far from every other hue the app carries meaning in — bronze liners, amber
+// caution, red error — for normal and colour-deficient vision alike. Tone ~70 rather than M3's
+// 80 and low in chroma, so a full-width filled button is a calm block; 7.1:1 on the ground.
+val DarkSteelBlue = Color(0xFF8AAED8)
+val OnDarkSteelBlue = Color(0xFF0B2848)
+val DarkSteelBlueContainer = Color(0xFF2C4A6B)
+val OnDarkSteelBlueContainer = Color(0xFFD6E5FA)
+// The accent on the light inverse surface — the snackbar's action.
+val DarkInverseSteelBlue = Color(0xFF2F5F9A)
+val DarkSlate = Color(0xFFB4C1D1)
+val OnDarkSlate = Color(0xFF1E2B3A)
+val DarkSlateContainer = Color(0xFF34465B)
+val OnDarkSlateContainer = Color(0xFFD9E5F3)
+
+// Dark error container: a red LIGHTER than the card, so error stands above the neutral card in
+// lightness as caution ([WarnAmberDark]) stands below it — the two still part under protanopia.
+val DarkErrorContainer = Color(0xFFA52A22)
+val OnDarkErrorContainer = Color(0xFFFFFFFF)
+
+// The ✓ that accepts an edit, on a dark ground: the light theme's #2E7D32 is 3.2:1 there.
+val AcceptGreenDark = Color(0xFF81C995)
+
+// ── High-contrast palette ────────────────────────────────────────────────────
+// Pure black/white grounds with one strong accent per scheme. The accents must read
+// on BOTH the scheme's own surfaces and the paper-white sheet canvases (undercut /
+// wear / runout), which stay white in every theme — that rules out white-ish accents
+// in the dark scheme and pale accents in the light one.
+
+// Light scheme accent: deep saturated blue — reads on white surfaces and the white sheet.
+val HcBlue = Color(0xFF0B3EC8)
+
+// Dark scheme accent: strong amber — reads on black surfaces and, at full saturation,
+// still carries on the white sheet canvases.
+val HcAmber = Color(0xFFFFC400)
+
+// Warm accent (tertiary) per scheme — the preview-color "Bronze" preset resolves to
+// tertiary, so these keep that preset legible in high contrast.
+val HcBronzeDark = Color(0xFF5C3D00)
+val HcBronzeBright = Color(0xFFFFB300)
+
+val HcErrorLight = Color(0xFF9F0000)
+val HcErrorDark = Color(0xFFFF5252)

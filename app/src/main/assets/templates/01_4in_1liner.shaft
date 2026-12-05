@@ -1,1 +1,55 @@
-ewogICJ2ZXJzaW9uIjogMSwKICAicHJlZmVycmVkX3VuaXQiOiAiSU5DSEVTIiwKICAidW5pdF9sb2NrZWQiOiB0cnVlLAogICJqb2JfbnVtYmVyIjogIiIsCiAgImN1c3RvbWVyIjogIiIsCiAgInZlc3NlbCI6ICIiLAogICJzaGFmdF9wb3NpdGlvbiI6ICJPVEhFUiIsCiAgIm5vdGVzIjogIiIsCiAgInN0YXRpb25faW50ZXJ2YWxfdmVyc2lvbiI6IDEsCiAgInNwZWMiOiB7CiAgICAib3ZlcmFsbExlbmd0aE1tIjogMjQwMC4wLAogICAgImJvZGllcyI6IFsKICAgICAgewogICAgICAgICJpZCI6ICJ0cGw0LWIxIiwKICAgICAgICAic3RhcnRGcm9tQWZ0TW0iOiA0MDYuNCwKICAgICAgICAibGVuZ3RoTW0iOiAxOTkzLjYsCiAgICAgICAgImRpYU1tIjogMTAxLjYKICAgICAgfQogICAgXSwKICAgICJ0YXBlcnMiOiBbCiAgICAgIHsKICAgICAgICAiaWQiOiAidHBsNC10MSIsCiAgICAgICAgInN0YXJ0RnJvbUFmdE1tIjogMTAxLjYsCiAgICAgICAgImxlbmd0aE1tIjogMzA0LjgsCiAgICAgICAgInN0YXJ0RGlhTW0iOiA3Ni4yLAogICAgICAgICJlbmREaWFNbSI6IDEwMS42LAogICAgICAgICJrZXl3YXlXaWR0aE1tIjogMjUuNCwKICAgICAgICAia2V5d2F5RGVwdGhNbSI6IDcuOTM3NSwKICAgICAgICAia2V5d2F5TGVuZ3RoTW0iOiAyMjguNiwKICAgICAgICAia2V5d2F5U3Bvb25lZCI6IGZhbHNlLAogICAgICAgICJ0YXBlclJhdGVUZXh0IjogIjE6MTIiCiAgICAgIH0KICAgIF0sCiAgICAidGhyZWFkcyI6IFsKICAgICAgewogICAgICAgICJpZCI6ICJ0cGw0LXRoMSIsCiAgICAgICAgInN0YXJ0RnJvbUFmdE1tIjogMC4wLAogICAgICAgICJtYWpvckRpYU1tIjogNzYuMiwKICAgICAgICAicGl0Y2hNbSI6IDYuMzUsCiAgICAgICAgImxlbmd0aE1tIjogMTAxLjYsCiAgICAgICAgImV4Y2x1ZGVGcm9tT0FMIjogdHJ1ZSwKICAgICAgICAidHBpIjogNC4wCiAgICAgIH0KICAgIF0sCiAgICAibGluZXJzIjogWwogICAgICB7CiAgICAgICAgImlkIjogInRwbDQtbDEiLAogICAgICAgICJzdGFydE1tUGh5c2ljYWwiOiAxNTAwLjAsCiAgICAgICAgImxlbmd0aE1tIjogNDAwLjAsCiAgICAgICAgIm9kTW0iOiAxMDcuOTUKICAgICAgfQogICAgXQogIH0KfQo=
+{
+  "version": 1,
+  "preferred_unit": "INCHES",
+  "unit_locked": true,
+  "job_number": "",
+  "customer": "",
+  "vessel": "",
+  "shaft_position": "OTHER",
+  "notes": "",
+  "station_interval_version": 1,
+  "spec": {
+    "overallLengthMm": 2400.0,
+    "bodies": [
+      {
+        "id": "tpl4-b1",
+        "startFromAftMm": 406.4,
+        "lengthMm": 1993.6,
+        "diaMm": 101.6
+      }
+    ],
+    "tapers": [
+      {
+        "id": "tpl4-t1",
+        "startFromAftMm": 101.6,
+        "lengthMm": 304.8,
+        "startDiaMm": 76.2,
+        "endDiaMm": 101.6,
+        "keywayWidthMm": 25.4,
+        "keywayDepthMm": 7.9375,
+        "keywayLengthMm": 228.6,
+        "keywaySpooned": false,
+        "taperRateText": "1:12"
+      }
+    ],
+    "threads": [
+      {
+        "id": "tpl4-th1",
+        "startFromAftMm": 0.0,
+        "majorDiaMm": 76.2,
+        "pitchMm": 6.35,
+        "lengthMm": 101.6,
+        "excludeFromOAL": true,
+        "tpi": 4.0
+      }
+    ],
+    "liners": [
+      {
+        "id": "tpl4-l1",
+        "startMmPhysical": 1500.0,
+        "lengthMm": 400.0,
+        "odMm": 107.95
+      }
+    ]
+  }
+}

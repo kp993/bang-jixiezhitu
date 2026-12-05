@@ -1,1 +1,125 @@
-Ly8gc2hhcmVkL3NyYy9jb21tb25NYWluL2tvdGxpbi9jb20vYW5kcm9pZC9zaGFmdHNjaGVtYXRpYy9tb2RlbC9Db3VwbGVyQm9sdFNsb3Qua3QKcGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbAoKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5FeHBlcmltZW50YWxTZXJpYWxpemF0aW9uQXBpCmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uU2VyaWFsaXphYmxlCmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uanNvbi5Kc29uTmFtZXMKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnV0aWwucmFuZG9tVXVpZFN0cmluZwoKLyoqIEF1dGhvcmluZyByZWZlcmVuY2UgZm9yIGEgY291cGxlciBib2x0IHNsb3QncyBheGlhbCBwb3NpdGlvbiAoVUkgZGlzcGxheSBvbmx5KS4gKi8KZW51bSBjbGFzcyBTbG90QXV0aG9yZWRSZWZlcmVuY2UgeyBBRlQsIEZXRCB9CgovKioKICogV2hhdCBraW5kIG9mIGhvbGUgYSBjb3VwbGVyIGJvbHQgcm93IGlzIOKAlCBhIERSQVdJTkcgZGlzdGluY3Rpb24gb25seS4gUG9zaXRpb24sIGhvbGUgw5gsCiAqIGNvdW50LCBzcGFjaW5nLCBib3VuZHMgYW5kIHRoZSByZWZlcmVuY2Utb25seSBwb3N0dXJlIGFyZSBpZGVudGljYWwgZm9yIGJvdGguCiAqCiAqIC0gW1NFQU1dOiB0aGUgbXVmZi1jb3VwbGVyIGN1dG91dCDigJQgYSByYWRpYWwgaG9sZSBvbiB0aGUgc2hhZnQncyBvdXRlciBzdXJmYWNlLCBoYWxmIGluIHRoZQogKiAgIHNoYWZ0IGFuZCBoYWxmIGluIHRoZSBjb3VwbGluZyBzbGVldmUuIERyYXduIGFzIGEgY2lyY2xlIHN0cmFkZGxpbmcgdGhlIG91dGxpbmUsIHRvcCBhbmQKICogICBib3R0b20uCiAqIC0gW0NST1NTXTogYSBjcm9zcy1kcmlsbGVkIGJvbHQgaG9sZSBzdHJhaWdodCB0aHJvdWdoIHRoZSBzaGFmdCBvbiBhIGRpYW1ldGVyIOKAlCB0aGUgcGxhaW4KICogICBjb3VwbGluZyBlbmQgd2l0aCBubyB0YXBlciwganVzdCBhIGJvbHQgaG9sZSBsb2NhdGVkIGZyb20gdGhlIGVuZCBvZiB0aGUgc2hhZnQgdG8gdGhlCiAqICAgaG9sZSdzIGNlbnRlciAob24tZGV2aWNlIHJlcXVlc3QpLiBEcmF3biBhcyBPTkUgY2lyY2xlIG9uIHRoZSBzaGFmdCBjZW50ZXJsaW5lLCB0aGUgaG9sZQogKiAgIGFzIGl0IGlzIHNlZW4gb24gdGhlIG5lYXIgc3VyZmFjZSBpbiBwbGFuIHZpZXcuCiAqLwplbnVtIGNsYXNzIEJvbHRIb2xlU3R5bGUgeyBTRUFNLCBDUk9TUyB9CgovKioKICogV2hlcmUgYSBjcm9zcy1kcmlsbGVkIGhvbGUgc2l0cyBhcm91bmQgdGhlIHNoYWZ0IHJlbGF0aXZlIHRvIHRoZSBrZXl3YXkg4oCUIHJlYWQgT05MWSBmb3IKICogW0JvbHRIb2xlU3R5bGUuQ1JPU1NdOyBhIHNlYW0gY3V0b3V0IGlzIG9uIHRoZSBzdXJmYWNlIGJ5IGRlZmluaXRpb24uIERyYXdpbmcgKyBmb290ZXIKICogdGV4dCBvbmx5LCBubyBnZW9tZXRyaWMgZWZmZWN0ICh0aGUga2V5d2F5LWNsb2NraW5nLW5vdGUgcG9zdHVyZSkuCiAqCiAqIC0gW0RFR185MF06IHRoZSBob2xlIGlzIDkwwrAgZnJvbSB0aGUga2V5d2F5IOKAlCB0aGUgZGVmYXVsdCwgYmVjYXVzZSBhIGNvdXBsaW5nIGJvbHQgaW4gbGluZQogKiAgIHdpdGggdGhlIGtleXdheSB3b3VsZCBwYXNzIHRocm91Z2ggdGhlIGtleTsgdGhpcyBpcyB0aGUgY29uZmlndXJhdGlvbiByZXBvcnRlZCBmcm9tIHRoZQogKiAgIGZsb29yLiBUaGUga2V5d2F5IGRyYXdzIGZhY2Utb24sIHNvIHRoZSBob2xlJ3MgYXhpcyBsaWVzIGluIHRoZSBwYWdlIGFuZCB0aGUgYm9yZSBzaG93cyBhcwogKiAgIEhJRERFTiAoZGFzaGVkKSBsaW5lcyBhY3Jvc3MgdGhlIHNoYWZ0LCBvbmUgaG9sZSB3aWR0aCBhcGFydC4KICogLSBbSU5fTElORV06IHRoZSBob2xlIGlzIG9uIHRoZSBrZXl3YXkncyBvd24gc2lkZSAob3Igb3Bwb3NpdGUgaXQpOyBpdHMgYXhpcyBmYWNlcyB0aGUKICogICB2aWV3ZXIgYW5kIGl0IGRyYXdzIGFzIE9ORSBjaXJjbGUgb24gdGhlIGNlbnRlcmxpbmUuCiAqLwplbnVtIGNsYXNzIEJvbHRIb2xlQ2xvY2tpbmcgeyBJTl9MSU5FLCBERUdfOTAgfQoKLyoqCiAqIENvdXBsZXIgYm9sdCBzbG90KHMpOiBvbmUgYXhpYWwgKipyb3cqKiBvZiByYWRpYWwgYm9sdCBob2xlcyBhdCBhIGNvdXBsZXIgbG9jYXRpb24uIEEKICogW0JvbHRIb2xlU3R5bGUuU0VBTV0gcm93IGlzIHRoZSBtdWZmLWNvdXBsZXIgY3V0b3V0IOKAlCB0aGUgcGh5c2ljYWwgaG9sZSBzaXRzIG9uIHRoZSBzaGFmdCdzCiAqIG91dGVyIHN1cmZhY2UsIGhhbGYgaW4gdGhlIHNoYWZ0LCBoYWxmIGluIHRoZSBjb3VwbGluZyBzbGVldmUg4oCUIHNvIG9uIHRoZSBzaWRlLXZpZXcKICogc2NoZW1hdGljIGVhY2ggY3V0b3V0IHJlbmRlcnMgYXMgYSBjaXJjbGUgc3RyYWRkbGluZyB0aGUgc2hhZnQgb3V0bGluZS4gQQogKiBbQm9sdEhvbGVTdHlsZS5DUk9TU10gcm93IGlzIGNyb3NzLWRyaWxsZWQgdGhyb3VnaCB0aGUgc2hhZnQgYW5kIHJlbmRlcnMgZWl0aGVyIGFzIG9uZQogKiBjaXJjbGUgb24gdGhlIGNlbnRlcmxpbmUgb3IsIHdoZW4gW2Nsb2NraW5nXSBwdXRzIGl0IDkwwrAgZnJvbSB0aGUga2V5d2F5LCBhcyBhIGhpZGRlbiBib3JlLgogKiBUaGUgc3R5bGUgY2hhbmdlcyB0aGUgZHJhd2luZyBvbmx5OyBldmVyeSBvdGhlciBydWxlIGJlbG93IGhvbGRzIGZvciBib3RoLgogKgogKiBVbml0czogKiptbSoqIChtaWxsaW1ldGVycykuIEdlb21ldHJ5IGlzIG1lYXN1cmVkIEFGVCDihpIgRldELgogKgogKiBUaGlzIGlzIGEgKipwdXJlIHJlZmVyZW5jZSBmZWF0dXJlKio6CiAqIC0gSXQgbmV2ZXIgY29udHJpYnV0ZXMgdG8gb3ZlcmFsbCBsZW5ndGggLyBjb3ZlcmFnZSAoYGNvdmVyYWdlRW5kTW1gIGlnbm9yZXMgaXQpLgogKiAtIEl0IG5ldmVyIHNwbGl0cyBib2RpZXMgYW5kIG5ldmVyIGNvbGxpZGVzIHdpdGggb3RoZXIgY29tcG9uZW50cy4KICogLSBJdCBpcyByZW5kZXJlZCB3aGVyZXZlciB0aGUgc2hhZnQgaXMgZHJhd24sIGxpa2UgYW55IG90aGVyIGNvbXBvbmVudC4KICoKICogQHByb3BlcnR5IGlkIFN0YWJsZSBpZGVudGlmaWVyLgogKiBAcHJvcGVydHkgc3RhcnRGcm9tQWZ0TW0gUGh5c2ljYWwgcG9zaXRpb24gKGZyb20gQUZUKSBvZiB0aGUgKipmaXJzdCoqIGN1dG91dCdzIGNlbnRlci4KICogQHByb3BlcnR5IGhvbGVEaWFNbSBEaWFtZXRlciBvZiBlYWNoIGN1dG91dC4KICogQHByb3BlcnR5IGNvdW50IE51bWJlciBvZiBjdXRvdXRzIGluIHRoZSByb3cgKOKJpSAxLCB1c2VyLWRlZmluZWQgcGVyIGN1c3RvbSBidWlsZCkuCiAqIEBwcm9wZXJ0eSBzcGFjaW5nTW0gQXhpYWwgY2VudGVyLXRvLWNlbnRlciBwaXRjaCBiZXR3ZWVuIGFkamFjZW50IGN1dG91dHMgKHVzZWQgd2hlbiBjb3VudCA+IDEpLgogKiBAcHJvcGVydHkgdGhyb3VnaCBUcnVlID0gdGhyb3VnaC1ob2xlOyBmYWxzZSA9IGJsaW5kIChzZWUgW2RlcHRoTW1dKS4KICogQHByb3BlcnR5IGRlcHRoTW0gQmxpbmQgZGVwdGg7IGlnbm9yZWQgd2hlbiBbdGhyb3VnaF0gaXMgdHJ1ZS4KICogQHByb3BlcnR5IGF1dGhvcmVkUmVmZXJlbmNlIEFGVCBvciBGV0QgcmVmZXJlbmNlIHVzZWQgZm9yIGF1dGhvcmluZyBkaXNwbGF5IChkZWZhdWx0cyBGV0QpLgogKiBAcHJvcGVydHkgaG9sZVN0eWxlIFtCb2x0SG9sZVN0eWxlLlNFQU1dIChkZWZhdWx0IOKAlCBldmVyeSByb3cgc2F2ZWQgYmVmb3JlIHRoZSBzdHlsZQogKiAgIGV4aXN0ZWQgaXMgYSBzZWFtIGN1dG91dCkgb3IgW0JvbHRIb2xlU3R5bGUuQ1JPU1NdLiBEcmF3LW9ubHk7IHNlZSB0aGUgZW51bS4KICogQHByb3BlcnR5IGNsb2NraW5nIEFuZ3VsYXIgcG9zaXRpb24gb2YgYSBDUk9TUyBob2xlIHJlbGF0aXZlIHRvIHRoZSBrZXl3YXkgKGRlZmF1bHQgOTDCsCk7CiAqICAgaWdub3JlZCBmb3IgU0VBTS4gRHJhdyArIGZvb3RlciB0ZXh0IG9ubHk7IHNlZSBbQm9sdEhvbGVDbG9ja2luZ10uCiAqIEBwcm9wZXJ0eSBzaG93RGltZW5zaW9uUmFpbCBPcHQtaW4gcGVyLWNhcmQgZGltZW5zaW9uIHJhaWwgKG9mZiBieSBkZWZhdWx0KTogT05FIHNwYW4gb24KICogICB0aGUgc2NoZW1hdGljIGFuZCBjb25zb2xpZGF0ZWQgc2hlZXRzLCBmcm9tIHRoZSBbYXV0aG9yZWRSZWZlcmVuY2VdIHNoYWZ0IGVuZCB0byB0aGUKICogICBuZWFyZXN0IGhvbGUgY2VudGVyLCBsYWJlbGxlZCBbYXV0aG9yZWRDZW50ZXJNbV0uIERyYXctb25seS4KICogQHByb3BlcnR5IGxhYmVsIE9wdGlvbmFsIHVzZXItZGVmaW5lZCBsYWJlbCAobm90IHVzZWQgZm9yIGdlb21ldHJ5KS4KICovCkBTZXJpYWxpemFibGUKQE9wdEluKEV4cGVyaW1lbnRhbFNlcmlhbGl6YXRpb25BcGk6OmNsYXNzKQpkYXRhIGNsYXNzIENvdXBsZXJCb2x0U2xvdCgKICAgIG92ZXJyaWRlIHZhbCBpZDogU3RyaW5nID0gcmFuZG9tVXVpZFN0cmluZygpLAogICAgb3ZlcnJpZGUgdmFsIHN0YXJ0RnJvbUFmdE1tOiBGbG9hdCA9IDBmLAogICAgdmFsIGhvbGVEaWFNbTogRmxvYXQgPSAwZiwKICAgIHZhbCBjb3VudDogSW50ID0gMSwKICAgIHZhbCBzcGFjaW5nTW06IEZsb2F0ID0gMGYsCiAgICB2YWwgdGhyb3VnaDogQm9vbGVhbiA9IHRydWUsCiAgICB2YWwgZGVwdGhNbTogRmxvYXQgPSAwZiwKICAgIHZhbCBhdXRob3JlZFJlZmVyZW5jZTogU2xvdEF1dGhvcmVkUmVmZXJlbmNlID0gU2xvdEF1dGhvcmVkUmVmZXJlbmNlLkZXRCwKICAgIHZhbCBob2xlU3R5bGU6IEJvbHRIb2xlU3R5bGUgPSBCb2x0SG9sZVN0eWxlLlNFQU0sCiAgICB2YWwgY2xvY2tpbmc6IEJvbHRIb2xlQ2xvY2tpbmcgPSBCb2x0SG9sZUNsb2NraW5nLkRFR185MCwKICAgIEBKc29uTmFtZXMoInNob3dEaW1lbnNpb25SYWlsIiwgInNob3dSYWlsIikKICAgIHZhbCBzaG93RGltZW5zaW9uUmFpbDogQm9vbGVhbiA9IGZhbHNlLAogICAgdmFsIGxhYmVsOiBTdHJpbmc/ID0gbnVsbCwKKSA6IFNlZ21lbnQgewoKICAgIC8qKgogICAgICogQXhpYWwgZm9vdHByaW50IG9mIHRoZSB3aG9sZSBjdXRvdXQgcm93OiBmcm9tIHRoZSBmaXJzdCBjdXRvdXQgY2VudGVyIHRvIHRoZSBsYXN0LAogICAgICogcGFkZGVkIGJ5IG9uZSBob2xlIHJhZGl1cyBlYWNoIHNpZGUuIFVzZWQgb25seSBmb3IgbGF5b3V0LXdpbmRvdyBzaXppbmcgYW5kIGxpc3QKICAgICAqIG9yZGVyaW5nIOKAlCAqKm5ldmVyKiogZm9yIE9BTC9jb3ZlcmFnZSAodGhpcyBmZWF0dXJlIGlzIGV4Y2x1ZGVkIGZyb20gdGhvc2UpLgogICAgICovCiAgICBvdmVycmlkZSB2YWwgbGVuZ3RoTW06IEZsb2F0CiAgICAgICAgZ2V0KCkgPSAoY291bnQgLSAxKS5jb2VyY2VBdExlYXN0KDApICogc3BhY2luZ01tICsgaG9sZURpYU1tCgogICAgLyoqIENlbnRlciBwb3NpdGlvbiAoZnJvbSBBRlQpIG9mIGN1dG91dCBbaV0gKDAtYmFzZWQpLiAqLwogICAgZnVuIGNlbnRlck1tQXQoaTogSW50KTogRmxvYXQgPSBzdGFydEZyb21BZnRNbSArIGkuY29lcmNlQXRMZWFzdCgwKSAqIHNwYWNpbmdNbQoKICAgIC8qKiBUcnVlIHdoZW4gdGhpcyByb3cgZHJhd3MgYXMgYSBjcm9zcy1kcmlsbGVkIGhvbGUgd2hvc2UgYm9yZSBpcyBoaWRkZW4gYmVoaW5kIHRoZSBzdXJmYWNlLiAqLwogICAgdmFsIGlzSGlkZGVuQ3Jvc3NCb3JlOiBCb29sZWFuCiAgICAgICAgZ2V0KCkgPSBob2xlU3R5bGUgPT0gQm9sdEhvbGVTdHlsZS5DUk9TUyAmJiBjbG9ja2luZyA9PSBCb2x0SG9sZUNsb2NraW5nLkRFR185MAoKICAgIC8qKgogICAgICogVGhlIGRpc3RhbmNlIHRoZSByb3cgd2FzIEFVVEhPUkVEIHdpdGg6IGZyb20gdGhlIFthdXRob3JlZFJlZmVyZW5jZV0gZmFjZSB0byB0aGUgbmVhcmVzdAogICAgICogaG9sZSBjZW50ZXIg4oCUIHRoZSBmd2QtbW9zdCBjZW50ZXIgbWVhc3VyZWQgZnJvbSB0aGUgRldEIGZhY2UsIG9yIHRoZSBhZnQtbW9zdCBmcm9tIEFGVC4KICAgICAqIFRoZSB2YWx1ZSB0aGUgY2FyZCBzaG93cyBhbmQgdGhlIGZvb3RlciBwcmludHM7IHRoZSBzdG9yZWQgW3N0YXJ0RnJvbUFmdE1tXSBuZXZlciBtb3Zlcy4KICAgICAqLwogICAgZnVuIGF1dGhvcmVkQ2VudGVyTW0ob3ZlcmFsbExlbmd0aE1tOiBGbG9hdCk6IEZsb2F0ID0KICAgICAgICBpZiAoYXV0aG9yZWRSZWZlcmVuY2UgPT0gU2xvdEF1dGhvcmVkUmVmZXJlbmNlLkZXRCkgewogICAgICAgICAgICBvdmVyYWxsTGVuZ3RoTW0gLSBjZW50ZXJNbUF0KGNvdW50IC0gMSkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBzdGFydEZyb21BZnRNbQogICAgICAgIH0KfQoKLyoqIEJhc2ljIGludmFyaWFudHM6IG5vbi1uZWdhdGl2ZSBmaWVsZHMsIGF0IGxlYXN0IG9uZSBjdXRvdXQsIGFsbCBjZW50ZXJzIHdpdGhpbiB0aGUgc2hhZnQuICovCmZ1biBDb3VwbGVyQm9sdFNsb3QuaXNWYWxpZChvdmVyYWxsTGVuZ3RoTW06IEZsb2F0KTogQm9vbGVhbiB7CiAgICBpZiAoc3RhcnRGcm9tQWZ0TW0gPCAwZiB8fCBob2xlRGlhTW0gPCAwZiB8fCBzcGFjaW5nTW0gPCAwZiB8fCBjb3VudCA8IDEpIHJldHVybiBmYWxzZQogICAgdmFsIGxhc3RDZW50ZXIgPSBjZW50ZXJNbUF0KGNvdW50IC0gMSkKICAgIHJldHVybiBzdGFydEZyb21BZnRNbSAtIGhvbGVEaWFNbSAqIDAuNWYgPj0gLTFlLTNmICYmCiAgICAgICAgbGFzdENlbnRlciArIGhvbGVEaWFNbSAqIDAuNWYgPD0gb3ZlcmFsbExlbmd0aE1tICsgMWUtM2YKfQo=
+// shared/src/commonMain/kotlin/com/android/shaftschematic/model/CouplerBoltSlot.kt
+package com.android.shaftschematic.model
+
+import kotlinx.serialization.ExperimentalSerializationApi
+import kotlinx.serialization.Serializable
+import kotlinx.serialization.json.JsonNames
+import com.android.shaftschematic.util.randomUuidString
+
+/** Authoring reference for a coupler bolt slot's axial position (UI display only). */
+enum class SlotAuthoredReference { AFT, FWD }
+
+/**
+ * What kind of hole a coupler bolt row is — a DRAWING distinction only. Position, hole Ø,
+ * count, spacing, bounds and the reference-only posture are identical for both.
+ *
+ * - [SEAM]: the muff-coupler cutout — a radial hole on the shaft's outer surface, half in the
+ *   shaft and half in the coupling sleeve. Drawn as a circle straddling the outline, top and
+ *   bottom.
+ * - [CROSS]: a cross-drilled bolt hole straight through the shaft on a diameter — the plain
+ *   coupling end with no taper, just a bolt hole located from the end of the shaft to the
+ *   hole's center (on-device request). Drawn as ONE circle on the shaft centerline, the hole
+ *   as it is seen on the near surface in plan view.
+ */
+enum class BoltHoleStyle { SEAM, CROSS }
+
+/**
+ * Where a cross-drilled hole sits around the shaft relative to the keyway — read ONLY for
+ * [BoltHoleStyle.CROSS]; a seam cutout is on the surface by definition. Drawing + footer
+ * text only, no geometric effect (the keyway-clocking-note posture).
+ *
+ * - [DEG_90]: the hole is 90° from the keyway — the default, because a coupling bolt in line
+ *   with the keyway would pass through the key; this is the configuration reported from the
+ *   floor. The keyway draws face-on, so the hole's axis lies in the page and the bore shows as
+ *   HIDDEN (dashed) lines across the shaft, one hole width apart.
+ * - [IN_LINE]: the hole is on the keyway's own side (or opposite it); its axis faces the
+ *   viewer and it draws as ONE circle on the centerline.
+ */
+enum class BoltHoleClocking { IN_LINE, DEG_90 }
+
+/**
+ * Coupler bolt slot(s): one axial **row** of radial bolt holes at a coupler location. A
+ * [BoltHoleStyle.SEAM] row is the muff-coupler cutout — the physical hole sits on the shaft's
+ * outer surface, half in the shaft, half in the coupling sleeve — so on the side-view
+ * schematic each cutout renders as a circle straddling the shaft outline. A
+ * [BoltHoleStyle.CROSS] row is cross-drilled through the shaft and renders either as one
+ * circle on the centerline or, when [clocking] puts it 90° from the keyway, as a hidden bore.
+ * The style changes the drawing only; every other rule below holds for both.
+ *
+ * Units: **mm** (millimeters). Geometry is measured AFT → FWD.
+ *
+ * This is a **pure reference feature**:
+ * - It never contributes to overall length / coverage (`coverageEndMm` ignores it).
+ * - It never splits bodies and never collides with other components.
+ * - It is rendered wherever the shaft is drawn, like any other component.
+ *
+ * @property id Stable identifier.
+ * @property startFromAftMm Physical position (from AFT) of the **first** cutout's center.
+ * @property holeDiaMm Diameter of each cutout.
+ * @property count Number of cutouts in the row (≥ 1, user-defined per custom build).
+ * @property spacingMm Axial center-to-center pitch between adjacent cutouts (used when count > 1).
+ * @property through True = through-hole; false = blind (see [depthMm]).
+ * @property depthMm Blind depth; ignored when [through] is true.
+ * @property authoredReference AFT or FWD reference used for authoring display (defaults FWD).
+ * @property holeStyle [BoltHoleStyle.SEAM] (default — every row saved before the style
+ *   existed is a seam cutout) or [BoltHoleStyle.CROSS]. Draw-only; see the enum.
+ * @property clocking Angular position of a CROSS hole relative to the keyway (default 90°);
+ *   ignored for SEAM. Draw + footer text only; see [BoltHoleClocking].
+ * @property showDimensionRail Opt-in per-card dimension rail (off by default): ONE span on
+ *   the schematic and consolidated sheets, from the [authoredReference] shaft end to the
+ *   nearest hole center, labelled [authoredCenterMm]. Draw-only.
+ * @property label Optional user-defined label (not used for geometry).
+ */
+@Serializable
+@OptIn(ExperimentalSerializationApi::class)
+data class CouplerBoltSlot(
+    override val id: String = randomUuidString(),
+    override val startFromAftMm: Float = 0f,
+    val holeDiaMm: Float = 0f,
+    val count: Int = 1,
+    val spacingMm: Float = 0f,
+    val through: Boolean = true,
+    val depthMm: Float = 0f,
+    val authoredReference: SlotAuthoredReference = SlotAuthoredReference.FWD,
+    val holeStyle: BoltHoleStyle = BoltHoleStyle.SEAM,
+    val clocking: BoltHoleClocking = BoltHoleClocking.DEG_90,
+    @JsonNames("showDimensionRail", "showRail")
+    val showDimensionRail: Boolean = false,
+    val label: String? = null,
+) : Segment {
+
+    /**
+     * Axial footprint of the whole cutout row: from the first cutout center to the last,
+     * padded by one hole radius each side. Used only for layout-window sizing and list
+     * ordering — **never** for OAL/coverage (this feature is excluded from those).
+     */
+    override val lengthMm: Float
+        get() = (count - 1).coerceAtLeast(0) * spacingMm + holeDiaMm
+
+    /** Center position (from AFT) of cutout [i] (0-based). */
+    fun centerMmAt(i: Int): Float = startFromAftMm + i.coerceAtLeast(0) * spacingMm
+
+    /** True when this row draws as a cross-drilled hole whose bore is hidden behind the surface. */
+    val isHiddenCrossBore: Boolean
+        get() = holeStyle == BoltHoleStyle.CROSS && clocking == BoltHoleClocking.DEG_90
+
+    /**
+     * The distance the row was AUTHORED with: from the [authoredReference] face to the nearest
+     * hole center — the fwd-most center measured from the FWD face, or the aft-most from AFT.
+     * The value the card shows and the footer prints; the stored [startFromAftMm] never moves.
+     */
+    fun authoredCenterMm(overallLengthMm: Float): Float =
+        if (authoredReference == SlotAuthoredReference.FWD) {
+            overallLengthMm - centerMmAt(count - 1)
+        } else {
+            startFromAftMm
+        }
+}
+
+/** Basic invariants: non-negative fields, at least one cutout, all centers within the shaft. */
+fun CouplerBoltSlot.isValid(overallLengthMm: Float): Boolean {
+    if (startFromAftMm < 0f || holeDiaMm < 0f || spacingMm < 0f || count < 1) return false
+    val lastCenter = centerMmAt(count - 1)
+    return startFromAftMm - holeDiaMm * 0.5f >= -1e-3f &&
+        lastCenter + holeDiaMm * 0.5f <= overallLengthMm + 1e-3f
+}

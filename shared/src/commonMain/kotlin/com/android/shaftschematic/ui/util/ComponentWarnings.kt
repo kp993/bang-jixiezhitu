@@ -1,1 +1,260 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS51dGlsCgppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuQm9keQppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuTGluZXIKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLlNoYWZ0U3BlYwppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuVGFwZXIKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLlRocmVhZHMKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLm1heERpYU1tCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5wZGYuZm9ybWF0TGVuV2l0aFVuaXQKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnV0aWwuVW5pdFN5c3RlbQppbXBvcnQga290bGluLm1hdGguYWJzCgovKioKICogTm9uLWJsb2NraW5nIChhZHZpc29yeSkgd2FybmluZyBzdHJpbmdzIGZvciBzaGFmdCBjb21wb25lbnRzLgogKgogKiBUaGVzZSBhcmUgKipwdXJlKiogZnVuY3Rpb25zIOKAlCB0aGV5IHJlYWQgbW9kZWwgc3RhdGUgYW5kIHJldHVybiBodW1hbi1yZWFkYWJsZSBzdHJpbmdzLgogKiBUaGV5IG5ldmVyIGdhdGUgZXhwb3J0ICh0aGF0IGlzIGBibG9ja2luZ0V4cG9ydEVycm9yKClgIGluIGB1aS9uYXYvUGRmRXhwb3J0Um91dGUua3RgKSwKICogbmV2ZXIgYWZmZWN0IGdlb21ldHJ5L09BTC9jb2xsaXNpb24sIGFuZCBuZXZlciBtdXRhdGUgdGhlIHNwZWMuIFNlZQogKiBgZG9jcy9WQUxJREFUSU9OX1JVTEVTLm1kYCDCpzPigJM0LgogKgogKiBUaGUgcnVsZXMgc2VlIG9ubHkgKipzdG9yZWQqKiBjb21wb25lbnRzLiBBdXRvLWJvZGllcyBhcmUgZGVyaXZlZCBhdCByZXNvbHZlIHRpbWUgYW5kIGFyZQogKiBpbnRlbnRpb25hbGx5IGludmlzaWJsZSBoZXJlLiBFeGNsdWRlZCB0aHJlYWRzIChgZXhjbHVkZUZyb21PQUxgKSBhcmUgc2tpcHBlZCBldmVyeXdoZXJlLgogKi8KCi8qKiBBeGlhbCBzbG9wIHdpdGhpbiB3aGljaCB0d28gY29tcG9uZW50IGZhY2VzIGFyZSB0cmVhdGVkIGFzIGFidXR0aW5nLiAqLwpwcml2YXRlIGNvbnN0IHZhbCBBREpBQ0VOQ1lfRVBTX01NID0gMC41ZgoKLyoqIFNlZ21lbnRzIHRoaXMgc2hvcnQgKGluIG1tKSBnZXQgYSAidmVyeSBzaG9ydCBzZWdtZW50IiBhZHZpc29yeS4gKi8KcHJpdmF0ZSBjb25zdCB2YWwgU0hPUlRfU0VHTUVOVF9NTSA9IDFmCgovKiogQWRqYWNlbnQtYm9keSDDmCByYXRpbyAobWF4L21pbikgYWJvdmUgd2hpY2ggYSBkaXNjb250aW51aXR5IGlzIGZsYWdnZWQuICovCnByaXZhdGUgY29uc3QgdmFsIEJPRFlfU1RFUF9XQVJOX1JBVElPID0gMS41ZgoKLyoqCiAqIFByb3Zpc2lvbmFsIHNhbml0eSBjZWlsaW5nIG9uIGEgc3RvcmVkIGNvbXBvbmVudCdzIGF4aWFsIGxlbmd0aCAobW0pLCBhYm92ZSB3aGljaCBhCiAqIHZhbHVlIHJlYWRzIGFzIGEgZmF0LWZpbmdlcmVkIHR5cG8gcmF0aGVyIHRoYW4gYSByZWFsIHNoYWZ0ICh+NTAgZnQpLiBDaG9zZW4gd2l0aG91dCBzaG9wCiAqIGlucHV0IOKAlCBzYW1lIHBvc3R1cmUgYXMgW0JPRFlfU1RFUF9XQVJOX1JBVElPXSBhbmQgW1NIT1JUX1NFR01FTlRfTU1dLCBib3RoIHVuZGVyIHJldmlldwogKiBwZXIgYFRPRE8ubWRgIMKnMi4yLiBBZHZpc29yeSBvbmx5OiBpdCBuZXZlciBjbGFtcHMgb3IgcmV3cml0ZXMgdGhlIHR5cGVkIHZhbHVlLgogKi8KcHJpdmF0ZSBjb25zdCB2YWwgU0FOSVRZX01BWF9DT01QT05FTlRfTEVOR1RIX01NID0gMTVfMDAwZgoKLyoqCiAqIFByb3Zpc2lvbmFsIHNhbml0eSBjZWlsaW5nIG9uIGFueSBjb21wb25lbnQgZGlhbWV0ZXIgZmllbGQgKG1tKSwgYWJvdmUgd2hpY2ggYSB2YWx1ZQogKiByZWFkcyBhcyBhIGZhdC1maW5nZXJlZCB0eXBvIHJhdGhlciB0aGFuIGEgcmVhbCBzaGFmdCAofjQwIGluKS4gU2FtZSBwb3N0dXJlIGFuZCBjYXZlYXRzCiAqIGFzIFtTQU5JVFlfTUFYX0NPTVBPTkVOVF9MRU5HVEhfTU1dLgogKi8KcHJpdmF0ZSBjb25zdCB2YWwgU0FOSVRZX01BWF9ESUFfTU0gPSAxXzAwMGYKCi8qKgogKiBBeGlhbCBzbG9wIGFic29yYmluZyBmbG9hdCByb3VuZC10cmlwIG5vaXNlIGluIHRoZSBzaGFmdC1zcGFuIGJvdW5kcyBjb21wYXJpc29uLiBBIGBGbG9hdGAKICogc3RhcnQgb24gYSA5IG0gc2hhZnQgcmVzb2x2ZXMgdG8gYWJvdXQgMC4wMDEgbW0sIHNvIGEgc2xvcCBvZiBleGFjdGx5IHRoYXQgbGV0IGEKICogb25lLXVuaXQgcm91bmRpbmcgb2YgYHN0YXJ0ICsgbGVuZ3RoYCBwYXN0IHRoZSBPQUwgbGlnaHQgdGhlICJwYXN0IHRoZSBzaGFmdCBlbmQiIHdhcm5pbmcgb24KICogYSB0YXBlciBhdXRob3JlZCBmbHVzaCB3aXRoIHRoZSBGV0QgZmFjZSAob24tZGV2aWNlIHJlcG9ydCkuIDAuMDEgbW0gaXMgYSBodW5kcmVkdGggb2YgdGhlCiAqIGZpbmVzdCB2YWx1ZSBhbnlvbmUgdHlwZXMgYW5kIHN0aWxsIGZhciBiZWxvdyBhbnl0aGluZyBtZWFzdXJhYmxlIG9uIHRoZSBzaGFmdC4KICovCmNvbnN0IHZhbCBCT1VORFNfRVBTX01NID0gMWUtMmYKCnByaXZhdGUgY29uc3QgdmFsIFNIT1JUX1NFR01FTlRfTVNHID0gIlZlcnkgc2hvcnQgc2VnbWVudCAoPCAxIG1tKSIKcHJpdmF0ZSBjb25zdCB2YWwgTEVOR1RIX1NBTklUWV9NU0cgPSAiTGVuZ3RoIGV4Y2VlZHMgMTUgbSDigJQgY2hlY2sgZm9yIGEgdHlwbyIKcHJpdmF0ZSBjb25zdCB2YWwgRElBX1NBTklUWV9NU0cgPSAiRGlhbWV0ZXIgZXhjZWVkcyAxIG0g4oCUIGNoZWNrIGZvciBhIHR5cG8iCi8qKiBBZHZpc29yeTogYSB0aHJlYWQgcmVsaWVmJ3Mgw5ggYXQgb3IgYWJvdmUgdGhlIHRocmVhZCdzIG1ham9yIMOYLiAqLwpjb25zdCB2YWwgVEhSRUFEX1JFTElFRl9ESUFfTVNHID0gIlJlbGllZiDDmCBtdXN0IGJlIGJlbG93IHRoZSB0aHJlYWQgw5giCi8qKiBBZHZpc29yeTogYSB0aHJlYWQgcmVsaWVmIGFzIGxvbmcgYXMgb3IgbG9uZ2VyIHRoYW4gdGhlIHRocmVhZCBpdHNlbGYuICovCmNvbnN0IHZhbCBUSFJFQURfUkVMSUVGX0xFTl9NU0cgPSAiUmVsaWVmIGxvbmdlciB0aGFuIHRoZSB0aHJlYWQiCgovKiDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIAKICogU2hhZnQtc3BhbiBib3VuZHMg4oCUIE9ORSBjb21wYXJpc29uIGJlaGluZCB0d28gc3VyZmFjZXMKICog4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSAICovCgovKioKICogVHJ1ZSB3aGVuIHRoZSBzcGFuIFtzdGFydE1tXSDigKYgW3N0YXJ0TW1dICsgW2xlbmd0aE1tXSBsZWF2ZXMgdGhlIGF1dGhvcmVkIHNoYWZ0IHNwYW4uCiAqCiAqIFRoaXMgaXMgdGhlICoqb25seSoqIGltcGxlbWVudGF0aW9uIG9mIHRoYXQgY29tcGFyaXNvbi4gVGhlIGFkZCBkaWFsb2dzJyBwcmUtc3VibWl0IHdhcm5pbmcKICogKFtvdXRzaWRlU2hhZnRTcGFuTWVzc2FnZV0sIHJlYWNoZWQgdGhyb3VnaCBgY29sbGVjdEFkZFdhcm5pbmdzYCkgYW5kIHRoZSBjYXJvdXNlbCBjYXJkcycKICogcGFzdC1PQUwgY2hpcCAoW3Bhc3RTaGFmdEVuZE1lc3NhZ2VdKSBib3RoIHJlYWQgaXQsIHNvIHRoZSB0d28gc3VyZmFjZXMgY2Fubm90IGRyaWZ0IGFwYXJ0CiAqIG9uIHdoYXQgY291bnRzIGFzIG91dHNpZGUuCiAqCiAqIEFuIGBvdmVyYWxsTGVuZ3RoTW1gIG9mIDAgbWVhbnMgIm5vdCB0eXBlZCB5ZXQiLCBub3QgInplcm8tbGVuZ3RoIHNoYWZ0IiDigJQgdGhlcmUgaXMgbm8gc3BhbgogKiB0byBmYWxsIG91dHNpZGUgb2YsIHNvIHRoZSBjaGVjayBzdGF5cyBzaWxlbnQgdW50aWwgYSBsZW5ndGggaXMgYXV0aG9yZWQuCiAqCiAqIEFkdmlzb3J5IG9ubHkuIE92ZXJzaXplIGlzIGEgbGVnYWwgc3RhdGUgKGBkb2NzL2NvbnRyYWN0cy9PdmVyYWxsTGVuZ3RoLm1kYCk6IG5vdGhpbmcgaGVyZQogKiBjbGFtcHMgYSBzdG9yZWQgdmFsdWUsIGJsb2NrcyBhIGNvbW1pdCwgb3IgZ2F0ZXMgZXhwb3J0LgogKi8KZnVuIG91dHNpZGVTaGFmdFNwYW4oc3BlYzogU2hhZnRTcGVjLCBzdGFydE1tOiBGbG9hdCwgbGVuZ3RoTW06IEZsb2F0KTogQm9vbGVhbiA9CiAgICBzcGVjLm92ZXJhbGxMZW5ndGhNbSA+IDBmICYmCiAgICAgICAgKHN0YXJ0c0JlZm9yZUFmdEVuZChzdGFydE1tKSB8fCBlbmRzUGFzdE9hbChzcGVjLCBzdGFydE1tLCBsZW5ndGhNbSkpCgovKioKICogVGhlIG92ZXJhbGwgbGVuZ3RoIHJlbmRlcmVkIHRoZSB3YXkgYm90aCBib3VuZHMgbWVzc2FnZXMgcHJpbnQgaXQg4oCUIGluIHRoZSBkb2N1bWVudCdzCiAqIGRpc3BsYXkgW3VuaXRdIHRocm91Z2ggdGhlIGZvb3RlcidzIG93biBsZW5ndGggZm9ybWF0dGVyLCBzbyBhbiBpbmNoIGRyYXdpbmcgcmVhZHMKICogYE9BTCAxMjAiYCByYXRoZXIgdGhhbiB0aGUgY2Fub25pY2FsIGAzMDQ4IG1tYCAob24tZGV2aWNlIHJlcG9ydDogdGhlIHdhcm5pbmcgcXVvdGVkCiAqIG1pbGxpbWV0ZXJzIG9uIGFuIGluY2ggZG9jdW1lbnQpLgogKi8KcHJpdmF0ZSBmdW4gb2FsVGV4dChzcGVjOiBTaGFmdFNwZWMsIHVuaXQ6IFVuaXRTeXN0ZW0pOiBTdHJpbmcgPQogICAgZm9ybWF0TGVuV2l0aFVuaXQoc3BlYy5vdmVyYWxsTGVuZ3RoTW0udG9Eb3VibGUoKSwgdW5pdCkKCi8qKiBBZGQtZGlhbG9nIHBocmFzaW5nIG9mIFtvdXRzaWRlU2hhZnRTcGFuXSDigJQgYSBjb21wb25lbnQgdGhhdCBpcyBub3QgcGxhY2VkIHlldC4gKi8KZnVuIG91dHNpZGVTaGFmdFNwYW5NZXNzYWdlKHNwZWM6IFNoYWZ0U3BlYywgc3RhcnRNbTogRmxvYXQsIGxlbmd0aE1tOiBGbG9hdCwgdW5pdDogVW5pdFN5c3RlbSk6IFN0cmluZz8gPQogICAgaWYgKG91dHNpZGVTaGFmdFNwYW4oc3BlYywgc3RhcnRNbSwgbGVuZ3RoTW0pKSAiRmFsbHMgb3V0c2lkZSBzaGFmdCBzcGFuIChPQUwgJHtvYWxUZXh0KHNwZWMsIHVuaXQpfSkiCiAgICBlbHNlIG51bGwKCi8qKgogKiBDYXJvdXNlbC1jYXJkIHBocmFzaW5nIG9mIFtvdXRzaWRlU2hhZnRTcGFuXSDigJQgYSBjb21wb25lbnQgdGhhdCBhbHJlYWR5IGV4aXN0cyBhbmQgd2hvc2UKICogZWRpdCBjb21taXR0ZWQgdmVyYmF0aW0uIFRoZSB3b3JkaW5nIG5hbWVzIHRoZSBFTkQgaXQgcnVucyBwYXN0OiAicGFzdCB0aGUgQUZUIGVuZCIgZm9yIGEKICogc3BhbiB0aGF0IHN0YXJ0cyBiZWZvcmUgMCwgInBhc3Qgc2hhZnQgbGVuZ3RoIiBmb3Igb25lIHRoYXQgcnVucyBiZXlvbmQgdGhlIE9BTCAoYm90aCBsaW5lcwogKiB3aGVuIGl0IGRvZXMgYm90aCkuICJQYXN0IHNoYWZ0IGxlbmd0aCIgZm9yIGEgcGFydCBoYW5naW5nIG9mZiB0aGUgQUZUIGVuZCByZWFkIGFzIHdyb25nIOKAlAogKiBub3RoaW5nIHRoZXJlIGlzIGxvbmdlciB0aGFuIHRoZSBzaGFmdCAoZW11bGF0b3IgUUEpLiBUaGUgY29tcGFyaXNvbiBpcyB0aGUgZGlhbG9nJ3MuCiAqLwpmdW4gcGFzdFNoYWZ0RW5kTWVzc2FnZShzcGVjOiBTaGFmdFNwZWMsIHN0YXJ0TW06IEZsb2F0LCBsZW5ndGhNbTogRmxvYXQsIHVuaXQ6IFVuaXRTeXN0ZW0pOiBTdHJpbmc/IHsKICAgIGlmICghb3V0c2lkZVNoYWZ0U3BhbihzcGVjLCBzdGFydE1tLCBsZW5ndGhNbSkpIHJldHVybiBudWxsCiAgICB2YWwgbGluZXMgPSBidWlsZExpc3QgewogICAgICAgIGlmIChzdGFydHNCZWZvcmVBZnRFbmQoc3RhcnRNbSkpIGFkZChQQVNUX0FGVF9FTkRfQ0FSRF9NU0cpCiAgICAgICAgaWYgKGVuZHNQYXN0T2FsKHNwZWMsIHN0YXJ0TW0sIGxlbmd0aE1tKSkgYWRkKCJFeHRlbmRzIHBhc3Qgc2hhZnQgbGVuZ3RoIChPQUwgJHtvYWxUZXh0KHNwZWMsIHVuaXQpfSkiKQogICAgfQogICAgcmV0dXJuIGxpbmVzLmpvaW5Ub1N0cmluZygiOyAiKQp9CgovKiogVGhlIGNhcmQgY2hpcCBmb3IgYSBjb21wb25lbnQgdGhhdCBzdGFydHMgYmVmb3JlIHRoZSBBRlQgZmFjZS4gKi8KaW50ZXJuYWwgY29uc3QgdmFsIFBBU1RfQUZUX0VORF9DQVJEX01TRyA9ICJFeHRlbmRzIHBhc3QgdGhlIEFGVCBlbmQgb2YgdGhlIHNoYWZ0IgoKLyoqCiAqIFRoZSBBRlQgaGFsZiBvZiBbb3V0c2lkZVNoYWZ0U3Bhbl0g4oCUIHRoZSBzcGFuIHN0YXJ0cyBiZWZvcmUgdGhlIEFGVCBmYWNlLiBUaGUgdHdvIGhhbHZlcyBhcmUKICogdGhlIGNvbXBhcmlzb24gaXRzZWxmLCBub3QgY29waWVzIG9mIGl0OiBbb3V0c2lkZVNoYWZ0U3Bhbl0gaXMgdGhlaXIgT1IsIGFuZCB0aGUgYmFubmVyIGFuZCB0aGUKICogY2FyZCBjaGlwIHJlYWQgdGhlIGhhbHZlcyBvbmx5IHRvIE5BTUUgdGhlIGVuZC4KICovCmludGVybmFsIGZ1biBzdGFydHNCZWZvcmVBZnRFbmQoc3RhcnRNbTogRmxvYXQpOiBCb29sZWFuID0gc3RhcnRNbSA8IC1CT1VORFNfRVBTX01NCgovKiogVGhlIEZXRCBoYWxmIG9mIFtvdXRzaWRlU2hhZnRTcGFuXTogdGhlIHNwYW4gcnVucyBiZXlvbmQgdGhlIE9BTC4gKi8KaW50ZXJuYWwgZnVuIGVuZHNQYXN0T2FsKHNwZWM6IFNoYWZ0U3BlYywgc3RhcnRNbTogRmxvYXQsIGxlbmd0aE1tOiBGbG9hdCk6IEJvb2xlYW4gPQogICAgc3RhcnRNbSArIGxlbmd0aE1tID4gc3BlYy5vdmVyYWxsTGVuZ3RoTW0gKyBCT1VORFNfRVBTX01NCgovKiogVHJ1ZSBmb3IgYSBwb3NpdGl2ZSBsZW5ndGggYXQgb3IgYmVsb3cgdGhlIHNob3J0LXNlZ21lbnQgdGhyZXNob2xkICgwIGV4Y2x1ZGVkKS4gKi8KaW50ZXJuYWwgZnVuIGlzU2hvcnRTZWdtZW50KGxlbmd0aE1tOiBGbG9hdCk6IEJvb2xlYW4gPQogICAgbGVuZ3RoTW0gaW4gRmxvYXQuTUlOX1ZBTFVFLi5TSE9SVF9TRUdNRU5UX01NCgovKiogVHJ1ZSB3aGVuIFtsZW5ndGhNbV0gZXhjZWVkcyB0aGUgaW1wbGF1c2libGUtbGVuZ3RoIHNhbml0eSBjZWlsaW5nLiAqLwpwcml2YXRlIGZ1biBpc0ltcGxhdXNpYmx5TG9uZyhsZW5ndGhNbTogRmxvYXQpOiBCb29sZWFuID0gbGVuZ3RoTW0gPiBTQU5JVFlfTUFYX0NPTVBPTkVOVF9MRU5HVEhfTU0KCi8qKiBUcnVlIHdoZW4gW2RpYU1tXSBleGNlZWRzIHRoZSBpbXBsYXVzaWJsZS1kaWFtZXRlciBzYW5pdHkgY2VpbGluZy4gKi8KcHJpdmF0ZSBmdW4gaXNJbXBsYXVzaWJseUxhcmdlRGlhKGRpYU1tOiBGbG9hdCk6IEJvb2xlYW4gPSBkaWFNbSA+IFNBTklUWV9NQVhfRElBX01NCgovKiogUG9zaXRpdmUtb3ZlcmxhcCBsZW5ndGggb2YgdGhlIHR3byBheGlhbCBzcGFucyAo4omkIDAgd2hlbiB0aGV5IGRvIG5vdCBvdmVybGFwKS4gKi8KcHJpdmF0ZSBmdW4gb3ZlcmxhcExlbk1tKGFTdGFydDogRmxvYXQsIGFFbmQ6IEZsb2F0LCBiU3RhcnQ6IEZsb2F0LCBiRW5kOiBGbG9hdCk6IEZsb2F0ID0KICAgIG1pbk9mKGFFbmQsIGJFbmQpIC0gbWF4T2YoYVN0YXJ0LCBiU3RhcnQpCgovKiogVHJ1ZSB3aGVuIGVpdGhlciBlbmQgZmFjZSBvZiBzcGFuIEEgbGFuZHMgd2l0aGluIFtBREpBQ0VOQ1lfRVBTX01NXSBvZiBhbiBlbmQgZmFjZSBvZiBzcGFuIEIuICovCnByaXZhdGUgZnVuIGZhY2VzQWJ1dChhU3RhcnQ6IEZsb2F0LCBhRW5kOiBGbG9hdCwgYlN0YXJ0OiBGbG9hdCwgYkVuZDogRmxvYXQpOiBCb29sZWFuID0KICAgIGFicyhhRW5kIC0gYlN0YXJ0KSA8PSBBREpBQ0VOQ1lfRVBTX01NIHx8IGFicyhiRW5kIC0gYVN0YXJ0KSA8PSBBREpBQ0VOQ1lfRVBTX01NCgovKiDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIAKICogQ29tcG9uZW50LXNjb3BlZCB3YXJuaW5ncyAod2lyZWQgaW50byB0aGUgY2Fyb3VzZWwgY2FyZHMpCiAqIOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgCAqLwoKLyoqCiAqIEFkdmlzb3J5IHdhcm5pbmdzIGZvciBhIHN0b3JlZCBbYm9keV0uIEluY2x1ZGVzIHRoZSB2ZXJ5LXNob3J0LXNlZ21lbnQgY2hlY2ssIHRoZQogKiBpbXBsYXVzaWJsZSBsZW5ndGgvZGlhbWV0ZXIgc2FuaXR5IGNoZWNrcyAowqcyLjEpLCB0aGUgcGFzdC1PQUwgYm91bmRzIGFkdmlzb3J5LCBwbHVzIMKnMy4yCiAqIMOYLWRpc2NvbnRpbnVpdHkgdnMgYW4gYWRqYWNlbnQgc3RvcmVkIGJvZHkuCiAqLwpmdW4gYm9keVdhcm5pbmdNZXNzYWdlcyhzcGVjOiBTaGFmdFNwZWMsIGJvZHk6IEJvZHksIHVuaXQ6IFVuaXRTeXN0ZW0pOiBMaXN0PFN0cmluZz4gewogICAgdmFsIG91dCA9IG11dGFibGVMaXN0T2Y8U3RyaW5nPigpCiAgICBpZiAoaXNTaG9ydFNlZ21lbnQoYm9keS5sZW5ndGhNbSkpIG91dCArPSBTSE9SVF9TRUdNRU5UX01TRwogICAgaWYgKGlzSW1wbGF1c2libHlMb25nKGJvZHkubGVuZ3RoTW0pKSBvdXQgKz0gTEVOR1RIX1NBTklUWV9NU0cKICAgIGlmIChpc0ltcGxhdXNpYmx5TGFyZ2VEaWEoYm9keS5kaWFNbSkpIG91dCArPSBESUFfU0FOSVRZX01TRwogICAgcGFzdFNoYWZ0RW5kTWVzc2FnZShzcGVjLCBib2R5LnN0YXJ0RnJvbUFmdE1tLCBib2R5Lmxlbmd0aE1tLCB1bml0KT8ubGV0IHsgb3V0ICs9IGl0IH0KICAgIGlmIChoYXNBZGphY2VudEJvZHlTdGVwKHNwZWMsIGJvZHkpKSBvdXQgKz0gIkxhcmdlIMOYIHN0ZXAgdnMgYWRqYWNlbnQgYm9keSIKICAgIHJldHVybiBvdXQKfQoKLyoqCiAqIEFkdmlzb3J5IHdhcm5pbmdzIGZvciBhIHN0b3JlZCBbdGFwZXJdOiB0aGUgdmVyeS1zaG9ydC1zZWdtZW50IGNoZWNrLCB0aGUgaW1wbGF1c2libGUKICogbGVuZ3RoL2RpYW1ldGVyIHNhbml0eSBjaGVja3MgKMKnMi4xKSDigJQgY2hlY2tlZCBhZ2FpbnN0IHRoZSBsYXJnZXIgb2YgU0VUL0xFVCBkaWFtZXRlciDigJQgYW5kCiAqIHRoZSBwYXN0LU9BTCBib3VuZHMgYWR2aXNvcnkuCiAqCiAqIEEgdGFwZXItdnMtYm9keSDDmCBtaXNtYXRjaCBhZHZpc29yeSBpcyBpbnRlbnRpb25hbGx5IG5vdCBpbmNsdWRlZDogdGhlIG1pc21hdGNoIGlzCiAqIGFscmVhZHkgdmlzaWJsZSBpbiB0aGUgZHJhd2luZyBpdHNlbGYsIGFuZCB0aGUgdHdvIHN0b3JhZ2UgcGF0aHMgKEFkZCBkaWFsb2cgdnMgY2Fyb3VzZWwKICogZWRpdCkgZGlzYWdyZWUgb24gU0VUL0xFVCBvcmRlcmluZyBmb3IgRldEIHRhcGVycywgd2hpY2ggd291bGQgbWFrZSBzdWNoIGEgY2hlY2sgbWlzZmlyZS4KICogRG8gbm90IGFkZCBvbmUgd2l0aG91dCByZXNvbHZpbmcgdGhhdCBkaXNjcmVwYW5jeSBmaXJzdCAoYFRPRE8ubWRgIMKnMi4zKS4KICovCmZ1biB0YXBlcldhcm5pbmdNZXNzYWdlcyhzcGVjOiBTaGFmdFNwZWMsIHRhcGVyOiBUYXBlciwgdW5pdDogVW5pdFN5c3RlbSk6IExpc3Q8U3RyaW5nPiB7CiAgICB2YWwgb3V0ID0gbXV0YWJsZUxpc3RPZjxTdHJpbmc+KCkKICAgIGlmIChpc1Nob3J0U2VnbWVudCh0YXBlci5sZW5ndGhNbSkpIG91dCArPSBTSE9SVF9TRUdNRU5UX01TRwogICAgaWYgKGlzSW1wbGF1c2libHlMb25nKHRhcGVyLmxlbmd0aE1tKSkgb3V0ICs9IExFTkdUSF9TQU5JVFlfTVNHCiAgICBpZiAoaXNJbXBsYXVzaWJseUxhcmdlRGlhKHRhcGVyLm1heERpYU1tKSkgb3V0ICs9IERJQV9TQU5JVFlfTVNHCiAgICBwYXN0U2hhZnRFbmRNZXNzYWdlKHNwZWMsIHRhcGVyLnN0YXJ0RnJvbUFmdE1tLCB0YXBlci5sZW5ndGhNbSwgdW5pdCk/LmxldCB7IG91dCArPSBpdCB9CiAgICByZXR1cm4gb3V0Cn0KCi8qKgogKiBBZHZpc29yeSB3YXJuaW5ncyBmb3IgYSBzdG9yZWQgW2xpbmVyXS4gSW5jbHVkZXMgdGhlIHZlcnktc2hvcnQtc2VnbWVudCBjaGVjaywgdGhlCiAqIGltcGxhdXNpYmxlIGxlbmd0aC9kaWFtZXRlciBzYW5pdHkgY2hlY2tzICjCpzIuMSksIHRoZSBwYXN0LU9BTCBib3VuZHMgYWR2aXNvcnksIHBsdXMgwqczLjUKICogbGluZXIgT0QgYmVsb3cgdGhlIGRpYW1ldGVyIG9mIGEgYm9keSBpdCBvdmVybGFwcy4KICovCmZ1biBsaW5lcldhcm5pbmdNZXNzYWdlcyhzcGVjOiBTaGFmdFNwZWMsIGxpbmVyOiBMaW5lciwgdW5pdDogVW5pdFN5c3RlbSk6IExpc3Q8U3RyaW5nPiB7CiAgICB2YWwgb3V0ID0gbXV0YWJsZUxpc3RPZjxTdHJpbmc+KCkKICAgIGlmIChpc1Nob3J0U2VnbWVudChsaW5lci5sZW5ndGhNbSkpIG91dCArPSBTSE9SVF9TRUdNRU5UX01TRwogICAgaWYgKGlzSW1wbGF1c2libHlMb25nKGxpbmVyLmxlbmd0aE1tKSkgb3V0ICs9IExFTkdUSF9TQU5JVFlfTVNHCiAgICBpZiAoaXNJbXBsYXVzaWJseUxhcmdlRGlhKGxpbmVyLm9kTW0pKSBvdXQgKz0gRElBX1NBTklUWV9NU0cKICAgIHBhc3RTaGFmdEVuZE1lc3NhZ2Uoc3BlYywgbGluZXIuc3RhcnRGcm9tQWZ0TW0sIGxpbmVyLmxlbmd0aE1tLCB1bml0KT8ubGV0IHsgb3V0ICs9IGl0IH0KICAgIGlmIChsaW5lck9kQmVsb3dVbmRlcmx5aW5nQm9keShzcGVjLCBsaW5lcikpIG91dCArPSAiTGluZXIgT0Qgc21hbGxlciB0aGFuIHNoYWZ0IMOYIGJlbmVhdGggaXQiCiAgICByZXR1cm4gb3V0Cn0KCi8qKgogKiBBZHZpc29yeSB3YXJuaW5ncyBmb3IgYSBbdGhyZWFkXTogemVybyBwaXRjaCwgdmVyeSBzaG9ydCBzZWdtZW50LCB0aGUgaW1wbGF1c2libGUKICogbGVuZ3RoL21ham9yLWRpYW1ldGVyIHNhbml0eSBjaGVja3MgKMKnMi4xKSwgdGhlIHBhc3QtT0FMIGJvdW5kcyBhZHZpc29yeSwgYW5kIHRoZSB0d28gcmVsaWVmCiAqIGFkdmlzb3JpZXMgKHJlbGllZiDDmCBhdCBvciBhYm92ZSB0aGUgbWFqb3Igw5gsIHJlbGllZiBhcyBsb25nIGFzIHRoZSB0aHJlYWQpLgogKgogKiBBbiAqKmV4Y2x1ZGVkKiogdGhyZWFkIChgZXhjbHVkZUZyb21PQUxgKSBpcyBza2lwcGVkIGJ5IHRoZSBib3VuZHMgYWR2aXNvcnk6IGl0IHNpdHMgb3V0c2lkZQogKiB0aGUgc2hhZnQgZW52ZWxvcGUgYnkgZGVzaWduLCBhdCBhIG5lZ2F0aXZlIG9yIHBhc3QtT0FMIHN0YXJ0IHRoZSByZXNvbHZlIGxheWVyIGRlcml2ZXMsIHNvCiAqIGZsYWdnaW5nIGl0IHdvdWxkIGZpcmUgb24gZXZlcnkgY29ycmVjdGx5IGF1dGhvcmVkIG9uZS4KICovCmZ1biB0aHJlYWRXYXJuaW5nTWVzc2FnZXMoc3BlYzogU2hhZnRTcGVjLCB0aHJlYWQ6IFRocmVhZHMsIHVuaXQ6IFVuaXRTeXN0ZW0pOiBMaXN0PFN0cmluZz4gewogICAgdmFsIG91dCA9IG11dGFibGVMaXN0T2Y8U3RyaW5nPigpCiAgICBpZiAodGhyZWFkLnBpdGNoTW0gPT0gMGYpIG91dCArPSAiWmVybyBwaXRjaCDigJQgdGhyZWFkIHJlbmRlcnMgZmxhdCIKICAgIGlmIChpc1Nob3J0U2VnbWVudCh0aHJlYWQubGVuZ3RoTW0pKSBvdXQgKz0gU0hPUlRfU0VHTUVOVF9NU0cKICAgIGlmIChpc0ltcGxhdXNpYmx5TG9uZyh0aHJlYWQubGVuZ3RoTW0pKSBvdXQgKz0gTEVOR1RIX1NBTklUWV9NU0cKICAgIGlmIChpc0ltcGxhdXNpYmx5TGFyZ2VEaWEodGhyZWFkLm1ham9yRGlhTW0pKSBvdXQgKz0gRElBX1NBTklUWV9NU0cKICAgIGlmICghdGhyZWFkLmV4Y2x1ZGVGcm9tT0FMKSB7CiAgICAgICAgcGFzdFNoYWZ0RW5kTWVzc2FnZShzcGVjLCB0aHJlYWQuc3RhcnRGcm9tQWZ0TW0sIHRocmVhZC5sZW5ndGhNbSwgdW5pdCk/LmxldCB7IG91dCArPSBpdCB9CiAgICB9CiAgICAvLyBSZWxpZWYgYWR2aXNvcmllczogdGhlIHR5cGVkIHZhbHVlcyBhcmUga2VwdCB2ZXJiYXRpbSBhbmQgdGhlIGRyYXdpbmcgY2xhbXBzIHRoZW0gd2hlcmUgaXQKICAgIC8vIGRyYXdzIChgZ2VvbS9UaHJlYWRSZWxpZWZNYXRoLmt0YCk7IHRoZXNlIHNheSB3aHkgdGhlIGdyb292ZSBkb2VzIG5vdCByZWFkIGFzIHR5cGVkLgogICAgaWYgKHRocmVhZC5yZWxpZWZEaWFNbSA+IDBmICYmIHRocmVhZC5tYWpvckRpYU1tID4gMGYgJiYgdGhyZWFkLnJlbGllZkRpYU1tID49IHRocmVhZC5tYWpvckRpYU1tKSB7CiAgICAgICAgb3V0ICs9IFRIUkVBRF9SRUxJRUZfRElBX01TRwogICAgfQogICAgaWYgKHRocmVhZC5yZWxpZWZMZW5NbSA+IDBmICYmIHRocmVhZC5sZW5ndGhNbSA+IDBmICYmIHRocmVhZC5yZWxpZWZMZW5NbSA+PSB0aHJlYWQubGVuZ3RoTW0pIHsKICAgICAgICBvdXQgKz0gVEhSRUFEX1JFTElFRl9MRU5fTVNHCiAgICB9CiAgICByZXR1cm4gb3V0Cn0KCi8qKiDCpzMuMiDigJQgYSBzdG9yZWQgYm9keSBhZGphY2VudCB0byBbYm9keV0gd2hvc2Ugw5ggZGlmZmVycyBieSBtb3JlIHRoYW4gW0JPRFlfU1RFUF9XQVJOX1JBVElPXS4gKi8KcHJpdmF0ZSBmdW4gaGFzQWRqYWNlbnRCb2R5U3RlcChzcGVjOiBTaGFmdFNwZWMsIGJvZHk6IEJvZHkpOiBCb29sZWFuIHsKICAgIGlmIChib2R5LmRpYU1tIDw9IDBmKSByZXR1cm4gZmFsc2UKICAgIHZhbCBzdGFydCA9IGJvZHkuc3RhcnRGcm9tQWZ0TW0KICAgIHZhbCBlbmQgPSBib2R5LnN0YXJ0RnJvbUFmdE1tICsgYm9keS5sZW5ndGhNbQogICAgcmV0dXJuIHNwZWMuYm9kaWVzLmFueSB7IG90aGVyIC0+CiAgICAgICAgb3RoZXIuaWQgIT0gYm9keS5pZCAmJgogICAgICAgICAgICBvdGhlci5kaWFNbSA+IDBmICYmCiAgICAgICAgICAgIGZhY2VzQWJ1dChzdGFydCwgZW5kLCBvdGhlci5zdGFydEZyb21BZnRNbSwgb3RoZXIuc3RhcnRGcm9tQWZ0TW0gKyBvdGhlci5sZW5ndGhNbSkgJiYKICAgICAgICAgICAgbWF4T2YoYm9keS5kaWFNbSwgb3RoZXIuZGlhTW0pIC8gbWluT2YoYm9keS5kaWFNbSwgb3RoZXIuZGlhTW0pID4gQk9EWV9TVEVQX1dBUk5fUkFUSU8KICAgIH0KfQoKLyoqIMKnMy41IOKAlCBbbGluZXJdIG92ZXJsYXBzIGEgc3RvcmVkIGJvZHkgd2hvc2Ugw5ggaXMgbGFyZ2VyIHRoYW4gdGhlIGxpbmVyIE9ELiAqLwpwcml2YXRlIGZ1biBsaW5lck9kQmVsb3dVbmRlcmx5aW5nQm9keShzcGVjOiBTaGFmdFNwZWMsIGxpbmVyOiBMaW5lcik6IEJvb2xlYW4gewogICAgaWYgKGxpbmVyLm9kTW0gPD0gMGYpIHJldHVybiBmYWxzZQogICAgdmFsIHN0YXJ0ID0gbGluZXIuc3RhcnRGcm9tQWZ0TW0KICAgIHZhbCBlbmQgPSBsaW5lci5zdGFydEZyb21BZnRNbSArIGxpbmVyLmxlbmd0aE1tCiAgICByZXR1cm4gc3BlYy5ib2RpZXMuYW55IHsgYm9keSAtPgogICAgICAgIGJvZHkuZGlhTW0gPiAwZiAmJgogICAgICAgICAgICBvdmVybGFwTGVuTW0oc3RhcnQsIGVuZCwgYm9keS5zdGFydEZyb21BZnRNbSwgYm9keS5zdGFydEZyb21BZnRNbSArIGJvZHkubGVuZ3RoTW0pID4gMGYgJiYKICAgICAgICAgICAgbGluZXIub2RNbSA8IGJvZHkuZGlhTW0gLSAwLjAwMWYKICAgIH0KfQoKLyog4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSACiAqIFNwZWMtc2NvcGVkIHdhcm5pbmdzICjCpzQuMykg4oCUIGBzcGVjSXNzdWVzYCBpbiBgdWkvdXRpbC9TcGVjSXNzdWVzLmt0YCwgcmVhZCBieSB0aGUgU2NoZW1hdGljCiAqIHRhYidzIGBTcGVjV2FybmluZ0Jhbm5lcmAgYW5kIHRoZSBwcmV2aWV3J3MgcHJvYmxlbSBtYXJrcyB0aHJvdWdoIHRoZSBwcmVkaWNhdGVzIGFib3ZlLgogKiDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIAgKi8K
+package com.android.shaftschematic.ui.util
+
+import com.android.shaftschematic.model.Body
+import com.android.shaftschematic.model.Liner
+import com.android.shaftschematic.model.ShaftSpec
+import com.android.shaftschematic.model.Taper
+import com.android.shaftschematic.model.Threads
+import com.android.shaftschematic.model.maxDiaMm
+import com.android.shaftschematic.pdf.formatLenWithUnit
+import com.android.shaftschematic.util.UnitSystem
+import kotlin.math.abs
+
+/**
+ * Non-blocking (advisory) warning strings for shaft components.
+ *
+ * These are **pure** functions — they read model state and return human-readable strings.
+ * They never gate export (that is `blockingExportError()` in `ui/nav/PdfExportRoute.kt`),
+ * never affect geometry/OAL/collision, and never mutate the spec. See
+ * `docs/VALIDATION_RULES.md` §3–4.
+ *
+ * The rules see only **stored** components. Auto-bodies are derived at resolve time and are
+ * intentionally invisible here. Excluded threads (`excludeFromOAL`) are skipped everywhere.
+ */
+
+/** Axial slop within which two component faces are treated as abutting. */
+private const val ADJACENCY_EPS_MM = 0.5f
+
+/** Segments this short (in mm) get a "very short segment" advisory. */
+private const val SHORT_SEGMENT_MM = 1f
+
+/** Adjacent-body Ø ratio (max/min) above which a discontinuity is flagged. */
+private const val BODY_STEP_WARN_RATIO = 1.5f
+
+/**
+ * Provisional sanity ceiling on a stored component's axial length (mm), above which a
+ * value reads as a fat-fingered typo rather than a real shaft (~50 ft). Chosen without shop
+ * input — same posture as [BODY_STEP_WARN_RATIO] and [SHORT_SEGMENT_MM], both under review
+ * per `TODO.md` §2.2. Advisory only: it never clamps or rewrites the typed value.
+ */
+private const val SANITY_MAX_COMPONENT_LENGTH_MM = 15_000f
+
+/**
+ * Provisional sanity ceiling on any component diameter field (mm), above which a value
+ * reads as a fat-fingered typo rather than a real shaft (~40 in). Same posture and caveats
+ * as [SANITY_MAX_COMPONENT_LENGTH_MM].
+ */
+private const val SANITY_MAX_DIA_MM = 1_000f
+
+/**
+ * Axial slop absorbing float round-trip noise in the shaft-span bounds comparison. A `Float`
+ * start on a 9 m shaft resolves to about 0.001 mm, so a slop of exactly that let a
+ * one-unit rounding of `start + length` past the OAL light the "past the shaft end" warning on
+ * a taper authored flush with the FWD face (on-device report). 0.01 mm is a hundredth of the
+ * finest value anyone types and still far below anything measurable on the shaft.
+ */
+const val BOUNDS_EPS_MM = 1e-2f
+
+private const val SHORT_SEGMENT_MSG = "Very short segment (< 1 mm)"
+private const val LENGTH_SANITY_MSG = "Length exceeds 15 m — check for a typo"
+private const val DIA_SANITY_MSG = "Diameter exceeds 1 m — check for a typo"
+/** Advisory: a thread relief's Ø at or above the thread's major Ø. */
+const val THREAD_RELIEF_DIA_MSG = "Relief Ø must be below the thread Ø"
+/** Advisory: a thread relief as long as or longer than the thread itself. */
+const val THREAD_RELIEF_LEN_MSG = "Relief longer than the thread"
+
+/* ────────────────────────────────────────────────────────────────────────────
+ * Shaft-span bounds — ONE comparison behind two surfaces
+ * ──────────────────────────────────────────────────────────────────────────── */
+
+/**
+ * True when the span [startMm] … [startMm] + [lengthMm] leaves the authored shaft span.
+ *
+ * This is the **only** implementation of that comparison. The add dialogs' pre-submit warning
+ * ([outsideShaftSpanMessage], reached through `collectAddWarnings`) and the carousel cards'
+ * past-OAL chip ([pastShaftEndMessage]) both read it, so the two surfaces cannot drift apart
+ * on what counts as outside.
+ *
+ * An `overallLengthMm` of 0 means "not typed yet", not "zero-length shaft" — there is no span
+ * to fall outside of, so the check stays silent until a length is authored.
+ *
+ * Advisory only. Oversize is a legal state (`docs/contracts/OverallLength.md`): nothing here
+ * clamps a stored value, blocks a commit, or gates export.
+ */
+fun outsideShaftSpan(spec: ShaftSpec, startMm: Float, lengthMm: Float): Boolean =
+    spec.overallLengthMm > 0f &&
+        (startsBeforeAftEnd(startMm) || endsPastOal(spec, startMm, lengthMm))
+
+/**
+ * The overall length rendered the way both bounds messages print it — in the document's
+ * display [unit] through the footer's own length formatter, so an inch drawing reads
+ * `OAL 120"` rather than the canonical `3048 mm` (on-device report: the warning quoted
+ * millimeters on an inch document).
+ */
+private fun oalText(spec: ShaftSpec, unit: UnitSystem): String =
+    formatLenWithUnit(spec.overallLengthMm.toDouble(), unit)
+
+/** Add-dialog phrasing of [outsideShaftSpan] — a component that is not placed yet. */
+fun outsideShaftSpanMessage(spec: ShaftSpec, startMm: Float, lengthMm: Float, unit: UnitSystem): String? =
+    if (outsideShaftSpan(spec, startMm, lengthMm)) "Falls outside shaft span (OAL ${oalText(spec, unit)})"
+    else null
+
+/**
+ * Carousel-card phrasing of [outsideShaftSpan] — a component that already exists and whose
+ * edit committed verbatim. The wording names the END it runs past: "past the AFT end" for a
+ * span that starts before 0, "past shaft length" for one that runs beyond the OAL (both lines
+ * when it does both). "Past shaft length" for a part hanging off the AFT end read as wrong —
+ * nothing there is longer than the shaft (emulator QA). The comparison is the dialog's.
+ */
+fun pastShaftEndMessage(spec: ShaftSpec, startMm: Float, lengthMm: Float, unit: UnitSystem): String? {
+    if (!outsideShaftSpan(spec, startMm, lengthMm)) return null
+    val lines = buildList {
+        if (startsBeforeAftEnd(startMm)) add(PAST_AFT_END_CARD_MSG)
+        if (endsPastOal(spec, startMm, lengthMm)) add("Extends past shaft length (OAL ${oalText(spec, unit)})")
+    }
+    return lines.joinToString("; ")
+}
+
+/** The card chip for a component that starts before the AFT face. */
+internal const val PAST_AFT_END_CARD_MSG = "Extends past the AFT end of the shaft"
+
+/**
+ * The AFT half of [outsideShaftSpan] — the span starts before the AFT face. The two halves are
+ * the comparison itself, not copies of it: [outsideShaftSpan] is their OR, and the banner and the
+ * card chip read the halves only to NAME the end.
+ */
+internal fun startsBeforeAftEnd(startMm: Float): Boolean = startMm < -BOUNDS_EPS_MM
+
+/** The FWD half of [outsideShaftSpan]: the span runs beyond the OAL. */
+internal fun endsPastOal(spec: ShaftSpec, startMm: Float, lengthMm: Float): Boolean =
+    startMm + lengthMm > spec.overallLengthMm + BOUNDS_EPS_MM
+
+/** True for a positive length at or below the short-segment threshold (0 excluded). */
+internal fun isShortSegment(lengthMm: Float): Boolean =
+    lengthMm in Float.MIN_VALUE..SHORT_SEGMENT_MM
+
+/** True when [lengthMm] exceeds the implausible-length sanity ceiling. */
+private fun isImplausiblyLong(lengthMm: Float): Boolean = lengthMm > SANITY_MAX_COMPONENT_LENGTH_MM
+
+/** True when [diaMm] exceeds the implausible-diameter sanity ceiling. */
+private fun isImplausiblyLargeDia(diaMm: Float): Boolean = diaMm > SANITY_MAX_DIA_MM
+
+/** Positive-overlap length of the two axial spans (≤ 0 when they do not overlap). */
+private fun overlapLenMm(aStart: Float, aEnd: Float, bStart: Float, bEnd: Float): Float =
+    minOf(aEnd, bEnd) - maxOf(aStart, bStart)
+
+/** True when either end face of span A lands within [ADJACENCY_EPS_MM] of an end face of span B. */
+private fun facesAbut(aStart: Float, aEnd: Float, bStart: Float, bEnd: Float): Boolean =
+    abs(aEnd - bStart) <= ADJACENCY_EPS_MM || abs(bEnd - aStart) <= ADJACENCY_EPS_MM
+
+/* ────────────────────────────────────────────────────────────────────────────
+ * Component-scoped warnings (wired into the carousel cards)
+ * ──────────────────────────────────────────────────────────────────────────── */
+
+/**
+ * Advisory warnings for a stored [body]. Includes the very-short-segment check, the
+ * implausible length/diameter sanity checks (§2.1), the past-OAL bounds advisory, plus §3.2
+ * Ø-discontinuity vs an adjacent stored body.
+ */
+fun bodyWarningMessages(spec: ShaftSpec, body: Body, unit: UnitSystem): List<String> {
+    val out = mutableListOf<String>()
+    if (isShortSegment(body.lengthMm)) out += SHORT_SEGMENT_MSG
+    if (isImplausiblyLong(body.lengthMm)) out += LENGTH_SANITY_MSG
+    if (isImplausiblyLargeDia(body.diaMm)) out += DIA_SANITY_MSG
+    pastShaftEndMessage(spec, body.startFromAftMm, body.lengthMm, unit)?.let { out += it }
+    if (hasAdjacentBodyStep(spec, body)) out += "Large Ø step vs adjacent body"
+    return out
+}
+
+/**
+ * Advisory warnings for a stored [taper]: the very-short-segment check, the implausible
+ * length/diameter sanity checks (§2.1) — checked against the larger of SET/LET diameter — and
+ * the past-OAL bounds advisory.
+ *
+ * A taper-vs-body Ø mismatch advisory is intentionally not included: the mismatch is
+ * already visible in the drawing itself, and the two storage paths (Add dialog vs carousel
+ * edit) disagree on SET/LET ordering for FWD tapers, which would make such a check misfire.
+ * Do not add one without resolving that discrepancy first (`TODO.md` §2.3).
+ */
+fun taperWarningMessages(spec: ShaftSpec, taper: Taper, unit: UnitSystem): List<String> {
+    val out = mutableListOf<String>()
+    if (isShortSegment(taper.lengthMm)) out += SHORT_SEGMENT_MSG
+    if (isImplausiblyLong(taper.lengthMm)) out += LENGTH_SANITY_MSG
+    if (isImplausiblyLargeDia(taper.maxDiaMm)) out += DIA_SANITY_MSG
+    pastShaftEndMessage(spec, taper.startFromAftMm, taper.lengthMm, unit)?.let { out += it }
+    return out
+}
+
+/**
+ * Advisory warnings for a stored [liner]. Includes the very-short-segment check, the
+ * implausible length/diameter sanity checks (§2.1), the past-OAL bounds advisory, plus §3.5
+ * liner OD below the diameter of a body it overlaps.
+ */
+fun linerWarningMessages(spec: ShaftSpec, liner: Liner, unit: UnitSystem): List<String> {
+    val out = mutableListOf<String>()
+    if (isShortSegment(liner.lengthMm)) out += SHORT_SEGMENT_MSG
+    if (isImplausiblyLong(liner.lengthMm)) out += LENGTH_SANITY_MSG
+    if (isImplausiblyLargeDia(liner.odMm)) out += DIA_SANITY_MSG
+    pastShaftEndMessage(spec, liner.startFromAftMm, liner.lengthMm, unit)?.let { out += it }
+    if (linerOdBelowUnderlyingBody(spec, liner)) out += "Liner OD smaller than shaft Ø beneath it"
+    return out
+}
+
+/**
+ * Advisory warnings for a [thread]: zero pitch, very short segment, the implausible
+ * length/major-diameter sanity checks (§2.1), the past-OAL bounds advisory, and the two relief
+ * advisories (relief Ø at or above the major Ø, relief as long as the thread).
+ *
+ * An **excluded** thread (`excludeFromOAL`) is skipped by the bounds advisory: it sits outside
+ * the shaft envelope by design, at a negative or past-OAL start the resolve layer derives, so
+ * flagging it would fire on every correctly authored one.
+ */
+fun threadWarningMessages(spec: ShaftSpec, thread: Threads, unit: UnitSystem): List<String> {
+    val out = mutableListOf<String>()
+    if (thread.pitchMm == 0f) out += "Zero pitch — thread renders flat"
+    if (isShortSegment(thread.lengthMm)) out += SHORT_SEGMENT_MSG
+    if (isImplausiblyLong(thread.lengthMm)) out += LENGTH_SANITY_MSG
+    if (isImplausiblyLargeDia(thread.majorDiaMm)) out += DIA_SANITY_MSG
+    if (!thread.excludeFromOAL) {
+        pastShaftEndMessage(spec, thread.startFromAftMm, thread.lengthMm, unit)?.let { out += it }
+    }
+    // Relief advisories: the typed values are kept verbatim and the drawing clamps them where it
+    // draws (`geom/ThreadReliefMath.kt`); these say why the groove does not read as typed.
+    if (thread.reliefDiaMm > 0f && thread.majorDiaMm > 0f && thread.reliefDiaMm >= thread.majorDiaMm) {
+        out += THREAD_RELIEF_DIA_MSG
+    }
+    if (thread.reliefLenMm > 0f && thread.lengthMm > 0f && thread.reliefLenMm >= thread.lengthMm) {
+        out += THREAD_RELIEF_LEN_MSG
+    }
+    return out
+}
+
+/** §3.2 — a stored body adjacent to [body] whose Ø differs by more than [BODY_STEP_WARN_RATIO]. */
+private fun hasAdjacentBodyStep(spec: ShaftSpec, body: Body): Boolean {
+    if (body.diaMm <= 0f) return false
+    val start = body.startFromAftMm
+    val end = body.startFromAftMm + body.lengthMm
+    return spec.bodies.any { other ->
+        other.id != body.id &&
+            other.diaMm > 0f &&
+            facesAbut(start, end, other.startFromAftMm, other.startFromAftMm + other.lengthMm) &&
+            maxOf(body.diaMm, other.diaMm) / minOf(body.diaMm, other.diaMm) > BODY_STEP_WARN_RATIO
+    }
+}
+
+/** §3.5 — [liner] overlaps a stored body whose Ø is larger than the liner OD. */
+private fun linerOdBelowUnderlyingBody(spec: ShaftSpec, liner: Liner): Boolean {
+    if (liner.odMm <= 0f) return false
+    val start = liner.startFromAftMm
+    val end = liner.startFromAftMm + liner.lengthMm
+    return spec.bodies.any { body ->
+        body.diaMm > 0f &&
+            overlapLenMm(start, end, body.startFromAftMm, body.startFromAftMm + body.lengthMm) > 0f &&
+            liner.odMm < body.diaMm - 0.001f
+    }
+}
+
+/* ────────────────────────────────────────────────────────────────────────────
+ * Spec-scoped warnings (§4.3) — `specIssues` in `ui/util/SpecIssues.kt`, read by the Schematic
+ * tab's `SpecWarningBanner` and the preview's problem marks through the predicates above.
+ * ──────────────────────────────────────────────────────────────────────────── */

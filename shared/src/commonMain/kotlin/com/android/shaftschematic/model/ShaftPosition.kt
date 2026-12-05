@@ -1,1 +1,25 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbAoKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5TZXJpYWxpemFibGUKCkBTZXJpYWxpemFibGUKZW51bSBjbGFzcyBTaGFmdFBvc2l0aW9uIHsKICAgIFBPUlQsCiAgICBTVEJELAogICAgQ0VOVEVSLAogICAgT1RIRVI7CgogICAgZnVuIHVpTGFiZWwoKTogU3RyaW5nID0gd2hlbiAodGhpcykgewogICAgICAgIFBPUlQgLT4gIlBPUlQiCiAgICAgICAgU1RCRCAtPiAiU1RCRCIKICAgICAgICBDRU5URVIgLT4gIkNlbnRlciIKICAgICAgICBPVEhFUiAtPiAiT3RoZXIiCiAgICB9CgogICAgLyoqIFdoYXQgd2UgcHJpbnQgaW4gZHJhd2luZ3MgKG5vIHRpdGxlKS4gTnVsbCBtZWFucyBkbyBub3QgcHJpbnQuICovCiAgICBmdW4gcHJpbnRhYmxlTGFiZWxPck51bGwoKTogU3RyaW5nPyA9IHdoZW4gKHRoaXMpIHsKICAgICAgICBPVEhFUiAtPiBudWxsCiAgICAgICAgQ0VOVEVSIC0+ICJDRU5URVIiCiAgICAgICAgUE9SVCwgU1RCRCAtPiBuYW1lCiAgICB9Cn0K
+package com.android.shaftschematic.model
+
+import kotlinx.serialization.Serializable
+
+@Serializable
+enum class ShaftPosition {
+    PORT,
+    STBD,
+    CENTER,
+    OTHER;
+
+    fun uiLabel(): String = when (this) {
+        PORT -> "PORT"
+        STBD -> "STBD"
+        CENTER -> "Center"
+        OTHER -> "Other"
+    }
+
+    /** What we print in drawings (no title). Null means do not print. */
+    fun printableLabelOrNull(): String? = when (this) {
+        OTHER -> null
+        CENTER -> "CENTER"
+        PORT, STBD -> name
+    }
+}

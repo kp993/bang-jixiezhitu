@@ -1,1 +1,37 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsCgoKLyoqCiAqIFJlYWRzIGEgdHlwZWQgVElSIGJhY2sgaW50byBjYW5vbmljYWwgbW06IGEgZGVjaW1hbCwgYSBzaG9wIGZyYWN0aW9uIChgMS82NGApIG9yIGEgbWl4ZWQgbnVtYmVyLAogKiBpbiB0aGUgYWN0aXZlIFt1bml0XSDigJQgdGhlIHNhbWUgbGVuZ3RoIGdyYW1tYXIgZXZlcnkgb3RoZXIgbnVtZXJpYyBmaWVsZCB0YWtlcwogKiAoW3BhcnNlTGVuZ3RoTW1Pck51bGxdKSwgc28gYSB1bml0IHN1ZmZpeCBjb252ZXJ0cyAoYC4wMDUiYCwgYDAuMTNtbWApIHJhdGhlciB0aGFuIGJlaW5nIHJlZnVzZWQuCiAqIEJsYW5rIG9yIHVucmVhZGFibGUgdGV4dCBpcyBgbnVsbGA7IHRoZSBidWJibGUgZWRpdG9yJ3MgU2F2ZSB0cmVhdHMgYmxhbmsgYXMgIm5vIHZhbHVlIiBhbmQKICogcmVmdXNlcyB1bnJlYWRhYmxlIHRleHQsIHNvIGEgZnJhY3Rpb24gY2FuIG5ldmVyIHNpbGVudGx5IHNhdmUgYXMgbm90aGluZyAob24tZGV2aWNlIHJlcG9ydDoKICogdGhlIGZpZWxkIGFjY2VwdGVkIGAxLzY0YCBhbmQgU2F2ZSBkcm9wcGVkIGl0KS4KICovCmZ1biBwYXJzZVJ1bm91dFZhbHVlSW5wdXQodGV4dDogU3RyaW5nLCB1bml0OiBVbml0U3lzdGVtKTogRmxvYXQ/IHsKICAgIHJldHVybiBwYXJzZUxlbmd0aE1tT3JOdWxsKHRleHQsIHVuaXQpPy50b0Zsb2F0KCkKfQoKLyoqCiAqIEZvcm1hdCBhIGNhbm9uaWNhbCBtbSBydW5vdXQgKFRJUikgdmFsdWUgaW50byB0aGUgYWN0aXZlIFt1bml0XSBmb3IgZGlzcGxheTogY29udmVydCwgdGhlbiBzaG93CiAqIGEgZml4ZWQgKiozIGRlY2ltYWwgcGxhY2VzICh0aG91c2FuZHRocykgd2l0aCB0cmFpbGluZyB6ZXJvcyBrZXB0KiosIGluIGJvdGggdW5pdHMsIHNvIGV2ZXJ5CiAqIGJ1YmJsZSByZWFkcyBhdCB0aGUgc2FtZSBwcmVjaXNpb24gKC4wMTAgc3RheXMgLjAxMCwgbm90IC4wMSkuIFVuaXQgY29udmVyc2lvbiBoYXBwZW5zIG9ubHkKICogaGVyZSwgYXQgdGhlIFVJL291dHB1dCBlZGdlIOKAlCB0aGUgbW9kZWwgYWx3YXlzIHN0b3JlcyBjYW5vbmljYWwgbW0uCiAqCiAqIFNoYXJlZCBieSB0aGUgcnVub3V0IGJ1YmJsZSBlZGl0b3IgZGlhbG9nLCB0aGUgb24tc2NyZWVuIHByZXZpZXcsIGFuZCB0aGUgUERGIGNvbXBvc2VyIHNvIHRoZQogKiB2YWx1ZSByZW5kZXJzIGlkZW50aWNhbGx5IGV2ZXJ5d2hlcmUuIFNlZSBgZG9jcy9hcmNoaXZlL1J1bm91dEJ1YmJsZUVkaXRvcl9QTEFOLm1kYC4KICovCmZ1biBmb3JtYXRSdW5vdXRWYWx1ZSh2YWx1ZU1tOiBGbG9hdCwgdW5pdDogVW5pdFN5c3RlbSk6IFN0cmluZyB7CiAgICB2YWwgZGlzcGxheSA9IHVuaXQuZnJvbU1pbGxpbWV0ZXJzKHZhbHVlTW0udG9Eb3VibGUoKSkKICAgIC8vIEZpeGVkIHRob3VzYW5kdGhzLCB0cmFpbGluZyB6ZXJvcyBLRVBULiBOb3JtYWxpemUgIi0wLjAwMCIgKGEgdGlueSBuZWdhdGl2ZSB0aGF0IHJvdW5kcyB0bwogICAgLy8gemVybykgc28gaXQgbmV2ZXIgcHJpbnRzIGEgc2lnbi4KICAgIHZhbCBmaXhlZCA9IGZvcm1hdEZpeGVkVXMoZGlzcGxheSwgMykubGV0IHsgaWYgKGl0ID09ICItMC4wMDAiKSAiMC4wMDAiIGVsc2UgaXQgfQogICAgLy8gRHJvcCB0aGUgbGVhZGluZyB6ZXJvIGJlZm9yZSB0aGUgZGVjaW1hbCAoMC4wMTAg4oaSIC4wMTAsIC0wLjAxMCDihpIgLS4wMTApIHNvIHRoZSB2YWx1ZQogICAgLy8gZml0cyB0aGUgYnViYmxlIGJldHRlciDigJQgbWF0Y2hlcyBob3cgYSBtYWNoaW5pc3QgaGFuZC13cml0ZXMgYSBUSVIgcmVhZGluZy4KICAgIHJldHVybiB3aGVuIHsKICAgICAgICBmaXhlZC5zdGFydHNXaXRoKCIwLiIpICAtPiBmaXhlZC5zdWJzdHJpbmcoMSkKICAgICAgICBmaXhlZC5zdGFydHNXaXRoKCItMC4iKSAtPiAiLSIgKyBmaXhlZC5zdWJzdHJpbmcoMikKICAgICAgICBlbHNlIC0+IGZpeGVkCiAgICB9Cn0K
+package com.android.shaftschematic.util
+
+
+/**
+ * Reads a typed TIR back into canonical mm: a decimal, a shop fraction (`1/64`) or a mixed number,
+ * in the active [unit] — the same length grammar every other numeric field takes
+ * ([parseLengthMmOrNull]), so a unit suffix converts (`.005"`, `0.13mm`) rather than being refused.
+ * Blank or unreadable text is `null`; the bubble editor's Save treats blank as "no value" and
+ * refuses unreadable text, so a fraction can never silently save as nothing (on-device report:
+ * the field accepted `1/64` and Save dropped it).
+ */
+fun parseRunoutValueInput(text: String, unit: UnitSystem): Float? {
+    return parseLengthMmOrNull(text, unit)?.toFloat()
+}
+
+/**
+ * Format a canonical mm runout (TIR) value into the active [unit] for display: convert, then show
+ * a fixed **3 decimal places (thousandths) with trailing zeros kept**, in both units, so every
+ * bubble reads at the same precision (.010 stays .010, not .01). Unit conversion happens only
+ * here, at the UI/output edge — the model always stores canonical mm.
+ *
+ * Shared by the runout bubble editor dialog, the on-screen preview, and the PDF composer so the
+ * value renders identically everywhere. See `docs/archive/RunoutBubbleEditor_PLAN.md`.
+ */
+fun formatRunoutValue(valueMm: Float, unit: UnitSystem): String {
+    val display = unit.fromMillimeters(valueMm.toDouble())
+    // Fixed thousandths, trailing zeros KEPT. Normalize "-0.000" (a tiny negative that rounds to
+    // zero) so it never prints a sign.
+    val fixed = formatFixedUs(display, 3).let { if (it == "-0.000") "0.000" else it }
+    // Drop the leading zero before the decimal (0.010 → .010, -0.010 → -.010) so the value
+    // fits the bubble better — matches how a machinist hand-writes a TIR reading.
+    return when {
+        fixed.startsWith("0.")  -> fixed.substring(1)
+        fixed.startsWith("-0.") -> "-" + fixed.substring(2)
+        else -> fixed
+    }
+}

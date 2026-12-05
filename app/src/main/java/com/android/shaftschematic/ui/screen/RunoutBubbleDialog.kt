@@ -1,1 +1,327 @@
-Ly8gZmlsZTogYXBwL3NyYy9tYWluL2phdmEvY29tL2FuZHJvaWQvc2hhZnRzY2hlbWF0aWMvdWkvc2NyZWVuL1J1bm91dEJ1YmJsZURpYWxvZy5rdApwYWNrYWdlIGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnVpLnNjcmVlbgoKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5DYW52YXMKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5nZXN0dXJlcy5kZXRlY3REcmFnR2VzdHVyZXMKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5nZXN0dXJlcy5kZXRlY3RUYXBHZXN0dXJlcwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Cb3gKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQ29sdW1uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LlJvdwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5TcGFjZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuYXNwZWN0UmF0aW8KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuZmlsbE1heFdpZHRoCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmhlaWdodAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC53aWR0aAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnJlbWVtYmVyU2Nyb2xsU3RhdGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi52ZXJ0aWNhbFNjcm9sbAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuQnV0dG9uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5NYXRlcmlhbFRoZW1lCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5PdXRsaW5lZFRleHRGaWVsZAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuVGV4dAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuVGV4dEJ1dHRvbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5nZXRWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLm11dGFibGVTdGF0ZU9mCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuc2F2ZWFibGUucmVtZW1iZXJTYXZlYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnNldFZhbHVlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLkFsaWdubWVudAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5nZW9tZXRyeS5PZmZzZXQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MuQ29sb3IKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MuZHJhd3Njb3BlLkRyYXdTY29wZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5kcmF3c2NvcGUuU3Ryb2tlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmlucHV0LnBvaW50ZXIucG9pbnRlcklucHV0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnRleHQuRXhwZXJpbWVudGFsVGV4dEFwaQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS50ZXh0LlRleHRNZWFzdXJlcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS50ZXh0LlRleHRTdHlsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS50ZXh0LmRyYXdUZXh0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnRleHQuaW5wdXQuS2V5Ym9hcmRUeXBlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnRleHQucmVtZW1iZXJUZXh0TWVhc3VyZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5zdHlsZS5UZXh0QWxpZ24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2VvbS5SVU5PVVRfQ0xPQ0tfVElDS1MKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLmdlb20uYnViYmxlQW5nbGVEZWcKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLmdlb20uY2xvY2tUaWNrTGFiZWwKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLmdlb20uY2xvY2tUaWNrUmltT2Zmc2V0CmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZW9tLmlzT25SaW5nQmFuZAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2VvbS5zbmFwVG9DbG9ja1RpY2sKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucGxhdGZvcm0udGVzdFRhZwppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudXRpbC5Vbml0U3lzdGVtCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsLmZpbHRlck51bWVyaWNJbnB1dAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudXRpbC5mb3JtYXRSdW5vdXRWYWx1ZQppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudXRpbC5wYXJzZVJ1bm91dFZhbHVlSW5wdXQKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnV0aWwudmFsdWVGb3JTYXZlCmltcG9ydCBrb3RsaW4ubWF0aC5taW4KCi8qKgogKiBSdW5vdXRCdWJibGVEaWFsb2cg4oCUIHRoZSAiem9vbS1pbiIgZWRpdG9yIGZvciBvbmUgcnVub3V0IGJ1YmJsZS4KICoKICogQSBsYXJnZSB2ZXJzaW9uIG9mIHRoZSBidWJibGUgd2l0aDoKICogLSBhbiBpbnRlcmFjdGl2ZSAqKnJpbmcqKjogdGFwcGluZyBvciBkcmFnZ2luZyBvbiB0aGUgcmluZyBwbGFjZXMvbW92ZXMgdGhlIGhpZ2gtc3BvdCBtYXJrZXIsCiAqICAgd2hpY2ggc25hcHMgdG8gMzAtbWludXRlIGNsb2NrIHRpY2tzIChbc25hcFRvQ2xvY2tUaWNrXSkuIFRvdWNoZXMgb2ZmIHRoZSByaW5nICh0aGUgaG9sbG93CiAqICAgY2VudHJlIHdoZXJlIHRoZSB2YWx1ZSBmaWVsZCBsaXZlcywgb3IgZmFyIG91dHNpZGUgdGhlIHJpbSkgZG8gbm90aGluZy4KICogLSBhICoqdmFsdWUgZmllbGQqKiBpbiB0aGUgY2VudHJlIGZvciB0aGUgVElSIHJlYWRpbmcsIGVudGVyZWQvc2hvd24gaW4gdGhlIGFjdGl2ZSBbdW5pdF0KICogICAoY29udmVydGVkIHRvIGNhbm9uaWNhbCBtbSBvbmx5IG9uIFNhdmUg4oCUIHRoZSBtb2RlbCBuZXZlciBzZWVzIGRpc3BsYXkgdW5pdHMpLiBJdCB0YWtlcwogKiAgIHRoZSBzYW1lIGdyYW1tYXIgYXMgZXZlcnkgb3RoZXIgbnVtZXJpYyBmaWVsZCDigJQgYSBkZWNpbWFsLCBhIHNob3AgZnJhY3Rpb24gKGAxLzY0YCkgb3IgYQogKiAgIG1peGVkIG51bWJlciDigJQgdGhyb3VnaCBbcGFyc2VSdW5vdXRWYWx1ZUlucHV0XS4KICogLSB0aHJlZSBidXR0b25zOiAqKkNsZWFyKiogKHdpcGUgdGhlIHdvcmtpbmcgbWFya2VyICsgdmFsdWUgaW4gcGxhY2UpLCAqKkNhbmNlbCoqIChkaXNjYXJkLAogKiAgIGNsb3NlKSwgKipTYXZlKiogKHBlcnNpc3QgKyBjbG9zZSkuIFNhdmluZyB3aXRoIG5laXRoZXIgdmFsdWUgbm9yIG1hcmtlciByZW1vdmVzIHRoZSByZWFkaW5nOwogKiAgIFNhdmUgaXMgZGlzYWJsZWQgd2hpbGUgdGhlIGZpZWxkIGhvbGRzIHRleHQgdGhlIHBhcnNlciBjYW5ub3QgcmVhZCwgc28gbm90aGluZyB0eXBlZCBpcwogKiAgIGV2ZXIgc2lsZW50bHkgZHJvcHBlZC4KICoKICogSG9zdGVkIGluIGFuIFtJbWVSZXNpemluZ0FsZXJ0RGlhbG9nXSwgc28gd2l0aCB0aGUga2V5Ym9hcmQgdXAgdGhlIGRpYWxvZyBzaXRzIGluIHRoZSByb29tCiAqIGFib3ZlIGl0OiB0aGUgcmluZyBhbmQgdGhlIHZhbHVlIGZpZWxkIHNjcm9sbCwgYW5kIHRoZSB0aXRsZSBhbmQgdGhlIHRocmVlIGJ1dHRvbnMgc3RheSBvbgogKiBzY3JlZW4gKGluIGxhbmRzY2FwZSB0aGUga2V5Ym9hcmQgb3RoZXJ3aXNlIGNvdmVycyBDYW5jZWwgYW5kIFNhdmUpLgogKgogKiBCb3RoIHZhbHVlIGFuZCBtYXJrZXIgYXJlIG9wdGlvbmFsIGFuZCBpbmRlcGVuZGVudC4gVGhlIHdvcmtpbmcgc3RhdGUgc2VlZHMgZnJvbSB0aGUgcGFzc2VkCiAqIGluaXRpYWwgdmFsdWVzLCBzbyByZW9wZW5pbmcgYSBzYXZlZCBidWJibGUgc2hvd3MgaXRzIHNhdmVkIGRhdGEgdW50aWwgdGhlIHVzZXIgZWRpdHMgaXQg4oCUIGFuZAogKiBzYXZpbmcgd2l0aCB0aGUgdmFsdWUgdGV4dCB1bnRvdWNoZWQga2VlcHMgdGhlIFNUT1JFRCBUSVIgZXhhY3RseSwgbmV2ZXIgdGhlIHJvdW5kZWQgZGlzcGxheQogKiB0aGUgZmllbGQgd2FzIHNlZWRlZCB3aXRoLgogKgogKiBTZWUgYGRvY3MvYXJjaGl2ZS9SdW5vdXRCdWJibGVFZGl0b3JfUExBTi5tZGAgYW5kIGBtb2RlbC9SdW5vdXRSZWFkaW5nLmt0YC4KICoKICogQHBhcmFtIG9uU2F2ZSAodmFsdWVNbSwgaGlnaFNwb3RIYWxmSG91cnMpIOKAlCBlaXRoZXIgbWF5IGJlIG51bGwuIENhbGxlZCB0aGVuIHRoZSBkaWFsb2cgY2xvc2VzLgogKi8KQE9wdEluKEV4cGVyaW1lbnRhbFRleHRBcGk6OmNsYXNzKQpAQ29tcG9zYWJsZQpmdW4gUnVub3V0QnViYmxlRGlhbG9nKAogICAgdGl0bGU6IFN0cmluZywKICAgIHVuaXQ6IFVuaXRTeXN0ZW0sCiAgICBpbml0aWFsVmFsdWVNbTogRmxvYXQ/LAogICAgaW5pdGlhbEhpZ2hTcG90SGFsZkhvdXJzOiBJbnQ/LAogICAgb25TYXZlOiAodmFsdWVNbTogRmxvYXQ/LCBoaWdoU3BvdEhhbGZIb3VyczogSW50PykgLT4gVW5pdCwKICAgIG9uRGlzbWlzczogKCkgLT4gVW5pdCwKKSB7CiAgICAvLyBTYXZlYWJsZSBzbyBhIHJvdGF0aW9uIGtlZXBzIHRoZSB0eXBlZCBUSVIgYW5kIHRoZSBwbGFjZWQgaGlnaCBzcG90IHdpdGggdGhlIG9wZW4gZGlhbG9nLgogICAgdmFyIG1hcmtlclRpY2sgYnkgcmVtZW1iZXJTYXZlYWJsZSB7IG11dGFibGVTdGF0ZU9mKGluaXRpYWxIaWdoU3BvdEhhbGZIb3VycykgfQogICAgLy8gVGhlIHNlZWQgaXMgdGhlIGJ1YmJsZSdzIDMtZGVjaW1hbCBkaXNwbGF5IG9mIHRoZSBzdG9yZWQgVElSOyBTYXZlIGtlZXBzIHRoZSBzdG9yZWQgdmFsdWUKICAgIC8vIHVudGlsIHRoZSBmaWVsZCBpcyBlZGl0ZWQgKFt2YWx1ZUZvclNhdmVdKSwgc28gYSByZS1zYXZlIG5ldmVyIHJvdW5kcyBhIHR5cGVkIC4wMDE1LgogICAgdmFyIHZhbHVlVGV4dCBieSByZW1lbWJlclNhdmVhYmxlIHsKICAgICAgICBtdXRhYmxlU3RhdGVPZihpbml0aWFsVmFsdWVNbT8ubGV0IHsgZm9ybWF0UnVub3V0VmFsdWUoaXQsIHVuaXQpIH0gPzogIiIpCiAgICB9CiAgICB2YXIgdmFsdWVFZGl0ZWQgYnkgcmVtZW1iZXJTYXZlYWJsZSB7IG11dGFibGVTdGF0ZU9mKGZhbHNlKSB9CiAgICB2YWwgdW5pdFN1ZmZpeCA9IGlmICh1bml0ID09IFVuaXRTeXN0ZW0uSU5DSEVTKSAiaW4iIGVsc2UgIm1tIgoKICAgIHZhbCByaW5nQ29sb3IgICAgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm9uU3VyZmFjZQogICAgdmFsIHRpY2tDb2xvciAgICA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUub25TdXJmYWNlVmFyaWFudAogICAgdmFsIG1hcmtlckNvbG9yICA9IENvbG9yKDB4RkZDNjI4MjgpIC8vIHNob3AgcmVkIOKAlCBzYW1lIGhpZ2gtc3BvdCBjb2xvdXIgYXMgdGhlIHByaW50ZWQgYnViYmxlCiAgICB2YWwgbGFiZWxDb2xvciAgID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2VWYXJpYW50CiAgICB2YWwgdGV4dE1lYXN1cmVyID0gcmVtZW1iZXJUZXh0TWVhc3VyZXIoKQogICAgdmFsIGxhYmVsU3R5bGUgICA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5sYWJlbE1lZGl1bS5jb3B5KGNvbG9yID0gbGFiZWxDb2xvcikKCiAgICAvLyBBbiBbSW1lUmVzaXppbmdBbGVydERpYWxvZ106IGluIGxhbmRzY2FwZSB0aGUga2V5Ym9hcmQgY292ZXJlZCBDYW5jZWwgYW5kIFNhdmUgKG9uLWRldmljZQogICAgLy8gcmVwb3J0KSwgc28gdGhlIGRpYWxvZyBzaXRzIGFib3ZlIHRoZSBrZXlib2FyZCBhbmQgdGhlIHJpbmcsIHRoZSB2YWx1ZSBmaWVsZCBhbmQgdGhlCiAgICAvLyBoaWdoLXNwb3QgbGluZSBzY3JvbGwgaW4gdGhlIHRleHQgc2xvdCwgd2hpY2ggZ2l2ZXMgd2F5IHdoaWxlIHRoZSB0aXRsZSBhbmQgdGhlIGJ1dHRvbnMKICAgIC8vIGtlZXAgdGhlaXIgcGxhY2UuIEZpeGVkIGF0IHRoZSBlZGl0b3IncyB3aWR0aCwgc28gdGhlIHJpbmcga2VlcHMgaXRzIHNpemUuCiAgICBJbWVSZXNpemluZ0FsZXJ0RGlhbG9nKAogICAgICAgIG9uRGlzbWlzc1JlcXVlc3QgPSBvbkRpc21pc3MsCiAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci53aWR0aChSVU5PVVRfQlVCQkxFX0RJQUxPR19XSURUSCksCiAgICAgICAgdGl0bGUgPSB7CiAgICAgICAgICAgIFRleHQoCiAgICAgICAgICAgICAgICB0aXRsZSwKICAgICAgICAgICAgICAgIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LnRpdGxlTWVkaXVtLAogICAgICAgICAgICAgICAgdGV4dEFsaWduID0gVGV4dEFsaWduLkNlbnRlciwKICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIuZmlsbE1heFdpZHRoKCksCiAgICAgICAgICAgICkKICAgICAgICB9LAogICAgICAgIHRleHQgPSB7CiAgICAgICAgICAgIENvbHVtbigKICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIudmVydGljYWxTY3JvbGwocmVtZW1iZXJTY3JvbGxTdGF0ZSgpKSwKICAgICAgICAgICAgICAgIGhvcml6b250YWxBbGlnbm1lbnQgPSBBbGlnbm1lbnQuQ2VudGVySG9yaXpvbnRhbGx5LAogICAgICAgICAgICApIHsKICAgICAgICAgICAgICAgIFRleHQoCiAgICAgICAgICAgICAgICAgICAgIlRhcCBvciBkcmFnIHRoZSByaW5nIHRvIHNldCB0aGUgaGlnaCBzcG90IiwKICAgICAgICAgICAgICAgICAgICBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5ib2R5U21hbGwsCiAgICAgICAgICAgICAgICAgICAgY29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm9uU3VyZmFjZVZhcmlhbnQsCiAgICAgICAgICAgICAgICApCgogICAgICAgICAgICAgICAgU3BhY2VyKE1vZGlmaWVyLmhlaWdodCgxNi5kcCkpCgogICAgICAgICAgICAgICAgLy8g4pSA4pSAIFRoZSBpbnRlcmFjdGl2ZSBidWJibGUg4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSACiAgICAgICAgICAgICAgICBCb3goCiAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllcgogICAgICAgICAgICAgICAgICAgICAgICAuZmlsbE1heFdpZHRoKCkKICAgICAgICAgICAgICAgICAgICAgICAgLmFzcGVjdFJhdGlvKDFmKQogICAgICAgICAgICAgICAgICAgICAgICAvLyBUd28gZ2VzdHVyZSBkZXRlY3RvcnM6IHRhcCBwbGFjZXMgdGhlIG1hcmtlciwgZHJhZyBzd2VlcHMgaXQuIEJvdGgKICAgICAgICAgICAgICAgICAgICAgICAgLy8gb25seSBhY3Qgd2hlbiB0aGUgdG91Y2ggaXMgb24gdGhlIHJpbmcgYmFuZCAoaXNPblJpbmdCYW5kKTsgdGhlIGhvbGxvdwogICAgICAgICAgICAgICAgICAgICAgICAvLyBjZW50cmUgcGFzc2VzIHRocm91Z2ggdG8gdGhlIHZhbHVlIGZpZWxkLCBvZmYtcmluZyB0b3VjaGVzIGFyZSBpZ25vcmVkLgogICAgICAgICAgICAgICAgICAgICAgICAucG9pbnRlcklucHV0KFVuaXQpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGRldGVjdFRhcEdlc3R1cmVzIHsgcG9zIC0+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgbWFya2VyVGlja0Zyb21Ub3VjaChwb3MsIHNpemUud2lkdGgudG9GbG9hdCgpLCBzaXplLmhlaWdodC50b0Zsb2F0KCkpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgID8ubGV0IHsgbWFya2VyVGljayA9IGl0IH0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICAucG9pbnRlcklucHV0KFVuaXQpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGRldGVjdERyYWdHZXN0dXJlcygKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBvbkRyYWdTdGFydCA9IHsgcG9zIC0+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIG1hcmtlclRpY2tGcm9tVG91Y2gocG9zLCBzaXplLndpZHRoLnRvRmxvYXQoKSwgc2l6ZS5oZWlnaHQudG9GbG9hdCgpKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPy5sZXQgeyBtYXJrZXJUaWNrID0gaXQgfQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgb25EcmFnID0geyBjaGFuZ2UsIF8gLT4KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgbWFya2VyVGlja0Zyb21Ub3VjaChjaGFuZ2UucG9zaXRpb24sIHNpemUud2lkdGgudG9GbG9hdCgpLCBzaXplLmhlaWdodC50b0Zsb2F0KCkpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA/LmxldCB7IG1hcmtlclRpY2sgPSBpdDsgY2hhbmdlLmNvbnN1bWUoKSB9CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgfSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICAgICAgfSwKICAgICAgICAgICAgICAgICAgICBjb250ZW50QWxpZ25tZW50ID0gQWxpZ25tZW50LkNlbnRlciwKICAgICAgICAgICAgICAgICkgewogICAgICAgICAgICAgICAgICAgIENhbnZhcyhtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpLmFzcGVjdFJhdGlvKDFmKSkgewogICAgICAgICAgICAgICAgICAgICAgICBkcmF3QnViYmxlRWRpdG9yKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgbWFya2VyVGljayA9IG1hcmtlclRpY2ssCiAgICAgICAgICAgICAgICAgICAgICAgICAgICByaW5nQ29sb3IgPSByaW5nQ29sb3IsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB0aWNrQ29sb3IgPSB0aWNrQ29sb3IsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBtYXJrZXJDb2xvciA9IG1hcmtlckNvbG9yLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgbGFiZWxTdHlsZSA9IGxhYmVsU3R5bGUsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB0ZXh0TWVhc3VyZXIgPSB0ZXh0TWVhc3VyZXIsCiAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgICAgIC8vIFZhbHVlIGZpZWxkIHNpdHMgaW4gdGhlIGhvbGxvdyBjZW50cmUuCiAgICAgICAgICAgICAgICAgICAgT3V0bGluZWRUZXh0RmllbGQoCiAgICAgICAgICAgICAgICAgICAgICAgIHZhbHVlID0gdmFsdWVUZXh0LAogICAgICAgICAgICAgICAgICAgICAgICBvblZhbHVlQ2hhbmdlID0gewogICAgICAgICAgICAgICAgICAgICAgICAgICAgdmFsIGZpbHRlcmVkID0gZmlsdGVyTnVtZXJpY0lucHV0KAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHJhdyA9IGl0LCBhbGxvd05lZ2F0aXZlID0gZmFsc2UsIGFsbG93RnJhY3Rpb24gPSB0cnVlLCBhbGxvd0NvbG9uID0gZmFsc2UsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpZiAoZmlsdGVyZWQgIT0gdmFsdWVUZXh0KSB2YWx1ZUVkaXRlZCA9IHRydWUKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhbHVlVGV4dCA9IGZpbHRlcmVkCiAgICAgICAgICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICAgICAgICAgIHNpbmdsZUxpbmUgPSB0cnVlLAogICAgICAgICAgICAgICAgICAgICAgICBsYWJlbCA9IHsgVGV4dCgiVElSIikgfSwKICAgICAgICAgICAgICAgICAgICAgICAgc3VmZml4ID0geyBUZXh0KHVuaXRTdWZmaXgpIH0sCiAgICAgICAgICAgICAgICAgICAgICAgIHRleHRTdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5ib2R5TGFyZ2UsCiAgICAgICAgICAgICAgICAgICAgICAgIGtleWJvYXJkT3B0aW9ucyA9IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi50ZXh0LktleWJvYXJkT3B0aW9ucygKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGtleWJvYXJkVHlwZSA9IEtleWJvYXJkVHlwZS5EZWNpbWFsLAogICAgICAgICAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLndpZHRoKDEzMi5kcCkudGVzdFRhZygicnVub3V0X2J1YmJsZV92YWx1ZSIpLAogICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICBTcGFjZXIoTW9kaWZpZXIuaGVpZ2h0KDEyLmRwKSkKICAgICAgICAgICAgICAgIFRleHQoCiAgICAgICAgICAgICAgICAgICAgdGV4dCA9IG1hcmtlclRpY2s/LmxldCB7ICJIaWdoIHNwb3Q6ICR7Y2xvY2tUaWNrTGFiZWwoaXQpfSIgfSA/OiAiTm8gaGlnaCBzcG90IHNldCIsCiAgICAgICAgICAgICAgICAgICAgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkuYm9keU1lZGl1bSwKICAgICAgICAgICAgICAgICAgICBjb2xvciA9IGlmIChtYXJrZXJUaWNrICE9IG51bGwpIG1hcmtlckNvbG9yIGVsc2UgTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2VWYXJpYW50LAogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CiAgICAgICAgfSwKICAgICAgICAvLyDilIDilIAgQ2xlYXIgwrcgQ2FuY2VsIMK3IFNhdmUg4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSACiAgICAgICAgLy8gQmxhbmsgc2F2ZXMgIm5vIHZhbHVlIjsgYSBmcmFjdGlvbiBvciBkZWNpbWFsIHNhdmVzIHRocm91Z2ggdGhlIHNhbWUgcGFyc2VyIGV2ZXJ5CiAgICAgICAgLy8gbnVtZXJpYyBmaWVsZCB1c2VzOyB1bnJlYWRhYmxlIHRleHQgY2Fubm90IGJlIHNhdmVkIGF0IGFsbCDigJQgdGhlIGZpbHRlciBhZG1pdHMgYDEvNjRgLAogICAgICAgIC8vIHNvIFNhdmUgbXVzdCByZWFkIGl0LCBuZXZlciBkcm9wIGl0LgogICAgICAgIGNvbmZpcm1CdXR0b24gPSB7CiAgICAgICAgICAgIHZhbCBwYXJzZWRNbSA9IHZhbHVlRm9yU2F2ZSh2YWx1ZVRleHQsIHZhbHVlRWRpdGVkLCBpbml0aWFsVmFsdWVNbSkgewogICAgICAgICAgICAgICAgcGFyc2VSdW5vdXRWYWx1ZUlucHV0KGl0LCB1bml0KQogICAgICAgICAgICB9CiAgICAgICAgICAgIEJ1dHRvbigKICAgICAgICAgICAgICAgIG9uQ2xpY2sgPSB7IG9uU2F2ZShwYXJzZWRNbSwgbWFya2VyVGljaykgfSwKICAgICAgICAgICAgICAgIGVuYWJsZWQgPSB2YWx1ZVRleHQuaXNCbGFuaygpIHx8IHBhcnNlZE1tICE9IG51bGwsCiAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLnRlc3RUYWcoInJ1bm91dF9idWJibGVfc2F2ZSIpLAogICAgICAgICAgICApIHsgVGV4dCgiU2F2ZSIpIH0KICAgICAgICB9LAogICAgICAgIGRpc21pc3NCdXR0b24gPSB7CiAgICAgICAgICAgIFJvdyh2ZXJ0aWNhbEFsaWdubWVudCA9IEFsaWdubWVudC5DZW50ZXJWZXJ0aWNhbGx5KSB7CiAgICAgICAgICAgICAgICBUZXh0QnV0dG9uKG9uQ2xpY2sgPSB7IG1hcmtlclRpY2sgPSBudWxsOyB2YWx1ZVRleHQgPSAiIjsgdmFsdWVFZGl0ZWQgPSB0cnVlIH0pIHsgVGV4dCgiQ2xlYXIiKSB9CiAgICAgICAgICAgICAgICBTcGFjZXIoTW9kaWZpZXIud2lkdGgoOC5kcCkpCiAgICAgICAgICAgICAgICBUZXh0QnV0dG9uKG9uQ2xpY2sgPSBvbkRpc21pc3MpIHsgVGV4dCgiQ2FuY2VsIikgfQogICAgICAgICAgICB9CiAgICAgICAgfSwKICAgICkKfQoKLyoqIFRoZSByZWFkaW5nIGVkaXRvcidzIHdpZHRoIOKAlCB0aGUgcmluZyBmaWxscyBpdCwgc28gdGhpcyBzZXRzIHRoZSByaW5nJ3Mgc2l6ZSB0b28uICovCnByaXZhdGUgdmFsIFJVTk9VVF9CVUJCTEVfRElBTE9HX1dJRFRIID0gMzQwLmRwCgovLyDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIAKLy8gRHJhd2luZyArIHRvdWNoIG1hcHBpbmcKLy8g4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSACgovKiogRnJhY3Rpb24gb2YgdGhlIG1pbiBoYWxmLWRpbWVuc2lvbiB1c2VkIGFzIHRoZSByaW5nIHJhZGl1cyAobGVhdmVzIHJvb20gZm9yIHRoZSByaW0gZG90ICsgbGFiZWxzKS4gKi8KcHJpdmF0ZSBjb25zdCB2YWwgRURJVE9SX1JJTkdfRlJBQ1RJT04gPSAwLjc0ZgoKLyoqCiAqIE1hcCBhIHRvdWNoIHBvc2l0aW9uIGluIGVkaXRvci1jYW52YXMgcHggdG8gYSBzbmFwcGVkIGNsb2NrIHRpY2ssIG9yIG51bGwgd2hlbiB0aGUgdG91Y2ggaXMgbm90CiAqIG9uIHRoZSByaW5nIGJhbmQgKHNvIHRoZSBjZW50cmUgdmFsdWUgZmllbGQgYW5kIGZhci1vdXRzaWRlIHRvdWNoZXMgYXJlIGlnbm9yZWQpLiBSaW5nIGdlb21ldHJ5CiAqIGlzIGRlcml2ZWQgaWRlbnRpY2FsbHkgaGVyZSBhbmQgaW4gW2RyYXdCdWJibGVFZGl0b3JdIGZyb20gdGhlIGNhbnZhcyBzaXplLgogKi8KcHJpdmF0ZSBmdW4gbWFya2VyVGlja0Zyb21Ub3VjaChwb3M6IE9mZnNldCwgd2lkdGhQeDogRmxvYXQsIGhlaWdodFB4OiBGbG9hdCk6IEludD8gewogICAgdmFsIGN4ID0gd2lkdGhQeCAvIDJmCiAgICB2YWwgY3kgPSBoZWlnaHRQeCAvIDJmCiAgICB2YWwgciA9IG1pbih3aWR0aFB4LCBoZWlnaHRQeCkgLyAyZiAqIEVESVRPUl9SSU5HX0ZSQUNUSU9OCiAgICAvLyBHZW5lcm91cyBhbm51bHVzOiBmcm9tIHRoZSBjZW50cmFsIGZpZWxkIG91dCBwYXN0IHRoZSByaW0sIGJ1dCBub3QgdGhlIGZhciBjb3JuZXJzLgogICAgcmV0dXJuIGlmIChpc09uUmluZ0JhbmQoY3gsIGN5LCByLCBiYW5kSGFsZldpZHRoID0gciAqIDAuNmYsIHB4ID0gcG9zLngsIHB5ID0gcG9zLnkpKSB7CiAgICAgICAgc25hcFRvQ2xvY2tUaWNrKGJ1YmJsZUFuZ2xlRGVnKGN4LCBjeSwgcG9zLngsIHBvcy55KSkKICAgIH0gZWxzZSB7CiAgICAgICAgbnVsbAogICAgfQp9CgpAT3B0SW4oRXhwZXJpbWVudGFsVGV4dEFwaTo6Y2xhc3MpCnByaXZhdGUgZnVuIERyYXdTY29wZS5kcmF3QnViYmxlRWRpdG9yKAogICAgbWFya2VyVGljazogSW50PywKICAgIHJpbmdDb2xvcjogQ29sb3IsCiAgICB0aWNrQ29sb3I6IENvbG9yLAogICAgbWFya2VyQ29sb3I6IENvbG9yLAogICAgbGFiZWxTdHlsZTogVGV4dFN0eWxlLAogICAgdGV4dE1lYXN1cmVyOiBUZXh0TWVhc3VyZXIsCikgewogICAgdmFsIGN4ID0gc2l6ZS53aWR0aCAvIDJmCiAgICB2YWwgY3kgPSBzaXplLmhlaWdodCAvIDJmCiAgICB2YWwgciA9IG1pbihzaXplLndpZHRoLCBzaXplLmhlaWdodCkgLyAyZiAqIEVESVRPUl9SSU5HX0ZSQUNUSU9OCiAgICB2YWwgY2VudGVyID0gT2Zmc2V0KGN4LCBjeSkKCiAgICAvLyBSaW5nLgogICAgZHJhd0NpcmNsZShyaW5nQ29sb3IsIHJhZGl1cyA9IHIsIGNlbnRlciA9IGNlbnRlciwgc3R5bGUgPSBTdHJva2Uod2lkdGggPSAzLmRwLnRvUHgoKSkpCgogICAgLy8gQ2xvY2sgdGlja3M6IDI0IChoYWxmLWhvdXIpLiBFbXBoYXNpemUgdGhlIGZvdXIgY2FyZGluYWxzICgxMi8zLzYvOSkuCiAgICBmb3IgKHRpY2sgaW4gMCB1bnRpbCBSVU5PVVRfQ0xPQ0tfVElDS1MpIHsKICAgICAgICB2YWwgKHV4LCB1eSkgPSBjbG9ja1RpY2tSaW1PZmZzZXQodGljaywgMWYpIC8vIHVuaXQgZGlyZWN0aW9uCiAgICAgICAgdmFsIGNhcmRpbmFsID0gdGljayAlIDYgPT0gMAogICAgICAgIHZhbCBpbm5lciA9IHIgLSAoaWYgKGNhcmRpbmFsKSAxNC5kcC50b1B4KCkgZWxzZSA4LmRwLnRvUHgoKSkKICAgICAgICBkcmF3TGluZSgKICAgICAgICAgICAgY29sb3IgPSBpZiAoY2FyZGluYWwpIHJpbmdDb2xvciBlbHNlIHRpY2tDb2xvciwKICAgICAgICAgICAgc3RhcnQgPSBPZmZzZXQoY3ggKyB1eCAqIGlubmVyLCBjeSArIHV5ICogaW5uZXIpLAogICAgICAgICAgICBlbmQgPSBPZmZzZXQoY3ggKyB1eCAqIHIsIGN5ICsgdXkgKiByKSwKICAgICAgICAgICAgc3Ryb2tlV2lkdGggPSBpZiAoY2FyZGluYWwpIDIuNS5kcC50b1B4KCkgZWxzZSAxLjIuZHAudG9QeCgpLAogICAgICAgICkKICAgIH0KCiAgICAvLyBLZXl3YXkgcmVmZXJlbmNlIG5vdGNoOiBvcGVuIHNsb3QgZGVzY2VuZGluZyBmcm9tIDEyIG8nY2xvY2sgaW50byB0aGUgY2lyY2xlIChtYXRjaGVzIHRoZQogICAgLy8gcHJpbnRlZCBidWJibGUncyBrZXktYXQtdG9wIGNvbnZlbnRpb247IHRoZSB0b3AgcmltIGlzIGJyb2tlbiBhY3Jvc3MgdGhlIHNsb3QgbW91dGgpLgogICAgdmFsIG5vdGNoSGFsZiA9IHIgKiAwLjEwZgogICAgdmFsIG5vdGNoRGVwdGggPSByICogMC4yMGYKICAgIGRyYXdMaW5lKHJpbmdDb2xvciwgT2Zmc2V0KGN4IC0gbm90Y2hIYWxmLCBjeSAtIHIpLCBPZmZzZXQoY3ggLSBub3RjaEhhbGYsIGN5IC0gciArIG5vdGNoRGVwdGgpLCBzdHJva2VXaWR0aCA9IDIuZHAudG9QeCgpKQogICAgZHJhd0xpbmUocmluZ0NvbG9yLCBPZmZzZXQoY3ggKyBub3RjaEhhbGYsIGN5IC0gciksIE9mZnNldChjeCArIG5vdGNoSGFsZiwgY3kgLSByICsgbm90Y2hEZXB0aCksIHN0cm9rZVdpZHRoID0gMi5kcC50b1B4KCkpCiAgICBkcmF3TGluZShyaW5nQ29sb3IsIE9mZnNldChjeCAtIG5vdGNoSGFsZiwgY3kgLSByICsgbm90Y2hEZXB0aCksIE9mZnNldChjeCArIG5vdGNoSGFsZiwgY3kgLSByICsgbm90Y2hEZXB0aCksIHN0cm9rZVdpZHRoID0gMi5kcC50b1B4KCkpCgogICAgLy8gQ2FyZGluYWwgbGFiZWxzIDEyLzMvNi85LgogICAgdmFsIGxhYmVscyA9IG1hcE9mKDAgdG8gIjEyIiwgNiB0byAiMyIsIDEyIHRvICI2IiwgMTggdG8gIjkiKQogICAgbGFiZWxzLmZvckVhY2ggeyAodGljaywgdHh0KSAtPgogICAgICAgIHZhbCAodXgsIHV5KSA9IGNsb2NrVGlja1JpbU9mZnNldCh0aWNrLCAxZikKICAgICAgICB2YWwgbHIgPSByICsgMTYuZHAudG9QeCgpCiAgICAgICAgdmFsIG1lYXN1cmVkID0gdGV4dE1lYXN1cmVyLm1lYXN1cmUodHh0LCBsYWJlbFN0eWxlKQogICAgICAgIGRyYXdUZXh0KAogICAgICAgICAgICB0ZXh0TWVhc3VyZXIgPSB0ZXh0TWVhc3VyZXIsCiAgICAgICAgICAgIHRleHQgPSB0eHQsCiAgICAgICAgICAgIHN0eWxlID0gbGFiZWxTdHlsZSwKICAgICAgICAgICAgdG9wTGVmdCA9IE9mZnNldCgKICAgICAgICAgICAgICAgIGN4ICsgdXggKiBsciAtIG1lYXN1cmVkLnNpemUud2lkdGggLyAyZiwKICAgICAgICAgICAgICAgIGN5ICsgdXkgKiBsciAtIG1lYXN1cmVkLnNpemUuaGVpZ2h0IC8gMmYsCiAgICAgICAgICAgICksCiAgICAgICAgKQogICAgfQoKICAgIC8vIEhpZ2gtc3BvdCBtYXJrZXI6IGEgc2hvcnQgZGFzaCBzdHJhZGRsaW5nIHRoZSByaW0gYXQgdGhlIGNsb2NrIHBvc2l0aW9uIOKAlCBubyByYWRpYWwgbGluZSwKICAgIC8vIHNvIHRoZSBjZW50cmVkIHZhbHVlIHN0YXlzIGxlZ2libGUgKG1hdGNoZXMgdGhlIHByaW50ZWQgYnViYmxlKS4KICAgIGlmIChtYXJrZXJUaWNrICE9IG51bGwpIHsKICAgICAgICB2YWwgKHV4LCB1eSkgPSBjbG9ja1RpY2tSaW1PZmZzZXQobWFya2VyVGljaywgMWYpCiAgICAgICAgdmFsIGlubmVyID0gciAqIDAuODRmCiAgICAgICAgdmFsIG91dGVyID0gciAqIDEuMTZmCiAgICAgICAgZHJhd0xpbmUoCiAgICAgICAgICAgIG1hcmtlckNvbG9yLAogICAgICAgICAgICBPZmZzZXQoY3ggKyB1eCAqIGlubmVyLCBjeSArIHV5ICogaW5uZXIpLAogICAgICAgICAgICBPZmZzZXQoY3ggKyB1eCAqIG91dGVyLCBjeSArIHV5ICogb3V0ZXIpLAogICAgICAgICAgICBzdHJva2VXaWR0aCA9IDQuZHAudG9QeCgpLAogICAgICAgICkKICAgIH0KfQo=
+// file: app/src/main/java/com/android/shaftschematic/ui/screen/RunoutBubbleDialog.kt
+package com.android.shaftschematic.ui.screen
+
+import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.gestures.detectDragGestures
+import androidx.compose.foundation.gestures.detectTapGestures
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.aspectRatio
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.Button
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.drawscope.DrawScope
+import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.text.ExperimentalTextApi
+import androidx.compose.ui.text.TextMeasurer
+import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.drawText
+import androidx.compose.ui.text.input.KeyboardType
+import androidx.compose.ui.text.rememberTextMeasurer
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.unit.dp
+import com.android.shaftschematic.geom.RUNOUT_CLOCK_TICKS
+import com.android.shaftschematic.geom.bubbleAngleDeg
+import com.android.shaftschematic.geom.clockTickLabel
+import com.android.shaftschematic.geom.clockTickRimOffset
+import com.android.shaftschematic.geom.isOnRingBand
+import com.android.shaftschematic.geom.snapToClockTick
+import androidx.compose.ui.platform.testTag
+import com.android.shaftschematic.util.UnitSystem
+import com.android.shaftschematic.util.filterNumericInput
+import com.android.shaftschematic.util.formatRunoutValue
+import com.android.shaftschematic.util.parseRunoutValueInput
+import com.android.shaftschematic.util.valueForSave
+import kotlin.math.min
+
+/**
+ * RunoutBubbleDialog — the "zoom-in" editor for one runout bubble.
+ *
+ * A large version of the bubble with:
+ * - an interactive **ring**: tapping or dragging on the ring places/moves the high-spot marker,
+ *   which snaps to 30-minute clock ticks ([snapToClockTick]). Touches off the ring (the hollow
+ *   centre where the value field lives, or far outside the rim) do nothing.
+ * - a **value field** in the centre for the TIR reading, entered/shown in the active [unit]
+ *   (converted to canonical mm only on Save — the model never sees display units). It takes
+ *   the same grammar as every other numeric field — a decimal, a shop fraction (`1/64`) or a
+ *   mixed number — through [parseRunoutValueInput].
+ * - three buttons: **Clear** (wipe the working marker + value in place), **Cancel** (discard,
+ *   close), **Save** (persist + close). Saving with neither value nor marker removes the reading;
+ *   Save is disabled while the field holds text the parser cannot read, so nothing typed is
+ *   ever silently dropped.
+ *
+ * Hosted in an [ImeResizingAlertDialog], so with the keyboard up the dialog sits in the room
+ * above it: the ring and the value field scroll, and the title and the three buttons stay on
+ * screen (in landscape the keyboard otherwise covers Cancel and Save).
+ *
+ * Both value and marker are optional and independent. The working state seeds from the passed
+ * initial values, so reopening a saved bubble shows its saved data until the user edits it — and
+ * saving with the value text untouched keeps the STORED TIR exactly, never the rounded display
+ * the field was seeded with.
+ *
+ * See `docs/archive/RunoutBubbleEditor_PLAN.md` and `model/RunoutReading.kt`.
+ *
+ * @param onSave (valueMm, highSpotHalfHours) — either may be null. Called then the dialog closes.
+ */
+@OptIn(ExperimentalTextApi::class)
+@Composable
+fun RunoutBubbleDialog(
+    title: String,
+    unit: UnitSystem,
+    initialValueMm: Float?,
+    initialHighSpotHalfHours: Int?,
+    onSave: (valueMm: Float?, highSpotHalfHours: Int?) -> Unit,
+    onDismiss: () -> Unit,
+) {
+    // Saveable so a rotation keeps the typed TIR and the placed high spot with the open dialog.
+    var markerTick by rememberSaveable { mutableStateOf(initialHighSpotHalfHours) }
+    // The seed is the bubble's 3-decimal display of the stored TIR; Save keeps the stored value
+    // until the field is edited ([valueForSave]), so a re-save never rounds a typed .0015.
+    var valueText by rememberSaveable {
+        mutableStateOf(initialValueMm?.let { formatRunoutValue(it, unit) } ?: "")
+    }
+    var valueEdited by rememberSaveable { mutableStateOf(false) }
+    val unitSuffix = if (unit == UnitSystem.INCHES) "in" else "mm"
+
+    val ringColor    = MaterialTheme.colorScheme.onSurface
+    val tickColor    = MaterialTheme.colorScheme.onSurfaceVariant
+    val markerColor  = Color(0xFFC62828) // shop red — same high-spot colour as the printed bubble
+    val labelColor   = MaterialTheme.colorScheme.onSurfaceVariant
+    val textMeasurer = rememberTextMeasurer()
+    val labelStyle   = MaterialTheme.typography.labelMedium.copy(color = labelColor)
+
+    // An [ImeResizingAlertDialog]: in landscape the keyboard covered Cancel and Save (on-device
+    // report), so the dialog sits above the keyboard and the ring, the value field and the
+    // high-spot line scroll in the text slot, which gives way while the title and the buttons
+    // keep their place. Fixed at the editor's width, so the ring keeps its size.
+    ImeResizingAlertDialog(
+        onDismissRequest = onDismiss,
+        modifier = Modifier.width(RUNOUT_BUBBLE_DIALOG_WIDTH),
+        title = {
+            Text(
+                title,
+                style = MaterialTheme.typography.titleMedium,
+                textAlign = TextAlign.Center,
+                modifier = Modifier.fillMaxWidth(),
+            )
+        },
+        text = {
+            Column(
+                modifier = Modifier.verticalScroll(rememberScrollState()),
+                horizontalAlignment = Alignment.CenterHorizontally,
+            ) {
+                Text(
+                    "Tap or drag the ring to set the high spot",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+
+                Spacer(Modifier.height(16.dp))
+
+                // ── The interactive bubble ────────────────────────────────────────
+                Box(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .aspectRatio(1f)
+                        // Two gesture detectors: tap places the marker, drag sweeps it. Both
+                        // only act when the touch is on the ring band (isOnRingBand); the hollow
+                        // centre passes through to the value field, off-ring touches are ignored.
+                        .pointerInput(Unit) {
+                            detectTapGestures { pos ->
+                                markerTickFromTouch(pos, size.width.toFloat(), size.height.toFloat())
+                                    ?.let { markerTick = it }
+                            }
+                        }
+                        .pointerInput(Unit) {
+                            detectDragGestures(
+                                onDragStart = { pos ->
+                                    markerTickFromTouch(pos, size.width.toFloat(), size.height.toFloat())
+                                        ?.let { markerTick = it }
+                                },
+                                onDrag = { change, _ ->
+                                    markerTickFromTouch(change.position, size.width.toFloat(), size.height.toFloat())
+                                        ?.let { markerTick = it; change.consume() }
+                                },
+                            )
+                        },
+                    contentAlignment = Alignment.Center,
+                ) {
+                    Canvas(modifier = Modifier.fillMaxWidth().aspectRatio(1f)) {
+                        drawBubbleEditor(
+                            markerTick = markerTick,
+                            ringColor = ringColor,
+                            tickColor = tickColor,
+                            markerColor = markerColor,
+                            labelStyle = labelStyle,
+                            textMeasurer = textMeasurer,
+                        )
+                    }
+
+                    // Value field sits in the hollow centre.
+                    OutlinedTextField(
+                        value = valueText,
+                        onValueChange = {
+                            val filtered = filterNumericInput(
+                                raw = it, allowNegative = false, allowFraction = true, allowColon = false,
+                            )
+                            if (filtered != valueText) valueEdited = true
+                            valueText = filtered
+                        },
+                        singleLine = true,
+                        label = { Text("TIR") },
+                        suffix = { Text(unitSuffix) },
+                        textStyle = MaterialTheme.typography.bodyLarge,
+                        keyboardOptions = androidx.compose.foundation.text.KeyboardOptions(
+                            keyboardType = KeyboardType.Decimal,
+                        ),
+                        modifier = Modifier.width(132.dp).testTag("runout_bubble_value"),
+                    )
+                }
+
+                Spacer(Modifier.height(12.dp))
+                Text(
+                    text = markerTick?.let { "High spot: ${clockTickLabel(it)}" } ?: "No high spot set",
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = if (markerTick != null) markerColor else MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
+        },
+        // ── Clear · Cancel · Save ─────────────────────────────────────────────
+        // Blank saves "no value"; a fraction or decimal saves through the same parser every
+        // numeric field uses; unreadable text cannot be saved at all — the filter admits `1/64`,
+        // so Save must read it, never drop it.
+        confirmButton = {
+            val parsedMm = valueForSave(valueText, valueEdited, initialValueMm) {
+                parseRunoutValueInput(it, unit)
+            }
+            Button(
+                onClick = { onSave(parsedMm, markerTick) },
+                enabled = valueText.isBlank() || parsedMm != null,
+                modifier = Modifier.testTag("runout_bubble_save"),
+            ) { Text("Save") }
+        },
+        dismissButton = {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                TextButton(onClick = { markerTick = null; valueText = ""; valueEdited = true }) { Text("Clear") }
+                Spacer(Modifier.width(8.dp))
+                TextButton(onClick = onDismiss) { Text("Cancel") }
+            }
+        },
+    )
+}
+
+/** The reading editor's width — the ring fills it, so this sets the ring's size too. */
+private val RUNOUT_BUBBLE_DIALOG_WIDTH = 340.dp
+
+// ─────────────────────────────────────────────────────────────────────────────
+// Drawing + touch mapping
+// ─────────────────────────────────────────────────────────────────────────────
+
+/** Fraction of the min half-dimension used as the ring radius (leaves room for the rim dot + labels). */
+private const val EDITOR_RING_FRACTION = 0.74f
+
+/**
+ * Map a touch position in editor-canvas px to a snapped clock tick, or null when the touch is not
+ * on the ring band (so the centre value field and far-outside touches are ignored). Ring geometry
+ * is derived identically here and in [drawBubbleEditor] from the canvas size.
+ */
+private fun markerTickFromTouch(pos: Offset, widthPx: Float, heightPx: Float): Int? {
+    val cx = widthPx / 2f
+    val cy = heightPx / 2f
+    val r = min(widthPx, heightPx) / 2f * EDITOR_RING_FRACTION
+    // Generous annulus: from the central field out past the rim, but not the far corners.
+    return if (isOnRingBand(cx, cy, r, bandHalfWidth = r * 0.6f, px = pos.x, py = pos.y)) {
+        snapToClockTick(bubbleAngleDeg(cx, cy, pos.x, pos.y))
+    } else {
+        null
+    }
+}
+
+@OptIn(ExperimentalTextApi::class)
+private fun DrawScope.drawBubbleEditor(
+    markerTick: Int?,
+    ringColor: Color,
+    tickColor: Color,
+    markerColor: Color,
+    labelStyle: TextStyle,
+    textMeasurer: TextMeasurer,
+) {
+    val cx = size.width / 2f
+    val cy = size.height / 2f
+    val r = min(size.width, size.height) / 2f * EDITOR_RING_FRACTION
+    val center = Offset(cx, cy)
+
+    // Ring.
+    drawCircle(ringColor, radius = r, center = center, style = Stroke(width = 3.dp.toPx()))
+
+    // Clock ticks: 24 (half-hour). Emphasize the four cardinals (12/3/6/9).
+    for (tick in 0 until RUNOUT_CLOCK_TICKS) {
+        val (ux, uy) = clockTickRimOffset(tick, 1f) // unit direction
+        val cardinal = tick % 6 == 0
+        val inner = r - (if (cardinal) 14.dp.toPx() else 8.dp.toPx())
+        drawLine(
+            color = if (cardinal) ringColor else tickColor,
+            start = Offset(cx + ux * inner, cy + uy * inner),
+            end = Offset(cx + ux * r, cy + uy * r),
+            strokeWidth = if (cardinal) 2.5.dp.toPx() else 1.2.dp.toPx(),
+        )
+    }
+
+    // Keyway reference notch: open slot descending from 12 o'clock into the circle (matches the
+    // printed bubble's key-at-top convention; the top rim is broken across the slot mouth).
+    val notchHalf = r * 0.10f
+    val notchDepth = r * 0.20f
+    drawLine(ringColor, Offset(cx - notchHalf, cy - r), Offset(cx - notchHalf, cy - r + notchDepth), strokeWidth = 2.dp.toPx())
+    drawLine(ringColor, Offset(cx + notchHalf, cy - r), Offset(cx + notchHalf, cy - r + notchDepth), strokeWidth = 2.dp.toPx())
+    drawLine(ringColor, Offset(cx - notchHalf, cy - r + notchDepth), Offset(cx + notchHalf, cy - r + notchDepth), strokeWidth = 2.dp.toPx())
+
+    // Cardinal labels 12/3/6/9.
+    val labels = mapOf(0 to "12", 6 to "3", 12 to "6", 18 to "9")
+    labels.forEach { (tick, txt) ->
+        val (ux, uy) = clockTickRimOffset(tick, 1f)
+        val lr = r + 16.dp.toPx()
+        val measured = textMeasurer.measure(txt, labelStyle)
+        drawText(
+            textMeasurer = textMeasurer,
+            text = txt,
+            style = labelStyle,
+            topLeft = Offset(
+                cx + ux * lr - measured.size.width / 2f,
+                cy + uy * lr - measured.size.height / 2f,
+            ),
+        )
+    }
+
+    // High-spot marker: a short dash straddling the rim at the clock position — no radial line,
+    // so the centred value stays legible (matches the printed bubble).
+    if (markerTick != null) {
+        val (ux, uy) = clockTickRimOffset(markerTick, 1f)
+        val inner = r * 0.84f
+        val outer = r * 1.16f
+        drawLine(
+            markerColor,
+            Offset(cx + ux * inner, cy + uy * inner),
+            Offset(cx + ux * outer, cy + uy * outer),
+            strokeWidth = 4.dp.toPx(),
+        )
+    }
+}

@@ -1,1 +1,8 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbAoKLyoqCiAqIEFuY2hvciByZWZlcmVuY2UgZm9yIGEgbGluZXIgZGltZW5zaW9uLgogKiBBRlRfU0VUOiBvZmZzZXQgbWVhc3VyZWQgZnJvbSBhZnQgU0VUIHRvIGxpbmVyJ3MgYWZ0IGVkZ2U7IGxlbmd0aCBnb2VzIEZXRC4KICogRldEX1NFVDogb2Zmc2V0IG1lYXN1cmVkIGZyb20gZndkIFNFVCB0byBsaW5lcidzIGZ3ZCBlZGdlICh0b3dhcmQgQUZUKTsgbGVuZ3RoIGdvZXMgQUZULgogKi8KZW51bSBjbGFzcyBMaW5lckFuY2hvciB7IEFGVF9TRVQsIEZXRF9TRVQgfQo=
+package com.android.shaftschematic.model
+
+/**
+ * Anchor reference for a liner dimension.
+ * AFT_SET: offset measured from aft SET to liner's aft edge; length goes FWD.
+ * FWD_SET: offset measured from fwd SET to liner's fwd edge (toward AFT); length goes AFT.
+ */
+enum class LinerAnchor { AFT_SET, FWD_SET }

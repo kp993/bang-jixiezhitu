@@ -1,1 +1,42 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuVHlwZWZhY2UKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uRm9udFJlcwppbXBvcnQgYW5kcm9pZHguY29yZS5jb250ZW50LnJlcy5SZXNvdXJjZXNDb21wYXQKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLlIKCi8qKgogKiBUaGUgYnVuZGxlZCBmYWNlcywgbG9hZGVkIE9OQ0UgYXQgcHJvY2VzcyBzdGFydCAoYFNoYWZ0U2NoZW1hdGljQXBwLm9uQ3JlYXRlYCwgYmVmb3JlIGFueQogKiBWaWV3TW9kZWwgYXBwbGllcyB0aGUgcGVyc2lzdGVkIFtPdXRwdXRGb250XSkgaW50byBbT3V0cHV0Rm9udEZhY2VzXSwgd2hpY2ggaXMgd2hhdAogKiBbT3V0cHV0Rm9udC50eXBlZmFjZV0gcmVhZHMsIGJlY2F1c2UgaXQgaGFzIG5vIENvbnRleHQgYW5kIHRoZSBjb21wb3NlcnMgZHJhdyBvZmYgdGhlIG1haW4KICogdGhyZWFkLiBBIGZhY2UgdGhhdCBmYWlscyB0byBsb2FkIHN0YXlzIGFic2VudCBhbmQgZHJhd3MgaW4gdGhlIHBsYXRmb3JtIHNhbnMsIGxvZ2dlZCBvbmNlLgogKi8Kb2JqZWN0IEJ1bmRsZWRGb250cyB7CiAgICAvKiogVGhlIGxvYWRlZCBmYWNlIGZvciBbZm9udF0sIG9yIG51bGwgd2hlbiBpdCBkaWQgbm90IGxvYWQgKG9yIFtpbml0XSBoYXMgbm90IHJ1bikuICovCiAgICBmdW4gZ2V0KGZvbnQ6IE91dHB1dEZvbnQpOiBUeXBlZmFjZT8gPSBPdXRwdXRGb250RmFjZXMuZ2V0KGZvbnQpCgogICAgZnVuIGluaXQoY29udGV4dDogQ29udGV4dCkgewogICAgICAgIGlmIChPdXRwdXRGb250RmFjZXMuc2l6ZSA9PSBPdXRwdXRGb250LmVudHJpZXMuc2l6ZSkgcmV0dXJuCiAgICAgICAgT3V0cHV0Rm9udEZhY2VzLnNldCgKICAgICAgICAgICAgT3V0cHV0Rm9udC5lbnRyaWVzLm1hcE5vdE51bGwgeyBmb250IC0+CiAgICAgICAgICAgICAgICBydW5DYXRjaGluZyB7IFJlc291cmNlc0NvbXBhdC5nZXRGb250KGNvbnRleHQsIGZvbnQuZm9udFJlcykgfQogICAgICAgICAgICAgICAgICAgIC5vbkZhaWx1cmUgeyBBcHBMb2cuZSgiRm9udHMiLCAiJHtmb250Lm5hbWV9IGRpZCBub3QgbG9hZDsgdGhlIHBsYXRmb3JtIHNhbnMgc3RhbmRzIGluIiwgaXQpIH0KICAgICAgICAgICAgICAgICAgICAuZ2V0T3JOdWxsKCkKICAgICAgICAgICAgICAgICAgICA/LmxldCB7IGZvbnQgdG8gaXQgfQogICAgICAgICAgICB9LnRvTWFwKCksCiAgICAgICAgKQogICAgfQp9CgovKiogVGhlIGJ1bmRsZWQgZm9udCBmaWxlIGVhY2ggW091dHB1dEZvbnRdIGlzIHNldCBpbiAoYHJlcy9mb250YCkuICovCkBnZXQ6Rm9udFJlcwppbnRlcm5hbCB2YWwgT3V0cHV0Rm9udC5mb250UmVzOiBJbnQKICAgIGdldCgpID0gd2hlbiAodGhpcykgewogICAgICAgIE91dHB1dEZvbnQuU1RBTkRBUkQgLT4gUi5mb250LnJvYm90b19yZWd1bGFyCiAgICAgICAgT3V0cHV0Rm9udC5NRURJVU0gLT4gUi5mb250LnJvYm90b19tZWRpdW0KICAgICAgICBPdXRwdXRGb250LkhZUEVSTEVHSUJMRSAtPiBSLmZvbnQuYXRraW5zb25faHlwZXJsZWdpYmxlX3JlZ3VsYXIKICAgICAgICBPdXRwdXRGb250LkhZUEVSTEVHSUJMRV9CT0xEIC0+IFIuZm9udC5hdGtpbnNvbl9oeXBlcmxlZ2libGVfYm9sZAogICAgICAgIE91dHB1dEZvbnQuSFlQRVJMRUdJQkxFX01PTk8gLT4gUi5mb250LmF0a2luc29uX2h5cGVybGVnaWJsZV9tb25vX3JlZ3VsYXIKICAgICAgICBPdXRwdXRGb250LkI2MTIgLT4gUi5mb250LmI2MTJfcmVndWxhcgogICAgfQo=
+package com.android.shaftschematic.util
+
+import android.content.Context
+import android.graphics.Typeface
+import androidx.annotation.FontRes
+import androidx.core.content.res.ResourcesCompat
+import com.android.shaftschematic.R
+
+/**
+ * The bundled faces, loaded ONCE at process start (`ShaftSchematicApp.onCreate`, before any
+ * ViewModel applies the persisted [OutputFont]) into [OutputFontFaces], which is what
+ * [OutputFont.typeface] reads, because it has no Context and the composers draw off the main
+ * thread. A face that fails to load stays absent and draws in the platform sans, logged once.
+ */
+object BundledFonts {
+    /** The loaded face for [font], or null when it did not load (or [init] has not run). */
+    fun get(font: OutputFont): Typeface? = OutputFontFaces.get(font)
+
+    fun init(context: Context) {
+        if (OutputFontFaces.size == OutputFont.entries.size) return
+        OutputFontFaces.set(
+            OutputFont.entries.mapNotNull { font ->
+                runCatching { ResourcesCompat.getFont(context, font.fontRes) }
+                    .onFailure { AppLog.e("Fonts", "${font.name} did not load; the platform sans stands in", it) }
+                    .getOrNull()
+                    ?.let { font to it }
+            }.toMap(),
+        )
+    }
+}
+
+/** The bundled font file each [OutputFont] is set in (`res/font`). */
+@get:FontRes
+internal val OutputFont.fontRes: Int
+    get() = when (this) {
+        OutputFont.STANDARD -> R.font.roboto_regular
+        OutputFont.MEDIUM -> R.font.roboto_medium
+        OutputFont.HYPERLEGIBLE -> R.font.atkinson_hyperlegible_regular
+        OutputFont.HYPERLEGIBLE_BOLD -> R.font.atkinson_hyperlegible_bold
+        OutputFont.HYPERLEGIBLE_MONO -> R.font.atkinson_hyperlegible_mono_regular
+        OutputFont.B612 -> R.font.b612_regular
+    }

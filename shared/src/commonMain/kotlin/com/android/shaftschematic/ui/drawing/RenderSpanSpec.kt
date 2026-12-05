@@ -1,1 +1,33 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5kcmF3aW5nCgppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuU2hhZnRTcGVjCgovKioKICogVGhlIHNwZWMgdGhlIG9uLXNjcmVlbiBjYW52YXNlcyBsYXkgb3V0IGZyb206IHRoaXMgc3BlYywgb3Ig4oCUIHdoZW4gbm8gb3ZlcmFsbCBsZW5ndGggaGFzCiAqIGJlZW4gYXV0aG9yZWQgeWV0IOKAlCBhIGNvcHkgc3RyZXRjaGVkIHRvIHRoZSBsYXN0IG9jY3VwaWVkIGVuZCBzbyBhIHBhcnQtYnVpbHQgc2hhZnQgc3RpbGwKICogZHJhd3MgaW5zdGVhZCBvZiBjb2xsYXBzaW5nIG9udG8gYSB6ZXJvLXdpZHRoIHNwYW4uCiAqCiAqIEEgKipmYWxsYmFjayBvbmx5Kio6IGEgc3BlYyB0aGF0IGNhcnJpZXMgYSBwb3NpdGl2ZSBbU2hhZnRTcGVjLm92ZXJhbGxMZW5ndGhNbV0gaXMgcmV0dXJuZWQKICogdW5jaGFuZ2VkLCBzbyBhbiBhdXRob3JlZCBsZW5ndGggaXMgbmV2ZXIgcmV3cml0dGVuIGJ5IHRoZSByZW5kZXJlciAoZ29sZGVuIHJ1bGUpLiBBbgogKiBvdmVyc2l6ZWQgc2hhZnQga2VlcHMgaXRzIGF1dGhvcmVkIGxlbmd0aCBhbmQgc2ltcGx5IGRyYXdzIHBhc3QgaXQuCiAqCiAqIFRoZSBmb2xkIGRlbGliZXJhdGVseSBpbmNsdWRlcyAqKmV4Y2x1ZGVkIHRocmVhZHMqKiwgdW5saWtlCiAqIFtjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbC5jb3ZlcmFnZUVuZE1tXSBhbmQKICogW2NvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLmxhc3RPY2N1cGllZEVuZE1tXTogYW4gZXhjbHVkZWQgdGhyZWFkIGlzIGRyYXduIG91dHNpZGUgdGhlCiAqIHNoYWZ0IGVudmVsb3BlLCBhbmQgdGhlIGRyYXduIHNwYW4gaXMgd2hhdCB0aGUgY2FudmFzIGhhcyB0byBob2xkLiBEcm9wcGluZyBpdCB3b3VsZCBsZWF2ZSBhCiAqIEZXRCBlbmQgdGhyZWFkIGhhbmdpbmcgb2ZmIHRoZSBlZGdlIG9mIGFuIE9BTC1sZXNzIHByZXZpZXcuCiAqCiAqIE9ORSBpbXBsZW1lbnRhdGlvbiwgc2hhcmVkIGJ5IHRoZSBlZGl0b3IgcHJldmlldyAoYFNoYWZ0RHJhd2luZ2ApIGFuZCB0aGUgT3Blbi1zY3JlZW4KICogdGh1bWJuYWlsIChgU2hhZnRUaHVtYm5haWxgKSBzbyB0aGUgdHdvIGNhbm5vdCBkaXNhZ3JlZSBvbiB3aGF0IGEgbm90LXlldC1tZWFzdXJlZCBzaGFmdAogKiBzcGFucy4KICovCmZ1biBTaGFmdFNwZWMucmVuZGVyU3BhblNwZWMoKTogU2hhZnRTcGVjIHsKICAgIGlmIChvdmVyYWxsTGVuZ3RoTW0gPiAwZikgcmV0dXJuIHRoaXMKICAgIHZhbCBsYXN0RW5kID0gYnVpbGRMaXN0IHsKICAgICAgICBib2RpZXMubWF4T2ZPck51bGwgeyBpdC5zdGFydEZyb21BZnRNbSArIGl0Lmxlbmd0aE1tIH0/LmxldCg6OmFkZCkKICAgICAgICB0YXBlcnMubWF4T2ZPck51bGwgeyBpdC5zdGFydEZyb21BZnRNbSArIGl0Lmxlbmd0aE1tIH0/LmxldCg6OmFkZCkKICAgICAgICBsaW5lcnMubWF4T2ZPck51bGwgeyBpdC5zdGFydEZyb21BZnRNbSArIGl0Lmxlbmd0aE1tIH0/LmxldCg6OmFkZCkKICAgICAgICB0aHJlYWRzLm1heE9mT3JOdWxsIHsgaXQuc3RhcnRGcm9tQWZ0TW0gKyBpdC5sZW5ndGhNbSB9Py5sZXQoOjphZGQpCiAgICB9Lm1heE9yTnVsbCgpID86IDBmCiAgICByZXR1cm4gaWYgKGxhc3RFbmQgPiAwZikgY29weShvdmVyYWxsTGVuZ3RoTW0gPSBsYXN0RW5kKSBlbHNlIHRoaXMKfQo=
+package com.android.shaftschematic.ui.drawing
+
+import com.android.shaftschematic.model.ShaftSpec
+
+/**
+ * The spec the on-screen canvases lay out from: this spec, or — when no overall length has
+ * been authored yet — a copy stretched to the last occupied end so a part-built shaft still
+ * draws instead of collapsing onto a zero-width span.
+ *
+ * A **fallback only**: a spec that carries a positive [ShaftSpec.overallLengthMm] is returned
+ * unchanged, so an authored length is never rewritten by the renderer (golden rule). An
+ * oversized shaft keeps its authored length and simply draws past it.
+ *
+ * The fold deliberately includes **excluded threads**, unlike
+ * [com.android.shaftschematic.model.coverageEndMm] and
+ * [com.android.shaftschematic.model.lastOccupiedEndMm]: an excluded thread is drawn outside the
+ * shaft envelope, and the drawn span is what the canvas has to hold. Dropping it would leave a
+ * FWD end thread hanging off the edge of an OAL-less preview.
+ *
+ * ONE implementation, shared by the editor preview (`ShaftDrawing`) and the Open-screen
+ * thumbnail (`ShaftThumbnail`) so the two cannot disagree on what a not-yet-measured shaft
+ * spans.
+ */
+fun ShaftSpec.renderSpanSpec(): ShaftSpec {
+    if (overallLengthMm > 0f) return this
+    val lastEnd = buildList {
+        bodies.maxOfOrNull { it.startFromAftMm + it.lengthMm }?.let(::add)
+        tapers.maxOfOrNull { it.startFromAftMm + it.lengthMm }?.let(::add)
+        liners.maxOfOrNull { it.startFromAftMm + it.lengthMm }?.let(::add)
+        threads.maxOfOrNull { it.startFromAftMm + it.lengthMm }?.let(::add)
+    }.maxOrNull() ?: 0f
+    return if (lastEnd > 0f) copy(overallLengthMm = lastEnd) else this
+}

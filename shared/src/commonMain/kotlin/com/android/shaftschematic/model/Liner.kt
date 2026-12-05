@@ -1,1 +1,122 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbAoKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5FeHBlcmltZW50YWxTZXJpYWxpemF0aW9uQXBpCmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uU2VyaWFsaXphYmxlCmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uanNvbi5Kc29uTmFtZXMKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnV0aWwucmFuZG9tVXVpZFN0cmluZwoKZW51bSBjbGFzcyBMaW5lckF1dGhvcmVkUmVmZXJlbmNlIHsgQUZULCBGV0QgfQoKLyoqCiAqIEN5bGluZHJpY2FsIGxpbmVyL3NsZWV2ZSBvbiB0aGUgc2hhZnQgKG91dGVyIGRpYW1ldGVyIG9ubHkpLgogKgogKiBVbml0czogKiptbSoqIChtaWxsaW1ldGVycykuCiAqCiAqIEdlb21ldHJ5IGlzIHN0b3JlZCBhcyBwaHlzaWNhbCBzaGFmdCBjb29yZGluYXRlcyBpbiBtbS4KICogQXV0aG9yaW5nIHJlZmVyZW5jZSBvbmx5IGFmZmVjdHMgdGhlIFVJIGRpc3BsYXkgb2YgdGhlIHN0YXJ0IHZhbHVlLgogKgogKiBAcHJvcGVydHkgc3RhcnRNbVBoeXNpY2FsIFBoeXNpY2FsIHN0YXJ0IHBvc2l0aW9uIGZyb20gQUZULgogKiBAcHJvcGVydHkgZW5kTW1QaHlzaWNhbCBQaHlzaWNhbCBlbmQgcG9zaXRpb24gZnJvbSBBRlQuCiAqIEBwcm9wZXJ0eSBsZW5ndGhNbSBBeGlhbCBsZW5ndGggb2YgdGhlIGxpbmVyLgogKiBAcHJvcGVydHkgb2RNbSBPdXRzaWRlIGRpYW1ldGVyIG9mIHRoZSBsaW5lci4KICogQHByb3BlcnR5IGF1dGhvcmVkUmVmZXJlbmNlIEFGVCBvciBGV0QgcmVmZXJlbmNlIHVzZWQgZm9yIGF1dGhvcmluZyBkaXNwbGF5LgogKiBAcHJvcGVydHkgc2hvd0RpYU9uRHJhd2luZyBXaGV0aGVyIHRoaXMgbGluZXIncyBPRCBwcmludHMgYXMgYSBiZWxvdy1zaGFmdCBjYWxsb3V0IG9uIHRoZQogKiAgIHNjaGVtYXRpYy4gRHJhdy1vbmx5IGZsYWcg4oCUIG1pcnJvcnMgW2NvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLkJvZHkuc2hvd0RpYU9uRHJhd2luZ107CiAqICAgaXQgbmV2ZXIgcmV3cml0ZXMgW29kTW1dIGFuZCBuZXZlciB0b3VjaGVzIGdlb21ldHJ5LiBEZWZhdWx0cyB0cnVlIGZvciBiYWNrLWNvbXBhdC4KICogQHByb3BlcnR5IHNob3dOYW1lT25EcmF3aW5nIFdoZXRoZXIgdGhpcyBsaW5lcidzIG5hbWUgcHJpbnRzIGFzIGEgY29tcG9uZW50IGxhYmVsIHVuZGVyIHRoZQogKiAgIHNjaGVtYXRpYy4gVHJpLXN0YXRlLCBkcmF3LW9ubHkg4oCUIG1pcnJvcnMgW2NvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLkJvZHkuc2hvd05hbWVPbkRyYXdpbmddOgogKiAgIGBudWxsYCAoZGVmYXVsdCkgZm9sbG93cyB0aGUgU2V0dGluZ3Mgc3dpdGNoLCBleHBsaWNpdCBgdHJ1ZWAvYGZhbHNlYCBvdmVycmlkZXMgaXQgZWl0aGVyCiAqICAgd2F5OyBuZXZlciByZXdyaXRlcyBbbGFiZWxdIGFuZCBuZXZlciB0b3VjaGVzIGdlb21ldHJ5LgogKiBAcHJvcGVydHkgc2hhZGVPbkRyYXdpbmcgV2hldGhlciB0aGlzIGxpbmVyIGRyYXdzIHdpdGggdGhlIGdyZXkgc2hhZGUgZmlsbC4gVHJpLXN0YXRlLAogKiAgIGRyYXctb25seSDigJQgbWlycm9ycyBbY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuQm9keS5zaGFkZU9uRHJhd2luZ106IGBudWxsYAogKiAgIChkZWZhdWx0KSBmb2xsb3dzIHRoZSBraW5kJ3MgU2V0dGluZ3MgY2hlY2tib3ggKGBQZGZQcmVmcy5zaGFkZWRMaW5lcnNgKSwgYW4gZXhwbGljaXQKICogICBgdHJ1ZWAgc2hhZGVzIFRISVMgbGluZXIgd2l0aCB0aGF0IGNoZWNrYm94IG9mZiwgYW4gZXhwbGljaXQgYGZhbHNlYCBsZWF2ZXMgaXQgYmFyZSB3aXRoCiAqICAgdGhlIGNoZWNrYm94IG9uLiBPbmUgY2FzZSBvdXRyYW5rcyBpdDogb24gYSBjb25zb2xpZGF0ZWQgc2hlZXQgcHJpbnRpbmcgbWVhc3VyZWQgw5ggdmFsdWVzCiAqICAgSU5TSURFIHRoZSBwcm9maWxlLCBldmVyeSBsaW5lciBkcmF3cyB1bmZpbGxlZCB3aGF0ZXZlciB0aGlzIHNheXMg4oCUIGEgc2hlZXQtd2hpdGUga25vY2tvdXQKICogICBoYWxvIG92ZXIgZ3JleSByZWFkcyBhcyBhIHBhc3RlZCBib3guIFRoZSB3ZWFyIGFuZCB1bmRlcmN1dCBkb2N1bWVudHMga2VlcCBvbmUgZmlsbCBwZXIKICogICBraW5kIGFuZCBuZXZlciByZWFkIGl0LgogKgogKiBTaG91bGRlcnM6IGEgbWFjaGluZWQgc3RlcCBhdCBhIGxpbmVyIGVuZCDigJQgdGhlIE9EIGRyb3BzIHRvIGEgcmVkdWNlZCBkaWFtZXRlciBvdmVyIHRoZQogKiBvdXRlcm1vc3QgW3Nob3VsZGVyQWZ0TGVuTW1dL1tzaG91bGRlckZ3ZExlbk1tXSBvZiB0aGUgbGluZXIncyBPV04gc3BhbiAoY3V0IGludG8gdGhlIGxpbmVyLAogKiB0aGUgYmxlbmQgcG9zdHVyZTogbm8gb3RoZXIgY29tcG9uZW50J3Mgc3BhbiBtb3ZlcywgZHJhd24gb3Igc3RvcmVkKS4gQSBzaG91bGRlciBleGlzdHMgb24gYW4KICogZW5kIHdoZW4gaXRzIGxlbmd0aCBBTkQgcmVkdWNlZCBPRCBhcmUgYm90aCA+IDA7IGV2ZXJ5IHZhbHVlIGlzIHR5cGVkIGFuZCBzdG9yZWQgdmVyYmF0aW0KICogKGdvbGRlbiBydWxlKS4gVGhlIHJhZGl1cyBpcyB0aGUgZmlsbGV0IHdoZXJlIHRoZSBzaG91bGRlcidzIHN0ZXAgZmFjZSBtZWV0cyB0aGUgbGluZXIgT0Qg4oCUCiAqIHBpY2tlZCBmcm9tIGEgc3RhbmRhcmQgbGlzdCwgZHJhd24gYXMgYSBzbWFsbCBhcmMsIGFuZCBwcmludGVkIG9ubHkgYXMgYSBmb290ZXIgbm90ZS4KICogQWxsIGZpZWxkcyBkZWZhdWx0IDAgc28gZG9jdW1lbnRzIHRoYXQgbmV2ZXIgdG91Y2ggc2hvdWxkZXJzIGRlY29kZSBieXRlLWlkZW50aWNhbC4KICoKICogQHByb3BlcnR5IGRpYVRvbFBsdXNNbSBUaGUgT0QncyB1cHBlciBkZXZpYXRpb24sIGEgTUFHTklUVURFIGluIGNhbm9uaWNhbCBtbSwgc3RvcmVkIHZlcmJhdGltCiAqICAgKDAgPSBub25lKS4gV2l0aCBbZGlhVG9sTWludXNNbV0gaXQgcHJpbnRzIGFzIGEgc3RhY2tlZCB0b2xlcmFuY2UgYWZ0ZXIgdGhlIMOYIGNhbGxvdXQgdmFsdWUKICogICAoYMOYIDkuMDAwImAgdGhlbiBgKy4wMDJgIG92ZXIgYC0uMDAwYCDigJQgb24tZGV2aWNlIHJlcXVlc3QpLiBBIHRvbGVyYW5jZSBleGlzdHMgd2hlbiBlaXRoZXIKICogICBzaWRlIGlzID4gMCAoW2hhc0RpYVRvbGVyYW5jZV0pLiBQcmludC1vbmx5OiBub3RoaW5nIGluIGdlb21ldHJ5LCByZXNvbHZlLCBPQUwgb3IgY29sbGlzaW9uCiAqICAgcmVhZHMgaXQuCiAqIEBwcm9wZXJ0eSBkaWFUb2xNaW51c01tIFRoZSBPRCdzIGxvd2VyIGRldmlhdGlvbiwgYSBtYWduaXR1ZGUgaW4gY2Fub25pY2FsIG1tICgwID0gbm9uZSkuCiAqLwpAU2VyaWFsaXphYmxlCkBPcHRJbihFeHBlcmltZW50YWxTZXJpYWxpemF0aW9uQXBpOjpjbGFzcykKZGF0YSBjbGFzcyBMaW5lcigKICAgIG92ZXJyaWRlIHZhbCBpZDogU3RyaW5nID0gcmFuZG9tVXVpZFN0cmluZygpLAogICAgQGtvdGxpbnguc2VyaWFsaXphdGlvbi5TZXJpYWxOYW1lKCJzdGFydE1tUGh5c2ljYWwiKQogICAgQEpzb25OYW1lcygic3RhcnRGcm9tQWZ0TW0iLCAic3RhcnRNbVBoeXNpY2FsIikKICAgIG92ZXJyaWRlIHZhbCBzdGFydEZyb21BZnRNbTogRmxvYXQgPSAwZiwKICAgIG92ZXJyaWRlIHZhbCBsZW5ndGhNbTogRmxvYXQgPSAwZiwKICAgIHZhbCBvZE1tOiBGbG9hdCA9IDBmLAogICAgLyoqIE9wdGlvbmFsIHVzZXItZGVmaW5lZCBsYWJlbCBmb3IgZGlzcGxheSAobm90IHVzZWQgZm9yIGdlb21ldHJ5KS4gKi8KICAgIHZhbCBsYWJlbDogU3RyaW5nPyA9IG51bGwsCiAgICB2YWwgYXV0aG9yZWRSZWZlcmVuY2U6IExpbmVyQXV0aG9yZWRSZWZlcmVuY2UgPSBMaW5lckF1dGhvcmVkUmVmZXJlbmNlLkFGVCwKICAgIEBKc29uTmFtZXMoImVuZEZyb21BZnRNbSIsICJlbmRNbVBoeXNpY2FsIikKICAgIHZhbCBlbmRNbVBoeXNpY2FsOiBGbG9hdCA9IDBmLAogICAgdmFsIHNob3dEaWFPbkRyYXdpbmc6IEJvb2xlYW4gPSB0cnVlLAogICAgdmFsIHNob3dOYW1lT25EcmF3aW5nOiBCb29sZWFuPyA9IG51bGwsCiAgICB2YWwgc2hhZGVPbkRyYXdpbmc6IEJvb2xlYW4/ID0gbnVsbCwKICAgIHZhbCBzaG91bGRlckFmdExlbk1tOiBGbG9hdCA9IDBmLAogICAgdmFsIHNob3VsZGVyQWZ0T2RNbTogRmxvYXQgPSAwZiwKICAgIHZhbCBzaG91bGRlckFmdFJhZGl1c01tOiBGbG9hdCA9IDBmLAogICAgdmFsIHNob3VsZGVyRndkTGVuTW06IEZsb2F0ID0gMGYsCiAgICB2YWwgc2hvdWxkZXJGd2RPZE1tOiBGbG9hdCA9IDBmLAogICAgdmFsIHNob3VsZGVyRndkUmFkaXVzTW06IEZsb2F0ID0gMGYsCiAgICB2YWwgZGlhVG9sUGx1c01tOiBGbG9hdCA9IDBmLAogICAgdmFsIGRpYVRvbE1pbnVzTW06IEZsb2F0ID0gMGYsCikgOiBTZWdtZW50CgovKiogVHJ1ZSB3aGVuIHRoaXMgbGluZXIncyBPRCBjYXJyaWVzIGEgdG9sZXJhbmNlIChlaXRoZXIgc2lkZSA+IDApLiAqLwp2YWwgTGluZXIuaGFzRGlhVG9sZXJhbmNlOiBCb29sZWFuIGdldCgpID0gZGlhVG9sUGx1c01tID4gMGYgfHwgZGlhVG9sTWludXNNbSA+IDBmCgovKiogT25lIGVuZCdzIHNob3VsZGVyLCBvciBudWxsIHdoZW4gdGhhdCBlbmQgaGFzIG5vbmUgKG5lZWRzIEJPVEggbGVuZ3RoIGFuZCBPRCA+IDApLiAqLwpkYXRhIGNsYXNzIExpbmVyU2hvdWxkZXIodmFsIGxlbk1tOiBGbG9hdCwgdmFsIG9kTW06IEZsb2F0LCB2YWwgcmFkaXVzTW06IEZsb2F0KQoKZnVuIExpbmVyLnNob3VsZGVyT24oZW5kOiBMaW5lckF1dGhvcmVkUmVmZXJlbmNlKTogTGluZXJTaG91bGRlcj8gewogICAgdmFsIChsZW4sIG9kLCByKSA9IHdoZW4gKGVuZCkgewogICAgICAgIExpbmVyQXV0aG9yZWRSZWZlcmVuY2UuQUZUIC0+IFRyaXBsZShzaG91bGRlckFmdExlbk1tLCBzaG91bGRlckFmdE9kTW0sIHNob3VsZGVyQWZ0UmFkaXVzTW0pCiAgICAgICAgTGluZXJBdXRob3JlZFJlZmVyZW5jZS5GV0QgLT4gVHJpcGxlKHNob3VsZGVyRndkTGVuTW0sIHNob3VsZGVyRndkT2RNbSwgc2hvdWxkZXJGd2RSYWRpdXNNbSkKICAgIH0KICAgIGlmIChsZW4gPD0gMGYgfHwgb2QgPD0gMGYpIHJldHVybiBudWxsCiAgICByZXR1cm4gTGluZXJTaG91bGRlcihsZW5NbSA9IGxlbiwgb2RNbSA9IG9kLCByYWRpdXNNbSA9IHIpCn0KCi8qKiBUcnVlIHdoZW4gZWl0aGVyIGVuZCBjYXJyaWVzIGEgc2hvdWxkZXIg4oCUIHdoYXQga2VlcHMgdGhlIGNhcmQncyBjb250cm9scyB2aXNpYmxlIHdpdGggdGhlIGNhcGFiaWxpdHkgZ2F0ZSBvZmYuICovCmZ1biBMaW5lci5oYXNTaG91bGRlcigpOiBCb29sZWFuID0KICAgIHNob3VsZGVyT24oTGluZXJBdXRob3JlZFJlZmVyZW5jZS5BRlQpICE9IG51bGwgfHwgc2hvdWxkZXJPbihMaW5lckF1dGhvcmVkUmVmZXJlbmNlLkZXRCkgIT0gbnVsbAoKLyoqIE5vcm1hbGl6ZSB0byBlbnN1cmUgZW5kTW1QaHlzaWNhbCBtYXRjaGVzIHN0YXJ0ICsgbGVuZ3RoLiAqLwpmdW4gTGluZXIubm9ybWFsaXplZCgpOiBMaW5lciB7CiAgICB2YWwgY29tcHV0ZWRFbmQgPSBzdGFydEZyb21BZnRNbSArIGxlbmd0aE1tCiAgICB2YWwgZW5kID0gaWYgKGVuZE1tUGh5c2ljYWwgPD0gMGYgJiYgY29tcHV0ZWRFbmQgPiAwZikgY29tcHV0ZWRFbmQgZWxzZSBlbmRNbVBoeXNpY2FsCiAgICByZXR1cm4gaWYgKGtvdGxpbi5tYXRoLmFicyhlbmQgLSBjb21wdXRlZEVuZCkgPiAxZS0zZikgewogICAgICAgIGNvcHkoZW5kTW1QaHlzaWNhbCA9IGNvbXB1dGVkRW5kKQogICAgfSBlbHNlIHsKICAgICAgICBjb3B5KGVuZE1tUGh5c2ljYWwgPSBlbmQpCiAgICB9Cn0KCi8qKiBDb3B5IHdpdGggdXBkYXRlZCBwaHlzaWNhbCBnZW9tZXRyeSAoZW5kIGlzIGRlcml2ZWQgZnJvbSBzdGFydCArIGxlbmd0aCkuICovCmZ1biBMaW5lci53aXRoUGh5c2ljYWwoc3RhcnRNbVBoeXNpY2FsOiBGbG9hdCwgbGVuZ3RoTW06IEZsb2F0LCBvZE1tOiBGbG9hdCk6IExpbmVyID0KICAgIGNvcHkoCiAgICAgICAgc3RhcnRGcm9tQWZ0TW0gPSBzdGFydE1tUGh5c2ljYWwsCiAgICAgICAgbGVuZ3RoTW0gPSBsZW5ndGhNbSwKICAgICAgICBvZE1tID0gb2RNbSwKICAgICAgICBlbmRNbVBoeXNpY2FsID0gc3RhcnRNbVBoeXNpY2FsICsgbGVuZ3RoTW0KICAgICkKCi8qKiBCYXNpYyBpbnZhcmlhbnRzIGZvciBhIExpbmVyLiAqLwpmdW4gTGluZXIuaXNWYWxpZChvdmVyYWxsTGVuZ3RoTW06IEZsb2F0KTogQm9vbGVhbiA9CiAgICBpc1dpdGhpbihvdmVyYWxsTGVuZ3RoTW0pICYmIG9kTW0gPj0gMGYK
+package com.android.shaftschematic.model
+
+import kotlinx.serialization.ExperimentalSerializationApi
+import kotlinx.serialization.Serializable
+import kotlinx.serialization.json.JsonNames
+import com.android.shaftschematic.util.randomUuidString
+
+enum class LinerAuthoredReference { AFT, FWD }
+
+/**
+ * Cylindrical liner/sleeve on the shaft (outer diameter only).
+ *
+ * Units: **mm** (millimeters).
+ *
+ * Geometry is stored as physical shaft coordinates in mm.
+ * Authoring reference only affects the UI display of the start value.
+ *
+ * @property startMmPhysical Physical start position from AFT.
+ * @property endMmPhysical Physical end position from AFT.
+ * @property lengthMm Axial length of the liner.
+ * @property odMm Outside diameter of the liner.
+ * @property authoredReference AFT or FWD reference used for authoring display.
+ * @property showDiaOnDrawing Whether this liner's OD prints as a below-shaft callout on the
+ *   schematic. Draw-only flag — mirrors [com.android.shaftschematic.model.Body.showDiaOnDrawing];
+ *   it never rewrites [odMm] and never touches geometry. Defaults true for back-compat.
+ * @property showNameOnDrawing Whether this liner's name prints as a component label under the
+ *   schematic. Tri-state, draw-only — mirrors [com.android.shaftschematic.model.Body.showNameOnDrawing]:
+ *   `null` (default) follows the Settings switch, explicit `true`/`false` overrides it either
+ *   way; never rewrites [label] and never touches geometry.
+ * @property shadeOnDrawing Whether this liner draws with the grey shade fill. Tri-state,
+ *   draw-only — mirrors [com.android.shaftschematic.model.Body.shadeOnDrawing]: `null`
+ *   (default) follows the kind's Settings checkbox (`PdfPrefs.shadedLiners`), an explicit
+ *   `true` shades THIS liner with that checkbox off, an explicit `false` leaves it bare with
+ *   the checkbox on. One case outranks it: on a consolidated sheet printing measured Ø values
+ *   INSIDE the profile, every liner draws unfilled whatever this says — a sheet-white knockout
+ *   halo over grey reads as a pasted box. The wear and undercut documents keep one fill per
+ *   kind and never read it.
+ *
+ * Shoulders: a machined step at a liner end — the OD drops to a reduced diameter over the
+ * outermost [shoulderAftLenMm]/[shoulderFwdLenMm] of the liner's OWN span (cut into the liner,
+ * the blend posture: no other component's span moves, drawn or stored). A shoulder exists on an
+ * end when its length AND reduced OD are both > 0; every value is typed and stored verbatim
+ * (golden rule). The radius is the fillet where the shoulder's step face meets the liner OD —
+ * picked from a standard list, drawn as a small arc, and printed only as a footer note.
+ * All fields default 0 so documents that never touch shoulders decode byte-identical.
+ *
+ * @property diaTolPlusMm The OD's upper deviation, a MAGNITUDE in canonical mm, stored verbatim
+ *   (0 = none). With [diaTolMinusMm] it prints as a stacked tolerance after the Ø callout value
+ *   (`Ø 9.000"` then `+.002` over `-.000` — on-device request). A tolerance exists when either
+ *   side is > 0 ([hasDiaTolerance]). Print-only: nothing in geometry, resolve, OAL or collision
+ *   reads it.
+ * @property diaTolMinusMm The OD's lower deviation, a magnitude in canonical mm (0 = none).
+ */
+@Serializable
+@OptIn(ExperimentalSerializationApi::class)
+data class Liner(
+    override val id: String = randomUuidString(),
+    @kotlinx.serialization.SerialName("startMmPhysical")
+    @JsonNames("startFromAftMm", "startMmPhysical")
+    override val startFromAftMm: Float = 0f,
+    override val lengthMm: Float = 0f,
+    val odMm: Float = 0f,
+    /** Optional user-defined label for display (not used for geometry). */
+    val label: String? = null,
+    val authoredReference: LinerAuthoredReference = LinerAuthoredReference.AFT,
+    @JsonNames("endFromAftMm", "endMmPhysical")
+    val endMmPhysical: Float = 0f,
+    val showDiaOnDrawing: Boolean = true,
+    val showNameOnDrawing: Boolean? = null,
+    val shadeOnDrawing: Boolean? = null,
+    val shoulderAftLenMm: Float = 0f,
+    val shoulderAftOdMm: Float = 0f,
+    val shoulderAftRadiusMm: Float = 0f,
+    val shoulderFwdLenMm: Float = 0f,
+    val shoulderFwdOdMm: Float = 0f,
+    val shoulderFwdRadiusMm: Float = 0f,
+    val diaTolPlusMm: Float = 0f,
+    val diaTolMinusMm: Float = 0f,
+) : Segment
+
+/** True when this liner's OD carries a tolerance (either side > 0). */
+val Liner.hasDiaTolerance: Boolean get() = diaTolPlusMm > 0f || diaTolMinusMm > 0f
+
+/** One end's shoulder, or null when that end has none (needs BOTH length and OD > 0). */
+data class LinerShoulder(val lenMm: Float, val odMm: Float, val radiusMm: Float)
+
+fun Liner.shoulderOn(end: LinerAuthoredReference): LinerShoulder? {
+    val (len, od, r) = when (end) {
+        LinerAuthoredReference.AFT -> Triple(shoulderAftLenMm, shoulderAftOdMm, shoulderAftRadiusMm)
+        LinerAuthoredReference.FWD -> Triple(shoulderFwdLenMm, shoulderFwdOdMm, shoulderFwdRadiusMm)
+    }
+    if (len <= 0f || od <= 0f) return null
+    return LinerShoulder(lenMm = len, odMm = od, radiusMm = r)
+}
+
+/** True when either end carries a shoulder — what keeps the card's controls visible with the capability gate off. */
+fun Liner.hasShoulder(): Boolean =
+    shoulderOn(LinerAuthoredReference.AFT) != null || shoulderOn(LinerAuthoredReference.FWD) != null
+
+/** Normalize to ensure endMmPhysical matches start + length. */
+fun Liner.normalized(): Liner {
+    val computedEnd = startFromAftMm + lengthMm
+    val end = if (endMmPhysical <= 0f && computedEnd > 0f) computedEnd else endMmPhysical
+    return if (kotlin.math.abs(end - computedEnd) > 1e-3f) {
+        copy(endMmPhysical = computedEnd)
+    } else {
+        copy(endMmPhysical = end)
+    }
+}
+
+/** Copy with updated physical geometry (end is derived from start + length). */
+fun Liner.withPhysical(startMmPhysical: Float, lengthMm: Float, odMm: Float): Liner =
+    copy(
+        startFromAftMm = startMmPhysical,
+        lengthMm = lengthMm,
+        odMm = odMm,
+        endMmPhysical = startMmPhysical + lengthMm
+    )
+
+/** Basic invariants for a Liner. */
+fun Liner.isValid(overallLengthMm: Float): Boolean =
+    isWithin(overallLengthMm) && odMm >= 0f

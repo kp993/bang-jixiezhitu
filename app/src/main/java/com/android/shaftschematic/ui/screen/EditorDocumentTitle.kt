@@ -1,1 +1,92 @@
-Ly8gZmlsZTogYXBwL3NyYy9tYWluL2phdmEvY29tL2FuZHJvaWQvc2hhZnRzY2hlbWF0aWMvdWkvc2NyZWVuL0VkaXRvckRvY3VtZW50VGl0bGUua3QKcGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5zY3JlZW4KCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uY2xpY2thYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmZpbGxNYXhXaWR0aAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5wYWRkaW5nCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5NYXRlcmlhbFRoZW1lCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9zYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5wbGF0Zm9ybS50ZXN0VGFnCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnNlbWFudGljcy5Sb2xlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnNlbWFudGljcy5jb250ZW50RGVzY3JpcHRpb24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuc2VtYW50aWNzLnNlbWFudGljcwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS50ZXh0LnN0eWxlLlRleHRBbGlnbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS50ZXh0LnN0eWxlLlRleHRPdmVyZmxvdwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LmRwCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5kb2Muc3RyaXBTaGFmdERvY0V4dGVuc2lvbgoKLyoqIFRlc3QgdGFnIG9uIHRoZSBkb2N1bWVudCB0aXRsZSBzdHJpcCwgaWRlbnRpY2FsIG9uIGV2ZXJ5IGVkaXRvciB0YWIuICovCmNvbnN0IHZhbCBFRElUT1JfRE9DVU1FTlRfVElUTEVfVEFHID0gImVkaXRvcl9kb2N1bWVudF90aXRsZSIKCi8qKgogKiBTcG9rZW4gbGFiZWwgZm9yIGEgdGFwcGFibGUgc3RyaXAuIFRoZSByZW5kZXJlZCB0ZXh0IGlzIHRoZSBkb2N1bWVudCdzIG5hbWUgcGx1cyBhIGJhcmUKICogYXN0ZXJpc2ssIHdoaWNoIHNheXMgbm90aGluZyBhYm91dCB3aGF0IHRhcHBpbmcgZG9lcywgc28gdGhlIHN0cmlwIGFubm91bmNlcyBpdHMgYWN0aW9uCiAqIGluc3RlYWQgb2YgaXRzIGdseXBocy4KICovCmNvbnN0IHZhbCBFRElUT1JfRE9DVU1FTlRfVElUTEVfQ0xJQ0tfTEFCRUwgPSAiRG9jdW1lbnQgbmFtZSDigJQgdGFwIHRvIHJlbmFtZSIKCi8qKgogKiBGb3JtYXRzIHRoZSBlZGl0b3IncyBkb2N1bWVudCB0aXRsZTogdGhlIHNhdmVkIGZpbGUgbmFtZSAoZXh0ZW5zaW9uIHN0cmlwcGVkKSBvcgogKiAiVW50aXRsZWQgZHJhZnQiLCB3aXRoIGEgdHJhaWxpbmcgYXN0ZXJpc2sgd2hpbGUgdGhlIHNlc3Npb24gZGlmZmVycyBmcm9tIHRoZSBsYXN0CiAqIHNhdmVkL2xvYWRlZCBiYXNlbGluZS4KICoKICogUHVyZSBzbyB0aGUgc3RyaW5nIGNhbiBiZSBhc3NlcnRlZCB3aXRob3V0IGEgQ29tcG9zZSBoYXJuZXNzLgogKi8KZnVuIGVkaXRvckRvY3VtZW50VGl0bGVUZXh0KGRvY3VtZW50TmFtZTogU3RyaW5nPywgaGFzVW5zYXZlZENoYW5nZXM6IEJvb2xlYW4pOiBTdHJpbmcgPQogICAgYnVpbGRTdHJpbmcgewogICAgICAgIGFwcGVuZChkb2N1bWVudE5hbWU/LmxldCg6OnN0cmlwU2hhZnREb2NFeHRlbnNpb24pID86ICJVbnRpdGxlZCBkcmFmdCIpCiAgICAgICAgaWYgKGhhc1Vuc2F2ZWRDaGFuZ2VzKSBhcHBlbmQoIiAqIikKICAgIH0KCi8qKgogKiBFZGl0b3JEb2N1bWVudFRpdGxlIOKAlCBkZXNrdG9wLWVkaXRvciBzdHlsZSBkb2N1bWVudCB0aXRsZSBzdHJpcC4KICoKICogU2l0cyBhYm92ZSBlYWNoIGVkaXRvciB0YWIncyBhY3Rpb24gYmFyIHNvIHRoZSBzYXZlZC12cy1kcmFmdCBzdGF0ZSBpcyB2aXNpYmxlIGZyb20KICogZXZlcnkgZG9jdW1lbnQgdmlldywgbm90IGp1c3QgdGhlIFNjaGVtYXRpYy4gVGhlIGRpcnR5IGZsYWcgYmVoaW5kIFtoYXNVbnNhdmVkQ2hhbmdlc10KICogKGBTaGFmdFZpZXdNb2RlbC5oYXNVbnNhdmVkQ2hhbmdlc2ApIGNvbXBhcmVzIGEgZnVsbCBzZXNzaW9uIHNuYXBzaG90LCBzbyBydW5vdXQKICogcmVhZGluZ3Mvc3RhdGlvbiBjb3VudHMsIHdlYXIgcmVjb3JkcywgYW5kIHVuZGVyY3V0cyByYWlzZSB0aGUgYXN0ZXJpc2sgZXhhY3RseSBsaWtlIGEKICogc3BlYyBlZGl0IGRvZXMuCiAqCiAqIFRoZSBzdHJpcCBhcHBsaWVzIG5vIHdpbmRvdyBpbnNldHMgb2YgaXRzIG93biDigJQgdGhlIGNhbGxlciBvd25zIHRoZW0uIGBTaGFmdFNjcmVlbmAKICogcGFzc2VzIGEgc3RhdHVzLWJhciBpbnNldCBtb2RpZmllciAoaXRzIGBUb3BBcHBCYXJgIHRoZW4gemVyb2VzIGl0cyBvd24gaW5zZXRzKTsgdGhlCiAqIG90aGVyIHRhYnMgYWxyZWFkeSBzaXQgaW5zaWRlIGEgYHN5c3RlbUJhcnNQYWRkaW5nKClgIGNvbHVtbiBhbmQgcGFzcyBub3RoaW5nLgogKgogKiBbb25DbGlja10gbWFrZXMgdGhlIHN0cmlwIHRoZSBkb2N1bWVudCdzIG5hbWluZyBhZmZvcmRhbmNlIOKAlCB0aGUgZGVza3RvcC1lZGl0b3IgZ2VzdHVyZSBvZgogKiBjbGlja2luZyBhIHRpdGxlIHRvIHJlbmFtZSBpdC4gSXQgaXMgdGhlIFNBTUUgYWN0aW9uIG9uIGV2ZXJ5IHRhYiwgZGVjaWRlZCBvbmNlIGluIGBBcHBOYXZgCiAqICh1bnRpdGxlZCDihpIgdGhlIFNhdmUgQXMgc2NyZWVuLCBzYXZlZCDihpIgdGhlIHJlbmFtZSBkaWFsb2cpOyB0aGlzIGNvbXBvc2FibGUgb25seSByZXBvcnRzIHRoZQogKiB0YXAsIHNvIG5vIHRhYiBjYW4gZ3JvdyBhIG5hbWluZyBiZWhhdmlvdXIgb2YgaXRzIG93bi4gQSBudWxsIFtvbkNsaWNrXSBsZWF2ZXMgdGhlIHN0cmlwCiAqIGluZXJ0LCB3aXRoIG5vIGNsaWNrIHNlbWFudGljcyBmb3IgYSBzY3JlZW4gcmVhZGVyIHRvIGFubm91bmNlLgogKi8KQENvbXBvc2FibGUKZnVuIEVkaXRvckRvY3VtZW50VGl0bGUoCiAgICBkb2N1bWVudE5hbWU6IFN0cmluZz8sCiAgICBoYXNVbnNhdmVkQ2hhbmdlczogQm9vbGVhbiwKICAgIG1vZGlmaWVyOiBNb2RpZmllciA9IE1vZGlmaWVyLAogICAgb25DbGljazogKCgpIC0+IFVuaXQpPyA9IG51bGwsCikgewogICAgLy8gQ2xpY2thYmxlIHNpdHMgQkVGT1JFIHRoZSBwYWRkaW5nIHNvIHRoZSByaXBwbGUgYW5kIHRoZSB0b3VjaCB0YXJnZXQgY292ZXIgdGhlIGZ1bGwKICAgIC8vIHN0cmlwOyBhcHBsaWVkIGFmdGVyLCB0aGUgcGFkZGVkIGJhbmQgd291bGQgbG9vayBsaXQgYnV0IG5vdCByZXNwb25kLgogICAgdmFsIGludGVyYWN0aW9uID0gaWYgKG9uQ2xpY2sgPT0gbnVsbCkgewogICAgICAgIE1vZGlmaWVyCiAgICB9IGVsc2UgewogICAgICAgIE1vZGlmaWVyCiAgICAgICAgICAgIC5jbGlja2FibGUocm9sZSA9IFJvbGUuQnV0dG9uLCBvbkNsaWNrID0gb25DbGljaykKICAgICAgICAgICAgLnNlbWFudGljcyB7IGNvbnRlbnREZXNjcmlwdGlvbiA9IEVESVRPUl9ET0NVTUVOVF9USVRMRV9DTElDS19MQUJFTCB9CiAgICB9CgogICAgVGV4dCgKICAgICAgICB0ZXh0ID0gZWRpdG9yRG9jdW1lbnRUaXRsZVRleHQoZG9jdW1lbnROYW1lLCBoYXNVbnNhdmVkQ2hhbmdlcyksCiAgICAgICAgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkubGFiZWxNZWRpdW0sCiAgICAgICAgY29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm9uU3VyZmFjZVZhcmlhbnQsCiAgICAgICAgbWF4TGluZXMgPSAxLAogICAgICAgIG92ZXJmbG93ID0gVGV4dE92ZXJmbG93LkVsbGlwc2lzLAogICAgICAgIHRleHRBbGlnbiA9IFRleHRBbGlnbi5DZW50ZXIsCiAgICAgICAgbW9kaWZpZXIgPSBtb2RpZmllcgogICAgICAgICAgICAuZmlsbE1heFdpZHRoKCkKICAgICAgICAgICAgLnRoZW4oaW50ZXJhY3Rpb24pCiAgICAgICAgICAgIC5wYWRkaW5nKGhvcml6b250YWwgPSAxNi5kcCwgdmVydGljYWwgPSAyLmRwKQogICAgICAgICAgICAudGVzdFRhZyhFRElUT1JfRE9DVU1FTlRfVElUTEVfVEFHKSwKICAgICkKfQo=
+// file: app/src/main/java/com/android/shaftschematic/ui/screen/EditorDocumentTitle.kt
+package com.android.shaftschematic.ui.screen
+
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.dp
+import com.android.shaftschematic.doc.stripShaftDocExtension
+
+/** Test tag on the document title strip, identical on every editor tab. */
+const val EDITOR_DOCUMENT_TITLE_TAG = "editor_document_title"
+
+/**
+ * Spoken label for a tappable strip. The rendered text is the document's name plus a bare
+ * asterisk, which says nothing about what tapping does, so the strip announces its action
+ * instead of its glyphs.
+ */
+const val EDITOR_DOCUMENT_TITLE_CLICK_LABEL = "Document name — tap to rename"
+
+/**
+ * Formats the editor's document title: the saved file name (extension stripped) or
+ * "Untitled draft", with a trailing asterisk while the session differs from the last
+ * saved/loaded baseline.
+ *
+ * Pure so the string can be asserted without a Compose harness.
+ */
+fun editorDocumentTitleText(documentName: String?, hasUnsavedChanges: Boolean): String =
+    buildString {
+        append(documentName?.let(::stripShaftDocExtension) ?: "Untitled draft")
+        if (hasUnsavedChanges) append(" *")
+    }
+
+/**
+ * EditorDocumentTitle — desktop-editor style document title strip.
+ *
+ * Sits above each editor tab's action bar so the saved-vs-draft state is visible from
+ * every document view, not just the Schematic. The dirty flag behind [hasUnsavedChanges]
+ * (`ShaftViewModel.hasUnsavedChanges`) compares a full session snapshot, so runout
+ * readings/station counts, wear records, and undercuts raise the asterisk exactly like a
+ * spec edit does.
+ *
+ * The strip applies no window insets of its own — the caller owns them. `ShaftScreen`
+ * passes a status-bar inset modifier (its `TopAppBar` then zeroes its own insets); the
+ * other tabs already sit inside a `systemBarsPadding()` column and pass nothing.
+ *
+ * [onClick] makes the strip the document's naming affordance — the desktop-editor gesture of
+ * clicking a title to rename it. It is the SAME action on every tab, decided once in `AppNav`
+ * (untitled → the Save As screen, saved → the rename dialog); this composable only reports the
+ * tap, so no tab can grow a naming behaviour of its own. A null [onClick] leaves the strip
+ * inert, with no click semantics for a screen reader to announce.
+ */
+@Composable
+fun EditorDocumentTitle(
+    documentName: String?,
+    hasUnsavedChanges: Boolean,
+    modifier: Modifier = Modifier,
+    onClick: (() -> Unit)? = null,
+) {
+    // Clickable sits BEFORE the padding so the ripple and the touch target cover the full
+    // strip; applied after, the padded band would look lit but not respond.
+    val interaction = if (onClick == null) {
+        Modifier
+    } else {
+        Modifier
+            .clickable(role = Role.Button, onClick = onClick)
+            .semantics { contentDescription = EDITOR_DOCUMENT_TITLE_CLICK_LABEL }
+    }
+
+    Text(
+        text = editorDocumentTitleText(documentName, hasUnsavedChanges),
+        style = MaterialTheme.typography.labelMedium,
+        color = MaterialTheme.colorScheme.onSurfaceVariant,
+        maxLines = 1,
+        overflow = TextOverflow.Ellipsis,
+        textAlign = TextAlign.Center,
+        modifier = modifier
+            .fillMaxWidth()
+            .then(interaction)
+            .padding(horizontal = 16.dp, vertical = 2.dp)
+            .testTag(EDITOR_DOCUMENT_TITLE_TAG),
+    )
+}

@@ -1,1 +1,16 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsCgpAa290bGlueC5zZXJpYWxpemF0aW9uLlNlcmlhbGl6YWJsZQplbnVtIGNsYXNzIFVuaXRTeXN0ZW0odmFsIGRpc3BsYXlOYW1lOiBTdHJpbmcpIHsKICAgIElOQ0hFUygiSW5jaGVzIikgewogICAgICAgIG92ZXJyaWRlIGZ1biB0b01pbGxpbWV0ZXJzKHZhbHVlOiBEb3VibGUpOiBEb3VibGUgPSB2YWx1ZSAqIDI1LjQKICAgICAgICBvdmVycmlkZSBmdW4gZnJvbU1pbGxpbWV0ZXJzKHZhbHVlOiBEb3VibGUpOiBEb3VibGUgPSB2YWx1ZSAvIDI1LjQKICAgIH0sCiAgICBNSUxMSU1FVEVSUygiTWlsbGltZXRlcnMiKSB7CiAgICAgICAgb3ZlcnJpZGUgZnVuIHRvTWlsbGltZXRlcnModmFsdWU6IERvdWJsZSk6IERvdWJsZSA9IHZhbHVlCiAgICAgICAgb3ZlcnJpZGUgZnVuIGZyb21NaWxsaW1ldGVycyh2YWx1ZTogRG91YmxlKTogRG91YmxlID0gdmFsdWUKICAgIH07CgogICAgYWJzdHJhY3QgZnVuIHRvTWlsbGltZXRlcnModmFsdWU6IERvdWJsZSk6IERvdWJsZQogICAgYWJzdHJhY3QgZnVuIGZyb21NaWxsaW1ldGVycyh2YWx1ZTogRG91YmxlKTogRG91YmxlCn0K
+package com.android.shaftschematic.util
+
+@kotlinx.serialization.Serializable
+enum class UnitSystem(val displayName: String) {
+    INCHES("Inches") {
+        override fun toMillimeters(value: Double): Double = value * 25.4
+        override fun fromMillimeters(value: Double): Double = value / 25.4
+    },
+    MILLIMETERS("Millimeters") {
+        override fun toMillimeters(value: Double): Double = value
+        override fun fromMillimeters(value: Double): Double = value
+    };
+
+    abstract fun toMillimeters(value: Double): Double
+    abstract fun fromMillimeters(value: Double): Double
+}

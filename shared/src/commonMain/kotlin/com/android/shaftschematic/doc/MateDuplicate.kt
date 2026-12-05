@@ -1,1 +1,80 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5kb2MKCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbC5SdW5vdXRSZWFkaW5ncwppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuUnVub3V0U3RhdGlvblBsYWNlbWVudHMKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLlNoYWZ0UG9zaXRpb24KaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLlNoZWV0RGF0ZU1vZGUKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLlVuZGVyY3V0UmVjb3JkCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbC5XZWFyUmVjb3JkCgovKioKICogTWF0ZUR1cGxpY2F0ZSDigJQgIkR1cGxpY2F0ZSBmb3IgbWF0ZSIuCiAqCiAqIEEgdHdpbi1zY3JldyBqb2IgaXMgdHdvIG5lYXItaWRlbnRpY2FsIHNoYWZ0cywgc28gdGhlIG1hdGUncyBkcmF3aW5nIHN0YXJ0cyBhcyBhIGNvcHkgb2YgdGhlCiAqIG9uZSBhbHJlYWR5IGRyYXduOiBzYW1lIGdlb21ldHJ5LCBzYW1lIGF1dGhvcmluZyBkZWNpc2lvbnMsIG5ldyBpZGVudGl0eSwgYW5kICoqbm8KICogbWVhc3VyZW1lbnRzKiouCiAqLwoKLyoqCiAqIFJldHVybnMgW3NvdXJjZV0gcmVidWlsdCBhcyBpdHMgbWF0ZSdzIGRvY3VtZW50LgogKgogKiAqKkNvcGllZCB2ZXJiYXRpbSoqIOKAlCBldmVyeXRoaW5nIHRoYXQgZGVzY3JpYmVzIHRoZSBzaGFmdCByYXRoZXIgdGhhbiB0aGUgaW5zcGVjdGlvbjogdGhlCiAqIHNwZWMsIHRoZSB1bml0IHByZWZlcmVuY2UgYW5kIGxvY2ssIHBlci1jb21wb25lbnQgdW5pdCBvdmVycmlkZXMsIHRoZSBkdWFsLXVuaXQgZmxhZywgdGhlCiAqIHBlci1qb2IgW2NvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnNldHRpbmdzLlJ1bm91dENvbmZpZ10gc2hlZXQgdHVuaW5nLCB0aGUgaXRlbQogKiBkZXNpZ25hdGlvbiwgYW5kIHRoZSBub3Rlcy4gR2VvbWV0cnkgdmFsdWVzIGFyZSBuZXZlciByZWNvbXB1dGVkIGhlcmU7IGEgZHVwbGljYXRlZCBzaGFmdAogKiBpcyB0aGUgc2FtZSBzaGFmdCAoZ29sZGVuIHJ1bGUpLgogKgogKiAqKlJlc2V0IHRvIGVtcHR5Kiog4oCUIGV2ZXJ5IG1lYXN1cmVtZW50IHJlY29yZDogdGhlIHdlYXIgcmVjb3JkIChzcG90cywgcGl0cywgw5ggcmVhZGluZ3MsCiAqIHdvcm4gc2VjdGlvbnMpLCB0aGUgcnVub3V0IHJlYWRpbmdzLCB0aGUgZHJhZ2dlZCBzdGF0aW9uIHBsYWNlbWVudHMgdGhhdCBnbyB3aXRoIHRoZW0sIGFuZAogKiB0aGUgdW5kZXJjdXQgcmVjb3JkLiBUaGVzZSBhcmUgbWVhc3VyZW1lbnRzIG9mIE9ORSBwaHlzaWNhbCBzaGFmdC4gVGhleSBrZXkgYnkgcmVzb2x2ZWQKICogY29tcG9uZW50IGlkLCBzbyBjb3B5aW5nIHRoZW0gd291bGQgYXR0YWNoIHNpbGVudGx5IHRvIHRoZSBtYXRlJ3MgbWF0Y2hpbmcgY29tcG9uZW50cyBhbmQKICogcHJlc2VudCBmYWJyaWNhdGVkIGluc3BlY3Rpb24gZGF0YSBhcyBtZWFzdXJlZCDigJQgdGhlIG9uZSBmYWlsdXJlIHRoaXMgdHJhbnNmb3JtIGV4aXN0cyB0bwogKiBwcmV2ZW50LiBUaGUgbWF0ZSBpcyBtZWFzdXJlZCBvbiBpdHMgb3duLgogKgogKiAqKkRyb3BwZWQqKiDigJQgdGhlIGZpbmFsIGRyYXdpbmcuIEl0IHJlY29yZHMgd2hhdCB3YXMgZGVjaWRlZCBhYm91dCBUSElTIHNoYWZ0IGFmdGVyIGl0cyB3ZWFyCiAqIHdhcyBtYXBwZWQ7IHRoZSBtYXRlIGlzIGl0cyBvd24gam9iIGFuZCBpdHMgZmluYWwgaXMgZHJhd24gZnJvbSBpdHMgb3duIGluc3BlY3Rpb24uCiAqCiAqICoqU2VjdGlvbiBzaGVldHMqKiAoYHNoZWV0X3NlY3Rpb25zYCkg4oCUIHRoZSBPUklHSU5BTCBkcmF3aW5nJ3MgYXJlIGNhcnJpZWQgKHRoZSBjb3BpZWQKICogY29tcG9uZW50cyBrZWVwIHRoZWlyIGlkcywgc28gZWFjaCBzdGlsbCBuYW1lcyBpdHMgcGFydHMpOyB0aGUgZmluYWwgZHJhd2luZydzIGdvIHdpdGggaXQuCiAqCiAqICoqQmFjayB0byBUb2RheSoqIOKAlCB0aGUgc2hlZXQgZGF0ZSAoYHNoZWV0X2RhdGVfbW9kZWAgLyBgc2hlZXRfZGF0ZV90ZXh0YCkuIEEgdHlwZWQgZGF0ZSBpcwogKiB3aGVuIFRISVMgc2hhZnQncyB3b3JrIHdhcyBkb25lOyB0aGUgbWF0ZSdzIHdvcmsgaXMgaXRzIG93biwgc28gaXRzIHNoZWV0cyBwcmludCB0aGUgZGF5IHRoZXkKICogYXJlIG1hZGUgdW50aWwgYSBkYXRlIGlzIHR5cGVkIGZvciBpdC4gV2hpY2ggc2hlZXRzIHByaW50IHRoZSBkYXRlIChgc2hlZXRfZGF0ZV9zaGVldHNgKSBpcwogKiBDQVJSSUVEOiB0aGF0IGlzIGhvdyB0aGUgc2hvcCBwcmludHMgaXRzIHNoZWV0cywgbm90IGEgZmFjdCBhYm91dCBvbmUgc2hhZnQncyB3b3JrLgogKgogKiBJZGVudGl0eSAoW2pvYk51bWJlcl0sIFtjdXN0b21lcl0sIFt2ZXNzZWxdLCBbcG9zaXRpb25dKSBjb21lcyBmcm9tIHRoZSBjYWxsZXIsIHdoaWNoIGlzCiAqIHdoYXQgbGV0cyB0aGUgZHVwbGljYXRlIGRpYWxvZyBjaGFuZ2UgdGhlIHNpZGUgYW5kIGpvYiBiZWZvcmUgdGhlIGNvcHkgZXhpc3RzLgogKi8KZnVuIG1hdGVEdXBsaWNhdGUoCiAgICBzb3VyY2U6IFNoYWZ0RG9jQ29kZWMuU2hhZnREb2NWMSwKICAgIGpvYk51bWJlcjogU3RyaW5nLAogICAgY3VzdG9tZXI6IFN0cmluZywKICAgIHZlc3NlbDogU3RyaW5nLAogICAgcG9zaXRpb246IFNoYWZ0UG9zaXRpb24sCik6IFNoYWZ0RG9jQ29kZWMuU2hhZnREb2NWMSA9IHNvdXJjZS5jb3B5KAogICAgam9iTnVtYmVyID0gam9iTnVtYmVyLAogICAgY3VzdG9tZXIgPSBjdXN0b21lciwKICAgIHZlc3NlbCA9IHZlc3NlbCwKICAgIHNoYWZ0UG9zaXRpb24gPSBwb3NpdGlvbiwKICAgIGZpbmFsU3BlYyA9IG51bGwsCiAgICBzaGVldFNlY3Rpb25zID0gc291cmNlLnNoZWV0U2VjdGlvbnMuZmlsdGVyTm90IHsgaXQuZmluYWwgfSwKICAgIHNoZWV0RGF0ZU1vZGUgPSBTaGVldERhdGVNb2RlLlRPREFZLAogICAgc2hlZXREYXRlVGV4dCA9ICIiLAogICAgd2VhclJlY29yZCA9IFdlYXJSZWNvcmQoKSwKICAgIHJ1bm91dFJlYWRpbmdzID0gUnVub3V0UmVhZGluZ3MoKSwKICAgIHJ1bm91dFN0YXRpb25QbGFjZW1lbnRzID0gUnVub3V0U3RhdGlvblBsYWNlbWVudHMoKSwKICAgIHVuZGVyY3V0UmVjb3JkID0gVW5kZXJjdXRSZWNvcmQoKSwKKQoKLyoqCiAqIFRoZSBzaWRlIHRoZSBtYXRlIG9mIGEgc2hhZnQgYXQgW3NvdXJjZV0gc2l0cyBvbjogUE9SVCDihpQgU1RCRC4KICoKICogQ0VOVEVSIGFuZCBPVEhFUiBhcmUgcmV0dXJuZWQgdW5jaGFuZ2VkIOKAlCBhIGNlbnRyZSBzaGFmdCBoYXMgbm8gb3Bwb3NpdGUgc2lkZSwgYW5kIE9USEVSCiAqIHNheXMgdGhlIHNpZGUgd2FzIG5ldmVyIHN0YXRlZCwgd2hpY2ggYSBkdXBsaWNhdGUgbWF5IG5vdCBkZWNpZGUgb24gdGhlIHVzZXIncyBiZWhhbGYuIFRoaXMKICogaXMgdGhlIGR1cGxpY2F0ZSBkaWFsb2cncyBERUZBVUxUIG9ubHk7IHRoZSBkcm9wZG93biBjYW4gYWx3YXlzIG92ZXJyaWRlIGl0LgogKi8KZnVuIG1hdGVQb3NpdGlvbihzb3VyY2U6IFNoYWZ0UG9zaXRpb24pOiBTaGFmdFBvc2l0aW9uID0gd2hlbiAoc291cmNlKSB7CiAgICBTaGFmdFBvc2l0aW9uLlBPUlQgLT4gU2hhZnRQb3NpdGlvbi5TVEJECiAgICBTaGFmdFBvc2l0aW9uLlNUQkQgLT4gU2hhZnRQb3NpdGlvbi5QT1JUCiAgICBTaGFmdFBvc2l0aW9uLkNFTlRFUiwgU2hhZnRQb3NpdGlvbi5PVEhFUiAtPiBzb3VyY2UKfQo=
+package com.android.shaftschematic.doc
+
+import com.android.shaftschematic.model.RunoutReadings
+import com.android.shaftschematic.model.RunoutStationPlacements
+import com.android.shaftschematic.model.ShaftPosition
+import com.android.shaftschematic.model.SheetDateMode
+import com.android.shaftschematic.model.UndercutRecord
+import com.android.shaftschematic.model.WearRecord
+
+/**
+ * MateDuplicate — "Duplicate for mate".
+ *
+ * A twin-screw job is two near-identical shafts, so the mate's drawing starts as a copy of the
+ * one already drawn: same geometry, same authoring decisions, new identity, and **no
+ * measurements**.
+ */
+
+/**
+ * Returns [source] rebuilt as its mate's document.
+ *
+ * **Copied verbatim** — everything that describes the shaft rather than the inspection: the
+ * spec, the unit preference and lock, per-component unit overrides, the dual-unit flag, the
+ * per-job [com.android.shaftschematic.settings.RunoutConfig] sheet tuning, the item
+ * designation, and the notes. Geometry values are never recomputed here; a duplicated shaft
+ * is the same shaft (golden rule).
+ *
+ * **Reset to empty** — every measurement record: the wear record (spots, pits, Ø readings,
+ * worn sections), the runout readings, the dragged station placements that go with them, and
+ * the undercut record. These are measurements of ONE physical shaft. They key by resolved
+ * component id, so copying them would attach silently to the mate's matching components and
+ * present fabricated inspection data as measured — the one failure this transform exists to
+ * prevent. The mate is measured on its own.
+ *
+ * **Dropped** — the final drawing. It records what was decided about THIS shaft after its wear
+ * was mapped; the mate is its own job and its final is drawn from its own inspection.
+ *
+ * **Section sheets** (`sheet_sections`) — the ORIGINAL drawing's are carried (the copied
+ * components keep their ids, so each still names its parts); the final drawing's go with it.
+ *
+ * **Back to Today** — the sheet date (`sheet_date_mode` / `sheet_date_text`). A typed date is
+ * when THIS shaft's work was done; the mate's work is its own, so its sheets print the day they
+ * are made until a date is typed for it. Which sheets print the date (`sheet_date_sheets`) is
+ * CARRIED: that is how the shop prints its sheets, not a fact about one shaft's work.
+ *
+ * Identity ([jobNumber], [customer], [vessel], [position]) comes from the caller, which is
+ * what lets the duplicate dialog change the side and job before the copy exists.
+ */
+fun mateDuplicate(
+    source: ShaftDocCodec.ShaftDocV1,
+    jobNumber: String,
+    customer: String,
+    vessel: String,
+    position: ShaftPosition,
+): ShaftDocCodec.ShaftDocV1 = source.copy(
+    jobNumber = jobNumber,
+    customer = customer,
+    vessel = vessel,
+    shaftPosition = position,
+    finalSpec = null,
+    sheetSections = source.sheetSections.filterNot { it.final },
+    sheetDateMode = SheetDateMode.TODAY,
+    sheetDateText = "",
+    wearRecord = WearRecord(),
+    runoutReadings = RunoutReadings(),
+    runoutStationPlacements = RunoutStationPlacements(),
+    undercutRecord = UndercutRecord(),
+)
+
+/**
+ * The side the mate of a shaft at [source] sits on: PORT ↔ STBD.
+ *
+ * CENTER and OTHER are returned unchanged — a centre shaft has no opposite side, and OTHER
+ * says the side was never stated, which a duplicate may not decide on the user's behalf. This
+ * is the duplicate dialog's DEFAULT only; the dropdown can always override it.
+ */
+fun matePosition(source: ShaftPosition): ShaftPosition = when (source) {
+    ShaftPosition.PORT -> ShaftPosition.STBD
+    ShaftPosition.STBD -> ShaftPosition.PORT
+    ShaftPosition.CENTER, ShaftPosition.OTHER -> source
+}

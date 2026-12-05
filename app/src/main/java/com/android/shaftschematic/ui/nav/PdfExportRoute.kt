@@ -1,1 +1,405 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5uYXYKCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5wZGYuU2hlZXRTZWN0aW9uCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5wZGYucmVzb2x2ZVNoZWV0U2VjdGlvbgppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudWkuc2NyZWVuLmJ1aWxkU2VjdGlvbkZpbGVuYW1lCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQWN0aXZpdHlOb3RGb3VuZEV4Y2VwdGlvbgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWQuY29udGVudC5JbnRlbnQKaW1wb3J0IGFuZHJvaWQuY29udGVudC5wbS5QYWNrYWdlTWFuYWdlcgppbXBvcnQgYW5kcm9pZC5vcy5CdWlsZAppbXBvcnQgYW5kcm9pZC5uZXQuVXJpCmltcG9ydCBhbmRyb2lkeC5hY3Rpdml0eS5jb21wb3NlLnJlbWVtYmVyTGF1bmNoZXJGb3JBY3Rpdml0eVJlc3VsdAppbXBvcnQgYW5kcm9pZHguYWN0aXZpdHkucmVzdWx0LmNvbnRyYWN0LkFjdGl2aXR5UmVzdWx0Q29udHJhY3RzCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5BbGVydERpYWxvZwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuVGV4dAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuVGV4dEJ1dHRvbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLioKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5zYXZlYWJsZS5yZW1lbWJlclNhdmVhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnBsYXRmb3JtLkxvY2FsQ29udGV4dAppbXBvcnQgYW5kcm9pZHgubmF2aWdhdGlvbi5OYXZDb250cm9sbGVyCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbC5Qcm9qZWN0SW5mbwppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuZm9yU2hlZXQKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLlNoZWV0RGF0ZVNoZWV0CmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbC5TaGFmdFBvc2l0aW9uCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbC5TaGFmdFNwZWMKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLmNvbGxpZGluZ0lkcwppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMucGRmLlBkZkV4cG9ydE9wdGlvbnMKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnVpLm9yZGVyLkNvbXBvbmVudEtpbmQKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnVpLnJlc29sdmVkLlJlc29sdmVkQ29tcG9uZW50CmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS51dGlsLnN0YXJ0T3ZlcmxhcEVycm9yTW0KaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnVpLnV0aWwub3ZlcmxhcEV4cG9ydE1lc3NhZ2UKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnVpLnZpZXdtb2RlbC5TaGFmdFZpZXdNb2RlbAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudWkudmlld21vZGVsLlNwZWNUYXJnZXQKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnVpLnZpZXdtb2RlbC51bmxvY2tBY2hpZXZlbWVudAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudXRpbC5BY2hpZXZlbWVudHMKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnVpLnNjcmVlbi5PdXRwdXREb2MKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnVpLnNjcmVlbi5idWlsZE91dHB1dEZpbGVuYW1lCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsLkRvY3VtZW50TmFtaW5nCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsLmV4cG9ydFBkZkZpbGVuYW1lCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsLmJ1aWxkT3BlblBkZkludGVudAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudXRpbC5sYXVuY2hQaWNrZXIKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnV0aWwuUERGX1BBR0VfSEVJR0hUX1BUCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsLlBERl9QQUdFX1dJRFRIX1BUCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsLlZlcmJvc2VMb2cKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnV0aWwud3JpdGVTaGFmdFBkZlRvVXJpCmltcG9ydCBqYXZhLnRleHQuU2ltcGxlRGF0ZUZvcm1hdAppbXBvcnQgamF2YS51dGlsLkRhdGUKaW1wb3J0IGphdmEudXRpbC5Mb2NhbGUKCi8qKgogKiBSb3V0ZSB0aGF0IGV4cG9ydHMgdGhlIGN1cnJlbnQgc2hhZnQgYXMgYSBzaW5nbGUtcGFnZSBQREYgdmlhIFNBRiAo4oCcQ3JlYXRlIERvY3VtZW504oCdKS4KICoKICogTm90ZXMgZm9yIGNvbnRyaWJ1dG9ycwogKiAtIFVuaXRzOiBtb2RlbCBnZW9tZXRyeSBpcyBhbHdheXMgbW07IHRoZSBQREYgY29tcG9zZXIgaGFuZGxlcyB1bml0IGxhYmVscy9mb3JtYXR0aW5nLgogKiAtIFJvYnVzdG5lc3M6IHRoZSB3cml0ZSBnb2VzIHRocm91Z2ggYHV0aWwvUGRmU2FmRXhwb3J0LndyaXRlU2hhZnRQZGZUb1VyaWAg4oCUIHRoZSBvbmUKICogICBoYXJkZW5lZCBTQUYgcGF0aCBzaGFyZWQgYnkgZXZlcnkgZXhwb3J0IHN1cmZhY2UuIEEgY29tcG9zZXIgdGhyb3cgc3RpbGwgd3JpdGVzIGEKICogICB2YWxpZCBQREYgY2FycnlpbmcgYW4gZXJyb3IgcGFnZSwgbmV2ZXIgYSB0cnVuY2F0ZWQvdW5vcGVuYWJsZSBmaWxlLCBhbmQgcmV0dXJucwogKiAgIGZhbHNlIHNvIHRoZSBzdWNjZXNzLW9ubHkgZm9sbG93LXVwcyAoYWNoaWV2ZW1lbnQsIGF1dG8tb3BlbikgYXJlIHNraXBwZWQuCiAqIC0gVVg6IHRoZSBleHBvcnQgZmxvdyBtYXkgb3B0aW9uYWxseSBvcGVuIHRoZSByZXN1bHRpbmcgZG9jdW1lbnQgaW4gYW4gZXh0ZXJuYWwgUERGCiAqICAgdmlld2VyIGFmdGVyIGEgc3VjY2Vzc2Z1bCB3cml0ZTsgdGhpcyBpcyBzZXBhcmF0ZSBmcm9tIFBERiBjb250ZW50L3N0eWxpbmcuCiAqLwpAQ29tcG9zYWJsZQpmdW4gUGRmRXhwb3J0Um91dGUoCiAgICBuYXY6IE5hdkNvbnRyb2xsZXIsCiAgICB2bTogU2hhZnRWaWV3TW9kZWwsCiAgICBvbkZpbmlzaGVkOiAoKSAtPiBVbml0LAogICAgLyoqCiAgICAgKiBXaGljaCBvZiB0aGUgZG9jdW1lbnQncyB0d28gZHJhd2luZ3MgaXMgYmVpbmcgZXhwb3J0ZWQuIENvbWVzIGZyb20gdGhlIHJvdXRlIGFyZ3VtZW50LAogICAgICogbmV2ZXIgZnJvbSBhIGZsYWcgb24gdGhlIFZpZXdNb2RlbCDigJQgdGhlIHByZXZpZXcgdGhlIHVzZXIgY2FtZSBmcm9tIGFuZCB0aGUgZmlsZSB0aGF0CiAgICAgKiBnZXRzIHdyaXR0ZW4gbXVzdCBiZSB0aGUgc2FtZSBkcmF3aW5nLgogICAgICovCiAgICB0YXJnZXQ6IFNwZWNUYXJnZXQgPSBTcGVjVGFyZ2V0Lk9SSUdJTkFMLAogICAgLyoqCiAgICAgKiBUaGUgc2VjdGlvbiBzaGVldCBiZWluZyBleHBvcnRlZCwgb3IgbnVsbCBmb3IgdGhlIHdob2xlIHNoYWZ0LiBGcm9tIHRoZSByb3V0ZSBhcmd1bWVudCwKICAgICAqIGxpa2UgW3RhcmdldF06IHRoZSBwcmV2aWV3IGhhbmRzIG92ZXIgdGhlIHNoZWV0IGl0IHdhcyBzaG93aW5nLgogICAgICovCiAgICBzZWN0aW9uSWQ6IFN0cmluZz8gPSBudWxsLAopIHsKICAgIHZhbCBjdHggPSBMb2NhbENvbnRleHQuY3VycmVudAogICAgdmFyIGxhdW5jaGVkIGJ5IHJlbWVtYmVyU2F2ZWFibGUgeyBtdXRhYmxlU3RhdGVPZihmYWxzZSkgfQogICAgdmFyIGZpbmlzaGVkIGJ5IHJlbWVtYmVyU2F2ZWFibGUgeyBtdXRhYmxlU3RhdGVPZihmYWxzZSkgfQogICAgdmFyIGJsb2NraW5nRXJyb3JNZXNzYWdlIGJ5IHJlbWVtYmVyU2F2ZWFibGUgeyBtdXRhYmxlU3RhdGVPZjxTdHJpbmc/PihudWxsKSB9CgogICAgLy8gVGhlIGZpbmFsIGRyYXdpbmcgaXMgYSBzZWNvbmQgZ2VvbWV0cnk6IGl0cyBvd24gc3BlYywgaXRzIG93biByZXNvbHZlZCBjb21wb25lbnRzLCBhbmQKICAgIC8vIGEgIkZpbmFsIiBkcmF3aW5nIGxhYmVsIHNvIHRoZSB3cml0dGVuIHNoZWV0IGNhbiBuZXZlciBwYXNzIGZvciB0aGUgb3JpZ2luYWwuCiAgICB2YWwgZXhwb3J0U3BlYzogKCkgLT4gU2hhZnRTcGVjID0gewogICAgICAgIHdoZW4gKHRhcmdldCkgewogICAgICAgICAgICBTcGVjVGFyZ2V0Lk9SSUdJTkFMIC0+IHZtLnNwZWMudmFsdWUKICAgICAgICAgICAgU3BlY1RhcmdldC5GSU5BTCAtPiB2bS5maW5hbFNwZWMudmFsdWUgPzogU2hhZnRTcGVjKCkKICAgICAgICB9CiAgICB9CiAgICB2YWwgZXhwb3J0UmVzb2x2ZWQ6ICgpIC0+IExpc3Q8UmVzb2x2ZWRDb21wb25lbnQ+ID0gewogICAgICAgIHdoZW4gKHRhcmdldCkgewogICAgICAgICAgICBTcGVjVGFyZ2V0Lk9SSUdJTkFMIC0+IHZtLnJlc29sdmVkQ29tcG9uZW50cy52YWx1ZQogICAgICAgICAgICBTcGVjVGFyZ2V0LkZJTkFMIC0+IHZtLmZpbmFsUmVzb2x2ZWRDb21wb25lbnRzLnZhbHVlCiAgICAgICAgfQogICAgfQogICAgdmFsIGRyYXdpbmdMYWJlbCA9IGlmICh0YXJnZXQgPT0gU3BlY1RhcmdldC5GSU5BTCkgRklOQUxfRFJBV0lOR19MQUJFTCBlbHNlICIiCiAgICB2YWwgZGF0ZVNoZWV0ID0gaWYgKHRhcmdldCA9PSBTcGVjVGFyZ2V0LkZJTkFMKSBTaGVldERhdGVTaGVldC5GSU5BTCBlbHNlIFNoZWV0RGF0ZVNoZWV0LlNDSEVNQVRJQwogICAgLy8gVGhlIGZpbmFsIGRyYXdpbmcncyBvcHRpb25hbCBydW5vdXQgc3RhdGlvbnMg4oCUIHNlc3Npb24tb25seSwgb2ZmIGJ5IGRlZmF1bHQsIGFuZCByZWFkCiAgICAvLyBvbmx5IGhlcmUgc28gdGhlIGV4cG9ydGVkIGZpbGUgbWF0Y2hlcyB0aGUgc2hlZXQgdGhlIHByZXZpZXcgc2hvd2VkLgogICAgdmFsIGZpbmFsUnVub3V0QnViYmxlcyBieSB2bS5maW5hbFJ1bm91dEJ1YmJsZXMuY29sbGVjdEFzU3RhdGUoKQogICAgLy8gVGhlIGZpbmFsIGRyYXdpbmcncyBiZWZvcmUvYWZ0ZXIgZWxlY3Rpb24g4oCUIHNlc3Npb24tb25seSwgT04gYnkgZGVmYXVsdC4KICAgIHZhbCBmaW5hbEJlZm9yZUFmdGVyIGJ5IHZtLmZpbmFsQmVmb3JlQWZ0ZXIuY29sbGVjdEFzU3RhdGUoKQogICAgLy8gVGhlIGZpbmFsIGRyYXdpbmcncyBGdWxsIGxlbmd0aCBlbGVjdGlvbiDigJQgc2Vzc2lvbi1vbmx5LCBvZmYgYnkgZGVmYXVsdC4KICAgIHZhbCBmaW5hbEZ1bGxMZW5ndGggYnkgdm0uZmluYWxGdWxsTGVuZ3RoLmNvbGxlY3RBc1N0YXRlKCkKICAgIHZhbCBzaGVldEtpbmQgPSBzZWN0aW9uU2hlZXRLaW5kKHNlY3Rpb25JZCAhPSBudWxsLCB0YXJnZXQsIGZpbmFsUnVub3V0QnViYmxlcywgZmluYWxCZWZvcmVBZnRlciwgZmluYWxGdWxsTGVuZ3RoKQogICAgdmFsIHNoZWV0U2VjdGlvbnMgYnkgdm0uc2hlZXRTZWN0aW9ucy5jb2xsZWN0QXNTdGF0ZSgpCiAgICB2YWwgc2VjdGlvbkRlZiA9IHNoZWV0U2VjdGlvbnMuZmlyc3RPck51bGwgeyBpdC5pZCA9PSBzZWN0aW9uSWQgfQogICAgLy8gUmVzb2x2ZWQgd2hlbiB0aGUgZmlsZSBpcyB3cml0dGVuLCBhZ2FpbnN0IHRoZSBkcmF3aW5nIGFzIGl0IHRoZW4gc3RhbmRzLgogICAgdmFsIGV4cG9ydFNlY3Rpb246ICgpIC0+IFNoZWV0U2VjdGlvbj8gPSB7CiAgICAgICAgc2VjdGlvbkRlZj8ubGV0IHsgcmVzb2x2ZVNoZWV0U2VjdGlvbihleHBvcnRTcGVjKCksIGV4cG9ydFJlc29sdmVkKCksIGl0LmZpcnN0SWQsIGl0Lmxhc3RJZCwgaXQubmFtZSkgfQogICAgfQogICAgdmFsIGRyYXdpbmdTdWZmaXggPSB3aGVuIHsKICAgICAgICB0YXJnZXQgIT0gU3BlY1RhcmdldC5GSU5BTCAtPiAiIgogICAgICAgIGVsc2UgLT4gZmluYWxEcmF3aW5nU3VmZml4KGZpbmFsUnVub3V0QnViYmxlcywgZmluYWxCZWZvcmVBZnRlciwgZmluYWxGdWxsTGVuZ3RoKQogICAgfQogICAgLy8gVGhlIGJlZm9yZS9hZnRlciBzaGVldCdzIHRvcCBiYW5kIGlzIHRoZSBPUklHSU5BTCBkcmF3aW5nOyByZWFkIG9ubHkgb24gdGhlIEZJTkFMIHRhcmdldC4KICAgIHZhbCBleHBvcnRPcmlnaW5hbFNwZWM6ICgpIC0+IFNoYWZ0U3BlYz8gPSB7CiAgICAgICAgaWYgKHRhcmdldCA9PSBTcGVjVGFyZ2V0LkZJTkFMKSB2bS5zcGVjLnZhbHVlIGVsc2UgbnVsbAogICAgfQogICAgdmFsIGV4cG9ydE9yaWdpbmFsUmVzb2x2ZWQ6ICgpIC0+IExpc3Q8UmVzb2x2ZWRDb21wb25lbnQ+PyA9IHsKICAgICAgICBpZiAodGFyZ2V0ID09IFNwZWNUYXJnZXQuRklOQUwpIHZtLnJlc29sdmVkQ29tcG9uZW50cy52YWx1ZS50YWtlSWYgeyBpdC5pc05vdEVtcHR5KCkgfSBlbHNlIG51bGwKICAgIH0KCiAgICB2YWwgb3BlbkFmdGVyRXhwb3J0IGJ5IHZtLm9wZW5QZGZBZnRlckV4cG9ydC5jb2xsZWN0QXNTdGF0ZSgpCiAgICB2YWwgcGRmRXhwb3J0TW9kZSBieSB2bS5wZGZFeHBvcnRNb2RlLmNvbGxlY3RBc1N0YXRlKCkKICAgIHZhbCBwZGZCbGFua0RyYWZ0IGJ5IHZtLnBkZkJsYW5rRHJhZnQuY29sbGVjdEFzU3RhdGUoKQogICAgdmFsIHBkZkJsYW5rRGlhQ2FsbG91dHMgYnkgdm0ucGRmQmxhbmtEaWFDYWxsb3V0cy5jb2xsZWN0QXNTdGF0ZSgpCgogICAgdmFsIGN1c3RvbWVyIGJ5IHZtLmN1c3RvbWVyLmNvbGxlY3RBc1N0YXRlKCkKICAgIHZhbCB2ZXNzZWwgYnkgdm0udmVzc2VsLmNvbGxlY3RBc1N0YXRlKCkKICAgIHZhbCBqb2JOdW1iZXIgYnkgdm0uam9iTnVtYmVyLmNvbGxlY3RBc1N0YXRlKCkKICAgIHZhbCBpdGVtIGJ5IHZtLml0ZW0uY29sbGVjdEFzU3RhdGUoKQogICAgdmFsIHNoZWV0RGF0ZU1vZGUgYnkgdm0uc2hlZXREYXRlTW9kZS5jb2xsZWN0QXNTdGF0ZSgpCiAgICB2YWwgc2hlZXREYXRlVGV4dCBieSB2bS5zaGVldERhdGVUZXh0LmNvbGxlY3RBc1N0YXRlKCkKICAgIHZhbCBzaGVldERhdGVTaGVldHMgYnkgdm0uc2hlZXREYXRlU2hlZXRzLmNvbGxlY3RBc1N0YXRlKCkKICAgIHZhbCBzaGVldE5vdGVzU2hlZXRzIGJ5IHZtLnNoZWV0Tm90ZXNTaGVldHMuY29sbGVjdEFzU3RhdGUoKQogICAgdmFsIG5vdGVzIGJ5IHZtLm5vdGVzLmNvbGxlY3RBc1N0YXRlKCkKICAgIHZhbCBzaGFmdFBvc2l0aW9uIGJ5IHZtLnNoYWZ0UG9zaXRpb24uY29sbGVjdEFzU3RhdGUoKQogICAgdmFsIGN1cnJlbnREb2N1bWVudE5hbWUgYnkgdm0uY3VycmVudERvY3VtZW50TmFtZS5jb2xsZWN0QXNTdGF0ZSgpCgogICAgLy8gVGhlIG5hbWUgcHJvcG9zZWQgZm9yIHRoZSBmaWxlOiB0aGUgc2VjdGlvbidzIG93biBmb3IgYSBzZWN0aW9uIHNoZWV0LCBlbHNlIHRoZSBkcmF3aW5nJ3MuCiAgICB2YWwgc3VnZ2VzdGVkTmFtZTogKCkgLT4gU3RyaW5nID0gewogICAgICAgIGlmIChzZWN0aW9uRGVmICE9IG51bGwpIHsKICAgICAgICAgICAgYnVpbGRTZWN0aW9uRmlsZW5hbWUoCiAgICAgICAgICAgICAgICBjdXN0b21lciwgdmVzc2VsLCBqb2JOdW1iZXIsIHNoYWZ0UG9zaXRpb24sCiAgICAgICAgICAgICAgICBzZWN0aW9uTmFtZSA9IHNlY3Rpb25EZWYubmFtZSwKICAgICAgICAgICAgICAgIGZpbmFsID0gdGFyZ2V0ID09IFNwZWNUYXJnZXQuRklOQUwsCiAgICAgICAgICAgICAgICBibGFua0RyYWZ0ID0gcGRmQmxhbmtEcmFmdCwKICAgICAgICAgICAgICAgIGRvY3VtZW50TmFtZSA9IGN1cnJlbnREb2N1bWVudE5hbWUsCiAgICAgICAgICAgICkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBkZWZhdWx0RmlsZW5hbWUoCiAgICAgICAgICAgICAgICBqb2JOdW1iZXIgPSBqb2JOdW1iZXIsCiAgICAgICAgICAgICAgICBjdXN0b21lciA9IGN1c3RvbWVyLAogICAgICAgICAgICAgICAgdmVzc2VsID0gdmVzc2VsLAogICAgICAgICAgICAgICAgc2hhZnRQb3NpdGlvbiA9IHNoYWZ0UG9zaXRpb24sCiAgICAgICAgICAgICAgICBibGFua0RyYWZ0ID0gcGRmQmxhbmtEcmFmdCwKICAgICAgICAgICAgICAgIGRyYXdpbmdTdWZmaXggPSBkcmF3aW5nU3VmZml4LAogICAgICAgICAgICAgICAgZG9jdW1lbnROYW1lID0gY3VycmVudERvY3VtZW50TmFtZSwKICAgICAgICAgICAgKQogICAgICAgIH0KICAgIH0KCiAgICB2YWwgbGF1bmNoZXIgPSByZW1lbWJlckxhdW5jaGVyRm9yQWN0aXZpdHlSZXN1bHQoCiAgICAgICAgQWN0aXZpdHlSZXN1bHRDb250cmFjdHMuQ3JlYXRlRG9jdW1lbnQoImFwcGxpY2F0aW9uL3BkZiIpCiAgICApIHsgdXJpIC0+CiAgICAgICAgaWYgKHVyaSAhPSBudWxsKSB7CiAgICAgICAgICAgIFZlcmJvc2VMb2cuZChWZXJib3NlTG9nLkNhdGVnb3J5LklPLCAiUGRmRXhwb3J0IikgeyAicGlja2VkIHVyaT0kdXJpIiB9CgogICAgICAgICAgICB2YWwgZmlsZW5hbWUgPSB1cmkubGFzdFBhdGhTZWdtZW50ID86IHN1Z2dlc3RlZE5hbWUoKQogICAgICAgICAgICB2YWwgcHJvamVjdCA9IFByb2plY3RJbmZvKAogICAgICAgICAgICAgICAgY3VzdG9tZXIgPSBjdXN0b21lciwKICAgICAgICAgICAgICAgIHZlc3NlbCA9IHZlc3NlbCwKICAgICAgICAgICAgICAgIHNpZGUgPSBzaGFmdFBvc2l0aW9uLAogICAgICAgICAgICAgICAgam9iTnVtYmVyID0gam9iTnVtYmVyLAogICAgICAgICAgICAgICAgaXRlbSA9IGl0ZW0sCiAgICAgICAgICAgICAgICBkYXRlTW9kZSA9IHNoZWV0RGF0ZU1vZGUsCiAgICAgICAgICAgICAgICBkYXRlVGV4dCA9IHNoZWV0RGF0ZVRleHQsIG5vdGVzID0gbm90ZXMsCiAgICAgICAgICAgICAgICBkcmF3aW5nTGFiZWwgPSBkcmF3aW5nTGFiZWwsCiAgICAgICAgICAgICkuZm9yU2hlZXQoZGF0ZVNoZWV0LCBzaGVldERhdGVTaGVldHMsIHNoZWV0Tm90ZXNTaGVldHMpCgogICAgICAgICAgICBWZXJib3NlTG9nLmQoVmVyYm9zZUxvZy5DYXRlZ29yeS5QREYsICJQZGZFeHBvcnQiKSB7CiAgICAgICAgICAgICAgICAid3JpdGluZzogcGFnZT0ke1BERl9QQUdFX1dJRFRIX1BUfXgke1BERl9QQUdFX0hFSUdIVF9QVH1wdCBmaWxlbmFtZT0kZmlsZW5hbWUiCiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIC8vIEhhcmRlbmVkIHdyaXRlOiBhIGNvbXBvc2VyIHRocm93IHlpZWxkcyBhIHZhbGlkIGVycm9yIHBhZ2UsIG5ldmVyIGEKICAgICAgICAgICAgLy8gdHJ1bmNhdGVkIGZpbGUgKHV0aWwvUGRmU2FmRXhwb3J0Lmt0IOKAlCBvbmUgaW1wbGVtZW50YXRpb24gZm9yIGV2ZXJ5IHRhYikuCiAgICAgICAgICAgIHZhbCB3cm90ZSA9IHdyaXRlU2hhZnRQZGZUb1VyaShjdHgsIHVyaSkgeyBwYWdlIC0+CiAgICAgICAgICAgICAgICBjb21wb3NlU2NoZW1hdGljU2hlZXQoCiAgICAgICAgICAgICAgICAgICAgcGFnZSA9IHBhZ2UsCiAgICAgICAgICAgICAgICAgICAga2luZCA9IHNoZWV0S2luZCwKICAgICAgICAgICAgICAgICAgICBzcGVjID0gZXhwb3J0U3BlYygpLAogICAgICAgICAgICAgICAgICAgIHVuaXQgPSB2bS51bml0LnZhbHVlLAogICAgICAgICAgICAgICAgICAgIHByb2plY3QgPSBwcm9qZWN0LAogICAgICAgICAgICAgICAgICAgIGFwcFZlcnNpb24gPSBhcHBWZXJzaW9uRnJvbUNvbnRleHQoY3R4KSwKICAgICAgICAgICAgICAgICAgICBmaWxlbmFtZSA9IGZpbGVuYW1lLAogICAgICAgICAgICAgICAgICAgIHBkZlByZWZzID0gdm0uY3VycmVudFBkZlByZWZzLAogICAgICAgICAgICAgICAgICAgIG9wdGlvbnMgPSBQZGZFeHBvcnRPcHRpb25zKAogICAgICAgICAgICAgICAgICAgICAgICBtb2RlID0gcGRmRXhwb3J0TW9kZSwKICAgICAgICAgICAgICAgICAgICAgICAgYmxhbmtWYWx1ZXMgPSBwZGZCbGFua0RyYWZ0LAogICAgICAgICAgICAgICAgICAgICAgICBibGFua0RpYUNhbGxvdXRzID0gcGRmQmxhbmtEaWFDYWxsb3V0cywKICAgICAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgICAgIHJlc29sdmVkQ29tcG9uZW50cyA9IGV4cG9ydFJlc29sdmVkKCksCiAgICAgICAgICAgICAgICAgICAgb3JpZ2luYWxTcGVjID0gZXhwb3J0T3JpZ2luYWxTcGVjKCksCiAgICAgICAgICAgICAgICAgICAgb3JpZ2luYWxSZXNvbHZlZCA9IGV4cG9ydE9yaWdpbmFsUmVzb2x2ZWQoKSwKICAgICAgICAgICAgICAgICAgICBsaW5lVGhpY2tuZXNzU2NhbGUgPSB2bS5saW5lVGhpY2tuZXNzU2NhbGUudmFsdWUsCiAgICAgICAgICAgICAgICAgICAgcnVub3V0Q29uZmlnID0gdm0ucnVub3V0Q29uZmlnLnZhbHVlLAogICAgICAgICAgICAgICAgICAgIGRpc3BsYXlVbml0cyA9IHZtLmN1cnJlbnREaXNwbGF5VW5pdHMoKSwKICAgICAgICAgICAgICAgICAgICBzZWN0aW9uID0gZXhwb3J0U2VjdGlvbigpLAogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CgogICAgICAgICAgICBpZiAod3JvdGUpIHsKICAgICAgICAgICAgICAgIFZlcmJvc2VMb2cuaShWZXJib3NlTG9nLkNhdGVnb3J5LlBERiwgIlBkZkV4cG9ydCIpIHsgIndyaXRlIGNvbXBsZXRlIiB9CiAgICAgICAgICAgICAgICB2bS51bmxvY2tBY2hpZXZlbWVudChBY2hpZXZlbWVudHMuSWQuRklSU1RfUERGKQoKICAgICAgICAgICAgICAgIGlmIChvcGVuQWZ0ZXJFeHBvcnQpIG9wZW5QZGYoY3R4LCB1cmkpCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBWZXJib3NlTG9nLmUoVmVyYm9zZUxvZy5DYXRlZ29yeS5QREYsICJQZGZFeHBvcnQiKSB7ICJmYWlsZWQ6IGVycm9yIHBhZ2Ugd3JpdHRlbiB0byAkdXJpIiB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgZmluaXNoZWQgPSB0cnVlCiAgICB9CgogICAgTGF1bmNoZWRFZmZlY3QoVW5pdCkgewogICAgICAgIGlmICghbGF1bmNoZWQpIHsKICAgICAgICAgICAgbGF1bmNoZWQgPSB0cnVlCiAgICAgICAgICAgIC8vIEEgc2VjdGlvbiB0aGF0IGNhbm5vdCBiZSBmb3VuZCBvbiB0aGUgZHJhd2luZyBpcyByZWZ1c2VkIHJhdGhlciB0aGFuIHdyaXR0ZW4gYXMKICAgICAgICAgICAgLy8gdGhlIHdob2xlIHNoYWZ0IHVuZGVyIGEgc2VjdGlvbidzIG5hbWUuCiAgICAgICAgICAgIHZhbCBlcnJvciA9IGJsb2NraW5nRXhwb3J0RXJyb3IoZXhwb3J0U3BlYygpKQogICAgICAgICAgICAgICAgPzogIlRoaXMgc2VjdGlvbiBuYW1lcyBhIHBhcnQgdGhhdCBpcyBubyBsb25nZXIgb24gdGhlIHNoYWZ0LiIKICAgICAgICAgICAgICAgICAgICAudGFrZUlmIHsgc2VjdGlvbklkICE9IG51bGwgJiYgZXhwb3J0U2VjdGlvbigpID09IG51bGwgfQogICAgICAgICAgICBpZiAoZXJyb3IgIT0gbnVsbCkgewogICAgICAgICAgICAgICAgYmxvY2tpbmdFcnJvck1lc3NhZ2UgPSBlcnJvcgogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgbGF1bmNoZXIubGF1bmNoUGlja2VyKHN1Z2dlc3RlZE5hbWUoKSwgd2hhdCA9ICJzY2hlbWF0aWMgZXhwb3J0IikKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBibG9ja2luZ0Vycm9yTWVzc2FnZT8ubGV0IHsgbXNnIC0+CiAgICAgICAgQWxlcnREaWFsb2coCiAgICAgICAgICAgIG9uRGlzbWlzc1JlcXVlc3QgPSB7IGZpbmlzaGVkID0gdHJ1ZSB9LAogICAgICAgICAgICB0aXRsZSA9IHsgVGV4dCgiQ2Fubm90IGV4cG9ydCBQREYiKSB9LAogICAgICAgICAgICB0ZXh0ID0geyBUZXh0KG1zZykgfSwKICAgICAgICAgICAgY29uZmlybUJ1dHRvbiA9IHsKICAgICAgICAgICAgICAgIFRleHRCdXR0b24ob25DbGljayA9IHsgZmluaXNoZWQgPSB0cnVlIH0pIHsgVGV4dCgiT0siKSB9CiAgICAgICAgICAgIH0KICAgICAgICApCiAgICB9CgogICAgaWYgKGZpbmlzaGVkKSB7CiAgICAgICAgb25GaW5pc2hlZCgpCiAgICB9IGVsc2UgaWYgKGJsb2NraW5nRXJyb3JNZXNzYWdlID09IG51bGwpIHsKICAgICAgICBUZXh0KCIiKSAvLyBrZWVwIGNvbXBvc2l0aW9uIGFsaXZlIHdoaWxlIHRoZSBwaWNrZXIgaXMgb3BlbgogICAgfQp9CgovKioKICogVGhlIHNpbmdsZSBleHBvcnQgZ2F0ZTogcmV0dXJucyB0aGUgcmVhc29uIHRoaXMgc3BlYyBtYXkgbm90IGJlIGV4cG9ydGVkLCBvciBgbnVsbGAgd2hlbiBpdAogKiBtYXkuIEV2ZXJ5IGNoZWNrZWQgY29uZGl0aW9uIHJldXNlcyB0aGUgdmFsaWRhdGlvbiB0aGUgY2Fyb3VzZWwgYWxyZWFkeSBzaG93cyBvbiBhIGNhcmQsIHNvIGEKICogc3BlYyB0aGF0IGV4cG9ydHMgaXMgZXhhY3RseSBhIHNwZWMgd2l0aCBubyBibG9ja2luZyBiYWRnZS4KICovCmludGVybmFsIGZ1biBibG9ja2luZ0V4cG9ydEVycm9yKHNwZWM6IFNoYWZ0U3BlYyk6IFN0cmluZz8gewogICAgLy8gRXZlcnkgc2FjcmVkIG92ZXJsYXAgcGFpciAoVGFwZXLihpRUYXBlci9UaHJlYWQvTGluZXIsIFRocmVhZOKGlFRocmVhZC9MaW5lciwgTGluZXLihpRMaW5lcikKICAgIC8vIGdhdGVzIHRocm91Z2ggYGNvbGxpZGluZ0lkcygpYCDigJQgdGhlIHZlcnkgcHJlZGljYXRlIGJlaGluZCBldmVyeSBjYXJkJ3MgYmxvY2tpbmcgYmFkZ2UKICAgIC8vIGFuZCB0aGUgdG9vbGJhciBgZXhwb3J0UGRmR2F0ZSgpYCwgc28gdGhlIGdhdGUgYW5kIGJvdGggb2YgdGhvc2Ugc3VyZmFjZXMgY2Fubm90CiAgICAvLyBkaXNhZ3JlZS4gSXQgcnVucyBGSVJTVCBhbmQgbmFtZXMgdGhlIHBhaXIgdGhlIHdheSB0aGUgU2NoZW1hdGljIHRhYidzIHdhcm5pbmcgYmFubmVyIGRvZXMKICAgIC8vIChgb3ZlcmxhcEV4cG9ydE1lc3NhZ2VgLCB0aGUgYmFubmVyJ3Mgb3duIGZpcnN0IG92ZXJsYXAgbGluZSksIHNvIHRoZSByZWZ1c2FsIHBvaW50cyBhdCB0aGUKICAgIC8vIHNhbWUgdHdvIHBhcnRzIHRoZSBiYW5uZXIgbGlzdHMuIGBzdGFydE92ZXJsYXBFcnJvck1tYCBiZWxvdyBjb21wYXJlcyBlYWNoIGtpbmQgb25seSBhZ2FpbnN0CiAgICAvLyBpdHMgb3duIGtpbmQsIHNvIHRoZSBjcm9zcy1raW5kIHBhaXJzIChUaHJlYWTihpRMaW5lciBpbmNsdWRlZCkgTVVTVCBjb21lIGZyb20gdGhpcyBwYXNzIOKAlAogICAgLy8gZHJvcHBpbmcgaXQgd291bGQgbGV0IGEgY3Jvc3Mta2luZCBvdmVybGFwIGV4cG9ydC4gQm9kaWVzIGFyZSBmaWxsZXJzLCBuZXZlciBjb2xsaXNpb24KICAgIC8vIHBhcnRpY2lwYW50czogYSB0YXBlciBvciBsaW5lciBjcm9zc2luZyBhIHN0b3JlZCBib2R5IHNwYW4gaXMgbm9ybWFsICh0aGUgcmVzb2x2ZSBsYXllciB0cmltcwogICAgLy8gdGhlIGRyYXduIGJvZHkgYXJvdW5kIGl0KSwgYW5kIGBjb2xsaWRpbmdJZHMoKWAgYWxyZWFkeSBleGNsdWRlcyBib2RpZXMg4oCUIHNvIGEgdGFwZXIgb3ZlciBhCiAgICAvLyBib2R5IG11c3Qgbm90LCBhbmQgZG9lcyBub3QsIGJsb2NrIGV4cG9ydC4KICAgIGlmIChzcGVjLmNvbGxpZGluZ0lkcygpLmlzTm90RW1wdHkoKSkgewogICAgICAgIHJldHVybiBvdmVybGFwRXhwb3J0TWVzc2FnZShzcGVjKSA/OiAiT3ZlcmxhcHMgYW5vdGhlciBjb21wb25lbnQiCiAgICB9CiAgICAvLyBFeGNsdWRlZCB0aHJlYWRzIHNpdCBvdXRzaWRlIHRoZSBzaGFmdCBlbnZlbG9wZSAobmVnYXRpdmUgb3IgT0FMKyBzdGFydCk7IHNraXAgdGhlbS4KICAgIC8vIGBzdGFydE92ZXJsYXBFcnJvck1tYCBjb250cmlidXRlcyB0aGUgc3RhcnQg4omlIDAgZ3VhcmQsIHNhbWUta2luZCBvdmVybGFwcywgYW5kIHRoZQogICAgLy8gdGhyZWFkLWF0LWEtc2hhZnQtZW5kIHJ1bGU7IGZvciB0YXBlcnMgaXQgY29udHJpYnV0ZXMgb25seSB0aGUgc3RhcnQgZ3VhcmQgKHRhcGVycwogICAgLy8gaGF2ZSBubyBjb2xsaXNpb24gZ3JvdXAgdGhlcmUpLgogICAgc3BlYy50aHJlYWRzLmZpbHRlciB7ICFpdC5leGNsdWRlRnJvbU9BTCB9LmZvckVhY2ggeyB0aCAtPgogICAgICAgIHN0YXJ0T3ZlcmxhcEVycm9yTW0oc3BlYywgdGguaWQsIENvbXBvbmVudEtpbmQuVEhSRUFELCB0aC5sZW5ndGhNbSwgdGguc3RhcnRGcm9tQWZ0TW0pCiAgICAgICAgICAgID8ubGV0IHsgcmV0dXJuIGl0IH0KICAgIH0KICAgIHNwZWMubGluZXJzLmZvckVhY2ggeyBsbiAtPgogICAgICAgIHN0YXJ0T3ZlcmxhcEVycm9yTW0oc3BlYywgbG4uaWQsIENvbXBvbmVudEtpbmQuTElORVIsIGxuLmxlbmd0aE1tLCBsbi5zdGFydEZyb21BZnRNbSkKICAgICAgICAgICAgPy5sZXQgeyByZXR1cm4gaXQgfQogICAgfQogICAgLy8gYHN0YXJ0RnJvbUFmdE1tYCBpcyBjYW5vbmljYWwgbW0gZnJvbSB0aGUgQUZUIGZhY2UgZm9yIGV2ZXJ5IHRhcGVyOyBgYXV0aG9yZWRSZWZlcmVuY2VgCiAgICAvLyBpcyBkaXNwbGF5IG1ldGFkYXRhIGFuZCBuZXZlciBtb3ZlcyB0aGUgc3RvcmVkIHBvc2l0aW9uLgogICAgc3BlYy50YXBlcnMuZm9yRWFjaCB7IHQgLT4KICAgICAgICBzdGFydE92ZXJsYXBFcnJvck1tKHNwZWMsIHQuaWQsIENvbXBvbmVudEtpbmQuVEFQRVIsIHQubGVuZ3RoTW0sIHQuc3RhcnRGcm9tQWZ0TW0pCiAgICAgICAgICAgID8ubGV0IHsgcmV0dXJuIGl0IH0KICAgIH0KICAgIHJldHVybiBudWxsCn0KCnByaXZhdGUgZnVuIG9wZW5QZGYoY29udGV4dDogQ29udGV4dCwgdXJpOiBVcmkpIHsKICAgIHZhbCBpbnRlbnQgPSBidWlsZE9wZW5QZGZJbnRlbnQoY29udGV4dCwgdXJpKQoKICAgIC8vIFByb2FjdGl2ZWx5IGdyYW50IHJlYWQgcGVybWlzc2lvbiB0byBhbGwgcG90ZW50aWFsIGhhbmRsZXJzLgogICAgdmFsIGhhbmRsZXJzID0gY29udGV4dC5wYWNrYWdlTWFuYWdlci5xdWVyeUludGVudEFjdGl2aXRpZXMoaW50ZW50LCAwKQogICAgaGFuZGxlcnMuZm9yRWFjaCB7IHJpIC0+CiAgICAgICAgdmFsIHBrZyA9IHJpLmFjdGl2aXR5SW5mbz8ucGFja2FnZU5hbWUgPzogcmV0dXJuQGZvckVhY2gKICAgICAgICBydW5DYXRjaGluZyB7CiAgICAgICAgICAgIGNvbnRleHQuZ3JhbnRVcmlQZXJtaXNzaW9uKHBrZywgdXJpLCBJbnRlbnQuRkxBR19HUkFOVF9SRUFEX1VSSV9QRVJNSVNTSU9OKQogICAgICAgIH0KICAgIH0KCiAgICB0cnkgewogICAgICAgIGNvbnRleHQuc3RhcnRBY3Rpdml0eShJbnRlbnQuY3JlYXRlQ2hvb3NlcihpbnRlbnQsICJPcGVuIFBERiIpKQogICAgfSBjYXRjaCAoXzogQWN0aXZpdHlOb3RGb3VuZEV4Y2VwdGlvbikgewogICAgICAgIC8vIE5vIFBERiB2aWV3ZXIgaW5zdGFsbGVkLgogICAgfQp9Cgpwcml2YXRlIGZ1biBkZWZhdWx0RmlsZW5hbWUoCiAgICBqb2JOdW1iZXI6IFN0cmluZywKICAgIGN1c3RvbWVyOiBTdHJpbmcsCiAgICB2ZXNzZWw6IFN0cmluZywKICAgIHNoYWZ0UG9zaXRpb246IFNoYWZ0UG9zaXRpb24sCiAgICBibGFua0RyYWZ0OiBCb29sZWFuID0gZmFsc2UsCiAgICAvKiogTmFtZXMgd2hpY2ggZHJhd2luZyB0aGlzIGlzIOKAlCAiX0ZpbmFsIiBmb3IgdGhlIGZpbmFsIHNjaGVtYXRpYywgYmxhbmsgZm9yIHRoZSBvcmlnaW5hbC4gKi8KICAgIGRyYXdpbmdTdWZmaXg6IFN0cmluZyA9ICIiLAogICAgZG9jdW1lbnROYW1lOiBTdHJpbmc/ID0gbnVsbCwKKTogU3RyaW5nIHsKICAgIC8vIFRoZSBvcmlnaW5hbCBzY2hlbWF0aWMgaXMgT05FIG9mIHRoZSBkb2N1bWVudCBzZXQ6IGl0cyBuYW1lIGNvbWVzIGZyb20gdGhlIHNhbWUKICAgIC8vIGJ1aWxkZXIgRXhwb3J0IGFsbCB1c2VzLCBzbyB0aGUgdHdvIGV4cG9ydHMgb2YgaXQgY2FuIG5ldmVyIGRpZmZlci4KICAgIGlmIChkcmF3aW5nU3VmZml4LmlzRW1wdHkoKSkgewogICAgICAgIHJldHVybiBidWlsZE91dHB1dEZpbGVuYW1lKAogICAgICAgICAgICBjdXN0b21lciwgdmVzc2VsLCBqb2JOdW1iZXIsIHNoYWZ0UG9zaXRpb24sIE91dHB1dERvYy5TQ0hFTUFUSUMsIGJsYW5rRHJhZnQsIGRvY3VtZW50TmFtZSwKICAgICAgICApCiAgICB9CiAgICB2YWwgc3RhbXAgPSBTaW1wbGVEYXRlRm9ybWF0KCJ5eXl5TU1kZF9ISG1tIiwgTG9jYWxlLlVTKS5mb3JtYXQoRGF0ZSgpKQogICAgdmFsIHN1Z2dlc3RlZCA9IERvY3VtZW50TmFtaW5nLnN1Z2dlc3RlZEJhc2VOYW1lKAogICAgICAgIGpvYk51bWJlciA9IGpvYk51bWJlciwKICAgICAgICBjdXN0b21lciA9IGN1c3RvbWVyLAogICAgICAgIHZlc3NlbCA9IHZlc3NlbCwKICAgICAgICBzdWZmaXggPSBzaGFmdFBvc2l0aW9uLnByaW50YWJsZUxhYmVsT3JOdWxsKCkKICAgICkKICAgIHJldHVybiBleHBvcnRQZGZGaWxlbmFtZShzdWdnZXN0ZWQgPzogIlNoYWZ0XyRzdGFtcCIsIGRyYXdpbmdTdWZmaXgsIGJsYW5rRHJhZnQpCn0KCi8qKgogKiBUaGUgbGFiZWwgYSBmaW5hbC1kcmF3aW5nIHNoZWV0IHByaW50cyAoW1Byb2plY3RJbmZvLmRyYXdpbmdMYWJlbF0pIGFuZCB0aGUgc3VmZml4IGl0cyBmaWxlCiAqIHRha2VzLiBPbmUgcGFpciBiZWhpbmQgZXZlcnkgRmluYWwtdGFiIHN1cmZhY2Ug4oCUIHByZXZpZXcsIGV4cG9ydCwgcHJpbnQg4oCUIHNvIGEgc2hlZXQgYW5kIGl0cwogKiBmaWxlbmFtZSBhbHdheXMgYWdyZWUgb24gd2hpY2ggZHJhd2luZyB0aGV5IGNhbWUgZnJvbS4KICovCmludGVybmFsIGNvbnN0IHZhbCBGSU5BTF9EUkFXSU5HX0xBQkVMID0gIkZpbmFsIgppbnRlcm5hbCBjb25zdCB2YWwgRklOQUxfRklMRU5BTUVfU1VGRklYID0gIl9GaW5hbCIKCi8qKgogKiBUaGUgZmluYWwgc2NoZW1hdGljJ3Mgc3VmZml4IG9uY2UgaXQgY2FycmllcyBydW5vdXQgc3RhdGlvbnM6IHRoYXQgc2hlZXQgSVMgYSBydW5vdXQgc2hlZXQsCiAqIHNvIGl0cyBuYW1lIHNheXMgc28gcmF0aGVyIHRoYW4gc2l0dGluZyBiZXNpZGUgdGhlIG1hY2hpbmluZyBjb3B5IHVuZGVyIG9uZSBuYW1lLiBUaGUKICogYmFubmVyJ3MgYmxhbmsgY2xhc3NpYyBydW5vdXQgc2hlZXQgdGFrZXMgYF9GaW5hbF9SdW5vdXRTaGVldGAgdG8gc3RheSBkaXN0aW5jdCBmcm9tIGl0LgogKi8KaW50ZXJuYWwgY29uc3QgdmFsIEZJTkFMX0JVQkJMRVNfRklMRU5BTUVfU1VGRklYID0gIl9GaW5hbF9SdW5vdXQiCgovKioKICogVGhlIGZpbmFsIHNjaGVtYXRpYydzIHN1ZmZpeCBhcyB0aGUgYmVmb3JlL2FmdGVyIHNoZWV0IOKAlCB0aGUgb3JpZ2luYWwgYWJvdmUgdGhlIGZpbmFsIG9uIG9uZQogKiBwYWdlLiBBIGRpZmZlcmVudCBkb2N1bWVudCBmcm9tIHRoZSBmaW5hbCBkcmF3aW5nIGFsb25lLCBzbyBpdCBuZXZlciBzaGFyZXMgaXRzIG5hbWUuCiAqLwppbnRlcm5hbCBjb25zdCB2YWwgRklOQUxfQkVGT1JFX0FGVEVSX0ZJTEVOQU1FX1NVRkZJWCA9ICJfRmluYWxfQmVmb3JlQWZ0ZXIiCgovKioKICogVGhlIGZpbmFsIHNjaGVtYXRpYydzIHN1ZmZpeCBhcyB0aGUgRnVsbCBsZW5ndGggc2hlZXQg4oCUIHRoZSB3aG9sZSBzaGFmdCB1bmJyb2tlbiwgZmliZXJnbGFzcwogKiBjb2xvdXJlZCwgYWJvdmUgdGhlIGZpbmFsIGRyYXdpbmcuIEl0cyBvd24gZG9jdW1lbnQsIHNvIGl0cyBvd24gbmFtZS4KICovCmludGVybmFsIGNvbnN0IHZhbCBGSU5BTF9GVUxMX0xFTkdUSF9GSUxFTkFNRV9TVUZGSVggPSAiX0ZpbmFsX0Z1bGxMZW5ndGgiCgovKioKICogVGhlIGZpbGVuYW1lIHN1ZmZpeCBhIGZpbmFsIHNjaGVtYXRpYyB0YWtlcywgZ2l2ZW4gaXRzIGVsZWN0aW9ucyDigJQgdGhlIHNhbWUgcHJlY2VkZW5jZSBhcwogKiBbZmluYWxTaGVldEtpbmRdOiBzdGF0aW9ucyB3aW4sIHRoZW4gdGhlIEZ1bGwgbGVuZ3RoIHNoZWV0LCB0aGVuIHRoZSBiZWZvcmUvYWZ0ZXIgc2hlZXQsIGVsc2UgdGhlCiAqIGZpbmFsIGRyYXdpbmcgYWxvbmUuIFdpdGggdGhlIGJhbm5lcidzIGBfRmluYWxfUnVub3V0U2hlZXRgIHRoYXQgbWFrZXMgRklWRSBkaXN0aW5jdCBmaW5hbAogKiBkb2N1bWVudHMsIG5ldmVyIGNvbGxhcHNlZCBvbnRvIG9uZSBuYW1lLgogKi8KaW50ZXJuYWwgZnVuIGZpbmFsRHJhd2luZ1N1ZmZpeChydW5vdXRCdWJibGVzOiBCb29sZWFuLCBiZWZvcmVBZnRlcjogQm9vbGVhbiwgZnVsbExlbmd0aDogQm9vbGVhbiA9IGZhbHNlKTogU3RyaW5nID0gd2hlbiB7CiAgICBydW5vdXRCdWJibGVzIC0+IEZJTkFMX0JVQkJMRVNfRklMRU5BTUVfU1VGRklYCiAgICBmdWxsTGVuZ3RoIC0+IEZJTkFMX0ZVTExfTEVOR1RIX0ZJTEVOQU1FX1NVRkZJWAogICAgYmVmb3JlQWZ0ZXIgLT4gRklOQUxfQkVGT1JFX0FGVEVSX0ZJTEVOQU1FX1NVRkZJWAogICAgZWxzZSAtPiBGSU5BTF9GSUxFTkFNRV9TVUZGSVgKfQoKLyoqCiAqIEFwcCB2ZXJzaW9uIHN0cmluZyBzdGFtcGVkIGludG8gdGhlIHNjaGVtYXRpYyBQREYgZm9vdGVyLiBTaGFyZWQgd2l0aCB0aGUgUnVub3V0IHRhYidzCiAqIFNjaGVtYXRpYyBvdXRwdXQgc28gYm90aCBzdXJmYWNlcyBwcmludCB0aGUgc2FtZSBmb290ZXIuCiAqLwppbnRlcm5hbCBmdW4gYXBwVmVyc2lvbkZyb21Db250ZXh0KGNvbnRleHQ6IENvbnRleHQpOiBTdHJpbmcgewogICAgcmV0dXJuIHRyeSB7CiAgICAgICAgdmFsIHBtID0gY29udGV4dC5wYWNrYWdlTWFuYWdlcgogICAgICAgIHZhbCBwa2cgPSBjb250ZXh0LnBhY2thZ2VOYW1lCiAgICAgICAgaWYgKEJ1aWxkLlZFUlNJT04uU0RLX0lOVCA+PSAzMykgewogICAgICAgICAgICBwbS5nZXRQYWNrYWdlSW5mbyhwa2csIFBhY2thZ2VNYW5hZ2VyLlBhY2thZ2VJbmZvRmxhZ3Mub2YoMCkpLnZlcnNpb25OYW1lID86ICIwIgogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIEBTdXBwcmVzcygiREVQUkVDQVRJT04iKQogICAgICAgICAgICBwbS5nZXRQYWNrYWdlSW5mbyhwa2csIDApLnZlcnNpb25OYW1lID86ICIwIgogICAgICAgIH0KICAgIH0gY2F0Y2ggKF86IFRocm93YWJsZSkgewogICAgICAgICIwIgogICAgfQp9Cg==
+package com.android.shaftschematic.ui.nav
+
+import com.android.shaftschematic.pdf.SheetSection
+import com.android.shaftschematic.pdf.resolveSheetSection
+import com.android.shaftschematic.ui.screen.buildSectionFilename
+import android.content.ActivityNotFoundException
+import android.content.Context
+import android.content.Intent
+import android.content.pm.PackageManager
+import android.os.Build
+import android.net.Uri
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.*
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.ui.platform.LocalContext
+import androidx.navigation.NavController
+import com.android.shaftschematic.model.ProjectInfo
+import com.android.shaftschematic.model.forSheet
+import com.android.shaftschematic.model.SheetDateSheet
+import com.android.shaftschematic.model.ShaftPosition
+import com.android.shaftschematic.model.ShaftSpec
+import com.android.shaftschematic.model.collidingIds
+import com.android.shaftschematic.pdf.PdfExportOptions
+import com.android.shaftschematic.ui.order.ComponentKind
+import com.android.shaftschematic.ui.resolved.ResolvedComponent
+import com.android.shaftschematic.ui.util.startOverlapErrorMm
+import com.android.shaftschematic.ui.util.overlapExportMessage
+import com.android.shaftschematic.ui.viewmodel.ShaftViewModel
+import com.android.shaftschematic.ui.viewmodel.SpecTarget
+import com.android.shaftschematic.ui.viewmodel.unlockAchievement
+import com.android.shaftschematic.util.Achievements
+import com.android.shaftschematic.ui.screen.OutputDoc
+import com.android.shaftschematic.ui.screen.buildOutputFilename
+import com.android.shaftschematic.util.DocumentNaming
+import com.android.shaftschematic.util.exportPdfFilename
+import com.android.shaftschematic.util.buildOpenPdfIntent
+import com.android.shaftschematic.util.launchPicker
+import com.android.shaftschematic.util.PDF_PAGE_HEIGHT_PT
+import com.android.shaftschematic.util.PDF_PAGE_WIDTH_PT
+import com.android.shaftschematic.util.VerboseLog
+import com.android.shaftschematic.util.writeShaftPdfToUri
+import java.text.SimpleDateFormat
+import java.util.Date
+import java.util.Locale
+
+/**
+ * Route that exports the current shaft as a single-page PDF via SAF (“Create Document”).
+ *
+ * Notes for contributors
+ * - Units: model geometry is always mm; the PDF composer handles unit labels/formatting.
+ * - Robustness: the write goes through `util/PdfSafExport.writeShaftPdfToUri` — the one
+ *   hardened SAF path shared by every export surface. A composer throw still writes a
+ *   valid PDF carrying an error page, never a truncated/unopenable file, and returns
+ *   false so the success-only follow-ups (achievement, auto-open) are skipped.
+ * - UX: the export flow may optionally open the resulting document in an external PDF
+ *   viewer after a successful write; this is separate from PDF content/styling.
+ */
+@Composable
+fun PdfExportRoute(
+    nav: NavController,
+    vm: ShaftViewModel,
+    onFinished: () -> Unit,
+    /**
+     * Which of the document's two drawings is being exported. Comes from the route argument,
+     * never from a flag on the ViewModel — the preview the user came from and the file that
+     * gets written must be the same drawing.
+     */
+    target: SpecTarget = SpecTarget.ORIGINAL,
+    /**
+     * The section sheet being exported, or null for the whole shaft. From the route argument,
+     * like [target]: the preview hands over the sheet it was showing.
+     */
+    sectionId: String? = null,
+) {
+    val ctx = LocalContext.current
+    var launched by rememberSaveable { mutableStateOf(false) }
+    var finished by rememberSaveable { mutableStateOf(false) }
+    var blockingErrorMessage by rememberSaveable { mutableStateOf<String?>(null) }
+
+    // The final drawing is a second geometry: its own spec, its own resolved components, and
+    // a "Final" drawing label so the written sheet can never pass for the original.
+    val exportSpec: () -> ShaftSpec = {
+        when (target) {
+            SpecTarget.ORIGINAL -> vm.spec.value
+            SpecTarget.FINAL -> vm.finalSpec.value ?: ShaftSpec()
+        }
+    }
+    val exportResolved: () -> List<ResolvedComponent> = {
+        when (target) {
+            SpecTarget.ORIGINAL -> vm.resolvedComponents.value
+            SpecTarget.FINAL -> vm.finalResolvedComponents.value
+        }
+    }
+    val drawingLabel = if (target == SpecTarget.FINAL) FINAL_DRAWING_LABEL else ""
+    val dateSheet = if (target == SpecTarget.FINAL) SheetDateSheet.FINAL else SheetDateSheet.SCHEMATIC
+    // The final drawing's optional runout stations — session-only, off by default, and read
+    // only here so the exported file matches the sheet the preview showed.
+    val finalRunoutBubbles by vm.finalRunoutBubbles.collectAsState()
+    // The final drawing's before/after election — session-only, ON by default.
+    val finalBeforeAfter by vm.finalBeforeAfter.collectAsState()
+    // The final drawing's Full length election — session-only, off by default.
+    val finalFullLength by vm.finalFullLength.collectAsState()
+    val sheetKind = sectionSheetKind(sectionId != null, target, finalRunoutBubbles, finalBeforeAfter, finalFullLength)
+    val sheetSections by vm.sheetSections.collectAsState()
+    val sectionDef = sheetSections.firstOrNull { it.id == sectionId }
+    // Resolved when the file is written, against the drawing as it then stands.
+    val exportSection: () -> SheetSection? = {
+        sectionDef?.let { resolveSheetSection(exportSpec(), exportResolved(), it.firstId, it.lastId, it.name) }
+    }
+    val drawingSuffix = when {
+        target != SpecTarget.FINAL -> ""
+        else -> finalDrawingSuffix(finalRunoutBubbles, finalBeforeAfter, finalFullLength)
+    }
+    // The before/after sheet's top band is the ORIGINAL drawing; read only on the FINAL target.
+    val exportOriginalSpec: () -> ShaftSpec? = {
+        if (target == SpecTarget.FINAL) vm.spec.value else null
+    }
+    val exportOriginalResolved: () -> List<ResolvedComponent>? = {
+        if (target == SpecTarget.FINAL) vm.resolvedComponents.value.takeIf { it.isNotEmpty() } else null
+    }
+
+    val openAfterExport by vm.openPdfAfterExport.collectAsState()
+    val pdfExportMode by vm.pdfExportMode.collectAsState()
+    val pdfBlankDraft by vm.pdfBlankDraft.collectAsState()
+    val pdfBlankDiaCallouts by vm.pdfBlankDiaCallouts.collectAsState()
+
+    val customer by vm.customer.collectAsState()
+    val vessel by vm.vessel.collectAsState()
+    val jobNumber by vm.jobNumber.collectAsState()
+    val item by vm.item.collectAsState()
+    val sheetDateMode by vm.sheetDateMode.collectAsState()
+    val sheetDateText by vm.sheetDateText.collectAsState()
+    val sheetDateSheets by vm.sheetDateSheets.collectAsState()
+    val sheetNotesSheets by vm.sheetNotesSheets.collectAsState()
+    val notes by vm.notes.collectAsState()
+    val shaftPosition by vm.shaftPosition.collectAsState()
+    val currentDocumentName by vm.currentDocumentName.collectAsState()
+
+    // The name proposed for the file: the section's own for a section sheet, else the drawing's.
+    val suggestedName: () -> String = {
+        if (sectionDef != null) {
+            buildSectionFilename(
+                customer, vessel, jobNumber, shaftPosition,
+                sectionName = sectionDef.name,
+                final = target == SpecTarget.FINAL,
+                blankDraft = pdfBlankDraft,
+                documentName = currentDocumentName,
+            )
+        } else {
+            defaultFilename(
+                jobNumber = jobNumber,
+                customer = customer,
+                vessel = vessel,
+                shaftPosition = shaftPosition,
+                blankDraft = pdfBlankDraft,
+                drawingSuffix = drawingSuffix,
+                documentName = currentDocumentName,
+            )
+        }
+    }
+
+    val launcher = rememberLauncherForActivityResult(
+        ActivityResultContracts.CreateDocument("application/pdf")
+    ) { uri ->
+        if (uri != null) {
+            VerboseLog.d(VerboseLog.Category.IO, "PdfExport") { "picked uri=$uri" }
+
+            val filename = uri.lastPathSegment ?: suggestedName()
+            val project = ProjectInfo(
+                customer = customer,
+                vessel = vessel,
+                side = shaftPosition,
+                jobNumber = jobNumber,
+                item = item,
+                dateMode = sheetDateMode,
+                dateText = sheetDateText, notes = notes,
+                drawingLabel = drawingLabel,
+            ).forSheet(dateSheet, sheetDateSheets, sheetNotesSheets)
+
+            VerboseLog.d(VerboseLog.Category.PDF, "PdfExport") {
+                "writing: page=${PDF_PAGE_WIDTH_PT}x${PDF_PAGE_HEIGHT_PT}pt filename=$filename"
+            }
+
+            // Hardened write: a composer throw yields a valid error page, never a
+            // truncated file (util/PdfSafExport.kt — one implementation for every tab).
+            val wrote = writeShaftPdfToUri(ctx, uri) { page ->
+                composeSchematicSheet(
+                    page = page,
+                    kind = sheetKind,
+                    spec = exportSpec(),
+                    unit = vm.unit.value,
+                    project = project,
+                    appVersion = appVersionFromContext(ctx),
+                    filename = filename,
+                    pdfPrefs = vm.currentPdfPrefs,
+                    options = PdfExportOptions(
+                        mode = pdfExportMode,
+                        blankValues = pdfBlankDraft,
+                        blankDiaCallouts = pdfBlankDiaCallouts,
+                    ),
+                    resolvedComponents = exportResolved(),
+                    originalSpec = exportOriginalSpec(),
+                    originalResolved = exportOriginalResolved(),
+                    lineThicknessScale = vm.lineThicknessScale.value,
+                    runoutConfig = vm.runoutConfig.value,
+                    displayUnits = vm.currentDisplayUnits(),
+                    section = exportSection(),
+                )
+            }
+
+            if (wrote) {
+                VerboseLog.i(VerboseLog.Category.PDF, "PdfExport") { "write complete" }
+                vm.unlockAchievement(Achievements.Id.FIRST_PDF)
+
+                if (openAfterExport) openPdf(ctx, uri)
+            } else {
+                VerboseLog.e(VerboseLog.Category.PDF, "PdfExport") { "failed: error page written to $uri" }
+            }
+        }
+        finished = true
+    }
+
+    LaunchedEffect(Unit) {
+        if (!launched) {
+            launched = true
+            // A section that cannot be found on the drawing is refused rather than written as
+            // the whole shaft under a section's name.
+            val error = blockingExportError(exportSpec())
+                ?: "This section names a part that is no longer on the shaft."
+                    .takeIf { sectionId != null && exportSection() == null }
+            if (error != null) {
+                blockingErrorMessage = error
+            } else {
+                launcher.launchPicker(suggestedName(), what = "schematic export")
+            }
+        }
+    }
+
+    blockingErrorMessage?.let { msg ->
+        AlertDialog(
+            onDismissRequest = { finished = true },
+            title = { Text("Cannot export PDF") },
+            text = { Text(msg) },
+            confirmButton = {
+                TextButton(onClick = { finished = true }) { Text("OK") }
+            }
+        )
+    }
+
+    if (finished) {
+        onFinished()
+    } else if (blockingErrorMessage == null) {
+        Text("") // keep composition alive while the picker is open
+    }
+}
+
+/**
+ * The single export gate: returns the reason this spec may not be exported, or `null` when it
+ * may. Every checked condition reuses the validation the carousel already shows on a card, so a
+ * spec that exports is exactly a spec with no blocking badge.
+ */
+internal fun blockingExportError(spec: ShaftSpec): String? {
+    // Every sacred overlap pair (Taper↔Taper/Thread/Liner, Thread↔Thread/Liner, Liner↔Liner)
+    // gates through `collidingIds()` — the very predicate behind every card's blocking badge
+    // and the toolbar `exportPdfGate()`, so the gate and both of those surfaces cannot
+    // disagree. It runs FIRST and names the pair the way the Schematic tab's warning banner does
+    // (`overlapExportMessage`, the banner's own first overlap line), so the refusal points at the
+    // same two parts the banner lists. `startOverlapErrorMm` below compares each kind only against
+    // its own kind, so the cross-kind pairs (Thread↔Liner included) MUST come from this pass —
+    // dropping it would let a cross-kind overlap export. Bodies are fillers, never collision
+    // participants: a taper or liner crossing a stored body span is normal (the resolve layer trims
+    // the drawn body around it), and `collidingIds()` already excludes bodies — so a taper over a
+    // body must not, and does not, block export.
+    if (spec.collidingIds().isNotEmpty()) {
+        return overlapExportMessage(spec) ?: "Overlaps another component"
+    }
+    // Excluded threads sit outside the shaft envelope (negative or OAL+ start); skip them.
+    // `startOverlapErrorMm` contributes the start ≥ 0 guard, same-kind overlaps, and the
+    // thread-at-a-shaft-end rule; for tapers it contributes only the start guard (tapers
+    // have no collision group there).
+    spec.threads.filter { !it.excludeFromOAL }.forEach { th ->
+        startOverlapErrorMm(spec, th.id, ComponentKind.THREAD, th.lengthMm, th.startFromAftMm)
+            ?.let { return it }
+    }
+    spec.liners.forEach { ln ->
+        startOverlapErrorMm(spec, ln.id, ComponentKind.LINER, ln.lengthMm, ln.startFromAftMm)
+            ?.let { return it }
+    }
+    // `startFromAftMm` is canonical mm from the AFT face for every taper; `authoredReference`
+    // is display metadata and never moves the stored position.
+    spec.tapers.forEach { t ->
+        startOverlapErrorMm(spec, t.id, ComponentKind.TAPER, t.lengthMm, t.startFromAftMm)
+            ?.let { return it }
+    }
+    return null
+}
+
+private fun openPdf(context: Context, uri: Uri) {
+    val intent = buildOpenPdfIntent(context, uri)
+
+    // Proactively grant read permission to all potential handlers.
+    val handlers = context.packageManager.queryIntentActivities(intent, 0)
+    handlers.forEach { ri ->
+        val pkg = ri.activityInfo?.packageName ?: return@forEach
+        runCatching {
+            context.grantUriPermission(pkg, uri, Intent.FLAG_GRANT_READ_URI_PERMISSION)
+        }
+    }
+
+    try {
+        context.startActivity(Intent.createChooser(intent, "Open PDF"))
+    } catch (_: ActivityNotFoundException) {
+        // No PDF viewer installed.
+    }
+}
+
+private fun defaultFilename(
+    jobNumber: String,
+    customer: String,
+    vessel: String,
+    shaftPosition: ShaftPosition,
+    blankDraft: Boolean = false,
+    /** Names which drawing this is — "_Final" for the final schematic, blank for the original. */
+    drawingSuffix: String = "",
+    documentName: String? = null,
+): String {
+    // The original schematic is ONE of the document set: its name comes from the same
+    // builder Export all uses, so the two exports of it can never differ.
+    if (drawingSuffix.isEmpty()) {
+        return buildOutputFilename(
+            customer, vessel, jobNumber, shaftPosition, OutputDoc.SCHEMATIC, blankDraft, documentName,
+        )
+    }
+    val stamp = SimpleDateFormat("yyyyMMdd_HHmm", Locale.US).format(Date())
+    val suggested = DocumentNaming.suggestedBaseName(
+        jobNumber = jobNumber,
+        customer = customer,
+        vessel = vessel,
+        suffix = shaftPosition.printableLabelOrNull()
+    )
+    return exportPdfFilename(suggested ?: "Shaft_$stamp", drawingSuffix, blankDraft)
+}
+
+/**
+ * The label a final-drawing sheet prints ([ProjectInfo.drawingLabel]) and the suffix its file
+ * takes. One pair behind every Final-tab surface — preview, export, print — so a sheet and its
+ * filename always agree on which drawing they came from.
+ */
+internal const val FINAL_DRAWING_LABEL = "Final"
+internal const val FINAL_FILENAME_SUFFIX = "_Final"
+
+/**
+ * The final schematic's suffix once it carries runout stations: that sheet IS a runout sheet,
+ * so its name says so rather than sitting beside the machining copy under one name. The
+ * banner's blank classic runout sheet takes `_Final_RunoutSheet` to stay distinct from it.
+ */
+internal const val FINAL_BUBBLES_FILENAME_SUFFIX = "_Final_Runout"
+
+/**
+ * The final schematic's suffix as the before/after sheet — the original above the final on one
+ * page. A different document from the final drawing alone, so it never shares its name.
+ */
+internal const val FINAL_BEFORE_AFTER_FILENAME_SUFFIX = "_Final_BeforeAfter"
+
+/**
+ * The final schematic's suffix as the Full length sheet — the whole shaft unbroken, fiberglass
+ * coloured, above the final drawing. Its own document, so its own name.
+ */
+internal const val FINAL_FULL_LENGTH_FILENAME_SUFFIX = "_Final_FullLength"
+
+/**
+ * The filename suffix a final schematic takes, given its elections — the same precedence as
+ * [finalSheetKind]: stations win, then the Full length sheet, then the before/after sheet, else the
+ * final drawing alone. With the banner's `_Final_RunoutSheet` that makes FIVE distinct final
+ * documents, never collapsed onto one name.
+ */
+internal fun finalDrawingSuffix(runoutBubbles: Boolean, beforeAfter: Boolean, fullLength: Boolean = false): String = when {
+    runoutBubbles -> FINAL_BUBBLES_FILENAME_SUFFIX
+    fullLength -> FINAL_FULL_LENGTH_FILENAME_SUFFIX
+    beforeAfter -> FINAL_BEFORE_AFTER_FILENAME_SUFFIX
+    else -> FINAL_FILENAME_SUFFIX
+}
+
+/**
+ * App version string stamped into the schematic PDF footer. Shared with the Runout tab's
+ * Schematic output so both surfaces print the same footer.
+ */
+internal fun appVersionFromContext(context: Context): String {
+    return try {
+        val pm = context.packageManager
+        val pkg = context.packageName
+        if (Build.VERSION.SDK_INT >= 33) {
+            pm.getPackageInfo(pkg, PackageManager.PackageInfoFlags.of(0)).versionName ?: "0"
+        } else {
+            @Suppress("DEPRECATION")
+            pm.getPackageInfo(pkg, 0).versionName ?: "0"
+        }
+    } catch (_: Throwable) {
+        "0"
+    }
+}

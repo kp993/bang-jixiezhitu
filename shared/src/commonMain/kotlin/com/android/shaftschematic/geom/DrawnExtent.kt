@@ -1,1 +1,34 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZW9tCgppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuU2hhZnRTcGVjCgovKioKICogVGhlIHNoYWZ0LXNwYWNlIHNwYW4gYSBzaGVldCBoYXMgdG8gRFJBVywgaW4gbW0gZnJvbSB0aGUgQUZUIFMuRS5ULiBkYXR1bTogdGhlIG92ZXJhbGwKICogbGVuZ3RoLCB3aWRlbmVkIGJ5IGFueSB0aHJlYWQgRVhDTFVERUQgZnJvbSB0aGUgT0FMIOKAlCBhbiBleGNsdWRlZCBBRlQgdGhyZWFkIHN0YXJ0cyBiZWZvcmUgMCwKICogYW4gZXhjbHVkZWQgRldEIHRocmVhZCBlbmRzIHBhc3QgdGhlIE9BTCDigJQgc28gZXZlcnkgY29tcG9uZW50IHRoZSBzaGVldCBkcmF3cyBsYW5kcyBpbnNpZGUgdGhlCiAqIGNvbnRlbnQgYm94LgogKgogKiBPTkUgYnVpbGRlciBmb3IgZXZlcnkgY29tcG9zZXIgd2hvc2UgeCBtYXAgY291bGQgb3RoZXJ3aXNlIHN0YXJ0IGF0IGEgZGF0dW0gYSBkcmF3biBjb21wb25lbnQKICogc2l0cyBvdXRzaWRlIG9mLiBUaGUgc2NoZW1hdGljIGFsd2F5cyBtYXBwZWQgdGhpcyBzcGFuOyB0aGUgcnVub3V0L2NvbnNvbGlkYXRlZCBzaGVldCBtYXBwZWQKICogdGhlIFMuRS5ULi10by1TLkUuVC4gbWVhc3VyZW1lbnQgd2luZG93IGFuZCBsZXQgYHhBdGAgZXh0cmFwb2xhdGUgcGFzdCBpdCwgd2hpY2ggZHJldyBhbgogKiBleGNsdWRlZCBBRlQgdGhyZWFkIG9mZiB0aGUgbGVmdCBlZGdlIG9mIHRoZSBwYWdlIChvbi1kZXZpY2UgcmVwb3J0KS4gVGhlIG1lYXN1cmVtZW50IHdpbmRvdwogKiBpcyBzdGlsbCB3aGF0IHRoZSBPQUwgcmFpbCBkaW1lbnNpb25zIGFuZCB0aGUgUy5FLlQuIGZhY2VzIGFyZSByZWFkIGZyb20g4oCUIHRoaXMgc3BhbiBpcyBvbmx5CiAqIHdoYXQgdGhlIHBhZ2UgbXVzdCBoYXZlIHJvb20gZm9yLgogKi8KZGF0YSBjbGFzcyBEcmF3bkV4dGVudE1tKHZhbCBzdGFydE1tOiBGbG9hdCwgdmFsIGVuZE1tOiBGbG9hdCkgewogICAgdmFsIHNwYW5NbTogRmxvYXQgZ2V0KCkgPSAoZW5kTW0gLSBzdGFydE1tKS5jb2VyY2VBdExlYXN0KDFmKQp9CgovKiogU2VlIFtEcmF3bkV4dGVudE1tXS4gKi8KZnVuIFNoYWZ0U3BlYy5kcmF3bkV4dGVudE1tKCk6IERyYXduRXh0ZW50TW0gewogICAgdmFsIHN0YXJ0TW0gPSBtaW5PZigKICAgICAgICAwZiwKICAgICAgICB0aHJlYWRzLmZpbHRlciB7IGl0LmV4Y2x1ZGVGcm9tT0FMICYmIGl0LmlzQWZ0RW5kIH0ubWluT2ZPck51bGwgeyBpdC5zdGFydEZyb21BZnRNbSB9ID86IDBmLAogICAgKQogICAgdmFsIGVuZE1tID0gbWF4T2YoCiAgICAgICAgb3ZlcmFsbExlbmd0aE1tLAogICAgICAgIHRocmVhZHMuZmlsdGVyIHsgaXQuZXhjbHVkZUZyb21PQUwgJiYgIWl0LmlzQWZ0RW5kIH0KICAgICAgICAgICAgLm1heE9mT3JOdWxsIHsgaXQuc3RhcnRGcm9tQWZ0TW0gKyBpdC5sZW5ndGhNbSB9ID86IG92ZXJhbGxMZW5ndGhNbSwKICAgICkKICAgIHJldHVybiBEcmF3bkV4dGVudE1tKHN0YXJ0TW0sIGVuZE1tKQp9Cg==
+package com.android.shaftschematic.geom
+
+import com.android.shaftschematic.model.ShaftSpec
+
+/**
+ * The shaft-space span a sheet has to DRAW, in mm from the AFT S.E.T. datum: the overall
+ * length, widened by any thread EXCLUDED from the OAL — an excluded AFT thread starts before 0,
+ * an excluded FWD thread ends past the OAL — so every component the sheet draws lands inside the
+ * content box.
+ *
+ * ONE builder for every composer whose x map could otherwise start at a datum a drawn component
+ * sits outside of. The schematic always mapped this span; the runout/consolidated sheet mapped
+ * the S.E.T.-to-S.E.T. measurement window and let `xAt` extrapolate past it, which drew an
+ * excluded AFT thread off the left edge of the page (on-device report). The measurement window
+ * is still what the OAL rail dimensions and the S.E.T. faces are read from — this span is only
+ * what the page must have room for.
+ */
+data class DrawnExtentMm(val startMm: Float, val endMm: Float) {
+    val spanMm: Float get() = (endMm - startMm).coerceAtLeast(1f)
+}
+
+/** See [DrawnExtentMm]. */
+fun ShaftSpec.drawnExtentMm(): DrawnExtentMm {
+    val startMm = minOf(
+        0f,
+        threads.filter { it.excludeFromOAL && it.isAftEnd }.minOfOrNull { it.startFromAftMm } ?: 0f,
+    )
+    val endMm = maxOf(
+        overallLengthMm,
+        threads.filter { it.excludeFromOAL && !it.isAftEnd }
+            .maxOfOrNull { it.startFromAftMm + it.lengthMm } ?: overallLengthMm,
+    )
+    return DrawnExtentMm(startMm, endMm)
+}

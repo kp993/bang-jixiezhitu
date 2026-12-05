@@ -1,1 +1,105 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5zY3JlZW4KCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LlJvdwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuQWxlcnREaWFsb2cKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlRleHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlRleHRCdXR0b24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuU3RhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUubXV0YWJsZVN0YXRlTWFwT2YKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5zdGF0aWNDb21wb3NpdGlvbkxvY2FsT2YKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuTW9kaWZpZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucGxhdGZvcm0udGVzdFRhZwoKLyoqCiAqIEEgY2FyZCBmaWVsZCBob2xkaW5nIGEgdHlwZWQgdmFsdWUgdGhhdCBoYXMgbm90IGxhbmRlZCwgd2l0aCB0aGUgdHdvIGFuc3dlcnMgdGhlIGNhcmQKICogU2F2ZSAvIENhbmNlbCBiYXIgZ2l2ZXM6IFthY2NlcHRdIGNvbW1pdHMgaXQgKHRoZSDinJMpIGFuZCByZXR1cm5zIHdoZXRoZXIgaXQgbGFuZGVkIOKAlCBmYWxzZSB3aGVuCiAqIHRoZSBmaWVsZCByZWZ1c2VkIGl0LCBzbyBhIGNhcmQgY2hhbmdlIHdhaXRpbmcgb24gU2F2ZSBzdGF5cyBvbiB0aGUgY2FyZCB3aGVyZSB0aGUgbm90aWNlIGlzIOKAlAogKiBhbmQgW2NhbmNlbF0gcHV0cyB0aGUgc3RvcmVkIHZhbHVlIGJhY2sgKHRoZSDinJcpLgogKi8KaW50ZXJuYWwgY2xhc3MgUGVuZGluZ0NhcmRFZGl0KAogICAgdmFsIGNhcmRUaXRsZTogU3RyaW5nLAogICAgdmFsIGZpZWxkTGFiZWw6IFN0cmluZywKICAgIHZhbCBhY2NlcHQ6ICgpIC0+IEJvb2xlYW4sCiAgICB2YWwgY2FuY2VsOiAoKSAtPiBVbml0LAopCgovKioKICogVGhlIGVkaXRvcidzIHJlY29yZCBvZiB3aGljaCBjYXJkIGZpZWxkIGhvbGRzIGFuIHVuc2F2ZWQgZWRpdC4gVGhlIGVkaXRvciBzY3JlZW4gcHJvdmlkZXMgaXQ7CiAqIHRoZSBjYXJkIFNhdmUgLyBDYW5jZWwgYmFyIGFib3ZlIHRoZSBjYXJvdXNlbCBzaG93cyBvZmYgW2N1cnJlbnRdLCBhbmQgdGhlCiAqIGNhcm91c2VsIGFuZCB0aGUgcHJldmlldyB0YXAgYXNrIGJlZm9yZSBjaGFuZ2luZyBjYXJkcyB3aGlsZSBpdCBpcyBub24tbnVsbC4KICoKICogRmllbGRzIHJlZ2lzdGVyIHRoZW1zZWx2ZXMgKFtDb21taXROdW1dLCBbQ29tbWl0RGVzaWduYXRpb25GaWVsZF0sIFtDb21taXRUZXh0RmllbGRdKSB0aHJvdWdoCiAqIFtMb2NhbFBlbmRpbmdDYXJkRWRpdHNdLCBrZXllZCBieSBhbiBpZGVudGl0eSB0b2tlbiBlYWNoIGZpZWxkIGluc3RhbmNlIG93bnMsIGFuZCBkcm9wIHRoZQogKiBlbnRyeSB3aGVuIHRoZXkgc2V0dGxlIG9yIGxlYXZlIGNvbXBvc2l0aW9uLiBWaWV3IHN0YXRlIG9ubHk6IG5ldmVyIHdyaXR0ZW4gdG8gdGhlIGRvY3VtZW50LAogKiBgRWRpdFN0YXRlYCwgb3IgdW5kbyBoaXN0b3J5LgogKi8KQFN0YWJsZQppbnRlcm5hbCBjbGFzcyBQZW5kaW5nQ2FyZEVkaXRzIHsKICAgIHByaXZhdGUgdmFsIGJ5RmllbGQgPSBtdXRhYmxlU3RhdGVNYXBPZjxBbnksIFBlbmRpbmdDYXJkRWRpdD4oKQoKICAgIC8qKiBUaGUgcGVuZGluZyBlZGl0LCBvciBudWxsIHdoZW4gZXZlcnkgY2FyZCBmaWVsZCBpcyBzZXR0bGVkLiBBIGJsdXIgY29tbWl0cywgc28gYXQgbW9zdAogICAgICogIG9uZSBmaWVsZCBpcyBub3JtYWxseSBkaXJ0eSBhdCBhIHRpbWUuICovCiAgICB2YWwgY3VycmVudDogUGVuZGluZ0NhcmRFZGl0PyBnZXQoKSA9IGJ5RmllbGQudmFsdWVzLmZpcnN0T3JOdWxsKCkKCiAgICBmdW4gc2V0KHRva2VuOiBBbnksIGVkaXQ6IFBlbmRpbmdDYXJkRWRpdD8pIHsKICAgICAgICBpZiAoZWRpdCAhPSBudWxsKSBieUZpZWxkW3Rva2VuXSA9IGVkaXQgZWxzZSBieUZpZWxkLnJlbW92ZSh0b2tlbikKICAgIH0KfQoKLyoqIE51bGwgb3V0c2lkZSB0aGUgZWRpdG9yIHNjcmVlbjogYSBjYXJkIGZpZWxkIHRoZXJlIHJlcG9ydHMgdG8gbm9ib2R5LiAqLwppbnRlcm5hbCB2YWwgTG9jYWxQZW5kaW5nQ2FyZEVkaXRzID0gc3RhdGljQ29tcG9zaXRpb25Mb2NhbE9mPFBlbmRpbmdDYXJkRWRpdHM/PiB7IG51bGwgfQoKLyoqIFRoZSB0aXRsZSBvZiB0aGUgW0NvbXBvbmVudENhcmRdIGEgZmllbGQgc2l0cyBvbiwgZm9yIHRoZSBTYXZlIGJhciBhbmQgdGhlIGNhcmQtY2hhbmdlIHByb21wdC4gKi8KaW50ZXJuYWwgdmFsIExvY2FsQ2FyZFRpdGxlID0gc3RhdGljQ29tcG9zaXRpb25Mb2NhbE9mIHsgIiIgfQoKLyoqIFtsYWJlbF0gd2l0aG91dCBpdHMgdW5pdCBzdWZmaXgg4oCUICJLVyBMIChpbikiIOKGkiAiS1cgTCIg4oCUIGZvciBwcm9zZSB0aGF0IG5hbWVzIGEgZmllbGQuICovCmludGVybmFsIGZ1biBmaWVsZExhYmVsV2l0aG91dFVuaXQobGFiZWw6IFN0cmluZyk6IFN0cmluZyA9IGxhYmVsLnN1YnN0cmluZ0JlZm9yZSgiICgiKS50cmltKCkKCi8qKiAi4oCcTGVuZ3Ro4oCdIG9uIEFGVCBUYXBlciIg4oCUIGhvdyB0aGUgU2F2ZSBiYXIgYW5kIHRoZSBwcm9tcHRzIG5hbWUgYSBwZW5kaW5nIGVkaXQuICovCmludGVybmFsIGZ1biBwZW5kaW5nRWRpdE5hbWUoZWRpdDogUGVuZGluZ0NhcmRFZGl0KTogU3RyaW5nIHsKICAgIHZhbCBmaWVsZCA9ICLigJwke2ZpZWxkTGFiZWxXaXRob3V0VW5pdChlZGl0LmZpZWxkTGFiZWwpfeKAnSIKICAgIHJldHVybiBpZiAoZWRpdC5jYXJkVGl0bGUuaXNCbGFuaygpKSBmaWVsZCBlbHNlICIkZmllbGQgb24gJHtlZGl0LmNhcmRUaXRsZX0iCn0KCi8qKiB0ZXN0VGFncyBvZiBbVW5zYXZlZENhcmRFZGl0RGlhbG9nXS4gKi8KaW50ZXJuYWwgY29uc3QgdmFsIFVOU0FWRURfRURJVF9ESUFMT0dfVEFHID0gInVuc2F2ZWRfZWRpdF9kaWFsb2ciCmludGVybmFsIGNvbnN0IHZhbCBVTlNBVkVEX0VESVRfU0FWRV9UQUcgPSAidW5zYXZlZF9lZGl0X3NhdmUiCmludGVybmFsIGNvbnN0IHZhbCBVTlNBVkVEX0VESVRfRElTQ0FSRF9UQUcgPSAidW5zYXZlZF9lZGl0X2Rpc2NhcmQiCmludGVybmFsIGNvbnN0IHZhbCBVTlNBVkVEX0VESVRfS0VFUF9UQUcgPSAidW5zYXZlZF9lZGl0X2tlZXAiCgovKioKICogIlNhdmUgY2hhbmdlcz8iIOKAlCBhc2tlZCB3aGVuIHRoZSB1c2VyIGNoYW5nZXMgY2FyZHMgKGEgY2Fyb3VzZWwgc3dpcGUsIHRoZSBlZGdlIGFycm93cywgYSB0YXAgb24KICogYSBwZWVraW5nIGNhcmQgb3Igb24gYSBjb21wb25lbnQgaW4gdGhlIGRyYXdpbmcpIHdoaWxlIGEgY2FyZCBmaWVsZCBob2xkcyBhbiB1bnNhdmVkIHZhbHVlLgogKiBTYXZlIGxhbmRzIGl0LCBEaXNjYXJkIHB1dHMgdGhlIHN0b3JlZCB2YWx1ZSBiYWNrLCBLZWVwIGVkaXRpbmcgc3RheXMgb24gdGhlIGNhcmQ7IGEgZGlzbWlzc2FsCiAqIGlzIEtlZXAgZWRpdGluZy4KICovCkBDb21wb3NhYmxlCmludGVybmFsIGZ1biBVbnNhdmVkQ2FyZEVkaXREaWFsb2coCiAgICBlZGl0OiBQZW5kaW5nQ2FyZEVkaXQsCiAgICBvblNhdmU6ICgpIC0+IFVuaXQsCiAgICBvbkRpc2NhcmQ6ICgpIC0+IFVuaXQsCiAgICBvbktlZXBFZGl0aW5nOiAoKSAtPiBVbml0LAopIHsKICAgIEFsZXJ0RGlhbG9nKAogICAgICAgIG9uRGlzbWlzc1JlcXVlc3QgPSBvbktlZXBFZGl0aW5nLAogICAgICAgIHRpdGxlID0geyBUZXh0KCJTYXZlIGNoYW5nZXM/IikgfSwKICAgICAgICB0ZXh0ID0geyBUZXh0KCIke3BlbmRpbmdFZGl0TmFtZShlZGl0KX0gaG9sZHMgYSB2YWx1ZSB5b3UgaGF2ZSBub3Qgc2F2ZWQuIikgfSwKICAgICAgICBjb25maXJtQnV0dG9uID0gewogICAgICAgICAgICBUZXh0QnV0dG9uKG9uQ2xpY2sgPSBvblNhdmUsIG1vZGlmaWVyID0gTW9kaWZpZXIudGVzdFRhZyhVTlNBVkVEX0VESVRfU0FWRV9UQUcpKSB7CiAgICAgICAgICAgICAgICBUZXh0KCJTYXZlIikKICAgICAgICAgICAgfQogICAgICAgIH0sCiAgICAgICAgZGlzbWlzc0J1dHRvbiA9IHsKICAgICAgICAgICAgUm93IHsKICAgICAgICAgICAgICAgIFRleHRCdXR0b24ob25DbGljayA9IG9uRGlzY2FyZCwgbW9kaWZpZXIgPSBNb2RpZmllci50ZXN0VGFnKFVOU0FWRURfRURJVF9ESVNDQVJEX1RBRykpIHsKICAgICAgICAgICAgICAgICAgICBUZXh0KCJEaXNjYXJkIikKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIFRleHRCdXR0b24ob25DbGljayA9IG9uS2VlcEVkaXRpbmcsIG1vZGlmaWVyID0gTW9kaWZpZXIudGVzdFRhZyhVTlNBVkVEX0VESVRfS0VFUF9UQUcpKSB7CiAgICAgICAgICAgICAgICAgICAgVGV4dCgiS2VlcCBlZGl0aW5nIikKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0sCiAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci50ZXN0VGFnKFVOU0FWRURfRURJVF9ESUFMT0dfVEFHKSwKICAgICkKfQo=
+package com.android.shaftschematic.ui.screen
+
+import androidx.compose.foundation.layout.Row
+import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.Stable
+import androidx.compose.runtime.mutableStateMapOf
+import androidx.compose.runtime.staticCompositionLocalOf
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.testTag
+
+/**
+ * A card field holding a typed value that has not landed, with the two answers the card
+ * Save / Cancel bar gives: [accept] commits it (the ✓) and returns whether it landed — false when
+ * the field refused it, so a card change waiting on Save stays on the card where the notice is —
+ * and [cancel] puts the stored value back (the ✗).
+ */
+internal class PendingCardEdit(
+    val cardTitle: String,
+    val fieldLabel: String,
+    val accept: () -> Boolean,
+    val cancel: () -> Unit,
+)
+
+/**
+ * The editor's record of which card field holds an unsaved edit. The editor screen provides it;
+ * the card Save / Cancel bar above the carousel shows off [current], and the
+ * carousel and the preview tap ask before changing cards while it is non-null.
+ *
+ * Fields register themselves ([CommitNum], [CommitDesignationField], [CommitTextField]) through
+ * [LocalPendingCardEdits], keyed by an identity token each field instance owns, and drop the
+ * entry when they settle or leave composition. View state only: never written to the document,
+ * `EditState`, or undo history.
+ */
+@Stable
+internal class PendingCardEdits {
+    private val byField = mutableStateMapOf<Any, PendingCardEdit>()
+
+    /** The pending edit, or null when every card field is settled. A blur commits, so at most
+     *  one field is normally dirty at a time. */
+    val current: PendingCardEdit? get() = byField.values.firstOrNull()
+
+    fun set(token: Any, edit: PendingCardEdit?) {
+        if (edit != null) byField[token] = edit else byField.remove(token)
+    }
+}
+
+/** Null outside the editor screen: a card field there reports to nobody. */
+internal val LocalPendingCardEdits = staticCompositionLocalOf<PendingCardEdits?> { null }
+
+/** The title of the [ComponentCard] a field sits on, for the Save bar and the card-change prompt. */
+internal val LocalCardTitle = staticCompositionLocalOf { "" }
+
+/** [label] without its unit suffix — "KW L (in)" → "KW L" — for prose that names a field. */
+internal fun fieldLabelWithoutUnit(label: String): String = label.substringBefore(" (").trim()
+
+/** "“Length” on AFT Taper" — how the Save bar and the prompts name a pending edit. */
+internal fun pendingEditName(edit: PendingCardEdit): String {
+    val field = "“${fieldLabelWithoutUnit(edit.fieldLabel)}”"
+    return if (edit.cardTitle.isBlank()) field else "$field on ${edit.cardTitle}"
+}
+
+/** testTags of [UnsavedCardEditDialog]. */
+internal const val UNSAVED_EDIT_DIALOG_TAG = "unsaved_edit_dialog"
+internal const val UNSAVED_EDIT_SAVE_TAG = "unsaved_edit_save"
+internal const val UNSAVED_EDIT_DISCARD_TAG = "unsaved_edit_discard"
+internal const val UNSAVED_EDIT_KEEP_TAG = "unsaved_edit_keep"
+
+/**
+ * "Save changes?" — asked when the user changes cards (a carousel swipe, the edge arrows, a tap on
+ * a peeking card or on a component in the drawing) while a card field holds an unsaved value.
+ * Save lands it, Discard puts the stored value back, Keep editing stays on the card; a dismissal
+ * is Keep editing.
+ */
+@Composable
+internal fun UnsavedCardEditDialog(
+    edit: PendingCardEdit,
+    onSave: () -> Unit,
+    onDiscard: () -> Unit,
+    onKeepEditing: () -> Unit,
+) {
+    AlertDialog(
+        onDismissRequest = onKeepEditing,
+        title = { Text("Save changes?") },
+        text = { Text("${pendingEditName(edit)} holds a value you have not saved.") },
+        confirmButton = {
+            TextButton(onClick = onSave, modifier = Modifier.testTag(UNSAVED_EDIT_SAVE_TAG)) {
+                Text("Save")
+            }
+        },
+        dismissButton = {
+            Row {
+                TextButton(onClick = onDiscard, modifier = Modifier.testTag(UNSAVED_EDIT_DISCARD_TAG)) {
+                    Text("Discard")
+                }
+                TextButton(onClick = onKeepEditing, modifier = Modifier.testTag(UNSAVED_EDIT_KEEP_TAG)) {
+                    Text("Keep editing")
+                }
+            }
+        },
+        modifier = Modifier.testTag(UNSAVED_EDIT_DIALOG_TAG),
+    )
+}

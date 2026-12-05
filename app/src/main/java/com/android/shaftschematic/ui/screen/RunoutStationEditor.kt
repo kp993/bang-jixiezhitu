@@ -1,1 +1,233 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5zY3JlZW4KCi8qKgogKiBSdW5vdXRTdGF0aW9uRWRpdG9yIOKAlCB0aGUgcGVyLWNvbXBvbmVudCBtZWFzdXJlbWVudC1zdGF0aW9uIGNvdW50IGNvbnRyb2wuCiAqCiAqIEV4dHJhY3RlZCBmcm9tIGBSdW5vdXRSb3V0ZWAgc28gdGhlIENvbnNvbGlkYXRlZCBPdXRwdXQgdGFiIGNhbiBob3N0IHRoZSBTQU1FIGNvbnRyb2wKICogKG9uLWRldmljZSByZXBvcnQ6IHRoZSBjb25zb2xpZGF0ZWQgc2hlZXQgb2ZmZXJlZCBubyB3YXkgdG8gY2hhbmdlIGEgYnViYmxlIGNvdW50LCB3aGljaAogKiBtZWFudCBsZWF2aW5nIHRoZSB0YWIgdG8gZml4IGEgY291bnQgZm9yIGEgc2hlZXQgeW91IHdlcmUgbG9va2luZyBhdCkuIE9uZSBjb21wb3NhYmxlLAogKiB0d28gaG9zdHMg4oCUIHRoZSB0d28gc3VyZmFjZXMgY2Fubm90IGRyaWZ0LgogKgogKiBUaGUgZWRpdG9yIGlzIGEgdGhpbiB2aWV3IG92ZXIgYFJ1bm91dENvbmZpZy5jb21wb25lbnRPdmVycmlkZXNgOiBhIHJvdyBzaG93cyB0aGUgb3ZlcnJpZGUKICogd2hlbiB0aGVyZSBpcyBvbmUgYW5kIHRoZSBkZXJpdmVkIGRlZmF1bHQgb3RoZXJ3aXNlLCBhbmQgKy/iiJIgYXNrcyB0aGUgaG9zdCB0byBhZGQgb3IgcmVtb3ZlCiAqIGEgc3RhdGlvbi4gTm90aGluZyBoZXJlIGNvbXB1dGVzIHN0YXRpb24gcG9zaXRpb25zIOKAlCB0aGF0IGlzIGBnZW9tL1J1bm91dEJ1YmJsZUxheW91dC5rdGAKICogKGRlcml2ZWQpIGFuZCBgZ2VvbS9SdW5vdXRTdGF0aW9uUGxhY2VtZW50TWF0aC5rdGAgKGRyYWdnZWQpLCBzaGFyZWQgYnkgdGhlIFBERiBjb21wb3NlciBhbmQKICogdGhlIGNhbnZhcyBwcmV2aWV3LgogKgogKiBBIGNvbXBvbmVudCB3aXRoIGRyYWdnZWQgYnViYmxlcyBzaG93cyBhICJSZXNldCIgYWN0aW9uLCBhbmQgaXRzICsv4oiSIGluc2VydCBpbnRvIHRoZSB3aWRlc3QKICogZ2FwIC8gcmVtb3ZlIHRoZSBtb3N0IHJlZHVuZGFudCB1bm1lYXN1cmVkIHN0YXRpb24gcmF0aGVyIHRoYW4gcmUtZGVyaXZpbmcgZXZlcnkgcG9zaXRpb24sCiAqIHNvIHRoZSBidWJibGVzIHRoZSB1c2VyIHBsYWNlZCBzdXJ2aXZlIGEgY291bnQgY2hhbmdlLiBTZWUgYFNoYWZ0Vmlld01vZGVsLmFkZFJ1bm91dFN0YXRpb25gLgogKi8KCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkFycmFuZ2VtZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkNvbHVtbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Sb3cKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuZmlsbE1heFdpZHRoCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LnBhZGRpbmcKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkljb25CdXR0b24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLk1hdGVyaWFsVGhlbWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlRleHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlRleHRCdXR0b24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLkFsaWdubWVudAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5wbGF0Zm9ybS50ZXN0VGFnCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuZHAKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLmdlb20uUnVub3V0Q29tcG9uZW50S2luZAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2VvbS5kZWZhdWx0U3RhdGlvbkNvdW50CmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbC5SdW5vdXRTdGF0aW9uUGxhY2VtZW50cwppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuU2hhZnRTcGVjCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5yZXNvbHZlZC5SZXNvbHZlZEJvZHkKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnVpLnJlc29sdmVkLlJlc29sdmVkQ29tcG9uZW50CmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5yZXNvbHZlZC5SZXNvbHZlZENvbXBvbmVudFNvdXJjZQppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudWkucmVzb2x2ZWQucmVzb2x2ZWRCb2R5QmFzZUlkCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5yZXNvbHZlZC5ydW5vdXRDb21wb25lbnRTcGFucwppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudWkudXRpbC5idWlsZEJvZHlUaXRsZUJ5SWQKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnVpLnV0aWwuYnVpbGRMaW5lclRpdGxlQnlJZAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudWkudXRpbC5idWlsZFRhcGVyVGl0bGVCeUlkCgovKioKICogT25lIHJvdyBvZiB0aGUgc3RhdGlvbiBlZGl0b3I6IGEgY29tcG9uZW50IHRoYXQgY2FuIGNhcnJ5IHJ1bm91dCBidWJibGVzLgogKgogKiBAcHJvcGVydHkgaWQgU3RhdGlvbiBrZXkg4oCUIHRoZSBCQVNFIGJvZHkgaWQgZm9yIGJvZGllcyAoYWxsIGZyYWdtZW50cyBvZiBvbmUgc3RvcmVkIGJvZHkKICogICBzaGFyZSBhIHNpbmdsZSByb3cgYW5kIGEgc2luZ2xlIG92ZXJyaWRlKSwgdGhlIGNvbXBvbmVudCBpZCBvdGhlcndpc2UuCiAqIEBwcm9wZXJ0eSBraW5kIERldGVybWluZXMgdGhlIGRlcml2ZWQgZGVmYXVsdCBjb3VudC4KICogQHByb3BlcnR5IGxlbmd0aE1tIFRvdGFsIGRyYXduIGxlbmd0aCBhY3Jvc3MgZXZlcnkgcnVuIG9mIHRoaXMgY29tcG9uZW50IOKAlCBhIGJvZHkgc3BsaXQgYnkKICogICBhIGxpbmVyIGNvbnRyaWJ1dGVzIGVhY2ggZnJhZ21lbnQsIHNvIHRoZSBsZW5ndGgtZGVyaXZlZCBkZWZhdWx0IHJlZmxlY3RzIHdoYXQgaXMKICogICBhY3R1YWxseSBkcmF3bi4KICogQHByb3BlcnR5IHN0YXJ0TW0gQWZ0LW1vc3QgcnVuJ3Mgc3RhcnQsIHVzZWQgb25seSBmb3IgYXhpYWwgb3JkZXJpbmcgb2YgdGhlIHJvd3MuCiAqLwppbnRlcm5hbCBkYXRhIGNsYXNzIFJ1bm91dENvbXBvbmVudEVudHJ5KAogICAgdmFsIGlkOiBTdHJpbmcsCiAgICB2YWwgbGFiZWw6IFN0cmluZywKICAgIHZhbCBraW5kOiBSdW5vdXRDb21wb25lbnRLaW5kLAogICAgdmFsIGxlbmd0aE1tOiBGbG9hdCwKICAgIHZhbCBzdGFydE1tOiBGbG9hdCwKKSB7CiAgICAvKiogU3RhdGlvbiBjb3VudCB3aGVuIHRoZSB1c2VyIGhhcyBzZXQgbm8gb3ZlcnJpZGUuICovCiAgICB2YWwgZGVmYXVsdENvdW50OiBJbnQgZ2V0KCkgPSBkZWZhdWx0U3RhdGlvbkNvdW50KGtpbmQsIGxlbmd0aE1tKQp9CgovKioKICogVGhlIGNvdW50IGEgY29tcG9uZW50J3Mgcm93IHNob3dzIGFuZCBpdHMg4oiSLysgYWN0IG9uOiB0aGUgdXNlcidzIG92ZXJyaWRlIHdoZW4gdGhlcmUgaXMKICogb25lLCB0aGUgZGVyaXZlZCBkZWZhdWx0IG90aGVyd2lzZS4gT05FIGRlcml2YXRpb24gYmVoaW5kIHRoZSBlZGl0b3Igcm93cyBhbmQgdGhlIFJ1bm91dAogKiB0YWIncyBNb3ZlLW1vZGUgdG9vbGJhciwgc28gdGhlIHR3byBjYW4gbmV2ZXIgYWN0IG9uIGRpZmZlcmVudCBjb3VudHMuCiAqLwppbnRlcm5hbCBmdW4gc3RhdGlvbkNvdW50Rm9yKGVudHJ5OiBSdW5vdXRDb21wb25lbnRFbnRyeSwgb3ZlcnJpZGVzOiBNYXA8U3RyaW5nLCBJbnQ+KTogSW50ID0KICAgIG92ZXJyaWRlc1tlbnRyeS5pZF0gPzogZW50cnkuZGVmYXVsdENvdW50CgovKioKICogV2hldGhlciAi4oiSIiBtYXkgYWN0IGF0IFtjdXJyZW50Q291bnRdLiAwIGlzIGEgbGVnYWwgZmxvb3Ig4oCUIGEgY29tcG9uZW50IG5vdCBiZWluZyBtZWFzdXJlZAogKiBjYXJyaWVzIG5vIGJ1YmJsZXMuIFNoYXJlZCBieSB0aGUgZWRpdG9yIHJvd3MgYW5kIHRoZSBNb3ZlLW1vZGUgdG9vbGJhci4KICovCmludGVybmFsIGZ1biBjYW5SZW1vdmVTdGF0aW9uKGN1cnJlbnRDb3VudDogSW50KTogQm9vbGVhbiA9IGN1cnJlbnRDb3VudCA+IDAKCi8qKgogKiBCb2RpZXMsIHRhcGVycyBhbmQgbGluZXJzIGluIGF4aWFsIG9yZGVyLCBvbmUgcm93IHBlciBjb21wb25lbnQgdGhlIHVzZXIgbmFtZXMuCiAqCiAqIFNwYW5zIGNvbWUgZnJvbSB0aGUgT05FIHJlc29sdmVk4oaScnVub3V0IG1hcHBpbmcgKGB1aS9yZXNvbHZlZC9SdW5vdXRTcGFucy5rdGApIOKAlCB0aGUgc2FtZQogKiBidWlsZGVyIHRoZSBjYW52YXMgYW5kIHRoZSBQREYgZHJhdyBzdGF0aW9ucyBmcm9tIOKAlCBzbyBhIHJvdyBoZXJlIGNhbiBuZXZlciBkaXNhZ3JlZSB3aXRoCiAqIHRoZSBkcmF3biBidWJibGVzIGFib3V0IGlkZW50aXR5LCBlbGlnaWJpbGl0eSwgb3IgbGVuZ3RoLiBUaGlzIGZ1bmN0aW9uIG9ubHkgZm9sZHMgYQogKiBjb21wb25lbnQncyBydW5zIGludG8gYSBzaW5nbGUgcm93IChsZW5ndGhzIGFkZCB1cCwgdGhlIHJvdyBhbmNob3JzIGF0IHRoZSBhZnQtbW9zdCBydW4pCiAqIGFuZCBhdHRhY2hlcyBkaXNwbGF5IGxhYmVscy4KICovCmludGVybmFsIGZ1biBidWlsZFJ1bm91dFN0YXRpb25FbnRyaWVzKAogICAgc3BlYzogU2hhZnRTcGVjLAogICAgcmVzb2x2ZWRDb21wb25lbnRzOiBMaXN0PFJlc29sdmVkQ29tcG9uZW50PiwKKTogTGlzdDxSdW5vdXRDb21wb25lbnRFbnRyeT4gewogICAgdmFsIGJvZHlUaXRsZXMgPSBidWlsZEJvZHlUaXRsZUJ5SWQoc3BlYykKICAgIHZhbCB0YXBlclRpdGxlcyA9IGJ1aWxkVGFwZXJUaXRsZUJ5SWQoc3BlYykKICAgIHZhbCBsaW5lclRpdGxlcyA9IGJ1aWxkTGluZXJUaXRsZUJ5SWQoc3BlYykKCiAgICAvLyBMYWJlbHMgb25seSDigJQgaWRlbnRpdHkgY29tZXMgZnJvbSB0aGUgc2hhcmVkIHNwYW4gbWFwcGluZyBiZWxvdy4KICAgIHZhbCBhdXRvQm9keUlkcyA9IHJlc29sdmVkQ29tcG9uZW50cwogICAgICAgIC5maWx0ZXJJc0luc3RhbmNlPFJlc29sdmVkQm9keT4oKQogICAgICAgIC5maWx0ZXIgeyBpdC5zb3VyY2UgPT0gUmVzb2x2ZWRDb21wb25lbnRTb3VyY2UuQVVUTyB9CiAgICAgICAgLm1hcFRvKG11dGFibGVTZXRPZigpKSB7IHJlc29sdmVkQm9keUJhc2VJZChpdC5pZCkgfQoKICAgIGZ1biBsYWJlbChpZDogU3RyaW5nLCBraW5kOiBSdW5vdXRDb21wb25lbnRLaW5kKTogU3RyaW5nID0gd2hlbiAoa2luZCkgewogICAgICAgIFJ1bm91dENvbXBvbmVudEtpbmQuQk9EWSAtPgogICAgICAgICAgICBpZiAoaWQgaW4gYXV0b0JvZHlJZHMpICJCb2R5IChhdXRvKSIgZWxzZSBib2R5VGl0bGVzW2lkXSA/OiAiQm9keSIKICAgICAgICBSdW5vdXRDb21wb25lbnRLaW5kLlRBUEVSIC0+IHRhcGVyVGl0bGVzW2lkXSA/OiAiVGFwZXIiCiAgICAgICAgUnVub3V0Q29tcG9uZW50S2luZC5MSU5FUiAtPiBsaW5lclRpdGxlc1tpZF0gPzogIkxpbmVyIgogICAgfQoKICAgIHJldHVybiBydW5vdXRDb21wb25lbnRTcGFucyhyZXNvbHZlZENvbXBvbmVudHMpCiAgICAgICAgLmdyb3VwQnkgeyBpdC5pZCB9CiAgICAgICAgLm1hcCB7IChpZCwgcnVucykgLT4KICAgICAgICAgICAgUnVub3V0Q29tcG9uZW50RW50cnkoCiAgICAgICAgICAgICAgICBpZCA9IGlkLAogICAgICAgICAgICAgICAgbGFiZWwgPSBsYWJlbChpZCwgcnVucy5maXJzdCgpLmtpbmQpLAogICAgICAgICAgICAgICAga2luZCA9IHJ1bnMuZmlyc3QoKS5raW5kLAogICAgICAgICAgICAgICAgbGVuZ3RoTW0gPSBydW5zLm1hcCB7IGl0Lmxlbmd0aE1tIH0uc3VtKCksCiAgICAgICAgICAgICAgICBzdGFydE1tID0gcnVucy5taW5PZiB7IGl0LnN0YXJ0TW0gfSwKICAgICAgICAgICAgKQogICAgICAgIH0KICAgICAgICAuc29ydGVkQnkgeyBpdC5zdGFydE1tIH0KfQoKLyoqCiAqIFRoZSAiTWVhc3VyZW1lbnQgc3RhdGlvbnMiIGJsb2NrOiBvbmUgKy/iiJIgcm93IHBlciBjb21wb25lbnQuIFJlbmRlcnMgbm90aGluZyB3aGVuIHRoZXJlCiAqIGFyZSBubyBlbGlnaWJsZSBjb21wb25lbnRzLgogKgogKiBAcGFyYW0gcGxhY2VtZW50cyBBdXRob3JlZCAoZHJhZ2dlZCkgc3RhdGlvbiBwb3NpdGlvbnMg4oCUIGEgcm93IG1hcmtzIGl0c2VsZiAiTW92ZWQiIGFuZAogKiAgIG9mZmVycyBhIHJlc2V0IHdoZW4gaXRzIGNvbXBvbmVudCBhcHBlYXJzIGhlcmUuCiAqIEBwYXJhbSBvbkluY3JlbWVudCAvIEBwYXJhbSBvbkRlY3JlbWVudCBDYWxsZWQgd2l0aCB0aGUgY29tcG9uZW50J3Mgcm93IGFuZCBpdHMgY3VycmVudAogKiAgIGNvdW50LiBUaGUgVmlld01vZGVsIGRlY2lkZXMgd2hldGhlciB0aGUgY2hhbmdlIHJlLWRlcml2ZXMgZXZlcnkgcG9zaXRpb24gb3IgaW5zZXJ0cyBpbnRvCiAqICAgLyBkcm9wcyBvZmYgdGhlIGF1dGhvcmVkIHNldC4KICogQHBhcmFtIG9uUmVzZXRQb3NpdGlvbnMgQ2FsbGVkIHdpdGggdGhlIGNvbXBvbmVudCdzIHN0YXRpb24ga2V5IHRvIGRpc2NhcmQgaXRzIGRyYWdnZWQKICogICBwb3NpdGlvbnMgYW5kIHJldHVybiBpdCB0byBkZXJpdmVkIHBsYWNlbWVudC4KICogQHBhcmFtIG9uUmVzZXRBbGxQb3NpdGlvbnMgRGlzY2FyZCBldmVyeSBjb21wb25lbnQncyBkcmFnZ2VkIHBvc2l0aW9ucyBhdCBvbmNlIOKAlCB0aGUKICogICB3aG9sZS1kb2N1bWVudCBlc2NhcGUgaGF0Y2ggdW5kZXIgdGhlIHJvd3MsIHNob3duIG9ubHkgd2hpbGUgYXQgbGVhc3Qgb25lIGNvbXBvbmVudCBpcwogKiAgIGF1dGhvcmVkIChhbiBhbHdheXMtcHJlc2VudCBidXR0b24gd291bGQgaW1wbHkgaGlkZGVuIHN0YXRlIG9uIGV2ZXJ5IGRvY3VtZW50KS4KICovCkBDb21wb3NhYmxlCmludGVybmFsIGZ1biBSdW5vdXRTdGF0aW9uQ291bnRFZGl0b3IoCiAgICBlbnRyaWVzOiBMaXN0PFJ1bm91dENvbXBvbmVudEVudHJ5PiwKICAgIG92ZXJyaWRlczogTWFwPFN0cmluZywgSW50PiwKICAgIHBsYWNlbWVudHM6IFJ1bm91dFN0YXRpb25QbGFjZW1lbnRzLAogICAgb25JbmNyZW1lbnQ6IChSdW5vdXRDb21wb25lbnRFbnRyeSwgSW50KSAtPiBVbml0LAogICAgb25EZWNyZW1lbnQ6IChSdW5vdXRDb21wb25lbnRFbnRyeSwgSW50KSAtPiBVbml0LAogICAgb25SZXNldFBvc2l0aW9uczogKFN0cmluZykgLT4gVW5pdCwKICAgIG9uUmVzZXRBbGxQb3NpdGlvbnM6ICgpIC0+IFVuaXQsCiAgICBtb2RpZmllcjogTW9kaWZpZXIgPSBNb2RpZmllciwKICAgIHNob3dIZWFkaW5nOiBCb29sZWFuID0gdHJ1ZSwKKSB7CiAgICBpZiAoZW50cmllcy5pc0VtcHR5KCkpIHJldHVybgogICAgQ29sdW1uKG1vZGlmaWVyID0gbW9kaWZpZXIuZmlsbE1heFdpZHRoKCksIHZlcnRpY2FsQXJyYW5nZW1lbnQgPSBBcnJhbmdlbWVudC5zcGFjZWRCeSg0LmRwKSkgewogICAgICAgIGlmIChzaG93SGVhZGluZykgewogICAgICAgICAgICBUZXh0KCJNZWFzdXJlbWVudCBzdGF0aW9ucyIsIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LnRpdGxlU21hbGwpCiAgICAgICAgfQogICAgICAgIGVudHJpZXMuZm9yRWFjaCB7IGVudHJ5IC0+CiAgICAgICAgICAgIHZhbCBjdXJyZW50Q291bnQgPSBzdGF0aW9uQ291bnRGb3IoZW50cnksIG92ZXJyaWRlcykKICAgICAgICAgICAgUnVub3V0U3RhdGlvblJvdygKICAgICAgICAgICAgICAgIGxhYmVsID0gZW50cnkubGFiZWwsCiAgICAgICAgICAgICAgICBjdXJyZW50Q291bnQgPSBjdXJyZW50Q291bnQsCiAgICAgICAgICAgICAgICBtb3ZlZCA9IHBsYWNlbWVudHMuaXNBdXRob3JlZChlbnRyeS5pZCksCiAgICAgICAgICAgICAgICBvbkRlY3JlbWVudCA9IHsgb25EZWNyZW1lbnQoZW50cnksIGN1cnJlbnRDb3VudCkgfSwKICAgICAgICAgICAgICAgIG9uSW5jcmVtZW50ID0geyBvbkluY3JlbWVudChlbnRyeSwgY3VycmVudENvdW50KSB9LAogICAgICAgICAgICAgICAgb25SZXNldFBvc2l0aW9ucyA9IHsgb25SZXNldFBvc2l0aW9ucyhlbnRyeS5pZCkgfSwKICAgICAgICAgICAgKQogICAgICAgIH0KICAgICAgICBpZiAoZW50cmllcy5hbnkgeyBwbGFjZW1lbnRzLmlzQXV0aG9yZWQoaXQuaWQpIH0pIHsKICAgICAgICAgICAgVGV4dEJ1dHRvbigKICAgICAgICAgICAgICAgIG9uQ2xpY2sgPSBvblJlc2V0QWxsUG9zaXRpb25zLAogICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci50ZXN0VGFnKCJydW5vdXRfcmVzZXRfYWxsX3Bvc2l0aW9ucyIpLAogICAgICAgICAgICApIHsKICAgICAgICAgICAgICAgIFRleHQoIlJlc2V0IGFsbCBidWJibGUgcG9zaXRpb25zIikKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KfQoKQENvbXBvc2FibGUKcHJpdmF0ZSBmdW4gUnVub3V0U3RhdGlvblJvdygKICAgIGxhYmVsOiBTdHJpbmcsCiAgICBjdXJyZW50Q291bnQ6IEludCwKICAgIG1vdmVkOiBCb29sZWFuLAogICAgb25EZWNyZW1lbnQ6ICgpIC0+IFVuaXQsCiAgICBvbkluY3JlbWVudDogKCkgLT4gVW5pdCwKICAgIG9uUmVzZXRQb3NpdGlvbnM6ICgpIC0+IFVuaXQsCikgewogICAgUm93KAogICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIuZmlsbE1heFdpZHRoKCksCiAgICAgICAgdmVydGljYWxBbGlnbm1lbnQgPSBBbGlnbm1lbnQuQ2VudGVyVmVydGljYWxseSwKICAgICAgICBob3Jpem9udGFsQXJyYW5nZW1lbnQgPSBBcnJhbmdlbWVudC5TcGFjZUJldHdlZW4sCiAgICApIHsKICAgICAgICBUZXh0KAogICAgICAgICAgICB0ZXh0ID0gbGFiZWwsCiAgICAgICAgICAgIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmJvZHlNZWRpdW0sCiAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIud2VpZ2h0KDFmKSwKICAgICAgICApCiAgICAgICAgUm93KHZlcnRpY2FsQWxpZ25tZW50ID0gQWxpZ25tZW50LkNlbnRlclZlcnRpY2FsbHkpIHsKICAgICAgICAgICAgLy8gT25seSBzaG93biBvbmNlIGJ1YmJsZXMgaGF2ZSBiZWVuIGRyYWdnZWQ6IHRoZSByZXNldCBpcyBtZWFuaW5nbGVzcyBvdGhlcndpc2UsCiAgICAgICAgICAgIC8vIGFuZCBhIHBlcm1hbmVudGx5LXByZXNlbnQgYWN0aW9uIHdvdWxkIGltcGx5IGV2ZXJ5IHJvdyBob2xkcyBoaWRkZW4gc3RhdGUuCiAgICAgICAgICAgIGlmIChtb3ZlZCkgewogICAgICAgICAgICAgICAgVGV4dEJ1dHRvbigKICAgICAgICAgICAgICAgICAgICBvbkNsaWNrID0gb25SZXNldFBvc2l0aW9ucywKICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLnRlc3RUYWcoInJ1bm91dF9yZXNldF9wb3NpdGlvbnMiKSwKICAgICAgICAgICAgICAgICkgewogICAgICAgICAgICAgICAgICAgIFRleHQoIlJlc2V0Iiwgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkubGFiZWxNZWRpdW0pCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBUZXh0KAogICAgICAgICAgICAgICAgICAgIHRleHQgPSAiU3RhdGlvbnM6IiwKICAgICAgICAgICAgICAgICAgICBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5ib2R5U21hbGwsCiAgICAgICAgICAgICAgICAgICAgY29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm9uU3VyZmFjZVZhcmlhbnQsCiAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5wYWRkaW5nKGVuZCA9IDQuZHApLAogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CiAgICAgICAgICAgIEljb25CdXR0b24ob25DbGljayA9IG9uRGVjcmVtZW50LCBlbmFibGVkID0gY2FuUmVtb3ZlU3RhdGlvbihjdXJyZW50Q291bnQpKSB7CiAgICAgICAgICAgICAgICBUZXh0KCLiiJIiLCBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS50aXRsZU1lZGl1bSkKICAgICAgICAgICAgfQogICAgICAgICAgICBUZXh0KAogICAgICAgICAgICAgICAgdGV4dCA9ICIkY3VycmVudENvdW50IiwKICAgICAgICAgICAgICAgIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmJvZHlNZWRpdW0sCiAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLnBhZGRpbmcoaG9yaXpvbnRhbCA9IDQuZHApLAogICAgICAgICAgICApCiAgICAgICAgICAgIEljb25CdXR0b24ob25DbGljayA9IG9uSW5jcmVtZW50KSB7CiAgICAgICAgICAgICAgICBUZXh0KCIrIiwgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkudGl0bGVNZWRpdW0pCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9Cn0K
+package com.android.shaftschematic.ui.screen
+
+/**
+ * RunoutStationEditor — the per-component measurement-station count control.
+ *
+ * Extracted from `RunoutRoute` so the Consolidated Output tab can host the SAME control
+ * (on-device report: the consolidated sheet offered no way to change a bubble count, which
+ * meant leaving the tab to fix a count for a sheet you were looking at). One composable,
+ * two hosts — the two surfaces cannot drift.
+ *
+ * The editor is a thin view over `RunoutConfig.componentOverrides`: a row shows the override
+ * when there is one and the derived default otherwise, and +/− asks the host to add or remove
+ * a station. Nothing here computes station positions — that is `geom/RunoutBubbleLayout.kt`
+ * (derived) and `geom/RunoutStationPlacementMath.kt` (dragged), shared by the PDF composer and
+ * the canvas preview.
+ *
+ * A component with dragged bubbles shows a "Reset" action, and its +/− insert into the widest
+ * gap / remove the most redundant unmeasured station rather than re-deriving every position,
+ * so the bubbles the user placed survive a count change. See `ShaftViewModel.addRunoutStation`.
+ */
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.unit.dp
+import com.android.shaftschematic.geom.RunoutComponentKind
+import com.android.shaftschematic.geom.defaultStationCount
+import com.android.shaftschematic.model.RunoutStationPlacements
+import com.android.shaftschematic.model.ShaftSpec
+import com.android.shaftschematic.ui.resolved.ResolvedBody
+import com.android.shaftschematic.ui.resolved.ResolvedComponent
+import com.android.shaftschematic.ui.resolved.ResolvedComponentSource
+import com.android.shaftschematic.ui.resolved.resolvedBodyBaseId
+import com.android.shaftschematic.ui.resolved.runoutComponentSpans
+import com.android.shaftschematic.ui.util.buildBodyTitleById
+import com.android.shaftschematic.ui.util.buildLinerTitleById
+import com.android.shaftschematic.ui.util.buildTaperTitleById
+
+/**
+ * One row of the station editor: a component that can carry runout bubbles.
+ *
+ * @property id Station key — the BASE body id for bodies (all fragments of one stored body
+ *   share a single row and a single override), the component id otherwise.
+ * @property kind Determines the derived default count.
+ * @property lengthMm Total drawn length across every run of this component — a body split by
+ *   a liner contributes each fragment, so the length-derived default reflects what is
+ *   actually drawn.
+ * @property startMm Aft-most run's start, used only for axial ordering of the rows.
+ */
+internal data class RunoutComponentEntry(
+    val id: String,
+    val label: String,
+    val kind: RunoutComponentKind,
+    val lengthMm: Float,
+    val startMm: Float,
+) {
+    /** Station count when the user has set no override. */
+    val defaultCount: Int get() = defaultStationCount(kind, lengthMm)
+}
+
+/**
+ * The count a component's row shows and its −/+ act on: the user's override when there is
+ * one, the derived default otherwise. ONE derivation behind the editor rows and the Runout
+ * tab's Move-mode toolbar, so the two can never act on different counts.
+ */
+internal fun stationCountFor(entry: RunoutComponentEntry, overrides: Map<String, Int>): Int =
+    overrides[entry.id] ?: entry.defaultCount
+
+/**
+ * Whether "−" may act at [currentCount]. 0 is a legal floor — a component not being measured
+ * carries no bubbles. Shared by the editor rows and the Move-mode toolbar.
+ */
+internal fun canRemoveStation(currentCount: Int): Boolean = currentCount > 0
+
+/**
+ * Bodies, tapers and liners in axial order, one row per component the user names.
+ *
+ * Spans come from the ONE resolved→runout mapping (`ui/resolved/RunoutSpans.kt`) — the same
+ * builder the canvas and the PDF draw stations from — so a row here can never disagree with
+ * the drawn bubbles about identity, eligibility, or length. This function only folds a
+ * component's runs into a single row (lengths add up, the row anchors at the aft-most run)
+ * and attaches display labels.
+ */
+internal fun buildRunoutStationEntries(
+    spec: ShaftSpec,
+    resolvedComponents: List<ResolvedComponent>,
+): List<RunoutComponentEntry> {
+    val bodyTitles = buildBodyTitleById(spec)
+    val taperTitles = buildTaperTitleById(spec)
+    val linerTitles = buildLinerTitleById(spec)
+
+    // Labels only — identity comes from the shared span mapping below.
+    val autoBodyIds = resolvedComponents
+        .filterIsInstance<ResolvedBody>()
+        .filter { it.source == ResolvedComponentSource.AUTO }
+        .mapTo(mutableSetOf()) { resolvedBodyBaseId(it.id) }
+
+    fun label(id: String, kind: RunoutComponentKind): String = when (kind) {
+        RunoutComponentKind.BODY ->
+            if (id in autoBodyIds) "Body (auto)" else bodyTitles[id] ?: "Body"
+        RunoutComponentKind.TAPER -> taperTitles[id] ?: "Taper"
+        RunoutComponentKind.LINER -> linerTitles[id] ?: "Liner"
+    }
+
+    return runoutComponentSpans(resolvedComponents)
+        .groupBy { it.id }
+        .map { (id, runs) ->
+            RunoutComponentEntry(
+                id = id,
+                label = label(id, runs.first().kind),
+                kind = runs.first().kind,
+                lengthMm = runs.map { it.lengthMm }.sum(),
+                startMm = runs.minOf { it.startMm },
+            )
+        }
+        .sortedBy { it.startMm }
+}
+
+/**
+ * The "Measurement stations" block: one +/− row per component. Renders nothing when there
+ * are no eligible components.
+ *
+ * @param placements Authored (dragged) station positions — a row marks itself "Moved" and
+ *   offers a reset when its component appears here.
+ * @param onIncrement / @param onDecrement Called with the component's row and its current
+ *   count. The ViewModel decides whether the change re-derives every position or inserts into
+ *   / drops off the authored set.
+ * @param onResetPositions Called with the component's station key to discard its dragged
+ *   positions and return it to derived placement.
+ * @param onResetAllPositions Discard every component's dragged positions at once — the
+ *   whole-document escape hatch under the rows, shown only while at least one component is
+ *   authored (an always-present button would imply hidden state on every document).
+ */
+@Composable
+internal fun RunoutStationCountEditor(
+    entries: List<RunoutComponentEntry>,
+    overrides: Map<String, Int>,
+    placements: RunoutStationPlacements,
+    onIncrement: (RunoutComponentEntry, Int) -> Unit,
+    onDecrement: (RunoutComponentEntry, Int) -> Unit,
+    onResetPositions: (String) -> Unit,
+    onResetAllPositions: () -> Unit,
+    modifier: Modifier = Modifier,
+    showHeading: Boolean = true,
+) {
+    if (entries.isEmpty()) return
+    Column(modifier = modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+        if (showHeading) {
+            Text("Measurement stations", style = MaterialTheme.typography.titleSmall)
+        }
+        entries.forEach { entry ->
+            val currentCount = stationCountFor(entry, overrides)
+            RunoutStationRow(
+                label = entry.label,
+                currentCount = currentCount,
+                moved = placements.isAuthored(entry.id),
+                onDecrement = { onDecrement(entry, currentCount) },
+                onIncrement = { onIncrement(entry, currentCount) },
+                onResetPositions = { onResetPositions(entry.id) },
+            )
+        }
+        if (entries.any { placements.isAuthored(it.id) }) {
+            TextButton(
+                onClick = onResetAllPositions,
+                modifier = Modifier.testTag("runout_reset_all_positions"),
+            ) {
+                Text("Reset all bubble positions")
+            }
+        }
+    }
+}
+
+@Composable
+private fun RunoutStationRow(
+    label: String,
+    currentCount: Int,
+    moved: Boolean,
+    onDecrement: () -> Unit,
+    onIncrement: () -> Unit,
+    onResetPositions: () -> Unit,
+) {
+    Row(
+        modifier = Modifier.fillMaxWidth(),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.SpaceBetween,
+    ) {
+        Text(
+            text = label,
+            style = MaterialTheme.typography.bodyMedium,
+            modifier = Modifier.weight(1f),
+        )
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            // Only shown once bubbles have been dragged: the reset is meaningless otherwise,
+            // and a permanently-present action would imply every row holds hidden state.
+            if (moved) {
+                TextButton(
+                    onClick = onResetPositions,
+                    modifier = Modifier.testTag("runout_reset_positions"),
+                ) {
+                    Text("Reset", style = MaterialTheme.typography.labelMedium)
+                }
+            } else {
+                Text(
+                    text = "Stations:",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    modifier = Modifier.padding(end = 4.dp),
+                )
+            }
+            IconButton(onClick = onDecrement, enabled = canRemoveStation(currentCount)) {
+                Text("−", style = MaterialTheme.typography.titleMedium)
+            }
+            Text(
+                text = "$currentCount",
+                style = MaterialTheme.typography.bodyMedium,
+                modifier = Modifier.padding(horizontal = 4.dp),
+            )
+            IconButton(onClick = onIncrement) {
+                Text("+", style = MaterialTheme.typography.titleMedium)
+            }
+        }
+    }
+}

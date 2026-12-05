@@ -1,1 +1,56 @@
-IyA9PT0gR3JhZGxlID09PQouZ3JhZGxlLwpidWlsZC8KKiovYnVpbGQvCgojIExvY2FsIGNvbmZpZ3VyYXRpb24gZmlsZXMKbG9jYWwucHJvcGVydGllcwoKIyBJREUgLyBBbmRyb2lkIFN0dWRpbwoqLmltbAouaWRlYS8KCiMgTG9nIC8gT1MgZmlsZXMKKi5sb2cKLkRTX1N0b3JlClRodW1icy5kYgoKIyBBbmRyb2lkIFN0dWRpbyBuYXRpdmUgYnVpbGQKLmN4eC8KY2FwdHVyZXMvCi5leHRlcm5hbE5hdGl2ZUJ1aWxkLwoKIyBLZXlzdG9yZSBmaWxlcyAoa2VlcCBwcml2YXRlLCBuZXZlciBjb21taXQgcmVhbCBzaWduaW5nIGtleXMpCiouamtzCioua2V5c3RvcmUKCiMgR2VuZXJhdGVkIEFQSy9BQVIvQUFCCiouYXBrCiouYWFyCiouYWFiCgojIEdlbmVyYXRlZCBidWlsZCB2YXJpYW50cwphcHAvcmVsZWFzZS8KYXBwL2RlYnVnLwphcHAvZ2VuZXJhdGVkLwoKIyBPcHRpb25hbCBleHRyYXMKKi5jbGFzcwoqLmhwcm9mCiouZWMKYnVpbGQvdG1wL2thcHQzLwoKIyA9PT0gQWxsb3dsaXN0IGltcG9ydGFudCBidWlsZCBjb25maWcgPT09CiFncmFkbGV3CiFncmFkbGV3LmJhdAohZ3JhZGxlL3dyYXBwZXIvZ3JhZGxlLXdyYXBwZXIuamFyCiFncmFkbGUvd3JhcHBlci9ncmFkbGUtd3JhcHBlci5wcm9wZXJ0aWVzCiFzZXR0aW5ncy5ncmFkbGUKIXNldHRpbmdzLmdyYWRsZS5rdHMKIWJ1aWxkLmdyYWRsZQohYnVpbGQuZ3JhZGxlLmt0cwohZ3JhZGxlLnByb3BlcnRpZXMKIWxpYnMudmVyc2lvbnMudG9tbAohLmlkZWEvY29kZVN0eWxlcy8KIS5pZGVhL2NvZGVTdHlsZXMvUHJvamVjdC54bWwKIS5pZGVhL2NvZGVTdHlsZXMvY29kZVN0eWxlQ29uZmlnLnhtbAo=
+# === Gradle ===
+.gradle/
+build/
+**/build/
+
+# Local configuration files
+local.properties
+
+# IDE / Android Studio
+*.iml
+.idea/
+
+# Log / OS files
+*.log
+.DS_Store
+Thumbs.db
+
+# Android Studio native build
+.cxx/
+captures/
+.externalNativeBuild/
+
+# Keystore files (keep private, never commit real signing keys)
+*.jks
+*.keystore
+
+# Generated APK/AAR/AAB
+*.apk
+*.aar
+*.aab
+
+# Generated build variants
+app/release/
+app/debug/
+app/generated/
+
+# Optional extras
+*.class
+*.hprof
+*.ec
+build/tmp/kapt3/
+
+# === Allowlist important build config ===
+!gradlew
+!gradlew.bat
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+!settings.gradle
+!settings.gradle.kts
+!build.gradle
+!build.gradle.kts
+!gradle.properties
+!libs.versions.toml
+!.idea/codeStyles/
+!.idea/codeStyles/Project.xml
+!.idea/codeStyles/codeStyleConfig.xml

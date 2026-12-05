@@ -1,1 +1,155 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5zY3JlZW4KCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbC5XZWFyU3BvdFJlZmVyZW5jZQppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudXRpbC5Vbml0U3lzdGVtCmltcG9ydCBrb3RsaW4ubWF0aC5hYnMKaW1wb3J0IGtvdGxpbi5tYXRoLnJvdW5kVG9Mb25nCgovKioKICogV2VhckFyZWFEcmFnTWF0aCDigJQgdGhlIHdlYXIgZGV0YWlsIGNhbnZhcydzIHN0YXJ0IC8gZW5kIGJhcnM6IHdoaWNoIGJhciBhIHByZXNzIHJlYWNoZXMsIGFuZAogKiB3aGF0IGEgZHJhZ2dlZCBiYXIgZG9lcyB0byBpdHMgd2VhciBhcmVhLgogKgogKiBBIGRyYWcgaXMgdGhlIE9ORSBwbGFjZSBhIHN0b3JlZCB3ZWFyLWFyZWEgdmFsdWUgY2hhbmdlcyB3aXRob3V0IGJlaW5nIHR5cGVkIChvbi1kZXZpY2UKICogcmVxdWVzdDogc2l6ZSBhIHdlYXIgYXJlYSBvbiB0aGUgZHJhd2luZyBpbnN0ZWFkIG9mIG1lYXN1cmluZyBpdHMgbGVuZ3RoKS4gSXQgaXMgc3RpbGwgYQogKiBkaXJlY3QgdXNlciBhY3Rpb24sIGFuZCBiZWNhdXNlIHRoZSByZXN1bHQgaXMgcmVhZCBvZmYgdGhlIGRyYXdpbmcgaXQgaXMgYW4gRVNUSU1BVEUsIHNvIGl0CiAqIGxhbmRzIG9uIGEgcmVhZGFibGUgZ3JpZCAoW3dlYXJEcmFnR3JpZE1tXSkuIEEgdHlwZWQgU3RhcnQgb3IgTGVuZ3RoIGlzIG5ldmVyIHNuYXBwZWQg4oCUIG9ubHkKICogYSBkcmFnIGlzLgogKgogKiBQdXJlIOKAlCBubyBDb21wb3NlLCBubyBBbmRyb2lkIOKAlCBzbyB0aGUgaGl0LXRlc3QsIGNsYW1wIGFuZCBzbmFwIHJ1bGVzIGFyZSB1bml0LXRlc3RlZCBkaXJlY3RseS4KICovCgovKiogV2hpY2ggZWRnZSBvZiBhIHdlYXIgYXJlYSBhIGJhciBtb3ZlczogdGhlIEFGVCBlZGdlIChzdGFydCkgb3IgdGhlIEZXRCBlZGdlIChlbmQpLiAqLwplbnVtIGNsYXNzIFdlYXJBcmVhRWRnZSB7IFNUQVJULCBFTkQgfQoKLyoqCiAqIE9uZSBkcmF3biBiYXIsIGluIHVudHJhbnNmb3JtZWQgY2FudmFzIHB4LiBbcHJpb3JpdHldIGJyZWFrcyBhIGRpc3RhbmNlIHRpZSBiZXR3ZWVuIHR3byBiYXJzCiAqICh0aGUgZW5kIG9mIG9uZSBhcmVhIGJ1dHRlZCB0byB0aGUgc3RhcnQgb2YgdGhlIG5leHQpOiB0aGUgaGlnaGVyIHdpbnMg4oCUIHRoZSBhcmVhIGRyYWdnZWQKICogbGFzdCwgZWxzZSB0aGUgb25lIGFkZGVkIG1vc3QgcmVjZW50bHkuCiAqLwpkYXRhIGNsYXNzIFdlYXJCYXJUYXJnZXQoCiAgICB2YWwgc3BvdElkOiBTdHJpbmcsCiAgICB2YWwgZWRnZTogV2VhckFyZWFFZGdlLAogICAgdmFsIHhQeDogRmxvYXQsCiAgICB2YWwgdG9wUHg6IEZsb2F0LAogICAgdmFsIGJvdHRvbVB4OiBGbG9hdCwKICAgIHZhbCBwcmlvcml0eTogSW50ID0gMCwKKQoKLyoqIFRoZSBiYXIgYSBwcmVzcyByZWFjaGVkLiAqLwpkYXRhIGNsYXNzIFdlYXJCYXJIaXQodmFsIHNwb3RJZDogU3RyaW5nLCB2YWwgZWRnZTogV2VhckFyZWFFZGdlKQoKLyoqIFR3byBiYXJzIHRoaXMgY2xvc2UgaW4gZGlzdGFuY2UgdG8gdGhlIHByZXNzIGFyZSBhIHRpZSwgZGVjaWRlZCBieSBbV2VhckJhclRhcmdldC5wcmlvcml0eV0uICovCnByaXZhdGUgY29uc3QgdmFsIFdFQVJfQkFSX1RJRV9FUFNfUFggPSAwLjVmCgovKioKICogVGhlIGJhciBhIHByZXNzIGF0IChbeF0sIFt5XSkgcmVhY2hlczogd2l0aGluIFtyZWFjaFB4XSBvZiB0aGUgYmFyJ3MgeCBhbmQgaW5zaWRlIGl0cyBoZWlnaHQKICogZXh0ZW5kZWQgYnkgW3lQYWRQeF0gYXQgZWFjaCBlbmQuIFNldmVyYWwgaW4gcmVhY2gg4oCUIHRoZSBuZWFyZXN0IGluIHg7IGEgdGllIGdvZXMgdG8gdGhlCiAqIGhpZ2hlciBbV2VhckJhclRhcmdldC5wcmlvcml0eV0uIE5vbmUgaW4gcmVhY2ggcmV0dXJucyBudWxsLCBhbmQgdGhlIHByZXNzIGlzIGFuIG9yZGluYXJ5CiAqIGNhbnZhcyB0b3VjaC4KICovCmZ1biBwaWNrV2VhckFyZWFCYXIoCiAgICB4OiBGbG9hdCwKICAgIHk6IEZsb2F0LAogICAgdGFyZ2V0czogTGlzdDxXZWFyQmFyVGFyZ2V0PiwKICAgIHJlYWNoUHg6IEZsb2F0LAogICAgeVBhZFB4OiBGbG9hdCA9IDBmLAopOiBXZWFyQmFySGl0PyB7CiAgICB2YWwgaW5SZWFjaCA9IHRhcmdldHMuZmlsdGVyIHsgdCAtPgogICAgICAgIGFicyh4IC0gdC54UHgpIDw9IHJlYWNoUHggJiYgeSA+PSB0LnRvcFB4IC0geVBhZFB4ICYmIHkgPD0gdC5ib3R0b21QeCArIHlQYWRQeAogICAgfQogICAgaWYgKGluUmVhY2guaXNFbXB0eSgpKSByZXR1cm4gbnVsbAogICAgdmFsIG5lYXJlc3QgPSBpblJlYWNoLm1pbk9mIHsgYWJzKHggLSBpdC54UHgpIH0KICAgIHJldHVybiBpblJlYWNoCiAgICAgICAgLmZpbHRlciB7IGFicyh4IC0gaXQueFB4KSA8PSBuZWFyZXN0ICsgV0VBUl9CQVJfVElFX0VQU19QWCB9CiAgICAgICAgLm1heEJ5T3JOdWxsIHsgaXQucHJpb3JpdHkgfQogICAgICAgID8ubGV0IHsgV2VhckJhckhpdChpdC5zcG90SWQsIGl0LmVkZ2UpIH0KfQoKLyoqIFRoZSBncmlkIGEgZHJhZ2dlZCBlZGdlIGxhbmRzIG9uOiAxLzgiIGluIGFuIGluY2ggZG9jdW1lbnQsIDEgbW0gaW4gYSBtaWxsaW1ldHJlIG9uZS4gKi8KZnVuIHdlYXJEcmFnR3JpZE1tKHVuaXQ6IFVuaXRTeXN0ZW0pOiBGbG9hdCA9IHdoZW4gKHVuaXQpIHsKICAgIFVuaXRTeXN0ZW0uSU5DSEVTIC0+IDI1LjRmIC8gOGYKICAgIFVuaXRTeXN0ZW0uTUlMTElNRVRFUlMgLT4gMWYKfQoKLyoqIFRoZSBzaG9ydGVzdCBhcmVhIGEgZHJhZyBjYW4gbGVhdmU6IDEvOCIgaW4gYW4gaW5jaCBkb2N1bWVudCwgMyBtbSBpbiBhIG1pbGxpbWV0cmUgb25lLiAqLwpmdW4gd2VhckRyYWdNaW5MZW5ndGhNbSh1bml0OiBVbml0U3lzdGVtKTogRmxvYXQgPSB3aGVuICh1bml0KSB7CiAgICBVbml0U3lzdGVtLklOQ0hFUyAtPiAyNS40ZiAvIDhmCiAgICBVbml0U3lzdGVtLk1JTExJTUVURVJTIC0+IDNmCn0KCi8qKiBbdmFsdWVNbV0gb24gdGhlIG5lYXJlc3QgbXVsdGlwbGUgb2YgW2dyaWRNbV07IGEgbm9uLXBvc2l0aXZlIGdyaWQgcmV0dXJucyBpdCB1bmNoYW5nZWQuICovCmZ1biBzbmFwVG9HcmlkTW0odmFsdWVNbTogRmxvYXQsIGdyaWRNbTogRmxvYXQpOiBGbG9hdCB7CiAgICBpZiAoZ3JpZE1tIDw9IDBmKSByZXR1cm4gdmFsdWVNbQogICAgcmV0dXJuICgodmFsdWVNbS50b0RvdWJsZSgpIC8gZ3JpZE1tKS5yb3VuZFRvTG9uZygpICogZ3JpZE1tLnRvRG91YmxlKCkpLnRvRmxvYXQoKQp9CgovKiogQSB3ZWFyIGFyZWEncyBjYW5vbmljYWwgKGhvc3QtbG9jYWwsIGZyb20gdGhlIGhvc3QncyBBRlQgZWRnZSkgc3RhcnQgYW5kIGxlbmd0aCwgbW0uICovCmRhdGEgY2xhc3MgV2VhckFyZWFEcmFnUmVzdWx0KHZhbCBzdGFydE1tOiBGbG9hdCwgdmFsIGxlbmd0aE1tOiBGbG9hdCkKCi8qKiBUcnVlIHdoZW4gdGhlIGNhcmQncyBTdGFydCBmaWVsZCBsb2NhdGVzIHRoZSBhcmVhJ3MgQUZUIGVkZ2UgdW5kZXIgW3JlZmVyZW5jZV0uICovCnByaXZhdGUgZnVuIFdlYXJTcG90UmVmZXJlbmNlLmxvY2F0ZXNBZnRFZGdlKCk6IEJvb2xlYW4gPQogICAgdGhpcyA9PSBXZWFyU3BvdFJlZmVyZW5jZS5MSU5FUl9BRlQgfHwgdGhpcyA9PSBXZWFyU3BvdFJlZmVyZW5jZS5BRlRfU0VUCgovKioKICogVGhlIHdlYXIgYXJlYSBhZnRlciBpdHMgW2VkZ2VdIGlzIGRyYWdnZWQgdG8gaG9zdC1sb2NhbCBbZWRnZUxvY2FsTW1dIChtbSBmcm9tIHRoZSBob3N0J3MgQUZUCiAqIGVkZ2UsIHJlYWQgb2ZmIHRoZSBkcmF3aW5nKS4gVGhlIG90aGVyIGVkZ2Uga2VlcHMgaXRzIFNUT1JFRCBwb3NpdGlvbi4KICoKICogV2hhdCBzbmFwcyBmb2xsb3dzIHdoYXQgdGhlIGNhcmQgc2hvd3MsIHNvIGJvdGggb2YgaXRzIGZpZWxkcyByZWFkIGFzIGNsZWFuIHZhbHVlczoKICogLSB0aGUgZWRnZSB0aGUgU3RhcnQgZmllbGQgbG9jYXRlcyAodGhlIEFGVCBlZGdlIHVuZGVyIGFuIEFGVC1mbGF2b3VyZWQgW3JlZmVyZW5jZV0sIHRoZSBGV0QKICogICBlZGdlIHVuZGVyIGEgRldELWZsYXZvdXJlZCBvbmUpIHNuYXBzIHRoZSBkaXNwbGF5ZWQgU1RBUlQgdG8gW2dyaWRNbV07CiAqIC0gdGhlIG90aGVyIGVkZ2UgbGVhdmVzIHRoZSBkaXNwbGF5ZWQgU3RhcnQgYWxvbmUgYW5kIHNuYXBzIHRoZSBMRU5HVEggdG8gW2dyaWRNbV0uCiAqCiAqIFRoZSBtb3ZlZCBlZGdlIGlzIHRoZW4gaGVsZCBpbnNpZGUgdGhlIGhvc3QgYFswLCBob3N0TGVuZ3RoTW1dYCBhbmQgYXQgbGVhc3QgW21pbkxlbmd0aE1tXQogKiBmcm9tIHRoZSBvdGhlciBlZGdlLCBzbyBhbiBlZGdlIGNhbiBuZWl0aGVyIGxlYXZlIHRoZSBjb21wb25lbnQgbm9yIGNyb3NzIGl0cyBwYXJ0bmVyLiBBCiAqIGJvdW5kIHRoYXQgd2lucyBvdmVyIHRoZSBncmlkIGxlYXZlcyB0aGUgZWRnZSBleGFjdGx5IG9uIHRoYXQgYm91bmQuCiAqCiAqIFtob3N0U3RhcnRGcm9tQWZ0TW1dLCBbYWZ0U2V0WE1tXSBhbmQgW2Z3ZFNldFhNbV0gYXJlIHNoYWZ0LXNwYWNlIG1tLCBhcyBpbgogKiBbY2Fub25pY2FsVG9XZWFyU3RhcnRNbV0uCiAqLwpmdW4gZHJhZ1dlYXJBcmVhRWRnZSgKICAgIGVkZ2U6IFdlYXJBcmVhRWRnZSwKICAgIGVkZ2VMb2NhbE1tOiBGbG9hdCwKICAgIHN0YXJ0TW06IEZsb2F0LAogICAgbGVuZ3RoTW06IEZsb2F0LAogICAgaG9zdExlbmd0aE1tOiBGbG9hdCwKICAgIHJlZmVyZW5jZTogV2VhclNwb3RSZWZlcmVuY2UsCiAgICBob3N0U3RhcnRGcm9tQWZ0TW06IEZsb2F0LAogICAgYWZ0U2V0WE1tOiBGbG9hdCwKICAgIGZ3ZFNldFhNbTogRmxvYXQsCiAgICBncmlkTW06IEZsb2F0LAogICAgbWluTGVuZ3RoTW06IEZsb2F0LAopOiBXZWFyQXJlYURyYWdSZXN1bHQgewogICAgdmFsIGVuZE1tID0gc3RhcnRNbSArIGxlbmd0aE1tCiAgICB2YWwgaG9zdExlbiA9IGhvc3RMZW5ndGhNbS5jb2VyY2VBdExlYXN0KDBmKQogICAgdmFsIGFmdEZsYXZvdXJlZCA9IHJlZmVyZW5jZS5sb2NhdGVzQWZ0RWRnZSgpCiAgICByZXR1cm4gd2hlbiAoZWRnZSkgewogICAgICAgIFdlYXJBcmVhRWRnZS5TVEFSVCAtPiB7CiAgICAgICAgICAgIC8vIFRoZSBzdGFydCBtYXkgcnVuIGZyb20gdGhlIGhvc3QncyBBRlQgZWRnZSB1cCB0byBbbWluTGVuZ3RoTW1dIHNob3J0IG9mIHRoZSBlbmQuCiAgICAgICAgICAgIHZhbCBoaSA9IChtaW5PZihlbmRNbSwgaG9zdExlbikgLSBtaW5MZW5ndGhNbSkuY29lcmNlQXRMZWFzdCgwZikKICAgICAgICAgICAgdmFsIHNuYXBwZWQgPSBpZiAoYWZ0Rmxhdm91cmVkKSB7CiAgICAgICAgICAgICAgICAvLyBTdGFydCBsb2NhdGVzIHRoaXMgZWRnZTogc25hcCB0aGUgZGlzcGxheWVkIFN0YXJ0LgogICAgICAgICAgICAgICAgdmFsIG9mZnNldCA9IGlmIChyZWZlcmVuY2UgPT0gV2VhclNwb3RSZWZlcmVuY2UuQUZUX1NFVCkgaG9zdFN0YXJ0RnJvbUFmdE1tIC0gYWZ0U2V0WE1tIGVsc2UgMGYKICAgICAgICAgICAgICAgIHNuYXBUb0dyaWRNbShlZGdlTG9jYWxNbSArIG9mZnNldCwgZ3JpZE1tKSAtIG9mZnNldAogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgLy8gU3RhcnQgbG9jYXRlcyB0aGUgZml4ZWQgRldEIGVkZ2U6IHNuYXAgdGhlIGxlbmd0aC4KICAgICAgICAgICAgICAgIGVuZE1tIC0gc25hcFRvR3JpZE1tKGVuZE1tIC0gZWRnZUxvY2FsTW0sIGdyaWRNbSkKICAgICAgICAgICAgfQogICAgICAgICAgICB2YWwgbmV3U3RhcnQgPSBzbmFwcGVkLmNvZXJjZUluKDBmLCBoaSkKICAgICAgICAgICAgV2VhckFyZWFEcmFnUmVzdWx0KG5ld1N0YXJ0LCBlbmRNbSAtIG5ld1N0YXJ0KQogICAgICAgIH0KICAgICAgICBXZWFyQXJlYUVkZ2UuRU5EIC0+IHsKICAgICAgICAgICAgLy8gVGhlIGVuZCBtYXkgcnVuIGZyb20gW21pbkxlbmd0aE1tXSBwYXN0IHRoZSBzdGFydCB1cCB0byB0aGUgaG9zdCdzIEZXRCBlZGdlLgogICAgICAgICAgICB2YWwgbG8gPSAobWF4T2Yoc3RhcnRNbSwgMGYpICsgbWluTGVuZ3RoTW0pLmNvZXJjZUF0TW9zdChob3N0TGVuKQogICAgICAgICAgICB2YWwgc25hcHBlZCA9IGlmIChhZnRGbGF2b3VyZWQpIHsKICAgICAgICAgICAgICAgIC8vIFN0YXJ0IGxvY2F0ZXMgdGhlIGZpeGVkIEFGVCBlZGdlOiBzbmFwIHRoZSBsZW5ndGguCiAgICAgICAgICAgICAgICBzdGFydE1tICsgc25hcFRvR3JpZE1tKGVkZ2VMb2NhbE1tIC0gc3RhcnRNbSwgZ3JpZE1tKQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgLy8gU3RhcnQgbG9jYXRlcyB0aGlzIGVkZ2UsIG1lYXN1cmVkIEFGVCBmcm9tIHRoZSByZWZlcmVuY2U6IHNuYXAgdGhhdCBkaXN0YW5jZS4KICAgICAgICAgICAgICAgIHZhbCBkYXR1bSA9IGlmIChyZWZlcmVuY2UgPT0gV2VhclNwb3RSZWZlcmVuY2UuRldEX1NFVCkgZndkU2V0WE1tIC0gaG9zdFN0YXJ0RnJvbUFmdE1tIGVsc2UgaG9zdExlbgogICAgICAgICAgICAgICAgZGF0dW0gLSBzbmFwVG9HcmlkTW0oZGF0dW0gLSBlZGdlTG9jYWxNbSwgZ3JpZE1tKQogICAgICAgICAgICB9CiAgICAgICAgICAgIHZhbCBuZXdFbmQgPSBzbmFwcGVkLmNvZXJjZUluKGxvLCBob3N0TGVuKQogICAgICAgICAgICBXZWFyQXJlYURyYWdSZXN1bHQoc3RhcnRNbSwgbmV3RW5kIC0gc3RhcnRNbSkKICAgICAgICB9CiAgICB9Cn0K
+package com.android.shaftschematic.ui.screen
+
+import com.android.shaftschematic.model.WearSpotReference
+import com.android.shaftschematic.util.UnitSystem
+import kotlin.math.abs
+import kotlin.math.roundToLong
+
+/**
+ * WearAreaDragMath — the wear detail canvas's start / end bars: which bar a press reaches, and
+ * what a dragged bar does to its wear area.
+ *
+ * A drag is the ONE place a stored wear-area value changes without being typed (on-device
+ * request: size a wear area on the drawing instead of measuring its length). It is still a
+ * direct user action, and because the result is read off the drawing it is an ESTIMATE, so it
+ * lands on a readable grid ([wearDragGridMm]). A typed Start or Length is never snapped — only
+ * a drag is.
+ *
+ * Pure — no Compose, no Android — so the hit-test, clamp and snap rules are unit-tested directly.
+ */
+
+/** Which edge of a wear area a bar moves: the AFT edge (start) or the FWD edge (end). */
+enum class WearAreaEdge { START, END }
+
+/**
+ * One drawn bar, in untransformed canvas px. [priority] breaks a distance tie between two bars
+ * (the end of one area butted to the start of the next): the higher wins — the area dragged
+ * last, else the one added most recently.
+ */
+data class WearBarTarget(
+    val spotId: String,
+    val edge: WearAreaEdge,
+    val xPx: Float,
+    val topPx: Float,
+    val bottomPx: Float,
+    val priority: Int = 0,
+)
+
+/** The bar a press reached. */
+data class WearBarHit(val spotId: String, val edge: WearAreaEdge)
+
+/** Two bars this close in distance to the press are a tie, decided by [WearBarTarget.priority]. */
+private const val WEAR_BAR_TIE_EPS_PX = 0.5f
+
+/**
+ * The bar a press at ([x], [y]) reaches: within [reachPx] of the bar's x and inside its height
+ * extended by [yPadPx] at each end. Several in reach — the nearest in x; a tie goes to the
+ * higher [WearBarTarget.priority]. None in reach returns null, and the press is an ordinary
+ * canvas touch.
+ */
+fun pickWearAreaBar(
+    x: Float,
+    y: Float,
+    targets: List<WearBarTarget>,
+    reachPx: Float,
+    yPadPx: Float = 0f,
+): WearBarHit? {
+    val inReach = targets.filter { t ->
+        abs(x - t.xPx) <= reachPx && y >= t.topPx - yPadPx && y <= t.bottomPx + yPadPx
+    }
+    if (inReach.isEmpty()) return null
+    val nearest = inReach.minOf { abs(x - it.xPx) }
+    return inReach
+        .filter { abs(x - it.xPx) <= nearest + WEAR_BAR_TIE_EPS_PX }
+        .maxByOrNull { it.priority }
+        ?.let { WearBarHit(it.spotId, it.edge) }
+}
+
+/** The grid a dragged edge lands on: 1/8" in an inch document, 1 mm in a millimetre one. */
+fun wearDragGridMm(unit: UnitSystem): Float = when (unit) {
+    UnitSystem.INCHES -> 25.4f / 8f
+    UnitSystem.MILLIMETERS -> 1f
+}
+
+/** The shortest area a drag can leave: 1/8" in an inch document, 3 mm in a millimetre one. */
+fun wearDragMinLengthMm(unit: UnitSystem): Float = when (unit) {
+    UnitSystem.INCHES -> 25.4f / 8f
+    UnitSystem.MILLIMETERS -> 3f
+}
+
+/** [valueMm] on the nearest multiple of [gridMm]; a non-positive grid returns it unchanged. */
+fun snapToGridMm(valueMm: Float, gridMm: Float): Float {
+    if (gridMm <= 0f) return valueMm
+    return ((valueMm.toDouble() / gridMm).roundToLong() * gridMm.toDouble()).toFloat()
+}
+
+/** A wear area's canonical (host-local, from the host's AFT edge) start and length, mm. */
+data class WearAreaDragResult(val startMm: Float, val lengthMm: Float)
+
+/** True when the card's Start field locates the area's AFT edge under [reference]. */
+private fun WearSpotReference.locatesAftEdge(): Boolean =
+    this == WearSpotReference.LINER_AFT || this == WearSpotReference.AFT_SET
+
+/**
+ * The wear area after its [edge] is dragged to host-local [edgeLocalMm] (mm from the host's AFT
+ * edge, read off the drawing). The other edge keeps its STORED position.
+ *
+ * What snaps follows what the card shows, so both of its fields read as clean values:
+ * - the edge the Start field locates (the AFT edge under an AFT-flavoured [reference], the FWD
+ *   edge under a FWD-flavoured one) snaps the displayed START to [gridMm];
+ * - the other edge leaves the displayed Start alone and snaps the LENGTH to [gridMm].
+ *
+ * The moved edge is then held inside the host `[0, hostLengthMm]` and at least [minLengthMm]
+ * from the other edge, so an edge can neither leave the component nor cross its partner. A
+ * bound that wins over the grid leaves the edge exactly on that bound.
+ *
+ * [hostStartFromAftMm], [aftSetXMm] and [fwdSetXMm] are shaft-space mm, as in
+ * [canonicalToWearStartMm].
+ */
+fun dragWearAreaEdge(
+    edge: WearAreaEdge,
+    edgeLocalMm: Float,
+    startMm: Float,
+    lengthMm: Float,
+    hostLengthMm: Float,
+    reference: WearSpotReference,
+    hostStartFromAftMm: Float,
+    aftSetXMm: Float,
+    fwdSetXMm: Float,
+    gridMm: Float,
+    minLengthMm: Float,
+): WearAreaDragResult {
+    val endMm = startMm + lengthMm
+    val hostLen = hostLengthMm.coerceAtLeast(0f)
+    val aftFlavoured = reference.locatesAftEdge()
+    return when (edge) {
+        WearAreaEdge.START -> {
+            // The start may run from the host's AFT edge up to [minLengthMm] short of the end.
+            val hi = (minOf(endMm, hostLen) - minLengthMm).coerceAtLeast(0f)
+            val snapped = if (aftFlavoured) {
+                // Start locates this edge: snap the displayed Start.
+                val offset = if (reference == WearSpotReference.AFT_SET) hostStartFromAftMm - aftSetXMm else 0f
+                snapToGridMm(edgeLocalMm + offset, gridMm) - offset
+            } else {
+                // Start locates the fixed FWD edge: snap the length.
+                endMm - snapToGridMm(endMm - edgeLocalMm, gridMm)
+            }
+            val newStart = snapped.coerceIn(0f, hi)
+            WearAreaDragResult(newStart, endMm - newStart)
+        }
+        WearAreaEdge.END -> {
+            // The end may run from [minLengthMm] past the start up to the host's FWD edge.
+            val lo = (maxOf(startMm, 0f) + minLengthMm).coerceAtMost(hostLen)
+            val snapped = if (aftFlavoured) {
+                // Start locates the fixed AFT edge: snap the length.
+                startMm + snapToGridMm(edgeLocalMm - startMm, gridMm)
+            } else {
+                // Start locates this edge, measured AFT from the reference: snap that distance.
+                val datum = if (reference == WearSpotReference.FWD_SET) fwdSetXMm - hostStartFromAftMm else hostLen
+                datum - snapToGridMm(datum - edgeLocalMm, gridMm)
+            }
+            val newEnd = snapped.coerceIn(lo, hostLen)
+            WearAreaDragResult(startMm, newEnd - startMm)
+        }
+    }
+}

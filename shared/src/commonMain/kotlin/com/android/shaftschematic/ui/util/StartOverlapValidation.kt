@@ -1,1 +1,162 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS51dGlsCgppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuU2hhZnRTcGVjCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbC5jb2xsaXNpb25QYXJ0bmVySWRzCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbC5jb2xsaXNpb25QYXJ0bmVySWRzRm9yU3BhbgppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudWkub3JkZXIuQ29tcG9uZW50S2luZAoKZW51bSBjbGFzcyBDb2xsaXNpb25Hcm91cCB7IExJTkVSLCBUSFJFQUQgfQoKZnVuIENvbXBvbmVudEtpbmQuY29sbGlzaW9uR3JvdXAoKTogQ29sbGlzaW9uR3JvdXA/ID0gd2hlbiAodGhpcykgewogICAgQ29tcG9uZW50S2luZC5MSU5FUiAtPiBDb2xsaXNpb25Hcm91cC5MSU5FUgogICAgQ29tcG9uZW50S2luZC5USFJFQUQgLT4gQ29sbGlzaW9uR3JvdXAuVEhSRUFECiAgICAvLyBDb3VwbGVyIGJvbHQgc2xvdHMgYXJlIHJlZmVyZW5jZSBjdXRvdXRzIOKAlCB0aGV5IG92ZXJsYXkgb3RoZXIgY29tcG9uZW50cyBieSBkZXNpZ24uCiAgICBDb21wb25lbnRLaW5kLkJPRFksIENvbXBvbmVudEtpbmQuVEFQRVIsIENvbXBvbmVudEtpbmQuQ09VUExFUl9CT0xUX1NMT1QgLT4gbnVsbAp9CgovKioKICogRmllbGQtbGV2ZWwgZ2F0ZSBvbiBhIGNhcm91c2VsIGNhcmQncyAqKkxlbmd0aCoqOiBhIHplcm8gb3IgbmVnYXRpdmUgbGVuZ3RoIGlzIG5vdCBhIHNoYXBlLgogKgogKiBSZXR1cm5lZCBhcyBhIGBOdW1lcmljSW5wdXRGaWVsZGAgdmFsaWRhdG9yIG1lc3NhZ2UsIHNvIHRoZSBmaWVsZCByZXZlcnRzIGl0cyB0ZXh0LCBuYW1lcyB0aGUKICogcmVmdXNlZCB2YWx1ZSAoIjAgbm90IGFwcGxpZWQg4oCUIE11c3QgYmUgPiAwIiksIGFuZCBuZXZlciBjYWxscyBgb25Db21taXRgIOKAlCB0aGUgdmFsdWUgc3RvcHMgYXQKICogdGhlIGNhcmQgcmF0aGVyIHRoYW4gcmVhY2hpbmcgdGhlCiAqIG1vZGVsLiBUaGlzIGlzIGEgZ2F0ZSBvbiBhbiAqZW50cnkqLCBub3QgYSByZXdyaXRlIG9mIGEgc3RvcmVkIG9uZTogbm90aGluZyBjbGFtcHMgb3IKICogYWRqdXN0cyBhIGNvbW1pdHRlZCB2YWx1ZSAodGhlIGdvbGRlbiBydWxlKS4KICoKICogQSBgbnVsbGAgW21tXSBpcyBkZWZlcnJlZCB0byB0aGUgZmllbGQncyBvd24gcGFyc2UgY2hlY2sg4oCUIHRleHQgdGhhdCBkaWQgbm90IHBhcnNlIGlzCiAqICJub3QgYSBudW1iZXIiLCBub3QgYSB0b28tc2hvcnQgbGVuZ3RoLiBBbGwgZm91ciBjb21wb25lbnQgY2FyZHMgc2hhcmUgdGhpcyBvbmUgaGVscGVyIHNvCiAqIHRoZSBydWxlIGNhbm5vdCBkcmlmdCBiZXR3ZWVuIHRoZW0uIE5vdCBhcHBsaWVkIHRvIGtleXdheSBXL0QvTCAodGhlIEtleXdheSBjaGVja2JveCdzCiAqIGNvbmZpcm1lZCByZW1vdmFsIGlzIHdoYXQgY2xlYXJzIGEga2V5d2F5KSwgYW5kIG5vdCB0byB0aGUgQWRkIGRpYWxvZ3MsIHdob3NlIFN1Ym1pdCBnYXRlcwogKiBhbHJlYWR5IHJlcXVpcmUgYSBwb3NpdGl2ZSBsZW5ndGguCiAqLwpmdW4gcG9zaXRpdmVMZW5ndGhFcnJvck1tKG1tOiBGbG9hdD8pOiBTdHJpbmc/ID0KICAgIGlmIChtbSAhPSBudWxsICYmIG1tIDw9IDBmKSBNVVNUX0JFX1BPU0lUSVZFX01TRyBlbHNlIG51bGwKCi8qKiBUaGUgcmVhc29uIGV2ZXJ5IGNhcmQncyAiPiAwIiBnYXRlIGdpdmVzLiAqLwpjb25zdCB2YWwgTVVTVF9CRV9QT1NJVElWRV9NU0cgPSAiTXVzdCBiZSA+IDAiCgovKiogVGhlIHJlYXNvbiBhIG5lZ2F0aXZlIFN0YXJ0IGlzIHJlZnVzZWQg4oCUIG9uIHRoZSBjYXJkcyBhbmQgaW4gdGhlIEFkZCBkaWFsb2dzIGFsaWtlLiAqLwpjb25zdCB2YWwgTVVTVF9CRV9OT05fTkVHQVRJVkVfTVNHID0gIk11c3QgYmUg4omlIDAiCgovKioKICogRmllbGQtbGV2ZWwgZ2F0ZSBvbiBhIGNhcm91c2VsIGNhcmQncyAqKmRpYW1ldGVyKiog4oCUIGV4cGxpY2l0IGJvZHkgw5gsIGxpbmVyIE9ELCB0YXBlcgogKiBTLkUuVC4vTC5FLlQuIMOYLCB0aHJlYWQgbWFqb3Igw5gsIHJlbGllZiDDmCwgYm9sdC1ob2xlIMOYOiBhIHplcm8gZGlhbWV0ZXIgaXMgbm90IGEgc2hhcGUsIGFuZAogKiB0aGUgQWRkIGRpYWxvZ3MgYWxyZWFkeSByZWZ1c2Ugb25lLiBTYW1lIHBvc3R1cmUgYXMgW3Bvc2l0aXZlTGVuZ3RoRXJyb3JNbV06IHRoZSBmaWVsZCByZXZlcnRzCiAqIGFuZCBuYW1lcyB0aGUgcmVmdXNlZCB2YWx1ZS4gRGVsaWJlcmF0ZWx5IE5PVCBvbiB0aGUgYXV0by1ib2R5IMOYLCB3aGVyZSBg4omkIDBgIGNsZWFycyB0aGF0CiAqIHNlY3Rpb24ncyBvdmVycmlkZSAoYSBkb2N1bWVudGVkIGZlYXR1cmUpLgogKi8KZnVuIHBvc2l0aXZlRGlhRXJyb3JNbShtbTogRmxvYXQ/KTogU3RyaW5nPyA9IHBvc2l0aXZlTGVuZ3RoRXJyb3JNbShtbSkKCi8qKgogKiBUaGUgdGl0bGUgZWFjaCBjb21wb25lbnQncyBjYXJvdXNlbCBjYXJkIHNob3dzLCBieSByZXNvbHZlZCBpZCDigJQgdGhlIGNhcmQtdGl0bGUgYnVpbGRlcnMKICogdGhlbXNlbHZlcyAoYSB1c2VyIGxhYmVsIHdpbnM7IG90aGVyd2lzZSAiQUZUIFRhcGVyIiwgIkZXRCBMaW5lciAjMiIsIOKApiksIHNvIGEgbWVzc2FnZSB0aGF0CiAqIG5hbWVzIGEgY29tcG9uZW50IG5hbWVzIGl0IHRoZSB3YXkgdGhlIHVzZXIgc2VlcyBpdCBvbiBpdHMgY2FyZC4KICovCmZ1biBjb21wb25lbnRDYXJkVGl0bGVzKHNwZWM6IFNoYWZ0U3BlYyk6IE1hcDxTdHJpbmcsIFN0cmluZz4gPQogICAgYnVpbGRCb2R5VGl0bGVCeUlkKHNwZWMpICsgYnVpbGRUYXBlclRpdGxlQnlJZChzcGVjKSArCiAgICAgICAgYnVpbGRUaHJlYWRUaXRsZUJ5SWQoc3BlYykgKyBidWlsZExpbmVyVGl0bGVCeUlkKHNwZWMpCgovKioKICogIk92ZXJsYXBzIEZXRCBUYXBlciIsIG9yICJPdmVybGFwcyBBRlQgTGluZXIsIEZXRCBUYXBlciIgZm9yIHNldmVyYWwg4oCUIHRoZSBwYXJ0bmVycyBuYW1lZCBieQogKiB0aGVpciBjYXJkIHRpdGxlcyAoW2NvbXBvbmVudENhcmRUaXRsZXNdKSwgaW4gW3BhcnRuZXJJZHNdIG9yZGVyLiBOdWxsIGZvciBubyBwYXJ0bmVycy4KICovCmZ1biBvdmVybGFwc01lc3NhZ2Uoc3BlYzogU2hhZnRTcGVjLCBwYXJ0bmVySWRzOiBMaXN0PFN0cmluZz4pOiBTdHJpbmc/IHsKICAgIGlmIChwYXJ0bmVySWRzLmlzRW1wdHkoKSkgcmV0dXJuIG51bGwKICAgIHZhbCB0aXRsZXMgPSBjb21wb25lbnRDYXJkVGl0bGVzKHNwZWMpCiAgICByZXR1cm4gIk92ZXJsYXBzICIgKyBwYXJ0bmVySWRzLm1hcCB7IHRpdGxlc1tpdF0gPzogImFub3RoZXIgY29tcG9uZW50IiB9LmRpc3RpbmN0KCkuam9pblRvU3RyaW5nKCIsICIpCn0KCi8qKgogKiBUaGUgY2Fyb3VzZWwgY2FyZCdzIG92ZXJsYXAgY2hpcCBmb3IgY29tcG9uZW50IFtpZF06IGV2ZXJ5IHBhcnRuZXIgaXQgY29sbGlkZXMgd2l0aCBieSB0aGUKICogZXhwb3J0IGdhdGUncyBydWxlIChgY29sbGlkaW5nSWRzYCksIG5hbWVkLiBOdWxsIHdoZW4gaXQgY29sbGlkZXMgd2l0aCBub3RoaW5nLgogKi8KZnVuIGNvbGxpc2lvbkNoaXBNZXNzYWdlKHNwZWM6IFNoYWZ0U3BlYywgaWQ6IFN0cmluZyk6IFN0cmluZz8gPQogICAgb3ZlcmxhcHNNZXNzYWdlKHNwZWMsIHNwZWMuY29sbGlzaW9uUGFydG5lcklkcyhpZCkpCgovKioKICogQW4gQWRkIGRpYWxvZydzIGlubGluZSBvdmVybGFwIGxpbmUgZm9yIGEgcHJvcG9zZWQgc3BhbjogZXZlcnkgY29tcG9uZW50IGl0IHdvdWxkIGNvbGxpZGUgd2l0aAogKiBieSB0aGUgZXhwb3J0IGdhdGUncyBydWxlLCBuYW1lZCDigJQgdGhlIHNhbWUgcGFydG5lcnMgdGhlICJBZGQgQW55d2F5PyIgY29uZmlybSBsaXN0cy4gTnVsbCB3aGVuCiAqIHRoZSBzcGFuIGlzIGZyZWUsIG9yIG5vdCBlbnRlcmVkIHlldC4KICovCmZ1biBwcm9wb3NlZFNwYW5PdmVybGFwTWVzc2FnZShzcGVjOiBTaGFmdFNwZWMsIHN0YXJ0TW06IEZsb2F0LCBsZW5ndGhNbTogRmxvYXQpOiBTdHJpbmc/ID0KICAgIGlmIChzdGFydE1tIDwgMGYgfHwgbGVuZ3RoTW0gPD0gMGYpIG51bGwKICAgIGVsc2Ugb3ZlcmxhcHNNZXNzYWdlKHNwZWMsIHNwZWMuY29sbGlzaW9uUGFydG5lcklkc0ZvclNwYW4oc3RhcnRNbSwgbGVuZ3RoTW0pKQoKLyoqCiAqIEZpZWxkLWxldmVsIGdhdGUgb24gYSBsaW5lcidzIG9yIHRocmVhZCdzIFNUQVJUIChhbmQgdGhlIEFkZCBkaWFsb2dzJyBTdGFydCk6IGDiiaUgMGAsIG5vIG92ZXJsYXAKICogd2l0aCBhbm90aGVyIGxpbmVyIChvciB0aHJlYWQpIOKAlCBbc3Bhbk92ZXJsYXBFcnJvck1tXSDigJQgYW5kLCBmb3IgYSB0aHJlYWQsIGF0IGEgc2hhZnQgZW5kLgogKiBUYXBlcnMgKG5vIFtjb2xsaXNpb25Hcm91cF0pIG9ubHkgZ2V0IHRoZSBg4omlIDBgIGNoZWNrOiBhIHRhcGVyJ3Mgb3ZlcmxhcHMgYXJlIGZsYWdnZWQgYnkgaXRzCiAqIGNhcmQgY2hpcCwgdGhlIHBvc3R1cmUgdGhlIEFkZCBkaWFsb2dzJyAiQWRkIEFueXdheT8iIHRha2VzIGZvciBjcm9zc2luZyBraW5kcy4KICovCmZ1biBzdGFydE92ZXJsYXBFcnJvck1tKAogICAgc3BlYzogU2hhZnRTcGVjLAogICAgc2VsZklkOiBTdHJpbmcsCiAgICBzZWxmS2luZDogQ29tcG9uZW50S2luZCwKICAgIHNlbGZMZW5ndGhNbTogRmxvYXQsCiAgICBzdGFydE1tOiBGbG9hdCwKKTogU3RyaW5nPyB7CiAgICBpZiAoc3RhcnRNbSA8IDBmKSByZXR1cm4gTVVTVF9CRV9OT05fTkVHQVRJVkVfTVNHCgogICAgdmFsIGdyb3VwID0gc2VsZktpbmQuY29sbGlzaW9uR3JvdXAoKSA/OiByZXR1cm4gbnVsbAoKICAgIHNwYW5PdmVybGFwRXJyb3JNbShzcGVjLCBzZWxmSWQsIHNlbGZLaW5kLCBzdGFydE1tLCBzZWxmTGVuZ3RoTW0pPy5sZXQgeyByZXR1cm4gaXQgfQoKICAgIC8vIFRocmVhZHMgbXVzdCBiZSBhdCBhIHNoYWZ0IGVuZCAoQUZUIG9yIEZXRCkuIEEgdGhyZWFkIGlzIHN1cnJvdW5kZWQgaWYgdGhlcmUgaXMKICAgIC8vIGEgQm9keSBvciBMaW5lciB0aGF0IGVuZHMgYXQtb3ItYmVmb3JlIHRoZSB0aHJlYWQncyBzdGFydCBBTkQgYW5vdGhlciB0aGF0IHN0YXJ0cwogICAgLy8gYXQtb3ItYWZ0ZXIgdGhlIHRocmVhZCdzIGVuZC4gVXNpbmcgZXBzIHRvIGhhbmRsZSBmbG9hdGluZy1wb2ludCBhZGphY2VuY3kuCiAgICBpZiAoZ3JvdXAgPT0gQ29sbGlzaW9uR3JvdXAuVEhSRUFEKSB7CiAgICAgICAgdmFsIHRocmVhZEVuZCA9IHN0YXJ0TW0gKyBzZWxmTGVuZ3RoTW0KICAgICAgICB2YWwgZXBzID0gMWUtM2YKCiAgICAgICAgdmFsIGhhc0FmdCA9IHNwZWMuYm9kaWVzLmFueSB7IGIgLT4KICAgICAgICAgICAgKGIuc3RhcnRGcm9tQWZ0TW0gKyBiLmxlbmd0aE1tKSA8PSBzdGFydE1tICsgZXBzCiAgICAgICAgfSB8fCBzcGVjLmxpbmVycy5hbnkgeyBsbiAtPgogICAgICAgICAgICBsbi5pZCAhPSBzZWxmSWQgJiYgKGxuLnN0YXJ0RnJvbUFmdE1tICsgbG4ubGVuZ3RoTW0pIDw9IHN0YXJ0TW0gKyBlcHMKICAgICAgICB9CgogICAgICAgIHZhbCBoYXNGd2QgPSBzcGVjLmJvZGllcy5hbnkgeyBiIC0+CiAgICAgICAgICAgIGIuc3RhcnRGcm9tQWZ0TW0gPj0gdGhyZWFkRW5kIC0gZXBzCiAgICAgICAgfSB8fCBzcGVjLmxpbmVycy5hbnkgeyBsbiAtPgogICAgICAgICAgICBsbi5pZCAhPSBzZWxmSWQgJiYgbG4uc3RhcnRGcm9tQWZ0TW0gPj0gdGhyZWFkRW5kIC0gZXBzCiAgICAgICAgfQoKICAgICAgICBpZiAoaGFzQWZ0ICYmIGhhc0Z3ZCkgcmV0dXJuICJUaHJlYWQgbXVzdCBiZSBhdCBhIHNoYWZ0IGVuZCwgbm90IGJldHdlZW4gY29tcG9uZW50cyIKICAgIH0KCiAgICByZXR1cm4gbnVsbAp9CgovKioKICogVGhlIG92ZXJsYXAgaGFsZiBvZiBbc3RhcnRPdmVybGFwRXJyb3JNbV0sIGZvciBhIHNwYW4gW3N0YXJ0TW1dIOKApiBbc3RhcnRNbV0gKyBbbGVuZ3RoTW1dOgogKiBhbm90aGVyIGxpbmVyIChmb3IgYSBsaW5lcikgb3IgdGhyZWFkIChmb3IgYSB0aHJlYWQpIGl0IHdvdWxkIHJ1biBpbnRvLCBuYW1lZCBieSBjYXJkIHRpdGxlLgogKiBUaGUgY2FyZCdzIExFTkdUSCBmaWVsZCBjYWxscyBpdCB3aXRoIHRoZSBzdG9yZWQgc3RhcnQgYW5kIHRoZSBuZXcgbGVuZ3RoLCBzbyBhIHNwYW4gaXMgcmVmdXNlZAogKiB3aGljaGV2ZXIgZmllbGQgZ3JldyBpdCDigJQgY2hlY2tpbmcgdGhlIFN0YXJ0IGFsb25lIHdvdWxkIGxldCBhIGxpbmVyIExlbmd0aCBvZiA5OTk5OSBsYW5kCiAqIGFjcm9zcyBldmVyeSBsaW5lciBGV0Qgb2YgaXQgd2hpbGUgdGhlIHNhbWUgc3BhbiB0eXBlZCBhcyBhIFN0YXJ0IGlzIHJlZnVzZWQgKGVtdWxhdG9yIFFBKS4gSXQKICogZG9lcyBub3QgY2hlY2sgdGhlIHN0YXJ0CiAqIGFnYWluc3QgMCBvciB0aGUgZW5kIGFnYWluc3QgdGhlIE9BTDogYSBzcGFuIHBhc3QgZWl0aGVyIGVuZCBpcyB0aGUgYm91bmRzIHdhcm5pbmcncyBqb2IgKGFuIE9BTAogKiBzaHJpbmsgcHJvZHVjZXMgaXQgbGVnaXRpbWF0ZWx5KS4gTnVsbCBmb3Iga2luZHMgd2l0aCBubyBbY29sbGlzaW9uR3JvdXBdLgogKi8KZnVuIHNwYW5PdmVybGFwRXJyb3JNbSgKICAgIHNwZWM6IFNoYWZ0U3BlYywKICAgIHNlbGZJZDogU3RyaW5nLAogICAgc2VsZktpbmQ6IENvbXBvbmVudEtpbmQsCiAgICBzdGFydE1tOiBGbG9hdCwKICAgIGxlbmd0aE1tOiBGbG9hdCwKKTogU3RyaW5nPyB7CiAgICB2YWwgZ3JvdXAgPSBzZWxmS2luZC5jb2xsaXNpb25Hcm91cCgpID86IHJldHVybiBudWxsCiAgICB2YWwgZXBzID0gMWUtM2YKICAgIGZ1biBvdmVybGFwc1N0cmljdChiU3RhcnQ6IEZsb2F0LCBiTGVuOiBGbG9hdCk6IEJvb2xlYW4gPQogICAgICAgIC8vIEVuZHBvaW50cyB0b3VjaGluZyBhcmUgYWxsb3dlZC4KICAgICAgICAoc3RhcnRNbSA8IGJTdGFydCArIGJMZW4gLSBlcHMpICYmIChzdGFydE1tICsgbGVuZ3RoTW0gPiBiU3RhcnQgKyBlcHMpCgogICAgdmFsIHBhcnRuZXJzID0gd2hlbiAoZ3JvdXApIHsKICAgICAgICBDb2xsaXNpb25Hcm91cC5MSU5FUiAtPiBzcGVjLmxpbmVycy5maWx0ZXIgewogICAgICAgICAgICBpdC5pZCAhPSBzZWxmSWQgJiYgb3ZlcmxhcHNTdHJpY3QoaXQuc3RhcnRGcm9tQWZ0TW0sIGl0Lmxlbmd0aE1tKQogICAgICAgIH0uc29ydGVkV2l0aChjb21wYXJlQnkoeyBpdC5zdGFydEZyb21BZnRNbSB9LCB7IGl0LmlkIH0pKS5tYXAgeyBpdC5pZCB9CgogICAgICAgIENvbGxpc2lvbkdyb3VwLlRIUkVBRCAtPiBzcGVjLnRocmVhZHMuZmlsdGVyIHsKICAgICAgICAgICAgaXQuaWQgIT0gc2VsZklkICYmIG92ZXJsYXBzU3RyaWN0KGl0LnN0YXJ0RnJvbUFmdE1tLCBpdC5sZW5ndGhNbSkKICAgICAgICB9LnNvcnRlZFdpdGgoY29tcGFyZUJ5KHsgaXQuc3RhcnRGcm9tQWZ0TW0gfSwgeyBpdC5pZCB9KSkubWFwIHsgaXQuaWQgfQogICAgfQogICAgcmV0dXJuIG92ZXJsYXBzTWVzc2FnZShzcGVjLCBwYXJ0bmVycykKfQo=
+package com.android.shaftschematic.ui.util
+
+import com.android.shaftschematic.model.ShaftSpec
+import com.android.shaftschematic.model.collisionPartnerIds
+import com.android.shaftschematic.model.collisionPartnerIdsForSpan
+import com.android.shaftschematic.ui.order.ComponentKind
+
+enum class CollisionGroup { LINER, THREAD }
+
+fun ComponentKind.collisionGroup(): CollisionGroup? = when (this) {
+    ComponentKind.LINER -> CollisionGroup.LINER
+    ComponentKind.THREAD -> CollisionGroup.THREAD
+    // Coupler bolt slots are reference cutouts — they overlay other components by design.
+    ComponentKind.BODY, ComponentKind.TAPER, ComponentKind.COUPLER_BOLT_SLOT -> null
+}
+
+/**
+ * Field-level gate on a carousel card's **Length**: a zero or negative length is not a shape.
+ *
+ * Returned as a `NumericInputField` validator message, so the field reverts its text, names the
+ * refused value ("0 not applied — Must be > 0"), and never calls `onCommit` — the value stops at
+ * the card rather than reaching the
+ * model. This is a gate on an *entry*, not a rewrite of a stored one: nothing clamps or
+ * adjusts a committed value (the golden rule).
+ *
+ * A `null` [mm] is deferred to the field's own parse check — text that did not parse is
+ * "not a number", not a too-short length. All four component cards share this one helper so
+ * the rule cannot drift between them. Not applied to keyway W/D/L (the Keyway checkbox's
+ * confirmed removal is what clears a keyway), and not to the Add dialogs, whose Submit gates
+ * already require a positive length.
+ */
+fun positiveLengthErrorMm(mm: Float?): String? =
+    if (mm != null && mm <= 0f) MUST_BE_POSITIVE_MSG else null
+
+/** The reason every card's "> 0" gate gives. */
+const val MUST_BE_POSITIVE_MSG = "Must be > 0"
+
+/** The reason a negative Start is refused — on the cards and in the Add dialogs alike. */
+const val MUST_BE_NON_NEGATIVE_MSG = "Must be ≥ 0"
+
+/**
+ * Field-level gate on a carousel card's **diameter** — explicit body Ø, liner OD, taper
+ * S.E.T./L.E.T. Ø, thread major Ø, relief Ø, bolt-hole Ø: a zero diameter is not a shape, and
+ * the Add dialogs already refuse one. Same posture as [positiveLengthErrorMm]: the field reverts
+ * and names the refused value. Deliberately NOT on the auto-body Ø, where `≤ 0` clears that
+ * section's override (a documented feature).
+ */
+fun positiveDiaErrorMm(mm: Float?): String? = positiveLengthErrorMm(mm)
+
+/**
+ * The title each component's carousel card shows, by resolved id — the card-title builders
+ * themselves (a user label wins; otherwise "AFT Taper", "FWD Liner #2", …), so a message that
+ * names a component names it the way the user sees it on its card.
+ */
+fun componentCardTitles(spec: ShaftSpec): Map<String, String> =
+    buildBodyTitleById(spec) + buildTaperTitleById(spec) +
+        buildThreadTitleById(spec) + buildLinerTitleById(spec)
+
+/**
+ * "Overlaps FWD Taper", or "Overlaps AFT Liner, FWD Taper" for several — the partners named by
+ * their card titles ([componentCardTitles]), in [partnerIds] order. Null for no partners.
+ */
+fun overlapsMessage(spec: ShaftSpec, partnerIds: List<String>): String? {
+    if (partnerIds.isEmpty()) return null
+    val titles = componentCardTitles(spec)
+    return "Overlaps " + partnerIds.map { titles[it] ?: "another component" }.distinct().joinToString(", ")
+}
+
+/**
+ * The carousel card's overlap chip for component [id]: every partner it collides with by the
+ * export gate's rule (`collidingIds`), named. Null when it collides with nothing.
+ */
+fun collisionChipMessage(spec: ShaftSpec, id: String): String? =
+    overlapsMessage(spec, spec.collisionPartnerIds(id))
+
+/**
+ * An Add dialog's inline overlap line for a proposed span: every component it would collide with
+ * by the export gate's rule, named — the same partners the "Add Anyway?" confirm lists. Null when
+ * the span is free, or not entered yet.
+ */
+fun proposedSpanOverlapMessage(spec: ShaftSpec, startMm: Float, lengthMm: Float): String? =
+    if (startMm < 0f || lengthMm <= 0f) null
+    else overlapsMessage(spec, spec.collisionPartnerIdsForSpan(startMm, lengthMm))
+
+/**
+ * Field-level gate on a liner's or thread's START (and the Add dialogs' Start): `≥ 0`, no overlap
+ * with another liner (or thread) — [spanOverlapErrorMm] — and, for a thread, at a shaft end.
+ * Tapers (no [collisionGroup]) only get the `≥ 0` check: a taper's overlaps are flagged by its
+ * card chip, the posture the Add dialogs' "Add Anyway?" takes for crossing kinds.
+ */
+fun startOverlapErrorMm(
+    spec: ShaftSpec,
+    selfId: String,
+    selfKind: ComponentKind,
+    selfLengthMm: Float,
+    startMm: Float,
+): String? {
+    if (startMm < 0f) return MUST_BE_NON_NEGATIVE_MSG
+
+    val group = selfKind.collisionGroup() ?: return null
+
+    spanOverlapErrorMm(spec, selfId, selfKind, startMm, selfLengthMm)?.let { return it }
+
+    // Threads must be at a shaft end (AFT or FWD). A thread is surrounded if there is
+    // a Body or Liner that ends at-or-before the thread's start AND another that starts
+    // at-or-after the thread's end. Using eps to handle floating-point adjacency.
+    if (group == CollisionGroup.THREAD) {
+        val threadEnd = startMm + selfLengthMm
+        val eps = 1e-3f
+
+        val hasAft = spec.bodies.any { b ->
+            (b.startFromAftMm + b.lengthMm) <= startMm + eps
+        } || spec.liners.any { ln ->
+            ln.id != selfId && (ln.startFromAftMm + ln.lengthMm) <= startMm + eps
+        }
+
+        val hasFwd = spec.bodies.any { b ->
+            b.startFromAftMm >= threadEnd - eps
+        } || spec.liners.any { ln ->
+            ln.id != selfId && ln.startFromAftMm >= threadEnd - eps
+        }
+
+        if (hasAft && hasFwd) return "Thread must be at a shaft end, not between components"
+    }
+
+    return null
+}
+
+/**
+ * The overlap half of [startOverlapErrorMm], for a span [startMm] … [startMm] + [lengthMm]:
+ * another liner (for a liner) or thread (for a thread) it would run into, named by card title.
+ * The card's LENGTH field calls it with the stored start and the new length, so a span is refused
+ * whichever field grew it — checking the Start alone would let a liner Length of 99999 land
+ * across every liner FWD of it while the same span typed as a Start is refused (emulator QA). It
+ * does not check the start
+ * against 0 or the end against the OAL: a span past either end is the bounds warning's job (an OAL
+ * shrink produces it legitimately). Null for kinds with no [collisionGroup].
+ */
+fun spanOverlapErrorMm(
+    spec: ShaftSpec,
+    selfId: String,
+    selfKind: ComponentKind,
+    startMm: Float,
+    lengthMm: Float,
+): String? {
+    val group = selfKind.collisionGroup() ?: return null
+    val eps = 1e-3f
+    fun overlapsStrict(bStart: Float, bLen: Float): Boolean =
+        // Endpoints touching are allowed.
+        (startMm < bStart + bLen - eps) && (startMm + lengthMm > bStart + eps)
+
+    val partners = when (group) {
+        CollisionGroup.LINER -> spec.liners.filter {
+            it.id != selfId && overlapsStrict(it.startFromAftMm, it.lengthMm)
+        }.sortedWith(compareBy({ it.startFromAftMm }, { it.id })).map { it.id }
+
+        CollisionGroup.THREAD -> spec.threads.filter {
+            it.id != selfId && overlapsStrict(it.startFromAftMm, it.lengthMm)
+        }.sortedWith(compareBy({ it.startFromAftMm }, { it.id })).map { it.id }
+    }
+    return overlapsMessage(spec, partners)
+}

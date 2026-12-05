@@ -1,1 +1,192 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5uYXYKCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLnBkZi5QZGZEb2N1bWVudAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuUHJvamVjdEluZm8KaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLlNoYWZ0U3BlYwppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMucGRmLlBkZkV4cG9ydE9wdGlvbnMKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnBkZi5TaGVldFNlY3Rpb24KaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnBkZi5jb21wb3NlQmVmb3JlQWZ0ZXJQZGYKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnBkZi5jb21wb3NlRnVsbExlbmd0aFBkZgppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMucGRmLmNvbXBvc2VSdW5vdXRQZGYKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnBkZi5jb21wb3NlU2hhZnRQZGYKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnNldHRpbmdzLlBkZlByZWZzCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5zZXR0aW5ncy5SdW5vdXRDb25maWcKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnNldHRpbmdzLlNoZWV0VGV4dEdyb3VwCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5yZXNvbHZlZC5SZXNvbHZlZENvbXBvbmVudAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudWkudmlld21vZGVsLlNwZWNUYXJnZXQKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnV0aWwuRGlzcGxheVVuaXRzCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsLlVuaXRTeXN0ZW0KCi8qKgogKiBGaW5hbFNoZWV0Q29tcG9zZSDigJQgd2hpY2ggc2hlZXQgYSBzY2hlbWF0aWMgc3VyZmFjZSBhY3R1YWxseSBkcmF3cywgaW4gT05FIHBsYWNlLgogKgogKiBUaGUgc2NoZW1hdGljIFBERiBoYXMgdGhyZWUgY29uc3VtZXJzIHRoYXQgbXVzdCBuZXZlciBkaXNhZ3JlZTogdGhlIHByZXZpZXcncyByZW5kZXIgbG9vcCwKICogdGhlIHByZXZpZXcncyBQcmludCBidXR0b24sIGFuZCB0aGUgU0FGIGV4cG9ydC4gVGhleSBhbGwgY2FsbCBbY29tcG9zZVNjaGVtYXRpY1NoZWV0XSwgc28gYQogKiBzaGVldCBqdWRnZWQgb24gc2NyZWVuIGlzIGJ5dGUtZm9yLWJ5dGUgdGhlIHNoZWV0IHRoYXQgcHJpbnRzIGFuZCB0aGUgc2hlZXQgdGhhdCBpcyB3cml0dGVuIOKAlAogKiB3aGljaGV2ZXIgb2YgdGhlIHRocmVlIFtGaW5hbFNoZWV0S2luZF1zIGl0IGlzLgogKi8KCi8qKgogKiBUaGUgdGhyZWUgc2hlZXRzIGEgc2NoZW1hdGljIHN1cmZhY2UgY2FuIHByb2R1Y2UuCiAqCiAqIFtQTEFJTl0gaXMgdGhlIHNjaGVtYXRpYyBhcyBpdCBoYXMgYWx3YXlzIGJlZW4uIFtXSVRIX0JVQkJMRVNdIGlzIHRoZSBjb25zb2xpZGF0ZWQgc2hlZXQncwogKiAqKlNjaGVtYXRpYyArIFJ1bm91dCoqIHZhcmlhbnQgb3ZlciB0aGUgc2FtZSBnZW9tZXRyeSDigJQgdGhlIHByZS1zaGlwIG1lYXN1cmVtZW50IGNvcHksIG9ubHkKICogZXZlciByZWFjaGFibGUgb24gdGhlIEZJTkFMIGRyYXdpbmcuIFtCRUZPUkVfQUZURVJdIGlzIHRoZSBGSU5BTCBkcmF3aW5nJ3MgY29tcGFyaXNvbiBzaGVldDoKICogdGhlIG9yaWdpbmFsIHNoYWZ0IGFib3ZlIHRoZSBmaW5hbCBvbmUsIGVhY2ggYSB3aG9sZSBzY2hlbWF0aWMsIHVuZGVyIHRoZSBmaW5hbCdzIGZvb3Rlci4KICogW0ZVTExfTEVOR1RIXSBpcyB0aGUgRklOQUwgZHJhd2luZydzIHdob2xlIHNoYWZ0IGF0IHRydWUgbGVuZ3RoLCB1bmJyb2tlbiwgaXRzIGZpYmVyZ2xhc3MKICogc2VjdGlvbnMgY29sb3VyZWQgYW5kIGxhYmVsbGVkLCBhYm92ZSB0aGUgZmluYWwgc2NoZW1hdGljLgogKi8KaW50ZXJuYWwgZW51bSBjbGFzcyBGaW5hbFNoZWV0S2luZCB7IFBMQUlOLCBXSVRIX0JVQkJMRVMsIEJFRk9SRV9BRlRFUiwgRlVMTF9MRU5HVEggfQoKLyoqCiAqIFdoaWNoIHNoZWV0IGEgc3VyZmFjZSBkcmF3cy4gQm90aCBlbGVjdGlvbnMgYXJlIEZJTkFMLWRyYXdpbmcgb25seTogdGhlIG9yaWdpbmFsIHNjaGVtYXRpYydzCiAqIHN0YXRpb25zIGFyZSB0aGUgUnVub3V0IGFuZCBDb25zb2xpZGF0ZWQgT3V0cHV0IHRhYnMnIGRvY3VtZW50cyAoYSBzZWNvbmQgd2F5IHRvIHByaW50IHRoZW0KICogd291bGQgbGVhdmUgdHdvIHNoZWV0cyBjbGFpbWluZyB0byBiZSB0aGUgcnVub3V0IHJlY29yZCksIGFuZCBhIGJlZm9yZS9hZnRlciBjb21wYXJpc29uIG5lZWRzIGEKICogZmluYWwgdG8gY29tcGFyZSBhZ2FpbnN0LiBUaGUgT1JJR0lOQUwgdGFyZ2V0IGlzIHRoZXJlZm9yZSBhbHdheXMgW0ZpbmFsU2hlZXRLaW5kLlBMQUlOXS4KICoKICogQnViYmxlcyB3aW4gb3ZlciBib3RoIGJhbmQgbGF5b3V0czogdGhlIGJ1YmJsZWQgc2hlZXQgaXMgdGhlIGNvbnNvbGlkYXRlZCBjb21wb3Nlciwgd2hpY2ggaGFzCiAqIG5vIGJhbmQgbW9kZSB0byBzdGFjayBhbnl0aGluZyBhYm92ZSBpdC4gVGhlIEZ1bGwgbGVuZ3RoIHNoZWV0IHdpbnMgb3ZlciB0aGUgYmVmb3JlL2FmdGVyIG9uZSDigJQKICogaXQgaXMgdGhlIGxhdGVyLCBuYXJyb3dlciBlbGVjdGlvbiAoZGVmYXVsdCBvZmYpLCBhbmQgYSBwYWdlIGhvbGRzIG9ubHkgb25lIGJhbmQgYWJvdmUgdGhlCiAqIGZpbmFsIHNjaGVtYXRpYy4KICovCmludGVybmFsIGZ1biBmaW5hbFNoZWV0S2luZCgKICAgIHRhcmdldDogU3BlY1RhcmdldCwKICAgIGZpbmFsUnVub3V0QnViYmxlczogQm9vbGVhbiwKICAgIGZpbmFsQmVmb3JlQWZ0ZXI6IEJvb2xlYW4sCiAgICBmaW5hbEZ1bGxMZW5ndGg6IEJvb2xlYW4gPSBmYWxzZSwKKTogRmluYWxTaGVldEtpbmQgPSB3aGVuIHsKICAgIHRhcmdldCAhPSBTcGVjVGFyZ2V0LkZJTkFMIC0+IEZpbmFsU2hlZXRLaW5kLlBMQUlOCiAgICBmaW5hbFJ1bm91dEJ1YmJsZXMgLT4gRmluYWxTaGVldEtpbmQuV0lUSF9CVUJCTEVTCiAgICBmaW5hbEZ1bGxMZW5ndGggLT4gRmluYWxTaGVldEtpbmQuRlVMTF9MRU5HVEgKICAgIGZpbmFsQmVmb3JlQWZ0ZXIgLT4gRmluYWxTaGVldEtpbmQuQkVGT1JFX0FGVEVSCiAgICBlbHNlIC0+IEZpbmFsU2hlZXRLaW5kLlBMQUlOCn0KCi8qKgogKiBUaGUgc2hlZXQgYSBzdXJmYWNlIGRyYXdzIG9uY2UgYSBzZWN0aW9uIG1heSBiZSBjaG9zZW46IGEgc2VjdGlvbiBzaGVldCBpcyB0aGUgcGxhaW4gc2NoZW1hdGljCiAqIG9mIGl0cyBkcmF3aW5nIHdoYXRldmVyIHRoZSBGaW5hbCB0YWIncyBlbGVjdGlvbnMgc2F5IOKAlCB0aGUgYnViYmxlZCBhbmQgYmVmb3JlL2FmdGVyIHNoZWV0cyBhcmUKICogd2hvbGUtc2hhZnQgZG9jdW1lbnRzLgogKi8KaW50ZXJuYWwgZnVuIHNlY3Rpb25TaGVldEtpbmQoCiAgICBzZWN0aW9uQ2hvc2VuOiBCb29sZWFuLAogICAgdGFyZ2V0OiBTcGVjVGFyZ2V0LAogICAgZmluYWxSdW5vdXRCdWJibGVzOiBCb29sZWFuLAogICAgZmluYWxCZWZvcmVBZnRlcjogQm9vbGVhbiwKICAgIGZpbmFsRnVsbExlbmd0aDogQm9vbGVhbiA9IGZhbHNlLAopOiBGaW5hbFNoZWV0S2luZCA9CiAgICBpZiAoc2VjdGlvbkNob3NlbikgRmluYWxTaGVldEtpbmQuUExBSU4KICAgIGVsc2UgZmluYWxTaGVldEtpbmQodGFyZ2V0LCBmaW5hbFJ1bm91dEJ1YmJsZXMsIGZpbmFsQmVmb3JlQWZ0ZXIsIGZpbmFsRnVsbExlbmd0aCkKCi8qKgogKiBDb21wb3NlcyB0aGUgc2NoZW1hdGljIHNoZWV0IGEgc3VyZmFjZSBhc2tlZCBmb3Igb250byBbcGFnZV0uCiAqCiAqIEV2ZXJ5IGlucHV0IGlzIGFscmVhZHkgc25hcHNob3R0ZWQgYnkgdGhlIGNhbGxlciDigJQgdGhpcyBydW5zIG9uIGEgYmluZGVyIHRocmVhZCB1bmRlcgogKiBgcHJpbnRTaGFmdFBkZlBhZ2VgLCBhbmQgb24gYW4gSU8gZGlzcGF0Y2hlciB1bmRlciB0aGUgcHJldmlldydzIHJlbmRlciBsb29wLgogKgogKiBUaGUgYnViYmxlZCBzaGVldCB0YWtlcyBOTyByZWFkaW5ncywgTk8gZHJhZ2dlZCBzdGF0aW9uIHBsYWNlbWVudHMsIE5PIHdlYXIgcmVjb3JkIGFuZCBOTwogKiBzdGF0aW9uLWNvdW50IG92ZXJyaWRlczogYWxsIGZvdXIgYXJlIGtleWVkIHRvIHRoZSBPUklHSU5BTCBnZW9tZXRyeSDigJQgdGhleSBhcmUgdGhlCiAqIGluc3BlY3Rpb24gb2YgdGhlIHNoYWZ0IHRoYXQgY2FtZSBpbiDigJQgc28gY2FycnlpbmcgdGhlbSBvbnRvIHRoZSBmaW5hbCB3b3VsZCBwcmludCB0aGUgb2xkCiAqIHNoYWZ0J3MgbWVhc3VyZW1lbnRzIG9uIHRoZSBzaGVldCB0aGUgbmV3IG9uZXMgZ2V0IHRha2VuIG9uLiBXaGF0IHByaW50cyBpcyBhbiBlbXB0eSBncmlkIG9mCiAqIGRlZmF1bHQgc3RhdGlvbnMgb3ZlciB0aGUgZmluYWwgZHJhd2luZy4KICoKICogVGhlIGJlZm9yZS9hZnRlciBzaGVldCBkcmF3cyBbc3BlY10gKHRoZSBmaW5hbCkgaW4gaXRzIGJvdHRvbSBiYW5kIGFuZCBbb3JpZ2luYWxTcGVjXSAvCiAqIFtvcmlnaW5hbFJlc29sdmVkXSBpbiBpdHMgdG9wIGJhbmQ7IHRoZSB0d28gYXJlIHJlYWQgZm9yIHRoYXQga2luZCBvbmx5LCBhbmQgaXQgcmVxdWlyZXMKICogW29yaWdpbmFsU3BlY10uCiAqCiAqIFtydW5vdXRDb25maWddIGFycml2ZXMgYWxyZWFkeSB0dW5lZCAodGhlIHByZXZpZXcncyBsaXZlIHNsaWRlcnMpIGFuZCBzdXBwbGllcyB0aGUgZHJhd24KICogaGVpZ2h0IGFuZCBsaW5lci1jb21wcmVzc2lvbiB0ZXJtcyB0byBFVkVSWSBicmFuY2gsIHNvIHN3aXRjaGluZyB0aGUgZWxlY3Rpb24gbmV2ZXIgY2hhbmdlcwogKiBob3cgdGhlIGRyYXdpbmcgaXMgdHVuZWQuCiAqCiAqIFtzZWN0aW9uXSBtYWtlcyB0aGUgcGFnZSBhIFNFQ1RJT04gc2hlZXQg4oCUIHRoYXQgc3RyZXRjaCBvZiBbc3BlY10gYWxvbmUuIEEgc2VjdGlvbiBpcyBhbHdheXMKICogdGhlIHBsYWluIHNjaGVtYXRpYyBvZiBpdHMgZHJhd2luZywgc28gY2FsbGVycyBwYXNzIFtGaW5hbFNoZWV0S2luZC5QTEFJTl0gd2l0aCBpdAogKiAoW3NlY3Rpb25TaGVldEtpbmRdKS4KICovCmludGVybmFsIGZ1biBjb21wb3NlU2NoZW1hdGljU2hlZXQoCiAgICBwYWdlOiBQZGZEb2N1bWVudC5QYWdlLAogICAga2luZDogRmluYWxTaGVldEtpbmQsCiAgICBzcGVjOiBTaGFmdFNwZWMsCiAgICB1bml0OiBVbml0U3lzdGVtLAogICAgcHJvamVjdDogUHJvamVjdEluZm8sCiAgICBhcHBWZXJzaW9uOiBTdHJpbmcsCiAgICBmaWxlbmFtZTogU3RyaW5nLAogICAgcGRmUHJlZnM6IFBkZlByZWZzLAogICAgb3B0aW9uczogUGRmRXhwb3J0T3B0aW9ucywKICAgIHJlc29sdmVkQ29tcG9uZW50czogTGlzdDxSZXNvbHZlZENvbXBvbmVudD4/LAogICAgb3JpZ2luYWxTcGVjOiBTaGFmdFNwZWM/ID0gbnVsbCwKICAgIG9yaWdpbmFsUmVzb2x2ZWQ6IExpc3Q8UmVzb2x2ZWRDb21wb25lbnQ+PyA9IG51bGwsCiAgICBsaW5lVGhpY2tuZXNzU2NhbGU6IEZsb2F0LAogICAgcnVub3V0Q29uZmlnOiBSdW5vdXRDb25maWcsCiAgICBkaXNwbGF5VW5pdHM6IERpc3BsYXlVbml0cywKICAgIHNlY3Rpb246IFNoZWV0U2VjdGlvbj8gPSBudWxsLAopIHsKICAgIHdoZW4gKGtpbmQpIHsKICAgICAgICBGaW5hbFNoZWV0S2luZC5QTEFJTiAtPiBjb21wb3NlU2hhZnRQZGYoCiAgICAgICAgICAgIHBhZ2UgPSBwYWdlLAogICAgICAgICAgICBzcGVjID0gc3BlYywKICAgICAgICAgICAgdW5pdCA9IHVuaXQsCiAgICAgICAgICAgIHByb2plY3QgPSBwcm9qZWN0LAogICAgICAgICAgICBhcHBWZXJzaW9uID0gYXBwVmVyc2lvbiwKICAgICAgICAgICAgZmlsZW5hbWUgPSBmaWxlbmFtZSwKICAgICAgICAgICAgcGRmUHJlZnMgPSBwZGZQcmVmcywKICAgICAgICAgICAgb3B0aW9ucyA9IG9wdGlvbnMsCiAgICAgICAgICAgIHJlc29sdmVkQ29tcG9uZW50cyA9IHJlc29sdmVkQ29tcG9uZW50cywKICAgICAgICAgICAgbGluZVRoaWNrbmVzc1NjYWxlID0gbGluZVRoaWNrbmVzc1NjYWxlLAogICAgICAgICAgICBoZWlnaHRTY2FsZSA9IHJ1bm91dENvbmZpZy5oZWlnaHRTY2FsZSwKICAgICAgICAgICAgbGluZXJNaW5GcmFjT2ZUcnVlID0gcnVub3V0Q29uZmlnLmxpbmVyTWluRnJhY09mVHJ1ZSwKICAgICAgICAgICAgZGlzcGxheVVuaXRzID0gZGlzcGxheVVuaXRzLAogICAgICAgICAgICBzZWN0aW9uID0gc2VjdGlvbiwKICAgICAgICApCgogICAgICAgIEZpbmFsU2hlZXRLaW5kLldJVEhfQlVCQkxFUyAtPiBjb21wb3NlUnVub3V0UGRmKAogICAgICAgICAgICBwYWdlID0gcGFnZSwKICAgICAgICAgICAgc3BlYyA9IHNwZWMsCiAgICAgICAgICAgIGNvbmZpZyA9IHJ1bm91dENvbmZpZy5jb3B5KGNvbXBvbmVudE92ZXJyaWRlcyA9IGVtcHR5TWFwKCkpLAogICAgICAgICAgICBwcm9qZWN0ID0gcHJvamVjdCwKICAgICAgICAgICAgdW5pdCA9IHVuaXQsCiAgICAgICAgICAgIGRpc3BsYXlVbml0cyA9IGRpc3BsYXlVbml0cywKICAgICAgICAgICAgcGRmUHJlZnMgPSBwZGZQcmVmcywKICAgICAgICAgICAgcmVzb2x2ZWRDb21wb25lbnRzID0gcmVzb2x2ZWRDb21wb25lbnRzLAogICAgICAgICAgICBsaW5lVGhpY2tuZXNzU2NhbGUgPSBsaW5lVGhpY2tuZXNzU2NhbGUsCiAgICAgICAgICAgIGJsYW5rVmFsdWVzID0gb3B0aW9ucy5ibGFua1ZhbHVlcywKICAgICAgICAgICAgY29uc29saWRhdGVkID0gdHJ1ZSwKICAgICAgICAgICAgaW5jbHVkZUJ1YmJsZXMgPSB0cnVlLAogICAgICAgICAgICBpbmNsdWRlV2VhckluZm8gPSBmYWxzZSwKICAgICAgICAgICAgLy8gRXZlcnkgRmluYWwgc2hlZXQgcHJpbnRzIGF0IHRoZSBzY2hlbWF0aWMncyB0ZXh0IHNpemVzIOKAlCB0aGUgc2NoZW1hdGljIG9wdGlvbnMgdHVuZSBpdC4KICAgICAgICAgICAgdGV4dEdyb3VwID0gU2hlZXRUZXh0R3JvdXAuU0NIRU1BVElDLAogICAgICAgICkKCiAgICAgICAgRmluYWxTaGVldEtpbmQuQkVGT1JFX0FGVEVSIC0+IGNvbXBvc2VCZWZvcmVBZnRlclBkZigKICAgICAgICAgICAgcGFnZSA9IHBhZ2UsCiAgICAgICAgICAgIG9yaWdpbmFsU3BlYyA9IHJlcXVpcmVOb3ROdWxsKG9yaWdpbmFsU3BlYykgeyAiYmVmb3JlL2FmdGVyIHNoZWV0IG5lZWRzIHRoZSBvcmlnaW5hbCIgfSwKICAgICAgICAgICAgZmluYWxTcGVjID0gc3BlYywKICAgICAgICAgICAgdW5pdCA9IHVuaXQsCiAgICAgICAgICAgIHByb2plY3QgPSBwcm9qZWN0LAogICAgICAgICAgICBhcHBWZXJzaW9uID0gYXBwVmVyc2lvbiwKICAgICAgICAgICAgZmlsZW5hbWUgPSBmaWxlbmFtZSwKICAgICAgICAgICAgcGRmUHJlZnMgPSBwZGZQcmVmcywKICAgICAgICAgICAgb3B0aW9ucyA9IG9wdGlvbnMsCiAgICAgICAgICAgIG9yaWdpbmFsUmVzb2x2ZWQgPSBvcmlnaW5hbFJlc29sdmVkLAogICAgICAgICAgICBmaW5hbFJlc29sdmVkID0gcmVzb2x2ZWRDb21wb25lbnRzLAogICAgICAgICAgICBsaW5lVGhpY2tuZXNzU2NhbGUgPSBsaW5lVGhpY2tuZXNzU2NhbGUsCiAgICAgICAgICAgIGhlaWdodFNjYWxlID0gcnVub3V0Q29uZmlnLmhlaWdodFNjYWxlLAogICAgICAgICAgICBsaW5lck1pbkZyYWNPZlRydWUgPSBydW5vdXRDb25maWcubGluZXJNaW5GcmFjT2ZUcnVlLAogICAgICAgICAgICBkaXNwbGF5VW5pdHMgPSBkaXNwbGF5VW5pdHMsCiAgICAgICAgKQoKICAgICAgICBGaW5hbFNoZWV0S2luZC5GVUxMX0xFTkdUSCAtPiBjb21wb3NlRnVsbExlbmd0aFBkZigKICAgICAgICAgICAgcGFnZSA9IHBhZ2UsCiAgICAgICAgICAgIHNwZWMgPSBzcGVjLAogICAgICAgICAgICB1bml0ID0gdW5pdCwKICAgICAgICAgICAgcHJvamVjdCA9IHByb2plY3QsCiAgICAgICAgICAgIGFwcFZlcnNpb24gPSBhcHBWZXJzaW9uLAogICAgICAgICAgICBmaWxlbmFtZSA9IGZpbGVuYW1lLAogICAgICAgICAgICBwZGZQcmVmcyA9IHBkZlByZWZzLAogICAgICAgICAgICBvcHRpb25zID0gb3B0aW9ucywKICAgICAgICAgICAgcmVzb2x2ZWRDb21wb25lbnRzID0gcmVzb2x2ZWRDb21wb25lbnRzLAogICAgICAgICAgICBsaW5lVGhpY2tuZXNzU2NhbGUgPSBsaW5lVGhpY2tuZXNzU2NhbGUsCiAgICAgICAgICAgIGhlaWdodFNjYWxlID0gcnVub3V0Q29uZmlnLmhlaWdodFNjYWxlLAogICAgICAgICAgICBsaW5lck1pbkZyYWNPZlRydWUgPSBydW5vdXRDb25maWcubGluZXJNaW5GcmFjT2ZUcnVlLAogICAgICAgICAgICBkaXNwbGF5VW5pdHMgPSBkaXNwbGF5VW5pdHMsCiAgICAgICAgKQogICAgfQp9Cg==
+package com.android.shaftschematic.ui.nav
+
+import android.graphics.pdf.PdfDocument
+import com.android.shaftschematic.model.ProjectInfo
+import com.android.shaftschematic.model.ShaftSpec
+import com.android.shaftschematic.pdf.PdfExportOptions
+import com.android.shaftschematic.pdf.SheetSection
+import com.android.shaftschematic.pdf.composeBeforeAfterPdf
+import com.android.shaftschematic.pdf.composeFullLengthPdf
+import com.android.shaftschematic.pdf.composeRunoutPdf
+import com.android.shaftschematic.pdf.composeShaftPdf
+import com.android.shaftschematic.settings.PdfPrefs
+import com.android.shaftschematic.settings.RunoutConfig
+import com.android.shaftschematic.settings.SheetTextGroup
+import com.android.shaftschematic.ui.resolved.ResolvedComponent
+import com.android.shaftschematic.ui.viewmodel.SpecTarget
+import com.android.shaftschematic.util.DisplayUnits
+import com.android.shaftschematic.util.UnitSystem
+
+/**
+ * FinalSheetCompose — which sheet a schematic surface actually draws, in ONE place.
+ *
+ * The schematic PDF has three consumers that must never disagree: the preview's render loop,
+ * the preview's Print button, and the SAF export. They all call [composeSchematicSheet], so a
+ * sheet judged on screen is byte-for-byte the sheet that prints and the sheet that is written —
+ * whichever of the three [FinalSheetKind]s it is.
+ */
+
+/**
+ * The three sheets a schematic surface can produce.
+ *
+ * [PLAIN] is the schematic as it has always been. [WITH_BUBBLES] is the consolidated sheet's
+ * **Schematic + Runout** variant over the same geometry — the pre-ship measurement copy, only
+ * ever reachable on the FINAL drawing. [BEFORE_AFTER] is the FINAL drawing's comparison sheet:
+ * the original shaft above the final one, each a whole schematic, under the final's footer.
+ * [FULL_LENGTH] is the FINAL drawing's whole shaft at true length, unbroken, its fiberglass
+ * sections coloured and labelled, above the final schematic.
+ */
+internal enum class FinalSheetKind { PLAIN, WITH_BUBBLES, BEFORE_AFTER, FULL_LENGTH }
+
+/**
+ * Which sheet a surface draws. Both elections are FINAL-drawing only: the original schematic's
+ * stations are the Runout and Consolidated Output tabs' documents (a second way to print them
+ * would leave two sheets claiming to be the runout record), and a before/after comparison needs a
+ * final to compare against. The ORIGINAL target is therefore always [FinalSheetKind.PLAIN].
+ *
+ * Bubbles win over both band layouts: the bubbled sheet is the consolidated composer, which has
+ * no band mode to stack anything above it. The Full length sheet wins over the before/after one —
+ * it is the later, narrower election (default off), and a page holds only one band above the
+ * final schematic.
+ */
+internal fun finalSheetKind(
+    target: SpecTarget,
+    finalRunoutBubbles: Boolean,
+    finalBeforeAfter: Boolean,
+    finalFullLength: Boolean = false,
+): FinalSheetKind = when {
+    target != SpecTarget.FINAL -> FinalSheetKind.PLAIN
+    finalRunoutBubbles -> FinalSheetKind.WITH_BUBBLES
+    finalFullLength -> FinalSheetKind.FULL_LENGTH
+    finalBeforeAfter -> FinalSheetKind.BEFORE_AFTER
+    else -> FinalSheetKind.PLAIN
+}
+
+/**
+ * The sheet a surface draws once a section may be chosen: a section sheet is the plain schematic
+ * of its drawing whatever the Final tab's elections say — the bubbled and before/after sheets are
+ * whole-shaft documents.
+ */
+internal fun sectionSheetKind(
+    sectionChosen: Boolean,
+    target: SpecTarget,
+    finalRunoutBubbles: Boolean,
+    finalBeforeAfter: Boolean,
+    finalFullLength: Boolean = false,
+): FinalSheetKind =
+    if (sectionChosen) FinalSheetKind.PLAIN
+    else finalSheetKind(target, finalRunoutBubbles, finalBeforeAfter, finalFullLength)
+
+/**
+ * Composes the schematic sheet a surface asked for onto [page].
+ *
+ * Every input is already snapshotted by the caller — this runs on a binder thread under
+ * `printShaftPdfPage`, and on an IO dispatcher under the preview's render loop.
+ *
+ * The bubbled sheet takes NO readings, NO dragged station placements, NO wear record and NO
+ * station-count overrides: all four are keyed to the ORIGINAL geometry — they are the
+ * inspection of the shaft that came in — so carrying them onto the final would print the old
+ * shaft's measurements on the sheet the new ones get taken on. What prints is an empty grid of
+ * default stations over the final drawing.
+ *
+ * The before/after sheet draws [spec] (the final) in its bottom band and [originalSpec] /
+ * [originalResolved] in its top band; the two are read for that kind only, and it requires
+ * [originalSpec].
+ *
+ * [runoutConfig] arrives already tuned (the preview's live sliders) and supplies the drawn
+ * height and liner-compression terms to EVERY branch, so switching the election never changes
+ * how the drawing is tuned.
+ *
+ * [section] makes the page a SECTION sheet — that stretch of [spec] alone. A section is always
+ * the plain schematic of its drawing, so callers pass [FinalSheetKind.PLAIN] with it
+ * ([sectionSheetKind]).
+ */
+internal fun composeSchematicSheet(
+    page: PdfDocument.Page,
+    kind: FinalSheetKind,
+    spec: ShaftSpec,
+    unit: UnitSystem,
+    project: ProjectInfo,
+    appVersion: String,
+    filename: String,
+    pdfPrefs: PdfPrefs,
+    options: PdfExportOptions,
+    resolvedComponents: List<ResolvedComponent>?,
+    originalSpec: ShaftSpec? = null,
+    originalResolved: List<ResolvedComponent>? = null,
+    lineThicknessScale: Float,
+    runoutConfig: RunoutConfig,
+    displayUnits: DisplayUnits,
+    section: SheetSection? = null,
+) {
+    when (kind) {
+        FinalSheetKind.PLAIN -> composeShaftPdf(
+            page = page,
+            spec = spec,
+            unit = unit,
+            project = project,
+            appVersion = appVersion,
+            filename = filename,
+            pdfPrefs = pdfPrefs,
+            options = options,
+            resolvedComponents = resolvedComponents,
+            lineThicknessScale = lineThicknessScale,
+            heightScale = runoutConfig.heightScale,
+            linerMinFracOfTrue = runoutConfig.linerMinFracOfTrue,
+            displayUnits = displayUnits,
+            section = section,
+        )
+
+        FinalSheetKind.WITH_BUBBLES -> composeRunoutPdf(
+            page = page,
+            spec = spec,
+            config = runoutConfig.copy(componentOverrides = emptyMap()),
+            project = project,
+            unit = unit,
+            displayUnits = displayUnits,
+            pdfPrefs = pdfPrefs,
+            resolvedComponents = resolvedComponents,
+            lineThicknessScale = lineThicknessScale,
+            blankValues = options.blankValues,
+            consolidated = true,
+            includeBubbles = true,
+            includeWearInfo = false,
+            // Every Final sheet prints at the schematic's text sizes — the schematic options tune it.
+            textGroup = SheetTextGroup.SCHEMATIC,
+        )
+
+        FinalSheetKind.BEFORE_AFTER -> composeBeforeAfterPdf(
+            page = page,
+            originalSpec = requireNotNull(originalSpec) { "before/after sheet needs the original" },
+            finalSpec = spec,
+            unit = unit,
+            project = project,
+            appVersion = appVersion,
+            filename = filename,
+            pdfPrefs = pdfPrefs,
+            options = options,
+            originalResolved = originalResolved,
+            finalResolved = resolvedComponents,
+            lineThicknessScale = lineThicknessScale,
+            heightScale = runoutConfig.heightScale,
+            linerMinFracOfTrue = runoutConfig.linerMinFracOfTrue,
+            displayUnits = displayUnits,
+        )
+
+        FinalSheetKind.FULL_LENGTH -> composeFullLengthPdf(
+            page = page,
+            spec = spec,
+            unit = unit,
+            project = project,
+            appVersion = appVersion,
+            filename = filename,
+            pdfPrefs = pdfPrefs,
+            options = options,
+            resolvedComponents = resolvedComponents,
+            lineThicknessScale = lineThicknessScale,
+            heightScale = runoutConfig.heightScale,
+            linerMinFracOfTrue = runoutConfig.linerMinFracOfTrue,
+            displayUnits = displayUnits,
+        )
+    }
+}

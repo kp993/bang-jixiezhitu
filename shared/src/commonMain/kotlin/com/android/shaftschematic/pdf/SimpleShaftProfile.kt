@@ -1,1 +1,383 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5wZGYKCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZnguYWxwaGEKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLmdmeC5DYW52YXMKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLmdmeC5Db2xvcgppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2Z4LmNvbG9yCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZngubGVmdAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2Z4LlBhaW50CmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZnguUGFpbnRTdHlsZQppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2Z4LlBhdGgKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLmdmeC5SZWN0RgppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2Z4LnJpZ2h0CmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZnguc3Ryb2tlV2lkdGgKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLmdmeC5zdHlsZQppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2Z4LnRvcAppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2VvbS5oYXRjaFNwYW4KaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLmdlb20ucmVsaWVmU3BhbgppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2VvbS5zaG91bGRlckVuZE1tCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZW9tLnRocmVhZEhhdGNoTGVhbgppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2VvbS50aHJlYWRIYXRjaFJ1bgppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2VvbS50aHJlYWRIYXRjaFNwYWNpbmcKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLmdlb20uV2VhclRyYWNlVmVydGV4CmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbC5TaGFmdFNwZWMKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLlRocmVhZHMKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnV0aWwuVGhyZWFkSGF0Y2hTdHlsZQppbXBvcnQga290bGluLm1hdGguYWJzCmltcG9ydCBrb3RsaW4ubWF0aC5tYXgKaW1wb3J0IGtvdGxpbi5tYXRoLm1pbgoKLy8g4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSACi8vIFRoZSBTSU1QTEUgd2hvbGUtc2hhZnQgcHJvZmlsZSDigJQgT05FIGltcGxlbWVudGF0aW9uIHNoYXJlZCBieSB0aGUgd2VhciBkb2N1bWVudAovLyBhbmQgdGhlIHVuZGVyY3V0IGRvY3VtZW50LgovLwovLyAiU2ltcGxlIiBtZWFuczogc3F1YXJlIGZhY2VzLCBubyBrZXl3YXlzLCBubyBib2R5IGJsZW5kcyBvciBzZWFsIGFyZWFzLCBubyBtYWNoaW5pbmcKLy8gZGV0YWlsLiBGb3IgdGhlIFdFQVIgZG9jdW1lbnQgdGhhdCBpcyBhIHN0YW5kaW5nIHByb2R1Y3QgZGVjaXNpb24g4oCUIGl0ICJvbWl0cyBtYWNoaW5pbmcKLy8gZGV0YWlsIGJ5IHByb2R1Y3QgZGVjaXNpb24iLCB0aGUgc2FtZSBwb3N0dXJlIGFzIGl0cyBrZXl3YXkgb21pc3Npb24uIFRoZSBVTkRFUkNVVAovLyBkb2N1bWVudCBtZXJlbHkgZHJhd3MgdGhlIHNhbWUgc2ltcGxlIHByb2ZpbGUgVE9EQVkgYW5kIGlzIGRlbGliZXJhdGVseSBmcmVlIHRvIGdyb3cKLy8gbWFjaGluaW5nIGRldGFpbCBsYXRlciAob24tZGV2aWNlIHJ1bGluZzogYmxlbmRzIHN0YXkgYWxsb3dlZCB0aGVyZSBpbiBjYXNlIHRoZXkgYXJlCi8vIGV2ZXIgbmVlZGVkKSDigJQgZ3Jvd2luZyB0aGVtIG1lYW5zIGdpdmluZyB0aGF0IHNoZWV0IGl0cyBvd24gcmljaGVyIHBhc3Mgb3IgZXh0ZW5kaW5nCi8vIHRoaXMgb25lIGJlaGluZCBhIGNhbGxlciBzd2l0Y2gsIG5ldmVyIHF1aWV0bHkgdXBncmFkaW5nIHRoZSB3ZWFyIGRvY3VtZW50IHdpdGggaXQuCi8vCi8vIEJvdGggc2hlZXRzIGRyYXcgdGhpcyBwcm9maWxlIGF0IE9ORSBmbGF0IHB0L21tIChubyBjb21wcmVzc2lvbiBzb2x2ZSwgbm8KLy8gZm9yZXNob3J0ZW5pbmcgYnVkZ2V0KSwgc28gYSBsb25nIGJvZHkgcnVuIGJyZWFrcyBwdXJlbHkgb24gZHJhd24gbGVuZ3RoCi8vIChDT01QUkVTU19UUklHR0VSX1BUKSDigJQgbmV2ZXIgb24gdGhlIHVzZXIncyAiQm9keSBTLWJyZWFrIiBjb21wcmVzc2lvbiB0aHJlc2hvbGQsCi8vIHdoaWNoIGV4aXN0cyB0byBleHBvc2UgaGlkZGVuIGZvcmVzaG9ydGVuaW5nIHRoZXNlIHR3byBzaGVldHMgZG8gbm90IGRvLiBUaGF0LCBwbHVzCi8vIHRoZSBhYnNlbmNlIG9mIGJsZW5kcyBhbmQgb2YgcHJvdGVjdGVkIGtleXdheSB3aW5kb3dzLCBpcyB3aHkgdGhpcyBzdGF5cyBzZXBhcmF0ZQovLyBmcm9tIGRyYXdCb2R5UnVuc1dpdGhCcmVha3MgKHRoZSBzY2hlbWF0aWMgLyBjb25zb2xpZGF0ZWQtc2hlZXQgYm9keSBwYXNzKTogdGhlIGZpbGxzCi8vIGhlcmUgYWxzbyBjb21lIGZyb20gdGhlIHByZS1wYXNzIGJlbG93LCBzbyB0aGUgcnVuIGxvb3AgcGFpbnRzIG5vIGZpbGwgb2YgaXRzIG93bi4KLy8g4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSACgovKioKICogRHJhd3MgdGhlIHdob2xlIHNoYWZ0IOKAlCBzaGFkZSBmaWxscywgYm9kaWVzICh3aXRoIGEgY2VudGVyIGJyZWFrIGluIGEgbG9uZyBydW4pLAogKiB0YXBlcnMsIGxpbmVycywgdGhyZWFkZWQgem9uZXMsIGFuZCB0aGUgcmVmZXJlbmNlIGNvdXBsZXIgYm9sdCBzbG90cyDigJQgaW50byB0aGUgYmFuZAogKiBjZW50cmVkIG9uIFtjeV0sIG1hcHBpbmcgbW0gdG8gcG9pbnRzIHRocm91Z2ggW3hBdF0gLyBbclB4XS4KICoKICogQHBhcmFtIHNwZWMgICAgIFRoZSBEUkFXTiBzcGVjIChgd2l0aFJlc29sdmVkQm9kaWVzYCBhbHJlYWR5IGFwcGxpZWQgYnkgdGhlIGNhbGxlcikuCiAqIEBwYXJhbSBnZW9tUmVjdCBUaGUgcHJvZmlsZSBiYW5kOyBhIGJyZWFrIGdhcCBpcyBjbGFtcGVkIGluc2lkZSBpdC4KICogQHBhcmFtIGRpbVN0cm9rZVdpZHRoUHQgU3Ryb2tlIHdlaWdodCBmb3IgdGhlIHNoZWV0J3Mgc2Vjb25kYXJ5IGxpbmVzIOKAlCB0aGUgbGluZXIgZW5kCiAqICAgICAgICBmYWNlcywgYW5kICjDlyAwLjYpIHRoZSB0aHJlYWQgaGF0Y2guIEJvdGggY2FsbGVycyBwYXNzIHRoZWlyIGRpbSB3ZWlnaHQgYXMgYQogKiAgICAgICAgcmF0aW8gb2YgdGhlIChhbHJlYWR5IHRoaWNrbmVzcy1zY2FsZWQpIG91dGxpbmUgd2VpZ2h0LCBzbyBTZXR0aW5ncyDihpIgIkxpbmUKICogICAgICAgIHRoaWNrbmVzcyIgcmVhY2hlcyB0aGVzZSBzdHJva2VzIG9uIGJvdGggc2hlZXRzOyB0aGUgcGFyYW1ldGVyIHN0YXlzIGJlY2F1c2UKICogICAgICAgIGVhY2ggc2hlZXQncyByYXRpbyByaWRlcyBpdHMgb3duIHByaXZhdGUgY29uc3RhbnRzLgogKi8KZnVuIGRyYXdTaW1wbGVTaGFmdFByb2ZpbGUoCiAgICBjOiBDYW52YXMsCiAgICBzcGVjOiBTaGFmdFNwZWMsCiAgICBjeTogRmxvYXQsCiAgICBvdXRsaW5lOiBQYWludCwKICAgIGdlb21SZWN0OiBSZWN0RiwKICAgIHhBdDogKEZsb2F0KSAtPiBGbG9hdCwKICAgIHJQeDogKEZsb2F0KSAtPiBGbG9hdCwKICAgIGJvZHlGaWxsOiBQYWludD8sCiAgICB0YXBlckZpbGw6IFBhaW50PywKICAgIGxpbmVyRmlsbDogUGFpbnQ/LAogICAgZGltU3Ryb2tlV2lkdGhQdDogRmxvYXQsCiAgICAvKioKICAgICAqIFdoZXRoZXIgYSB0aHJlYWQncyByZWxpZWYgZ3Jvb3ZlIGRyYXdzLiBUaGUgdW5kZXJjdXQgZG9jdW1lbnQgc2hvd3MgaXQgKGl0cyBkZXRhaWwgc3RyaXBzCiAgICAgKiBkbywgYW5kIHRoZSBtYWluIHByb2ZpbGUgbXVzdCBhZ3JlZSk7IHRoZSBXRUFSIGRvY3VtZW50IHBhc3NlcyBmYWxzZSDigJQgaXQgb21pdHMgbWFjaGluaW5nCiAgICAgKiBkZXRhaWwgYnkgcHJvZHVjdCBkZWNpc2lvbiwgdGhlIHNhbWUgcG9zdHVyZSBhcyBpdHMga2V5d2F5LCBibGVuZCBhbmQgbGluZXItc2hvdWxkZXIKICAgICAqIG9taXNzaW9ucyDigJQgc28gYSByZWxpZXZlZCB0aHJlYWQgcHJpbnRzIHRoZXJlIGFzIHRoZSBwbGFpbiBoYXRjaGVkIGVudmVsb3BlLgogICAgICovCiAgICB0aHJlYWRSZWxpZWY6IEJvb2xlYW4gPSB0cnVlLAogICAgLyoqCiAgICAgKiBXb3JuLXByb2ZpbGUgdHJhY2VzIGJ5IGxpbmVyIGlkIChgd2VhckxpbmVyVHJhY2VzYCwgYGdlb20vV2VhclRyYWNlTWF0aC5rdGApOiBhIGxpbmVyIHdpdGgKICAgICAqIGFuIGVudHJ5IGRyYXdzIGl0cyBzdXJmYWNlIGVkZ2VzIGFuZCBmaWxsIHRocm91Z2ggdGhlIG1lYXN1cmVkIGRpYW1ldGVycywgdGhlIGRldGFpbCBzdHJpcCdzCiAgICAgKiBjb25zdHJ1Y3Rpb24gbWFwcGVkIHRocm91Z2ggVEhJUyBwcm9maWxlJ3Mgc2NhbGUsIHNvIHRoZSBtYWluIHByb2ZpbGUgYW5zd2VycyB0aGUgIlRyYWNlCiAgICAgKiBkZXB0aCBleGFnZ2VyYXRpb24iIHNsaWRlciBsaWtlIHRoZSBzdHJpcHMgZG8gKG9uLWRldmljZSByZXBvcnQ6IHRoZSBzbGlkZXIgY2hhbmdlZCBub3RoaW5nCiAgICAgKiBvbiB0aGUgc2hhZnQpLiBFbXB0eSDigJQgZXZlcnkgY2FsbGVyIGJ1dCB0aGUgd2VhciBkb2N1bWVudCDigJQgZHJhd3MgcGxhaW4gY3lsaW5kZXJzLgogICAgICovCiAgICBsaW5lclRyYWNlczogTWFwPFN0cmluZywgTGlzdDxXZWFyVHJhY2VWZXJ0ZXg+PiA9IGVtcHR5TWFwKCksCiAgICAvKioKICAgICAqIFdvcm4tcHJvZmlsZSB0cmFjZXMgYnkgZHJhd24gYm9keS1ydW4gaWQgaW5zaWRlIGl0cyBuYW1lZCB3ZWFyIHpvbmVzIChgd2VhckJvZHlab25lVHJhY2VzYCk6CiAgICAgKiBhIHJ1biB3aXRoIGFuIGVudHJ5IGhhcyBpdHMgc3VyZmFjZSBjbGVhcmVkIGFuZCByZS1zdHJva2VkIHRocm91Z2ggdGhlIG1lYXN1cmVkIGRpYW1ldGVycwogICAgICogdGhlcmUgKFtkcmF3Qm9keVpvbmVUcmFjZV0pLiBFbXB0eSDigJQgZXZlcnkgY2FsbGVyIGJ1dCB0aGUgd2VhciBkb2N1bWVudCDigJQgZHJhd3MgcGxhaW4gcnVucy4KICAgICAqLwogICAgYm9keVpvbmVUcmFjZXM6IE1hcDxTdHJpbmcsIExpc3Q8V2VhclRyYWNlVmVydGV4Pj4gPSBlbXB0eU1hcCgpLAogICAgLyoqCiAgICAgKiBXaGV0aGVyIGEgbG9uZyBib2R5IHJ1biBkcmF3cyBpdHMgY2VudHJlIFMtYnJlYWsuIFRoZSBGaW5hbCB0YWIncyBGdWxsIGxlbmd0aCBiYW5kIHBhc3NlcwogICAgICogZmFsc2Ug4oCUIGl0cyB3aG9sZSBwb2ludCBpcyB0aGUgc2hhZnQgYXQgdHJ1ZSBsZW5ndGgsIHVuYnJva2VuIOKAlCBhbmQgZHJhd3MgZXZlcnkgcnVuIHBsYWluLgogICAgICovCiAgICBicmVha0xvbmdSdW5zOiBCb29sZWFuID0gdHJ1ZSwKICAgIC8qKgogICAgICogQm9keSBydW5zIChieSBkcmF3biBpZCkgdGhlIFtib2R5RmlsbF0gcHJlLXBhc3Mgc2tpcHM6IHRoZSBGdWxsIGxlbmd0aCBiYW5kIHBhaW50cyBpdHMKICAgICAqIGZpYmVyZ2xhc3Mgc2VjdGlvbnMgaXRzZWxmLCB1bmRlciB0aGUgb3V0bGluZXMsIGFuZCBhIGdyZXkgd2FzaCBvdmVyIHRoZW0gd291bGQgbXVkZHkgdGhlCiAgICAgKiBjb2xvdXIuIEVtcHR5IOKAlCBldmVyeSBvdGhlciBjYWxsZXIg4oCUIGZpbGxzIGV2ZXJ5IHJ1bi4KICAgICAqLwogICAgdW5maWxsZWRCb2R5SWRzOiBTZXQ8U3RyaW5nPiA9IGVtcHR5U2V0KCksCikgewogICAgZnVuIGJyayh4MDogRmxvYXQsIHgxOiBGbG9hdCwgcjogRmxvYXQsIHN3OiBGbG9hdCk6IFNpbXBsZUJvZHlCcmVhaz8gPQogICAgICAgIGlmIChicmVha0xvbmdSdW5zKSBzaW1wbGVCb2R5QnJlYWsoeDAsIHgxLCByLCBzdywgZ2VvbVJlY3QpIGVsc2UgbnVsbAogICAgLy8g4pSA4pSAIFNoYWRlIGZpbGxzIGZpcnN0IChkcmF3biB1bmRlciBhbGwgb3V0bGluZXMpIOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgAogICAgYm9keUZpbGw/LmxldCB7IGYgLT4KICAgICAgICBzcGVjLmJvZGllcy5mb3JFYWNoIHsgYiAtPgogICAgICAgICAgICBpZiAoYi5sZW5ndGhNbSA8PSAwZiB8fCBiLmRpYU1tIDw9IDBmIHx8IGIuaWQgaW4gdW5maWxsZWRCb2R5SWRzKSByZXR1cm5AZm9yRWFjaAogICAgICAgICAgICB2YWwgeDAgPSB4QXQoYi5zdGFydEZyb21BZnRNbSk7IHZhbCB4MSA9IHhBdChiLnN0YXJ0RnJvbUFmdE1tICsgYi5sZW5ndGhNbSkKICAgICAgICAgICAgdmFsIHIgPSByUHgoYi5kaWFNbSk7IHZhbCB0b3AgPSBjeSAtIHI7IHZhbCBib3QgPSBjeSArIHIKICAgICAgICAgICAgLy8gQSBicm9rZW4gcnVuIGZpbGxzIGFzIHR3byBzdHVicywgZWFjaCBlbmRpbmcgb24gdGhlIHZlcnkgUyB0aGUgb3V0bGluZSBwYXNzCiAgICAgICAgICAgIC8vIHN0cm9rZXMuIE9uZSByZWN0YW5nbGUgYWNyb3NzIHRoZSB3aG9sZSBydW4gbGFpZCBncmV5IHRocm91Z2ggdGhlIGJyZWFrIGdhcCDigJQKICAgICAgICAgICAgLy8gd2hpY2ggcmVhZHMgYXMgYmFyZSBwYXBlciDigJQgYW5kIHNxdWFyZWQgb2ZmIHRoZSBjdXJ2ZXMgYXQgYm90aCBzdHViIGVuZHMuCiAgICAgICAgICAgIHZhbCBicmsgPSBicmsoeDAsIHgxLCByLCBvdXRsaW5lLnN0cm9rZVdpZHRoKQogICAgICAgICAgICBpZiAoYnJrID09IG51bGwpIHsKICAgICAgICAgICAgICAgIGMuZHJhd1JlY3QoeDAsIHRvcCwgeDEsIGJvdCwgZikKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIGlmIChicmsubGVmdEVuZCA+IHgwKSB7CiAgICAgICAgICAgICAgICAgICAgYy5kcmF3UGF0aChicmVha1N0dWJGaWxsUGF0aCh4MCwgYnJrLmxlZnRFbmQsIHRvcCwgYm90LCBicmsuYW1wbGl0dWRlUHQpLCBmKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgaWYgKHgxID4gYnJrLnJpZ2h0QmVnKSB7CiAgICAgICAgICAgICAgICAgICAgYy5kcmF3UGF0aChicmVha1N0dWJGaWxsUGF0aCh4MSwgYnJrLnJpZ2h0QmVnLCB0b3AsIGJvdCwgYnJrLmFtcGxpdHVkZVB0KSwgZikKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KICAgIHRhcGVyRmlsbD8ubGV0IHsgZiAtPgogICAgICAgIHNwZWMudGFwZXJzLmZvckVhY2ggeyB0IC0+CiAgICAgICAgICAgIGlmICh0Lmxlbmd0aE1tIDw9IDBmIHx8ICh0LnN0YXJ0RGlhTW0gPD0gMGYgJiYgdC5lbmREaWFNbSA8PSAwZikpIHJldHVybkBmb3JFYWNoCiAgICAgICAgICAgIHZhbCBwYXRoID0gUGF0aCgpLmFwcGx5IHsKICAgICAgICAgICAgICAgIG1vdmVUbyh4QXQodC5zdGFydEZyb21BZnRNbSksIGN5IC0gclB4KHQuc3RhcnREaWFNbSkpCiAgICAgICAgICAgICAgICBsaW5lVG8oeEF0KHQuc3RhcnRGcm9tQWZ0TW0gKyB0Lmxlbmd0aE1tKSwgY3kgLSByUHgodC5lbmREaWFNbSkpCiAgICAgICAgICAgICAgICBsaW5lVG8oeEF0KHQuc3RhcnRGcm9tQWZ0TW0gKyB0Lmxlbmd0aE1tKSwgY3kgKyByUHgodC5lbmREaWFNbSkpCiAgICAgICAgICAgICAgICBsaW5lVG8oeEF0KHQuc3RhcnRGcm9tQWZ0TW0pLCBjeSArIHJQeCh0LnN0YXJ0RGlhTW0pKQogICAgICAgICAgICAgICAgY2xvc2UoKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGMuZHJhd1BhdGgocGF0aCwgZikKICAgICAgICB9CiAgICB9CiAgICBsaW5lckZpbGw/LmxldCB7IGYgLT4KICAgICAgICBzcGVjLmxpbmVycy5mb3JFYWNoIHsgbG4gLT4KICAgICAgICAgICAgaWYgKGxuLmxlbmd0aE1tIDw9IDBmIHx8IGxuLm9kTW0gPD0gMGYpIHJldHVybkBmb3JFYWNoCiAgICAgICAgICAgIHZhbCByID0gclB4KGxuLm9kTW0pCiAgICAgICAgICAgIHZhbCB4MCA9IHhBdChsbi5zdGFydEZyb21BZnRNbSk7IHZhbCB4MSA9IHhBdChsbi5zdGFydEZyb21BZnRNbSArIGxuLmxlbmd0aE1tKQogICAgICAgICAgICB2YWwgdmVydHMgPSBsaW5lclRyYWNlc1tsbi5pZF0ub3JFbXB0eSgpCiAgICAgICAgICAgIGlmICh2ZXJ0cy5pc0VtcHR5KCkpIHsKICAgICAgICAgICAgICAgIGMuZHJhd1JlY3QoeDAsIGN5IC0gciwgeDEsIGN5ICsgciwgZikKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIGMuZHJhd1BhdGgodHJhY2VkTGluZXJGaWxsUGF0aCh4MCwgeDEsIGN5LCByLCB2ZXJ0cykgeyBtbSAtPiB4QXQobG4uc3RhcnRGcm9tQWZ0TW0gKyBtbSkgfSwgZikKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KICAgIC8vIEJvZGllcywgd2l0aCBhIGNvbXByZXNzaW9uIGJyZWFrIGluIGFueSBsb25nIHJ1bi4KICAgIHZhbCBjYXBQYWludCA9IFBhaW50KG91dGxpbmUpCiAgICBzcGVjLmJvZGllcy5mb3JFYWNoIHsgYiAtPgogICAgICAgIGlmIChiLmxlbmd0aE1tIDw9IDBmIHx8IGIuZGlhTW0gPD0gMGYpIHJldHVybkBmb3JFYWNoCiAgICAgICAgdmFsIHgwID0geEF0KGIuc3RhcnRGcm9tQWZ0TW0pOyB2YWwgeDEgPSB4QXQoYi5zdGFydEZyb21BZnRNbSArIGIubGVuZ3RoTW0pCiAgICAgICAgdmFsIHIgPSByUHgoYi5kaWFNbSk7IHZhbCB0b3AgPSBjeSAtIHI7IHZhbCBib3QgPSBjeSArIHIKICAgICAgICB2YWwgYnJrID0gYnJrKHgwLCB4MSwgciwgY2FwUGFpbnQuc3Ryb2tlV2lkdGgpCiAgICAgICAgaWYgKGJyayA9PSBudWxsKSB7CiAgICAgICAgICAgIGMuZHJhd0xpbmUoeDAsIHRvcCwgeDEsIHRvcCwgb3V0bGluZSk7IGMuZHJhd0xpbmUoeDAsIGJvdCwgeDEsIGJvdCwgb3V0bGluZSkKICAgICAgICAgICAgYy5kcmF3TGluZSh4MCwgdG9wLCB4MCwgYm90LCBvdXRsaW5lKTsgYy5kcmF3TGluZSh4MSwgdG9wLCB4MSwgYm90LCBvdXRsaW5lKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHZhbCBsRW5kID0gYnJrLmxlZnRFbmQ7IHZhbCByQmVnID0gYnJrLnJpZ2h0QmVnOyB2YWwgYW1wID0gYnJrLmFtcGxpdHVkZVB0CiAgICAgICAgICAgIGMuZHJhd0xpbmUoeDAsIHRvcCwgbEVuZCwgdG9wLCBvdXRsaW5lKTsgYy5kcmF3TGluZSh4MCwgYm90LCBsRW5kLCBib3QsIG91dGxpbmUpCiAgICAgICAgICAgIGMuZHJhd0xpbmUoeDAsIHRvcCwgeDAsIGJvdCwgb3V0bGluZSkKICAgICAgICAgICAgZHJhd0JyZWFrRWRnZShjLCBsRW5kLCB0b3AsIGJvdCwgYW1wLCBjYXBQYWludCwgZXllQXRUb3AgPSBmYWxzZSkKICAgICAgICAgICAgZHJhd0JyZWFrRWRnZShjLCByQmVnLCB0b3AsIGJvdCwgYW1wLCBjYXBQYWludCwgZXllQXRUb3AgPSB0cnVlKQogICAgICAgICAgICBjLmRyYXdMaW5lKHJCZWcsIHRvcCwgeDEsIHRvcCwgb3V0bGluZSk7IGMuZHJhd0xpbmUockJlZywgYm90LCB4MSwgYm90LCBvdXRsaW5lKQogICAgICAgICAgICBjLmRyYXdMaW5lKHgxLCB0b3AsIHgxLCBib3QsIG91dGxpbmUpCiAgICAgICAgfQogICAgICAgIHZhbCB6b25lVmVydHMgPSBib2R5Wm9uZVRyYWNlc1tiLmlkXS5vckVtcHR5KCkKICAgICAgICBpZiAoem9uZVZlcnRzLmlzTm90RW1wdHkoKSkgewogICAgICAgICAgICBkcmF3Qm9keVpvbmVUcmFjZSgKICAgICAgICAgICAgICAgIGMsIHpvbmVWZXJ0cywgeyBtbSAtPiB4QXQoYi5zdGFydEZyb21BZnRNbSArIG1tKSB9LCBjeSwgciwgb3V0bGluZSwKICAgICAgICAgICAgICAgIHBhcGVyID0gUGFpbnQoKS5hcHBseSB7IGNvbG9yID0gQ29sb3IuV0hJVEU7IHN0eWxlID0gUGFpbnRTdHlsZS5GSUxMIH0sCiAgICAgICAgICAgICAgICB2aXNpYmxlWCA9IGJyaz8ubGV0IHsgbGlzdE9mKHgwLi5pdC5sZWZ0RW5kLCBpdC5yaWdodEJlZy4ueDEpIH0sCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICB9CiAgICAvLyBUYXBlcnMg4oCUIHRoZSB0cmFwZXpvaWQsIHNxdWFyZS1mYWNlZCBhdCBib3RoIGVuZHMuCiAgICBzcGVjLnRhcGVycy5mb3JFYWNoIHsgdCAtPgogICAgICAgIGlmICh0Lmxlbmd0aE1tIDw9IDBmIHx8ICh0LnN0YXJ0RGlhTW0gPD0gMGYgJiYgdC5lbmREaWFNbSA8PSAwZikpIHJldHVybkBmb3JFYWNoCiAgICAgICAgdmFsIHgwID0geEF0KHQuc3RhcnRGcm9tQWZ0TW0pOyB2YWwgeDEgPSB4QXQodC5zdGFydEZyb21BZnRNbSArIHQubGVuZ3RoTW0pCiAgICAgICAgdmFsIHRvcDAgPSBjeSAtIHJQeCh0LnN0YXJ0RGlhTW0pOyB2YWwgYm90MCA9IGN5ICsgclB4KHQuc3RhcnREaWFNbSkKICAgICAgICB2YWwgdG9wMSA9IGN5IC0gclB4KHQuZW5kRGlhTW0pOyAgIHZhbCBib3QxID0gY3kgKyByUHgodC5lbmREaWFNbSkKICAgICAgICBjLmRyYXdMaW5lKHgwLCB0b3AwLCB4MSwgdG9wMSwgb3V0bGluZSk7IGMuZHJhd0xpbmUoeDAsIGJvdDAsIHgxLCBib3QxLCBvdXRsaW5lKQogICAgICAgIGMuZHJhd0xpbmUoeDAsIHRvcDAsIHgwLCBib3QwLCBvdXRsaW5lKTsgYy5kcmF3TGluZSh4MSwgdG9wMSwgeDEsIGJvdDEsIG91dGxpbmUpCiAgICB9CiAgICAvLyBMaW5lcnMg4oCUIHN1cmZhY2UgbGluZXMgYXQgb3V0bGluZSB3ZWlnaHQsIGVuZCBmYWNlcyBhdCB0aGUgbGlnaHRlciBkaW0gd2VpZ2h0LgogICAgdmFsIGRpbVBhaW50ID0gUGFpbnQob3V0bGluZSkuYXBwbHkgeyBzdHJva2VXaWR0aCA9IGRpbVN0cm9rZVdpZHRoUHQgfQogICAgc3BlYy5saW5lcnMuZm9yRWFjaCB7IGxuIC0+CiAgICAgICAgaWYgKGxuLmxlbmd0aE1tIDw9IDBmIHx8IGxuLm9kTW0gPD0gMGYpIHJldHVybkBmb3JFYWNoCiAgICAgICAgdmFsIHgwID0geEF0KGxuLnN0YXJ0RnJvbUFmdE1tKTsgdmFsIHgxID0geEF0KGxuLnN0YXJ0RnJvbUFmdE1tICsgbG4ubGVuZ3RoTW0pCiAgICAgICAgdmFsIHIgPSByUHgobG4ub2RNbSk7IHZhbCB0b3AgPSBjeSAtIHI7IHZhbCBib3QgPSBjeSArIHIKICAgICAgICB2YWwgdmVydHMgPSBsaW5lclRyYWNlc1tsbi5pZF0ub3JFbXB0eSgpCiAgICAgICAgaWYgKHZlcnRzLmlzRW1wdHkoKSkgewogICAgICAgICAgICBjLmRyYXdMaW5lKHgwLCB0b3AsIHgxLCB0b3AsIG91dGxpbmUpOyBjLmRyYXdMaW5lKHgwLCBib3QsIHgxLCBib3QsIG91dGxpbmUpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgLy8gSW5zaWRlIGEgdHJhY2VkIHdlYXIgYmFuZCB0aGUgZWRnZXMgZGlwIHRocm91Z2ggdGhlIG1lYXN1cmVkIGRpYW1ldGVycywgbWlycm9yZWQKICAgICAgICAgICAgLy8gYWJvdXQgdGhlIGNlbnRyZWxpbmUg4oCUIHRoZSBkZXRhaWwgc3RyaXAncyBvd24gZWRnZSBjb25zdHJ1Y3Rpb24uCiAgICAgICAgICAgIHZhbCB4QXRMb2NhbDogKEZsb2F0KSAtPiBGbG9hdCA9IHsgbW0gLT4geEF0KGxuLnN0YXJ0RnJvbUFmdE1tICsgbW0pIH0KICAgICAgICAgICAgYy5kcmF3UGF0aCh0cmFjZWRMaW5lckVkZ2VQYXRoKHgwLCB4MSwgdG9wLCAxZiwgciwgdmVydHMsIHhBdExvY2FsKSwgb3V0bGluZSkKICAgICAgICAgICAgYy5kcmF3UGF0aCh0cmFjZWRMaW5lckVkZ2VQYXRoKHgwLCB4MSwgYm90LCAtMWYsIHIsIHZlcnRzLCB4QXRMb2NhbCksIG91dGxpbmUpCiAgICAgICAgfQogICAgICAgIGMuZHJhd0xpbmUoeDAsIHRvcCwgeDAsIGJvdCwgZGltUGFpbnQpOyBjLmRyYXdMaW5lKHgxLCB0b3AsIHgxLCBib3QsIGRpbVBhaW50KQogICAgfQogICAgLy8gVGhyZWFkcyDigJQgb3V0bGluZSBlbnZlbG9wZSArIHNsYW50ZWQgaGF0Y2ggc28gdGhlIG1hY2hpbmlzdCBrbm93cyB0aGUgem9uZSBpcyB0aHJlYWRlZCwKICAgIC8vIGFuZCB0aGUgcmVsaWVmIGdyb292ZSB3aGVyZSBvbmUgaXMgc2V0ICh0aGUgT05FIHNoYXJlZCBbZHJhd1RocmVhZFBkZl0pLgogICAgdmFsIGhhdGNoUGFpbnQgPSBQYWludChvdXRsaW5lKS5hcHBseSB7IHN0cm9rZVdpZHRoID0gZGltU3Ryb2tlV2lkdGhQdCAqIDAuNmY7IGFscGhhID0gMTYwIH0KICAgIHNwZWMudGhyZWFkcy5mb3JFYWNoIHsgdGggLT4gZHJhd1RocmVhZFBkZihjLCB0aCwgY3ksIHhBdCwgclB4LCBvdXRsaW5lLCBoYXRjaFBhaW50LCByZWxpZWYgPSB0aHJlYWRSZWxpZWYpIH0KICAgIC8vIENvdXBsZXIgYm9sdCBzbG90cyDigJQgcmVmZXJlbmNlIGN1dG91dHMsIHNhbWUgYXMgdGhlIG1haW4gc2NoZW1hdGljLgogICAgdmFsIHNsb3RGaWxsID0gUGFpbnQob3V0bGluZSkuYXBwbHkgeyBzdHlsZSA9IFBhaW50U3R5bGUuRklMTDsgYWxwaGEgPSA0MCB9CiAgICBkcmF3Q291cGxlckJvbHRTbG90cyhjLCBzcGVjLmNvdXBsZXJCb2x0U2xvdHMsIHNwZWMsIGN5LCB4QXQsIHJQeCwgb3V0bGluZSwgc2xvdEZpbGwpCn0KCi8qKgogKiBUaGUgZHJhd24gUy1icmVhayBnYXBzIG9mIFtzcGVjXSdzIGJvZHkgcnVucyBvbiBhIHNpbXBsZSBwcm9maWxlIOKAlCBleGFjdGx5IHRoZSBnYXBzCiAqIFtkcmF3U2ltcGxlU2hhZnRQcm9maWxlXSBjdXRzIHdoZW4gaGFuZGVkIHRoZSBzYW1lIGFyZ3VtZW50cyAoW3NpbXBsZUJvZHlCcmVha10sIHRoZSBvbmUKICogZGVjaXNpb24pLiBUaGUgd2VhciBzaGVldCBzdG9wcyBhIGJvZHkncyB3ZWFyIGJhbmQgYXQgZWFjaCBzaWRlIG9mIHRoZW06IHRoZSBnYXAgaXMgYmFyZSBwYXBlci4KICovCmludGVybmFsIGZ1biBzaW1wbGVQcm9maWxlQm9keUJyZWFrR2Fwc1goCiAgICBzcGVjOiBTaGFmdFNwZWMsCiAgICB4QXQ6IChGbG9hdCkgLT4gRmxvYXQsCiAgICByUHg6IChGbG9hdCkgLT4gRmxvYXQsCiAgICBzdHJva2VXaWR0aFB0OiBGbG9hdCwKICAgIGdlb21SZWN0OiBSZWN0RiwKKTogTGlzdDxDbG9zZWRGbG9hdGluZ1BvaW50UmFuZ2U8RmxvYXQ+PiA9IHNwZWMuYm9kaWVzLm1hcE5vdE51bGwgeyBiIC0+CiAgICBpZiAoYi5sZW5ndGhNbSA8PSAwZiB8fCBiLmRpYU1tIDw9IDBmKSByZXR1cm5AbWFwTm90TnVsbCBudWxsCiAgICB2YWwgYnJrID0gc2ltcGxlQm9keUJyZWFrKAogICAgICAgIHhBdChiLnN0YXJ0RnJvbUFmdE1tKSwgeEF0KGIuc3RhcnRGcm9tQWZ0TW0gKyBiLmxlbmd0aE1tKSwgclB4KGIuZGlhTW0pLCBzdHJva2VXaWR0aFB0LCBnZW9tUmVjdCwKICAgICkgPzogcmV0dXJuQG1hcE5vdE51bGwgbnVsbAogICAgYnJrLmxlZnRFbmQuLmJyay5yaWdodEJlZwp9CgovKiogV2hlcmUgYSBzaW1wbGUtcHJvZmlsZSBib2R5IHJ1bidzIGJyZWFrIHBhaXIgbGFuZHM7IG51bGwgd2hlbiB0aGUgcnVuIHByaW50cyBwbGFpbi4gKi8KcHJpdmF0ZSBkYXRhIGNsYXNzIFNpbXBsZUJvZHlCcmVhayh2YWwgbGVmdEVuZDogRmxvYXQsIHZhbCByaWdodEJlZzogRmxvYXQsIHZhbCBhbXBsaXR1ZGVQdDogRmxvYXQpCgovKioKICogVGhlIGNlbnRyZSBicmVhayBmb3Igb25lIGJvZHkgcnVuIG9mIHRoZSBzaW1wbGUgcHJvZmlsZSDigJQgT05FIGRlcml2YXRpb24sIHJlYWQgYnkgdGhlIHNoYWRlLWZpbGwKICogcHJlLXBhc3MgQU5EIGJ5IHRoZSBvdXRsaW5lIHBhc3MgYmVsb3cgaXQuIFRoZSB0d28gcGFzc2VzIGFyZSBzZXBhcmF0ZWQgKGFsbCBmaWxscyBnbyB1bmRlciBhbGwKICogb3V0bGluZXMsIHNvIGEgbGluZXIncyBzaGFkZSBsYW5kcyBvdmVyIGEgYm9keSdzKSwgd2hpY2ggaXMgZXhhY3RseSB3aHkgdGhlIGJyZWFrIGdlb21ldHJ5IGhhcyB0bwogKiBjb21lIGZyb20gYSBzaW5nbGUgcGxhY2U6IGEgc3R1YidzIGZpbGwgYm91bmRhcnkgYW5kIHRoZSBTIGRyYXduIG9uIGl0IGNhbm5vdCBvdGhlcndpc2UgYmUga2VwdAogKiBpbiBzdGVwLiBUaGVzZSBzaGVldHMgZHJhdyBhdCBvbmUgZmxhdCBzY2FsZSwgc28gYSBydW4gYnJlYWtzIG9uIGRyYXduIGxlbmd0aCBhbG9uZS4KICovCnByaXZhdGUgZnVuIHNpbXBsZUJvZHlCcmVhaygKICAgIHgwOiBGbG9hdCwKICAgIHgxOiBGbG9hdCwKICAgIHI6IEZsb2F0LAogICAgc3Ryb2tlV2lkdGhQdDogRmxvYXQsCiAgICBnZW9tUmVjdDogUmVjdEYsCik6IFNpbXBsZUJvZHlCcmVhaz8gewogICAgdmFsIGxlblB0ID0gYWJzKHgxIC0geDApCiAgICBpZiAobGVuUHQgPCBDT01QUkVTU19UUklHR0VSX1BUKSByZXR1cm4gbnVsbAogICAgdmFsIChnYXAsIGFtcCkgPSBicmVha1BhaXJMYXlvdXQoCiAgICAgICAgcnVuTGVuUHQgPSBsZW5QdCwKICAgICAgICBkZXNpcmVkQW1wbGl0dWRlUHQgPSByICogMC42ZiwKICAgICAgICBzdHJva2VXaWR0aFB0ID0gc3Ryb2tlV2lkdGhQdCwKICAgICkKICAgIHZhbCBtaWQgPSAoeDAgKyB4MSkgKiAwLjVmCiAgICB2YWwgaGFsZiA9IGdhcCAqIDAuNWYKICAgIHJldHVybiBTaW1wbGVCb2R5QnJlYWsoCiAgICAgICAgbGVmdEVuZCA9IChtaWQgLSBoYWxmKS5jb2VyY2VJbihnZW9tUmVjdC5sZWZ0LCBnZW9tUmVjdC5yaWdodCksCiAgICAgICAgcmlnaHRCZWcgPSAobWlkICsgaGFsZikuY29lcmNlSW4oZ2VvbVJlY3QubGVmdCwgZ2VvbVJlY3QucmlnaHQpLAogICAgICAgIGFtcGxpdHVkZVB0ID0gYW1wLAogICAgKQp9CgovKioKICogT25lIHdob2xlIHRocmVhZCBvbiBhIFBERiBzaGVldCDigJQgdGhlIE9ORSB0aHJlYWQgcGFzcyB0aGUgc2NoZW1hdGljIChgZHJhd1RocmVhZHNgKSwgdGhlCiAqIHJ1bm91dC9jb25zb2xpZGF0ZWQgcHJvZmlsZSBhbmQgdGhpcyBzaW1wbGUgcHJvZmlsZSBhbGwgY2FsbCwgc28gYSB0aHJlYWQgKHJlbGlldmVkIG9yIG5vdCkKICogcHJpbnRzIHBpeGVsLWlkZW50aWNhbGx5IG9uIGV2ZXJ5IHNoZWV0IChgVGhyZWFkSGF0Y2hQYXJpdHlUZXN0YCkuIFRoZSBzcGFuIHNwbGl0cyB0aHJvdWdoCiAqIGBnZW9tL1RocmVhZFJlbGllZk1hdGgua3RgOgogKiAtIHRoZSBoYXRjaCBhbmQgdGhlIG1ham9yLcOYIGVudmVsb3BlICh0b3AvYm90dG9tIGxpbmVzICsgYm90aCBlbmQgZmFjZXMpIGNvdmVyIHRoZSBIQVRDSCBzcGFuCiAqICAgb25seSDigJQgdGhlIGVudmVsb3BlJ3MgZmFjZSBvbiB0aGUgcmVsaWVmIHNpZGUgaXMgdGhlIGZ1bGwtaGVpZ2h0IHN0ZXAgZnJvbSB0aGUgZ3Jvb3ZlIHVwIHRvCiAqICAgdGhlIG1ham9yIGRpYW1ldGVyOwogKiAtIHRoZSByZWxpZWYgZHJhd3MgYXMgYSByZWR1Y2VkIHJlY3RhbmdsZTogdG9wL2JvdHRvbSBsaW5lcyBhdCB0aGUgcmVsaWVmIHJhZGl1cywgbm8gaGF0Y2gsIGFuZAogKiAgIGF0IHRoZSBzaG91bGRlciBlbmQgdGhlIHRocmVhZCdzIG93biBmYWNlIHNwYW5zIHRoZSByZWxpZWYgw5ggb25seSDigJQgdGhlIG5laWdoYm91cmluZyBib2R5IG9yCiAqICAgdGFwZXIgZHJhd3MgaXRzIG93biBsYXJnZXIgZmFjZSB0aGVyZSwgc28gdGhlIHNpbGhvdWV0dGUgc3RlcHMgZG93biBpbnRvIHRoZSBncm9vdmUgYW5kIHRoZQogKiAgIHNob3VsZGVyIGZhY2UgYmVsb25ncyB0byB0aGUgc2hvdWxkZXIuIEEgcmVsaWVmIHRoYXQgdGFrZXMgdGhlIHdob2xlIHRocmVhZCBjbG9zZXMgaXRzIG90aGVyCiAqICAgZW5kIGF0IHRoZSByZWxpZWYgw5ggdG9vLgogKiBObyBoaWRkZW4gbGluZXM6IHRoZSBzdGVwIGlzIGEgdmlzaWJsZSBzaWxob3VldHRlLiBXaXRoIFtyZWxpZWZdIGZhbHNlICh0aGUgd2VhciBkb2N1bWVudCkKICogdGhlIGdyb292ZSBpcyBpZ25vcmVkIGFuZCB0aGUgd2hvbGUgc3RvcmVkIHNwYW4gcHJpbnRzIGFzIHRoZSBwbGFpbiBoYXRjaGVkIGVudmVsb3BlLgogKi8KaW50ZXJuYWwgZnVuIGRyYXdUaHJlYWRQZGYoCiAgICBjOiBDYW52YXMsCiAgICB0aDogVGhyZWFkcywKICAgIGN5OiBGbG9hdCwKICAgIHhBdDogKEZsb2F0KSAtPiBGbG9hdCwKICAgIHJQeDogKEZsb2F0KSAtPiBGbG9hdCwKICAgIG91dGxpbmU6IFBhaW50LAogICAgaGF0Y2hQYWludDogUGFpbnQsCiAgICByZWxpZWY6IEJvb2xlYW4gPSB0cnVlLAopIHsKICAgIGlmICh0aC5sZW5ndGhNbSA8PSAwZiB8fCB0aC5tYWpvckRpYU1tIDw9IDBmKSByZXR1cm4KICAgIHZhbCByID0gclB4KHRoLm1ham9yRGlhTW0pOyB2YWwgdG9wID0gY3kgLSByOyB2YWwgYm90ID0gY3kgKyByCiAgICB2YWwgcGxhaW4gPSBpZiAocmVsaWVmKSB0aCBlbHNlIHRoLmNvcHkocmVsaWVmTGVuTW0gPSAwZiwgcmVsaWVmRGlhTW0gPSAwZikKICAgIHZhbCBoYXRjaCA9IHBsYWluLmhhdGNoU3BhbigpCiAgICBoYXRjaD8ubGV0IHsgaHMgLT4KICAgICAgICB2YWwgeDAgPSB4QXQoaHMuc3RhcnRNbSk7IHZhbCB4MSA9IHhBdChocy5lbmRNbSkKICAgICAgICBkcmF3VGhyZWFkSGF0Y2goYywgbWluKHgwLCB4MSksIG1heCh4MCwgeDEpLCB0b3AsIGJvdCwgaGF0Y2hQYWludCwgdGgpCiAgICAgICAgLy8gRW52ZWxvcGUgb24gdG9wIG9mIHRoZSBoYXRjaAogICAgICAgIGMuZHJhd0xpbmUoeDAsIHRvcCwgeDEsIHRvcCwgb3V0bGluZSk7IGMuZHJhd0xpbmUoeDAsIGJvdCwgeDEsIGJvdCwgb3V0bGluZSkKICAgICAgICBjLmRyYXdMaW5lKHgwLCB0b3AsIHgwLCBib3QsIG91dGxpbmUpOyBjLmRyYXdMaW5lKHgxLCB0b3AsIHgxLCBib3QsIG91dGxpbmUpCiAgICB9CiAgICBwbGFpbi5yZWxpZWZTcGFuKCk/LmxldCB7IHJzIC0+CiAgICAgICAgdmFsIHgwID0geEF0KHJzLnN0YXJ0TW0pOyB2YWwgeDEgPSB4QXQocnMuZW5kTW0pCiAgICAgICAgdmFsIHJyID0gclB4KHJzLmRpYU1tKQogICAgICAgIGMuZHJhd0xpbmUoeDAsIGN5IC0gcnIsIHgxLCBjeSAtIHJyLCBvdXRsaW5lKTsgYy5kcmF3TGluZSh4MCwgY3kgKyByciwgeDEsIGN5ICsgcnIsIG91dGxpbmUpCiAgICAgICAgdmFsIHhzID0geEF0KHJzLnNob3VsZGVyRW5kTW0odGgucmVsaWVmQXRBZnQpKQogICAgICAgIGMuZHJhd0xpbmUoeHMsIGN5IC0gcnIsIHhzLCBjeSArIHJyLCBvdXRsaW5lKQogICAgICAgIGlmIChoYXRjaCA9PSBudWxsKSB7CiAgICAgICAgICAgIHZhbCB4byA9IGlmICh0aC5yZWxpZWZBdEFmdCkgeDEgZWxzZSB4MAogICAgICAgICAgICBjLmRyYXdMaW5lKHhvLCBjeSAtIHJyLCB4bywgY3kgKyByciwgb3V0bGluZSkKICAgICAgICB9CiAgICB9Cn0KCi8qKgogKiBTbGFudGVkIGhhdGNoIGNsaXBwZWQgdG8gYFt4MCx4MV0gw5cgW3RvcCxib3RdYCDigJQgdGhlIHRocmVhZGVkLXpvbmUgbWFyayBmb3IgW3RocmVhZF0sIHdob3NlCiAqIGZ1bGwgZHJhd24gaGVpZ2h0IGlzIGBib3Qg4oiSIHRvcGA6IHN0cm9rZXMgc3BhY2VkIGJ5IHRoZSB0aHJlYWQncyBvd24gcGl0Y2ggYXQgdGhhdCBkcmF3bgogKiBoZWlnaHQncyBkaWFtZXRyYWwgc2NhbGUsIHRoaW5uZWQgYnkgdGhlIGFwcC13aWRlIGRlbnNpdHkgKFt0aHJlYWRIYXRjaFNwYWNpbmddLAogKiBbVGhyZWFkSGF0Y2hTdHlsZS5kZW5zaXR5XSksIGFuZCBsZWFuaW5nIGJ5IGl0cyBvd24gcGl0Y2ggb3ZlciBpdHMgb3duIGRpYW1ldGVyIGF0IHRoZQogKiBhcHAtd2lkZSBzbGFudCBmYWN0b3IgKFt0aHJlYWRIYXRjaExlYW5dLCBbVGhyZWFkSGF0Y2hTdHlsZS5zbGFudF0pLiBUaGUgT05FIHJlY2lwZSBldmVyeQogKiBzaGVldCBoYXRjaGVzIGEgdGhyZWFkIHdpdGgsIHNvIHRoZSBzYW1lIHRocmVhZCBwcmludHMgaWRlbnRpY2FsbHkgb24gYWxsIG9mIHRoZW0uIFNoYXJlZAogKiB3aXRoIHRoZSB1bmRlcmN1dCBzaGVldCdzIGRldGFpbCBzdHJpcHMsIHdoaWNoIGhhdGNoIGEgd2luZG93LWNsaXBwZWQgc2xpY2Ugb2YgdGhlIHNhbWUgdGhyZWFkLgogKi8KaW50ZXJuYWwgZnVuIGRyYXdUaHJlYWRIYXRjaCgKICAgIGM6IENhbnZhcywgeDA6IEZsb2F0LCB4MTogRmxvYXQsIHRvcDogRmxvYXQsIGJvdDogRmxvYXQsIHBhaW50OiBQYWludCwgdGhyZWFkOiBUaHJlYWRzLAopIHsKICAgIGRyYXdUaHJlYWRIYXRjaFN0cm9rZXMoCiAgICAgICAgYywgeDAsIHgxLCB0b3AsIGJvdCwgcGFpbnQsCiAgICAgICAgc3BhY2luZ1B0ID0gdGhyZWFkSGF0Y2hTcGFjaW5nKGJvdCAtIHRvcCwgdGhyZWFkLnBpdGNoTW0sIHRocmVhZC5tYWpvckRpYU1tLCBUaHJlYWRIYXRjaFN0eWxlLmRlbnNpdHkpLAogICAgICAgIGxlYW4gPSB0aHJlYWRIYXRjaExlYW4odGhyZWFkLnBpdGNoTW0sIHRocmVhZC5tYWpvckRpYU1tLCBUaHJlYWRIYXRjaFN0eWxlLnNsYW50KSwKICAgICkKfQoKLyoqIFRoZSBoYXRjaCBzdHJva2VzIHRoZW1zZWx2ZXM6IGZ1bGwtYmFuZCBsaW5lcyBhdCBydW4vcmlzZSBbbGVhbl0sIFtzcGFjaW5nUHRdIGFwYXJ0LCBjbGlwcGVkLiAqLwppbnRlcm5hbCBmdW4gZHJhd1RocmVhZEhhdGNoU3Ryb2tlcygKICAgIGM6IENhbnZhcywgeDA6IEZsb2F0LCB4MTogRmxvYXQsIHRvcDogRmxvYXQsIGJvdDogRmxvYXQsIHBhaW50OiBQYWludCwgc3BhY2luZ1B0OiBGbG9hdCwgbGVhbjogRmxvYXQsCikgewogICAgaWYgKHgxIDw9IHgwIHx8IGJvdCA8PSB0b3AgfHwgc3BhY2luZ1B0IDw9IDBmKSByZXR1cm4KICAgIHZhbCBzYXZlZCA9IGMuc2F2ZSgpCiAgICBjLmNsaXBSZWN0KHgwLCB0b3AsIHgxLCBib3QpCiAgICB2YWwgcnVuID0gdGhyZWFkSGF0Y2hSdW4oYm90IC0gdG9wLCBsZWFuKQogICAgdmFyIGh4ID0geDAgLSBydW4KICAgIHdoaWxlIChoeCA8PSB4MSkgewogICAgICAgIGMuZHJhd0xpbmUoaHgsIGJvdCwgaHggKyBydW4sIHRvcCwgcGFpbnQpCiAgICAgICAgaHggKz0gc3BhY2luZ1B0CiAgICB9CiAgICBjLnJlc3RvcmVUb0NvdW50KHNhdmVkKQp9CgovKioKICogQSB0cmFjZWQgbGluZXIncyBmaWxsOiB0aGUgY2xvc2VkIHBvbHlnb24gYmV0d2VlbiB0aGUgdHJhY2VkIFRPUCBlZGdlIChsZWZ04oaScmlnaHQpIGFuZCB0aGUKICogdHJhY2VkIEJPVFRPTSBlZGdlIChyaWdodOKGkmxlZnQpLCBib3RoIGZyb20gdGhlIE9ORSBzZXF1ZW5jZWQgdmVydGV4IHJ1biDigJQgdGhlIHN0cmlwJ3MKICogYHRyYWNlZEJhbmRGaWxsUGF0aGAgcG9zdHVyZSBhcHBsaWVkIHRvIHRoZSB3aG9sZSBsaW5lciwgc28gZmlsbCBhbmQgc3Ryb2tlIGJpdGUgdG9nZXRoZXIuCiAqLwppbnRlcm5hbCBmdW4gdHJhY2VkTGluZXJGaWxsUGF0aCgKICAgIGxlZnRQdDogRmxvYXQsCiAgICByaWdodFB0OiBGbG9hdCwKICAgIGN5OiBGbG9hdCwKICAgIHJhZGl1c1B0OiBGbG9hdCwKICAgIHZlcnRzOiBMaXN0PFdlYXJUcmFjZVZlcnRleD4sCiAgICB4QXRMb2NhbE1tOiAoRmxvYXQpIC0+IEZsb2F0LAopOiBQYXRoID0gUGF0aCgpLmFwcGx5IHsKICAgIG1vdmVUbyhsZWZ0UHQsIGN5IC0gcmFkaXVzUHQpCiAgICB2ZXJ0cy5mb3JFYWNoIHsgdiAtPiBsaW5lVG8oeEF0TG9jYWxNbSh2LmxvY2FsTW0pLCBjeSAtIHJhZGl1c1B0ICsgdi5kZXB0aEZyYWMgKiByYWRpdXNQdCkgfQogICAgbGluZVRvKHJpZ2h0UHQsIGN5IC0gcmFkaXVzUHQpCiAgICBsaW5lVG8ocmlnaHRQdCwgY3kgKyByYWRpdXNQdCkKICAgIGZvciAoaSBpbiB2ZXJ0cy5pbmRpY2VzLnJldmVyc2VkKCkpIHsKICAgICAgICB2YWwgdiA9IHZlcnRzW2ldCiAgICAgICAgbGluZVRvKHhBdExvY2FsTW0odi5sb2NhbE1tKSwgY3kgKyByYWRpdXNQdCAtIHYuZGVwdGhGcmFjICogcmFkaXVzUHQpCiAgICB9CiAgICBsaW5lVG8obGVmdFB0LCBjeSArIHJhZGl1c1B0KQogICAgY2xvc2UoKQp9Cg==
+package com.android.shaftschematic.pdf
+
+import com.android.shaftschematic.gfx.alpha
+import com.android.shaftschematic.gfx.Canvas
+import com.android.shaftschematic.gfx.Color
+import com.android.shaftschematic.gfx.color
+import com.android.shaftschematic.gfx.left
+import com.android.shaftschematic.gfx.Paint
+import com.android.shaftschematic.gfx.PaintStyle
+import com.android.shaftschematic.gfx.Path
+import com.android.shaftschematic.gfx.RectF
+import com.android.shaftschematic.gfx.right
+import com.android.shaftschematic.gfx.strokeWidth
+import com.android.shaftschematic.gfx.style
+import com.android.shaftschematic.gfx.top
+import com.android.shaftschematic.geom.hatchSpan
+import com.android.shaftschematic.geom.reliefSpan
+import com.android.shaftschematic.geom.shoulderEndMm
+import com.android.shaftschematic.geom.threadHatchLean
+import com.android.shaftschematic.geom.threadHatchRun
+import com.android.shaftschematic.geom.threadHatchSpacing
+import com.android.shaftschematic.geom.WearTraceVertex
+import com.android.shaftschematic.model.ShaftSpec
+import com.android.shaftschematic.model.Threads
+import com.android.shaftschematic.util.ThreadHatchStyle
+import kotlin.math.abs
+import kotlin.math.max
+import kotlin.math.min
+
+// ──────────────────────────────────────────────────────────────────────────────
+// The SIMPLE whole-shaft profile — ONE implementation shared by the wear document
+// and the undercut document.
+//
+// "Simple" means: square faces, no keyways, no body blends or seal areas, no machining
+// detail. For the WEAR document that is a standing product decision — it "omits machining
+// detail by product decision", the same posture as its keyway omission. The UNDERCUT
+// document merely draws the same simple profile TODAY and is deliberately free to grow
+// machining detail later (on-device ruling: blends stay allowed there in case they are
+// ever needed) — growing them means giving that sheet its own richer pass or extending
+// this one behind a caller switch, never quietly upgrading the wear document with it.
+//
+// Both sheets draw this profile at ONE flat pt/mm (no compression solve, no
+// foreshortening budget), so a long body run breaks purely on drawn length
+// (COMPRESS_TRIGGER_PT) — never on the user's "Body S-break" compression threshold,
+// which exists to expose hidden foreshortening these two sheets do not do. That, plus
+// the absence of blends and of protected keyway windows, is why this stays separate
+// from drawBodyRunsWithBreaks (the schematic / consolidated-sheet body pass): the fills
+// here also come from the pre-pass below, so the run loop paints no fill of its own.
+// ──────────────────────────────────────────────────────────────────────────────
+
+/**
+ * Draws the whole shaft — shade fills, bodies (with a center break in a long run),
+ * tapers, liners, threaded zones, and the reference coupler bolt slots — into the band
+ * centred on [cy], mapping mm to points through [xAt] / [rPx].
+ *
+ * @param spec     The DRAWN spec (`withResolvedBodies` already applied by the caller).
+ * @param geomRect The profile band; a break gap is clamped inside it.
+ * @param dimStrokeWidthPt Stroke weight for the sheet's secondary lines — the liner end
+ *        faces, and (× 0.6) the thread hatch. Both callers pass their dim weight as a
+ *        ratio of the (already thickness-scaled) outline weight, so Settings → "Line
+ *        thickness" reaches these strokes on both sheets; the parameter stays because
+ *        each sheet's ratio rides its own private constants.
+ */
+fun drawSimpleShaftProfile(
+    c: Canvas,
+    spec: ShaftSpec,
+    cy: Float,
+    outline: Paint,
+    geomRect: RectF,
+    xAt: (Float) -> Float,
+    rPx: (Float) -> Float,
+    bodyFill: Paint?,
+    taperFill: Paint?,
+    linerFill: Paint?,
+    dimStrokeWidthPt: Float,
+    /**
+     * Whether a thread's relief groove draws. The undercut document shows it (its detail strips
+     * do, and the main profile must agree); the WEAR document passes false — it omits machining
+     * detail by product decision, the same posture as its keyway, blend and liner-shoulder
+     * omissions — so a relieved thread prints there as the plain hatched envelope.
+     */
+    threadRelief: Boolean = true,
+    /**
+     * Worn-profile traces by liner id (`wearLinerTraces`, `geom/WearTraceMath.kt`): a liner with
+     * an entry draws its surface edges and fill through the measured diameters, the detail strip's
+     * construction mapped through THIS profile's scale, so the main profile answers the "Trace
+     * depth exaggeration" slider like the strips do (on-device report: the slider changed nothing
+     * on the shaft). Empty — every caller but the wear document — draws plain cylinders.
+     */
+    linerTraces: Map<String, List<WearTraceVertex>> = emptyMap(),
+    /**
+     * Worn-profile traces by drawn body-run id inside its named wear zones (`wearBodyZoneTraces`):
+     * a run with an entry has its surface cleared and re-stroked through the measured diameters
+     * there ([drawBodyZoneTrace]). Empty — every caller but the wear document — draws plain runs.
+     */
+    bodyZoneTraces: Map<String, List<WearTraceVertex>> = emptyMap(),
+    /**
+     * Whether a long body run draws its centre S-break. The Final tab's Full length band passes
+     * false — its whole point is the shaft at true length, unbroken — and draws every run plain.
+     */
+    breakLongRuns: Boolean = true,
+    /**
+     * Body runs (by drawn id) the [bodyFill] pre-pass skips: the Full length band paints its
+     * fiberglass sections itself, under the outlines, and a grey wash over them would muddy the
+     * colour. Empty — every other caller — fills every run.
+     */
+    unfilledBodyIds: Set<String> = emptySet(),
+) {
+    fun brk(x0: Float, x1: Float, r: Float, sw: Float): SimpleBodyBreak? =
+        if (breakLongRuns) simpleBodyBreak(x0, x1, r, sw, geomRect) else null
+    // ── Shade fills first (drawn under all outlines) ──────────────────────
+    bodyFill?.let { f ->
+        spec.bodies.forEach { b ->
+            if (b.lengthMm <= 0f || b.diaMm <= 0f || b.id in unfilledBodyIds) return@forEach
+            val x0 = xAt(b.startFromAftMm); val x1 = xAt(b.startFromAftMm + b.lengthMm)
+            val r = rPx(b.diaMm); val top = cy - r; val bot = cy + r
+            // A broken run fills as two stubs, each ending on the very S the outline pass
+            // strokes. One rectangle across the whole run laid grey through the break gap —
+            // which reads as bare paper — and squared off the curves at both stub ends.
+            val brk = brk(x0, x1, r, outline.strokeWidth)
+            if (brk == null) {
+                c.drawRect(x0, top, x1, bot, f)
+            } else {
+                if (brk.leftEnd > x0) {
+                    c.drawPath(breakStubFillPath(x0, brk.leftEnd, top, bot, brk.amplitudePt), f)
+                }
+                if (x1 > brk.rightBeg) {
+                    c.drawPath(breakStubFillPath(x1, brk.rightBeg, top, bot, brk.amplitudePt), f)
+                }
+            }
+        }
+    }
+    taperFill?.let { f ->
+        spec.tapers.forEach { t ->
+            if (t.lengthMm <= 0f || (t.startDiaMm <= 0f && t.endDiaMm <= 0f)) return@forEach
+            val path = Path().apply {
+                moveTo(xAt(t.startFromAftMm), cy - rPx(t.startDiaMm))
+                lineTo(xAt(t.startFromAftMm + t.lengthMm), cy - rPx(t.endDiaMm))
+                lineTo(xAt(t.startFromAftMm + t.lengthMm), cy + rPx(t.endDiaMm))
+                lineTo(xAt(t.startFromAftMm), cy + rPx(t.startDiaMm))
+                close()
+            }
+            c.drawPath(path, f)
+        }
+    }
+    linerFill?.let { f ->
+        spec.liners.forEach { ln ->
+            if (ln.lengthMm <= 0f || ln.odMm <= 0f) return@forEach
+            val r = rPx(ln.odMm)
+            val x0 = xAt(ln.startFromAftMm); val x1 = xAt(ln.startFromAftMm + ln.lengthMm)
+            val verts = linerTraces[ln.id].orEmpty()
+            if (verts.isEmpty()) {
+                c.drawRect(x0, cy - r, x1, cy + r, f)
+            } else {
+                c.drawPath(tracedLinerFillPath(x0, x1, cy, r, verts) { mm -> xAt(ln.startFromAftMm + mm) }, f)
+            }
+        }
+    }
+    // Bodies, with a compression break in any long run.
+    val capPaint = Paint(outline)
+    spec.bodies.forEach { b ->
+        if (b.lengthMm <= 0f || b.diaMm <= 0f) return@forEach
+        val x0 = xAt(b.startFromAftMm); val x1 = xAt(b.startFromAftMm + b.lengthMm)
+        val r = rPx(b.diaMm); val top = cy - r; val bot = cy + r
+        val brk = brk(x0, x1, r, capPaint.strokeWidth)
+        if (brk == null) {
+            c.drawLine(x0, top, x1, top, outline); c.drawLine(x0, bot, x1, bot, outline)
+            c.drawLine(x0, top, x0, bot, outline); c.drawLine(x1, top, x1, bot, outline)
+        } else {
+            val lEnd = brk.leftEnd; val rBeg = brk.rightBeg; val amp = brk.amplitudePt
+            c.drawLine(x0, top, lEnd, top, outline); c.drawLine(x0, bot, lEnd, bot, outline)
+            c.drawLine(x0, top, x0, bot, outline)
+            drawBreakEdge(c, lEnd, top, bot, amp, capPaint, eyeAtTop = false)
+            drawBreakEdge(c, rBeg, top, bot, amp, capPaint, eyeAtTop = true)
+            c.drawLine(rBeg, top, x1, top, outline); c.drawLine(rBeg, bot, x1, bot, outline)
+            c.drawLine(x1, top, x1, bot, outline)
+        }
+        val zoneVerts = bodyZoneTraces[b.id].orEmpty()
+        if (zoneVerts.isNotEmpty()) {
+            drawBodyZoneTrace(
+                c, zoneVerts, { mm -> xAt(b.startFromAftMm + mm) }, cy, r, outline,
+                paper = Paint().apply { color = Color.WHITE; style = PaintStyle.FILL },
+                visibleX = brk?.let { listOf(x0..it.leftEnd, it.rightBeg..x1) },
+            )
+        }
+    }
+    // Tapers — the trapezoid, square-faced at both ends.
+    spec.tapers.forEach { t ->
+        if (t.lengthMm <= 0f || (t.startDiaMm <= 0f && t.endDiaMm <= 0f)) return@forEach
+        val x0 = xAt(t.startFromAftMm); val x1 = xAt(t.startFromAftMm + t.lengthMm)
+        val top0 = cy - rPx(t.startDiaMm); val bot0 = cy + rPx(t.startDiaMm)
+        val top1 = cy - rPx(t.endDiaMm);   val bot1 = cy + rPx(t.endDiaMm)
+        c.drawLine(x0, top0, x1, top1, outline); c.drawLine(x0, bot0, x1, bot1, outline)
+        c.drawLine(x0, top0, x0, bot0, outline); c.drawLine(x1, top1, x1, bot1, outline)
+    }
+    // Liners — surface lines at outline weight, end faces at the lighter dim weight.
+    val dimPaint = Paint(outline).apply { strokeWidth = dimStrokeWidthPt }
+    spec.liners.forEach { ln ->
+        if (ln.lengthMm <= 0f || ln.odMm <= 0f) return@forEach
+        val x0 = xAt(ln.startFromAftMm); val x1 = xAt(ln.startFromAftMm + ln.lengthMm)
+        val r = rPx(ln.odMm); val top = cy - r; val bot = cy + r
+        val verts = linerTraces[ln.id].orEmpty()
+        if (verts.isEmpty()) {
+            c.drawLine(x0, top, x1, top, outline); c.drawLine(x0, bot, x1, bot, outline)
+        } else {
+            // Inside a traced wear band the edges dip through the measured diameters, mirrored
+            // about the centreline — the detail strip's own edge construction.
+            val xAtLocal: (Float) -> Float = { mm -> xAt(ln.startFromAftMm + mm) }
+            c.drawPath(tracedLinerEdgePath(x0, x1, top, 1f, r, verts, xAtLocal), outline)
+            c.drawPath(tracedLinerEdgePath(x0, x1, bot, -1f, r, verts, xAtLocal), outline)
+        }
+        c.drawLine(x0, top, x0, bot, dimPaint); c.drawLine(x1, top, x1, bot, dimPaint)
+    }
+    // Threads — outline envelope + slanted hatch so the machinist knows the zone is threaded,
+    // and the relief groove where one is set (the ONE shared [drawThreadPdf]).
+    val hatchPaint = Paint(outline).apply { strokeWidth = dimStrokeWidthPt * 0.6f; alpha = 160 }
+    spec.threads.forEach { th -> drawThreadPdf(c, th, cy, xAt, rPx, outline, hatchPaint, relief = threadRelief) }
+    // Coupler bolt slots — reference cutouts, same as the main schematic.
+    val slotFill = Paint(outline).apply { style = PaintStyle.FILL; alpha = 40 }
+    drawCouplerBoltSlots(c, spec.couplerBoltSlots, spec, cy, xAt, rPx, outline, slotFill)
+}
+
+/**
+ * The drawn S-break gaps of [spec]'s body runs on a simple profile — exactly the gaps
+ * [drawSimpleShaftProfile] cuts when handed the same arguments ([simpleBodyBreak], the one
+ * decision). The wear sheet stops a body's wear band at each side of them: the gap is bare paper.
+ */
+internal fun simpleProfileBodyBreakGapsX(
+    spec: ShaftSpec,
+    xAt: (Float) -> Float,
+    rPx: (Float) -> Float,
+    strokeWidthPt: Float,
+    geomRect: RectF,
+): List<ClosedFloatingPointRange<Float>> = spec.bodies.mapNotNull { b ->
+    if (b.lengthMm <= 0f || b.diaMm <= 0f) return@mapNotNull null
+    val brk = simpleBodyBreak(
+        xAt(b.startFromAftMm), xAt(b.startFromAftMm + b.lengthMm), rPx(b.diaMm), strokeWidthPt, geomRect,
+    ) ?: return@mapNotNull null
+    brk.leftEnd..brk.rightBeg
+}
+
+/** Where a simple-profile body run's break pair lands; null when the run prints plain. */
+private data class SimpleBodyBreak(val leftEnd: Float, val rightBeg: Float, val amplitudePt: Float)
+
+/**
+ * The centre break for one body run of the simple profile — ONE derivation, read by the shade-fill
+ * pre-pass AND by the outline pass below it. The two passes are separated (all fills go under all
+ * outlines, so a liner's shade lands over a body's), which is exactly why the break geometry has to
+ * come from a single place: a stub's fill boundary and the S drawn on it cannot otherwise be kept
+ * in step. These sheets draw at one flat scale, so a run breaks on drawn length alone.
+ */
+private fun simpleBodyBreak(
+    x0: Float,
+    x1: Float,
+    r: Float,
+    strokeWidthPt: Float,
+    geomRect: RectF,
+): SimpleBodyBreak? {
+    val lenPt = abs(x1 - x0)
+    if (lenPt < COMPRESS_TRIGGER_PT) return null
+    val (gap, amp) = breakPairLayout(
+        runLenPt = lenPt,
+        desiredAmplitudePt = r * 0.6f,
+        strokeWidthPt = strokeWidthPt,
+    )
+    val mid = (x0 + x1) * 0.5f
+    val half = gap * 0.5f
+    return SimpleBodyBreak(
+        leftEnd = (mid - half).coerceIn(geomRect.left, geomRect.right),
+        rightBeg = (mid + half).coerceIn(geomRect.left, geomRect.right),
+        amplitudePt = amp,
+    )
+}
+
+/**
+ * One whole thread on a PDF sheet — the ONE thread pass the schematic (`drawThreads`), the
+ * runout/consolidated profile and this simple profile all call, so a thread (relieved or not)
+ * prints pixel-identically on every sheet (`ThreadHatchParityTest`). The span splits through
+ * `geom/ThreadReliefMath.kt`:
+ * - the hatch and the major-Ø envelope (top/bottom lines + both end faces) cover the HATCH span
+ *   only — the envelope's face on the relief side is the full-height step from the groove up to
+ *   the major diameter;
+ * - the relief draws as a reduced rectangle: top/bottom lines at the relief radius, no hatch, and
+ *   at the shoulder end the thread's own face spans the relief Ø only — the neighbouring body or
+ *   taper draws its own larger face there, so the silhouette steps down into the groove and the
+ *   shoulder face belongs to the shoulder. A relief that takes the whole thread closes its other
+ *   end at the relief Ø too.
+ * No hidden lines: the step is a visible silhouette. With [relief] false (the wear document)
+ * the groove is ignored and the whole stored span prints as the plain hatched envelope.
+ */
+internal fun drawThreadPdf(
+    c: Canvas,
+    th: Threads,
+    cy: Float,
+    xAt: (Float) -> Float,
+    rPx: (Float) -> Float,
+    outline: Paint,
+    hatchPaint: Paint,
+    relief: Boolean = true,
+) {
+    if (th.lengthMm <= 0f || th.majorDiaMm <= 0f) return
+    val r = rPx(th.majorDiaMm); val top = cy - r; val bot = cy + r
+    val plain = if (relief) th else th.copy(reliefLenMm = 0f, reliefDiaMm = 0f)
+    val hatch = plain.hatchSpan()
+    hatch?.let { hs ->
+        val x0 = xAt(hs.startMm); val x1 = xAt(hs.endMm)
+        drawThreadHatch(c, min(x0, x1), max(x0, x1), top, bot, hatchPaint, th)
+        // Envelope on top of the hatch
+        c.drawLine(x0, top, x1, top, outline); c.drawLine(x0, bot, x1, bot, outline)
+        c.drawLine(x0, top, x0, bot, outline); c.drawLine(x1, top, x1, bot, outline)
+    }
+    plain.reliefSpan()?.let { rs ->
+        val x0 = xAt(rs.startMm); val x1 = xAt(rs.endMm)
+        val rr = rPx(rs.diaMm)
+        c.drawLine(x0, cy - rr, x1, cy - rr, outline); c.drawLine(x0, cy + rr, x1, cy + rr, outline)
+        val xs = xAt(rs.shoulderEndMm(th.reliefAtAft))
+        c.drawLine(xs, cy - rr, xs, cy + rr, outline)
+        if (hatch == null) {
+            val xo = if (th.reliefAtAft) x1 else x0
+            c.drawLine(xo, cy - rr, xo, cy + rr, outline)
+        }
+    }
+}
+
+/**
+ * Slanted hatch clipped to `[x0,x1] × [top,bot]` — the threaded-zone mark for [thread], whose
+ * full drawn height is `bot − top`: strokes spaced by the thread's own pitch at that drawn
+ * height's diametral scale, thinned by the app-wide density ([threadHatchSpacing],
+ * [ThreadHatchStyle.density]), and leaning by its own pitch over its own diameter at the
+ * app-wide slant factor ([threadHatchLean], [ThreadHatchStyle.slant]). The ONE recipe every
+ * sheet hatches a thread with, so the same thread prints identically on all of them. Shared
+ * with the undercut sheet's detail strips, which hatch a window-clipped slice of the same thread.
+ */
+internal fun drawThreadHatch(
+    c: Canvas, x0: Float, x1: Float, top: Float, bot: Float, paint: Paint, thread: Threads,
+) {
+    drawThreadHatchStrokes(
+        c, x0, x1, top, bot, paint,
+        spacingPt = threadHatchSpacing(bot - top, thread.pitchMm, thread.majorDiaMm, ThreadHatchStyle.density),
+        lean = threadHatchLean(thread.pitchMm, thread.majorDiaMm, ThreadHatchStyle.slant),
+    )
+}
+
+/** The hatch strokes themselves: full-band lines at run/rise [lean], [spacingPt] apart, clipped. */
+internal fun drawThreadHatchStrokes(
+    c: Canvas, x0: Float, x1: Float, top: Float, bot: Float, paint: Paint, spacingPt: Float, lean: Float,
+) {
+    if (x1 <= x0 || bot <= top || spacingPt <= 0f) return
+    val saved = c.save()
+    c.clipRect(x0, top, x1, bot)
+    val run = threadHatchRun(bot - top, lean)
+    var hx = x0 - run
+    while (hx <= x1) {
+        c.drawLine(hx, bot, hx + run, top, paint)
+        hx += spacingPt
+    }
+    c.restoreToCount(saved)
+}
+
+/**
+ * A traced liner's fill: the closed polygon between the traced TOP edge (left→right) and the
+ * traced BOTTOM edge (right→left), both from the ONE sequenced vertex run — the strip's
+ * `tracedBandFillPath` posture applied to the whole liner, so fill and stroke bite together.
+ */
+internal fun tracedLinerFillPath(
+    leftPt: Float,
+    rightPt: Float,
+    cy: Float,
+    radiusPt: Float,
+    verts: List<WearTraceVertex>,
+    xAtLocalMm: (Float) -> Float,
+): Path = Path().apply {
+    moveTo(leftPt, cy - radiusPt)
+    verts.forEach { v -> lineTo(xAtLocalMm(v.localMm), cy - radiusPt + v.depthFrac * radiusPt) }
+    lineTo(rightPt, cy - radiusPt)
+    lineTo(rightPt, cy + radiusPt)
+    for (i in verts.indices.reversed()) {
+        val v = verts[i]
+        lineTo(xAtLocalMm(v.localMm), cy + radiusPt - v.depthFrac * radiusPt)
+    }
+    lineTo(leftPt, cy + radiusPt)
+    close()
+}

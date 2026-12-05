@@ -1,1 +1,57 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZW9tCgppbXBvcnQga290bGluLm1hdGgubWF4CmltcG9ydCBrb3RsaW4ubWF0aC5taW4KCi8qKgogKiBSYWlsVmFsdWVMZWFkZXIg4oCUIHRoZSBPTkUgbGVhZGVyIGNvbnN0cnVjdGlvbiBqb2luaW5nIGEgZGltZW5zaW9uIHZhbHVlIHRoYXQgZG9lcyBub3Qgc2l0IG9uCiAqIGl0cyBvd24gbGluZSB0byB0aGUgc3BhbiBpdCBzdGF0ZXMuCiAqCiAqIFR3byByYWlsIGZhbWlsaWVzIGRyYXcgaXQ6IHRoZSB1bmRlcmN1dCBzdHJpcCByYWlscyAoYSBmYWxsYmFjayB2YWx1ZSBsaWZ0ZWQgYSByb3cgb3IgdHdvIG9mZgogKiBpdHMgbGluZSwgYHBkZi9VbmRlcmN1dFJhaWxEcmF3Lmt0YCkgYW5kIHRoZSBzY2hlbWF0aWMgLyBjb25zb2xpZGF0ZWQgZGltZW5zaW9uIHJhaWxzIChhIHZhbHVlCiAqIHBsYWNlZCBqdXN0IG91dHNpZGUgaXRzIHNwYW4sIG9yIGJ1bXBlZCB1cCBhIGJhbmQsIGJ5IFtEaW1lbnNpb25SYWlsTGF5b3V0XSkuIEJvdGggcmVhZCB0aGUgc2FtZQogKiBwdXJlIGVuZHBvaW50cywgc28gYSB2YWx1ZSBvZmYgaXRzIGxpbmUgcmVhZHMgd2l0aCBpdHMgc3BhbiB0aGUgc2FtZSB3YXkgb24gZXZlcnkgc2hlZXQuCiAqCiAqIFB1cmUg4oCUIG5vIEFuZHJvaWQ7IGNhbGxlcnMgc3Ryb2tlIGl0IHdpdGggdGhlaXIgb3duIGRpbWVuc2lvbiBwYWludC4KICovCgovKioKICogT25lIGxlYWRlcjogYSBzdHJhaWdodCBzdHJva2UgZnJvbSAoW2Zyb21YXSwgW2Zyb21ZXSkgYXQgdGhlIHZhbHVlIHRvIChbeF0sIFt0b1ldKSBvbiB0aGUKICogdmFsdWUncyBvd24gZGltZW5zaW9uIGxpbmUuIFZlcnRpY2FsIHdoZW4gdGhlIHZhbHVlIHN0YW5kcyBvdmVyIHRoZSBsYW5kaW5nIHBvaW50CiAqIChbZnJvbVhdID09IFt4XSk7IG90aGVyd2lzZSBpdCBzbGFudHMgaW4gZnJvbSB0aGUgdmFsdWUncyBuZWFyZXN0IGJvdHRvbSAob3IgdG9wKSBjb3JuZXIuCiAqLwpkYXRhIGNsYXNzIFJhaWxWYWx1ZUxlYWRlcih2YWwgeDogRmxvYXQsIHZhbCBmcm9tWTogRmxvYXQsIHZhbCB0b1k6IEZsb2F0LCB2YWwgZnJvbVg6IEZsb2F0ID0geCkKCi8qKgogKiBUaGUgbGVhZGVyIGpvaW5pbmcgYSB2YWx1ZSB0byBpdHMgb3duIGRpbWVuc2lvbiBsaW5lLgogKgogKiBJdCBydW5zIGZyb20gW2xhYmVsTmVhckVkZ2VZXSDigJQgdGhlIHZhbHVlJ3MgZWRnZSBmYWNpbmcgdGhlIGxpbmUsIGl0cyBib3R0b20gZm9yIGEgdmFsdWUgYWJvdmUKICogdGhlIGxpbmUgYW5kIGl0cyB0b3AgZm9yIG9uZSBiZWxvdyDigJQgdG8gW3JhaWxZXSwgbGFuZGluZyBhdCBbYW5jaG9yWF0gKGRlZmF1bHQ6IHRoZSB2YWx1ZSdzCiAqIGNlbnRyZSBbbGFiZWxDeFB0XSkgY2xhbXBlZCBpbnRvIGBbeDBQdCArIGFycm93UHQsIHgxUHQg4oiSIGFycm93UHRdYDogb24gdGhlIHNwYW4ncyBvd24gbGluZSBiZXR3ZWVuIGl0cwogKiBhcnJvd2hlYWRzLCBuZXZlciBvbiBhIGhlYWQgYW5kIG5ldmVyIG9uIGEgbmVpZ2hib3VyJ3Mgc3BhbiwgZXZlbiB3aGVyZSB0aGUgdmFsdWUgc2xpZCBhbG9uZwogKiBpdHMgcm93IG9yIHNpdHMgb3V0c2lkZSBpdHMgc3Bhbi4gQSBzcGFuIHRvbyBzaG9ydCB0byBob2xkIHRoYXQgaW50ZXJ2YWwgdGFrZXMgaXRzIG1pZHBvaW50LgogKgogKiBUaGUgbGVhZGVyIGxlYXZlcyB0aGUgdmFsdWUgYXQgdGhlIGxhbmRpbmcgeCB3aGVuIHRoZSB2YWx1ZSdzIGJveCAoaGFsZiB3aWR0aAogKiBbbGFiZWxIYWxmV2lkdGhdKSBzdGFuZHMgb3ZlciBpdCwgYW5kIGZyb20gdGhlIGJveCdzIG5lYXJlciBjb3JuZXIgb3RoZXJ3aXNlIOKAlCBhIHZhbHVlIHBsYWNlZAogKiBiZXNpZGUgaXRzIHNwYW4gc2xhbnRzIGluIHJhdGhlciB0aGFuIGRyb3BwaW5nIGEgbGluZSB0aGF0IG5ldmVyIHRvdWNoZXMgaXQuIFRoZSBkZWZhdWx0IGhhbGYKICogd2lkdGggaXMgdW5ib3VuZGVkLCB3aGljaCBpcyB0aGUgYWx3YXlzLXZlcnRpY2FsIGxlYWRlci4KICoKICogTnVsbCB3aGVuIHRoZSB2YWx1ZSBhbHJlYWR5IHRvdWNoZXMgdGhlIGxpbmUg4oCUIHRoZXJlIGlzIG5vdGhpbmcgdG8gYnJpZGdlLgogKi8KZnVuIHJhaWxWYWx1ZUxlYWRlcigKICAgIHgwUHQ6IEZsb2F0LAogICAgeDFQdDogRmxvYXQsCiAgICBsYWJlbEN4UHQ6IEZsb2F0LAogICAgYXJyb3dQdDogRmxvYXQsCiAgICByYWlsWTogRmxvYXQsCiAgICBsYWJlbE5lYXJFZGdlWTogRmxvYXQsCiAgICBsYWJlbEhhbGZXaWR0aDogRmxvYXQgPSBGbG9hdC5QT1NJVElWRV9JTkZJTklUWSwKICAgIGFuY2hvclg6IEZsb2F0ID0gbGFiZWxDeFB0LAopOiBSYWlsVmFsdWVMZWFkZXI/IHsKICAgIGlmIChsYWJlbE5lYXJFZGdlWSA9PSByYWlsWSkgcmV0dXJuIG51bGwKICAgIHZhbCBsbyA9IG1pbih4MFB0LCB4MVB0KSArIGFycm93UHQKICAgIHZhbCBoaSA9IG1heCh4MFB0LCB4MVB0KSAtIGFycm93UHQKICAgIHZhbCB4ID0gaWYgKGxvIDw9IGhpKSBhbmNob3JYLmNvZXJjZUluKGxvLCBoaSkgZWxzZSAoeDBQdCArIHgxUHQpICogMC41ZgogICAgdmFsIGZyb21YID0geC5jb2VyY2VJbihsYWJlbEN4UHQgLSBsYWJlbEhhbGZXaWR0aCwgbGFiZWxDeFB0ICsgbGFiZWxIYWxmV2lkdGgpCiAgICByZXR1cm4gUmFpbFZhbHVlTGVhZGVyKHgsIGxhYmVsTmVhckVkZ2VZLCByYWlsWSwgZnJvbVgpCn0K
+package com.android.shaftschematic.geom
+
+import kotlin.math.max
+import kotlin.math.min
+
+/**
+ * RailValueLeader — the ONE leader construction joining a dimension value that does not sit on
+ * its own line to the span it states.
+ *
+ * Two rail families draw it: the undercut strip rails (a fallback value lifted a row or two off
+ * its line, `pdf/UndercutRailDraw.kt`) and the schematic / consolidated dimension rails (a value
+ * placed just outside its span, or bumped up a band, by [DimensionRailLayout]). Both read the same
+ * pure endpoints, so a value off its line reads with its span the same way on every sheet.
+ *
+ * Pure — no Android; callers stroke it with their own dimension paint.
+ */
+
+/**
+ * One leader: a straight stroke from ([fromX], [fromY]) at the value to ([x], [toY]) on the
+ * value's own dimension line. Vertical when the value stands over the landing point
+ * ([fromX] == [x]); otherwise it slants in from the value's nearest bottom (or top) corner.
+ */
+data class RailValueLeader(val x: Float, val fromY: Float, val toY: Float, val fromX: Float = x)
+
+/**
+ * The leader joining a value to its own dimension line.
+ *
+ * It runs from [labelNearEdgeY] — the value's edge facing the line, its bottom for a value above
+ * the line and its top for one below — to [railY], landing at [anchorX] (default: the value's
+ * centre [labelCxPt]) clamped into `[x0Pt + arrowPt, x1Pt − arrowPt]`: on the span's own line between its
+ * arrowheads, never on a head and never on a neighbour's span, even where the value slid along
+ * its row or sits outside its span. A span too short to hold that interval takes its midpoint.
+ *
+ * The leader leaves the value at the landing x when the value's box (half width
+ * [labelHalfWidth]) stands over it, and from the box's nearer corner otherwise — a value placed
+ * beside its span slants in rather than dropping a line that never touches it. The default half
+ * width is unbounded, which is the always-vertical leader.
+ *
+ * Null when the value already touches the line — there is nothing to bridge.
+ */
+fun railValueLeader(
+    x0Pt: Float,
+    x1Pt: Float,
+    labelCxPt: Float,
+    arrowPt: Float,
+    railY: Float,
+    labelNearEdgeY: Float,
+    labelHalfWidth: Float = Float.POSITIVE_INFINITY,
+    anchorX: Float = labelCxPt,
+): RailValueLeader? {
+    if (labelNearEdgeY == railY) return null
+    val lo = min(x0Pt, x1Pt) + arrowPt
+    val hi = max(x0Pt, x1Pt) - arrowPt
+    val x = if (lo <= hi) anchorX.coerceIn(lo, hi) else (x0Pt + x1Pt) * 0.5f
+    val fromX = x.coerceIn(labelCxPt - labelHalfWidth, labelCxPt + labelHalfWidth)
+    return RailValueLeader(x, labelNearEdgeY, railY, fromX)
+}

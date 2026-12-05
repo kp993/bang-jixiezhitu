@@ -1,1 +1,49 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS52aWV3bW9kZWwKCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5jb25maWcuQWRkRGVmYXVsdHNDb25maWcKCi8qKgogKiBTZXNzaW9uLXNjb3BlZCAobm9uLXBlcnNpc3RlZCkgZGVmYXVsdHMgZm9yICJBZGQgY29tcG9uZW50IiBhY3Rpb25zLgogKgogKiBDb250cmFjdAogKiAtIFN0b3JlZCBpbiBjYW5vbmljYWwgbWlsbGltZXRlcnMgKG1tKS4KICogLSBSZXNldCB3aGVuIGEgbmV3IGRvY3VtZW50IGlzIGNyZWF0ZWQgb3IgYSBkb2N1bWVudCBpcyBsb2FkZWQuCiAqIC0gVXBkYXRlZCB3aGVuZXZlciB0aGUgdXNlciBhZGRzIG9yIGVkaXRzIGEgY29tcG9uZW50IHNvIHN1YnNlcXVlbnQgYWRkcyByZXVzZSB0aGUgbGFzdC11c2VkIHNpemVzLgogKi8KZGF0YSBjbGFzcyBTZXNzaW9uQWRkRGVmYXVsdHMoCiAgICB2YWwgYm9keURpYU1tOiBGbG9hdCwKICAgIHZhbCBib2R5TGVuTW06IEZsb2F0LAogICAgdmFsIGxpbmVyT2RNbTogRmxvYXQsCiAgICB2YWwgbGluZXJMZW5NbTogRmxvYXQsCiAgICB2YWwgdGFwZXJTZXREaWFNbTogRmxvYXQsCiAgICB2YWwgdGFwZXJMZXREaWFNbTogRmxvYXQsCiAgICB2YWwgdGFwZXJMZW5NbTogRmxvYXQsCiAgICB2YWwgdGhyZWFkTWFqb3JEaWFNbTogRmxvYXQsCiAgICB2YWwgdGhyZWFkTGVuTW06IEZsb2F0LAogICAgdmFsIHRocmVhZFBpdGNoTW06IEZsb2F0LAogICAgdmFsIHNsb3RIb2xlRGlhTW06IEZsb2F0LAogICAgdmFsIHNsb3RTcGFjaW5nTW06IEZsb2F0LAogICAgdmFsIHNsb3REZXB0aE1tOiBGbG9hdCwKICAgIHZhbCBzbG90Q291bnQ6IEludCwKKSB7CiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBNTV9QRVJfSU5DSCA9IDI1LjRmCgogICAgICAgIGZ1biBpbml0aWFsKCk6IFNlc3Npb25BZGREZWZhdWx0cyA9IFNlc3Npb25BZGREZWZhdWx0cygKICAgICAgICAgICAgYm9keURpYU1tID0gQWRkRGVmYXVsdHNDb25maWcuQk9EWV9ESUFfSU4gKiBNTV9QRVJfSU5DSCwKICAgICAgICAgICAgYm9keUxlbk1tID0gQWRkRGVmYXVsdHNDb25maWcuQk9EWV9MRU5fSU4gKiBNTV9QRVJfSU5DSCwKICAgICAgICAgICAgbGluZXJPZE1tID0gQWRkRGVmYXVsdHNDb25maWcuTElORVJfT0RfSU4gKiBNTV9QRVJfSU5DSCwKICAgICAgICAgICAgbGluZXJMZW5NbSA9IEFkZERlZmF1bHRzQ29uZmlnLkxJTkVSX0xFTl9JTiAqIE1NX1BFUl9JTkNILAogICAgICAgICAgICB0YXBlclNldERpYU1tID0gQWRkRGVmYXVsdHNDb25maWcuVEFQRVJfU0VUX0lOICogTU1fUEVSX0lOQ0gsCiAgICAgICAgICAgIHRhcGVyTGV0RGlhTW0gPSBBZGREZWZhdWx0c0NvbmZpZy5UQVBFUl9MRVRfSU4gKiBNTV9QRVJfSU5DSCwKICAgICAgICAgICAgdGFwZXJMZW5NbSA9IEFkZERlZmF1bHRzQ29uZmlnLlRBUEVSX0xFTl9JTiAqIE1NX1BFUl9JTkNILAogICAgICAgICAgICB0aHJlYWRNYWpvckRpYU1tID0gQWRkRGVmYXVsdHNDb25maWcuVEhSRUFEX01BSl9ESUFfSU4gKiBNTV9QRVJfSU5DSCwKICAgICAgICAgICAgdGhyZWFkTGVuTW0gPSBBZGREZWZhdWx0c0NvbmZpZy5USFJFQURfTEVOX0lOICogTU1fUEVSX0lOQ0gsCiAgICAgICAgICAgIHRocmVhZFBpdGNoTW0gPSBNTV9QRVJfSU5DSCAvIEFkZERlZmF1bHRzQ29uZmlnLlRIUkVBRF9UUElfSU4sCiAgICAgICAgICAgIHNsb3RIb2xlRGlhTW0gPSBBZGREZWZhdWx0c0NvbmZpZy5TTE9UX0hPTEVfRElBX0lOICogTU1fUEVSX0lOQ0gsCiAgICAgICAgICAgIHNsb3RTcGFjaW5nTW0gPSBBZGREZWZhdWx0c0NvbmZpZy5TTE9UX1NQQUNJTkdfSU4gKiBNTV9QRVJfSU5DSCwKICAgICAgICAgICAgc2xvdERlcHRoTW0gPSBBZGREZWZhdWx0c0NvbmZpZy5TTE9UX0RFUFRIX0lOICogTU1fUEVSX0lOQ0gsCiAgICAgICAgICAgIHNsb3RDb3VudCA9IEFkZERlZmF1bHRzQ29uZmlnLlNMT1RfQ09VTlRfREVGQVVMVCwKICAgICAgICApCiAgICB9Cn0K
+package com.android.shaftschematic.ui.viewmodel
+
+import com.android.shaftschematic.ui.config.AddDefaultsConfig
+
+/**
+ * Session-scoped (non-persisted) defaults for "Add component" actions.
+ *
+ * Contract
+ * - Stored in canonical millimeters (mm).
+ * - Reset when a new document is created or a document is loaded.
+ * - Updated whenever the user adds or edits a component so subsequent adds reuse the last-used sizes.
+ */
+data class SessionAddDefaults(
+    val bodyDiaMm: Float,
+    val bodyLenMm: Float,
+    val linerOdMm: Float,
+    val linerLenMm: Float,
+    val taperSetDiaMm: Float,
+    val taperLetDiaMm: Float,
+    val taperLenMm: Float,
+    val threadMajorDiaMm: Float,
+    val threadLenMm: Float,
+    val threadPitchMm: Float,
+    val slotHoleDiaMm: Float,
+    val slotSpacingMm: Float,
+    val slotDepthMm: Float,
+    val slotCount: Int,
+) {
+    companion object {
+        private const val MM_PER_INCH = 25.4f
+
+        fun initial(): SessionAddDefaults = SessionAddDefaults(
+            bodyDiaMm = AddDefaultsConfig.BODY_DIA_IN * MM_PER_INCH,
+            bodyLenMm = AddDefaultsConfig.BODY_LEN_IN * MM_PER_INCH,
+            linerOdMm = AddDefaultsConfig.LINER_OD_IN * MM_PER_INCH,
+            linerLenMm = AddDefaultsConfig.LINER_LEN_IN * MM_PER_INCH,
+            taperSetDiaMm = AddDefaultsConfig.TAPER_SET_IN * MM_PER_INCH,
+            taperLetDiaMm = AddDefaultsConfig.TAPER_LET_IN * MM_PER_INCH,
+            taperLenMm = AddDefaultsConfig.TAPER_LEN_IN * MM_PER_INCH,
+            threadMajorDiaMm = AddDefaultsConfig.THREAD_MAJ_DIA_IN * MM_PER_INCH,
+            threadLenMm = AddDefaultsConfig.THREAD_LEN_IN * MM_PER_INCH,
+            threadPitchMm = MM_PER_INCH / AddDefaultsConfig.THREAD_TPI_IN,
+            slotHoleDiaMm = AddDefaultsConfig.SLOT_HOLE_DIA_IN * MM_PER_INCH,
+            slotSpacingMm = AddDefaultsConfig.SLOT_SPACING_IN * MM_PER_INCH,
+            slotDepthMm = AddDefaultsConfig.SLOT_DEPTH_IN * MM_PER_INCH,
+            slotCount = AddDefaultsConfig.SLOT_COUNT_DEFAULT,
+        )
+    }
+}

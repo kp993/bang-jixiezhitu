@@ -1,1 +1,18 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZngKCi8qKgogKiBQYWNrZWQgQVJHQiBjb2xvdXIgaW50cywgdGhlIGZvcm0gZXZlcnkgW1BhaW50XSBjb2xvdXIgdGFrZXMuIFRoZSBjb25zdGFudHMgYW5kIHRoZSBwYWNraW5nIGFyZQogKiBgYW5kcm9pZC5ncmFwaGljcy5Db2xvcmAncyBvd24gdmFsdWVzIGFuZCBiaXQgYXJpdGhtZXRpYywgc28gYSBjb2xvdXIgY29tZXMgb3V0IGFzIHRoZSBzYW1lIGludC4KICovCm9iamVjdCBDb2xvciB7CiAgICBjb25zdCB2YWwgQkxBQ0s6IEludCA9IC0weDEwMDAwMDAKICAgIGNvbnN0IHZhbCBXSElURTogSW50ID0gLTB4MQoKICAgIC8qKiBQYWNrcyBbYWxwaGFdLCBbcmVkXSwgW2dyZWVuXSBhbmQgW2JsdWVdIChlYWNoIDDigJMyNTUpIGludG8gb25lIEFSR0IgaW50LiAqLwogICAgZnVuIGFyZ2IoYWxwaGE6IEludCwgcmVkOiBJbnQsIGdyZWVuOiBJbnQsIGJsdWU6IEludCk6IEludCA9CiAgICAgICAgKGFscGhhIHNobCAyNCkgb3IgKHJlZCBzaGwgMTYpIG9yIChncmVlbiBzaGwgOCkgb3IgYmx1ZQoKICAgIC8qKiBBbiBvcGFxdWUgY29sb3VyIGZyb20gW3JlZF0sIFtncmVlbl0gYW5kIFtibHVlXSAoZWFjaCAw4oCTMjU1KS4gKi8KICAgIGZ1biByZ2IocmVkOiBJbnQsIGdyZWVuOiBJbnQsIGJsdWU6IEludCk6IEludCA9CiAgICAgICAgLTB4MTAwMDAwMCBvciAocmVkIHNobCAxNikgb3IgKGdyZWVuIHNobCA4KSBvciBibHVlCn0K
+package com.android.shaftschematic.gfx
+
+/**
+ * Packed ARGB colour ints, the form every [Paint] colour takes. The constants and the packing are
+ * `android.graphics.Color`'s own values and bit arithmetic, so a colour comes out as the same int.
+ */
+object Color {
+    const val BLACK: Int = -0x1000000
+    const val WHITE: Int = -0x1
+
+    /** Packs [alpha], [red], [green] and [blue] (each 0–255) into one ARGB int. */
+    fun argb(alpha: Int, red: Int, green: Int, blue: Int): Int =
+        (alpha shl 24) or (red shl 16) or (green shl 8) or blue
+
+    /** An opaque colour from [red], [green] and [blue] (each 0–255). */
+    fun rgb(red: Int, green: Int, blue: Int): Int =
+        -0x1000000 or (red shl 16) or (green shl 8) or blue
+}

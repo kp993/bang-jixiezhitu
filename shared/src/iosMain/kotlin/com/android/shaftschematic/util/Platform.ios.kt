@@ -1,1 +1,68 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsCgppbXBvcnQga290bGluLm1hdGgucm91bmRUb0ludAppbXBvcnQga290bGluLm1hdGgucm91bmRUb0xvbmcKaW1wb3J0IHBsYXRmb3JtLkZvdW5kYXRpb24uTlNEYXRlCmltcG9ydCBwbGF0Zm9ybS5Gb3VuZGF0aW9uLk5TU3RyaW5nCmltcG9ydCBwbGF0Zm9ybS5Gb3VuZGF0aW9uLk5TVVVJRAppbXBvcnQgcGxhdGZvcm0uRm91bmRhdGlvbi5zdHJpbmdXaXRoRm9ybWF0CmltcG9ydCBwbGF0Zm9ybS5Gb3VuZGF0aW9uLnRpbWVJbnRlcnZhbFNpbmNlMTk3MAoKYWN0dWFsIGZ1biByYW5kb21VdWlkU3RyaW5nKCk6IFN0cmluZyA9IE5TVVVJRCgpLlVVSURTdHJpbmcoKS5sb3dlcmNhc2UoKQoKLyoqCiAqIEMgYHByaW50ZmAgZml4ZWQtcG9pbnQgdGhyb3VnaCBGb3VuZGF0aW9uLiBJdCByb3VuZHMgdGhlIGV4YWN0IGJpbmFyeSB2YWx1ZSBhcyB0aGUgSlZNIGRvZXM7IHRoZQogKiBvbmUgZGlmZmVyZW5jZSBpcyBhbiBFWEFDVCBiaW5hcnkgdGllIChgMC4xMjVgIHRvIHR3byBwbGFjZXMpLCB3aGljaCBwcmludGYgcm91bmRzIHRvIGV2ZW4gYW5kCiAqIGBTdHJpbmcuZm9ybWF0YCByb3VuZHMgdXAuCiAqLwphY3R1YWwgZnVuIGZvcm1hdEZpeGVkVXModmFsdWU6IERvdWJsZSwgZGVjaW1hbHM6IEludCk6IFN0cmluZyA9CiAgICBOU1N0cmluZy5zdHJpbmdXaXRoRm9ybWF0KCIlLiR7ZGVjaW1hbHN9ZiIsIHZhbHVlKQoKYWN0dWFsIGZ1biBmb3JtYXRGaXhlZFVzKHZhbHVlOiBGbG9hdCwgZGVjaW1hbHM6IEludCk6IFN0cmluZyA9CiAgICBOU1N0cmluZy5zdHJpbmdXaXRoRm9ybWF0KCIlLiR7ZGVjaW1hbHN9ZiIsIHZhbHVlLnRvRG91YmxlKCkpCgphY3R1YWwgZnVuIG1hdGhSb3VuZCh4OiBGbG9hdCk6IEludCA9IGlmICh4LmlzTmFOKCkpIDAgZWxzZSB4LnJvdW5kVG9JbnQoKQoKYWN0dWFsIGZ1biBtYXRoUm91bmQoeDogRG91YmxlKTogTG9uZyA9IGlmICh4LmlzTmFOKCkpIDBMIGVsc2UgeC5yb3VuZFRvTG9uZygpCgovKiogVGhlIEpESyA5KyBmb3JtOiBvbmUgbXVsdGlwbHkgYnkgdGhlIHJvdW5kZWQgY29uc3RhbnQuICovCmFjdHVhbCBmdW4gbWF0aFRvUmFkaWFucyhhbmdkZWc6IERvdWJsZSk6IERvdWJsZSA9IGFuZ2RlZyAqIDAuMDE3NDUzMjkyNTE5OTQzMjk1CgovKiogVGhlIEpESyA5KyBmb3JtOiBvbmUgbXVsdGlwbHkgYnkgdGhlIHJvdW5kZWQgY29uc3RhbnQuICovCmFjdHVhbCBmdW4gbWF0aFRvRGVncmVlcyhhbmdyYWQ6IERvdWJsZSk6IERvdWJsZSA9IGFuZ3JhZCAqIDU3LjI5NTc3OTUxMzA4MjMyCgphY3R1YWwgZnVuIGN1cnJlbnRUaW1lTWlsbGlzKCk6IExvbmcgPSAoTlNEYXRlKCkudGltZUludGVydmFsU2luY2UxOTcwICogMTAwMC4wKS50b0xvbmcoKQoKLyoqIEMgYHByaW50ZmAgZml4ZWQtcG9pbnQgdGhyb3VnaCBGb3VuZGF0aW9uIOKAlCB0aGUgUE9TSVggbG9jYWxlLCB3aGF0ZXZlciB0aGUgZGV2aWNlJ3MuICovCmFjdHVhbCBmdW4gZm9ybWF0Rml4ZWREZWZhdWx0TG9jYWxlKHZhbHVlOiBEb3VibGUsIGRlY2ltYWxzOiBJbnQpOiBTdHJpbmcgPQogICAgTlNTdHJpbmcuc3RyaW5nV2l0aEZvcm1hdCgiJS4ke2RlY2ltYWxzfWYiLCB2YWx1ZSkKCmFjdHVhbCBmdW4gZm9ybWF0Rml4ZWREZWZhdWx0TG9jYWxlKHZhbHVlOiBGbG9hdCwgZGVjaW1hbHM6IEludCk6IFN0cmluZyA9CiAgICBOU1N0cmluZy5zdHJpbmdXaXRoRm9ybWF0KCIlLiR7ZGVjaW1hbHN9ZiIsIHZhbHVlLnRvRG91YmxlKCkpCgphY3R1YWwgZnVuIHNvcnRlZEZsb2F0U2V0T2YoYTogRmxvYXQsIGI6IEZsb2F0KTogTXV0YWJsZVNldDxGbG9hdD4gPSBTb3J0ZWRGbG9hdFNldCgpLmFwcGx5IHsgYWRkKGEpOyBhZGQoYikgfQoKLyoqCiAqIEEgbXV0YWJsZSBzZXQgb2YgZmxvYXRzIGl0ZXJhdGVkIGluIGFzY2VuZGluZyBbRmxvYXQuY29tcGFyZVRvXSBvcmRlciwgZGUtZHVwbGljYXRlZCBieSB0aGUgc2FtZQogKiBjb21wYXJpc29uIOKAlCB0aGUgb3JkZXJpbmcgYW5kIGlkZW50aXR5IGEgSlZNIGBUcmVlU2V0PEZsb2F0PmAgZ2l2ZXMuCiAqLwpwcml2YXRlIGNsYXNzIFNvcnRlZEZsb2F0U2V0IDogQWJzdHJhY3RNdXRhYmxlU2V0PEZsb2F0PigpIHsKICAgIHByaXZhdGUgdmFsIGl0ZW1zID0gbXV0YWJsZUxpc3RPZjxGbG9hdD4oKQoKICAgIG92ZXJyaWRlIHZhbCBzaXplOiBJbnQgZ2V0KCkgPSBpdGVtcy5zaXplCgogICAgb3ZlcnJpZGUgZnVuIGFkZChlbGVtZW50OiBGbG9hdCk6IEJvb2xlYW4gewogICAgICAgIHZhciBsbyA9IDAKICAgICAgICB2YXIgaGkgPSBpdGVtcy5zaXplCiAgICAgICAgd2hpbGUgKGxvIDwgaGkpIHsKICAgICAgICAgICAgdmFsIG1pZCA9IChsbyArIGhpKSB1c2hyIDEKICAgICAgICAgICAgdmFsIGMgPSBpdGVtc1ttaWRdLmNvbXBhcmVUbyhlbGVtZW50KQogICAgICAgICAgICBpZiAoYyA9PSAwKSByZXR1cm4gZmFsc2UKICAgICAgICAgICAgaWYgKGMgPCAwKSBsbyA9IG1pZCArIDEgZWxzZSBoaSA9IG1pZAogICAgICAgIH0KICAgICAgICBpdGVtcy5hZGQobG8sIGVsZW1lbnQpCiAgICAgICAgcmV0dXJuIHRydWUKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gaXRlcmF0b3IoKTogTXV0YWJsZUl0ZXJhdG9yPEZsb2F0PiA9IGl0ZW1zLml0ZXJhdG9yKCkKfQo=
+package com.android.shaftschematic.util
+
+import kotlin.math.roundToInt
+import kotlin.math.roundToLong
+import platform.Foundation.NSDate
+import platform.Foundation.NSString
+import platform.Foundation.NSUUID
+import platform.Foundation.stringWithFormat
+import platform.Foundation.timeIntervalSince1970
+
+actual fun randomUuidString(): String = NSUUID().UUIDString().lowercase()
+
+/**
+ * C `printf` fixed-point through Foundation. It rounds the exact binary value as the JVM does; the
+ * one difference is an EXACT binary tie (`0.125` to two places), which printf rounds to even and
+ * `String.format` rounds up.
+ */
+actual fun formatFixedUs(value: Double, decimals: Int): String =
+    NSString.stringWithFormat("%.${decimals}f", value)
+
+actual fun formatFixedUs(value: Float, decimals: Int): String =
+    NSString.stringWithFormat("%.${decimals}f", value.toDouble())
+
+actual fun mathRound(x: Float): Int = if (x.isNaN()) 0 else x.roundToInt()
+
+actual fun mathRound(x: Double): Long = if (x.isNaN()) 0L else x.roundToLong()
+
+/** The JDK 9+ form: one multiply by the rounded constant. */
+actual fun mathToRadians(angdeg: Double): Double = angdeg * 0.017453292519943295
+
+/** The JDK 9+ form: one multiply by the rounded constant. */
+actual fun mathToDegrees(angrad: Double): Double = angrad * 57.29577951308232
+
+actual fun currentTimeMillis(): Long = (NSDate().timeIntervalSince1970 * 1000.0).toLong()
+
+/** C `printf` fixed-point through Foundation — the POSIX locale, whatever the device's. */
+actual fun formatFixedDefaultLocale(value: Double, decimals: Int): String =
+    NSString.stringWithFormat("%.${decimals}f", value)
+
+actual fun formatFixedDefaultLocale(value: Float, decimals: Int): String =
+    NSString.stringWithFormat("%.${decimals}f", value.toDouble())
+
+actual fun sortedFloatSetOf(a: Float, b: Float): MutableSet<Float> = SortedFloatSet().apply { add(a); add(b) }
+
+/**
+ * A mutable set of floats iterated in ascending [Float.compareTo] order, de-duplicated by the same
+ * comparison — the ordering and identity a JVM `TreeSet<Float>` gives.
+ */
+private class SortedFloatSet : AbstractMutableSet<Float>() {
+    private val items = mutableListOf<Float>()
+
+    override val size: Int get() = items.size
+
+    override fun add(element: Float): Boolean {
+        var lo = 0
+        var hi = items.size
+        while (lo < hi) {
+            val mid = (lo + hi) ushr 1
+            val c = items[mid].compareTo(element)
+            if (c == 0) return false
+            if (c < 0) lo = mid + 1 else hi = mid
+        }
+        items.add(lo, element)
+        return true
+    }
+
+    override fun iterator(): MutableIterator<Float> = items.iterator()
+}

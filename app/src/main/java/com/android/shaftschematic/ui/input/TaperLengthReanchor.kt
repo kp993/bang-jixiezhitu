@@ -1,1 +1,50 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5pbnB1dAoKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLkJvZHkKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLkxpbmVyQXV0aG9yZWRSZWZlcmVuY2UKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLlRhcGVyCgovKioKICogVGhlIGNhbm9uaWNhbCBBRlQtb3JpZ2luIHN0YXJ0IGEgdGFwZXIgdGFrZXMgd2hlbiBvbmx5IGl0cyBMRU5HVEggY2hhbmdlcy4KICoKICogQSB0YXBlcidzIFN0YXJ0IGZpZWxkIGlzIGF1dGhvcmVkIGFnYWluc3Qgb25lIGVuZCBvZiB0aGUgc2hhZnQuIFVuZGVyIGFuICoqQUZUKiogcmVmZXJlbmNlCiAqIHRoYXQgZmllbGQgSVMgYHN0YXJ0RnJvbUFmdE1tYCwgc28gYSBsZW5ndGggZWRpdCBsZWF2ZXMgaXQgYWxvbmUgYW5kIHRoZSBGV0QgZW5kIG1vdmVzLgogKiBVbmRlciBhICoqRldEKiogcmVmZXJlbmNlIHRoZSBhdXRob3JlZCBudW1iZXIgaXMgdGhlIGRpc3RhbmNlIGZyb20gdGhlIEZXRCBmYWNlLCBzbyB0aGUgRldECiAqIGVuZCBpcyB0aGUgYW5jaG9yOiB0aGUgc3RhcnQgc2xpZGVzIGJ5IGV4YWN0bHkgdGhlIGxlbmd0aCBjaGFuZ2UgYW5kIHRoZSBhdXRob3JlZCBkaXN0YW5jZQogKiBjb21lcyBiYWNrIG91dCB1bmNoYW5nZWQuIFBhc3NpbmcgYHN0YXJ0RnJvbUFmdE1tYCBzdHJhaWdodCB0aHJvdWdoIGZvciBhIEZXRCB0YXBlciBkcmlmdHMKICogaXRzIGF1dGhvcmVkIGRpc3RhbmNlIG9uIGV2ZXJ5IGxlbmd0aCBlZGl0LgogKgogKiBUaGUgYXV0aG9yZWQgZGlzdGFuY2UgaXRzZWxmIGlzIG5ldmVyIHJld3JpdHRlbiDigJQgb25seSB0aGUgZGVyaXZlZCBjYW5vbmljYWwgc3RhcnQgbW92ZXMg4oCUCiAqIHNvIHRoZSBnb2xkZW4gcnVsZSBob2xkcy4KICovCmZ1biB0YXBlclBoeXNTdGFydEZvck5ld0xlbmd0aCgKICAgIHRhcGVyOiBUYXBlciwKICAgIG5ld0xlbmd0aE1tOiBGbG9hdCwKICAgIG92ZXJhbGxMZW5ndGhNbTogRmxvYXQsCik6IEZsb2F0ID0KICAgIGlmICh0YXBlci5hdXRob3JlZFJlZmVyZW5jZSA9PSBMaW5lckF1dGhvcmVkUmVmZXJlbmNlLkZXRCkgewogICAgICAgIHZhbCBhdXRob3JlZEZyb21Gd2QgPSBvdmVyYWxsTGVuZ3RoTW0gLSB0YXBlci5zdGFydEZyb21BZnRNbSAtIHRhcGVyLmxlbmd0aE1tCiAgICAgICAgb3ZlcmFsbExlbmd0aE1tIC0gYXV0aG9yZWRGcm9tRndkIC0gbmV3TGVuZ3RoTW0KICAgIH0gZWxzZSB7CiAgICAgICAgdGFwZXIuc3RhcnRGcm9tQWZ0TW0KICAgIH0KCi8qKgogKiBUaGUgY2Fub25pY2FsIEFGVC1vcmlnaW4gc3RhcnQgYW4gZXhwbGljaXQgYm9keSB0YWtlcyB3aGVuIG9ubHkgaXRzIExFTkdUSCBjaGFuZ2VzIOKAlCB0aGUKICogW3RhcGVyUGh5c1N0YXJ0Rm9yTmV3TGVuZ3RoXSBydWxlIGZvciBhIGJvZHkncyBvd24gIk1lYXN1cmUgRnJvbSIgcmVmZXJlbmNlOiB1bmRlciBBRlQgdGhlCiAqIHN0YXJ0IHN0YXlzIGFuZCB0aGUgRldEIGVuZCBtb3ZlczsgdW5kZXIgRldEIHRoZSBGV0QgZW5kIGlzIHRoZSBhbmNob3IgYW5kIHRoZSBzdGFydCBzbGlkZXMKICogYnkgZXhhY3RseSB0aGUgbGVuZ3RoIGNoYW5nZSwgc28gdGhlIGF1dGhvcmVkIGRpc3RhbmNlIGZyb20gdGhlIEZXRCBmYWNlIGNvbWVzIGJhY2sgb3V0CiAqIHVuY2hhbmdlZC4gVGhlIGNhcmQncyBMZW5ndGggdmFsaWRhdG9yIGFuZCBpdHMgY29tbWl0IGJvdGggY2FsbCB0aGlzLCBzbyB0aGUgdHdvIGNhbiBuZXZlcgogKiBkaXNhZ3JlZSBhYm91dCB3aGVyZSB0aGUgYm9keSBsYW5kcy4KICovCmZ1biBib2R5UGh5c1N0YXJ0Rm9yTmV3TGVuZ3RoKAogICAgYm9keTogQm9keSwKICAgIG5ld0xlbmd0aE1tOiBGbG9hdCwKICAgIG92ZXJhbGxMZW5ndGhNbTogRmxvYXQsCik6IEZsb2F0ID0KICAgIGlmIChib2R5LmF1dGhvcmVkUmVmZXJlbmNlID09IExpbmVyQXV0aG9yZWRSZWZlcmVuY2UuRldEKSB7CiAgICAgICAgdmFsIGF1dGhvcmVkRnJvbUZ3ZCA9IG92ZXJhbGxMZW5ndGhNbSAtIGJvZHkuc3RhcnRGcm9tQWZ0TW0gLSBib2R5Lmxlbmd0aE1tCiAgICAgICAgb3ZlcmFsbExlbmd0aE1tIC0gYXV0aG9yZWRGcm9tRndkIC0gbmV3TGVuZ3RoTW0KICAgIH0gZWxzZSB7CiAgICAgICAgYm9keS5zdGFydEZyb21BZnRNbQogICAgfQo=
+package com.android.shaftschematic.ui.input
+
+import com.android.shaftschematic.model.Body
+import com.android.shaftschematic.model.LinerAuthoredReference
+import com.android.shaftschematic.model.Taper
+
+/**
+ * The canonical AFT-origin start a taper takes when only its LENGTH changes.
+ *
+ * A taper's Start field is authored against one end of the shaft. Under an **AFT** reference
+ * that field IS `startFromAftMm`, so a length edit leaves it alone and the FWD end moves.
+ * Under a **FWD** reference the authored number is the distance from the FWD face, so the FWD
+ * end is the anchor: the start slides by exactly the length change and the authored distance
+ * comes back out unchanged. Passing `startFromAftMm` straight through for a FWD taper drifts
+ * its authored distance on every length edit.
+ *
+ * The authored distance itself is never rewritten — only the derived canonical start moves —
+ * so the golden rule holds.
+ */
+fun taperPhysStartForNewLength(
+    taper: Taper,
+    newLengthMm: Float,
+    overallLengthMm: Float,
+): Float =
+    if (taper.authoredReference == LinerAuthoredReference.FWD) {
+        val authoredFromFwd = overallLengthMm - taper.startFromAftMm - taper.lengthMm
+        overallLengthMm - authoredFromFwd - newLengthMm
+    } else {
+        taper.startFromAftMm
+    }
+
+/**
+ * The canonical AFT-origin start an explicit body takes when only its LENGTH changes — the
+ * [taperPhysStartForNewLength] rule for a body's own "Measure From" reference: under AFT the
+ * start stays and the FWD end moves; under FWD the FWD end is the anchor and the start slides
+ * by exactly the length change, so the authored distance from the FWD face comes back out
+ * unchanged. The card's Length validator and its commit both call this, so the two can never
+ * disagree about where the body lands.
+ */
+fun bodyPhysStartForNewLength(
+    body: Body,
+    newLengthMm: Float,
+    overallLengthMm: Float,
+): Float =
+    if (body.authoredReference == LinerAuthoredReference.FWD) {
+        val authoredFromFwd = overallLengthMm - body.startFromAftMm - body.lengthMm
+        overallLengthMm - authoredFromFwd - newLengthMm
+    } else {
+        body.startFromAftMm
+    }

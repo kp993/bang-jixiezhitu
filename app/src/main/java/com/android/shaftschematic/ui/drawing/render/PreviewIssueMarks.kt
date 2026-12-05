@@ -1,1 +1,63 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5kcmF3aW5nLnJlbmRlcgoKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnVpLnV0aWwuU3BlY0lzc3VlCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS51dGlsLlNwZWNJc3N1ZUtpbmQKCi8qKiBIb3cgdGhlIGVkaXRvciBwcmV2aWV3IG1hcmtzIGEgc3RyZXRjaCBvZiBzaGFmdCB0aGF0IGhhcyBhIHByb2JsZW0uICovCmVudW0gY2xhc3MgUHJldmlld0lzc3VlTWFya0tpbmQgewogICAgLyoqIFR3byBwYXJ0cyBvbiB0aGUgc2FtZSBzdHJldGNoOiBhIHRyYW5zbHVjZW50IHJlZCBiYW5kIHdpdGggYSByZWQgb3V0bGluZS4gKi8KICAgIE9WRVJMQVAsCgogICAgLyoqIFRoZSBwYXJ0IG9mIGEgY29tcG9uZW50IGJleW9uZCBhIHNoYWZ0IGVuZDogcmVkLXRpbnRlZCwgd2l0aCB0aGF0IGVuZCBtYXJrZWQuICovCiAgICBPVVRfT0ZfQk9VTkRTLAp9CgovKioKICogT25lIHJlZCBtYXJrIG9uIHRoZSBlZGl0b3IgcHJldmlldywgaW4gbW0gZnJvbSB0aGUgQUZUIGZhY2UuCiAqCiAqIEBwcm9wZXJ0eSBib3VuZE1tIHRoZSBzaGFmdCBlbmQgYW4gW1ByZXZpZXdJc3N1ZU1hcmtLaW5kLk9VVF9PRl9CT1VORFNdIHBhcnQgcnVucyBiZXlvbmQKICogICAoMCBvciB0aGUgT0FMKSwgZHJhd24gYXMgYSBkYXNoZWQgcmVkIGxpbmUgd2hlcmUgdGhlIHNoYWZ0IHJlYWxseSBlbmRzOyBudWxsIGZvciBhbiBvdmVybGFwLgogKi8KZGF0YSBjbGFzcyBQcmV2aWV3SXNzdWVNYXJrKAogICAgdmFsIHN0YXJ0TW06IEZsb2F0LAogICAgdmFsIGVuZE1tOiBGbG9hdCwKICAgIHZhbCBraW5kOiBQcmV2aWV3SXNzdWVNYXJrS2luZCwKICAgIHZhbCBib3VuZE1tOiBGbG9hdD8gPSBudWxsLAopCgovKioKICogVGhlIHByZXZpZXcncyBtYXJrcyBmb3IgW2lzc3Vlc10g4oCUIHRoZSBTQU1FIGBzcGVjSXNzdWVzYCBsaXN0IHRoZSB3YXJuaW5nIGJhbm5lciBsaXN0cywgc28gdGhlCiAqIGRyYXdpbmcgbWFya3MgZXhhY3RseSB0aGUgcHJvYmxlbXMgdGhlIGJhbm5lciBuYW1lczogZWFjaCBvdmVybGFwcGluZyBwYWlyJ3Mgc2hhcmVkIHN0cmV0Y2gsCiAqIGFuZCBlYWNoIHBhc3QtZW5kIHBhcnQncyBvdmVyaGFuZy4gQSB0aW55IHNlZ21lbnQgbWFya3Mgbm90aGluZyAoaXQgaGFzIG5vIHN0cmV0Y2ggdG8gc2hvdyksCiAqIGFuZCBhIGRlZ2VuZXJhdGUgc3RyZXRjaCBpcyBkcm9wcGVkLgogKi8KZnVuIHByZXZpZXdJc3N1ZU1hcmtzKGlzc3VlczogTGlzdDxTcGVjSXNzdWU+KTogTGlzdDxQcmV2aWV3SXNzdWVNYXJrPiA9IGlzc3Vlcy5tYXBOb3ROdWxsIHsgaXNzdWUgLT4KICAgIHZhbCBraW5kID0gd2hlbiAoaXNzdWUua2luZCkgewogICAgICAgIFNwZWNJc3N1ZUtpbmQuT1ZFUkxBUCAtPiBQcmV2aWV3SXNzdWVNYXJrS2luZC5PVkVSTEFQCiAgICAgICAgU3BlY0lzc3VlS2luZC5QQVNUX0ZXRF9FTkQsIFNwZWNJc3N1ZUtpbmQuUEFTVF9BRlRfRU5EIC0+IFByZXZpZXdJc3N1ZU1hcmtLaW5kLk9VVF9PRl9CT1VORFMKICAgICAgICBTcGVjSXNzdWVLaW5kLlRJTllfU0VHTUVOVCAtPiByZXR1cm5AbWFwTm90TnVsbCBudWxsCiAgICB9CiAgICBpZiAoaXNzdWUubWFya0VuZE1tIDw9IGlzc3VlLm1hcmtTdGFydE1tKSByZXR1cm5AbWFwTm90TnVsbCBudWxsCiAgICBQcmV2aWV3SXNzdWVNYXJrKGlzc3VlLm1hcmtTdGFydE1tLCBpc3N1ZS5tYXJrRW5kTW0sIGtpbmQsIGlzc3VlLmJvdW5kTW0pCn0KCi8qKgogKiBUaGUgYXhpYWwgcmFuZ2UgdGhlIG1hcmtzIHJlYWNoLCBzbyB0aGUgcHJldmlldydzIGxheW91dCBjYW4gd2lkZW4gdG8gc2hvdyBhIHBhcnQgaGFuZ2luZyBvZmYKICogYW4gZW5kICh0aGUgYXV0aG9yZWQgT0FMIGlzIG5ldmVyIHJld3JpdHRlbiDigJQgb25seSB0aGUgZHJhd24gd2luZG93IGdyb3dzKS4gTnVsbCBmb3Igbm8gbWFya3MuCiAqLwpmdW4gTGlzdDxQcmV2aWV3SXNzdWVNYXJrPi5heGlhbEV4dGVudE1tKCk6IFBhaXI8RmxvYXQsIEZsb2F0Pj8gPQogICAgaWYgKGlzRW1wdHkoKSkgbnVsbCBlbHNlIG1pbk9mIHsgaXQuc3RhcnRNbSB9IHRvIG1heE9mIHsgaXQuZW5kTW0gfQoKLyoqCiAqIFRoZSBtYXJrcycgaW5rOiBhIGZpeGVkIHdhcm5pbmcgcmVkLCBub3QgYSB0aGVtZSByb2xlLiBUaGUgZWRpdG9yIHByZXZpZXcgaXMgdGhlbWUtc3R5bGVkCiAqIChgZG9jcy9jb250cmFjdHMvQXBwZWFyYW5jZS5tZGAg4oCUIG5vdCBvbmUgb2YgdGhlIHBhcGVyIGNhbnZhc2VzKSwgYW5kIHRoaXMgcmVkIHJlYWRzIG9uIGl0cwogKiBsaWdodCwgZGFyayBhbmQgaGlnaC1jb250cmFzdCBiYWNrZ3JvdW5kcyBhbGlrZTsgYSB0aGVtZSBgZXJyb3JgIHJvbGUgZGlmZmVycyBwZXIgc2NoZW1lLCBhbmQKICogdGhlIG1hcmtzIGFyZSBhIHN0YXRlbWVudCBhYm91dCB0aGUgZHJhd2luZywgbm90IGNocm9tZS4KICovCmNvbnN0IHZhbCBQUkVWSUVXX0lTU1VFX0lOSzogSW50ID0gMHhGRkU1MzkzNS50b0ludCgpCgovKiogVGhlIG5hcnJvd2VzdCBhIG1hcmsncyBiYW5kIGRyYXdzIChweCksIHNvIGEgc2hvcnQgb3ZlcmxhcCBvbiBhIGxvbmcgc2hhZnQgaXMgc3RpbGwgc2Vlbi4gKi8KaW50ZXJuYWwgY29uc3QgdmFsIFBSRVZJRVdfSVNTVUVfTUlOX1dJRFRIX1BYID0gMTBmCgovKiogRmlsbCBhbHBoYSBvZiBhIG1hcmsncyBiYW5kLCBvdmVyIHRoZSBjb21wb25lbnQncyBvd24gZmlsbC4gKi8KaW50ZXJuYWwgY29uc3QgdmFsIFBSRVZJRVdfSVNTVUVfRklMTF9BTFBIQSA9IDAuMzBmCg==
+package com.android.shaftschematic.ui.drawing.render
+
+import com.android.shaftschematic.ui.util.SpecIssue
+import com.android.shaftschematic.ui.util.SpecIssueKind
+
+/** How the editor preview marks a stretch of shaft that has a problem. */
+enum class PreviewIssueMarkKind {
+    /** Two parts on the same stretch: a translucent red band with a red outline. */
+    OVERLAP,
+
+    /** The part of a component beyond a shaft end: red-tinted, with that end marked. */
+    OUT_OF_BOUNDS,
+}
+
+/**
+ * One red mark on the editor preview, in mm from the AFT face.
+ *
+ * @property boundMm the shaft end an [PreviewIssueMarkKind.OUT_OF_BOUNDS] part runs beyond
+ *   (0 or the OAL), drawn as a dashed red line where the shaft really ends; null for an overlap.
+ */
+data class PreviewIssueMark(
+    val startMm: Float,
+    val endMm: Float,
+    val kind: PreviewIssueMarkKind,
+    val boundMm: Float? = null,
+)
+
+/**
+ * The preview's marks for [issues] — the SAME `specIssues` list the warning banner lists, so the
+ * drawing marks exactly the problems the banner names: each overlapping pair's shared stretch,
+ * and each past-end part's overhang. A tiny segment marks nothing (it has no stretch to show),
+ * and a degenerate stretch is dropped.
+ */
+fun previewIssueMarks(issues: List<SpecIssue>): List<PreviewIssueMark> = issues.mapNotNull { issue ->
+    val kind = when (issue.kind) {
+        SpecIssueKind.OVERLAP -> PreviewIssueMarkKind.OVERLAP
+        SpecIssueKind.PAST_FWD_END, SpecIssueKind.PAST_AFT_END -> PreviewIssueMarkKind.OUT_OF_BOUNDS
+        SpecIssueKind.TINY_SEGMENT -> return@mapNotNull null
+    }
+    if (issue.markEndMm <= issue.markStartMm) return@mapNotNull null
+    PreviewIssueMark(issue.markStartMm, issue.markEndMm, kind, issue.boundMm)
+}
+
+/**
+ * The axial range the marks reach, so the preview's layout can widen to show a part hanging off
+ * an end (the authored OAL is never rewritten — only the drawn window grows). Null for no marks.
+ */
+fun List<PreviewIssueMark>.axialExtentMm(): Pair<Float, Float>? =
+    if (isEmpty()) null else minOf { it.startMm } to maxOf { it.endMm }
+
+/**
+ * The marks' ink: a fixed warning red, not a theme role. The editor preview is theme-styled
+ * (`docs/contracts/Appearance.md` — not one of the paper canvases), and this red reads on its
+ * light, dark and high-contrast backgrounds alike; a theme `error` role differs per scheme, and
+ * the marks are a statement about the drawing, not chrome.
+ */
+const val PREVIEW_ISSUE_INK: Int = 0xFFE53935.toInt()
+
+/** The narrowest a mark's band draws (px), so a short overlap on a long shaft is still seen. */
+internal const val PREVIEW_ISSUE_MIN_WIDTH_PX = 10f
+
+/** Fill alpha of a mark's band, over the component's own fill. */
+internal const val PREVIEW_ISSUE_FILL_ALPHA = 0.30f

@@ -1,1 +1,28 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsCgppbXBvcnQgamF2YS51dGlsLkxvY2FsZQppbXBvcnQgamF2YS51dGlsLlVVSUQKCmFjdHVhbCBmdW4gcmFuZG9tVXVpZFN0cmluZygpOiBTdHJpbmcgPSBVVUlELnJhbmRvbVVVSUQoKS50b1N0cmluZygpCgphY3R1YWwgZnVuIGZvcm1hdEZpeGVkVXModmFsdWU6IERvdWJsZSwgZGVjaW1hbHM6IEludCk6IFN0cmluZyA9CiAgICBTdHJpbmcuZm9ybWF0KExvY2FsZS5VUywgIiUuJHtkZWNpbWFsc31mIiwgdmFsdWUpCgphY3R1YWwgZnVuIGZvcm1hdEZpeGVkVXModmFsdWU6IEZsb2F0LCBkZWNpbWFsczogSW50KTogU3RyaW5nID0KICAgIFN0cmluZy5mb3JtYXQoTG9jYWxlLlVTLCAiJS4ke2RlY2ltYWxzfWYiLCB2YWx1ZSkKCmFjdHVhbCBmdW4gbWF0aFJvdW5kKHg6IEZsb2F0KTogSW50ID0gTWF0aC5yb3VuZCh4KQoKYWN0dWFsIGZ1biBtYXRoUm91bmQoeDogRG91YmxlKTogTG9uZyA9IE1hdGgucm91bmQoeCkKCmFjdHVhbCBmdW4gbWF0aFRvUmFkaWFucyhhbmdkZWc6IERvdWJsZSk6IERvdWJsZSA9IE1hdGgudG9SYWRpYW5zKGFuZ2RlZykKCmFjdHVhbCBmdW4gbWF0aFRvRGVncmVlcyhhbmdyYWQ6IERvdWJsZSk6IERvdWJsZSA9IE1hdGgudG9EZWdyZWVzKGFuZ3JhZCkKCmFjdHVhbCBmdW4gY3VycmVudFRpbWVNaWxsaXMoKTogTG9uZyA9IFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpCgphY3R1YWwgZnVuIGZvcm1hdEZpeGVkRGVmYXVsdExvY2FsZSh2YWx1ZTogRG91YmxlLCBkZWNpbWFsczogSW50KTogU3RyaW5nID0gIiUuJHtkZWNpbWFsc31mIi5mb3JtYXQodmFsdWUpCgphY3R1YWwgZnVuIGZvcm1hdEZpeGVkRGVmYXVsdExvY2FsZSh2YWx1ZTogRmxvYXQsIGRlY2ltYWxzOiBJbnQpOiBTdHJpbmcgPSAiJS4ke2RlY2ltYWxzfWYiLmZvcm1hdCh2YWx1ZSkKCmFjdHVhbCBmdW4gc29ydGVkRmxvYXRTZXRPZihhOiBGbG9hdCwgYjogRmxvYXQpOiBNdXRhYmxlU2V0PEZsb2F0PiA9IHNvcnRlZFNldE9mKGEsIGIpCg==
+package com.android.shaftschematic.util
+
+import java.util.Locale
+import java.util.UUID
+
+actual fun randomUuidString(): String = UUID.randomUUID().toString()
+
+actual fun formatFixedUs(value: Double, decimals: Int): String =
+    String.format(Locale.US, "%.${decimals}f", value)
+
+actual fun formatFixedUs(value: Float, decimals: Int): String =
+    String.format(Locale.US, "%.${decimals}f", value)
+
+actual fun mathRound(x: Float): Int = Math.round(x)
+
+actual fun mathRound(x: Double): Long = Math.round(x)
+
+actual fun mathToRadians(angdeg: Double): Double = Math.toRadians(angdeg)
+
+actual fun mathToDegrees(angrad: Double): Double = Math.toDegrees(angrad)
+
+actual fun currentTimeMillis(): Long = System.currentTimeMillis()
+
+actual fun formatFixedDefaultLocale(value: Double, decimals: Int): String = "%.${decimals}f".format(value)
+
+actual fun formatFixedDefaultLocale(value: Float, decimals: Int): String = "%.${decimals}f".format(value)
+
+actual fun sortedFloatSetOf(a: Float, b: Float): MutableSet<Float> = sortedSetOf(a, b)

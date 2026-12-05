@@ -1,1 +1,45 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsCgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuQ29sb3JTY2hlbWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MuQ29sb3IKCi8qKgogKiBUaGVtZS1iYXNlZCBjb2xvciBjaG9pY2VzIGZvciB0aGUgUHJldmlldyByZW5kZXJlci4KICoKICogUGVyc2lzdGVkIGluIFNldHRpbmdzIGFzIGVudW0gbmFtZXM7IHJlc29sdmVkIHRvIGFjdHVhbCBjb2xvcnMgdmlhIFtDb2xvclNjaGVtZV0uCiAqLwplbnVtIGNsYXNzIFByZXZpZXdDb2xvclJvbGUgewogICAgVFJBTlNQQVJFTlQsCiAgICBNT05PQ0hST01FLAogICAgUFJJTUFSWSwKICAgIFNFQ09OREFSWSwKICAgIFRFUlRJQVJZLAogICAgU1VSRkFDRV9WQVJJQU5ULAogICAgT1VUTElORSwKICAgIE9OX1NVUkZBQ0UsCiAgICBFUlJPUjsKCiAgICBmdW4gdWlMYWJlbCgpOiBTdHJpbmcgPSB3aGVuICh0aGlzKSB7CiAgICAgICAgVFJBTlNQQVJFTlQgLT4gIlRyYW5zcGFyZW50IgogICAgICAgIE1PTk9DSFJPTUUgLT4gIk1vbm9jaHJvbWUiCiAgICAgICAgUFJJTUFSWSAtPiAiUHJpbWFyeSIKICAgICAgICBTRUNPTkRBUlkgLT4gIlNlY29uZGFyeSIKICAgICAgICBURVJUSUFSWSAtPiAiVGVydGlhcnkiCiAgICAgICAgU1VSRkFDRV9WQVJJQU5UIC0+ICJTdXJmYWNlIFZhcmlhbnQiCiAgICAgICAgT1VUTElORSAtPiAiT3V0bGluZSIKICAgICAgICBPTl9TVVJGQUNFIC0+ICJPbiBTdXJmYWNlIgogICAgICAgIEVSUk9SIC0+ICJFcnJvciIKICAgIH0KCiAgICBmdW4gcmVzb2x2ZShzY2hlbWU6IENvbG9yU2NoZW1lKTogQ29sb3IgPSB3aGVuICh0aGlzKSB7CiAgICAgICAgVFJBTlNQQVJFTlQgLT4gQ29sb3IuVHJhbnNwYXJlbnQKICAgICAgICBNT05PQ0hST01FIC0+IENvbG9yLkJsYWNrCiAgICAgICAgUFJJTUFSWSAtPiBzY2hlbWUucHJpbWFyeQogICAgICAgIFNFQ09OREFSWSAtPiBzY2hlbWUuc2Vjb25kYXJ5CiAgICAgICAgVEVSVElBUlkgLT4gc2NoZW1lLnRlcnRpYXJ5CiAgICAgICAgU1VSRkFDRV9WQVJJQU5UIC0+IHNjaGVtZS5zdXJmYWNlVmFyaWFudAogICAgICAgIE9VVExJTkUgLT4gc2NoZW1lLm91dGxpbmUKICAgICAgICBPTl9TVVJGQUNFIC0+IHNjaGVtZS5vblN1cmZhY2UKICAgICAgICBFUlJPUiAtPiBzY2hlbWUuZXJyb3IKICAgIH0KfQo=
+package com.android.shaftschematic.util
+
+import androidx.compose.material3.ColorScheme
+import androidx.compose.ui.graphics.Color
+
+/**
+ * Theme-based color choices for the Preview renderer.
+ *
+ * Persisted in Settings as enum names; resolved to actual colors via [ColorScheme].
+ */
+enum class PreviewColorRole {
+    TRANSPARENT,
+    MONOCHROME,
+    PRIMARY,
+    SECONDARY,
+    TERTIARY,
+    SURFACE_VARIANT,
+    OUTLINE,
+    ON_SURFACE,
+    ERROR;
+
+    fun uiLabel(): String = when (this) {
+        TRANSPARENT -> "Transparent"
+        MONOCHROME -> "Monochrome"
+        PRIMARY -> "Primary"
+        SECONDARY -> "Secondary"
+        TERTIARY -> "Tertiary"
+        SURFACE_VARIANT -> "Surface Variant"
+        OUTLINE -> "Outline"
+        ON_SURFACE -> "On Surface"
+        ERROR -> "Error"
+    }
+
+    fun resolve(scheme: ColorScheme): Color = when (this) {
+        TRANSPARENT -> Color.Transparent
+        MONOCHROME -> Color.Black
+        PRIMARY -> scheme.primary
+        SECONDARY -> scheme.secondary
+        TERTIARY -> scheme.tertiary
+        SURFACE_VARIANT -> scheme.surfaceVariant
+        OUTLINE -> scheme.outline
+        ON_SURFACE -> scheme.onSurface
+        ERROR -> scheme.error
+    }
+}

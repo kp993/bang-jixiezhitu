@@ -1,1 +1,36 @@
-aW1wb3J0IG9yZy5qZXRicmFpbnMua290bGluLmdyYWRsZS5kc2wuSnZtVGFyZ2V0CgovLyBUaGUgcGxhdGZvcm0tZnJlZSBjb3JlOiBtb2RlbCwgZ2VvbWV0cnksIHRoZSBkb2N1bWVudCBjb2RlYywgZm9ybWF0dGluZyBhbmQgdGhlIG90aGVyIHB1cmUgY29kZQovLyB0aGUgZHJhd2luZyBwaXBlbGluZSByZWFkcy4gYGNvbW1vbk1haW5gIG1heSBub3QgdG91Y2ggYGphdmEuKmAgb3IgYGFuZHJvaWQuKmA7IHRoZSBmZXcgcGxhdGZvcm0KLy8gY2FsbHMgaXQgbmVlZHMgKFVVSURzLCBmaXhlZC1wb2ludCBudW1iZXIgZm9ybWF0dGluZywgdGhlIEpESydzIHJvdW5kaW5nIGFuZCBhbmdsZSBjb252ZXJzaW9uLAovLyB0aGUgY2xvY2spIGFyZSBgZXhwZWN0YCBkZWNsYXJhdGlvbnMgd2hvc2UgQW5kcm9pZCBgYWN0dWFsYHMgYXJlIHRoZSBvcmlnaW5hbCBKVk0gZXhwcmVzc2lvbnMuCnBsdWdpbnMgewogICAgYWxpYXMobGlicy5wbHVnaW5zLmtvdGxpbi5tdWx0aXBsYXRmb3JtKQogICAgYWxpYXMobGlicy5wbHVnaW5zLmFuZHJvaWQua290bGluLm11bHRpcGxhdGZvcm0ubGlicmFyeSkKICAgIGFsaWFzKGxpYnMucGx1Z2lucy5rb3RsaW4uc2VyaWFsaXphdGlvbikKfQoKa290bGluIHsKICAgIGNvbXBpbGVyT3B0aW9ucyB7CiAgICAgICAgZnJlZUNvbXBpbGVyQXJncy5hZGQoIi1YZXhwZWN0LWFjdHVhbC1jbGFzc2VzIikKICAgIH0KCiAgICBhbmRyb2lkIHsKICAgICAgICBuYW1lc3BhY2UgPSAiY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuc2hhcmVkIgogICAgICAgIGNvbXBpbGVTZGsgPSAzNgogICAgICAgIG1pblNkayA9IDI4CgogICAgICAgIGNvbXBpbGVyT3B0aW9ucyB7CiAgICAgICAgICAgIGp2bVRhcmdldC5zZXQoSnZtVGFyZ2V0LkpWTV8xNykKICAgICAgICB9CiAgICB9CgogICAgaW9zQXJtNjQoKQogICAgaW9zU2ltdWxhdG9yQXJtNjQoKQoKICAgIHNvdXJjZVNldHMgewogICAgICAgIGNvbW1vbk1haW4uZGVwZW5kZW5jaWVzIHsKICAgICAgICAgICAgYXBpKGxpYnMua290bGlueC5zZXJpYWxpemF0aW9uLmpzb24pCiAgICAgICAgfQogICAgfQp9Cg==
+import org.jetbrains.kotlin.gradle.dsl.JvmTarget
+
+// The platform-free core: model, geometry, the document codec, formatting and the other pure code
+// the drawing pipeline reads. `commonMain` may not touch `java.*` or `android.*`; the few platform
+// calls it needs (UUIDs, fixed-point number formatting, the JDK's rounding and angle conversion,
+// the clock) are `expect` declarations whose Android `actual`s are the original JVM expressions.
+plugins {
+    alias(libs.plugins.kotlin.multiplatform)
+    alias(libs.plugins.android.kotlin.multiplatform.library)
+    alias(libs.plugins.kotlin.serialization)
+}
+
+kotlin {
+    compilerOptions {
+        freeCompilerArgs.add("-Xexpect-actual-classes")
+    }
+
+    android {
+        namespace = "com.android.shaftschematic.shared"
+        compileSdk = 36
+        minSdk = 28
+
+        compilerOptions {
+            jvmTarget.set(JvmTarget.JVM_17)
+        }
+    }
+
+    iosArm64()
+    iosSimulatorArm64()
+
+    sourceSets {
+        commonMain.dependencies {
+            api(libs.kotlinx.serialization.json)
+        }
+    }
+}

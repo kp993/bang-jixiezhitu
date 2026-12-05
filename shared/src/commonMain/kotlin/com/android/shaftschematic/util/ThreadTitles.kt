@@ -1,1 +1,75 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsCgppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuU2hhZnRTcGVjCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbC5UaHJlYWRzCmltcG9ydCBrb3RsaW4ubWF0aC5tYXgKCnByaXZhdGUgZW51bSBjbGFzcyBUaHJlYWRFbmQgeyBBRlQsIEZXRCB9CgovKioKICogRGV0ZXJtaW5pc3RpYyBkaXNwbGF5IHRpdGxlcyBmb3IgdGhyZWFkcy4KICoKICogUnVsZXM6CiAqIC0gVGhyZWFkcyBhcmUgZ3JvdXBlZCBpbnRvIEFGVCB2cyBGV0QgYnkgcGh5c2ljYWwgcG9zaXRpb24gYWxvbmcgdGhlIHNoYWZ0LgogKiAtIE51bWJlcmluZyBpcyBzaG93biBvbmx5IHdoZW4gbW9yZSB0aGFuIG9uZSB0aHJlYWQgc2hhcmVzIHRoZSBzYW1lIGVuZC4KICogLSBPcmRlcmluZyBpcyBzdGFibGU6IHNvcnQgYnkgc3RhcnRNbSAoQUZU4oaSRldEKSwgdGllLWJyZWFrIGJ5IHN0YWJsZSBpZC4KICovCmZ1biBidWlsZFRocmVhZFRpdGxlQnlJZChzcGVjOiBTaGFmdFNwZWMpOiBNYXA8U3RyaW5nLCBTdHJpbmc+IHsKICAgIHZhbCB0aHJlYWRzID0gc3BlYy50aHJlYWRzCiAgICBpZiAodGhyZWFkcy5pc0VtcHR5KCkpIHJldHVybiBlbXB0eU1hcCgpCgogICAgdmFsIHNvcnRlZCA9IHRocmVhZHMuc29ydGVkV2l0aChjb21wYXJlQnk8VGhyZWFkcz4oeyBpdC5zdGFydEZyb21BZnRNbSB9LCB7IGl0LmlkIH0pKQoKICAgIGZ1biBjb3ZlcmFnZUVuZE1tKCk6IEZsb2F0IHsKICAgICAgICB2YXIgZW5kID0gMGYKICAgICAgICBzcGVjLmJvZGllcy5mb3JFYWNoIHsgZW5kID0gbWF4KGVuZCwgaXQuc3RhcnRGcm9tQWZ0TW0gKyBpdC5sZW5ndGhNbSkgfQogICAgICAgIHNwZWMudGFwZXJzLmZvckVhY2ggeyBlbmQgPSBtYXgoZW5kLCBpdC5zdGFydEZyb21BZnRNbSArIGl0Lmxlbmd0aE1tKSB9CiAgICAgICAgc3BlYy50aHJlYWRzLmZvckVhY2ggeyBlbmQgPSBtYXgoZW5kLCBpdC5zdGFydEZyb21BZnRNbSArIGl0Lmxlbmd0aE1tKSB9CiAgICAgICAgc3BlYy5saW5lcnMuZm9yRWFjaCB7IGVuZCA9IG1heChlbmQsIGl0LnN0YXJ0RnJvbUFmdE1tICsgaXQubGVuZ3RoTW0pIH0KICAgICAgICByZXR1cm4gZW5kCiAgICB9CgogICAgdmFsIGRlbm9tID0gbWF4KGNvdmVyYWdlRW5kTW0oKSwgMWYpCgogICAgZnVuIGVuZE9mKHRoOiBUaHJlYWRzKTogVGhyZWFkRW5kIHsKICAgICAgICB2YWwgY2VudGVyTW0gPSB0aC5zdGFydEZyb21BZnRNbSArICh0aC5sZW5ndGhNbSAvIDJmKQogICAgICAgIHJldHVybiBpZiAoY2VudGVyTW0gLyBkZW5vbSA8IDAuNWYpIFRocmVhZEVuZC5BRlQgZWxzZSBUaHJlYWRFbmQuRldECiAgICB9CgogICAgdmFsIGVuZEJ5SWQgPSBzb3J0ZWQuYXNzb2NpYXRlIHsgaXQuaWQgdG8gZW5kT2YoaXQpIH0KICAgIHZhbCBjb3VudEJ5RW5kOiBNYXA8VGhyZWFkRW5kLCBJbnQ+ID0gZW5kQnlJZC52YWx1ZXMuZ3JvdXBpbmdCeSB7IGl0IH0uZWFjaENvdW50KCkKCiAgICB2YWwgbkJ5SWQ6IE1hcDxTdHJpbmcsIEludD4gPSBidWlsZE1hcCB7CiAgICAgICAgVGhyZWFkRW5kLmVudHJpZXMuZm9yRWFjaCB7IGVuZCAtPgogICAgICAgICAgICB2YXIgbiA9IDAKICAgICAgICAgICAgc29ydGVkLmZvckVhY2ggeyB0aCAtPgogICAgICAgICAgICAgICAgaWYgKGVuZEJ5SWRbdGguaWRdID09IGVuZCkgewogICAgICAgICAgICAgICAgICAgIG4gKz0gMQogICAgICAgICAgICAgICAgICAgIHB1dCh0aC5pZCwgbikKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gcHJlZml4KGVuZDogVGhyZWFkRW5kKSA9IHdoZW4gKGVuZCkgewogICAgICAgIFRocmVhZEVuZC5BRlQgLT4gIkFGVCIKICAgICAgICBUaHJlYWRFbmQuRldEIC0+ICJGV0QiCiAgICB9CgogICAgcmV0dXJuIHNvcnRlZC5hc3NvY2lhdGUgeyB0aCAtPgogICAgICAgIHZhbCBjdXN0b21MYWJlbCA9IHRoLmxhYmVsPy50cmltKCk/LnRha2VJZiB7IGl0LmlzTm90RW1wdHkoKSB9CiAgICAgICAgdmFsIHRpdGxlID0gaWYgKGN1c3RvbUxhYmVsICE9IG51bGwpIHsKICAgICAgICAgICAgY3VzdG9tTGFiZWwKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICB2YWwgZW5kID0gZW5kQnlJZFt0aC5pZF0gPzogVGhyZWFkRW5kLkFGVAogICAgICAgICAgICB2YWwgY291bnQgPSBjb3VudEJ5RW5kW2VuZF0gPzogMAogICAgICAgICAgICBpZiAoY291bnQgPD0gMSkgewogICAgICAgICAgICAgICAgIiR7cHJlZml4KGVuZCl9IFRocmVhZCIKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIHZhbCBuID0gbkJ5SWRbdGguaWRdID86IDAKICAgICAgICAgICAgICAgICIke3ByZWZpeChlbmQpfSBUaHJlYWQgIyRuIgogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHRoLmlkIHRvIHRpdGxlCiAgICB9Cn0K
+package com.android.shaftschematic.util
+
+import com.android.shaftschematic.model.ShaftSpec
+import com.android.shaftschematic.model.Threads
+import kotlin.math.max
+
+private enum class ThreadEnd { AFT, FWD }
+
+/**
+ * Deterministic display titles for threads.
+ *
+ * Rules:
+ * - Threads are grouped into AFT vs FWD by physical position along the shaft.
+ * - Numbering is shown only when more than one thread shares the same end.
+ * - Ordering is stable: sort by startMm (AFT→FWD), tie-break by stable id.
+ */
+fun buildThreadTitleById(spec: ShaftSpec): Map<String, String> {
+    val threads = spec.threads
+    if (threads.isEmpty()) return emptyMap()
+
+    val sorted = threads.sortedWith(compareBy<Threads>({ it.startFromAftMm }, { it.id }))
+
+    fun coverageEndMm(): Float {
+        var end = 0f
+        spec.bodies.forEach { end = max(end, it.startFromAftMm + it.lengthMm) }
+        spec.tapers.forEach { end = max(end, it.startFromAftMm + it.lengthMm) }
+        spec.threads.forEach { end = max(end, it.startFromAftMm + it.lengthMm) }
+        spec.liners.forEach { end = max(end, it.startFromAftMm + it.lengthMm) }
+        return end
+    }
+
+    val denom = max(coverageEndMm(), 1f)
+
+    fun endOf(th: Threads): ThreadEnd {
+        val centerMm = th.startFromAftMm + (th.lengthMm / 2f)
+        return if (centerMm / denom < 0.5f) ThreadEnd.AFT else ThreadEnd.FWD
+    }
+
+    val endById = sorted.associate { it.id to endOf(it) }
+    val countByEnd: Map<ThreadEnd, Int> = endById.values.groupingBy { it }.eachCount()
+
+    val nById: Map<String, Int> = buildMap {
+        ThreadEnd.entries.forEach { end ->
+            var n = 0
+            sorted.forEach { th ->
+                if (endById[th.id] == end) {
+                    n += 1
+                    put(th.id, n)
+                }
+            }
+        }
+    }
+
+    fun prefix(end: ThreadEnd) = when (end) {
+        ThreadEnd.AFT -> "AFT"
+        ThreadEnd.FWD -> "FWD"
+    }
+
+    return sorted.associate { th ->
+        val customLabel = th.label?.trim()?.takeIf { it.isNotEmpty() }
+        val title = if (customLabel != null) {
+            customLabel
+        } else {
+            val end = endById[th.id] ?: ThreadEnd.AFT
+            val count = countByEnd[end] ?: 0
+            if (count <= 1) {
+                "${prefix(end)} Thread"
+            } else {
+                val n = nById[th.id] ?: 0
+                "${prefix(end)} Thread #$n"
+            }
+        }
+        th.id to title
+    }
+}

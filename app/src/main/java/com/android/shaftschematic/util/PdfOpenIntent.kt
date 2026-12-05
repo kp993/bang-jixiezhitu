@@ -1,1 +1,23 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNsaXBEYXRhCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dAppbXBvcnQgYW5kcm9pZC5jb250ZW50LkludGVudAppbXBvcnQgYW5kcm9pZC5uZXQuVXJpCgovKioKICogQnVpbGRzIGFuIEludGVudCBmb3Igdmlld2luZyBhIFBERiBVUkkuCiAqCiAqIEtlcHQgYXMgYSBzbWFsbCBoZWxwZXIgc28gd2UgY2FuIHVuaXQvaW5zdHJ1bWVudGF0aW9uLXRlc3QgdGhlIGV4YWN0IGZsYWdzIGFuZAogKiBDbGlwRGF0YSByZXF1aXJlZCBieSBjb21tb24gUERGIHZpZXdlcnMuCiAqLwppbnRlcm5hbCBmdW4gYnVpbGRPcGVuUGRmSW50ZW50KGNvbnRleHQ6IENvbnRleHQsIHVyaTogVXJpKTogSW50ZW50IHsKICAgIHJldHVybiBJbnRlbnQoSW50ZW50LkFDVElPTl9WSUVXKQogICAgICAgIC5zZXREYXRhQW5kVHlwZSh1cmksICJhcHBsaWNhdGlvbi9wZGYiKQogICAgICAgIC5hZGRGbGFncyhJbnRlbnQuRkxBR19HUkFOVF9SRUFEX1VSSV9QRVJNSVNTSU9OKQogICAgICAgIC5hZGRGbGFncyhJbnRlbnQuRkxBR19BQ1RJVklUWV9ORVdfVEFTSykKICAgICAgICAuYXBwbHkgewogICAgICAgICAgICAvLyBTb21lIHZpZXdlcnMgcmVxdWlyZSBDbGlwRGF0YSB0byBob25vciBVUkkgZ3JhbnQgZmxhZ3MuCiAgICAgICAgICAgIGNsaXBEYXRhID0gQ2xpcERhdGEubmV3VXJpKGNvbnRleHQuY29udGVudFJlc29sdmVyLCAiRXhwb3J0ZWQgUERGIiwgdXJpKQogICAgICAgIH0KfQo=
+package com.android.shaftschematic.util
+
+import android.content.ClipData
+import android.content.Context
+import android.content.Intent
+import android.net.Uri
+
+/**
+ * Builds an Intent for viewing a PDF URI.
+ *
+ * Kept as a small helper so we can unit/instrumentation-test the exact flags and
+ * ClipData required by common PDF viewers.
+ */
+internal fun buildOpenPdfIntent(context: Context, uri: Uri): Intent {
+    return Intent(Intent.ACTION_VIEW)
+        .setDataAndType(uri, "application/pdf")
+        .addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
+        .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+        .apply {
+            // Some viewers require ClipData to honor URI grant flags.
+            clipData = ClipData.newUri(context.contentResolver, "Exported PDF", uri)
+        }
+}

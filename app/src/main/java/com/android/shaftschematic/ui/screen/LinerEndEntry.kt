@@ -1,1 +1,36 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5zY3JlZW4KCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsLlVuaXRTeXN0ZW0KCi8qKgogKiBBIGxpbmVyJ3MgIkVuZCBmcm9tIEFGVCB8IEZXRCIgZW50cnkg4oCUIHRoZSBjYXJkIGFuZCBgQWRkTGluZXJEaWFsb2dgIGJvdGggY2FycnkgaXQgYmVzaWRlIFN0YXJ0CiAqIGFuZCBMZW5ndGggKGFkZC1kaWFsb2cgcGFyaXR5KS4gQSBtZWFzdXJlZCBsaW5lciBpcyBsb2NhdGVkIGJ5IHdoZXJlIGl0IHN0YXJ0cyBhbmQgd2hlcmUgaXQKICogZW5kcywgYm90aCBmcm9tIHRoZSBzYW1lIGVuZCBvZiB0aGUgc2hhZnQsIGFuZCB0aGUgbGVuZ3RoIGlzIHRoZWlyIGRpZmZlcmVuY2Ug4oCUIHNvIHRoZSBzaG9wCiAqIG5ldmVyIHN1YnRyYWN0cyAob24tZGV2aWNlIHJlcXVlc3QpLiBUaGUgRW5kIGlzIG5vdCBzdG9yZWQ6IGl0IHNldHMgdGhlIGxlbmd0aCwgYW5kIHRoZSBmaWVsZAogKiByZWFkcyBTdGFydCArIExlbmd0aCBiYWNrLiBVbmRlciBGV0QgdGhlIFN0YXJ0IGlzIHRoZSBsaW5lcidzIEZXRCBlZGdlIGZyb20gdGhlIEZXRCBmYWNlIGFuZAogKiB0aGUgRW5kIGl0cyBBRlQgZWRnZSwgc28gdGhlIHNhbWUgc3VidHJhY3Rpb24gaG9sZHMuCiAqLwppbnRlcm5hbCBmdW4gbGluZXJFbmRGaWVsZExhYmVsKGlzRndkOiBCb29sZWFuLCB1bml0OiBVbml0U3lzdGVtKTogU3RyaW5nID0KICAgICJFbmQgZnJvbSAke2lmIChpc0Z3ZCkgIkZXRCIgZWxzZSAiQUZUIn0gKCR7YWJicih1bml0KX0pIgoKLyoqIFRoZSBMZW5ndGggZmllbGQncyBub3RlIHdoaWxlIGEgdHlwZWQgRW5kIGRlY2lkZXMgaXQuICovCmludGVybmFsIGNvbnN0IHZhbCBMSU5FUl9MRU5HVEhfRlJPTV9FTkRfTk9URSA9ICJTdGFydCB0byBFbmQiCgovKiogQW4gRW5kIHRoYXQgZG9lcyBub3QgbGllIHBhc3QgdGhlIFN0YXJ0IChhIGxpbmVyIGhhcyBhIGxlbmd0aCkuICovCmludGVybmFsIGNvbnN0IHZhbCBMSU5FUl9FTkRfQkVGT1JFX1NUQVJUX01TRyA9ICJNdXN0IGJlIHBhc3QgdGhlIHN0YXJ0IgoKLyoqIFRoZSBsZW5ndGggYSB0eXBlZCBFbmQgbWFrZXMsIG9yIHRoZSByZWFzb24gaXQgbWFrZXMgbm9uZS4gKi8KaW50ZXJuYWwgZGF0YSBjbGFzcyBMaW5lckVuZFNwYW4odmFsIGxlbmd0aE1tOiBGbG9hdD8sIHZhbCBlcnJvcjogU3RyaW5nPykKCi8qKgogKiBUaGUgbGVuZ3RoIFtlbmRNbV0gKHR5cGVkIGFzIFtlbmRUZXh0XSkgbWFrZXMgd2l0aCBbc3RhcnRNbV0sIGJvdGggbWVhc3VyZWQgZnJvbSB0aGUgc2FtZSBlbmQ6CiAqIGBlbmQg4oiSIHN0YXJ0YC4gQmxhbmssIHVucmVhZGFibGUgKHRoZSBmaWVsZCBzYXlzIHNvIGl0c2VsZikgb3IgYSBTdGFydCBub3QgZW50ZXJlZCB5ZXQgbWFrZSBubwogKiBsZW5ndGggYW5kIG5vIGVycm9yOyBhbiBFbmQgYXQgb3IgYmVmb3JlIHRoZSBTdGFydCBtYWtlcyBbTElORVJfRU5EX0JFRk9SRV9TVEFSVF9NU0ddLgogKi8KaW50ZXJuYWwgZnVuIGxpbmVyU3BhbkZyb21FbmQoc3RhcnRNbTogRmxvYXQ/LCBlbmRUZXh0OiBTdHJpbmc/LCBlbmRNbTogRmxvYXQ/KTogTGluZXJFbmRTcGFuIHsKICAgIGlmIChlbmRUZXh0LmlzTnVsbE9yQmxhbmsoKSB8fCBlbmRNbSA9PSBudWxsIHx8IHN0YXJ0TW0gPT0gbnVsbCB8fCBzdGFydE1tIDwgMGYpIHsKICAgICAgICByZXR1cm4gTGluZXJFbmRTcGFuKG51bGwsIG51bGwpCiAgICB9CiAgICBpZiAoZW5kTW0gPD0gc3RhcnRNbSkgcmV0dXJuIExpbmVyRW5kU3BhbihudWxsLCBMSU5FUl9FTkRfQkVGT1JFX1NUQVJUX01TRykKICAgIHJldHVybiBMaW5lckVuZFNwYW4oZW5kTW0gLSBzdGFydE1tLCBudWxsKQp9Cg==
+package com.android.shaftschematic.ui.screen
+
+import com.android.shaftschematic.util.UnitSystem
+
+/**
+ * A liner's "End from AFT | FWD" entry — the card and `AddLinerDialog` both carry it beside Start
+ * and Length (add-dialog parity). A measured liner is located by where it starts and where it
+ * ends, both from the same end of the shaft, and the length is their difference — so the shop
+ * never subtracts (on-device request). The End is not stored: it sets the length, and the field
+ * reads Start + Length back. Under FWD the Start is the liner's FWD edge from the FWD face and
+ * the End its AFT edge, so the same subtraction holds.
+ */
+internal fun linerEndFieldLabel(isFwd: Boolean, unit: UnitSystem): String =
+    "End from ${if (isFwd) "FWD" else "AFT"} (${abbr(unit)})"
+
+/** The Length field's note while a typed End decides it. */
+internal const val LINER_LENGTH_FROM_END_NOTE = "Start to End"
+
+/** An End that does not lie past the Start (a liner has a length). */
+internal const val LINER_END_BEFORE_START_MSG = "Must be past the start"
+
+/** The length a typed End makes, or the reason it makes none. */
+internal data class LinerEndSpan(val lengthMm: Float?, val error: String?)
+
+/**
+ * The length [endMm] (typed as [endText]) makes with [startMm], both measured from the same end:
+ * `end − start`. Blank, unreadable (the field says so itself) or a Start not entered yet make no
+ * length and no error; an End at or before the Start makes [LINER_END_BEFORE_START_MSG].
+ */
+internal fun linerSpanFromEnd(startMm: Float?, endText: String?, endMm: Float?): LinerEndSpan {
+    if (endText.isNullOrBlank() || endMm == null || startMm == null || startMm < 0f) {
+        return LinerEndSpan(null, null)
+    }
+    if (endMm <= startMm) return LinerEndSpan(null, LINER_END_BEFORE_START_MSG)
+    return LinerEndSpan(endMm - startMm, null)
+}

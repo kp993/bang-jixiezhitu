@@ -1,1 +1,16 @@
-Ly8gVG9wLWxldmVsIGJ1aWxkIGZpbGUgd2hlcmUgeW91IGNhbiBhZGQgY29uZmlndXJhdGlvbiBvcHRpb25zIGNvbW1vbiB0byBhbGwgc3ViLXByb2plY3RzL21vZHVsZXMuCnBsdWdpbnMgewogICAgYWxpYXMobGlicy5wbHVnaW5zLmFuZHJvaWQuYXBwbGljYXRpb24pIGFwcGx5IGZhbHNlCiAgICBhbGlhcyhsaWJzLnBsdWdpbnMua290bGluLmFuZHJvaWQpIGFwcGx5IGZhbHNlCiAgICBhbGlhcyhsaWJzLnBsdWdpbnMua290bGluLmNvbXBvc2UpIGFwcGx5IGZhbHNlCiAgICAvLyBgOnNoYXJlZGAgKEtvdGxpbiBNdWx0aXBsYXRmb3JtKS4gRGVjbGFyZWQgaGVyZSBzbyBldmVyeSBLb3RsaW4gcGx1Z2luIGxvYWRzIGZyb20gdGhlIG9uZQogICAgLy8gcm9vdCBjbGFzc2xvYWRlciBpbnN0ZWFkIG9mIG9uY2UgcGVyIHN1YnByb2plY3QuCiAgICBhbGlhcyhsaWJzLnBsdWdpbnMua290bGluLm11bHRpcGxhdGZvcm0pIGFwcGx5IGZhbHNlCiAgICBhbGlhcyhsaWJzLnBsdWdpbnMuYW5kcm9pZC5rb3RsaW4ubXVsdGlwbGF0Zm9ybS5saWJyYXJ5KSBhcHBseSBmYWxzZQogICAgYWxpYXMobGlicy5wbHVnaW5zLmtvdGxpbi5zZXJpYWxpemF0aW9uKSBhcHBseSBmYWxzZQogICAgLy8gT24gdGhlIGJ1aWxkc2NyaXB0IGNsYXNzcGF0aCBidXQgbmV2ZXIgYXBwbGllZCBoZXJlOiBgOmFwcGAgYXBwbGllcyB0aGVtIGl0c2VsZiwgYW5kIG9ubHkKICAgIC8vIHdoZW4gYSBnb29nbGUtc2VydmljZXMuanNvbiBpcyBwcmVzZW50LiBEZWNsYXJpbmcgdGhlbSBgYXBwbHkgZmFsc2VgIGlzIHdoYXQgbWFrZXMgdGhhdAogICAgLy8gY29uZGl0aW9uYWwgYGFwcGx5KHBsdWdpbiA9IOKApilgIHJlc29sdmFibGUuCiAgICBhbGlhcyhsaWJzLnBsdWdpbnMuZ29vZ2xlLnNlcnZpY2VzKSBhcHBseSBmYWxzZQogICAgYWxpYXMobGlicy5wbHVnaW5zLmZpcmViYXNlLmNyYXNobHl0aWNzKSBhcHBseSBmYWxzZQp9
+// Top-level build file where you can add configuration options common to all sub-projects/modules.
+plugins {
+    alias(libs.plugins.android.application) apply false
+    alias(libs.plugins.kotlin.android) apply false
+    alias(libs.plugins.kotlin.compose) apply false
+    // `:shared` (Kotlin Multiplatform). Declared here so every Kotlin plugin loads from the one
+    // root classloader instead of once per subproject.
+    alias(libs.plugins.kotlin.multiplatform) apply false
+    alias(libs.plugins.android.kotlin.multiplatform.library) apply false
+    alias(libs.plugins.kotlin.serialization) apply false
+    // On the buildscript classpath but never applied here: `:app` applies them itself, and only
+    // when a google-services.json is present. Declaring them `apply false` is what makes that
+    // conditional `apply(plugin = …)` resolvable.
+    alias(libs.plugins.google.services) apply false
+    alias(libs.plugins.firebase.crashlytics) apply false
+}

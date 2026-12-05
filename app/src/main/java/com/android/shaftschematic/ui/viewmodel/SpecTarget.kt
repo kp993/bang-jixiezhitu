@@ -1,1 +1,20 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS52aWV3bW9kZWwKCi8qKgogKiBGaWxlOiBTcGVjVGFyZ2V0Lmt0CiAqIExheWVyOiBWaWV3TW9kZWwKICoKICogV2hpY2ggb2YgdGhlIGRvY3VtZW50J3MgdHdvIGdlb21ldHJpZXMgYSBtdXRhdGlvbiBsYW5kcyBvbjogdGhlIFtPUklHSU5BTF0gc2NoZW1hdGljIOKAlCB0aGUKICogcmVjb3JkIG9mIHRoZSBzaGFmdCBhcyBpdCBjYW1lIGluIOKAlCBvciB0aGUgW0ZJTkFMXSBvbmUsIHRoZSBkcmF3aW5nIG9mIHRoZSBzaGFmdCBhcyBpdAogKiBsZWF2ZXMuIEJvdGggYXJlIHdob2xlIGBTaGFmdFNwZWNgcywgaW5kZXBlbmRlbnQgdW5kZXIgdGhlIGdvbGRlbiBydWxlOiBubyBlZGl0IG9uIG9uZSBldmVyCiAqIHJlYWNoZXMgdGhlIG90aGVyLgogKgogKiBJdCBpcyBhbiBleHBsaWNpdCBwYXJhbWV0ZXIgb24gZXZlcnkgbXV0YXRvciAobGFzdCBwb3NpdGlvbiwgZGVmYXVsdGluZyB0byBbT1JJR0lOQUxdKSwgbmV2ZXIKICogaGlkZGVuIFZpZXdNb2RlbCBzdGF0ZS4gQSAiY3VycmVudCB0YXJnZXQiIGZsYWcgd291bGQgcHV0IHRoZSB3cm9uZyBkcmF3aW5nIG9uZSB0YWItc3dpdGNoCiAqIGF3YXkgZnJvbSBldmVyeSBlZGl0LCBhbmQgdGhlIGRyYXdpbmcgdGhhdCBtdXN0IG5ldmVyIGNoYW5nZSBpcyB0aGUgb25lIHRoZSBzaG9wIGNvbXBhcmVzCiAqIGFnYWluc3QuIFRoZSBkZWZhdWx0IGlzIHdoYXQga2VlcHMgZXZlcnkgb3JpZ2luYWwtc2NoZW1hdGljIGNhbGwgc2l0ZSBieXRlLWlkZW50aWNhbC4KICoKICogQSBbRklOQUxdIHdyaXRlIHdoaWxlIHRoZSBkb2N1bWVudCBjYXJyaWVzIG5vIGZpbmFsIHNwZWMgaXMgYSBuby1vcCDigJQgdGhlIGVkaXRvciBmb3IgaXQgaXMKICogbm90IHJlYWNoYWJsZSB0aGVuLiBTZWUgYGRvY3MvYXJjaGl2ZS9GaW5hbFNjaGVtYXRpY19QTEFOLm1kYCDCpzMuCiAqLwplbnVtIGNsYXNzIFNwZWNUYXJnZXQgeyBPUklHSU5BTCwgRklOQUwgfQo=
+package com.android.shaftschematic.ui.viewmodel
+
+/**
+ * File: SpecTarget.kt
+ * Layer: ViewModel
+ *
+ * Which of the document's two geometries a mutation lands on: the [ORIGINAL] schematic — the
+ * record of the shaft as it came in — or the [FINAL] one, the drawing of the shaft as it
+ * leaves. Both are whole `ShaftSpec`s, independent under the golden rule: no edit on one ever
+ * reaches the other.
+ *
+ * It is an explicit parameter on every mutator (last position, defaulting to [ORIGINAL]), never
+ * hidden ViewModel state. A "current target" flag would put the wrong drawing one tab-switch
+ * away from every edit, and the drawing that must never change is the one the shop compares
+ * against. The default is what keeps every original-schematic call site byte-identical.
+ *
+ * A [FINAL] write while the document carries no final spec is a no-op — the editor for it is
+ * not reachable then. See `docs/archive/FinalSchematic_PLAN.md` §3.
+ */
+enum class SpecTarget { ORIGINAL, FINAL }

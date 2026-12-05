@@ -1,1 +1,87 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZW9tCgppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuV2VhclNwb3QKCi8qKgogKiBXZWFyQXJlYU1hdGgg4oCUIHdoZXJlIGEgd2VhciBhcmVhIChbV2VhclNwb3RdKSBzaXRzIG9uIHRoZSBzaGFmdCwgZm9yIGV2ZXJ5IHdob2xlLXNoYWZ0IGRyYXcKICogc2l0ZSAodGhlIHdlYXIgc2hlZXQncyBtYWluIHByb2ZpbGUsIHRoZSBjb25zb2xpZGF0ZWQgc2hlZXQncyB3ZWFyLWFyZWEgbWFya3MsIHRoZSBXZWFyIHRhYidzCiAqIGNvdW50IGJhZGdlcykuCiAqCiAqIEEgd2VhciBhcmVhIGlzIGhvc3RlZCBieSBhIGxpbmVyIG9yIGJ5IG9uZSBkcmF3biBib2R5IHJ1biAoZXhwbGljaXQgb3IgYmFyZSBzaGFmdCksIGtleWVkIGJ5CiAqIHRoZSBob3N0J3MgcmVzb2x2ZWQgY29tcG9uZW50IGlkIGFuZCBzdG9yZWQgaG9zdC1sb2NhbCBmcm9tIHRoZSBob3N0J3MgQUZUIGVkZ2UuIFRoaXMgZmlsZQogKiB0dXJucyB0aGF0IGludG8gc2hhZnQtc3BhY2Ugc3BhbnM6IE9ORSByZXNvbHV0aW9uLCBzbyBldmVyeSBzaXRlIGFncmVlcyBvbiB3aGljaCBhcmVhcyBkcmF3CiAqIGFuZCB3aGVyZS4gQW4gYXJlYSB3aG9zZSBob3N0IG5vIGxvbmdlciByZXNvbHZlcyBpcyBhbiBvcnBoYW4gYW5kIHlpZWxkcyBub3RoaW5nIOKAlCB0aGUKICogcmVuZGVyLWxheWVyIG9ycGhhbiBydWxlIHBpdHMgYW5kIMOYIHJlYWRpbmdzIGZvbGxvdzsgdGhlIHN0b3JlZCByZWNvcmQgaXMgbmV2ZXIgdG91Y2hlZC4KICoKICogUHVyZSDigJQgbm8gQW5kcm9pZCwgbm8gcmVzb2x2ZTogY2FsbGVycyBoYW5kIGluIHRoZSBob3N0cyAoYHVpL3Jlc29sdmVkL1dlYXJBcmVhSG9zdHMua3RgKS4KICovCgovKioKICogQSBjb21wb25lbnQgdGhhdCBjYW4gY2Fycnkgd2VhciBhcmVhczogYSBsaW5lciwgb3Igb25lIGRyYXduIGJvZHkgcnVuLiBbc3RhcnRNbV0gaXMgaXRzIGRyYXduCiAqIEFGVCBlZGdlIGluIHNoYWZ0IHNwYWNlLCBbZGlhTW1dIHRoZSBkaWFtZXRlciB0aGUgYmFuZCBkcmF3cyBhdCAobGluZXIgT0QsIGJvZHkgw5gpLgogKi8KZGF0YSBjbGFzcyBXZWFyQXJlYUhvc3QoCiAgICB2YWwgaWQ6IFN0cmluZywKICAgIHZhbCBzdGFydE1tOiBGbG9hdCwKICAgIHZhbCBsZW5ndGhNbTogRmxvYXQsCiAgICB2YWwgZGlhTW06IEZsb2F0LAogICAgdmFsIGlzTGluZXI6IEJvb2xlYW4sCikKCi8qKiBPbmUgd2VhciBhcmVhIHJlc29sdmVkIG9udG8gaXRzIGhvc3Q6IHRoZSBjbGFtcGVkIGJhbmQgaW4gc2hhZnQgc3BhY2UsIG1tLiAqLwpkYXRhIGNsYXNzIFdlYXJBcmVhU3BhbigKICAgIHZhbCBzcG90SWQ6IFN0cmluZywKICAgIHZhbCBob3N0OiBXZWFyQXJlYUhvc3QsCiAgICB2YWwgc3RhcnRNbTogRmxvYXQsCiAgICB2YWwgZW5kTW06IEZsb2F0LAopIHsKICAgIHZhbCBsZW5ndGhNbTogRmxvYXQgZ2V0KCkgPSBlbmRNbSAtIHN0YXJ0TW0KfQoKLyoqCiAqIEV2ZXJ5IGFyZWEgb2YgW3Nwb3RzXSB3aG9zZSBob3N0IGlzIGluIFtob3N0c10sIGNsYW1wZWQgdG8gdGhlIGhvc3QncyBvd24gc3BhbiBgWzAsIGxlbmd0aF1gCiAqIGFuZCBtb3ZlZCB0byBzaGFmdCBzcGFjZSwgaW4gcmVjb3JkIG9yZGVyLiBPcnBoYW5zIChob3N0IG5vdCBpbiBbaG9zdHNdKSwgZGVnZW5lcmF0ZSBob3N0cyBhbmQKICogYXJlYXMgdGhlIGNsYW1wIGxlYXZlcyBlbXB0eSBhcmUgc2tpcHBlZC4gVGhlIGNsYW1wIGlzIGZvciBkcmF3aW5nIG9ubHkg4oCUIGEgaG9zdCBzaG9ydGVuZWQKICogdW5kZXIgYW4gYXJlYSBsZWF2ZXMgdGhlIHN0b3JlZCB2YWx1ZXMgYWxvbmUuCiAqCiAqIEEgaG9zdCBpcyBvbmUgZHJhd24gcnVuLCBhbHJlYWR5IHRyaW1tZWQgYXJvdW5kIHRoZSBsaW5lcnMgYW5kIHRhcGVycyBiZXNpZGUgaXQsIHNvIGEgYm9keSdzCiAqIGFyZWEgbmV2ZXIgZHJhd3MgYWNyb3NzIGEgbmVpZ2hib3VyaW5nIGNvbXBvbmVudC4KICovCmZ1biByZXNvbHZlV2VhckFyZWFTcGFucyhzcG90czogTGlzdDxXZWFyU3BvdD4sIGhvc3RzOiBMaXN0PFdlYXJBcmVhSG9zdD4pOiBMaXN0PFdlYXJBcmVhU3Bhbj4gewogICAgaWYgKHNwb3RzLmlzRW1wdHkoKSB8fCBob3N0cy5pc0VtcHR5KCkpIHJldHVybiBlbXB0eUxpc3QoKQogICAgdmFsIGJ5SWQgPSBob3N0cy5hc3NvY2lhdGVCeSB7IGl0LmlkIH0KICAgIHJldHVybiBzcG90cy5tYXBOb3ROdWxsIHsgc3BvdCAtPgogICAgICAgIHZhbCBob3N0ID0gYnlJZFtzcG90LmxpbmVySWRdID86IHJldHVybkBtYXBOb3ROdWxsIG51bGwKICAgICAgICBpZiAoaG9zdC5sZW5ndGhNbSA8PSAwZiB8fCBob3N0LmRpYU1tIDw9IDBmKSByZXR1cm5AbWFwTm90TnVsbCBudWxsCiAgICAgICAgdmFsIHMgPSBzcG90LnN0YXJ0TW0uY29lcmNlSW4oMGYsIGhvc3QubGVuZ3RoTW0pCiAgICAgICAgdmFsIGUgPSAoc3BvdC5zdGFydE1tICsgc3BvdC5sZW5ndGhNbSkuY29lcmNlSW4oMGYsIGhvc3QubGVuZ3RoTW0pCiAgICAgICAgaWYgKGUgPD0gcykgcmV0dXJuQG1hcE5vdE51bGwgbnVsbAogICAgICAgIFdlYXJBcmVhU3BhbihzcG90LmlkLCBob3N0LCBob3N0LnN0YXJ0TW0gKyBzLCBob3N0LnN0YXJ0TW0gKyBlKQogICAgfQp9CgovKioKICogVGhlIHBhcnRzIG9mIHRoZSBkcmF3biBzcGFuIGBbeDAsIHgxXWAgdGhhdCBsaWUgb3V0c2lkZSBldmVyeSByYW5nZSBvZiBbZ2Fwc10g4oCUIGEgYm9keSdzIHdlYXIKICogYmFuZCBvbiBhIHNoZWV0IHdob3NlIGJvZHkgcnVuIGlzIGN1dCBieSBhbiBTLWJyZWFrOiB0aGUgZ2FwIGlzIGJhcmUgcGFwZXIsIHNvIHRoZSBiYW5kIHN0b3BzCiAqIGF0IGVhY2ggc2lkZSBvZiBpdC4gTm8gZ2FwcyByZXR1cm5zIHRoZSBzcGFuIGl0c2VsZi4KICovCmZ1biBzcGFuUGllY2VzQ2xlYXJPZigKICAgIHgwOiBGbG9hdCwKICAgIHgxOiBGbG9hdCwKICAgIGdhcHM6IExpc3Q8Q2xvc2VkRmxvYXRpbmdQb2ludFJhbmdlPEZsb2F0Pj4sCik6IExpc3Q8Q2xvc2VkRmxvYXRpbmdQb2ludFJhbmdlPEZsb2F0Pj4gewogICAgdmFsIGxvID0gbWluT2YoeDAsIHgxKQogICAgdmFsIGhpID0gbWF4T2YoeDAsIHgxKQogICAgaWYgKGhpIDw9IGxvKSByZXR1cm4gZW1wdHlMaXN0KCkKICAgIHZhciBwaWVjZXMgPSBsaXN0T2YobG8uLmhpKQogICAgZ2Fwcy5mb3JFYWNoIHsgZ2FwIC0+CiAgICAgICAgcGllY2VzID0gcGllY2VzLmZsYXRNYXAgeyBwIC0+CiAgICAgICAgICAgIGlmIChnYXAuZW5kSW5jbHVzaXZlIDw9IHAuc3RhcnQgfHwgZ2FwLnN0YXJ0ID49IHAuZW5kSW5jbHVzaXZlKSBsaXN0T2YocCkKICAgICAgICAgICAgZWxzZSBidWlsZExpc3QgewogICAgICAgICAgICAgICAgaWYgKGdhcC5zdGFydCA+IHAuc3RhcnQpIGFkZChwLnN0YXJ0Li5nYXAuc3RhcnQpCiAgICAgICAgICAgICAgICBpZiAoZ2FwLmVuZEluY2x1c2l2ZSA8IHAuZW5kSW5jbHVzaXZlKSBhZGQoZ2FwLmVuZEluY2x1c2l2ZS4ucC5lbmRJbmNsdXNpdmUpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CiAgICByZXR1cm4gcGllY2VzCn0K
+package com.android.shaftschematic.geom
+
+import com.android.shaftschematic.model.WearSpot
+
+/**
+ * WearAreaMath — where a wear area ([WearSpot]) sits on the shaft, for every whole-shaft draw
+ * site (the wear sheet's main profile, the consolidated sheet's wear-area marks, the Wear tab's
+ * count badges).
+ *
+ * A wear area is hosted by a liner or by one drawn body run (explicit or bare shaft), keyed by
+ * the host's resolved component id and stored host-local from the host's AFT edge. This file
+ * turns that into shaft-space spans: ONE resolution, so every site agrees on which areas draw
+ * and where. An area whose host no longer resolves is an orphan and yields nothing — the
+ * render-layer orphan rule pits and Ø readings follow; the stored record is never touched.
+ *
+ * Pure — no Android, no resolve: callers hand in the hosts (`ui/resolved/WearAreaHosts.kt`).
+ */
+
+/**
+ * A component that can carry wear areas: a liner, or one drawn body run. [startMm] is its drawn
+ * AFT edge in shaft space, [diaMm] the diameter the band draws at (liner OD, body Ø).
+ */
+data class WearAreaHost(
+    val id: String,
+    val startMm: Float,
+    val lengthMm: Float,
+    val diaMm: Float,
+    val isLiner: Boolean,
+)
+
+/** One wear area resolved onto its host: the clamped band in shaft space, mm. */
+data class WearAreaSpan(
+    val spotId: String,
+    val host: WearAreaHost,
+    val startMm: Float,
+    val endMm: Float,
+) {
+    val lengthMm: Float get() = endMm - startMm
+}
+
+/**
+ * Every area of [spots] whose host is in [hosts], clamped to the host's own span `[0, length]`
+ * and moved to shaft space, in record order. Orphans (host not in [hosts]), degenerate hosts and
+ * areas the clamp leaves empty are skipped. The clamp is for drawing only — a host shortened
+ * under an area leaves the stored values alone.
+ *
+ * A host is one drawn run, already trimmed around the liners and tapers beside it, so a body's
+ * area never draws across a neighbouring component.
+ */
+fun resolveWearAreaSpans(spots: List<WearSpot>, hosts: List<WearAreaHost>): List<WearAreaSpan> {
+    if (spots.isEmpty() || hosts.isEmpty()) return emptyList()
+    val byId = hosts.associateBy { it.id }
+    return spots.mapNotNull { spot ->
+        val host = byId[spot.linerId] ?: return@mapNotNull null
+        if (host.lengthMm <= 0f || host.diaMm <= 0f) return@mapNotNull null
+        val s = spot.startMm.coerceIn(0f, host.lengthMm)
+        val e = (spot.startMm + spot.lengthMm).coerceIn(0f, host.lengthMm)
+        if (e <= s) return@mapNotNull null
+        WearAreaSpan(spot.id, host, host.startMm + s, host.startMm + e)
+    }
+}
+
+/**
+ * The parts of the drawn span `[x0, x1]` that lie outside every range of [gaps] — a body's wear
+ * band on a sheet whose body run is cut by an S-break: the gap is bare paper, so the band stops
+ * at each side of it. No gaps returns the span itself.
+ */
+fun spanPiecesClearOf(
+    x0: Float,
+    x1: Float,
+    gaps: List<ClosedFloatingPointRange<Float>>,
+): List<ClosedFloatingPointRange<Float>> {
+    val lo = minOf(x0, x1)
+    val hi = maxOf(x0, x1)
+    if (hi <= lo) return emptyList()
+    var pieces = listOf(lo..hi)
+    gaps.forEach { gap ->
+        pieces = pieces.flatMap { p ->
+            if (gap.endInclusive <= p.start || gap.start >= p.endInclusive) listOf(p)
+            else buildList {
+                if (gap.start > p.start) add(p.start..gap.start)
+                if (gap.endInclusive < p.endInclusive) add(gap.endInclusive..p.endInclusive)
+            }
+        }
+    }
+    return pieces
+}

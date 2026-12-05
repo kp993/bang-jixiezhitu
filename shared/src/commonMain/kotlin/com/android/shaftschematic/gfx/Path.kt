@@ -1,1 +1,23 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZngKCi8qKgogKiBBIGdlb21ldHJpYyBvdXRsaW5lIHRvIGZpbGwsIHN0cm9rZSBvciBjbGlwIGJ5LiBPbiBBbmRyb2lkIHRoaXMgSVMgYGFuZHJvaWQuZ3JhcGhpY3MuUGF0aGAsIHNvCiAqIGEgcGF0aCBhIHNoYXJlZCBoZWxwZXIgcmV0dXJucyBpcyB0aGUgQW5kcm9pZCBvYmplY3QgYSBDb21wb3NlIGNhbGxlciBjb252ZXJ0cyBkaXJlY3RseS4KICovCmV4cGVjdCBvcGVuIGNsYXNzIFBhdGggewogICAgY29uc3RydWN0b3IoKQogICAgY29uc3RydWN0b3Ioc3JjOiBQYXRoPykKCiAgICBmdW4gbW92ZVRvKHg6IEZsb2F0LCB5OiBGbG9hdCkKICAgIGZ1biBsaW5lVG8oeDogRmxvYXQsIHk6IEZsb2F0KQogICAgZnVuIGN1YmljVG8oeDE6IEZsb2F0LCB5MTogRmxvYXQsIHgyOiBGbG9hdCwgeTI6IEZsb2F0LCB4MzogRmxvYXQsIHkzOiBGbG9hdCkKICAgIGZ1biBjbG9zZSgpCn0KCi8qKiBgYW5kcm9pZC5ncmFwaGljcy5QYXRoRWZmZWN0YCBvbiBBbmRyb2lkLiAqLwpleHBlY3Qgb3BlbiBjbGFzcyBQYXRoRWZmZWN0CgovKiogT24vb2ZmIGRhc2ggaW50ZXJ2YWxzLCBzdGFydGluZyBbcGhhc2VdIGludG8gdGhlIHBhdHRlcm4uIGBhbmRyb2lkLmdyYXBoaWNzLkRhc2hQYXRoRWZmZWN0YCBvbiBBbmRyb2lkLiAqLwpleHBlY3Qgb3BlbiBjbGFzcyBEYXNoUGF0aEVmZmVjdCA6IFBhdGhFZmZlY3QgewogICAgY29uc3RydWN0b3IoaW50ZXJ2YWxzOiBGbG9hdEFycmF5LCBwaGFzZTogRmxvYXQpCn0K
+package com.android.shaftschematic.gfx
+
+/**
+ * A geometric outline to fill, stroke or clip by. On Android this IS `android.graphics.Path`, so
+ * a path a shared helper returns is the Android object a Compose caller converts directly.
+ */
+expect open class Path {
+    constructor()
+    constructor(src: Path?)
+
+    fun moveTo(x: Float, y: Float)
+    fun lineTo(x: Float, y: Float)
+    fun cubicTo(x1: Float, y1: Float, x2: Float, y2: Float, x3: Float, y3: Float)
+    fun close()
+}
+
+/** `android.graphics.PathEffect` on Android. */
+expect open class PathEffect
+
+/** On/off dash intervals, starting [phase] into the pattern. `android.graphics.DashPathEffect` on Android. */
+expect open class DashPathEffect : PathEffect {
+    constructor(intervals: FloatArray, phase: Float)
+}

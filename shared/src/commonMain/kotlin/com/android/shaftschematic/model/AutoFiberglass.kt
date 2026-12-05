@@ -1,1 +1,92 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbAoKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5TZXJpYWxpemFibGUKCi8qKgogKiBBIGJhcmUtc2hhZnQgc2VjdGlvbiB3cmFwcGVkIGluIGZpYmVyZ2xhc3Mg4oCUIHRoZSBhdXRvLWJvZHkgdHdpbiBvZiBbQm9keS5maWJlcmdsYXNzXSwgc28gdGhlCiAqIHNoYWZ0IGJldHdlZW4gdHdvIGxpbmVycyBjYW4gYmUgbWFya2VkIGFzIHdyYXBwZWQgd2l0aG91dCBiZWluZyBwcm9tb3RlZCB0byBhbiBleHBsaWNpdCBib2R5CiAqIChhbmQgc28gd2l0aG91dCBnaXZpbmcgdXAgaXRzIGRlcml2ZWQgZXh0ZW50KS4KICoKICogS2V5ZWQgaW4gKipzaGFmdC1zcGFjZSoqIGJ5IFthbmNob3JNbV0sIHRoZSBbQXV0b0JsZW5kXSBwb3N0dXJlIGluIGV2ZXJ5IHJlc3BlY3Q6IHRoZSBhdXRvIHNwYW4KICogd2hvc2UgaGFsZi1vcGVuIGV4dGVudCBgW3N0YXJ0TW0sIGVuZE1tKWAgY29udGFpbnMgYW4gYW5jaG9yIGlzIHdyYXBwZWQ7IGFuIGFuY2hvciB1bmRlciBhCiAqIGNvbXBvbmVudCBpcyAqKmRvcm1hbnQqKiwgbmV2ZXIgcHJ1bmVkIOKAlCBhdCBkZWNvZGUgb3IgYnkgYSBjb21wb25lbnQgYWRkIG9yIHJlbW92ZSDigJQgc28gYSB3cmFwCiAqIHN0YXlzIG9uIGl0cyBzZWN0aW9uIHdoZW4gdGhlIGxpbmVycyBvciB0aGUgb3ZlcmFsbCBsZW5ndGggbW92ZSwgZXhhY3RseSBhcyB0aGF0IHNlY3Rpb24ncyBzZWFsCiAqIGFyZWFzIChbQXV0b0JsZW5kLnNlYWxdKSBkby4gT25seSBzZWN0aW9ucyB0aGF0IEFSRSB3cmFwcGVkIGNhcnJ5IGFuIGVudHJ5OyAibm90IHdyYXBwZWQiIGlzIHRoZQogKiBhYnNlbmNlIG9mIG9uZS4KICoKICogRHJhdy1vbmx5OiBpdCBjb2xvdXJzIG9uZSBzZWN0aW9uIG9uIHRoZSBGaW5hbCB0YWIncyBGdWxsIGxlbmd0aCBzaGVldCBhbmQgbm90aGluZyBlbHNlIOKAlAogKiBuZXZlciBPQUwsIHJlc29sdmUsIGNvbGxpc2lvbiwgYSBkaWFtZXRlciwgb3IgdGhlIGZvb3Rlci4gW2FuY2hvck1tXSBpcyBzeXN0ZW0tcGxhY2VkIGF0IHRoZQogKiBtaWRwb2ludCBvZiB0aGUgc3BhbiB0aGUgYm94IHdhcyB0aWNrZWQgb24gYW5kIGNhcnJpZXMgbm8gYXV0aG9yZWQgbWVhbmluZy4KICoKICogVW5pdHM6IG1tLgogKi8KQFNlcmlhbGl6YWJsZQpkYXRhIGNsYXNzIEF1dG9GaWJlcmdsYXNzKAogICAgLyoqIFNoYWZ0LXNwYWNlIG1tIGZyb20gdGhlIEFGVCBmYWNlOyB0aGUgYXV0byBzcGFuIGNvbnRhaW5pbmcgaXQgaXMgd3JhcHBlZC4gKi8KICAgIHZhbCBhbmNob3JNbTogRmxvYXQgPSAwZiwKKQoKLyoqIFdoZXRoZXIgdGhlIGF1dG8gc3BhbiBgW3N0YXJ0TW0sIGVuZE1tKWAgaXMgd3JhcHBlZCBpbiBmaWJlcmdsYXNzOiBhbnkgYW5jaG9yIGluc2lkZSBpdC4gKi8KZnVuIFNoYWZ0U3BlYy5hdXRvU2VjdGlvbkZpYmVyZ2xhc3Moc3RhcnRNbTogRmxvYXQsIGVuZE1tOiBGbG9hdCk6IEJvb2xlYW4gPQogICAgYXV0b0ZpYmVyZ2xhc3MuYW55IHsgaXQuYW5jaG9yTW0gPj0gc3RhcnRNbSAmJiBpdC5hbmNob3JNbSA8IGVuZE1tIH0KCi8qKgogKiBSZXR1cm5zIGEgY29weSBpbiB3aGljaCB0aGUgYXV0byBzcGFuIGBbc3BhblN0YXJ0TW0sIHNwYW5FbmRNbSlgIGlzIHdyYXBwZWQgKFtvbl0pIG9yIG5vdC4KICogRXZlcnkgZW50cnkgYW5jaG9yZWQgaW5zaWRlIHRoZSBzcGFuIGlzIGRyb3BwZWQsIGFuZCBvbmUgaXMgc3RvcmVkIGF0IHRoZSBzcGFuIG1pZHBvaW50IHdoZW4KICogW29uXTsgZW50cmllcyBhbmNob3JlZCBvdXRzaWRlIGl0LCBkb3JtYW50IG9uZXMgaW5jbHVkZWQsIGFyZSBsZWZ0IGFsb25lLiBSZXR1cm5zIGB0aGlzYCB3aGVuCiAqIG5vdGhpbmcgbW92ZXMsIHNvIGEgbm8tb3Agc2V0IG5ldmVyIGVtaXRzIG5ldyBzdGF0ZSBvciBtYXJrcyB0aGUgZG9jdW1lbnQgZGlydHkuCiAqLwpmdW4gU2hhZnRTcGVjLndpdGhBdXRvU2VjdGlvbkZpYmVyZ2xhc3Moc3BhblN0YXJ0TW06IEZsb2F0LCBzcGFuRW5kTW06IEZsb2F0LCBvbjogQm9vbGVhbik6IFNoYWZ0U3BlYyB7CiAgICB2YWwga2VwdCA9IGF1dG9GaWJlcmdsYXNzLmZpbHRlck5vdCB7IGl0LmFuY2hvck1tID49IHNwYW5TdGFydE1tICYmIGl0LmFuY2hvck1tIDwgc3BhbkVuZE1tIH0KICAgIHZhbCBuZXh0ID0gaWYgKG9uKSBrZXB0ICsgQXV0b0ZpYmVyZ2xhc3MoKHNwYW5TdGFydE1tICsgc3BhbkVuZE1tKSAvIDJmKSBlbHNlIGtlcHQKICAgIHJldHVybiBpZiAobmV4dCA9PSBhdXRvRmliZXJnbGFzcykgdGhpcyBlbHNlIGNvcHkoYXV0b0ZpYmVyZ2xhc3MgPSBuZXh0KQp9CgovKioKICogVGlja3Mgb3IgdW50aWNrcyBmaWJlcmdsYXNzIG9uIHRoZSBhdXRvIHNwYW4gYFtzcGFuU3RhcnRNbSwgc3BhbkVuZE1tKWAgaW4gT05FIGVkaXQ6IHRpY2tpbmcgaXQKICogYWxzbyBzd2l0Y2hlcyBvbiBhIHNlYWwgYXJlYSBhdCBlYWNoIGZhY2UgdGhhdCBoYXMgbm9uZSwgYXQgW2FmdFNlYWxMZW5NbV0gLyBbZndkU2VhbExlbk1tXSAodGhlCiAqIGNhcmQncyBvd24gc2VhbC10b2dnbGUgc2VlZCwgc28gYSB0eXBlZCBsZW5ndGggaXMga2VwdCk7IHVudGlja2luZyBsZWF2ZXMgdGhlIHNlYWwgYXJlYXMgYXMgdGhleQogKiBhcmUg4oCUIHRoZXkgYXJlIHRoZWlyIG93biBjb250cm9scyBhbmQgcmVhbCBtYWNoaW5pbmcuIEV2ZXJ5IG90aGVyIGZpZWxkIG9mIGVhY2ggZmFjZSdzIGJsZW5kCiAqIGFuY2hvciByaWRlcyB0aHJvdWdoIHVudG91Y2hlZCAoW3dpdGhBdXRvQmxlbmRdIGtlZXBzIHRoZSBmYWNlJ3MgQW5nbGUgZW50cnkpLgogKi8KZnVuIFNoYWZ0U3BlYy53aXRoQXV0b1NlY3Rpb25GaWJlcmdsYXNzQW5kU2VhbHMoCiAgICBzcGFuU3RhcnRNbTogRmxvYXQsCiAgICBzcGFuRW5kTW06IEZsb2F0LAogICAgb246IEJvb2xlYW4sCiAgICBhZnRTZWFsTGVuTW06IEZsb2F0LAogICAgZndkU2VhbExlbk1tOiBGbG9hdCwKKTogU2hhZnRTcGVjIHsKICAgIHZhciBzID0gd2l0aEF1dG9TZWN0aW9uRmliZXJnbGFzcyhzcGFuU3RhcnRNbSwgc3BhbkVuZE1tLCBvbikKICAgIGlmICghb24pIHJldHVybiBzCiAgICBmb3IgKChlbmQsIGxlbikgaW4gbGlzdE9mKAogICAgICAgIExpbmVyQXV0aG9yZWRSZWZlcmVuY2UuQUZUIHRvIGFmdFNlYWxMZW5NbSwKICAgICAgICBMaW5lckF1dGhvcmVkUmVmZXJlbmNlLkZXRCB0byBmd2RTZWFsTGVuTW0sCiAgICApKSB7CiAgICAgICAgdmFsIGN1ciA9IHMuYXV0b0JsZW5kcy5hdXRvQmxlbmRGb3Ioc3BhblN0YXJ0TW0sIHNwYW5FbmRNbSwgZW5kKQogICAgICAgIGlmIChjdXI/LnNlYWwgPT0gdHJ1ZSkgY29udGludWUKICAgICAgICBzID0gcy53aXRoQXV0b0JsZW5kKAogICAgICAgICAgICBzcGFuU3RhcnRNbSwgc3BhbkVuZE1tLCBlbmQsCiAgICAgICAgICAgIGxlbmd0aE1tID0gY3VyPy5sZW5ndGhNbSA/OiAwZiwKICAgICAgICAgICAgcHJvZmlsZSA9IGN1cj8ucHJvZmlsZSA/OiBCbGVuZFByb2ZpbGUuT0dFRSwKICAgICAgICAgICAgc2VhbCA9IHRydWUsCiAgICAgICAgICAgIHNlYWxMZW5NbSA9IGxlbiwKICAgICAgICAgICAgdG9MaW5lck9kID0gY3VyPy50b0xpbmVyT2QgPzogZmFsc2UsCiAgICAgICAgKQogICAgfQogICAgcmV0dXJuIHMKfQoKLyoqCiAqIFRpY2tzIG9yIHVudGlja3MgZmliZXJnbGFzcyBvbiBhIHN0b3JlZCBib2R5IGluIE9ORSBlZGl0LCB0aGUgW3dpdGhBdXRvU2VjdGlvbkZpYmVyZ2xhc3NBbmRTZWFsc10KICogcnVsZTogdGlja2luZyBhbHNvIHN3aXRjaGVzIG9uIGVhY2ggZmFjZSdzIHNlYWwgYXJlYSB0aGF0IGlzIG9mZiwgYXQgW2FmdFNlYWxMZW5NbV0gLwogKiBbZndkU2VhbExlbk1tXTsgdW50aWNraW5nIHRvdWNoZXMgb25seSB0aGUgZmxhZy4KICovCmZ1biBCb2R5LndpdGhGaWJlcmdsYXNzKG9uOiBCb29sZWFuLCBhZnRTZWFsTGVuTW06IEZsb2F0LCBmd2RTZWFsTGVuTW06IEZsb2F0KTogQm9keSA9CiAgICBpZiAoIW9uKSBjb3B5KGZpYmVyZ2xhc3MgPSBmYWxzZSkKICAgIGVsc2UgY29weSgKICAgICAgICBmaWJlcmdsYXNzID0gdHJ1ZSwKICAgICAgICBibGVuZEFmdFNlYWwgPSB0cnVlLAogICAgICAgIGJsZW5kQWZ0U2VhbExlbk1tID0gaWYgKGJsZW5kQWZ0U2VhbCkgYmxlbmRBZnRTZWFsTGVuTW0gZWxzZSBhZnRTZWFsTGVuTW0sCiAgICAgICAgYmxlbmRGd2RTZWFsID0gdHJ1ZSwKICAgICAgICBibGVuZEZ3ZFNlYWxMZW5NbSA9IGlmIChibGVuZEZ3ZFNlYWwpIGJsZW5kRndkU2VhbExlbk1tIGVsc2UgZndkU2VhbExlbk1tLAogICAgKQo=
+package com.android.shaftschematic.model
+
+import kotlinx.serialization.Serializable
+
+/**
+ * A bare-shaft section wrapped in fiberglass — the auto-body twin of [Body.fiberglass], so the
+ * shaft between two liners can be marked as wrapped without being promoted to an explicit body
+ * (and so without giving up its derived extent).
+ *
+ * Keyed in **shaft-space** by [anchorMm], the [AutoBlend] posture in every respect: the auto span
+ * whose half-open extent `[startMm, endMm)` contains an anchor is wrapped; an anchor under a
+ * component is **dormant**, never pruned — at decode or by a component add or remove — so a wrap
+ * stays on its section when the liners or the overall length move, exactly as that section's seal
+ * areas ([AutoBlend.seal]) do. Only sections that ARE wrapped carry an entry; "not wrapped" is the
+ * absence of one.
+ *
+ * Draw-only: it colours one section on the Final tab's Full length sheet and nothing else —
+ * never OAL, resolve, collision, a diameter, or the footer. [anchorMm] is system-placed at the
+ * midpoint of the span the box was ticked on and carries no authored meaning.
+ *
+ * Units: mm.
+ */
+@Serializable
+data class AutoFiberglass(
+    /** Shaft-space mm from the AFT face; the auto span containing it is wrapped. */
+    val anchorMm: Float = 0f,
+)
+
+/** Whether the auto span `[startMm, endMm)` is wrapped in fiberglass: any anchor inside it. */
+fun ShaftSpec.autoSectionFiberglass(startMm: Float, endMm: Float): Boolean =
+    autoFiberglass.any { it.anchorMm >= startMm && it.anchorMm < endMm }
+
+/**
+ * Returns a copy in which the auto span `[spanStartMm, spanEndMm)` is wrapped ([on]) or not.
+ * Every entry anchored inside the span is dropped, and one is stored at the span midpoint when
+ * [on]; entries anchored outside it, dormant ones included, are left alone. Returns `this` when
+ * nothing moves, so a no-op set never emits new state or marks the document dirty.
+ */
+fun ShaftSpec.withAutoSectionFiberglass(spanStartMm: Float, spanEndMm: Float, on: Boolean): ShaftSpec {
+    val kept = autoFiberglass.filterNot { it.anchorMm >= spanStartMm && it.anchorMm < spanEndMm }
+    val next = if (on) kept + AutoFiberglass((spanStartMm + spanEndMm) / 2f) else kept
+    return if (next == autoFiberglass) this else copy(autoFiberglass = next)
+}
+
+/**
+ * Ticks or unticks fiberglass on the auto span `[spanStartMm, spanEndMm)` in ONE edit: ticking it
+ * also switches on a seal area at each face that has none, at [aftSealLenMm] / [fwdSealLenMm] (the
+ * card's own seal-toggle seed, so a typed length is kept); unticking leaves the seal areas as they
+ * are — they are their own controls and real machining. Every other field of each face's blend
+ * anchor rides through untouched ([withAutoBlend] keeps the face's Angle entry).
+ */
+fun ShaftSpec.withAutoSectionFiberglassAndSeals(
+    spanStartMm: Float,
+    spanEndMm: Float,
+    on: Boolean,
+    aftSealLenMm: Float,
+    fwdSealLenMm: Float,
+): ShaftSpec {
+    var s = withAutoSectionFiberglass(spanStartMm, spanEndMm, on)
+    if (!on) return s
+    for ((end, len) in listOf(
+        LinerAuthoredReference.AFT to aftSealLenMm,
+        LinerAuthoredReference.FWD to fwdSealLenMm,
+    )) {
+        val cur = s.autoBlends.autoBlendFor(spanStartMm, spanEndMm, end)
+        if (cur?.seal == true) continue
+        s = s.withAutoBlend(
+            spanStartMm, spanEndMm, end,
+            lengthMm = cur?.lengthMm ?: 0f,
+            profile = cur?.profile ?: BlendProfile.OGEE,
+            seal = true,
+            sealLenMm = len,
+            toLinerOd = cur?.toLinerOd ?: false,
+        )
+    }
+    return s
+}
+
+/**
+ * Ticks or unticks fiberglass on a stored body in ONE edit, the [withAutoSectionFiberglassAndSeals]
+ * rule: ticking also switches on each face's seal area that is off, at [aftSealLenMm] /
+ * [fwdSealLenMm]; unticking touches only the flag.
+ */
+fun Body.withFiberglass(on: Boolean, aftSealLenMm: Float, fwdSealLenMm: Float): Body =
+    if (!on) copy(fiberglass = false)
+    else copy(
+        fiberglass = true,
+        blendAftSeal = true,
+        blendAftSealLenMm = if (blendAftSeal) blendAftSealLenMm else aftSealLenMm,
+        blendFwdSeal = true,
+        blendFwdSealLenMm = if (blendFwdSeal) blendFwdSealLenMm else fwdSealLenMm,
+    )

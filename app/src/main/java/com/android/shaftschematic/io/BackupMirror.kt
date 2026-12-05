@@ -1,1 +1,446 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5pbwoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuSW50ZW50CmltcG9ydCBhbmRyb2lkLm5ldC5VcmkKaW1wb3J0IGFuZHJvaWQucHJvdmlkZXIuRG9jdW1lbnRzQ29udHJhY3QKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLmRhdGEuU2V0dGluZ3NTdG9yZQppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudXRpbC5BcHBMb2cKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnV0aWwuVmVyYm9zZUxvZwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkNvcm91dGluZVNjb3BlCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuRGlzcGF0Y2hlcnMKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5TdXBlcnZpc29ySm9iCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5NdXRhYmxlU3RhdGVGbG93CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5TdGF0ZUZsb3cKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LmFzU3RhdGVGbG93CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMubGF1bmNoCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuc3luYy5NdXRleAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLnN5bmMud2l0aExvY2sKCi8qKgogKiBCYWNrdXBNaXJyb3Ig4oCUIHRoZSBvZmYtZGV2aWNlIGF1dG8tbWlycm9yLgogKgogKiBUaGUgdXNlciBwaWNrcyBvbmUgU0FGIGZvbGRlciBpbiBTZXR0aW5nczsgZnJvbSB0aGVuIG9uIGV2ZXJ5IHNhdmVkIHNoYWZ0IGRvY3VtZW50IGlzIGNvcGllZAogKiB0aGVyZSBhcyB3ZWxsLCB1bmRlciB0aGUgc2FtZSBmaWxlbmFtZSwgc28gdGhlIG9mZi1kZXZpY2UgYmFja3VwIGlzIGFsd2F5cyBjdXJyZW50IHdpdGhvdXQKICogYW55Ym9keSByZW1lbWJlcmluZyB0byBtYWtlIG9uZS4gQSBkb2N1bWVudCBkZWxldGVkIG9yIHJlbmFtZWQgaW50ZXJuYWxseSBpcyBkZWxldGVkIG9yCiAqIHJlbmFtZWQgaW4gdGhlIGZvbGRlciB0b28sIGFuZCBbbWlycm9yQWxsTm93XSBjYXRjaGVzIHRoZSBmb2xkZXIgdXAgd2l0aCBldmVyeXRoaW5nIHRoYXQgd2FzCiAqIGFscmVhZHkgc2F2ZWQgd2hlbiBpdCB3YXMgcGlja2VkLgogKgogKiAqKlRoZSBtaXJyb3IgbWF5IG5ldmVyIGNvc3QgdGhlIG9wZXJhdGlvbiBhbnl0aGluZy4qKiBFdmVyeSBob29rIHJ1bnMgKmFmdGVyKiB0aGUgaW50ZXJuYWwKICogW0ludGVybmFsU3RvcmFnZV0gY2FsbCBoYXMgYWxyZWFkeSByZXR1cm5lZCAoYW5kIG9ubHkgd2hlbiBpdCBzdWNjZWVkZWQpLCBmaXJlLWFuZC1mb3JnZXQgb24KICogdGhpcyBvYmplY3QncyBvd24gSU8gc2NvcGUsIGFuZCBldmVyeSBwcm92aWRlciBjYWxsIGlzIHdyYXBwZWQ6IGEgcmV2b2tlZCBncmFudCwgYSBkZWxldGVkCiAqIGZvbGRlciwgYSBmdWxsIGRpc2sgb3IgYW55IG90aGVyIElPIGZhaWx1cmUgbGVhdmVzIHRoZSBpbnRlcm5hbCBkb2N1bWVudCBleGFjdGx5IGFzIGl0IHdhcyBhbmQKICogbmV2ZXIgc3VyZmFjZXMgYXMgYW4gZXJyb3IgdGhlIHVzZXIgaGFzIHRvIGRpc21pc3MuIFRoZSBvbmx5IHNpZ25hbCBpcyBhIGxvZyBsaW5lIG9uIHRoZSBJTwogKiBjaGFubmVsIHBsdXMgW2xhc3RPdXRjb21lXSAvIFtjYXRjaFVwXSwgd2hpY2ggU2V0dGluZ3Mgc2hvd3MgYXMgcXVpZXQgc3VwcG9ydGluZyB0ZXh0LgogKgogKiAqKkEgZm91bmQtcmV2b2tlZCBwZXJtaXNzaW9uIGlzIG5ldmVyIGNsZWFyZWQuKiogVGhlIHVzZXIgbWF5IHJlLWdyYW50IGFjY2VzcyB0byB0aGUgc2FtZQogKiBmb2xkZXIgKHJlbW91bnRlZCBjYXJkLCByZXN0b3JlZCBjbG91ZCBhY2NvdW50KTsgZHJvcHBpbmcgdGhlIHN0b3JlZCBVUkkgb24gdGhlIGZpcnN0IGZhaWx1cmUKICogd291bGQgc2lsZW50bHkgdHVybiBtaXJyb3Jpbmcgb2ZmIGFuZCBpdCB3b3VsZCBzdGF5IG9mZi4KICoKICogU2NvcGU6IHNhdmVkIHNoYWZ0IGRvY3VtZW50cyBvbmx5LiBBdXRvc2F2ZSBkcmFmdHMgbGl2ZSBpbiBEYXRhU3RvcmUgYW5kIG5ldmVyIHJlYWNoIHRoaXMKICogY2xhc3M7IHRlbXBsYXRlcyBhbmQgYmFja3VwLXppcCByZXN0b3JlcyBnbyB0aHJvdWdoIFtJbnRlcm5hbFN0b3JhZ2VdJ3MgZGlyZWN0b3J5LXRha2luZwogKiBvdmVybG9hZCwgd2hpY2ggY2FycmllcyBubyBob29rLgogKi8Kb2JqZWN0IEJhY2t1cE1pcnJvciB7CgogICAgLy8gT25seSBmYWlsdXJlcyByZWFjaCBBcHBMb2cuIEEgd29ya2luZyBtaXJyb3Igd3JpdGVzIG9uIGV2ZXJ5IHNhdmUsIGFuZCBhIGJyZWFkY3J1bWIgcGVyCiAgICAvLyBzYXZlIHdvdWxkIHB1c2ggZXZlcnl0aGluZyBlbHNlIG91dCBvZiB0aGUgcmluZzsgc3VjY2Vzc2VzIHN0YXkgb24gdGhlIGRldi1nYXRlZAogICAgLy8gVmVyYm9zZUxvZyBjaGFubmVsLCB3aGVyZSB0aGV5IGNvc3Qgbm90aGluZyB1bmxlc3Mgc29tZWJvZHkgYXNrZWQgZm9yIHRoZW0uCiAgICBwcml2YXRlIGNvbnN0IHZhbCBUQUcgPSAiQmFja3VwTWlycm9yIgoKICAgIC8qKiBXaGF0IHRoZSBsYXN0IG1pcnJvciBhdHRlbXB0IGRpZC4gU2Vzc2lvbiBzdGF0ZSDigJQgbm90aGluZyBoZXJlIGlzIHBlcnNpc3RlZC4gKi8KICAgIGVudW0gY2xhc3MgU3RhdHVzIHsgV1JPVEUsIFJFTkFNRUQsIFJFTU9WRUQsIEZBSUxFRCB9CgogICAgZGF0YSBjbGFzcyBPdXRjb21lKAogICAgICAgIHZhbCBzdGF0dXM6IFN0YXR1cywKICAgICAgICB2YWwgZG9jdW1lbnROYW1lOiBTdHJpbmcsCiAgICAgICAgdmFsIGRldGFpbDogU3RyaW5nPyA9IG51bGwsCiAgICAgICAgLyoqIFRoZSBuYW1lIHRoZSBkb2N1bWVudCB3YXMgbWlycm9yZWQgdW5kZXIgYmVmb3JlIGEgW1N0YXR1cy5SRU5BTUVEXSBvdXRjb21lLiAqLwogICAgICAgIHZhbCBwcmV2aW91c05hbWU6IFN0cmluZz8gPSBudWxsLAogICAgKQoKICAgIC8qKgogICAgICogUHJvZ3Jlc3Mgb2YgYSBbbWlycm9yQWxsTm93XSBjYXRjaC11cCDigJQgc2Vzc2lvbiBzdGF0ZSBsaWtlIFtPdXRjb21lXSwgYW5kIHJlcG9ydGVkCiAgICAgKiBzZXBhcmF0ZWx5IGZyb20gaXQ6IGRyaXZpbmcgdGhlIHBlci1zYXZlIHN0YXR1cyBsaW5lIHRocm91Z2ggZm9ydHkgZG9jdW1lbnRzIHdvdWxkIGZsaWNrZXIKICAgICAqIGEgbGluZSB0aGF0IGlzIG1lYW50IHRvIHNheSB3aGF0IHRoZSBsYXN0ICpzYXZlKiBkaWQuCiAgICAgKi8KICAgIGRhdGEgY2xhc3MgQ2F0Y2hVcCgKICAgICAgICB2YWwgcnVubmluZzogQm9vbGVhbiwKICAgICAgICB2YWwgdG90YWw6IEludCwKICAgICAgICB2YWwgbWlycm9yZWQ6IEludCwKICAgICAgICB2YWwgZmFpbGVkOiBJbnQsCiAgICApCgogICAgcHJpdmF0ZSB2YWwgc2NvcGUgPSBDb3JvdXRpbmVTY29wZShTdXBlcnZpc29ySm9iKCkgKyBEaXNwYXRjaGVycy5JTykKCiAgICAvKioKICAgICAqIFNlcmlhbGl6ZXMgbWlycm9yIHdyaXRlcy4gVHdvIHNhdmVzIGluIHF1aWNrIHN1Y2Nlc3Npb24gd291bGQgb3RoZXJ3aXNlIHJhY2UgZm9yIHRoZSBzYW1lCiAgICAgKiBkb2N1bWVudCwgYW5kIHRoZSBsb3NlciBjb3VsZCBsZWF2ZSBhIGhhbGYtd3JpdHRlbiBjb3B5IGJlaGluZC4KICAgICAqLwogICAgcHJpdmF0ZSB2YWwgd3JpdGVMb2NrID0gTXV0ZXgoKQoKICAgIHByaXZhdGUgdmFsIF9sYXN0T3V0Y29tZSA9IE11dGFibGVTdGF0ZUZsb3c8T3V0Y29tZT8+KG51bGwpCiAgICB2YWwgbGFzdE91dGNvbWU6IFN0YXRlRmxvdzxPdXRjb21lPz4gPSBfbGFzdE91dGNvbWUuYXNTdGF0ZUZsb3coKQoKICAgIHByaXZhdGUgdmFsIF9jYXRjaFVwID0gTXV0YWJsZVN0YXRlRmxvdzxDYXRjaFVwPz4obnVsbCkKICAgIHZhbCBjYXRjaFVwOiBTdGF0ZUZsb3c8Q2F0Y2hVcD8+ID0gX2NhdGNoVXAuYXNTdGF0ZUZsb3coKQoKICAgIC8qKgogICAgICogQ2FsbGVkIGJ5IFtJbnRlcm5hbFN0b3JhZ2Uuc2F2ZV0gb25jZSB0aGUgaW50ZXJuYWwgd3JpdGUgaGFzIHN1Y2NlZWRlZC4KICAgICAqCiAgICAgKiBSZXR1cm5zIGltbWVkaWF0ZWx5OiB0aGUgY29weSBpcyBxdWV1ZWQgb250byB0aGlzIG9iamVjdCdzIElPIHNjb3BlIHNvIG5vIHNhdmUgcGF0aCBldmVyCiAgICAgKiB3YWl0cyBvbiBhIHByb3ZpZGVyIHRoYXQgbWF5IGJlIGEgbmV0d29yayBtb3VudC4KICAgICAqLwogICAgZnVuIG9uRG9jdW1lbnRTYXZlZChjdHg6IENvbnRleHQsIG5hbWU6IFN0cmluZywgY29udGVudDogU3RyaW5nKSB7CiAgICAgICAgZGlzcGF0Y2goY3R4LCAic2F2ZSIpIHsgbWlycm9yRG9jdW1lbnQoaXQsIG5hbWUsIGNvbnRlbnQpIH0KICAgIH0KCiAgICAvKioKICAgICAqIENhbGxlZCBieSBbSW50ZXJuYWxTdG9yYWdlLmRlbGV0ZV0gb25jZSB0aGUgaW50ZXJuYWwgZmlsZSBpcyBhY3R1YWxseSBnb25lLgogICAgICoKICAgICAqIE9ubHkgb24gc3VjY2VzcywgZGVsaWJlcmF0ZWx5OiBhIGZhaWxlZCBpbnRlcm5hbCBkZWxldGUgbGVhdmVzIHRoZSBkb2N1bWVudCBsaXZlLCBhbmQgdGhlCiAgICAgKiBmb2xkZXIgY29weSBvZiBhIGxpdmUgZG9jdW1lbnQgaXMgYSBiYWNrdXAsIG5vdCBhIGxlZnRvdmVyLgogICAgICovCiAgICBmdW4gb25Eb2N1bWVudERlbGV0ZWQoY3R4OiBDb250ZXh0LCBuYW1lOiBTdHJpbmcpIHsKICAgICAgICBkaXNwYXRjaChjdHgsICJkZWxldGUiKSB7IHVubWlycm9yRG9jdW1lbnQoaXQsIG5hbWUpIH0KICAgIH0KCiAgICAvKioKICAgICAqIENhbGxlZCBieSBbSW50ZXJuYWxTdG9yYWdlLnJlbmFtZV0gb25jZSB0aGUgaW50ZXJuYWwgcmVuYW1lIGhhcyBzdWNjZWVkZWQg4oCUIGFmdGVyIGl0LCBzbwogICAgICogdGhlIHJlbmFtZWQgY29udGVudCBjYW4gYmUgcmVhZCBiYWNrIHVuZGVyIFt0b05hbWVdLgogICAgICovCiAgICBmdW4gb25Eb2N1bWVudFJlbmFtZWQoY3R4OiBDb250ZXh0LCBmcm9tTmFtZTogU3RyaW5nLCB0b05hbWU6IFN0cmluZykgewogICAgICAgIGRpc3BhdGNoKGN0eCwgInJlbmFtZSIpIHsgbWlycm9yUmVuYW1lZERvY3VtZW50KGl0LCBmcm9tTmFtZSwgdG9OYW1lKSB9CiAgICB9CgogICAgLyoqCiAgICAgKiBTZXR0aW5ncyDihpIgRGF0YSDihpIgIk1pcnJvciBhbGwgbm93IjogY29waWVzIGV2ZXJ5IHNhdmVkIGRvY3VtZW50IHRvIHRoZSBmb2xkZXIsIGNhdGNoaW5nIHVwCiAgICAgKiBldmVyeXRoaW5nIHRoYXQgd2FzIGFscmVhZHkgdGhlcmUgd2hlbiB0aGUgZm9sZGVyIHdhcyBwaWNrZWQuIEZpcmUtYW5kLWZvcmdldCBsaWtlIHRoZQogICAgICogaG9va3M7IHByb2dyZXNzIGxhbmRzIGluIFtjYXRjaFVwXS4KICAgICAqLwogICAgZnVuIG1pcnJvckFsbFNhdmVkRG9jdW1lbnRzKGN0eDogQ29udGV4dCkgewogICAgICAgIGRpc3BhdGNoKGN0eCwgImNhdGNoLXVwIikgeyBtaXJyb3JBbGxOb3coaXQpIH0KICAgIH0KCiAgICAvKioKICAgICAqIENvcGllcyBbY29udGVudF0gdG8gdGhlIG1pcnJvciBmb2xkZXIgdW5kZXIgW25hbWVdLiBTdXNwZW5kczsgc2FmZSB0byBjYWxsIGRpcmVjdGx5IGZyb20gYQogICAgICogdGVzdC4gTmV2ZXIgdGhyb3dzLiBSZXR1cm5zIHRydWUgd2hlbiB0aGUgY29weSBhY3R1YWxseSBsYW5kZWQuCiAgICAgKi8KICAgIHN1c3BlbmQgZnVuIG1pcnJvckRvY3VtZW50KGN0eDogQ29udGV4dCwgbmFtZTogU3RyaW5nLCBjb250ZW50OiBTdHJpbmcpOiBCb29sZWFuIHsKICAgICAgICB2YWwgYXBwID0gY3R4LmFwcGxpY2F0aW9uQ29udGV4dAogICAgICAgIHZhbCBmb2xkZXJVcmkgPSBzdG9yZWRGb2xkZXJVcmkoYXBwKQogICAgICAgIGlmICghc2hvdWxkTWlycm9yRG9jdW1lbnQobmFtZSwgZm9sZGVyVXJpKSkgcmV0dXJuIGZhbHNlCiAgICAgICAgdmFsIHRyZWVVcmkgPSBwYXJzZVRyZWVVcmkoZm9sZGVyVXJpKSA/OiByZXR1cm4gZmFsc2UKCiAgICAgICAgcmV0dXJuIHdyaXRlTWlycm9yQ29weShhcHAsIHRyZWVVcmksIG5hbWUsIGNvbnRlbnQpLmZvbGQoCiAgICAgICAgICAgIG9uU3VjY2VzcyA9IHsKICAgICAgICAgICAgICAgIFZlcmJvc2VMb2cuZChWZXJib3NlTG9nLkNhdGVnb3J5LklPLCBUQUcpIHsgIm1pcnJvcmVkIG5hbWU9JG5hbWUgY2hhcnM9JHtjb250ZW50Lmxlbmd0aH0iIH0KICAgICAgICAgICAgICAgIF9sYXN0T3V0Y29tZS52YWx1ZSA9IE91dGNvbWUoU3RhdHVzLldST1RFLCBuYW1lKQogICAgICAgICAgICAgICAgdHJ1ZQogICAgICAgICAgICB9LAogICAgICAgICAgICBvbkZhaWx1cmUgPSB7IHQgLT4KICAgICAgICAgICAgICAgIFZlcmJvc2VMb2cuZShWZXJib3NlTG9nLkNhdGVnb3J5LklPLCBUQUcpIHsgIm1pcnJvciBmYWlsZWQgbmFtZT0kbmFtZTogJHt0Lm1lc3NhZ2V9IiB9CiAgICAgICAgICAgICAgICBBcHBMb2cuZShUQUcsICJtaXJyb3IgZmFpbGVkIG5hbWU9JG5hbWUiLCB0KQogICAgICAgICAgICAgICAgX2xhc3RPdXRjb21lLnZhbHVlID0gT3V0Y29tZShTdGF0dXMuRkFJTEVELCBuYW1lLCBkZXRhaWwgPSBmYWlsdXJlRGV0YWlsKHQpKQogICAgICAgICAgICAgICAgZmFsc2UKICAgICAgICAgICAgfSwKICAgICAgICApCiAgICB9CgogICAgLyoqCiAgICAgKiBSZW1vdmVzIHRoZSBmb2xkZXIncyBjb3B5IG9mIFtuYW1lXS4gTmV2ZXIgdGhyb3dzOyBhIGZvbGRlciB0aGF0IGhvbGRzIG5vdGhpbmcgYnkgdGhhdAogICAgICogbmFtZSBpcyBhIHNpbGVudCBuby1vcCAoaXQgbWF5IHByZWRhdGUgdGhlIGZvbGRlciBiZWluZyBwaWNrZWQsIG9yIGhhdmUgYmVlbiB0aWRpZWQgYXdheQogICAgICogYnkgaGFuZCkuIFJldHVybnMgdHJ1ZSB3aGVuIGEgY29weSB3YXMgYWN0dWFsbHkgcmVtb3ZlZC4KICAgICAqLwogICAgc3VzcGVuZCBmdW4gdW5taXJyb3JEb2N1bWVudChjdHg6IENvbnRleHQsIG5hbWU6IFN0cmluZyk6IEJvb2xlYW4gewogICAgICAgIHZhbCBhcHAgPSBjdHguYXBwbGljYXRpb25Db250ZXh0CiAgICAgICAgdmFsIGZvbGRlclVyaSA9IHN0b3JlZEZvbGRlclVyaShhcHApCiAgICAgICAgaWYgKCFzaG91bGRNaXJyb3JEb2N1bWVudChuYW1lLCBmb2xkZXJVcmkpKSByZXR1cm4gZmFsc2UKICAgICAgICB2YWwgdHJlZVVyaSA9IHBhcnNlVHJlZVVyaShmb2xkZXJVcmkpID86IHJldHVybiBmYWxzZQoKICAgICAgICByZXR1cm4gZGVsZXRlTWlycm9yQ29weShhcHAsIHRyZWVVcmksIG5hbWUpLmZvbGQoCiAgICAgICAgICAgIG9uU3VjY2VzcyA9IHsgcmVtb3ZlZCAtPgogICAgICAgICAgICAgICAgaWYgKHJlbW92ZWQpIHsKICAgICAgICAgICAgICAgICAgICBWZXJib3NlTG9nLmQoVmVyYm9zZUxvZy5DYXRlZ29yeS5JTywgVEFHKSB7ICJ1bm1pcnJvcmVkIG5hbWU9JG5hbWUiIH0KICAgICAgICAgICAgICAgICAgICBfbGFzdE91dGNvbWUudmFsdWUgPSBPdXRjb21lKFN0YXR1cy5SRU1PVkVELCBuYW1lKQogICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICBWZXJib3NlTG9nLmQoVmVyYm9zZUxvZy5DYXRlZ29yeS5JTywgVEFHKSB7ICJub3RoaW5nIHRvIHVubWlycm9yIG5hbWU9JG5hbWUiIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIHJlbW92ZWQKICAgICAgICAgICAgfSwKICAgICAgICAgICAgb25GYWlsdXJlID0geyB0IC0+CiAgICAgICAgICAgICAgICBWZXJib3NlTG9nLmUoVmVyYm9zZUxvZy5DYXRlZ29yeS5JTywgVEFHKSB7ICJ1bm1pcnJvciBmYWlsZWQgbmFtZT0kbmFtZTogJHt0Lm1lc3NhZ2V9IiB9CiAgICAgICAgICAgICAgICBBcHBMb2cuZShUQUcsICJ1bm1pcnJvciBmYWlsZWQgbmFtZT0kbmFtZSIsIHQpCiAgICAgICAgICAgICAgICBfbGFzdE91dGNvbWUudmFsdWUgPSBPdXRjb21lKFN0YXR1cy5GQUlMRUQsIG5hbWUsIGRldGFpbCA9IGZhaWx1cmVEZXRhaWwodCkpCiAgICAgICAgICAgICAgICBmYWxzZQogICAgICAgICAgICB9LAogICAgICAgICkKICAgIH0KCiAgICAvKioKICAgICAqIEZvbGxvd3MgYW4gaW50ZXJuYWwgcmVuYW1lIGludG8gdGhlIGZvbGRlcjogd3JpdGUgdGhlIGNvbnRlbnQgdW5kZXIgW3RvTmFtZV0sIHRoZW4gZHJvcCB0aGUKICAgICAqIGNvcHkgdW5kZXIgW2Zyb21OYW1lXS4KICAgICAqCiAgICAgKiAqKldyaXRlIGZpcnN0LCBkZWxldGUgc2Vjb25kLioqIEEgZmFpbGVkIHdyaXRlIG11c3QgbmV2ZXIgYmUgYWJsZSB0byB0YWtlIHRoZSBvbmx5CiAgICAgKiBvZmYtZGV2aWNlIGNvcHkgd2l0aCBpdCwgc28gdGhlIG9sZCBuYW1lIGlzIG9ubHkgZHJvcHBlZCBvbmNlIHRoZSBuZXcgb25lIGlzIHByb3ZhYmx5CiAgICAgKiB0aGVyZSDigJQgYSBjb3B5IHVuZGVyIGEgc3RhbGUgbmFtZSBpcyBhIGZhciBjaGVhcGVyIGZhaWx1cmUgdGhhbiBubyBjb3B5IGF0IGFsbC4KICAgICAqCiAgICAgKiBEZWxpYmVyYXRlbHkgbm90IGBEb2N1bWVudHNDb250cmFjdC5yZW5hbWVEb2N1bWVudGA6IHRyZWUtVVJJIHJlbmFtZSBzdXBwb3J0IHZhcmllcyBieQogICAgICogcHJvdmlkZXIsIGFuZCBhIHJlbmFtZSB0aGF0IHNpbGVudGx5IGRvZXMgbm90aGluZyB3b3VsZCBsZWF2ZSB0aGUgc2FtZSBzdGFsZSBjb3B5IHRoaXMKICAgICAqIGNsb3Nlcy4gVGhlIGNvbnRlbnQgaXMgcmVhZCBiYWNrIGZyb20gaW50ZXJuYWwgc3RvcmFnZSB1bmRlciB0aGUgTkVXIG5hbWUgYmVjYXVzZSB0aGUKICAgICAqIGludGVybmFsIHJlbmFtZSBoYXMgYWxyZWFkeSBoYXBwZW5lZCBieSB0aGUgdGltZSB0aGlzIHJ1bnMuCiAgICAgKi8KICAgIHN1c3BlbmQgZnVuIG1pcnJvclJlbmFtZWREb2N1bWVudChjdHg6IENvbnRleHQsIGZyb21OYW1lOiBTdHJpbmcsIHRvTmFtZTogU3RyaW5nKSB7CiAgICAgICAgdmFsIGFwcCA9IGN0eC5hcHBsaWNhdGlvbkNvbnRleHQKICAgICAgICB2YWwgZm9sZGVyVXJpID0gc3RvcmVkRm9sZGVyVXJpKGFwcCkKICAgICAgICBpZiAoZm9sZGVyVXJpLmlzTnVsbE9yQmxhbmsoKSkgcmV0dXJuCiAgICAgICAgdmFsIHRyZWVVcmkgPSBwYXJzZVRyZWVVcmkoZm9sZGVyVXJpKSA/OiByZXR1cm4KCiAgICAgICAgdmFsIGNvbnRlbnQgPSBydW5DYXRjaGluZyB7IEludGVybmFsU3RvcmFnZS5sb2FkKGFwcCwgdG9OYW1lKSB9LmdldE9yTnVsbCgpCiAgICAgICAgaWYgKGNvbnRlbnQgPT0gbnVsbCkgewogICAgICAgICAgICBWZXJib3NlTG9nLmUoVmVyYm9zZUxvZy5DYXRlZ29yeS5JTywgVEFHKSB7ICJyZW5hbWUgbWlycm9yIHNraXBwZWQ6ICR0b05hbWUgaXMgbm90IHJlYWRhYmxlIiB9CiAgICAgICAgICAgIEFwcExvZy5lKFRBRywgInJlbmFtZSBtaXJyb3Igc2tpcHBlZDogJHRvTmFtZSBpcyBub3QgcmVhZGFibGUiKQogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CgogICAgICAgIGlmICghbWlycm9yRG9jdW1lbnQoYXBwLCB0b05hbWUsIGNvbnRlbnQpKSB7CiAgICAgICAgICAgIFZlcmJvc2VMb2cuZShWZXJib3NlTG9nLkNhdGVnb3J5LklPLCBUQUcpIHsKICAgICAgICAgICAgICAgICJyZW5hbWUgbWlycm9yIGtlcHQgdGhlIGNvcHkgb2YgJGZyb21OYW1lOiAkdG9OYW1lIGNvdWxkIG5vdCBiZSB3cml0dGVuIgogICAgICAgICAgICB9CiAgICAgICAgICAgIEFwcExvZy5lKFRBRywgInJlbmFtZSBtaXJyb3Iga2VwdCB0aGUgY29weSBvZiAkZnJvbU5hbWU6ICR0b05hbWUgY291bGQgbm90IGJlIHdyaXR0ZW4iKQogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CgogICAgICAgIGlmIChzaG91bGRNaXJyb3JEb2N1bWVudChmcm9tTmFtZSwgZm9sZGVyVXJpKSkgewogICAgICAgICAgICBkZWxldGVNaXJyb3JDb3B5KGFwcCwgdHJlZVVyaSwgZnJvbU5hbWUpLm9uRmFpbHVyZSB7IHQgLT4KICAgICAgICAgICAgICAgIFZlcmJvc2VMb2cuZShWZXJib3NlTG9nLkNhdGVnb3J5LklPLCBUQUcpIHsKICAgICAgICAgICAgICAgICAgICAicmVuYW1lIG1pcnJvciBsZWZ0IGEgc3RhbGUgY29weSBvZiAkZnJvbU5hbWU6ICR7dC5tZXNzYWdlfSIKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIEFwcExvZy5lKFRBRywgInJlbmFtZSBtaXJyb3IgbGVmdCBhIHN0YWxlIGNvcHkgb2YgJGZyb21OYW1lIiwgdCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBfbGFzdE91dGNvbWUudmFsdWUgPSBPdXRjb21lKFN0YXR1cy5SRU5BTUVELCB0b05hbWUsIHByZXZpb3VzTmFtZSA9IGZyb21OYW1lKQogICAgfQoKICAgIC8qKgogICAgICogQ29waWVzIGV2ZXJ5IHNhdmVkIGRvY3VtZW50IGludG8gdGhlIGZvbGRlciwgb25lIGF0IGEgdGltZSwgcmVwb3J0aW5nIHRocm91Z2ggW2NhdGNoVXBdLgogICAgICoKICAgICAqIFRoaXMgaXMgdGhlIGFuc3dlciB0byBhIGZvbGRlciBwaWNrZWQgKmFmdGVyKiB0aGUgc2hhZnRzIHdlcmUgc2F2ZWQ6IHdpdGhvdXQgaXQgdGhlIG1pcnJvcgogICAgICogb25seSBldmVyIGhvbGRzIHdoYXQgaGFwcGVuZWQgdG8gYmUgc2F2ZWQgc2luY2UuIFJldXNlcyB0aGUgc2FtZSBwZXItZG9jdW1lbnQgd3JpdGUgYXMgYQogICAgICogc2F2ZSwgc28gbm90aGluZyBhYm91dCB0aGUgY29weSBkaWZmZXJzIGZyb20gYW4gYXV0b21hdGljIG9uZS4KICAgICAqLwogICAgc3VzcGVuZCBmdW4gbWlycm9yQWxsTm93KGN0eDogQ29udGV4dCk6IENhdGNoVXAgewogICAgICAgIHZhbCBhcHAgPSBjdHguYXBwbGljYXRpb25Db250ZXh0CiAgICAgICAgdmFsIGZvbGRlclVyaSA9IHN0b3JlZEZvbGRlclVyaShhcHApCiAgICAgICAgdmFsIHRyZWVVcmkgPSBwYXJzZVRyZWVVcmkoZm9sZGVyVXJpKQogICAgICAgIGlmIChmb2xkZXJVcmkuaXNOdWxsT3JCbGFuaygpIHx8IHRyZWVVcmkgPT0gbnVsbCkgewogICAgICAgICAgICByZXR1cm4gQ2F0Y2hVcChydW5uaW5nID0gZmFsc2UsIHRvdGFsID0gMCwgbWlycm9yZWQgPSAwLCBmYWlsZWQgPSAwKQogICAgICAgICAgICAgICAgLmFsc28geyBfY2F0Y2hVcC52YWx1ZSA9IGl0IH0KICAgICAgICB9CgogICAgICAgIHZhbCBuYW1lcyA9IHJ1bkNhdGNoaW5nIHsgSW50ZXJuYWxTdG9yYWdlLmxpc3QoYXBwKSB9LmdldE9yRGVmYXVsdChlbXB0eUxpc3QoKSkKICAgICAgICAgICAgLmZpbHRlciB7IHNob3VsZE1pcnJvckRvY3VtZW50KGl0LCBmb2xkZXJVcmkpIH0KICAgICAgICBfY2F0Y2hVcC52YWx1ZSA9IENhdGNoVXAocnVubmluZyA9IHRydWUsIHRvdGFsID0gbmFtZXMuc2l6ZSwgbWlycm9yZWQgPSAwLCBmYWlsZWQgPSAwKQoKICAgICAgICB2YXIgbWlycm9yZWQgPSAwCiAgICAgICAgdmFyIGZhaWxlZCA9IDAKICAgICAgICBmb3IgKG5hbWUgaW4gbmFtZXMpIHsKICAgICAgICAgICAgdmFsIGNvbnRlbnQgPSBydW5DYXRjaGluZyB7IEludGVybmFsU3RvcmFnZS5sb2FkKGFwcCwgbmFtZSkgfS5nZXRPck51bGwoKQogICAgICAgICAgICB2YWwgb2sgPSBjb250ZW50ICE9IG51bGwgJiYKICAgICAgICAgICAgICAgIHdyaXRlTWlycm9yQ29weShhcHAsIHRyZWVVcmksIG5hbWUsIGNvbnRlbnQpCiAgICAgICAgICAgICAgICAgICAgLm9uRmFpbHVyZSB7IHQgLT4KICAgICAgICAgICAgICAgICAgICAgICAgVmVyYm9zZUxvZy5lKFZlcmJvc2VMb2cuQ2F0ZWdvcnkuSU8sIFRBRykgeyAiY2F0Y2gtdXAgZmFpbGVkIG5hbWU9JG5hbWU6ICR7dC5tZXNzYWdlfSIgfQogICAgICAgICAgICAgICAgICAgICAgICBBcHBMb2cuZShUQUcsICJjYXRjaC11cCBmYWlsZWQgbmFtZT0kbmFtZSIsIHQpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIC5pc1N1Y2Nlc3MKICAgICAgICAgICAgaWYgKG9rKSBtaXJyb3JlZCsrIGVsc2UgZmFpbGVkKysKICAgICAgICAgICAgX2NhdGNoVXAudmFsdWUgPSBDYXRjaFVwKHJ1bm5pbmcgPSB0cnVlLCB0b3RhbCA9IG5hbWVzLnNpemUsIG1pcnJvcmVkID0gbWlycm9yZWQsIGZhaWxlZCA9IGZhaWxlZCkKICAgICAgICB9CgogICAgICAgIFZlcmJvc2VMb2cuZChWZXJib3NlTG9nLkNhdGVnb3J5LklPLCBUQUcpIHsKICAgICAgICAgICAgImNhdGNoLXVwIGRvbmUgdG90YWw9JHtuYW1lcy5zaXplfSBtaXJyb3JlZD0kbWlycm9yZWQgZmFpbGVkPSRmYWlsZWQiCiAgICAgICAgfQogICAgICAgIHJldHVybiBDYXRjaFVwKHJ1bm5pbmcgPSBmYWxzZSwgdG90YWwgPSBuYW1lcy5zaXplLCBtaXJyb3JlZCA9IG1pcnJvcmVkLCBmYWlsZWQgPSBmYWlsZWQpCiAgICAgICAgICAgIC5hbHNvIHsgX2NhdGNoVXAudmFsdWUgPSBpdCB9CiAgICB9CgogICAgLyoqCiAgICAgKiBSZWNvcmRzIHRoZSBmb2xkZXIgdGhlIHVzZXIgcGlja2VkIGFuZCB0YWtlcyBhIHBlcnNpc3RhYmxlIHJlYWQrd3JpdGUgZ3JhbnQgb24gaXQuCiAgICAgKiBSZXR1cm5zIGZhbHNlIHdoZW4gdGhlIGdyYW50IGNvdWxkIG5vdCBiZSB0YWtlbiAobm90aGluZyBpcyBzdG9yZWQgaW4gdGhhdCBjYXNlIOKAlCBhIFVSSQogICAgICogd2l0aCBubyBwZXJzaXN0ZWQgcGVybWlzc2lvbiB3b3VsZCBmYWlsIG9uIHRoZSB2ZXJ5IG5leHQgc2F2ZSB3aXRoIG5vIHdheSBiYWNrKS4KICAgICAqLwogICAgc3VzcGVuZCBmdW4gc2VsZWN0Rm9sZGVyKGN0eDogQ29udGV4dCwgdHJlZVVyaTogVXJpKTogQm9vbGVhbiB7CiAgICAgICAgdmFsIGFwcCA9IGN0eC5hcHBsaWNhdGlvbkNvbnRleHQKICAgICAgICB2YWwgdGFrZW4gPSBydW5DYXRjaGluZyB7CiAgICAgICAgICAgIGFwcC5jb250ZW50UmVzb2x2ZXIudGFrZVBlcnNpc3RhYmxlVXJpUGVybWlzc2lvbigKICAgICAgICAgICAgICAgIHRyZWVVcmksCiAgICAgICAgICAgICAgICBJbnRlbnQuRkxBR19HUkFOVF9SRUFEX1VSSV9QRVJNSVNTSU9OIG9yIEludGVudC5GTEFHX0dSQU5UX1dSSVRFX1VSSV9QRVJNSVNTSU9OLAogICAgICAgICAgICApCiAgICAgICAgfS5pc1N1Y2Nlc3MKCiAgICAgICAgaWYgKCF0YWtlbikgewogICAgICAgICAgICBWZXJib3NlTG9nLmUoVmVyYm9zZUxvZy5DYXRlZ29yeS5JTywgVEFHKSB7ICJjb3VsZCBub3QgcGVyc2lzdCBwZXJtaXNzaW9uIGZvciAkdHJlZVVyaSIgfQogICAgICAgICAgICBBcHBMb2cuZShUQUcsICJjb3VsZCBub3QgcGVyc2lzdCBwZXJtaXNzaW9uIGZvciB0aGUgcGlja2VkIG1pcnJvciBmb2xkZXIiKQogICAgICAgICAgICByZXR1cm4gZmFsc2UKICAgICAgICB9CgogICAgICAgIFNldHRpbmdzU3RvcmUuc2V0QmFja3VwTWlycm9yRm9sZGVyVXJpKGFwcCwgdHJlZVVyaS50b1N0cmluZygpKQogICAgICAgIF9sYXN0T3V0Y29tZS52YWx1ZSA9IG51bGwKICAgICAgICBfY2F0Y2hVcC52YWx1ZSA9IG51bGwKICAgICAgICByZXR1cm4gdHJ1ZQogICAgfQoKICAgIC8qKiBTdG9wcyBtaXJyb3Jpbmc6IHJlbGVhc2VzIHRoZSBwZXJzaXN0ZWQgZ3JhbnQsIHRoZW4gZm9yZ2V0cyB0aGUgZm9sZGVyLiAqLwogICAgc3VzcGVuZCBmdW4gY2xlYXJGb2xkZXIoY3R4OiBDb250ZXh0KSB7CiAgICAgICAgdmFsIGFwcCA9IGN0eC5hcHBsaWNhdGlvbkNvbnRleHQKICAgICAgICB2YWwgc3RvcmVkID0gcnVuQ2F0Y2hpbmcgeyBTZXR0aW5nc1N0b3JlLmdldEJhY2t1cE1pcnJvckZvbGRlclVyaShhcHApIH0uZ2V0T3JOdWxsKCkKICAgICAgICBpZiAoc3RvcmVkICE9IG51bGwpIHsKICAgICAgICAgICAgcnVuQ2F0Y2hpbmcgewogICAgICAgICAgICAgICAgYXBwLmNvbnRlbnRSZXNvbHZlci5yZWxlYXNlUGVyc2lzdGFibGVVcmlQZXJtaXNzaW9uKAogICAgICAgICAgICAgICAgICAgIFVyaS5wYXJzZShzdG9yZWQpLAogICAgICAgICAgICAgICAgICAgIEludGVudC5GTEFHX0dSQU5UX1JFQURfVVJJX1BFUk1JU1NJT04gb3IgSW50ZW50LkZMQUdfR1JBTlRfV1JJVEVfVVJJX1BFUk1JU1NJT04sCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgU2V0dGluZ3NTdG9yZS5zZXRCYWNrdXBNaXJyb3JGb2xkZXJVcmkoYXBwLCBudWxsKQogICAgICAgIF9sYXN0T3V0Y29tZS52YWx1ZSA9IG51bGwKICAgICAgICBfY2F0Y2hVcC52YWx1ZSA9IG51bGwKICAgIH0KCiAgICAvKioKICAgICAqIFRoZSBmb2xkZXIncyBvd24gZGlzcGxheSBuYW1lLCBvciBhIG5hbWUgZGVyaXZlZCBmcm9tIHRoZSBVUkkgd2hlbiB0aGUgcHJvdmlkZXIgY2Fubm90IGJlCiAgICAgKiBhc2tlZCAocmV2b2tlZCBncmFudCwgZm9sZGVyIGRlbGV0ZWQpIOKAlCB0aGUgcm93IG11c3QgYWx3YXlzIG5hbWUgdGhlIGZvbGRlciBpdCBsb3N0LgogICAgICovCiAgICBmdW4gZm9sZGVyTGFiZWwoY3R4OiBDb250ZXh0LCB1cmlTdHJpbmc6IFN0cmluZyk6IFN0cmluZyB7CiAgICAgICAgdmFsIGZhbGxiYWNrID0gbWlycm9yRm9sZGVyRmFsbGJhY2tMYWJlbCh1cmlTdHJpbmcpCiAgICAgICAgdmFsIHRyZWVVcmkgPSBydW5DYXRjaGluZyB7IFVyaS5wYXJzZSh1cmlTdHJpbmcpIH0uZ2V0T3JOdWxsKCkgPzogcmV0dXJuIGZhbGxiYWNrCgogICAgICAgIHJldHVybiBydW5DYXRjaGluZyB7CiAgICAgICAgICAgIHZhbCBkb2NVcmkgPSBEb2N1bWVudHNDb250cmFjdC5idWlsZERvY3VtZW50VXJpVXNpbmdUcmVlKAogICAgICAgICAgICAgICAgdHJlZVVyaSwKICAgICAgICAgICAgICAgIERvY3VtZW50c0NvbnRyYWN0LmdldFRyZWVEb2N1bWVudElkKHRyZWVVcmkpLAogICAgICAgICAgICApCiAgICAgICAgICAgIGN0eC5hcHBsaWNhdGlvbkNvbnRleHQuY29udGVudFJlc29sdmVyLnF1ZXJ5KAogICAgICAgICAgICAgICAgZG9jVXJpLAogICAgICAgICAgICAgICAgYXJyYXlPZihEb2N1bWVudHNDb250cmFjdC5Eb2N1bWVudC5DT0xVTU5fRElTUExBWV9OQU1FKSwKICAgICAgICAgICAgICAgIG51bGwsCiAgICAgICAgICAgICAgICBudWxsLAogICAgICAgICAgICAgICAgbnVsbCwKICAgICAgICAgICAgKT8udXNlIHsgYyAtPgogICAgICAgICAgICAgICAgaWYgKGMubW92ZVRvRmlyc3QoKSkgYy5nZXRTdHJpbmcoMCk/LnRha2VJZiB7IGl0LmlzTm90QmxhbmsoKSB9IGVsc2UgbnVsbAogICAgICAgICAgICB9CiAgICAgICAgfS5nZXRPck51bGwoKSA/OiBmYWxsYmFjawogICAgfQoKICAgIC8vIOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgAogICAgLy8gRGlzcGF0Y2ggKyBmb2xkZXIgcmVzb2x1dGlvbgogICAgLy8g4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSACgogICAgLyoqCiAgICAgKiBRdWV1ZXMgb25lIG1pcnJvciBvcGVyYXRpb24gb250byB0aGlzIG9iamVjdCdzIElPIHNjb3BlIGFuZCByZXR1cm5zLiBSZWFjaGluZyB0aGUgZmFpbHVyZQogICAgICogYnJhbmNoIG1lYW5zIGV2ZW4gdGhlIGJvb2trZWVwaW5nIHRocmV3IOKAlCBzd2FsbG93IGl0OiB0aGUgaW50ZXJuYWwgZG9jdW1lbnQgaXMgYWxyZWFkeSBpbgogICAgICogdGhlIHN0YXRlIHRoZSB1c2VyIGFza2VkIGZvciwgYW5kIFt3aGF0XSBuYW1lcyB3aGljaCBob29rIGdhdmUgdXAuCiAgICAgKi8KICAgIHByaXZhdGUgZnVuIGRpc3BhdGNoKGN0eDogQ29udGV4dCwgd2hhdDogU3RyaW5nLCB3b3JrOiBzdXNwZW5kIChDb250ZXh0KSAtPiBVbml0KSB7CiAgICAgICAgdmFsIGFwcCA9IGN0eC5hcHBsaWNhdGlvbkNvbnRleHQKICAgICAgICBzY29wZS5sYXVuY2ggewogICAgICAgICAgICBydW5DYXRjaGluZyB7IHdvcmsoYXBwKSB9CiAgICAgICAgICAgICAgICAub25GYWlsdXJlIHsgdCAtPgogICAgICAgICAgICAgICAgICAgIFZlcmJvc2VMb2cuZShWZXJib3NlTG9nLkNhdGVnb3J5LklPLCBUQUcpIHsgIiR3aGF0IG1pcnJvciBkaXNwYXRjaCBmYWlsZWQ6ICR7dC5tZXNzYWdlfSIgfQogICAgICAgICAgICAgICAgICAgIEFwcExvZy5lKFRBRywgIiR3aGF0IG1pcnJvciBkaXNwYXRjaCBmYWlsZWQiLCB0KQogICAgICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIHN1c3BlbmQgZnVuIHN0b3JlZEZvbGRlclVyaShjdHg6IENvbnRleHQpOiBTdHJpbmc/ID0KICAgICAgICBydW5DYXRjaGluZyB7IFNldHRpbmdzU3RvcmUuZ2V0QmFja3VwTWlycm9yRm9sZGVyVXJpKGN0eCkgfS5nZXRPck51bGwoKQoKICAgIHByaXZhdGUgZnVuIHBhcnNlVHJlZVVyaShmb2xkZXJVcmk6IFN0cmluZz8pOiBVcmk/ID0KICAgICAgICBmb2xkZXJVcmk/LmxldCB7IHJ1bkNhdGNoaW5nIHsgVXJpLnBhcnNlKGl0KSB9LmdldE9yTnVsbCgpIH0KCiAgICAvKioKICAgICAqIFRoZSB3cml0ZSwgd2l0aCBubyBzdGF0dXMgYm9va2tlZXBpbmcgb2YgaXRzIG93biDigJQgdGhlIGNhbGxlciBvd25zIHRoZSByZXBvcnQsIHNvIHRoZQogICAgICogY2F0Y2gtdXAgY2FuIHRvdGFsIGl0cyBvd24gcnVuIHdpdGhvdXQgZHJpdmluZyB0aGUgcGVyLXNhdmUgc3RhdHVzIGxpbmUuCiAgICAgKi8KICAgIHByaXZhdGUgc3VzcGVuZCBmdW4gd3JpdGVNaXJyb3JDb3B5KAogICAgICAgIGN0eDogQ29udGV4dCwKICAgICAgICB0cmVlVXJpOiBVcmksCiAgICAgICAgbmFtZTogU3RyaW5nLAogICAgICAgIGNvbnRlbnQ6IFN0cmluZywKICAgICk6IFJlc3VsdDxVbml0PiA9IHdyaXRlTG9jay53aXRoTG9jayB7IHJ1bkNhdGNoaW5nIHsgd3JpdGVJbnRvVHJlZShjdHgsIHRyZWVVcmksIG5hbWUsIGNvbnRlbnQpIH0gfQoKICAgIC8qKiBUaGUgZGVsZXRlLCBzYW1lIHBvc3R1cmUgYXMgW3dyaXRlTWlycm9yQ29weV0uIFRydWUgd2hlbiBhIGNvcHkgd2FzIGFjdHVhbGx5IHJlbW92ZWQuICovCiAgICBwcml2YXRlIHN1c3BlbmQgZnVuIGRlbGV0ZU1pcnJvckNvcHkoCiAgICAgICAgY3R4OiBDb250ZXh0LAogICAgICAgIHRyZWVVcmk6IFVyaSwKICAgICAgICBuYW1lOiBTdHJpbmcsCiAgICApOiBSZXN1bHQ8Qm9vbGVhbj4gPSB3cml0ZUxvY2sud2l0aExvY2sgeyBydW5DYXRjaGluZyB7IGRlbGV0ZUZyb21UcmVlKGN0eCwgdHJlZVVyaSwgbmFtZSkgfSB9CgogICAgLy8g4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSACiAgICAvLyBQcm92aWRlciBwbHVtYmluZyAodGhlIHVudGVzdGFibGUgc2hlbGwg4oCUIGtlZXAgaXQgdGhpbikKICAgIC8vIOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgAoKICAgIHByaXZhdGUgZnVuIHJlYWRGb2xkZXJFbnRyaWVzKGN0eDogQ29udGV4dCwgdHJlZVVyaTogVXJpLCB0cmVlRG9jSWQ6IFN0cmluZyk6IExpc3Q8TWlycm9yRm9sZGVyRW50cnk+IHsKICAgICAgICB2YWwgY2hpbGRyZW5VcmkgPSBEb2N1bWVudHNDb250cmFjdC5idWlsZENoaWxkRG9jdW1lbnRzVXJpVXNpbmdUcmVlKHRyZWVVcmksIHRyZWVEb2NJZCkKICAgICAgICB2YWwgZW50cmllcyA9IG11dGFibGVMaXN0T2Y8TWlycm9yRm9sZGVyRW50cnk+KCkKICAgICAgICBjdHguY29udGVudFJlc29sdmVyLnF1ZXJ5KAogICAgICAgICAgICBjaGlsZHJlblVyaSwKICAgICAgICAgICAgYXJyYXlPZigKICAgICAgICAgICAgICAgIERvY3VtZW50c0NvbnRyYWN0LkRvY3VtZW50LkNPTFVNTl9ET0NVTUVOVF9JRCwKICAgICAgICAgICAgICAgIERvY3VtZW50c0NvbnRyYWN0LkRvY3VtZW50LkNPTFVNTl9ESVNQTEFZX05BTUUsCiAgICAgICAgICAgICksCiAgICAgICAgICAgIG51bGwsCiAgICAgICAgICAgIG51bGwsCiAgICAgICAgICAgIG51bGwsCiAgICAgICAgKT8udXNlIHsgYyAtPgogICAgICAgICAgICB3aGlsZSAoYy5tb3ZlVG9OZXh0KCkpIHsKICAgICAgICAgICAgICAgIHZhbCBpZCA9IGMuZ2V0U3RyaW5nKDApID86IGNvbnRpbnVlCiAgICAgICAgICAgICAgICB2YWwgZGlzcGxheSA9IGMuZ2V0U3RyaW5nKDEpID86IGNvbnRpbnVlCiAgICAgICAgICAgICAgICBlbnRyaWVzICs9IE1pcnJvckZvbGRlckVudHJ5KGRvY3VtZW50SWQgPSBpZCwgZGlzcGxheU5hbWUgPSBkaXNwbGF5KQogICAgICAgICAgICB9CiAgICAgICAgfSA/OiBlcnJvcigibWlycm9yIGZvbGRlciBpcyBub3QgcmVhZGFibGUiKQogICAgICAgIHJldHVybiBlbnRyaWVzCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gd3JpdGVJbnRvVHJlZShjdHg6IENvbnRleHQsIHRyZWVVcmk6IFVyaSwgbmFtZTogU3RyaW5nLCBjb250ZW50OiBTdHJpbmcpIHsKICAgICAgICB2YWwgcmVzb2x2ZXIgPSBjdHguY29udGVudFJlc29sdmVyCiAgICAgICAgdmFsIHRyZWVEb2NJZCA9IERvY3VtZW50c0NvbnRyYWN0LmdldFRyZWVEb2N1bWVudElkKHRyZWVVcmkpCiAgICAgICAgdmFsIHBhcmVudERvY1VyaSA9IERvY3VtZW50c0NvbnRyYWN0LmJ1aWxkRG9jdW1lbnRVcmlVc2luZ1RyZWUodHJlZVVyaSwgdHJlZURvY0lkKQogICAgICAgIHZhbCBlbnRyaWVzID0gcmVhZEZvbGRlckVudHJpZXMoY3R4LCB0cmVlVXJpLCB0cmVlRG9jSWQpCgogICAgICAgIHZhbCBkb2NVcmkgPSB3aGVuICh2YWwgdGFyZ2V0ID0gcGxhbk1pcnJvcldyaXRlKGVudHJpZXMsIG5hbWUpKSB7CiAgICAgICAgICAgIGlzIE1pcnJvcldyaXRlVGFyZ2V0Lk92ZXJ3cml0ZSAtPgogICAgICAgICAgICAgICAgRG9jdW1lbnRzQ29udHJhY3QuYnVpbGREb2N1bWVudFVyaVVzaW5nVHJlZSh0cmVlVXJpLCB0YXJnZXQuZG9jdW1lbnRJZCkKICAgICAgICAgICAgTWlycm9yV3JpdGVUYXJnZXQuQ3JlYXRlIC0+CiAgICAgICAgICAgICAgICBEb2N1bWVudHNDb250cmFjdC5jcmVhdGVEb2N1bWVudChyZXNvbHZlciwgcGFyZW50RG9jVXJpLCBNSVJST1JfRE9DX01JTUUsIG5hbWUpCiAgICAgICAgICAgICAgICAgICAgPzogZXJyb3IoImNvdWxkIG5vdCBjcmVhdGUgdGhlIGRvY3VtZW50IikKICAgICAgICB9CgogICAgICAgIHZhbCBieXRlcyA9IGNvbnRlbnQudG9CeXRlQXJyYXkoQ2hhcnNldHMuVVRGXzgpCiAgICAgICAgLy8gInd0IiB0cnVuY2F0ZXMgZmlyc3QuIFdpdGhvdXQgaXQgYSBkb2N1bWVudCB0aGF0IHNocmFuayB3b3VsZCBrZWVwIHRoZSB0YWlsIG9mIHRoZQogICAgICAgIC8vIHByZXZpb3VzIHZlcnNpb24gYW5kIGRlY29kZSBhcyBjb3JydXB0LgogICAgICAgIHZhbCBzdHJlYW0gPSBydW5DYXRjaGluZyB7IHJlc29sdmVyLm9wZW5PdXRwdXRTdHJlYW0oZG9jVXJpLCAid3QiKSB9LmdldE9yTnVsbCgpCiAgICAgICAgICAgID86IHJlc29sdmVyLm9wZW5PdXRwdXRTdHJlYW0oZG9jVXJpLCAidyIpCiAgICAgICAgICAgID86IGVycm9yKCJjb3VsZCBub3Qgb3BlbiB0aGUgZG9jdW1lbnQgZm9yIHdyaXRpbmciKQogICAgICAgIHN0cmVhbS51c2UgeyBpdC53cml0ZShieXRlcykgfQogICAgfQoKICAgIC8qKiBGYWxzZSB3aGVuIHRoZSBmb2xkZXIgaG9sZHMgbm90aGluZyBieSB0aGF0IG5hbWU7IHRocm93cyBvbmx5IG9uIGEgcmVhbCBwcm92aWRlciBmYWlsdXJlLiAqLwogICAgcHJpdmF0ZSBmdW4gZGVsZXRlRnJvbVRyZWUoY3R4OiBDb250ZXh0LCB0cmVlVXJpOiBVcmksIG5hbWU6IFN0cmluZyk6IEJvb2xlYW4gewogICAgICAgIHZhbCByZXNvbHZlciA9IGN0eC5jb250ZW50UmVzb2x2ZXIKICAgICAgICB2YWwgdHJlZURvY0lkID0gRG9jdW1lbnRzQ29udHJhY3QuZ2V0VHJlZURvY3VtZW50SWQodHJlZVVyaSkKICAgICAgICB2YWwgZW50cmllcyA9IHJlYWRGb2xkZXJFbnRyaWVzKGN0eCwgdHJlZVVyaSwgdHJlZURvY0lkKQoKICAgICAgICB2YWwgdGFyZ2V0ID0gcGxhbk1pcnJvckRlbGV0ZShlbnRyaWVzLCBuYW1lKSBhcz8gTWlycm9yRGVsZXRlVGFyZ2V0LkRlbGV0ZSA/OiByZXR1cm4gZmFsc2UKICAgICAgICB2YWwgZG9jVXJpID0gRG9jdW1lbnRzQ29udHJhY3QuYnVpbGREb2N1bWVudFVyaVVzaW5nVHJlZSh0cmVlVXJpLCB0YXJnZXQuZG9jdW1lbnRJZCkKICAgICAgICBpZiAoIURvY3VtZW50c0NvbnRyYWN0LmRlbGV0ZURvY3VtZW50KHJlc29sdmVyLCBkb2NVcmkpKSB7CiAgICAgICAgICAgIGVycm9yKCJ0aGUgcHJvdmlkZXIgcmVmdXNlZCB0byBkZWxldGUgdGhlIGNvcHkiKQogICAgICAgIH0KICAgICAgICByZXR1cm4gdHJ1ZQogICAgfQoKICAgIHByaXZhdGUgZnVuIGZhaWx1cmVEZXRhaWwodDogVGhyb3dhYmxlKTogU3RyaW5nID0gd2hlbiAodCkgewogICAgICAgIGlzIFNlY3VyaXR5RXhjZXB0aW9uIC0+ICJmb2xkZXIgYWNjZXNzIHdhcyB3aXRoZHJhd24iCiAgICAgICAgZWxzZSAtPiB0Lm1lc3NhZ2U/LnRha2VJZiB7IGl0LmlzTm90QmxhbmsoKSB9ID86ICJ3cml0ZSBmYWlsZWQiCiAgICB9Cn0K
+package com.android.shaftschematic.io
+
+import android.content.Context
+import android.content.Intent
+import android.net.Uri
+import android.provider.DocumentsContract
+import com.android.shaftschematic.data.SettingsStore
+import com.android.shaftschematic.util.AppLog
+import com.android.shaftschematic.util.VerboseLog
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.sync.Mutex
+import kotlinx.coroutines.sync.withLock
+
+/**
+ * BackupMirror — the off-device auto-mirror.
+ *
+ * The user picks one SAF folder in Settings; from then on every saved shaft document is copied
+ * there as well, under the same filename, so the off-device backup is always current without
+ * anybody remembering to make one. A document deleted or renamed internally is deleted or
+ * renamed in the folder too, and [mirrorAllNow] catches the folder up with everything that was
+ * already saved when it was picked.
+ *
+ * **The mirror may never cost the operation anything.** Every hook runs *after* the internal
+ * [InternalStorage] call has already returned (and only when it succeeded), fire-and-forget on
+ * this object's own IO scope, and every provider call is wrapped: a revoked grant, a deleted
+ * folder, a full disk or any other IO failure leaves the internal document exactly as it was and
+ * never surfaces as an error the user has to dismiss. The only signal is a log line on the IO
+ * channel plus [lastOutcome] / [catchUp], which Settings shows as quiet supporting text.
+ *
+ * **A found-revoked permission is never cleared.** The user may re-grant access to the same
+ * folder (remounted card, restored cloud account); dropping the stored URI on the first failure
+ * would silently turn mirroring off and it would stay off.
+ *
+ * Scope: saved shaft documents only. Autosave drafts live in DataStore and never reach this
+ * class; templates and backup-zip restores go through [InternalStorage]'s directory-taking
+ * overload, which carries no hook.
+ */
+object BackupMirror {
+
+    // Only failures reach AppLog. A working mirror writes on every save, and a breadcrumb per
+    // save would push everything else out of the ring; successes stay on the dev-gated
+    // VerboseLog channel, where they cost nothing unless somebody asked for them.
+    private const val TAG = "BackupMirror"
+
+    /** What the last mirror attempt did. Session state — nothing here is persisted. */
+    enum class Status { WROTE, RENAMED, REMOVED, FAILED }
+
+    data class Outcome(
+        val status: Status,
+        val documentName: String,
+        val detail: String? = null,
+        /** The name the document was mirrored under before a [Status.RENAMED] outcome. */
+        val previousName: String? = null,
+    )
+
+    /**
+     * Progress of a [mirrorAllNow] catch-up — session state like [Outcome], and reported
+     * separately from it: driving the per-save status line through forty documents would flicker
+     * a line that is meant to say what the last *save* did.
+     */
+    data class CatchUp(
+        val running: Boolean,
+        val total: Int,
+        val mirrored: Int,
+        val failed: Int,
+    )
+
+    private val scope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
+
+    /**
+     * Serializes mirror writes. Two saves in quick succession would otherwise race for the same
+     * document, and the loser could leave a half-written copy behind.
+     */
+    private val writeLock = Mutex()
+
+    private val _lastOutcome = MutableStateFlow<Outcome?>(null)
+    val lastOutcome: StateFlow<Outcome?> = _lastOutcome.asStateFlow()
+
+    private val _catchUp = MutableStateFlow<CatchUp?>(null)
+    val catchUp: StateFlow<CatchUp?> = _catchUp.asStateFlow()
+
+    /**
+     * Called by [InternalStorage.save] once the internal write has succeeded.
+     *
+     * Returns immediately: the copy is queued onto this object's IO scope so no save path ever
+     * waits on a provider that may be a network mount.
+     */
+    fun onDocumentSaved(ctx: Context, name: String, content: String) {
+        dispatch(ctx, "save") { mirrorDocument(it, name, content) }
+    }
+
+    /**
+     * Called by [InternalStorage.delete] once the internal file is actually gone.
+     *
+     * Only on success, deliberately: a failed internal delete leaves the document live, and the
+     * folder copy of a live document is a backup, not a leftover.
+     */
+    fun onDocumentDeleted(ctx: Context, name: String) {
+        dispatch(ctx, "delete") { unmirrorDocument(it, name) }
+    }
+
+    /**
+     * Called by [InternalStorage.rename] once the internal rename has succeeded — after it, so
+     * the renamed content can be read back under [toName].
+     */
+    fun onDocumentRenamed(ctx: Context, fromName: String, toName: String) {
+        dispatch(ctx, "rename") { mirrorRenamedDocument(it, fromName, toName) }
+    }
+
+    /**
+     * Settings → Data → "Mirror all now": copies every saved document to the folder, catching up
+     * everything that was already there when the folder was picked. Fire-and-forget like the
+     * hooks; progress lands in [catchUp].
+     */
+    fun mirrorAllSavedDocuments(ctx: Context) {
+        dispatch(ctx, "catch-up") { mirrorAllNow(it) }
+    }
+
+    /**
+     * Copies [content] to the mirror folder under [name]. Suspends; safe to call directly from a
+     * test. Never throws. Returns true when the copy actually landed.
+     */
+    suspend fun mirrorDocument(ctx: Context, name: String, content: String): Boolean {
+        val app = ctx.applicationContext
+        val folderUri = storedFolderUri(app)
+        if (!shouldMirrorDocument(name, folderUri)) return false
+        val treeUri = parseTreeUri(folderUri) ?: return false
+
+        return writeMirrorCopy(app, treeUri, name, content).fold(
+            onSuccess = {
+                VerboseLog.d(VerboseLog.Category.IO, TAG) { "mirrored name=$name chars=${content.length}" }
+                _lastOutcome.value = Outcome(Status.WROTE, name)
+                true
+            },
+            onFailure = { t ->
+                VerboseLog.e(VerboseLog.Category.IO, TAG) { "mirror failed name=$name: ${t.message}" }
+                AppLog.e(TAG, "mirror failed name=$name", t)
+                _lastOutcome.value = Outcome(Status.FAILED, name, detail = failureDetail(t))
+                false
+            },
+        )
+    }
+
+    /**
+     * Removes the folder's copy of [name]. Never throws; a folder that holds nothing by that
+     * name is a silent no-op (it may predate the folder being picked, or have been tidied away
+     * by hand). Returns true when a copy was actually removed.
+     */
+    suspend fun unmirrorDocument(ctx: Context, name: String): Boolean {
+        val app = ctx.applicationContext
+        val folderUri = storedFolderUri(app)
+        if (!shouldMirrorDocument(name, folderUri)) return false
+        val treeUri = parseTreeUri(folderUri) ?: return false
+
+        return deleteMirrorCopy(app, treeUri, name).fold(
+            onSuccess = { removed ->
+                if (removed) {
+                    VerboseLog.d(VerboseLog.Category.IO, TAG) { "unmirrored name=$name" }
+                    _lastOutcome.value = Outcome(Status.REMOVED, name)
+                } else {
+                    VerboseLog.d(VerboseLog.Category.IO, TAG) { "nothing to unmirror name=$name" }
+                }
+                removed
+            },
+            onFailure = { t ->
+                VerboseLog.e(VerboseLog.Category.IO, TAG) { "unmirror failed name=$name: ${t.message}" }
+                AppLog.e(TAG, "unmirror failed name=$name", t)
+                _lastOutcome.value = Outcome(Status.FAILED, name, detail = failureDetail(t))
+                false
+            },
+        )
+    }
+
+    /**
+     * Follows an internal rename into the folder: write the content under [toName], then drop the
+     * copy under [fromName].
+     *
+     * **Write first, delete second.** A failed write must never be able to take the only
+     * off-device copy with it, so the old name is only dropped once the new one is provably
+     * there — a copy under a stale name is a far cheaper failure than no copy at all.
+     *
+     * Deliberately not `DocumentsContract.renameDocument`: tree-URI rename support varies by
+     * provider, and a rename that silently does nothing would leave the same stale copy this
+     * closes. The content is read back from internal storage under the NEW name because the
+     * internal rename has already happened by the time this runs.
+     */
+    suspend fun mirrorRenamedDocument(ctx: Context, fromName: String, toName: String) {
+        val app = ctx.applicationContext
+        val folderUri = storedFolderUri(app)
+        if (folderUri.isNullOrBlank()) return
+        val treeUri = parseTreeUri(folderUri) ?: return
+
+        val content = runCatching { InternalStorage.load(app, toName) }.getOrNull()
+        if (content == null) {
+            VerboseLog.e(VerboseLog.Category.IO, TAG) { "rename mirror skipped: $toName is not readable" }
+            AppLog.e(TAG, "rename mirror skipped: $toName is not readable")
+            return
+        }
+
+        if (!mirrorDocument(app, toName, content)) {
+            VerboseLog.e(VerboseLog.Category.IO, TAG) {
+                "rename mirror kept the copy of $fromName: $toName could not be written"
+            }
+            AppLog.e(TAG, "rename mirror kept the copy of $fromName: $toName could not be written")
+            return
+        }
+
+        if (shouldMirrorDocument(fromName, folderUri)) {
+            deleteMirrorCopy(app, treeUri, fromName).onFailure { t ->
+                VerboseLog.e(VerboseLog.Category.IO, TAG) {
+                    "rename mirror left a stale copy of $fromName: ${t.message}"
+                }
+                AppLog.e(TAG, "rename mirror left a stale copy of $fromName", t)
+            }
+        }
+        _lastOutcome.value = Outcome(Status.RENAMED, toName, previousName = fromName)
+    }
+
+    /**
+     * Copies every saved document into the folder, one at a time, reporting through [catchUp].
+     *
+     * This is the answer to a folder picked *after* the shafts were saved: without it the mirror
+     * only ever holds what happened to be saved since. Reuses the same per-document write as a
+     * save, so nothing about the copy differs from an automatic one.
+     */
+    suspend fun mirrorAllNow(ctx: Context): CatchUp {
+        val app = ctx.applicationContext
+        val folderUri = storedFolderUri(app)
+        val treeUri = parseTreeUri(folderUri)
+        if (folderUri.isNullOrBlank() || treeUri == null) {
+            return CatchUp(running = false, total = 0, mirrored = 0, failed = 0)
+                .also { _catchUp.value = it }
+        }
+
+        val names = runCatching { InternalStorage.list(app) }.getOrDefault(emptyList())
+            .filter { shouldMirrorDocument(it, folderUri) }
+        _catchUp.value = CatchUp(running = true, total = names.size, mirrored = 0, failed = 0)
+
+        var mirrored = 0
+        var failed = 0
+        for (name in names) {
+            val content = runCatching { InternalStorage.load(app, name) }.getOrNull()
+            val ok = content != null &&
+                writeMirrorCopy(app, treeUri, name, content)
+                    .onFailure { t ->
+                        VerboseLog.e(VerboseLog.Category.IO, TAG) { "catch-up failed name=$name: ${t.message}" }
+                        AppLog.e(TAG, "catch-up failed name=$name", t)
+                    }
+                    .isSuccess
+            if (ok) mirrored++ else failed++
+            _catchUp.value = CatchUp(running = true, total = names.size, mirrored = mirrored, failed = failed)
+        }
+
+        VerboseLog.d(VerboseLog.Category.IO, TAG) {
+            "catch-up done total=${names.size} mirrored=$mirrored failed=$failed"
+        }
+        return CatchUp(running = false, total = names.size, mirrored = mirrored, failed = failed)
+            .also { _catchUp.value = it }
+    }
+
+    /**
+     * Records the folder the user picked and takes a persistable read+write grant on it.
+     * Returns false when the grant could not be taken (nothing is stored in that case — a URI
+     * with no persisted permission would fail on the very next save with no way back).
+     */
+    suspend fun selectFolder(ctx: Context, treeUri: Uri): Boolean {
+        val app = ctx.applicationContext
+        val taken = runCatching {
+            app.contentResolver.takePersistableUriPermission(
+                treeUri,
+                Intent.FLAG_GRANT_READ_URI_PERMISSION or Intent.FLAG_GRANT_WRITE_URI_PERMISSION,
+            )
+        }.isSuccess
+
+        if (!taken) {
+            VerboseLog.e(VerboseLog.Category.IO, TAG) { "could not persist permission for $treeUri" }
+            AppLog.e(TAG, "could not persist permission for the picked mirror folder")
+            return false
+        }
+
+        SettingsStore.setBackupMirrorFolderUri(app, treeUri.toString())
+        _lastOutcome.value = null
+        _catchUp.value = null
+        return true
+    }
+
+    /** Stops mirroring: releases the persisted grant, then forgets the folder. */
+    suspend fun clearFolder(ctx: Context) {
+        val app = ctx.applicationContext
+        val stored = runCatching { SettingsStore.getBackupMirrorFolderUri(app) }.getOrNull()
+        if (stored != null) {
+            runCatching {
+                app.contentResolver.releasePersistableUriPermission(
+                    Uri.parse(stored),
+                    Intent.FLAG_GRANT_READ_URI_PERMISSION or Intent.FLAG_GRANT_WRITE_URI_PERMISSION,
+                )
+            }
+        }
+        SettingsStore.setBackupMirrorFolderUri(app, null)
+        _lastOutcome.value = null
+        _catchUp.value = null
+    }
+
+    /**
+     * The folder's own display name, or a name derived from the URI when the provider cannot be
+     * asked (revoked grant, folder deleted) — the row must always name the folder it lost.
+     */
+    fun folderLabel(ctx: Context, uriString: String): String {
+        val fallback = mirrorFolderFallbackLabel(uriString)
+        val treeUri = runCatching { Uri.parse(uriString) }.getOrNull() ?: return fallback
+
+        return runCatching {
+            val docUri = DocumentsContract.buildDocumentUriUsingTree(
+                treeUri,
+                DocumentsContract.getTreeDocumentId(treeUri),
+            )
+            ctx.applicationContext.contentResolver.query(
+                docUri,
+                arrayOf(DocumentsContract.Document.COLUMN_DISPLAY_NAME),
+                null,
+                null,
+                null,
+            )?.use { c ->
+                if (c.moveToFirst()) c.getString(0)?.takeIf { it.isNotBlank() } else null
+            }
+        }.getOrNull() ?: fallback
+    }
+
+    // ────────────────────────────────────────────────────────────────────────────
+    // Dispatch + folder resolution
+    // ────────────────────────────────────────────────────────────────────────────
+
+    /**
+     * Queues one mirror operation onto this object's IO scope and returns. Reaching the failure
+     * branch means even the bookkeeping threw — swallow it: the internal document is already in
+     * the state the user asked for, and [what] names which hook gave up.
+     */
+    private fun dispatch(ctx: Context, what: String, work: suspend (Context) -> Unit) {
+        val app = ctx.applicationContext
+        scope.launch {
+            runCatching { work(app) }
+                .onFailure { t ->
+                    VerboseLog.e(VerboseLog.Category.IO, TAG) { "$what mirror dispatch failed: ${t.message}" }
+                    AppLog.e(TAG, "$what mirror dispatch failed", t)
+                }
+        }
+    }
+
+    private suspend fun storedFolderUri(ctx: Context): String? =
+        runCatching { SettingsStore.getBackupMirrorFolderUri(ctx) }.getOrNull()
+
+    private fun parseTreeUri(folderUri: String?): Uri? =
+        folderUri?.let { runCatching { Uri.parse(it) }.getOrNull() }
+
+    /**
+     * The write, with no status bookkeeping of its own — the caller owns the report, so the
+     * catch-up can total its own run without driving the per-save status line.
+     */
+    private suspend fun writeMirrorCopy(
+        ctx: Context,
+        treeUri: Uri,
+        name: String,
+        content: String,
+    ): Result<Unit> = writeLock.withLock { runCatching { writeIntoTree(ctx, treeUri, name, content) } }
+
+    /** The delete, same posture as [writeMirrorCopy]. True when a copy was actually removed. */
+    private suspend fun deleteMirrorCopy(
+        ctx: Context,
+        treeUri: Uri,
+        name: String,
+    ): Result<Boolean> = writeLock.withLock { runCatching { deleteFromTree(ctx, treeUri, name) } }
+
+    // ────────────────────────────────────────────────────────────────────────────
+    // Provider plumbing (the untestable shell — keep it thin)
+    // ────────────────────────────────────────────────────────────────────────────
+
+    private fun readFolderEntries(ctx: Context, treeUri: Uri, treeDocId: String): List<MirrorFolderEntry> {
+        val childrenUri = DocumentsContract.buildChildDocumentsUriUsingTree(treeUri, treeDocId)
+        val entries = mutableListOf<MirrorFolderEntry>()
+        ctx.contentResolver.query(
+            childrenUri,
+            arrayOf(
+                DocumentsContract.Document.COLUMN_DOCUMENT_ID,
+                DocumentsContract.Document.COLUMN_DISPLAY_NAME,
+            ),
+            null,
+            null,
+            null,
+        )?.use { c ->
+            while (c.moveToNext()) {
+                val id = c.getString(0) ?: continue
+                val display = c.getString(1) ?: continue
+                entries += MirrorFolderEntry(documentId = id, displayName = display)
+            }
+        } ?: error("mirror folder is not readable")
+        return entries
+    }
+
+    private fun writeIntoTree(ctx: Context, treeUri: Uri, name: String, content: String) {
+        val resolver = ctx.contentResolver
+        val treeDocId = DocumentsContract.getTreeDocumentId(treeUri)
+        val parentDocUri = DocumentsContract.buildDocumentUriUsingTree(treeUri, treeDocId)
+        val entries = readFolderEntries(ctx, treeUri, treeDocId)
+
+        val docUri = when (val target = planMirrorWrite(entries, name)) {
+            is MirrorWriteTarget.Overwrite ->
+                DocumentsContract.buildDocumentUriUsingTree(treeUri, target.documentId)
+            MirrorWriteTarget.Create ->
+                DocumentsContract.createDocument(resolver, parentDocUri, MIRROR_DOC_MIME, name)
+                    ?: error("could not create the document")
+        }
+
+        val bytes = content.toByteArray(Charsets.UTF_8)
+        // "wt" truncates first. Without it a document that shrank would keep the tail of the
+        // previous version and decode as corrupt.
+        val stream = runCatching { resolver.openOutputStream(docUri, "wt") }.getOrNull()
+            ?: resolver.openOutputStream(docUri, "w")
+            ?: error("could not open the document for writing")
+        stream.use { it.write(bytes) }
+    }
+
+    /** False when the folder holds nothing by that name; throws only on a real provider failure. */
+    private fun deleteFromTree(ctx: Context, treeUri: Uri, name: String): Boolean {
+        val resolver = ctx.contentResolver
+        val treeDocId = DocumentsContract.getTreeDocumentId(treeUri)
+        val entries = readFolderEntries(ctx, treeUri, treeDocId)
+
+        val target = planMirrorDelete(entries, name) as? MirrorDeleteTarget.Delete ?: return false
+        val docUri = DocumentsContract.buildDocumentUriUsingTree(treeUri, target.documentId)
+        if (!DocumentsContract.deleteDocument(resolver, docUri)) {
+            error("the provider refused to delete the copy")
+        }
+        return true
+    }
+
+    private fun failureDetail(t: Throwable): String = when (t) {
+        is SecurityException -> "folder access was withdrawn"
+        else -> t.message?.takeIf { it.isNotBlank() } ?: "write failed"
+    }
+}

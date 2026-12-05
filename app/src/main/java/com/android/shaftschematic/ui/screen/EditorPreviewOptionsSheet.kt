@@ -1,1 +1,334 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5zY3JlZW4KCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkFycmFuZ2VtZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkJveAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Db2x1bW4KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuU3BhY2VyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmZpbGxNYXhXaWR0aAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5oZWlnaHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuaGVpZ2h0SW4KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQubmF2aWdhdGlvbkJhcnNQYWRkaW5nCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LnBhZGRpbmcKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5yZW1lbWJlclNjcm9sbFN0YXRlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24udmVydGljYWxTY3JvbGwKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkV4cGVyaW1lbnRhbE1hdGVyaWFsM0FwaQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuRmlsdGVyQ2hpcAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuSG9yaXpvbnRhbERpdmlkZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLk1hdGVyaWFsVGhlbWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLk1vZGFsQm90dG9tU2hlZXQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlRleHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLnJlbWVtYmVyTW9kYWxCb3R0b21TaGVldFN0YXRlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9zYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5wbGF0Zm9ybS5Mb2NhbENvbmZpZ3VyYXRpb24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucGxhdGZvcm0udGVzdFRhZwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LmRwCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsLkR1YWxVbml0TGF5b3V0CmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsLkZyYWN0aW9uU3R5bGUKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnV0aWwuUHJldmlld0RpbVRleHRTaXplCgovKiogVGVzdCB0YWdzIG9uIHRoZSBlZGl0b3IncyBQcmV2aWV3IG9wdGlvbnMgc2hlZXQuICovCmludGVybmFsIGNvbnN0IHZhbCBQUkVWSUVXX09QVElPTlNfU0hFRVRfVEFHID0gInByZXZpZXdfb3B0aW9uc19zaGVldCIKLyoqIFRoZSBwcmV2aWV3IGJveCdzIGNvcm5lciBidXR0b24gdGhhdCBvcGVucyB0aGUgc2hlZXQuICovCmludGVybmFsIGNvbnN0IHZhbCBQUkVWSUVXX09QVElPTlNfQlVUVE9OX1RBRyA9ICJwcmV2aWV3X29wdGlvbnNfYnV0dG9uIgppbnRlcm5hbCBjb25zdCB2YWwgUFJFVklFV19PUFRfRElNRU5TSU9OU19UQUcgPSAicHJldmlld19vcHRfZGltZW5zaW9ucyIKLyoqIE9uZSBjaGlwIHBlciBbUHJldmlld0RpbVRleHRTaXplXTogYHByZXZpZXdfZGltX3RleHRfU01BTEx8TUVESVVNfExBUkdFYC4gKi8KaW50ZXJuYWwgZnVuIHByZXZpZXdEaW1UZXh0Q2hpcFRhZyhzaXplOiBQcmV2aWV3RGltVGV4dFNpemUpOiBTdHJpbmcgPSAicHJldmlld19kaW1fdGV4dF8ke3NpemUubmFtZX0iCmludGVybmFsIGNvbnN0IHZhbCBQUkVWSUVXX09QVF9TSEVFVF9MQVlPVVRfVEFHID0gInByZXZpZXdfb3B0X3NoZWV0X2xheW91dCIKaW50ZXJuYWwgY29uc3QgdmFsIFBSRVZJRVdfT1BUX0dSSURfVEFHID0gInByZXZpZXdfb3B0X2dyaWQiCmludGVybmFsIGNvbnN0IHZhbCBQUkVWSUVXX09QVF9ISUdITElHSFRfVEFHID0gInByZXZpZXdfb3B0X2hpZ2hsaWdodCIKaW50ZXJuYWwgY29uc3QgdmFsIFBSRVZJRVdfT1BUX1NIQVJFRF9UQUcgPSAicHJldmlld19vcHRfc2hhcmVkIgppbnRlcm5hbCBjb25zdCB2YWwgUFJFVklFV19PUFRfTElORVJfQ09NUFJFU1NJT05fVEFHID0gInByZXZpZXdfb3B0X2xpbmVyX2NvbXByZXNzaW9uIgppbnRlcm5hbCBjb25zdCB2YWwgUFJFVklFV19PUFRfU0hBRElOR19UQUcgPSAicHJldmlld19vcHRfc2hhZGluZyIKCi8qKiBTY3JpbSBiZWhpbmQgdGhlIFByZXZpZXcgb3B0aW9ucyBzaGVldCDigJQgbGlnaHQsIHNvIHRoZSBwcmV2aWV3IGl0IHJlc3R5bGVzIHN0aWxsIHJlYWRzLiAqLwpwcml2YXRlIGNvbnN0IHZhbCBQUkVWSUVXX09QVElPTlNfU0NSSU1fQUxQSEEgPSAwLjEyZgoKLyoqCiAqIExhcmdlc3Qgc2hhcmUgb2YgdGhlIHdpbmRvdyB0aGUgUHJldmlldyBvcHRpb25zIHNoZWV0IHRha2VzLiBUaGUgZWRpdG9yJ3MgcHJldmlldyBib3ggc2l0cyBpbgogKiB0aGUgdG9wIHRoaXJkIG9mIGEgcGhvbmUgc2NyZWVuICh1bmRlciB0aGUgdGl0bGUgYW5kIHRvb2wgYmFycyksIHNvIGEgc2hlZXQgY2FwcGVkIGEgbGl0dGxlCiAqIG92ZXIgaGFsZiB0aGUgd2luZG93IGxlYXZlcyBpdCBpbiB2aWV3LgogKi8KcHJpdmF0ZSBjb25zdCB2YWwgUFJFVklFV19PUFRJT05TX01BWF9IRUlHSFRfRlJBQyA9IDAuNTVmCgovKioKICogV2hhdCB0aGUgZWRpdG9yJ3MgUHJldmlldyBvcHRpb25zIHNoZWV0IHNob3dzIGFuZCBlZGl0cyDigJQgZXZlcnkgdmFsdWUgaXMgb25lIHRoZSBhcHAgYWxyZWFkeQogKiBzdG9yZXM6IHRoZSBwcmV2aWV3J3MgZGV2aWNlIHByZWZlcmVuY2VzIChTZXR0aW5ncyDihpIgRWRpdG9yIFNjcmVlbiksIHRoZSBhcHAtd2lkZSBzaGVldCBsb29rCiAqIChgUGRmUHJlZnNgLCBTZXR0aW5ncyDihpIgRHJhd2luZykgYW5kIHRoZSBwZXItam9iICJTaGFmdCBoZWlnaHQiIChgUnVub3V0Q29uZmlnLmhlaWdodFNjYWxlYCkgYW5kCiAqICJMaW5lciAmIHRhcGVyIGNvbXByZXNzaW9uIiBwYWlyIChgUnVub3V0Q29uZmlnLmxpbmVyc1Byb3BvcnRpb25hbGAgLyBgbGluZXJDb21wcmVzc2lvbmApLiBUaGUKICogc2hlZXQgb3ducyBubyBzdG9yYWdlIG9mIGl0cyBvd24uCiAqLwppbnRlcm5hbCBkYXRhIGNsYXNzIEVkaXRvclByZXZpZXdPcHRpb25zU3RhdGUoCiAgICB2YWwgc2hvd0RpbWVuc2lvbnM6IEJvb2xlYW4sCiAgICB2YWwgc2hlZXRMYXlvdXQ6IEJvb2xlYW4sCiAgICB2YWwgc2hvd0dyaWQ6IEJvb2xlYW4sCiAgICB2YWwgaGlnaGxpZ2h0U2VsZWN0aW9uOiBCb29sZWFuLAogICAgdmFsIGZyYWN0aW9uU3R5bGU6IEZyYWN0aW9uU3R5bGUsCiAgICB2YWwgYXJyb3dTaXplUHQ6IEZsb2F0LAogICAgLyoqIFRoZSBkb2N1bWVudCBwcmludHMgZHVhbCB1bml0cyDigJQgdGhlIGR1YWwtdW5pdCBsYXlvdXQgY2hpcHMgc2hvdyBvbmx5IHRoZW4uICovCiAgICB2YWwgZHVhbFVuaXRzOiBCb29sZWFuLAogICAgdmFsIGR1YWxVbml0TGF5b3V0OiBEdWFsVW5pdExheW91dCwKICAgIHZhbCBzQnJlYWtUaHJlc2hvbGRGcmFjOiBGbG9hdCwKICAgIHZhbCBoZWlnaHRTY2FsZTogRmxvYXQsCiAgICAvKiogW1NoYWZ0SGVpZ2h0U2xpZGVyXSdzIGJhc2UgYW5kIHNpemluZyBkaWFtZXRlciDigJQgdGhlIHNjaGVtYXRpYydzLCBhcyBpdHMgUERGIG9wdGlvbnMgc2hlZXQgcGFzc2VzLiAqLwogICAgdmFsIGhlaWdodFNsaWRlckJhc2U6IEZsb2F0LAogICAgdmFsIGhlaWdodFNsaWRlck1heERpYU1tOiBGbG9hdCwKICAgIHZhbCBsaW5lcnNQcm9wb3J0aW9uYWw6IEJvb2xlYW4gPSBmYWxzZSwKICAgIHZhbCBsaW5lckNvbXByZXNzaW9uOiBGbG9hdCA9IDFmLAogICAgLyoqIFtMaW5lckNvbXByZXNzaW9uQ29udHJvbF0ncyBsaXZlIHJlYWRvdXQg4oCUIHRoZSBmcmFjdGlvbiBvZiB0cnVlIGxlbmd0aCBsaW5lcnMga2VlcCBhdCB0aGlzIGhlaWdodC4gKi8KICAgIHZhbCBlc3RpbWF0ZUxpbmVyS2VwdEZyYWM6IChyZXF1ZXN0ZWRGcmFjT2ZUcnVlOiBGbG9hdCkgLT4gRmxvYXQgPSB7IGl0IH0sCiAgICAvKiogVGhlIHByZXZpZXcgcmFpbHMnIHZhbHVlIHNpemUg4oCUIGEgZGV2aWNlIHByZWZlcmVuY2UgKFNldHRpbmdzIOKGkiBFZGl0b3IgU2NyZWVuKS4gKi8KICAgIHZhbCBkaW1UZXh0U2l6ZTogUHJldmlld0RpbVRleHRTaXplID0gUHJldmlld0RpbVRleHRTaXplLkRlZmF1bHQsCiAgICAvKioKICAgICAqIFRoZSAiU2hhZGUgaW4gQ29tcG9uZW50cyIgcHJlZnMg4oCUIHRoZSBwcmV2aWV3IGZpbGxzIGEgY29tcG9uZW50IGV4YWN0bHkgd2hlbiB0aGUgc2hlZXQKICAgICAqIHNoYWRlcyBpdCAoYFJlbmRlck9wdGlvbnMuc2hhZGVkQ29tcG9uZW50SWRzYCksIHNvIHRoZXNlIHJlc3R5bGUgdGhlIGJveCBhcyB3ZWxsIGFzIHRoZSBQREYuCiAgICAgKi8KICAgIHZhbCBzaGFkZWRCb2RpZXM6IEJvb2xlYW4gPSBmYWxzZSwKICAgIHZhbCBzaGFkZWRUYXBlcnM6IEJvb2xlYW4gPSB0cnVlLAogICAgdmFsIHNoYWRlZExpbmVyczogQm9vbGVhbiA9IHRydWUsCiAgICB2YWwgc2hhZGVFeHBsaWNpdEJvZGllc09ubHk6IEJvb2xlYW4gPSBmYWxzZSwKKQoKLyoqIFRoZSBzaGVldCdzIHNldHRlcnMg4oCUIGVhY2ggdGhlIHNhbWUgVmlld01vZGVsIHNldHRlciBTZXR0aW5ncyBhbmQgdGhlIFBERiBvcHRpb25zIHBhbmVscyBjYWxsLiAqLwppbnRlcm5hbCBjbGFzcyBFZGl0b3JQcmV2aWV3T3B0aW9uc0FjdGlvbnMoCiAgICB2YWwgb25TaG93RGltZW5zaW9uczogKEJvb2xlYW4pIC0+IFVuaXQsCiAgICB2YWwgb25TaGVldExheW91dDogKEJvb2xlYW4pIC0+IFVuaXQsCiAgICB2YWwgb25TaG93R3JpZDogKEJvb2xlYW4pIC0+IFVuaXQsCiAgICB2YWwgb25IaWdobGlnaHRTZWxlY3Rpb246IChCb29sZWFuKSAtPiBVbml0LAogICAgdmFsIG9uRnJhY3Rpb25TdHlsZTogKEZyYWN0aW9uU3R5bGUpIC0+IFVuaXQsCiAgICB2YWwgb25BcnJvd1NpemVQdDogKEZsb2F0KSAtPiBVbml0LAogICAgdmFsIG9uRHVhbFVuaXRMYXlvdXQ6IChEdWFsVW5pdExheW91dCkgLT4gVW5pdCwKICAgIHZhbCBvblNCcmVha1RocmVzaG9sZEZyYWM6IChGbG9hdCkgLT4gVW5pdCwKICAgIHZhbCBvbkhlaWdodFNjYWxlOiAoRmxvYXQpIC0+IFVuaXQsCiAgICB2YWwgb25MaW5lcnNQcm9wb3J0aW9uYWw6IChCb29sZWFuKSAtPiBVbml0ID0ge30sCiAgICB2YWwgb25MaW5lckNvbXByZXNzaW9uOiAoRmxvYXQpIC0+IFVuaXQgPSB7fSwKICAgIC8qKiBWaXN1YWwtb25seSBkcmFnIGNoYW5uZWxzICh0aGUgW1ByZXZpZXdUdW5pbmddIHBvc3R1cmUpOiB0aGUgcHJldmlldyByZWRyYXdzIHVuZGVyIHRoZSBmaW5nZXIsIG5vdGhpbmcgaXMgd3JpdHRlbi4gKi8KICAgIHZhbCBvblNCcmVha0RyYWc6IChGbG9hdD8pIC0+IFVuaXQgPSB7fSwKICAgIHZhbCBvbkhlaWdodERyYWc6IChGbG9hdD8pIC0+IFVuaXQgPSB7fSwKICAgIHZhbCBvbkxpbmVyQ29tcHJlc3Npb25EcmFnOiAoRmxvYXQ/KSAtPiBVbml0ID0ge30sCiAgICB2YWwgb25EaW1UZXh0U2l6ZTogKFByZXZpZXdEaW1UZXh0U2l6ZSkgLT4gVW5pdCA9IHt9LAogICAgdmFsIG9uU2hhZGVkQm9kaWVzOiAoQm9vbGVhbikgLT4gVW5pdCA9IHt9LAogICAgdmFsIG9uU2hhZGVkVGFwZXJzOiAoQm9vbGVhbikgLT4gVW5pdCA9IHt9LAogICAgdmFsIG9uU2hhZGVkTGluZXJzOiAoQm9vbGVhbikgLT4gVW5pdCA9IHt9LAogICAgdmFsIG9uU2hhZGVFeHBsaWNpdEJvZGllc09ubHk6IChCb29sZWFuKSAtPiBVbml0ID0ge30sCikKCi8qKgogKiBUaGUgZWRpdG9yJ3MgIlByZXZpZXcgb3B0aW9uc+KApiIgc2hlZXQgKG9uLWRldmljZSByZXF1ZXN0OiAiSXMgdGhlcmUgYSBwbGFjZSB0byBhZGp1c3QgdGhlIHJlbmRlcgogKiBwcmV2aWV3IG9wdGlvbnMgbGlrZSBob3cgZnJhY3Rpb25zIGFyZSBkcmF3bj8iKSwgb3BlbmVkIGZyb20gdGhlIGNvcm5lciBidXR0b24gb24gdGhlIFNjaGVtYXRpYyBhbmQgRmluYWwgdGFicycKICogcHJldmlldyBib3guCiAqCiAqIFR3byBncm91cHMsIGluIHRoZSBzY29wZSBvcmRlciB0aGUgUERGIG9wdGlvbnMgcGFuZWxzIHVzZToKICogIDEuICoqVGhlIHByZXZpZXcncyBvd24gc3dpdGNoZXMqKiAobm8gaGVhZGluZyB1bmRlciB0aGUgc2hlZXQgdGl0bGUpLCB0aGUgc2FtZSBkZXZpY2UgcHJlZmVyZW5jZXMgU2V0dGluZ3Mg4oaSCiAqICAgICBFZGl0b3IgU2NyZWVuIGtlZXBzIChkaW1lbnNpb24gbGluZXMgYW5kIHRoZWlyICJEaW1lbnNpb24gdGV4dCBzaXplIiBjaGlwcywgZHJhdyBsaWtlIHRoZQogKiAgICAgc2hlZXQsIGdyaWQsIHNlbGVjdGlvbiBoaWdobGlnaHQpLiBUaGUgdGV4dC1zaXplIGNoaXBzIGdyZXkgd2hpbGUgZGltZW5zaW9uIGxpbmVzIGFyZSBvZmYsCiAqICAgICBhbmQgdGhlIGdyaWQgc3RhbmRzIGRvd24gd2hpbGUgdGhlIHByZXZpZXcgZHJhd3MgbGlrZSB0aGUgc2hlZXQsIHNvIGl0cyBzd2l0Y2ggZ3JleXMgd2l0aAogKiAgICAgdGhlIHJlYXNvbi4KICogIDIuICoqU2hhcmVkIHdpdGggdGhlIHByaW50ZWQgc2hlZXRzKiog4oCUIHRoZSBsb29rIHNldHRpbmdzIHRoZSBwcmV2aWV3IGFjdHVhbGx5IHJlYWRzLCBlYWNoIHRoZQogKiAgICAgZXhhY3QgY29udHJvbCB0aGUgUERGIG9wdGlvbnMgcGFuZWxzIGFuZCBTZXR0aW5ncyDihpIgRHJhd2luZyB1c2UsIHdpcmVkIHRvIHRoZSBzYW1lIHNldHRlcnMsCiAqICAgICB1bmRlciB0aGUgc2hhcmVkIGFwcC13aWRlIFtPcHRpb25zU2NvcGVOb3RlXTogZnJhY3Rpb25zLCBkaW1lbnNpb24gYXJyb3dzLCB0aGUgZHVhbC11bml0CiAqICAgICBsYXlvdXQgKGEgZHVhbC11bml0IGRvY3VtZW50IG9ubHkpLCBCb2R5IFMtYnJlYWssIHRoZSBwZXItam9iIFNoYWZ0IGhlaWdodCBhbmQgdGhlIHBlci1qb2IKICogICAgIExpbmVyICYgdGFwZXIgY29tcHJlc3Npb24gKGl0cyAiS2VlcCBsaW5lcnMgYW5kIHRhcGVycyBwcm9wb3J0aW9uYWwgbGVuZ3Rod2lzZSIgY2hlY2tib3gg4oCUCiAqICAgICBib3RoIGNhcHRpb25zIGVuZCAiU2F2ZWQgd2l0aCB0aGlzIGpvYiIpLiBSZW1vdGUgY29udHJvbHMgZm9yIHRoZSBvbmUgc3RvcmVkIHZhbHVlIOKAlCBubyBuZXcKICogICAgIHN0b3JhZ2UuCiAqCiAqIFRoZSBzaGVldCBpcyBjYXBwZWQgYXQgW1BSRVZJRVdfT1BUSU9OU19NQVhfSEVJR0hUX0ZSQUNdIG9mIHRoZSB3aW5kb3cgYW5kIHNjcm9sbHMgaW5zaWRlIHRoYXQsCiAqIG92ZXIgYSBsaWdodCBzY3JpbSwgc28gdGhlIHByZXZpZXcgYm94IGF0IHRoZSB0b3Agb2YgdGhlIGVkaXRvciBzdGF5cyBpbiB2aWV3IHdoaWxlIGl0cyBvcHRpb25zCiAqIGNoYW5nZSDigJQgYSBmdWxsLWhlaWdodCBzaGVldCBoaWQgdGhlIHZlcnkgZHJhd2luZyBpdCByZXN0eWxlcywgYW5kIGEgaGFsZi1leHBhbmRlZCBvbmUgZ3JldyB0bwogKiBmdWxsIGhlaWdodCBvbiB0aGUgZmlyc3Qgc2Nyb2xsIChlbXVsYXRvciBRQSkuIEF0IEVYUEFOREVEIHdpZHRoIGl0IG9wZW5zIGFzIHRoZSBNYXRlcmlhbAogKiBzaGVldCdzIGNlbnRyZWQgY29sdW1uIHVuZGVyIHRoZSBzYW1lIGNhcC4KICovCkBPcHRJbihFeHBlcmltZW50YWxNYXRlcmlhbDNBcGk6OmNsYXNzKQpAQ29tcG9zYWJsZQppbnRlcm5hbCBmdW4gRWRpdG9yUHJldmlld09wdGlvbnNTaGVldCgKICAgIHN0YXRlOiBFZGl0b3JQcmV2aWV3T3B0aW9uc1N0YXRlLAogICAgYWN0aW9uczogRWRpdG9yUHJldmlld09wdGlvbnNBY3Rpb25zLAogICAgb25EaXNtaXNzOiAoKSAtPiBVbml0LAopIHsKICAgIHZhbCBzaGVldFN0YXRlID0gcmVtZW1iZXJNb2RhbEJvdHRvbVNoZWV0U3RhdGUoc2tpcFBhcnRpYWxseUV4cGFuZGVkID0gdHJ1ZSkKICAgIHZhbCBtYXhIZWlnaHQgPSAoTG9jYWxDb25maWd1cmF0aW9uLmN1cnJlbnQuc2NyZWVuSGVpZ2h0RHAgKiBQUkVWSUVXX09QVElPTlNfTUFYX0hFSUdIVF9GUkFDKS5kcAogICAgTW9kYWxCb3R0b21TaGVldCgKICAgICAgICBvbkRpc21pc3NSZXF1ZXN0ID0gb25EaXNtaXNzLAogICAgICAgIHNoZWV0U3RhdGUgPSBzaGVldFN0YXRlLAogICAgICAgIHNjcmltQ29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLnNjcmltLmNvcHkoYWxwaGEgPSBQUkVWSUVXX09QVElPTlNfU0NSSU1fQUxQSEEpLAogICAgKSB7CiAgICAgICAgQm94KE1vZGlmaWVyLmhlaWdodEluKG1heCA9IG1heEhlaWdodCkpIHsKICAgICAgICAgICAgRWRpdG9yUHJldmlld09wdGlvbnNDb250ZW50KHN0YXRlLCBhY3Rpb25zKQogICAgICAgIH0KICAgIH0KfQoKLyoqIFRoZSBzaGVldCdzIGJvZHkg4oCUIHNwbGl0IG91dCBzbyBhIHRlc3QgY2FuIGNvbXBvc2UgaXQgd2l0aG91dCB0aGUgbW9kYWwgd2luZG93LiAqLwpAQ29tcG9zYWJsZQppbnRlcm5hbCBmdW4gRWRpdG9yUHJldmlld09wdGlvbnNDb250ZW50KAogICAgc3RhdGU6IEVkaXRvclByZXZpZXdPcHRpb25zU3RhdGUsCiAgICBhY3Rpb25zOiBFZGl0b3JQcmV2aWV3T3B0aW9uc0FjdGlvbnMsCikgewogICAgQ29sdW1uKAogICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIKICAgICAgICAgICAgLmZpbGxNYXhXaWR0aCgpCiAgICAgICAgICAgIC50ZXN0VGFnKFBSRVZJRVdfT1BUSU9OU19TSEVFVF9UQUcpCiAgICAgICAgICAgIC52ZXJ0aWNhbFNjcm9sbChyZW1lbWJlclNjcm9sbFN0YXRlKCkpCiAgICAgICAgICAgIC5wYWRkaW5nKGhvcml6b250YWwgPSAxNi5kcCkKICAgICAgICAgICAgLm5hdmlnYXRpb25CYXJzUGFkZGluZygpCiAgICAgICAgICAgIC5wYWRkaW5nKGJvdHRvbSA9IDI0LmRwKSwKICAgICAgICB2ZXJ0aWNhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnkoMTIuZHApLAogICAgKSB7CiAgICAgICAgLy8gVGhlIHRpdGxlIGhlYWRzIHRoZSBwcmV2aWV3J3Mgb3duIHN3aXRjaGVzOyB0aGUgIlNoYXJlZCB3aXRoIHRoZSBwcmludGVkIHNoZWV0cyIKICAgICAgICAvLyBoZWFkaW5nIGJlbG93IGlzIHdoYXQgbWFya3MgdGhlIGNoYW5nZSBvZiBzY29wZSwgc28gdGhpcyBncm91cCBuZWVkcyBubyBoZWFkaW5nLgogICAgICAgIFRleHQoIlByZXZpZXcgb3B0aW9ucyIsIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LnRpdGxlTGFyZ2UpCgogICAgICAgIFNldHRpbmdTd2l0Y2hSb3coCiAgICAgICAgICAgIGNoZWNrZWQgPSBzdGF0ZS5zaG93RGltZW5zaW9ucywKICAgICAgICAgICAgb25DaGVja2VkQ2hhbmdlID0gYWN0aW9ucy5vblNob3dEaW1lbnNpb25zLAogICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLnRlc3RUYWcoUFJFVklFV19PUFRfRElNRU5TSU9OU19UQUcpLAogICAgICAgICkgeyBUZXh0KCJEaW1lbnNpb24gbGluZXMiKSB9CiAgICAgICAgUHJldmlld0RpbVRleHRTaXplQ2hpcHMoCiAgICAgICAgICAgIHNpemUgPSBzdGF0ZS5kaW1UZXh0U2l6ZSwKICAgICAgICAgICAgb25Db21taXQgPSBhY3Rpb25zLm9uRGltVGV4dFNpemUsCiAgICAgICAgICAgIGVuYWJsZWQgPSBzdGF0ZS5zaG93RGltZW5zaW9ucywKICAgICAgICApCiAgICAgICAgU2V0dGluZ1N3aXRjaFJvdygKICAgICAgICAgICAgY2hlY2tlZCA9IHN0YXRlLnNoZWV0TGF5b3V0LAogICAgICAgICAgICBvbkNoZWNrZWRDaGFuZ2UgPSBhY3Rpb25zLm9uU2hlZXRMYXlvdXQsCiAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIudGVzdFRhZyhQUkVWSUVXX09QVF9TSEVFVF9MQVlPVVRfVEFHKSwKICAgICAgICApIHsKICAgICAgICAgICAgQ29sdW1uIHsKICAgICAgICAgICAgICAgIFRleHQoIkRyYXcgbGlrZSB0aGUgc2hlZXQiKQogICAgICAgICAgICAgICAgVGV4dCgKICAgICAgICAgICAgICAgICAgICBQUkVWSUVXX1NIRUVUX0xBWU9VVF9CTFVSQiwKICAgICAgICAgICAgICAgICAgICBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5ib2R5U21hbGwsCiAgICAgICAgICAgICAgICAgICAgY29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm9uU3VyZmFjZVZhcmlhbnQsCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgU2V0dGluZ1N3aXRjaFJvdygKICAgICAgICAgICAgY2hlY2tlZCA9IHN0YXRlLnNob3dHcmlkLAogICAgICAgICAgICBvbkNoZWNrZWRDaGFuZ2UgPSBhY3Rpb25zLm9uU2hvd0dyaWQsCiAgICAgICAgICAgIGVuYWJsZWQgPSAhc3RhdGUuc2hlZXRMYXlvdXQsCiAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIudGVzdFRhZyhQUkVWSUVXX09QVF9HUklEX1RBRyksCiAgICAgICAgKSB7CiAgICAgICAgICAgIENvbHVtbiB7CiAgICAgICAgICAgICAgICBUZXh0KCJHcmlkIikKICAgICAgICAgICAgICAgIGlmIChzdGF0ZS5zaGVldExheW91dCkgewogICAgICAgICAgICAgICAgICAgIFRleHQoCiAgICAgICAgICAgICAgICAgICAgICAgIFBSRVZJRVdfR1JJRF9PRkZfUkVBU09OLAogICAgICAgICAgICAgICAgICAgICAgICBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5ib2R5U21hbGwsCiAgICAgICAgICAgICAgICAgICAgICAgIGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2VWYXJpYW50LAogICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBTZXR0aW5nU3dpdGNoUm93KAogICAgICAgICAgICBjaGVja2VkID0gc3RhdGUuaGlnaGxpZ2h0U2VsZWN0aW9uLAogICAgICAgICAgICBvbkNoZWNrZWRDaGFuZ2UgPSBhY3Rpb25zLm9uSGlnaGxpZ2h0U2VsZWN0aW9uLAogICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLnRlc3RUYWcoUFJFVklFV19PUFRfSElHSExJR0hUX1RBRyksCiAgICAgICAgKSB7IFRleHQoIkhpZ2hsaWdodCBzZWxlY3RlZCBjb21wb25lbnQiKSB9CgogICAgICAgIEhvcml6b250YWxEaXZpZGVyKCkKCiAgICAgICAgQ29sdW1uKAogICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLnRlc3RUYWcoUFJFVklFV19PUFRfU0hBUkVEX1RBRyksCiAgICAgICAgICAgIHZlcnRpY2FsQXJyYW5nZW1lbnQgPSBBcnJhbmdlbWVudC5zcGFjZWRCeSgxMi5kcCksCiAgICAgICAgKSB7CiAgICAgICAgICAgIFRleHQoIlNoYXJlZCB3aXRoIHRoZSBwcmludGVkIHNoZWV0cyIsIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LnRpdGxlTWVkaXVtKQogICAgICAgICAgICBPcHRpb25zU2NvcGVOb3RlKGhhc0pvYkNvbnRyb2xzID0gdHJ1ZSkKICAgICAgICAgICAgRnJhY3Rpb25TdHlsZUNoaXBzKAogICAgICAgICAgICAgICAgZnJhY3Rpb25TdHlsZSA9IHN0YXRlLmZyYWN0aW9uU3R5bGUsCiAgICAgICAgICAgICAgICBvbkNvbW1pdCA9IGFjdGlvbnMub25GcmFjdGlvblN0eWxlLAogICAgICAgICAgICApCiAgICAgICAgICAgIERpbWVuc2lvbkFycm93U2l6ZUNoaXBzKAogICAgICAgICAgICAgICAgYXJyb3dTaXplUHQgPSBzdGF0ZS5hcnJvd1NpemVQdCwKICAgICAgICAgICAgICAgIG9uQ29tbWl0ID0gYWN0aW9ucy5vbkFycm93U2l6ZVB0LAogICAgICAgICAgICApCiAgICAgICAgICAgIGlmIChzdGF0ZS5kdWFsVW5pdHMpIHsKICAgICAgICAgICAgICAgIER1YWxVbml0TGF5b3V0Q2hpcHMoCiAgICAgICAgICAgICAgICAgICAgbGF5b3V0ID0gc3RhdGUuZHVhbFVuaXRMYXlvdXQsCiAgICAgICAgICAgICAgICAgICAgb25Db21taXQgPSBhY3Rpb25zLm9uRHVhbFVuaXRMYXlvdXQsCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0KICAgICAgICAgICAgLy8gVGhlIHNhbWUgcm93cyB0aGUgUERGIG9wdGlvbnMgcGFuZWxzIGNhcnJ5IChvbi1kZXZpY2UgcmVxdWVzdDogc2hhZGluZyBjb3VsZCBiZQogICAgICAgICAgICAvLyBzd2l0Y2hlZCBmcm9tIHRoZSBQREYgcHJldmlldyBidXQgbm90IGZyb20gaGVyZSkuCiAgICAgICAgICAgIENvbHVtbihNb2RpZmllci50ZXN0VGFnKFBSRVZJRVdfT1BUX1NIQURJTkdfVEFHKSkgewogICAgICAgICAgICAgICAgVGV4dCgiU2hhZGUgaW4gQ29tcG9uZW50cyIsIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LnRpdGxlU21hbGwpCiAgICAgICAgICAgICAgICBTaGFkZUluUGRmQ2hlY2tSb3dzKAogICAgICAgICAgICAgICAgICAgIHBkZlNoYWRlZEJvZGllcyA9IHN0YXRlLnNoYWRlZEJvZGllcywKICAgICAgICAgICAgICAgICAgICBwZGZTaGFkZWRUYXBlcnMgPSBzdGF0ZS5zaGFkZWRUYXBlcnMsCiAgICAgICAgICAgICAgICAgICAgcGRmU2hhZGVkTGluZXJzID0gc3RhdGUuc2hhZGVkTGluZXJzLAogICAgICAgICAgICAgICAgICAgIHNoYWRlRXhwbGljaXRCb2RpZXNPbmx5ID0gc3RhdGUuc2hhZGVFeHBsaWNpdEJvZGllc09ubHksCiAgICAgICAgICAgICAgICAgICAgb25TZXRTaGFkZWRCb2RpZXMgPSBhY3Rpb25zLm9uU2hhZGVkQm9kaWVzLAogICAgICAgICAgICAgICAgICAgIG9uU2V0U2hhZGVkVGFwZXJzID0gYWN0aW9ucy5vblNoYWRlZFRhcGVycywKICAgICAgICAgICAgICAgICAgICBvblNldFNoYWRlZExpbmVycyA9IGFjdGlvbnMub25TaGFkZWRMaW5lcnMsCiAgICAgICAgICAgICAgICAgICAgb25TZXRTaGFkZUV4cGxpY2l0Qm9kaWVzT25seSA9IGFjdGlvbnMub25TaGFkZUV4cGxpY2l0Qm9kaWVzT25seSwKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgfQogICAgICAgICAgICBpZiAoIXN0YXRlLnNoZWV0TGF5b3V0KSB7CiAgICAgICAgICAgICAgICBUZXh0KAogICAgICAgICAgICAgICAgICAgICJCb2R5IFMtYnJlYWssIFNoYWZ0IGhlaWdodCBhbmQgTGluZXIgJiB0YXBlciBjb21wcmVzc2lvbiBzaG93IGluIHRoZSBwcmV2aWV3ICIgKwogICAgICAgICAgICAgICAgICAgICAgICAid2hpbGUgaXQgZHJhd3MgbGlrZSB0aGUgc2hlZXQuIiwKICAgICAgICAgICAgICAgICAgICBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5ib2R5U21hbGwsCiAgICAgICAgICAgICAgICAgICAgY29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm9uU3VyZmFjZVZhcmlhbnQsCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0KICAgICAgICAgICAgU0JyZWFrVGhyZXNob2xkU2xpZGVyKAogICAgICAgICAgICAgICAgZnJhYyA9IHN0YXRlLnNCcmVha1RocmVzaG9sZEZyYWMsCiAgICAgICAgICAgICAgICBvbkNvbW1pdCA9IGFjdGlvbnMub25TQnJlYWtUaHJlc2hvbGRGcmFjLAogICAgICAgICAgICAgICAgb25EcmFnID0gYWN0aW9ucy5vblNCcmVha0RyYWcsCiAgICAgICAgICAgICkKICAgICAgICAgICAgU2hhZnRIZWlnaHRTbGlkZXIoCiAgICAgICAgICAgICAgICBoZWlnaHRTY2FsZSA9IHN0YXRlLmhlaWdodFNjYWxlLAogICAgICAgICAgICAgICAgYmFzZVNjYWxlID0gc3RhdGUuaGVpZ2h0U2xpZGVyQmFzZSwKICAgICAgICAgICAgICAgIG1heERpYU1tID0gc3RhdGUuaGVpZ2h0U2xpZGVyTWF4RGlhTW0sCiAgICAgICAgICAgICAgICBvbkNvbW1pdCA9IGFjdGlvbnMub25IZWlnaHRTY2FsZSwKICAgICAgICAgICAgICAgIG9uRHJhZyA9IGFjdGlvbnMub25IZWlnaHREcmFnLAogICAgICAgICAgICApCiAgICAgICAgICAgIEJveChNb2RpZmllci50ZXN0VGFnKFBSRVZJRVdfT1BUX0xJTkVSX0NPTVBSRVNTSU9OX1RBRykpIHsKICAgICAgICAgICAgICAgIExpbmVyQ29tcHJlc3Npb25Db250cm9sKAogICAgICAgICAgICAgICAgICAgIGxpbmVyc1Byb3BvcnRpb25hbCA9IHN0YXRlLmxpbmVyc1Byb3BvcnRpb25hbCwKICAgICAgICAgICAgICAgICAgICBsaW5lckNvbXByZXNzaW9uID0gc3RhdGUubGluZXJDb21wcmVzc2lvbiwKICAgICAgICAgICAgICAgICAgICBlc3RpbWF0ZUtlcHRGcmFjID0gc3RhdGUuZXN0aW1hdGVMaW5lcktlcHRGcmFjLAogICAgICAgICAgICAgICAgICAgIG9uU2V0UHJvcG9ydGlvbmFsID0gYWN0aW9ucy5vbkxpbmVyc1Byb3BvcnRpb25hbCwKICAgICAgICAgICAgICAgICAgICBvblNldENvbXByZXNzaW9uID0gYWN0aW9ucy5vbkxpbmVyQ29tcHJlc3Npb24sCiAgICAgICAgICAgICAgICAgICAgb25EcmFnID0gYWN0aW9ucy5vbkxpbmVyQ29tcHJlc3Npb25EcmFnLAogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQp9CgovKioKICogVGhlIGVkaXRvciBwcmV2aWV3J3MgIkRpbWVuc2lvbiB0ZXh0IHNpemU6IFNtYWxsIHwgTWVkaXVtIHwgTGFyZ2UiIGNoaXBzIOKAlCBPTkUgY29tcG9zYWJsZSBiZWhpbmQKICogdGhlIFByZXZpZXcgb3B0aW9ucyBzaGVldCBhbmQgU2V0dGluZ3Mg4oaSIEVkaXRvciBTY3JlZW4sIGJvdGggd3JpdGluZyB0aGUgb25lIGRldmljZSBwcmVmZXJlbmNlCiAqIChbUHJldmlld0RpbVRleHRTaXplXSkuIFRoZSBwcmV2aWV3J3MgcmFpbHMgb25seTogdGhlIHByaW50ZWQgc2hlZXRzIGtlZXAgdGhlaXIgb3duIHNpemUuCiAqIFtlbmFibGVkXSBpcyBmYWxzZSB3aGlsZSB0aGUgcHJldmlldyBkcmF3cyBubyBkaW1lbnNpb24gbGluZXMg4oCUIHRoZSBjaGlwcyBzdGlsbCBzaG93IHRoZSBzdG9yZWQKICogc2l6ZSwgYnV0IHRoZXJlIGlzIG5vdGhpbmcgZm9yIHRoZW0gdG8gcmVzdHlsZS4KICovCkBDb21wb3NhYmxlCmludGVybmFsIGZ1biBQcmV2aWV3RGltVGV4dFNpemVDaGlwcygKICAgIHNpemU6IFByZXZpZXdEaW1UZXh0U2l6ZSwKICAgIG9uQ29tbWl0OiAoUHJldmlld0RpbVRleHRTaXplKSAtPiBVbml0LAogICAgZW5hYmxlZDogQm9vbGVhbiA9IHRydWUsCikgewogICAgQ29sdW1uIHsKICAgICAgICBUZXh0KCJEaW1lbnNpb24gdGV4dCBzaXplIiwgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkudGl0bGVTbWFsbCkKICAgICAgICBTcGFjZXIoTW9kaWZpZXIuaGVpZ2h0KDQuZHApKQogICAgICAgIENoaXBGbG93Um93KHNwYWNpbmcgPSAwLmRwKSB7CiAgICAgICAgICAgIFByZXZpZXdEaW1UZXh0U2l6ZS5lbnRyaWVzLmZvckVhY2ggeyBvcHRpb24gLT4KICAgICAgICAgICAgICAgIEZpbHRlckNoaXAoCiAgICAgICAgICAgICAgICAgICAgc2VsZWN0ZWQgPSBzaXplID09IG9wdGlvbiwKICAgICAgICAgICAgICAgICAgICBlbmFibGVkID0gZW5hYmxlZCwKICAgICAgICAgICAgICAgICAgICBvbkNsaWNrID0geyBvbkNvbW1pdChvcHRpb24pIH0sCiAgICAgICAgICAgICAgICAgICAgbGFiZWwgPSB7IENoaXBMYWJlbChvcHRpb24ubGFiZWwpIH0sCiAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllcgogICAgICAgICAgICAgICAgICAgICAgICAucGFkZGluZyhlbmQgPSA4LmRwKQogICAgICAgICAgICAgICAgICAgICAgICAudGVzdFRhZyhwcmV2aWV3RGltVGV4dENoaXBUYWcob3B0aW9uKSksCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgVGV4dCgKICAgICAgICAgICAgIlNpemUgb2YgdGhlIHZhbHVlcyBvbiB0aGUgcHJldmlldydzIGRpbWVuc2lvbiBsaW5lcy4gVGhlIHByaW50ZWQgc2hlZXRzIGFyZSBub3QgYWZmZWN0ZWQuIiwKICAgICAgICAgICAgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkuYm9keVNtYWxsLAogICAgICAgICAgICBjb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUub25TdXJmYWNlVmFyaWFudCwKICAgICAgICApCiAgICB9Cn0K
+package com.android.shaftschematic.ui.screen
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.navigationBarsPadding
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.FilterChip
+import androidx.compose.material3.HorizontalDivider
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.ModalBottomSheet
+import androidx.compose.material3.Text
+import androidx.compose.material3.rememberModalBottomSheetState
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalConfiguration
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.unit.dp
+import com.android.shaftschematic.util.DualUnitLayout
+import com.android.shaftschematic.util.FractionStyle
+import com.android.shaftschematic.util.PreviewDimTextSize
+
+/** Test tags on the editor's Preview options sheet. */
+internal const val PREVIEW_OPTIONS_SHEET_TAG = "preview_options_sheet"
+/** The preview box's corner button that opens the sheet. */
+internal const val PREVIEW_OPTIONS_BUTTON_TAG = "preview_options_button"
+internal const val PREVIEW_OPT_DIMENSIONS_TAG = "preview_opt_dimensions"
+/** One chip per [PreviewDimTextSize]: `preview_dim_text_SMALL|MEDIUM|LARGE`. */
+internal fun previewDimTextChipTag(size: PreviewDimTextSize): String = "preview_dim_text_${size.name}"
+internal const val PREVIEW_OPT_SHEET_LAYOUT_TAG = "preview_opt_sheet_layout"
+internal const val PREVIEW_OPT_GRID_TAG = "preview_opt_grid"
+internal const val PREVIEW_OPT_HIGHLIGHT_TAG = "preview_opt_highlight"
+internal const val PREVIEW_OPT_SHARED_TAG = "preview_opt_shared"
+internal const val PREVIEW_OPT_LINER_COMPRESSION_TAG = "preview_opt_liner_compression"
+internal const val PREVIEW_OPT_SHADING_TAG = "preview_opt_shading"
+
+/** Scrim behind the Preview options sheet — light, so the preview it restyles still reads. */
+private const val PREVIEW_OPTIONS_SCRIM_ALPHA = 0.12f
+
+/**
+ * Largest share of the window the Preview options sheet takes. The editor's preview box sits in
+ * the top third of a phone screen (under the title and tool bars), so a sheet capped a little
+ * over half the window leaves it in view.
+ */
+private const val PREVIEW_OPTIONS_MAX_HEIGHT_FRAC = 0.55f
+
+/**
+ * What the editor's Preview options sheet shows and edits — every value is one the app already
+ * stores: the preview's device preferences (Settings → Editor Screen), the app-wide sheet look
+ * (`PdfPrefs`, Settings → Drawing) and the per-job "Shaft height" (`RunoutConfig.heightScale`) and
+ * "Liner & taper compression" pair (`RunoutConfig.linersProportional` / `linerCompression`). The
+ * sheet owns no storage of its own.
+ */
+internal data class EditorPreviewOptionsState(
+    val showDimensions: Boolean,
+    val sheetLayout: Boolean,
+    val showGrid: Boolean,
+    val highlightSelection: Boolean,
+    val fractionStyle: FractionStyle,
+    val arrowSizePt: Float,
+    /** The document prints dual units — the dual-unit layout chips show only then. */
+    val dualUnits: Boolean,
+    val dualUnitLayout: DualUnitLayout,
+    val sBreakThresholdFrac: Float,
+    val heightScale: Float,
+    /** [ShaftHeightSlider]'s base and sizing diameter — the schematic's, as its PDF options sheet passes. */
+    val heightSliderBase: Float,
+    val heightSliderMaxDiaMm: Float,
+    val linersProportional: Boolean = false,
+    val linerCompression: Float = 1f,
+    /** [LinerCompressionControl]'s live readout — the fraction of true length liners keep at this height. */
+    val estimateLinerKeptFrac: (requestedFracOfTrue: Float) -> Float = { it },
+    /** The preview rails' value size — a device preference (Settings → Editor Screen). */
+    val dimTextSize: PreviewDimTextSize = PreviewDimTextSize.Default,
+    /**
+     * The "Shade in Components" prefs — the preview fills a component exactly when the sheet
+     * shades it (`RenderOptions.shadedComponentIds`), so these restyle the box as well as the PDF.
+     */
+    val shadedBodies: Boolean = false,
+    val shadedTapers: Boolean = true,
+    val shadedLiners: Boolean = true,
+    val shadeExplicitBodiesOnly: Boolean = false,
+)
+
+/** The sheet's setters — each the same ViewModel setter Settings and the PDF options panels call. */
+internal class EditorPreviewOptionsActions(
+    val onShowDimensions: (Boolean) -> Unit,
+    val onSheetLayout: (Boolean) -> Unit,
+    val onShowGrid: (Boolean) -> Unit,
+    val onHighlightSelection: (Boolean) -> Unit,
+    val onFractionStyle: (FractionStyle) -> Unit,
+    val onArrowSizePt: (Float) -> Unit,
+    val onDualUnitLayout: (DualUnitLayout) -> Unit,
+    val onSBreakThresholdFrac: (Float) -> Unit,
+    val onHeightScale: (Float) -> Unit,
+    val onLinersProportional: (Boolean) -> Unit = {},
+    val onLinerCompression: (Float) -> Unit = {},
+    /** Visual-only drag channels (the [PreviewTuning] posture): the preview redraws under the finger, nothing is written. */
+    val onSBreakDrag: (Float?) -> Unit = {},
+    val onHeightDrag: (Float?) -> Unit = {},
+    val onLinerCompressionDrag: (Float?) -> Unit = {},
+    val onDimTextSize: (PreviewDimTextSize) -> Unit = {},
+    val onShadedBodies: (Boolean) -> Unit = {},
+    val onShadedTapers: (Boolean) -> Unit = {},
+    val onShadedLiners: (Boolean) -> Unit = {},
+    val onShadeExplicitBodiesOnly: (Boolean) -> Unit = {},
+)
+
+/**
+ * The editor's "Preview options…" sheet (on-device request: "Is there a place to adjust the render
+ * preview options like how fractions are drawn?"), opened from the corner button on the Schematic and Final tabs'
+ * preview box.
+ *
+ * Two groups, in the scope order the PDF options panels use:
+ *  1. **The preview's own switches** (no heading under the sheet title), the same device preferences Settings →
+ *     Editor Screen keeps (dimension lines and their "Dimension text size" chips, draw like the
+ *     sheet, grid, selection highlight). The text-size chips grey while dimension lines are off,
+ *     and the grid stands down while the preview draws like the sheet, so its switch greys with
+ *     the reason.
+ *  2. **Shared with the printed sheets** — the look settings the preview actually reads, each the
+ *     exact control the PDF options panels and Settings → Drawing use, wired to the same setters,
+ *     under the shared app-wide [OptionsScopeNote]: fractions, dimension arrows, the dual-unit
+ *     layout (a dual-unit document only), Body S-break, the per-job Shaft height and the per-job
+ *     Liner & taper compression (its "Keep liners and tapers proportional lengthwise" checkbox —
+ *     both captions end "Saved with this job"). Remote controls for the one stored value — no new
+ *     storage.
+ *
+ * The sheet is capped at [PREVIEW_OPTIONS_MAX_HEIGHT_FRAC] of the window and scrolls inside that,
+ * over a light scrim, so the preview box at the top of the editor stays in view while its options
+ * change — a full-height sheet hid the very drawing it restyles, and a half-expanded one grew to
+ * full height on the first scroll (emulator QA). At EXPANDED width it opens as the Material
+ * sheet's centred column under the same cap.
+ */
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+internal fun EditorPreviewOptionsSheet(
+    state: EditorPreviewOptionsState,
+    actions: EditorPreviewOptionsActions,
+    onDismiss: () -> Unit,
+) {
+    val sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)
+    val maxHeight = (LocalConfiguration.current.screenHeightDp * PREVIEW_OPTIONS_MAX_HEIGHT_FRAC).dp
+    ModalBottomSheet(
+        onDismissRequest = onDismiss,
+        sheetState = sheetState,
+        scrimColor = MaterialTheme.colorScheme.scrim.copy(alpha = PREVIEW_OPTIONS_SCRIM_ALPHA),
+    ) {
+        Box(Modifier.heightIn(max = maxHeight)) {
+            EditorPreviewOptionsContent(state, actions)
+        }
+    }
+}
+
+/** The sheet's body — split out so a test can compose it without the modal window. */
+@Composable
+internal fun EditorPreviewOptionsContent(
+    state: EditorPreviewOptionsState,
+    actions: EditorPreviewOptionsActions,
+) {
+    Column(
+        modifier = Modifier
+            .fillMaxWidth()
+            .testTag(PREVIEW_OPTIONS_SHEET_TAG)
+            .verticalScroll(rememberScrollState())
+            .padding(horizontal = 16.dp)
+            .navigationBarsPadding()
+            .padding(bottom = 24.dp),
+        verticalArrangement = Arrangement.spacedBy(12.dp),
+    ) {
+        // The title heads the preview's own switches; the "Shared with the printed sheets"
+        // heading below is what marks the change of scope, so this group needs no heading.
+        Text("Preview options", style = MaterialTheme.typography.titleLarge)
+
+        SettingSwitchRow(
+            checked = state.showDimensions,
+            onCheckedChange = actions.onShowDimensions,
+            modifier = Modifier.testTag(PREVIEW_OPT_DIMENSIONS_TAG),
+        ) { Text("Dimension lines") }
+        PreviewDimTextSizeChips(
+            size = state.dimTextSize,
+            onCommit = actions.onDimTextSize,
+            enabled = state.showDimensions,
+        )
+        SettingSwitchRow(
+            checked = state.sheetLayout,
+            onCheckedChange = actions.onSheetLayout,
+            modifier = Modifier.testTag(PREVIEW_OPT_SHEET_LAYOUT_TAG),
+        ) {
+            Column {
+                Text("Draw like the sheet")
+                Text(
+                    PREVIEW_SHEET_LAYOUT_BLURB,
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
+        }
+        SettingSwitchRow(
+            checked = state.showGrid,
+            onCheckedChange = actions.onShowGrid,
+            enabled = !state.sheetLayout,
+            modifier = Modifier.testTag(PREVIEW_OPT_GRID_TAG),
+        ) {
+            Column {
+                Text("Grid")
+                if (state.sheetLayout) {
+                    Text(
+                        PREVIEW_GRID_OFF_REASON,
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                }
+            }
+        }
+        SettingSwitchRow(
+            checked = state.highlightSelection,
+            onCheckedChange = actions.onHighlightSelection,
+            modifier = Modifier.testTag(PREVIEW_OPT_HIGHLIGHT_TAG),
+        ) { Text("Highlight selected component") }
+
+        HorizontalDivider()
+
+        Column(
+            modifier = Modifier.testTag(PREVIEW_OPT_SHARED_TAG),
+            verticalArrangement = Arrangement.spacedBy(12.dp),
+        ) {
+            Text("Shared with the printed sheets", style = MaterialTheme.typography.titleMedium)
+            OptionsScopeNote(hasJobControls = true)
+            FractionStyleChips(
+                fractionStyle = state.fractionStyle,
+                onCommit = actions.onFractionStyle,
+            )
+            DimensionArrowSizeChips(
+                arrowSizePt = state.arrowSizePt,
+                onCommit = actions.onArrowSizePt,
+            )
+            if (state.dualUnits) {
+                DualUnitLayoutChips(
+                    layout = state.dualUnitLayout,
+                    onCommit = actions.onDualUnitLayout,
+                )
+            }
+            // The same rows the PDF options panels carry (on-device request: shading could be
+            // switched from the PDF preview but not from here).
+            Column(Modifier.testTag(PREVIEW_OPT_SHADING_TAG)) {
+                Text("Shade in Components", style = MaterialTheme.typography.titleSmall)
+                ShadeInPdfCheckRows(
+                    pdfShadedBodies = state.shadedBodies,
+                    pdfShadedTapers = state.shadedTapers,
+                    pdfShadedLiners = state.shadedLiners,
+                    shadeExplicitBodiesOnly = state.shadeExplicitBodiesOnly,
+                    onSetShadedBodies = actions.onShadedBodies,
+                    onSetShadedTapers = actions.onShadedTapers,
+                    onSetShadedLiners = actions.onShadedLiners,
+                    onSetShadeExplicitBodiesOnly = actions.onShadeExplicitBodiesOnly,
+                )
+            }
+            if (!state.sheetLayout) {
+                Text(
+                    "Body S-break, Shaft height and Liner & taper compression show in the preview " +
+                        "while it draws like the sheet.",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
+            SBreakThresholdSlider(
+                frac = state.sBreakThresholdFrac,
+                onCommit = actions.onSBreakThresholdFrac,
+                onDrag = actions.onSBreakDrag,
+            )
+            ShaftHeightSlider(
+                heightScale = state.heightScale,
+                baseScale = state.heightSliderBase,
+                maxDiaMm = state.heightSliderMaxDiaMm,
+                onCommit = actions.onHeightScale,
+                onDrag = actions.onHeightDrag,
+            )
+            Box(Modifier.testTag(PREVIEW_OPT_LINER_COMPRESSION_TAG)) {
+                LinerCompressionControl(
+                    linersProportional = state.linersProportional,
+                    linerCompression = state.linerCompression,
+                    estimateKeptFrac = state.estimateLinerKeptFrac,
+                    onSetProportional = actions.onLinersProportional,
+                    onSetCompression = actions.onLinerCompression,
+                    onDrag = actions.onLinerCompressionDrag,
+                )
+            }
+        }
+    }
+}
+
+/**
+ * The editor preview's "Dimension text size: Small | Medium | Large" chips — ONE composable behind
+ * the Preview options sheet and Settings → Editor Screen, both writing the one device preference
+ * ([PreviewDimTextSize]). The preview's rails only: the printed sheets keep their own size.
+ * [enabled] is false while the preview draws no dimension lines — the chips still show the stored
+ * size, but there is nothing for them to restyle.
+ */
+@Composable
+internal fun PreviewDimTextSizeChips(
+    size: PreviewDimTextSize,
+    onCommit: (PreviewDimTextSize) -> Unit,
+    enabled: Boolean = true,
+) {
+    Column {
+        Text("Dimension text size", style = MaterialTheme.typography.titleSmall)
+        Spacer(Modifier.height(4.dp))
+        ChipFlowRow(spacing = 0.dp) {
+            PreviewDimTextSize.entries.forEach { option ->
+                FilterChip(
+                    selected = size == option,
+                    enabled = enabled,
+                    onClick = { onCommit(option) },
+                    label = { ChipLabel(option.label) },
+                    modifier = Modifier
+                        .padding(end = 8.dp)
+                        .testTag(previewDimTextChipTag(option)),
+                )
+            }
+        }
+        Text(
+            "Size of the values on the preview's dimension lines. The printed sheets are not affected.",
+            style = MaterialTheme.typography.bodySmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+        )
+    }
+}

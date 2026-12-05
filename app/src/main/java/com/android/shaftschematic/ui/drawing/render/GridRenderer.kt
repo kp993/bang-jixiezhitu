@@ -1,1 +1,113 @@
-cGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51aS5kcmF3aW5nLnJlbmRlcgoKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ2VvbWV0cnkuT2Zmc2V0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLkNvbG9yCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLmRyYXdzY29wZS5EcmF3U2NvcGUKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnV0aWwuVW5pdFN5c3RlbQppbXBvcnQga290bGluLm1hdGguY2VpbAppbXBvcnQga290bGluLm1hdGguZmxvb3IKaW1wb3J0IGtvdGxpbi5tYXRoLmxuCmltcG9ydCBrb3RsaW4ubWF0aC5wb3cKCi8qKgogKiBGaWxlOiBHcmlkUmVuZGVyZXIua3QKICogTGF5ZXI6IFVJIOKGkiBEcmF3aW5nL1JlbmRlcgogKiBQdXJwb3NlOiBEcmF3IGEgbWFqb3IvbWlub3IgZ3JpZCAqKmFuY2hvcmVkKiogdG8gdGhlIHNoYWZ0IGNvb3JkaW5hdGUgc3lzdGVtIHdoaWxlCiAqICAgICAgICAgIGNob29zaW5nIGEgKipzY2FsZeKAkWF3YXJlKiogbWFqb3Igc3RlcCBzbyBkZW5zZSBzaGFmdHMgZG9u4oCZdCBjbHV0dGVyLgogKgogKiBBbmNob3JzCiAqICDigKIgVmVydGljYWwgZ3JpZCBsaW5lczogbXVsdGlwbGVzIG9mIHggPSAwIG1tIChhZnQgZmFjZSkuIEEgbWFqb3IgYWx3YXlzIGxhbmRzIGF0IDAuCiAqICDigKIgSG9yaXpvbnRhbCBncmlkIGxpbmVzOiBtdWx0aXBsZXMgYXJvdW5kIHRoZSB0cnVlIGNlbnRlcmxpbmUgKGxheW91dC5jZW50ZXJsaW5lWVB4KS4gQSBtYWpvciBhbHdheXMgbGFuZHMgb24gaXQuCiAqCiAqIEFkYXB0aXZpdHkKICogIOKAoiBXZSBjaG9vc2UgdGhlIG1ham9yIHN0ZXAgaW4gKiptbSoqIHNvIHRoYXQgbWFqb3JzIGFyZSBuZWFyIGB0YXJnZXRNYWpvclB4YCAo4omIIDkwIHB4IGJ5IGRlZmF1bHQpLAogKiAgICBzbmFwcGVkIHRvIOKAnG5pY2XigJ0gdmFsdWVzLiBNaW5vcnMgYXJlIDEvMiBvZiBtYWpvci4KICoKICogVXNhZ2UKICogIGRyYXdBZGFwdGl2ZVNoYWZ0R3JpZChsYXlvdXQsIHVuaXQsIHRhcmdldE1ham9yUHggPSA5MGYpCiAqLwpvYmplY3QgR3JpZFJlbmRlcmVyIHsKCiAgICAvKiogRHJhdyB0aGUgZ3JpZCB3aXRoIGFkYXB0aXZlIG1ham9yL21pbm9yIHNwYWNpbmcsIGFuY2hvcmVkIHRvIG9yaWdpbiBhbmQgY2VudGVybGluZS4gKi8KICAgIGZ1biBEcmF3U2NvcGUuZHJhd0FkYXB0aXZlU2hhZnRHcmlkKAogICAgICAgIGxheW91dDogU2hhZnRMYXlvdXQuUmVzdWx0LAogICAgICAgIHVuaXQ6IFVuaXRTeXN0ZW0sCiAgICAgICAgdGFyZ2V0TWFqb3JQeDogRmxvYXQgPSA5MGYsCiAgICAgICAgZHJhd0xlZnRQeDogRmxvYXQgPSBsYXlvdXQuY29udGVudExlZnRQeCwKICAgICAgICBkcmF3VG9wUHg6IEZsb2F0ID0gbGF5b3V0LmNvbnRlbnRUb3BQeCwKICAgICAgICBkcmF3UmlnaHRQeDogRmxvYXQgPSBsYXlvdXQuY29udGVudFJpZ2h0UHgsCiAgICAgICAgZHJhd0JvdHRvbVB4OiBGbG9hdCA9IGxheW91dC5jb250ZW50Qm90dG9tUHgsCiAgICAgICAgLy8gRmFpbnQgb24gcHVycG9zZTogdGhlIGdyaWQgaXMgYSBiYWNrZHJvcCwgYW5kIGF0IGEgc3Ryb25nZXIgd2VpZ2h0IGl0IGNvbXBldGVkIHdpdGgKICAgICAgICAvLyB0aGUgc2hhZnQncyBvd24gb3V0bGluZSAob24tZGV2aWNlIHJlcG9ydCkuCiAgICAgICAgY29sb3JNYWpvcjogQ29sb3IgPSBDb2xvcigweDI2MDAwMDAwKSwKICAgICAgICBjb2xvck1pbm9yOiBDb2xvciA9IENvbG9yKDB4MEYwMDAwMDApCiAgICApIHsKICAgICAgICB2YWwgbGVmdCA9IGRyYXdMZWZ0UHgKICAgICAgICB2YWwgcmlnaHQgPSBkcmF3UmlnaHRQeAogICAgICAgIHZhbCB0b3AgPSBkcmF3VG9wUHgKICAgICAgICB2YWwgYm90dG9tID0gZHJhd0JvdHRvbVB4CiAgICAgICAgdmFsIGN5ID0gbGF5b3V0LmNlbnRlcmxpbmVZUHgKICAgICAgICB2YWwgcHhQZXJNbSA9IGxheW91dC5weFBlck1tCgogICAgICAgIC8vIC0tLSBjaG9vc2UgbWFqb3Igc3RlcCBpbiBtbSBuZWFyIHRhcmdldE1ham9yUHgsIHNuYXBwZWQgdG8gbmljZSBzZXF1ZW5jZQogICAgICAgIHZhbCBtYWpvclN0ZXBNbSA9IGNob29zZU5pY2VTdGVwTW0oCiAgICAgICAgICAgIHRhcmdldE1tID0gKHRhcmdldE1ham9yUHggLyBweFBlck1tKS5jb2VyY2VBdExlYXN0KDFmKSwKICAgICAgICAgICAgdW5pdCA9IHVuaXQKICAgICAgICApCiAgICAgICAgdmFsIG1pbm9yU3RlcE1tID0gbWFqb3JTdGVwTW0gKiAwLjVmCiAgICAgICAgdmFsIG1ham9yUHggPSBtYWpvclN0ZXBNbSAqIHB4UGVyTW0KICAgICAgICB2YWwgbWlub3JQeCA9IG1pbm9yU3RlcE1tICogcHhQZXJNbQoKICAgICAgICAvLyAtLS0gdmVydGljYWxzIGFuY2hvcmVkIHRvIHg9MAogICAgICAgIHZhbCBvcmlnaW5YUHggPSBsYXlvdXQuY29udGVudExlZnRQeCArICgwZiAtIGxheW91dC5taW5YTW0pICogcHhQZXJNbQogICAgICAgIHJ1biB7IC8vIG1pbm9ycwogICAgICAgICAgICB2YWwgZmlyc3QgPSBmbG9vcigobGVmdCAtIG9yaWdpblhQeCkgLyBtaW5vclB4KS50b0ludCgpCiAgICAgICAgICAgIHZhbCBsYXN0ID0gY2VpbCgocmlnaHQgLSBvcmlnaW5YUHgpIC8gbWlub3JQeCkudG9JbnQoKQogICAgICAgICAgICBmb3IgKGkgaW4gZmlyc3QuLmxhc3QpIHsKICAgICAgICAgICAgICAgIHZhbCB4ID0gb3JpZ2luWFB4ICsgaSAqIG1pbm9yUHgKICAgICAgICAgICAgICAgIGRyYXdMaW5lKGNvbG9yTWlub3IsIE9mZnNldCh4LCB0b3ApLCBPZmZzZXQoeCwgYm90dG9tKSwgMWYpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcnVuIHsgLy8gbWFqb3JzCiAgICAgICAgICAgIHZhbCBmaXJzdCA9IGZsb29yKChsZWZ0IC0gb3JpZ2luWFB4KSAvIG1ham9yUHgpLnRvSW50KCkKICAgICAgICAgICAgdmFsIGxhc3QgPSBjZWlsKChyaWdodCAtIG9yaWdpblhQeCkgLyBtYWpvclB4KS50b0ludCgpCiAgICAgICAgICAgIGZvciAoaSBpbiBmaXJzdC4ubGFzdCkgewogICAgICAgICAgICAgICAgdmFsIHggPSBvcmlnaW5YUHggKyBpICogbWFqb3JQeAogICAgICAgICAgICAgICAgZHJhd0xpbmUoY29sb3JNYWpvciwgT2Zmc2V0KHgsIHRvcCksIE9mZnNldCh4LCBib3R0b20pLCAxLjVmKQogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgICAgICAvLyAtLS0gaG9yaXpvbnRhbHMgYW5jaG9yZWQgdG8gY2VudGVybGluZQogICAgICAgIHJ1biB7CiAgICAgICAgICAgIHZhbCBmaXJzdCA9IGZsb29yKCh0b3AgLSBjeSkgLyBtaW5vclB4KS50b0ludCgpCiAgICAgICAgICAgIHZhbCBsYXN0ID0gY2VpbCgoYm90dG9tIC0gY3kpIC8gbWlub3JQeCkudG9JbnQoKQogICAgICAgICAgICBmb3IgKGogaW4gZmlyc3QuLmxhc3QpIHsKICAgICAgICAgICAgICAgIHZhbCB5ID0gY3kgKyBqICogbWlub3JQeAogICAgICAgICAgICAgICAgZHJhd0xpbmUoY29sb3JNaW5vciwgT2Zmc2V0KGxlZnQsIHkpLCBPZmZzZXQocmlnaHQsIHkpLCAxZikKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBydW4gewogICAgICAgICAgICB2YWwgZmlyc3QgPSBmbG9vcigodG9wIC0gY3kpIC8gbWFqb3JQeCkudG9JbnQoKQogICAgICAgICAgICB2YWwgbGFzdCA9IGNlaWwoKGJvdHRvbSAtIGN5KSAvIG1ham9yUHgpLnRvSW50KCkKICAgICAgICAgICAgZm9yIChqIGluIGZpcnN0Li5sYXN0KSB7CiAgICAgICAgICAgICAgICB2YWwgeSA9IGN5ICsgaiAqIG1ham9yUHgKICAgICAgICAgICAgICAgIGRyYXdMaW5lKGNvbG9yTWFqb3IsIE9mZnNldChsZWZ0LCB5KSwgT2Zmc2V0KHJpZ2h0LCB5KSwgMS41ZikKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICAvKioKICAgICAqIFBpY2sgYSAibmljZSIgbWFqb3Igc3RlcCBpbiBtbSBuZWFyIHRoZSB0YXJnZXQuIEZvciBpbmNoZXMsIGNob29zZSBtdWx0aXBsZXMgb2YgMSwgMiwgNSDDlyAxMF5rIGluY2hlcy4KICAgICAqIEZvciBtbSwgY2hvb3NlIG11bHRpcGxlcyBvZiAxLCAyLCA1IMOXIDEwXmsgbW0gYnV0IGNsYW1wIHRvID49IDUgbW0gKHJlYWRhYmlsaXR5KS4KICAgICAqLwogICAgcHJpdmF0ZSBmdW4gY2hvb3NlTmljZVN0ZXBNbSh0YXJnZXRNbTogRmxvYXQsIHVuaXQ6IFVuaXRTeXN0ZW0pOiBGbG9hdCB7CiAgICAgICAgdmFsIGJhc2UgPSBpZiAodW5pdCA9PSBVbml0U3lzdGVtLklOQ0hFUykgMjUuNGYgZWxzZSAxZgogICAgICAgIHZhbCBtaW5NbSA9IGlmICh1bml0ID09IFVuaXRTeXN0ZW0uSU5DSEVTKSBiYXNlIGVsc2UgNWYKICAgICAgICB2YWwgdCA9IHRhcmdldE1tLmNvZXJjZUF0TGVhc3QobWluTW0pCiAgICAgICAgLy8gY29tcHV0ZSBvcmRlciBvZiBtYWduaXR1ZGUgaW4gdGhlIGNob3NlbiBiYXNlCiAgICAgICAgdmFsIGsgPSBrb3RsaW4ubWF0aC5mbG9vcihsbigodCAvIGJhc2UpLnRvRG91YmxlKCkpIC8gbG4oMTAuMCkpLnRvSW50KCkKICAgICAgICB2YWwgbWFnID0gYmFzZSAqIDEwZi5wb3coaykKICAgICAgICB2YWwgY2FuZGlkYXRlcyA9IGZsb2F0QXJyYXlPZigxZiwgMmYsIDVmLCAxMGYpLm1hcCB7IGl0ICogbWFnIH0KICAgICAgICByZXR1cm4gY2FuZGlkYXRlcy5taW5CeSB7IGtvdGxpbi5tYXRoLmFicyhpdCAtIHQpIH0KICAgIH0KfQo=
+package com.android.shaftschematic.ui.drawing.render
+
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.drawscope.DrawScope
+import com.android.shaftschematic.util.UnitSystem
+import kotlin.math.ceil
+import kotlin.math.floor
+import kotlin.math.ln
+import kotlin.math.pow
+
+/**
+ * File: GridRenderer.kt
+ * Layer: UI → Drawing/Render
+ * Purpose: Draw a major/minor grid **anchored** to the shaft coordinate system while
+ *          choosing a **scale‑aware** major step so dense shafts don’t clutter.
+ *
+ * Anchors
+ *  • Vertical grid lines: multiples of x = 0 mm (aft face). A major always lands at 0.
+ *  • Horizontal grid lines: multiples around the true centerline (layout.centerlineYPx). A major always lands on it.
+ *
+ * Adaptivity
+ *  • We choose the major step in **mm** so that majors are near `targetMajorPx` (≈ 90 px by default),
+ *    snapped to “nice” values. Minors are 1/2 of major.
+ *
+ * Usage
+ *  drawAdaptiveShaftGrid(layout, unit, targetMajorPx = 90f)
+ */
+object GridRenderer {
+
+    /** Draw the grid with adaptive major/minor spacing, anchored to origin and centerline. */
+    fun DrawScope.drawAdaptiveShaftGrid(
+        layout: ShaftLayout.Result,
+        unit: UnitSystem,
+        targetMajorPx: Float = 90f,
+        drawLeftPx: Float = layout.contentLeftPx,
+        drawTopPx: Float = layout.contentTopPx,
+        drawRightPx: Float = layout.contentRightPx,
+        drawBottomPx: Float = layout.contentBottomPx,
+        // Faint on purpose: the grid is a backdrop, and at a stronger weight it competed with
+        // the shaft's own outline (on-device report).
+        colorMajor: Color = Color(0x26000000),
+        colorMinor: Color = Color(0x0F000000)
+    ) {
+        val left = drawLeftPx
+        val right = drawRightPx
+        val top = drawTopPx
+        val bottom = drawBottomPx
+        val cy = layout.centerlineYPx
+        val pxPerMm = layout.pxPerMm
+
+        // --- choose major step in mm near targetMajorPx, snapped to nice sequence
+        val majorStepMm = chooseNiceStepMm(
+            targetMm = (targetMajorPx / pxPerMm).coerceAtLeast(1f),
+            unit = unit
+        )
+        val minorStepMm = majorStepMm * 0.5f
+        val majorPx = majorStepMm * pxPerMm
+        val minorPx = minorStepMm * pxPerMm
+
+        // --- verticals anchored to x=0
+        val originXPx = layout.contentLeftPx + (0f - layout.minXMm) * pxPerMm
+        run { // minors
+            val first = floor((left - originXPx) / minorPx).toInt()
+            val last = ceil((right - originXPx) / minorPx).toInt()
+            for (i in first..last) {
+                val x = originXPx + i * minorPx
+                drawLine(colorMinor, Offset(x, top), Offset(x, bottom), 1f)
+            }
+        }
+        run { // majors
+            val first = floor((left - originXPx) / majorPx).toInt()
+            val last = ceil((right - originXPx) / majorPx).toInt()
+            for (i in first..last) {
+                val x = originXPx + i * majorPx
+                drawLine(colorMajor, Offset(x, top), Offset(x, bottom), 1.5f)
+            }
+        }
+
+        // --- horizontals anchored to centerline
+        run {
+            val first = floor((top - cy) / minorPx).toInt()
+            val last = ceil((bottom - cy) / minorPx).toInt()
+            for (j in first..last) {
+                val y = cy + j * minorPx
+                drawLine(colorMinor, Offset(left, y), Offset(right, y), 1f)
+            }
+        }
+        run {
+            val first = floor((top - cy) / majorPx).toInt()
+            val last = ceil((bottom - cy) / majorPx).toInt()
+            for (j in first..last) {
+                val y = cy + j * majorPx
+                drawLine(colorMajor, Offset(left, y), Offset(right, y), 1.5f)
+            }
+        }
+    }
+
+    /**
+     * Pick a "nice" major step in mm near the target. For inches, choose multiples of 1, 2, 5 × 10^k inches.
+     * For mm, choose multiples of 1, 2, 5 × 10^k mm but clamp to >= 5 mm (readability).
+     */
+    private fun chooseNiceStepMm(targetMm: Float, unit: UnitSystem): Float {
+        val base = if (unit == UnitSystem.INCHES) 25.4f else 1f
+        val minMm = if (unit == UnitSystem.INCHES) base else 5f
+        val t = targetMm.coerceAtLeast(minMm)
+        // compute order of magnitude in the chosen base
+        val k = kotlin.math.floor(ln((t / base).toDouble()) / ln(10.0)).toInt()
+        val mag = base * 10f.pow(k)
+        val candidates = floatArrayOf(1f, 2f, 5f, 10f).map { it * mag }
+        return candidates.minBy { kotlin.math.abs(it - t) }
+    }
+}

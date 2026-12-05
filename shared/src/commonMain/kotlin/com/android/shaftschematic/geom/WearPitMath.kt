@@ -1,1 +1,173 @@
-Ly8gZmlsZTogc2hhcmVkL3NyYy9jb21tb25NYWluL2tvdGxpbi9jb20vYW5kcm9pZC9zaGFmdHNjaGVtYXRpYy9nZW9tL1dlYXJQaXRNYXRoLmt0CnBhY2thZ2UgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMuZ2VvbQoKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLlBpdFNpemUKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLm1vZGVsLldlYXJQaXQKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnV0aWwuZm9ybWF0Rml4ZWRVcwppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMudXRpbC5tYXRoUm91bmQKCi8qKgogKiBXZWFyLXBpdCAoIlgiIG1hcmtlcikgcHVyZSBtYXRoIOKAlCBzaGFyZWQgYnkgdGhlIHR3byBkcmF3IHNpdGVzIGFuZCB0aGUgdGFwIGhhbmRsZXIuCiAqCiAqIEtlcHQgYXMgc21hbGwsIGRlcGVuZGVuY3ktZnJlZSB0b3AtbGV2ZWwgZnVuY3Rpb25zIChubyBDb21wb3NlL0FuZHJvaWQgaW1wb3J0cywgYGdlb21gCiAqIHBhY2thZ2UpIHNvIHRoZSBzaXppbmcsIGhpdC10ZXN0aW5nLCBhbmQgY2xhbXBpbmcgcnVsZXMgYXJlIGRpcmVjdGx5IHVuaXQtdGVzdGFibGUgaW4gYQogKiBwbGFpbiBKVk0gdGVzdCDigJQgdGhlIHNhbWUgcG9zdHVyZSBhcyBgZ2VvbS9SdW5vdXRSZWFkaW5nTWF0aC5rdGAgYW5kCiAqIGB1aS9zY3JlZW4vTGluZXJXZWFyTWF0aC5rdGAuCiAqCiAqIEEgcGl0ICJYIiBpcyBkcmF3biAqKmlkZW50aWNhbGx5KiogaW4gYm90aCBkcmF3IHNpdGVzICh0aGUgdHdvIG11c3Qgc3RheSBpbiBsb2Nrc3RlcCwgc2FtZQogKiBydWxlIGFzIHRoZSBydW5vdXQgbWFya2VyKToKICogLSBjYW52YXM6IGBDb21wb25lbnRXZWFyRGV0YWlsT3ZlcmxheWAncyBgZHJhd1BpdFhgIChDb21wb3NlIGBEcmF3U2NvcGVgKSwKICogLSBQREY6IGBXZWFyUGRmQ29tcG9zZXJgJ3MgYGRyYXdXZWFyUGl0cypgIChgYW5kcm9pZC5ncmFwaGljcy5DYW52YXNgL2BQYWludGApLgogKgogKiBCb3RoIGNvbXB1dGUgdGhlIGZvdXIgWCBlbmRwb2ludHMgZnJvbSBhIGNlbnRyZSArIFtwaXRIYWxmQXJtXTsgb25seSB0aGUgZHJhd2luZyBBUEkgZGlmZmVycy4KICovCgovKioKICogVGhlIFtQaXRTaXplLkxBUkdFXSBYIGlzIHRoaXMgbXVsdGlwbGUgb2YgdGhlIFtQaXRTaXplLlNNQUxMXSBYJ3MgYXJtIGxlbmd0aCDigJQgYSBiaWdnZXIgIlgiCiAqIG1hcmtzIGEgYmlnZ2VyIGhvbGUsIG1hdGNoaW5nIHRoZSBoYW5kIGNvbnZlbnRpb24uIFN5bWJvbC1zcGFjZSBvbmx5OyBhIHBpdCdzIHRydWUgZGlhbWV0ZXIgaXMKICogbm90IG1vZGVsbGVkLgogKi8KY29uc3QgdmFsIFBJVF9MQVJHRV9UT19TTUFMTF9SQVRJTyA9IDIuMGYKCi8qKiBDb21mb3J0YWJsZSBpbnRlcmlvciBiYW5kIGZvciBbY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuV2VhclBpdC5hY3Jvc3NGcmFjXSBzbyB0aGUgWCBzdGF5cyBvbiB0aGUgbWV0YWwuICovCmNvbnN0IHZhbCBQSVRfQUNST1NTX01JTiA9IDAuMDhmCmNvbnN0IHZhbCBQSVRfQUNST1NTX01BWCA9IDAuOTJmCgovKioKICogVGhlIFgtc2l6ZSBzbGlkZXIncyByYW5nZSBvbiB0aGUgd2VhciBpbnNwZWN0aW9uIHBhZ2UsIGFzIGEgbXVsdGlwbGUgb2YgdGhlIFtQaXRTaXplLlNNQUxMXQogKiBhcm06IGhhbGYgYSBTbWFsbCBYIHVwIHRvIHRocmVlIHRpbWVzIG9uZSwgaW4gW1BJVF9TSVpFX0ZBQ1RPUl9TVEVQXSBzdGVwcy4gMcOXIGlzIFNtYWxsIGFuZAogKiAyw5cgKFtQSVRfTEFSR0VfVE9fU01BTExfUkFUSU9dKSBpcyBMYXJnZSwgc28gdGhlIHR3byBvcmlnaW5hbCBzaXplcyBzaXQgb24gdGhlIHRyYWNrLgogKi8KY29uc3QgdmFsIFBJVF9TSVpFX0ZBQ1RPUl9NSU4gPSAwLjVmCmNvbnN0IHZhbCBQSVRfU0laRV9GQUNUT1JfTUFYID0gM2YKY29uc3QgdmFsIFBJVF9TSVpFX0ZBQ1RPUl9TVEVQID0gMC4yNWYKY29uc3QgdmFsIFBJVF9TSVpFX0ZBQ1RPUl9ERUZBVUxUID0gMWYKCi8qKgogKiBUaGUgc2l6ZSBhIHBpdCBEUkFXUyBhdCwgYXMgYSBtdWx0aXBsZSBvZiB0aGUgW1BpdFNpemUuU01BTExdIGFybTogaXRzIG93bgogKiBbV2VhclBpdC5zaXplRmFjdG9yXSB3aGVuIGl0IGhhcyBvbmUgKGNob3NlbiBvbiB0aGUgc2xpZGVyIHdoZW4gaXQgd2FzIHBsYWNlZCksIGVsc2UgaXRzCiAqIFtXZWFyUGl0LnNpemVdIOKAlCAxw5cgU21hbGwsIFtQSVRfTEFSR0VfVE9fU01BTExfUkFUSU9dIExhcmdlIOKAlCBmb3IgYSBwaXQgcGxhY2VkIGJlZm9yZSB0aGUKICogc2xpZGVyIGV4aXN0ZWQuIFRoZSBzdG9yZWQgZmFjdG9yIGlzIG5ldmVyIHJld3JpdHRlbjsgYW4gb3V0LW9mLXJhbmdlIG9uZSBpcyBjbGFtcGVkIGhlcmUsIHdoZXJlCiAqIGl0IGlzIGRyYXduLgogKi8KZnVuIHBpdFNpemVGYWN0b3IocGl0OiBXZWFyUGl0KTogRmxvYXQgPQogICAgcGl0LnNpemVGYWN0b3I/LnRha2VJZiB7IGl0ID4gMGYgfT8uY29lcmNlSW4oUElUX1NJWkVfRkFDVE9SX01JTiwgUElUX1NJWkVfRkFDVE9SX01BWCkKICAgICAgICA/OiBpZiAocGl0LnNpemUgPT0gUGl0U2l6ZS5MQVJHRSkgUElUX0xBUkdFX1RPX1NNQUxMX1JBVElPIGVsc2UgMWYKCi8qKgogKiBIYWxmLWFybSBsZW5ndGggKGNlbnRyZSB0byBhIHRpcCkgb2YgW3BpdF0ncyBYLCBnaXZlbiB0aGUgW1BpdFNpemUuU01BTExdIGhhbGYtYXJtIFtzbWFsbEhhbGZdCiAqIGluIHRoZSBkZXN0aW5hdGlvbidzIG93biB1bml0cyAocHggb24gY2FudmFzLCBwdCBpbiB0aGUgUERGKS4gVGhlIGNhbGxlciBwaWNrcyBbc21hbGxIYWxmXSBwZXIKICogc3VyZmFjZTsgdGhlIHBpdCdzIG93biBbcGl0U2l6ZUZhY3Rvcl0gaXMgc2hhcmVkIOKAlCBPTkUgc2l6aW5nIHJ1bGUgZm9yIGV2ZXJ5IGRyYXcgc2l0ZSBhbmQgdGhlCiAqIGhpdCB0ZXN0LCBzbyBhIHBpdCBrZWVwcyB0aGUgc2FtZSBwcm9wb3J0aW9uIHRvIGl0cyBzdXJmYWNlJ3MgU21hbGwgWCBldmVyeXdoZXJlIGl0IGRyYXdzLgogKi8KZnVuIHBpdEhhbGZBcm0ocGl0OiBXZWFyUGl0LCBzbWFsbEhhbGY6IEZsb2F0KTogRmxvYXQgPSBzbWFsbEhhbGYgKiBwaXRTaXplRmFjdG9yKHBpdCkKCi8qKgogKiBUaGUgW1BpdFNpemVdIGEgcGl0IHBsYWNlZCBhdCBbZmFjdG9yXSBhbHNvIHJlY29yZHMg4oCUIHRoZSBuZWFyZXIgb2YgU21hbGwgYW5kIExhcmdlIOKAlCBzbyBhIGJ1aWxkCiAqIGZyb20gYmVmb3JlIHRoZSBzbGlkZXIsIHdoaWNoIHJlYWRzIG9ubHkgW1dlYXJQaXQuc2l6ZV0sIHN0aWxsIGRyYXdzIGl0IGF0IGEgc2Vuc2libGUgc2l6ZS4KICovCmZ1biBwaXRTaXplRm9yRmFjdG9yKGZhY3RvcjogRmxvYXQpOiBQaXRTaXplID0KICAgIGlmIChmYWN0b3IgPj0gKDFmICsgUElUX0xBUkdFX1RPX1NNQUxMX1JBVElPKSAvIDJmKSBQaXRTaXplLkxBUkdFIGVsc2UgUGl0U2l6ZS5TTUFMTAoKLyoqIEEgZHJhZ2dlZCBzbGlkZXIgdmFsdWUgc25hcHBlZCB0byBbUElUX1NJWkVfRkFDVE9SX1NURVBdIGluc2lkZSB0aGUgcmFuZ2UuICovCmZ1biBzbmFwcGVkUGl0U2l6ZUZhY3RvcihmYWN0b3I6IEZsb2F0KTogRmxvYXQgPQogICAgKG1hdGhSb3VuZChmYWN0b3IgLyBQSVRfU0laRV9GQUNUT1JfU1RFUCkgKiBQSVRfU0laRV9GQUNUT1JfU1RFUCkKICAgICAgICAuY29lcmNlSW4oUElUX1NJWkVfRkFDVE9SX01JTiwgUElUX1NJWkVfRkFDVE9SX01BWCkKCi8qKiBBIHNpemUgZmFjdG9yIGFzIHRoZSBzbGlkZXIgcmVhZHMgaXQ6IGAxw5dgLCBgMS4yNcOXYCwgYDAuNcOXYC4gKi8KZnVuIHBpdFNpemVGYWN0b3JMYWJlbChmYWN0b3I6IEZsb2F0KTogU3RyaW5nIHsKICAgIHZhbCB0ZXh0ID0gZm9ybWF0Rml4ZWRVcyhmYWN0b3IsIDIpLnRyaW1FbmQoJzAnKS50cmltRW5kKCcuJykKICAgIHJldHVybiAiJHRleHTDlyIKfQoKLyoqCiAqIExhcmdlc3QgU01BTEwgaGFsZi1hcm0sIGFzIGEgZnJhY3Rpb24gb2YgdGhlIGRyYXduIGxvY2FsIHJhZGl1cywgb24gYSBzdXJmYWNlIHdob3NlIFggaXMgYSBmaXhlZAogKiBzY3JlZW4gc2l6ZS4gQXQgdGhpcyBmcmFjdGlvbiBhIExBUkdFIFggc3BhbnMgMzYlIG9mIHRoZSBkcmF3biBkaWFtZXRlciBhbmQgYSBTTUFMTCBvbmUgMTglLgogKiBBIGxvbmcgY29tcG9uZW50IGRyYXdzIGFzIGEgdGhpbiBiYW5kLCBhbmQgYSBmaXhlZC1zaXplIFggdGhlcmUgbmVhcmx5IGNvdmVyZWQgdGhlIHNoYWZ0CiAqIChvbi1kZXZpY2UgcmVwb3J0OiBhIDcuNSIgYm9keSkuCiAqLwpjb25zdCB2YWwgUElUX1NNQUxMX0hBTEZfTUFYX0ZSQUNfT0ZfUkFESVVTID0gMC4xOGYKCi8qKgogKiBUaGUgU01BTEwgaGFsZi1hcm0gZm9yIGEgcGl0IG9uIGEgc2VnbWVudCBkcmF3biB3aXRoIGxvY2FsIHJhZGl1cyBbbG9jYWxSYWRpdXNdOiBbbWF4U21hbGxIYWxmXQogKiB3aGVyZSB0aGUgc2VnbWVudCBkcmF3cyB0YWxsLCBzY2FsZWQgZG93biB0byBbUElUX1NNQUxMX0hBTEZfTUFYX0ZSQUNfT0ZfUkFESVVTXSBvZiB0aGUgcmFkaXVzCiAqIHdoZXJlIGl0IGRyYXdzIHRoaW4sIG5ldmVyIGJlbG93IFttaW5TbWFsbEhhbGZdIHNvIHRoZSBtYXJrIHN0YXlzIHZpc2libGUuIEFsbCBpbiB0aGUgY2FsbGVyJ3MKICogdW5pdHMuIFtwaXRIYWxmQXJtXSBhcHBsaWVzIHRoZSBzaGFyZWQgc21hbGw6bGFyZ2UgcmF0aW8gb24gdG9wLgogKi8KZnVuIHBpdFNtYWxsSGFsZk9uU2VnbWVudChsb2NhbFJhZGl1czogRmxvYXQsIG1heFNtYWxsSGFsZjogRmxvYXQsIG1pblNtYWxsSGFsZjogRmxvYXQpOiBGbG9hdCA9CiAgICAobG9jYWxSYWRpdXMgKiBQSVRfU01BTExfSEFMRl9NQVhfRlJBQ19PRl9SQURJVVMpCiAgICAgICAgLmNvZXJjZUF0TW9zdChtYXhTbWFsbEhhbGYpCiAgICAgICAgLmNvZXJjZUF0TGVhc3QobWluU21hbGxIYWxmKQoKLyoqCiAqIENsYW1wIGFuIGFjcm9zcy1mcmFjdGlvbiBpbnRvIGBbUElUX0FDUk9TU19NSU4sIFBJVF9BQ1JPU1NfTUFYXWAgc28gYSBwbGFjZWQgWCdzIGNlbnRyZSBrZWVwcwogKiB0aGUgc3ltYm9sIGluc2lkZSB0aGUgZHJhd24gc2VnbWVudCByYXRoZXIgdGhhbiBoYWxmLWhhbmdpbmcgaW50byBlbXB0eSBzcGFjZSBhYm92ZS9iZWxvdyBpdC4KICovCmZ1biBjbGFtcFBpdEFjcm9zc0ZyYWMoZnJhYzogRmxvYXQpOiBGbG9hdCA9IGZyYWMuY29lcmNlSW4oUElUX0FDUk9TU19NSU4sIFBJVF9BQ1JPU1NfTUFYKQoKLyoqCiAqIENvbnZlcnQgYSBwaHlzaWNhbCBzaGFmdC1zcGFjZSBheGlhbCBwb3NpdGlvbiBbcGh5c2ljYWxNbV0gaW50byBhIGNvbXBvbmVudC1sb2NhbCBheGlhbCB2YWx1ZQogKiAoZnJvbSB0aGUgY29tcG9uZW50J3MgQUZUIGVkZ2UgW2NvbXBvbmVudFN0YXJ0TW1dKSDigJQgdGhlIGNhbm9uaWNhbAogKiBbY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuV2VhclBpdC5heGlhbE1tXSBzdG9yYWdlLiBOZXZlciBuZWdhdGl2ZS4KICovCmZ1biBwaXRBeGlhbExvY2FsTW0ocGh5c2ljYWxNbTogRmxvYXQsIGNvbXBvbmVudFN0YXJ0TW06IEZsb2F0KTogRmxvYXQgPQogICAgKHBoeXNpY2FsTW0gLSBjb21wb25lbnRTdGFydE1tKS5jb2VyY2VBdExlYXN0KDBmKQoKLyoqCiAqIEEgcGl0J3MgZHJhd24gY2VudHJlICsgaGFsZi1hcm0gaW4gZGVzdGluYXRpb24gdW5pdHMsIGZvciBoaXQtdGVzdGluZyBhIHRhcCBhZ2FpbnN0IHRoZSBwaXRzCiAqIGFscmVhZHkgb24gc2NyZWVuLiBbaWRdIGlzIHRoZSBbY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuV2VhclBpdC5pZF0uCiAqLwpkYXRhIGNsYXNzIFBpdEhpdFRhcmdldCh2YWwgaWQ6IFN0cmluZywgdmFsIGN4OiBGbG9hdCwgdmFsIGN5OiBGbG9hdCwgdmFsIGhhbGZBcm06IEZsb2F0KQoKLyoqCiAqIFBpY2sgdGhlIGlkIG9mIHRoZSBwaXQgbmVhcmVzdCB0byBgKHB4LCBweSlgIHdob3NlIFggc3ltYm9sIChpbmZsYXRlZCBieSBbcGFkUHhdIGZvciBhbiBlYXN5CiAqIHRvdWNoIHRhcmdldCkgaXMgaGl0LCBvciBgbnVsbGAgd2hlbiB0aGUgdGFwIGxhbmRzIG9uIG5vbmUuIFVzZWQgYnkgdGhlIGRldGFpbCBvdmVybGF5IHRvCiAqIGRlY2lkZSAidGFwIG9uIGFuIGV4aXN0aW5nIFgg4oaSIHJlbW92ZSBpdCIgdnMgInRhcCBvbiBiYXJlIG1ldGFsIOKGkiBhZGQgYSBuZXcgcGl0Ii4KICovCmZ1biBwaWNrUGl0QXQocHg6IEZsb2F0LCBweTogRmxvYXQsIHRhcmdldHM6IExpc3Q8UGl0SGl0VGFyZ2V0PiwgcGFkUHg6IEZsb2F0KTogU3RyaW5nPyB7CiAgICB2YXIgYmVzdElkOiBTdHJpbmc/ID0gbnVsbAogICAgdmFyIGJlc3REaXN0U3EgPSBGbG9hdC5NQVhfVkFMVUUKICAgIGZvciAodCBpbiB0YXJnZXRzKSB7CiAgICAgICAgdmFsIHJlYWNoID0gdC5oYWxmQXJtICsgcGFkUHgKICAgICAgICB2YWwgZHggPSBweCAtIHQuY3gKICAgICAgICB2YWwgZHkgPSBweSAtIHQuY3kKICAgICAgICB2YWwgZGlzdFNxID0gZHggKiBkeCArIGR5ICogZHkKICAgICAgICBpZiAoZGlzdFNxIDw9IHJlYWNoICogcmVhY2ggJiYgZGlzdFNxIDwgYmVzdERpc3RTcSkgewogICAgICAgICAgICBiZXN0RGlzdFNxID0gZGlzdFNxCiAgICAgICAgICAgIGJlc3RJZCA9IHQuaWQKICAgICAgICB9CiAgICB9CiAgICByZXR1cm4gYmVzdElkCn0KCi8qKgogKiBWZXJ0aWNhbCBwaXhlbC9wb2ludCBwb3NpdGlvbiBvZiBhIHBpdCBjZW50cmUgaW5zaWRlIGEgc2VnbWVudCB3aG9zZSB0b3AgZWRnZSBpcyBhdCBbdG9wWV0gYW5kCiAqIGJvdHRvbSBlZGdlIGF0IFtib3RZXSwgZm9yIGFjcm9zcy1mcmFjdGlvbiBbYWNyb3NzRnJhY10gKGAwYCA9IHRvcCwgYDFgID0gYm90dG9tKS4gVGhlIGZyYWN0aW9uCiAqIGlzIGNsYW1wZWQgKFtjbGFtcFBpdEFjcm9zc0ZyYWNdKSBzbyB0aGUgcmV0dXJuZWQgY2VudHJlIGtlZXBzIHRoZSBzeW1ib2wgb24gdGhlIG1ldGFsLgogKi8KZnVuIHBpdENlbnRlclkodG9wWTogRmxvYXQsIGJvdFk6IEZsb2F0LCBhY3Jvc3NGcmFjOiBGbG9hdCk6IEZsb2F0ID0KICAgIHRvcFkgKyBjbGFtcFBpdEFjcm9zc0ZyYWMoYWNyb3NzRnJhYykgKiAoYm90WSAtIHRvcFkpCgovKioKICogSW52ZXJzZSBvZiBbcGl0Q2VudGVyWV06IHRoZSBhY3Jvc3MtZnJhY3Rpb24gaW1wbGllZCBieSBhIHRhcCBhdCBbdGFwWV0gd2l0aGluIGEgc2VnbWVudCBzcGFubmluZwogKiBbdG9wWV0uLltib3RZXS4gUmV0dXJucyBgMC41YCBmb3IgYSBkZWdlbmVyYXRlIHplcm8taGVpZ2h0IHNlZ21lbnQuIE5vdCBjbGFtcGVkIOKAlCBjYWxsZXJzIGNsYW1wIG9uCiAqIHN0b3JlIChbY2xhbXBQaXRBY3Jvc3NGcmFjXSkgc28gYSB0YXAgc2xpZ2h0bHkgb3V0c2lkZSB0aGUgb3V0bGluZSBzdGlsbCByZWNvcmRzIGEgc2Vuc2libGUgcGl0LgogKi8KZnVuIGFjcm9zc0ZyYWNGcm9tVGFwWSh0YXBZOiBGbG9hdCwgdG9wWTogRmxvYXQsIGJvdFk6IEZsb2F0KTogRmxvYXQgewogICAgdmFsIGggPSBib3RZIC0gdG9wWQogICAgaWYgKGggPD0gMGYpIHJldHVybiAwLjVmCiAgICByZXR1cm4gKHRhcFkgLSB0b3BZKSAvIGgKfQoKLyoqCiAqIERvZXMgYSBwaXQgIlgiIGNlbnRyZWQgb24gYChjeCwgY3kpYCB3aXRoIGhhbGYtYXJtIFtoYWxmQXJtXSB0b3VjaCB0aGUga25vY2tvdXQgW2hhbG9dIG9mIGFuCiAqIGluLXByb2ZpbGUgdmFsdWU/IFRoZSBYJ3MgYm91bmRzIGFyZSBpdHMgc3F1YXJlIGBjeCDCsSBoYWxmQXJtLCBjeSDCsSBoYWxmQXJtYCwgZ3Jvd24gYnkKICogW3N0cm9rZVBhZF0gKGhhbGYgdGhlIHN0cm9rZSB3aWR0aCDigJQgYSByb3VuZCBjYXAgcmVhY2hlcyB0aGF0IGZhciBwYXN0IHRoZSB0aXApOyB0b3VjaGluZwogKiBjb3VudHMuIFRoZSBjb25zb2xpZGF0ZWQgc2hlZXQgaGlkZXMgc3VjaCBhIHBpdCAob24tZGV2aWNlIHJ1bGluZzogdGhlIHZhbHVlIHN0YW5kcyBhYm92ZSB0aGUKICogcGl0cyksIGJlY2F1c2UgdGhlIGhhbG8ga25vY2tzIG91dCBvbmx5IHRoZSB0ZXh0IGJveCBhbmQgdGhlIHJlc3Qgb2YgdGhlIFggcG9rZXMgb3V0IHBhc3QgaXQuCiAqLwpmdW4gcGl0WFRvdWNoZXNIYWxvKGN4OiBGbG9hdCwgY3k6IEZsb2F0LCBoYWxmQXJtOiBGbG9hdCwgc3Ryb2tlUGFkOiBGbG9hdCwgaGFsbzogV29yblZhbHVlQ29sdW1uKTogQm9vbGVhbiB7CiAgICB2YWwgcmVhY2ggPSBoYWxmQXJtICsgc3Ryb2tlUGFkLmNvZXJjZUF0TGVhc3QoMGYpCiAgICByZXR1cm4gY3ggLSByZWFjaCA8PSBoYWxvLmhhbG9SaWdodCAmJiBjeCArIHJlYWNoID49IGhhbG8uaGFsb0xlZnQgJiYKICAgICAgICBjeSAtIHJlYWNoIDw9IGhhbG8uaGFsb0JvdHRvbSAmJiBjeSArIHJlYWNoID49IGhhbG8uaGFsb1RvcAp9Cg==
+// file: shared/src/commonMain/kotlin/com/android/shaftschematic/geom/WearPitMath.kt
+package com.android.shaftschematic.geom
+
+import com.android.shaftschematic.model.PitSize
+import com.android.shaftschematic.model.WearPit
+import com.android.shaftschematic.util.formatFixedUs
+import com.android.shaftschematic.util.mathRound
+
+/**
+ * Wear-pit ("X" marker) pure math — shared by the two draw sites and the tap handler.
+ *
+ * Kept as small, dependency-free top-level functions (no Compose/Android imports, `geom`
+ * package) so the sizing, hit-testing, and clamping rules are directly unit-testable in a
+ * plain JVM test — the same posture as `geom/RunoutReadingMath.kt` and
+ * `ui/screen/LinerWearMath.kt`.
+ *
+ * A pit "X" is drawn **identically** in both draw sites (the two must stay in lockstep, same
+ * rule as the runout marker):
+ * - canvas: `ComponentWearDetailOverlay`'s `drawPitX` (Compose `DrawScope`),
+ * - PDF: `WearPdfComposer`'s `drawWearPits*` (`android.graphics.Canvas`/`Paint`).
+ *
+ * Both compute the four X endpoints from a centre + [pitHalfArm]; only the drawing API differs.
+ */
+
+/**
+ * The [PitSize.LARGE] X is this multiple of the [PitSize.SMALL] X's arm length — a bigger "X"
+ * marks a bigger hole, matching the hand convention. Symbol-space only; a pit's true diameter is
+ * not modelled.
+ */
+const val PIT_LARGE_TO_SMALL_RATIO = 2.0f
+
+/** Comfortable interior band for [com.android.shaftschematic.model.WearPit.acrossFrac] so the X stays on the metal. */
+const val PIT_ACROSS_MIN = 0.08f
+const val PIT_ACROSS_MAX = 0.92f
+
+/**
+ * The X-size slider's range on the wear inspection page, as a multiple of the [PitSize.SMALL]
+ * arm: half a Small X up to three times one, in [PIT_SIZE_FACTOR_STEP] steps. 1× is Small and
+ * 2× ([PIT_LARGE_TO_SMALL_RATIO]) is Large, so the two original sizes sit on the track.
+ */
+const val PIT_SIZE_FACTOR_MIN = 0.5f
+const val PIT_SIZE_FACTOR_MAX = 3f
+const val PIT_SIZE_FACTOR_STEP = 0.25f
+const val PIT_SIZE_FACTOR_DEFAULT = 1f
+
+/**
+ * The size a pit DRAWS at, as a multiple of the [PitSize.SMALL] arm: its own
+ * [WearPit.sizeFactor] when it has one (chosen on the slider when it was placed), else its
+ * [WearPit.size] — 1× Small, [PIT_LARGE_TO_SMALL_RATIO] Large — for a pit placed before the
+ * slider existed. The stored factor is never rewritten; an out-of-range one is clamped here, where
+ * it is drawn.
+ */
+fun pitSizeFactor(pit: WearPit): Float =
+    pit.sizeFactor?.takeIf { it > 0f }?.coerceIn(PIT_SIZE_FACTOR_MIN, PIT_SIZE_FACTOR_MAX)
+        ?: if (pit.size == PitSize.LARGE) PIT_LARGE_TO_SMALL_RATIO else 1f
+
+/**
+ * Half-arm length (centre to a tip) of [pit]'s X, given the [PitSize.SMALL] half-arm [smallHalf]
+ * in the destination's own units (px on canvas, pt in the PDF). The caller picks [smallHalf] per
+ * surface; the pit's own [pitSizeFactor] is shared — ONE sizing rule for every draw site and the
+ * hit test, so a pit keeps the same proportion to its surface's Small X everywhere it draws.
+ */
+fun pitHalfArm(pit: WearPit, smallHalf: Float): Float = smallHalf * pitSizeFactor(pit)
+
+/**
+ * The [PitSize] a pit placed at [factor] also records — the nearer of Small and Large — so a build
+ * from before the slider, which reads only [WearPit.size], still draws it at a sensible size.
+ */
+fun pitSizeForFactor(factor: Float): PitSize =
+    if (factor >= (1f + PIT_LARGE_TO_SMALL_RATIO) / 2f) PitSize.LARGE else PitSize.SMALL
+
+/** A dragged slider value snapped to [PIT_SIZE_FACTOR_STEP] inside the range. */
+fun snappedPitSizeFactor(factor: Float): Float =
+    (mathRound(factor / PIT_SIZE_FACTOR_STEP) * PIT_SIZE_FACTOR_STEP)
+        .coerceIn(PIT_SIZE_FACTOR_MIN, PIT_SIZE_FACTOR_MAX)
+
+/** A size factor as the slider reads it: `1×`, `1.25×`, `0.5×`. */
+fun pitSizeFactorLabel(factor: Float): String {
+    val text = formatFixedUs(factor, 2).trimEnd('0').trimEnd('.')
+    return "$text×"
+}
+
+/**
+ * Largest SMALL half-arm, as a fraction of the drawn local radius, on a surface whose X is a fixed
+ * screen size. At this fraction a LARGE X spans 36% of the drawn diameter and a SMALL one 18%.
+ * A long component draws as a thin band, and a fixed-size X there nearly covered the shaft
+ * (on-device report: a 7.5" body).
+ */
+const val PIT_SMALL_HALF_MAX_FRAC_OF_RADIUS = 0.18f
+
+/**
+ * The SMALL half-arm for a pit on a segment drawn with local radius [localRadius]: [maxSmallHalf]
+ * where the segment draws tall, scaled down to [PIT_SMALL_HALF_MAX_FRAC_OF_RADIUS] of the radius
+ * where it draws thin, never below [minSmallHalf] so the mark stays visible. All in the caller's
+ * units. [pitHalfArm] applies the shared small:large ratio on top.
+ */
+fun pitSmallHalfOnSegment(localRadius: Float, maxSmallHalf: Float, minSmallHalf: Float): Float =
+    (localRadius * PIT_SMALL_HALF_MAX_FRAC_OF_RADIUS)
+        .coerceAtMost(maxSmallHalf)
+        .coerceAtLeast(minSmallHalf)
+
+/**
+ * Clamp an across-fraction into `[PIT_ACROSS_MIN, PIT_ACROSS_MAX]` so a placed X's centre keeps
+ * the symbol inside the drawn segment rather than half-hanging into empty space above/below it.
+ */
+fun clampPitAcrossFrac(frac: Float): Float = frac.coerceIn(PIT_ACROSS_MIN, PIT_ACROSS_MAX)
+
+/**
+ * Convert a physical shaft-space axial position [physicalMm] into a component-local axial value
+ * (from the component's AFT edge [componentStartMm]) — the canonical
+ * [com.android.shaftschematic.model.WearPit.axialMm] storage. Never negative.
+ */
+fun pitAxialLocalMm(physicalMm: Float, componentStartMm: Float): Float =
+    (physicalMm - componentStartMm).coerceAtLeast(0f)
+
+/**
+ * A pit's drawn centre + half-arm in destination units, for hit-testing a tap against the pits
+ * already on screen. [id] is the [com.android.shaftschematic.model.WearPit.id].
+ */
+data class PitHitTarget(val id: String, val cx: Float, val cy: Float, val halfArm: Float)
+
+/**
+ * Pick the id of the pit nearest to `(px, py)` whose X symbol (inflated by [padPx] for an easy
+ * touch target) is hit, or `null` when the tap lands on none. Used by the detail overlay to
+ * decide "tap on an existing X → remove it" vs "tap on bare metal → add a new pit".
+ */
+fun pickPitAt(px: Float, py: Float, targets: List<PitHitTarget>, padPx: Float): String? {
+    var bestId: String? = null
+    var bestDistSq = Float.MAX_VALUE
+    for (t in targets) {
+        val reach = t.halfArm + padPx
+        val dx = px - t.cx
+        val dy = py - t.cy
+        val distSq = dx * dx + dy * dy
+        if (distSq <= reach * reach && distSq < bestDistSq) {
+            bestDistSq = distSq
+            bestId = t.id
+        }
+    }
+    return bestId
+}
+
+/**
+ * Vertical pixel/point position of a pit centre inside a segment whose top edge is at [topY] and
+ * bottom edge at [botY], for across-fraction [acrossFrac] (`0` = top, `1` = bottom). The fraction
+ * is clamped ([clampPitAcrossFrac]) so the returned centre keeps the symbol on the metal.
+ */
+fun pitCenterY(topY: Float, botY: Float, acrossFrac: Float): Float =
+    topY + clampPitAcrossFrac(acrossFrac) * (botY - topY)
+
+/**
+ * Inverse of [pitCenterY]: the across-fraction implied by a tap at [tapY] within a segment spanning
+ * [topY]..[botY]. Returns `0.5` for a degenerate zero-height segment. Not clamped — callers clamp on
+ * store ([clampPitAcrossFrac]) so a tap slightly outside the outline still records a sensible pit.
+ */
+fun acrossFracFromTapY(tapY: Float, topY: Float, botY: Float): Float {
+    val h = botY - topY
+    if (h <= 0f) return 0.5f
+    return (tapY - topY) / h
+}
+
+/**
+ * Does a pit "X" centred on `(cx, cy)` with half-arm [halfArm] touch the knockout [halo] of an
+ * in-profile value? The X's bounds are its square `cx ± halfArm, cy ± halfArm`, grown by
+ * [strokePad] (half the stroke width — a round cap reaches that far past the tip); touching
+ * counts. The consolidated sheet hides such a pit (on-device ruling: the value stands above the
+ * pits), because the halo knocks out only the text box and the rest of the X pokes out past it.
+ */
+fun pitXTouchesHalo(cx: Float, cy: Float, halfArm: Float, strokePad: Float, halo: WornValueColumn): Boolean {
+    val reach = halfArm + strokePad.coerceAtLeast(0f)
+    return cx - reach <= halo.haloRight && cx + reach >= halo.haloLeft &&
+        cy - reach <= halo.haloBottom && cy + reach >= halo.haloTop
+}

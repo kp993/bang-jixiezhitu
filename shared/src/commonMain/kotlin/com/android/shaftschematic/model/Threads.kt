@@ -1,1 +1,181 @@
-Ly8gc2hhcmVkL3NyYy9jb21tb25NYWluL2tvdGxpbi9jb20vYW5kcm9pZC9zaGFmdHNjaGVtYXRpYy9tb2RlbC9UaHJlYWRzLmt0CnBhY2thZ2UgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwKCmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uU2VyaWFsaXphYmxlCmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uRXhwZXJpbWVudGFsU2VyaWFsaXphdGlvbkFwaQppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmpzb24uSnNvbk5hbWVzCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsLnJhbmRvbVV1aWRTdHJpbmcKCi8qKgogKiBFeHRlcm5hbCB0aHJlYWQgc3BlY2lmaWNhdGlvbiBvbiB0aGUgc2hhZnQuCiAqCiAqIFVuaXRzOiAqKm1tKiogKG1pbGxpbWV0ZXJzKS4KICoKICogR2VvbWV0cnkgaXMgbWVhc3VyZWQgQUZUIOKGkiBGV0QgaW4gY2Fub25pY2FsIG1pbGxpbWV0ZXJzLiBUaGlzIHR5cGUgaW1wbGVtZW50cyBbU2VnbWVudF0uCiAqCiAqIEJhY2stY29tcGF0OgogKiAtIE9sZGVyIHNhdmVzIG1heSBvbmx5IHByb3ZpZGUgW3BpdGNoTW1dIChtZXRyaWMpLgogKiAtIE5ld2VyIHNhdmVzIG1heSBwcm92aWRlIFt0cGldIChpbXBlcmlhbCkuCiAqIC0gVXNlIFtub3JtYWxpemVkXSBzbyBib3RoIGFyZSBhdmFpbGFibGUgYXQgcnVudGltZSB3aGVuIGVpdGhlciBpcyBwcmVzZW50LgogKgogKiBAcHJvcGVydHkgaWQgU3RhYmxlIGlkZW50aWZpZXIgZm9yIHRoaXMgc2VnbWVudC4KICogQHByb3BlcnR5IHN0YXJ0RnJvbUFmdE1tIFdoZXJlIHRoZSB0aHJlYWRlZCBzZWN0aW9uIHN0YXJ0cyAoZnJvbSBBRlQgdG93YXJkIEZXRCkuCiAqIEBwcm9wZXJ0eSBtYWpvckRpYU1tIE1ham9yIGRpYW1ldGVyIG9mIHRoZSB0aHJlYWQgKG91dGVyKS4KICogQHByb3BlcnR5IHBpdGNoTW0gVGhyZWFkIHBpdGNoIChkaXN0YW5jZSBwZXIgdHVybikgaW4gKiptbS90dXJuKiouIE1heSBiZSAwIGluIGxlZ2FjeSBmaWxlcy4KICogQHByb3BlcnR5IGxlbmd0aE1tIEF4aWFsIGxlbmd0aCBvZiB0aGUgdGhyZWFkZWQgc2VjdGlvbi4KICogQHByb3BlcnR5IGV4Y2x1ZGVGcm9tT0FMIElmIHRydWUsIHRoaXMgdGhyZWFkIGlzICoqZXhjbHVkZWQqKiBmcm9tIG92ZXJhbGwtbGVuZ3RoIGNhbGN1bGF0aW9ucwogKiAgICAgICAgICAgICAgICAgICAgICAgICAgKGJ1dCBzdGlsbCByZW5kZXJzIGluIHRoZSBwcmV2aWV3L1BERikuIFBvc2l0aW9uIGlzIGZpeGVkIGF0IHRoZSBzaGFmdAogKiAgICAgICAgICAgICAgICAgICAgICAgICAgZW5kIGRldGVybWluZWQgYnkgW2lzQWZ0RW5kXS4KICogQHByb3BlcnR5IGlzQWZ0RW5kIFdoZW4gW2V4Y2x1ZGVGcm9tT0FMXSBpcyB0cnVlOiB0cnVlID0gdGhyZWFkIHNpdHMgYXQgdGhlIEFGVCBlbmQgKHN0YXJ0ID0gMCksCiAqICAgICAgICAgICAgICAgICAgICBmYWxzZSA9IEZXRCBlbmQgKHN0YXJ0ID0gT0FMIOKIkiBsZW5ndGgpLiBJZ25vcmVkIHdoZW4gaW5jbHVkZWQgaW4gT0FMLgogKiBAcHJvcGVydHkgdHBpIE9wdGlvbmFsIHRocmVhZHMtcGVyLWluY2ggKGltcGVyaWFsKS4gUHJlZmVycmVkIHdoZW4gc2V0OyBzZWUgW25vcm1hbGl6ZWRdLgogKiBAcHJvcGVydHkgbWV0cmljRGVzaWduYXRpb24gT3B0aW9uYWwgSVNPIG1ldHJpYyBkZXNpZ25hdGlvbiBhdXRob3JlZCBieSB0aGUgdXNlciAoZS5nLgogKiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgYE0yMMOXMi41YCkuIFdoZW4gcHJlc2VudCB0aGUgdGhyZWFkIGlzIG1ldHJpYy1tb2RlOiBpdHMgcHJpbnRlZAogKiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgc3BlYyBpcyB0aGUgZGVzaWduYXRpb24gdmVyYmF0aW0gYW5kIGl0cyBlZmZlY3RpdmUgZGlzcGxheSB1bml0IGlzCiAqICAgICAgICAgICAgICAgICAgICAgICAgICAgICBtbS4gQ2Fub25pY2FsIGdlb21ldHJ5IHN0YXlzIGluIFttYWpvckRpYU1tXS9bcGl0Y2hNbV0gKHBhcnNlZAogKiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgZnJvbSB0aGUgZGVzaWduYXRpb24gYXQgZW50cnksIG5ldmVyIHJlLWRlcml2ZWQgaGVyZSDigJQgZ29sZGVuIHJ1bGUpLgogKiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgU2VlIFtjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsLlRocmVhZERlc2lnbmF0aW9uXS4KICogQHByb3BlcnR5IHNob3dOYW1lT25EcmF3aW5nIFdoZXRoZXIgdGhpcyB0aHJlYWQncyBuYW1lIHByaW50cyBhcyBhIGNvbXBvbmVudCBsYWJlbCB1bmRlciB0aGUKICogICAgICAgICAgICAgICAgICAgICAgICAgICAgIHNjaGVtYXRpYy4gVHJpLXN0YXRlLCBkcmF3LW9ubHkg4oCUIG1pcnJvcnMKICogICAgICAgICAgICAgICAgICAgICAgICAgICAgIFtjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5tb2RlbC5Cb2R5LnNob3dOYW1lT25EcmF3aW5nXTogYG51bGxgCiAqICAgICAgICAgICAgICAgICAgICAgICAgICAgICAoZGVmYXVsdCkgZm9sbG93cyB0aGUgU2V0dGluZ3Mgc3dpdGNoLCBleHBsaWNpdCBgdHJ1ZWAvYGZhbHNlYAogKiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgb3ZlcnJpZGVzIGl0IGVpdGhlciB3YXk7IG5ldmVyIHJld3JpdGVzIFtsYWJlbF0gb3IgZ2VvbWV0cnkuCiAqIEBwcm9wZXJ0eSByZWxpZWZMZW5NbSBBeGlhbCBsZW5ndGggb2YgdGhlIHRocmVhZCBSRUxJRUYg4oCUIHRoZSBwbGFpbiBncm9vdmUgdHVybmVkIGJlbG93IHRoZQogKiAgICAgICAgICAgICAgICAgICAgICAgdGhyZWFkJ3Mgcm9vdCBhdCB0aGUgZW5kIHdoZXJlIHRoZSB0aHJlYWQgcnVucyB1cCB0byBpdHMgc2hvdWxkZXIgKG9uIGEKICogICAgICAgICAgICAgICAgICAgICAgIHByb3BlbGxlciBzaGFmdCwgdGhlIHRhcGVyJ3MgUy5FLlQuKSwgc28gdGhlIHRvb2wgY2FuIHJ1biBvdXQgYW5kIHRoZSBudXQKICogICAgICAgICAgICAgICAgICAgICAgIHNlYXRzIGFnYWluc3QgdGhlIHNob3VsZGVyLiBUaGUgcmVsaWVmIGlzIFBBUlQgb2YgdGhlIHN0b3JlZCBzcGFuOiB0aGUKICogICAgICAgICAgICAgICAgICAgICAgIFtyZWxpZWZMZW5NbV0gYXQgdGhlIHJlbGllZiBlbmQgaXMgZ3Jvb3ZlLCB0aGUgcmVzdCBpcyB0aHJlYWRlZC4gQWRkaW5nCiAqICAgICAgICAgICAgICAgICAgICAgICBvbmUgbW92ZXMgbm90aGluZyDigJQgW3N0YXJ0RnJvbUFmdE1tXS9bbGVuZ3RoTW1dIGFyZSB1bnRvdWNoZWQuIFN0b3JlZAogKiAgICAgICAgICAgICAgICAgICAgICAgdmVyYmF0aW07IGAwYCAodGhlIGRlZmF1bHQsIGFuZCBldmVyeSBkb2N1bWVudCBzYXZlZCBiZWZvcmUgdGhlIGZpZWxkKQogKiAgICAgICAgICAgICAgICAgICAgICAgbWVhbnMgbm8gcmVsaWVmLgogKiBAcHJvcGVydHkgcmVsaWVmRGlhTW0gRGlhbWV0ZXIgb2YgdGhlIHJlbGllZiBncm9vdmUsIHN0b3JlZCB2ZXJiYXRpbS4gQSB2YWx1ZSBhdCBvciBhYm92ZQogKiAgICAgICAgICAgICAgICAgICAgICAgW21ham9yRGlhTW1dIGlzIGtlcHQgYXMgdHlwZWQgYW5kIGZsYWdnZWQgYnkgYW4gYWR2aXNvcnk7IHRoZSBkcmF3aW5nCiAqICAgICAgICAgICAgICAgICAgICAgICBjbGFtcHMgaXQgYmVsb3cgdGhlIG1ham9yIGRpYW1ldGVyIHdoZXJlIGl0IGlzIERSQVdOCiAqICAgICAgICAgICAgICAgICAgICAgICAoYGdlb20vVGhyZWFkUmVsaWVmTWF0aC5rdGApLgogKiBAcHJvcGVydHkgcmVsaWVmQXRBZnQgV2hpY2ggZW5kIG9mIHRoZSB0aHJlYWQgY2FycmllcyB0aGUgcmVsaWVmOiBgdHJ1ZWAgPSBpdHMgQUZUIGVuZCwgYGZhbHNlYAogKiAgICAgICAgICAgICAgICAgICAgICAgPSBpdHMgRldEIGVuZC4gVGhlIGF1dGhvcmluZyBzdXJmYWNlcyBzZWVkIGl0IGZyb20KICogICAgICAgICAgICAgICAgICAgICAgIFtzdWdnZXN0ZWRUaHJlYWRSZWxpZWZBdEFmdF0gd2hlbiB0aGUgcmVsaWVmIGlzIHN3aXRjaGVkIG9uOyB0aGUgc3RvcmVkCiAqICAgICAgICAgICAgICAgICAgICAgICBkZWZhdWx0IG9ubHkgbWF0dGVycyBvbmNlIGEgcmVsaWVmIGxlbmd0aCBpcyBzZXQuCiAqCiAqIEEgdGhyZWFkIGhhcyBhIHJlbGllZiBleGFjdGx5IHdoZW4gW2hhc1JlbGllZl0g4oCUIGxlbmd0aCBhbmQgZGlhbWV0ZXIgYm90aCA+IDAuIFRoZXJlIGlzIG5vCiAqIHN0b3JlZCBmbGFnICh0aGUgY2FwdHVyZWQta2V5d2F5IHBvc3R1cmU6IGNhcHR1cmVkIOKHlCBpbnNldCA+IDApLgogKgogKiBJbnZhcmlhbnRzOgogKiAtIEFsbCBkaXN0YW5jZXMgYXJlIOKJpSAwLgogKiAtIFtsZW5ndGhNbV0gPiAwIHRvIHByb2R1Y2UgdmlzaWJsZSBvdXRwdXQuCiAqLwpAU2VyaWFsaXphYmxlCkBPcHRJbihFeHBlcmltZW50YWxTZXJpYWxpemF0aW9uQXBpOjpjbGFzcykKZGF0YSBjbGFzcyBUaHJlYWRzKAogICAgb3ZlcnJpZGUgdmFsIGlkOiBTdHJpbmcgPSByYW5kb21VdWlkU3RyaW5nKCksCiAgICBvdmVycmlkZSB2YWwgc3RhcnRGcm9tQWZ0TW06IEZsb2F0ID0gMGYsCiAgICB2YWwgbWFqb3JEaWFNbTogRmxvYXQgPSAwZiwKICAgIHZhbCBwaXRjaE1tOiBGbG9hdCA9IDBmLAogICAgb3ZlcnJpZGUgdmFsIGxlbmd0aE1tOiBGbG9hdCA9IDBmLAogICAgQEpzb25OYW1lcygiZXhjbHVkZUZyb21PQUwiLCAiZXhjbHVkZUZyb21PYWwiLCAiZXhjbHVkZV9mcm9tX29hbCIpCiAgICB2YWwgZXhjbHVkZUZyb21PQUw6IEJvb2xlYW4gPSBmYWxzZSwKICAgIHZhbCBpc0FmdEVuZDogQm9vbGVhbiA9IHRydWUsCiAgICB2YWwgdHBpOiBGbG9hdD8gPSBudWxsLAogICAgQEpzb25OYW1lcygibWV0cmljRGVzaWduYXRpb24iLCAibWV0cmljX2Rlc2lnbmF0aW9uIikKICAgIHZhbCBtZXRyaWNEZXNpZ25hdGlvbjogU3RyaW5nPyA9IG51bGwsCiAgICAvKiogT3B0aW9uYWwgdXNlci1kZWZpbmVkIGxhYmVsIGZvciBkaXNwbGF5IChub3QgdXNlZCBmb3IgZ2VvbWV0cnkpLiAqLwogICAgdmFsIGxhYmVsOiBTdHJpbmc/ID0gbnVsbCwKICAgIHZhbCBzaG93TmFtZU9uRHJhd2luZzogQm9vbGVhbj8gPSBudWxsLAogICAgdmFsIHJlbGllZkxlbk1tOiBGbG9hdCA9IDBmLAogICAgdmFsIHJlbGllZkRpYU1tOiBGbG9hdCA9IDBmLAogICAgdmFsIHJlbGllZkF0QWZ0OiBCb29sZWFuID0gZmFsc2UsCikgOiBTZWdtZW50IHsKCiAgICAvKiogVHJ1ZSB3aGVuIHRoaXMgdGhyZWFkIGNhcnJpZXMgYSByZWxpZWYgZ3Jvb3ZlOiBbcmVsaWVmTGVuTW1dIGFuZCBbcmVsaWVmRGlhTW1dIGJvdGggPiAwLiAqLwogICAgdmFsIGhhc1JlbGllZjogQm9vbGVhbiBnZXQoKSA9IHJlbGllZkxlbk1tID4gMGYgJiYgcmVsaWVmRGlhTW0gPiAwZgoKICAgIC8qKgogICAgICogUmV0dXJucyBhIGNvcHkgd2hlcmUgKipib3RoKiogW3BpdGNoTW1dIChtbS90dXJuKSBhbmQgW3RwaV0gKHRocmVhZHMvaW5jaCkgYXJlIHBvcHVsYXRlZAogICAgICogd2hlbmV2ZXIgZWl0aGVyIGlzIHByb3ZpZGVkIGFuZCA+IDAuCiAgICAgKgogICAgICogLSBJZiBvbmx5IFt0cGldIGV4aXN0cywgY29tcHV0ZSBgcGl0Y2hNbSA9IDI1LjQgLyB0cGlgLgogICAgICogLSBJZiBvbmx5IFtwaXRjaE1tXSBleGlzdHMsIGNvbXB1dGUgYHRwaSA9IDI1LjQgLyBwaXRjaE1tYC4KICAgICAqIC0gSWYgbmVpdGhlciBpcyB2YWxpZCwgZmllbGRzIGFyZSBsZWZ0IGFzLWlzLgogICAgICovCiAgICBmdW4gbm9ybWFsaXplZCgpOiBUaHJlYWRzIHsKICAgICAgICB2YWwgcGl0Y2ggPSB3aGVuIHsKICAgICAgICAgICAgcGl0Y2hNbSA+IDBmIC0+IHBpdGNoTW0KICAgICAgICAgICAgKHRwaSA/OiAwZikgPiAwZiAtPiAyNS40ZiAvIHRwaSEhCiAgICAgICAgICAgIGVsc2UgLT4gcGl0Y2hNbQogICAgICAgIH0KICAgICAgICB2YWwgdHBpVmFsID0gd2hlbiB7CiAgICAgICAgICAgICh0cGkgPzogMGYpID4gMGYgLT4gdHBpCiAgICAgICAgICAgIHBpdGNoID4gMGYgICAgICAgLT4gMjUuNGYgLyBwaXRjaAogICAgICAgICAgICBlbHNlICAgICAgICAgICAgIC0+IHRwaQogICAgICAgIH0KICAgICAgICByZXR1cm4gY29weShwaXRjaE1tID0gcGl0Y2gsIHRwaSA9IHRwaVZhbCkKICAgIH0KCn0KCi8qKgogKiBRdWljayBib3VuZHMgdmFsaWRhdGlvbiBmb3IgdGhpcyBzZWdtZW50IGFnYWluc3QgYW4gb3ZlcmFsbCBzaGFmdCBsZW5ndGguCiAqIERvZXMgbm90IGNoZWNrIG92ZXJsYXBzOyB1c2UgYWdncmVnYXRlIGNoZWNrcyBpZiBuZWVkZWQuCiAqLwpmdW4gVGhyZWFkcy5pc1ZhbGlkKG92ZXJhbGxMZW5ndGhNbTogRmxvYXQpOiBCb29sZWFuID0KICAgIGlzV2l0aGluKG92ZXJhbGxMZW5ndGhNbSkgJiYKICAgICAgICBtYWpvckRpYU1tID49IDBmICYmCiAgICAgICAgcGl0Y2hNbSA+PSAwZgoKLyoqIEhvdyBjbG9zZSAobW0pIGEgdGhyZWFkIGVuZCBtdXN0IHNpdCB0byBhIHNoYWZ0IGVuZCB0byBjb3VudCBhcyBBVCB0aGF0IGVuZC4gKi8KcHJpdmF0ZSBjb25zdCB2YWwgVEhSRUFEX0FUX1NIQUZUX0VORF9FUFNfTU0gPSAwLjVmCgovKioKICogVGhlIGVuZCBhIE5FVyB0aHJlYWQgcmVsaWVmIHNob3VsZCBkZWZhdWx0IHRvLiBUaGUgZ3Jvb3ZlIGJlbG9uZ3MgYXQgdGhlIHRocmVhZCdzIElOQk9BUkQgZW5kIOKAlAogKiB0aGUgZW5kIGF3YXkgZnJvbSB0aGUgc2hhZnQgZW5kLCB3aGVyZSB0aGUgdGhyZWFkIHJ1bnMgdXAgdG8gaXRzIHNob3VsZGVyOgogKiAtIGFuIEFGVC1lbmQgdGhyZWFkIChzdGFydCDiiYggMCwgb3IgZXhjbHVkZWQgZnJvbSBPQUwgd2l0aCBbaXNBZnRFbmRdKSDihpIgYGZhbHNlYCwgdGhlIHJlbGllZiBhdAogKiAgIGl0cyBGV0QgZW5kLCBhZ2FpbnN0IHRoZSBTLkUuVC47CiAqIC0gYSBGV0QtZW5kIHRocmVhZCAoZW5kIOKJiCBbb3ZlcmFsbExlbmd0aE1tXSwgb3IgZXhjbHVkZWQgd2l0aCBgIWlzQWZ0RW5kYCkg4oaSIGB0cnVlYDsKICogLSBhIG1pZC1zaGFmdCB0aHJlYWQg4oaSIGBmYWxzZWAuCiAqCiAqIEEgc3VnZ2VzdGlvbiwgbmV2ZXIgYSBydWxlOiB0aGUgQWRkIGRpYWxvZyBmb2xsb3dzIGl0IGxpdmUgdW50aWwgaXRzIGVuZCBjaGlwcyBhcmUgdGFwcGVkLAogKiBhbmQgYSBzdG9yZWQgcmVsaWVmIGZvbGxvd3MgaXQgYWNyb3NzIGEgY2hhbmdlIG9mIHRoZSB0aHJlYWQncyBwb3NpdGlvbiBvbmx5IHdoaWxlIGl0IHN0aWxsCiAqIHNpdHMgd2hlcmUgdGhlIHN1Z2dlc3Rpb24gcHV0IGl0IChbd2l0aFJlbGllZkVuZEZvbGxvd2luZ10pLiBBIHJlbGllZiBwdXQgYXQgdGhlIG90aGVyIGVuZCBpcwogKiBuZXZlciBtb3ZlZC4KICovCmZ1biBzdWdnZXN0ZWRUaHJlYWRSZWxpZWZBdEFmdCgKICAgIHN0YXJ0RnJvbUFmdE1tOiBGbG9hdCwKICAgIGxlbmd0aE1tOiBGbG9hdCwKICAgIGV4Y2x1ZGVGcm9tT0FMOiBCb29sZWFuLAogICAgaXNBZnRFbmQ6IEJvb2xlYW4sCiAgICBvdmVyYWxsTGVuZ3RoTW06IEZsb2F0LAopOiBCb29sZWFuIHsKICAgIGlmIChleGNsdWRlRnJvbU9BTCkgcmV0dXJuICFpc0FmdEVuZAogICAgaWYgKHN0YXJ0RnJvbUFmdE1tIDw9IFRIUkVBRF9BVF9TSEFGVF9FTkRfRVBTX01NKSByZXR1cm4gZmFsc2UKICAgIGlmIChvdmVyYWxsTGVuZ3RoTW0gPiAwZiAmJiBzdGFydEZyb21BZnRNbSArIGxlbmd0aE1tID49IG92ZXJhbGxMZW5ndGhNbSAtIFRIUkVBRF9BVF9TSEFGVF9FTkRfRVBTX01NKSByZXR1cm4gdHJ1ZQogICAgcmV0dXJuIGZhbHNlCn0KCi8qKgogKiBUaGlzIHRocmVhZCBhZnRlciBhIGNoYW5nZSBvZiBwb3NpdGlvbiAoaXRzICJUaHJlYWQgZW5kIiBvciBpdHMgT0FMIGluY2x1c2lvbikgdGhhdCBtb3ZlZCBpdAogKiBmcm9tIFtiZWZvcmVdOiBhIHJlbGllZiBzdGlsbCBzaXR0aW5nIGF0IHRoZSBlbmQgW3N1Z2dlc3RlZFRocmVhZFJlbGllZkF0QWZ0XSBwaWNrZWQgZm9yCiAqIFtiZWZvcmVdIGZvbGxvd3MgdG8gdGhlIGVuZCBpdCBwaWNrcyBub3csIHNvIGEgZ3Jvb3ZlIHBsYWNlZCBhdCB0aGUgaW5ib2FyZCBlbmQgc3RheXMgaW5ib2FyZAogKiB3aGVuIHRoZSB0aHJlYWQgY2hhbmdlcyBlbmRzIChvbi1kZXZpY2UgcmVwb3J0OiBzd2l0Y2hpbmcgdGhlIHRocmVhZCdzIGVuZCBsZWZ0IHRoZSByZWxpZWYgb24KICogdGhlIHNoYWZ0LWVuZCBzaWRlKS4gVGhlIHN0b3JlZCBgcmVsaWVmQXRBZnRgIGlzIGFuIGFic29sdXRlIEFGVC9GV0QsIHdoaWNoIGlzIHdoeSBhIG1vdmUgaGFzCiAqIHRvIGNhcnJ5IGl0LgogKgogKiBBIHJlbGllZiBhdCB0aGUgT1RIRVIgZW5kIOKAlCBkZWxpYmVyYXRlbHkgcHV0IHdoZXJlIHRoZSBzdWdnZXN0aW9uIHdvdWxkIG5vdCDigJQgaXMgbGVmdCBhbG9uZSwKICogYXMgaXMgYSB0aHJlYWQgd2l0aCBubyByZWxpZWYgb3IgYSBtb3ZlIHRoYXQgbGVhdmVzIHRoZSBzdWdnZXN0aW9uIHdoZXJlIGl0IHdhcy4gTGVuZ3RoIGFuZCDDmAogKiBuZXZlciBjaGFuZ2UuCiAqCiAqIFtiZWZvcmVPdmVyYWxsTGVuZ3RoTW1dIGlzIHRoZSBPQUwgW2JlZm9yZV0gc2F0IGluIOKAlCBkaWZmZXJlbnQgZnJvbSBbb3ZlcmFsbExlbmd0aE1tXSBvbmx5IHdoZW4KICogdGhlIHNhbWUgc3RlcCBjaGFuZ2VkIHRoZSBzaGFmdCBsZW5ndGggKHRoZSBPQUwgaW5jbHVzaW9uIHByb21wdCdzIFNob3J0ZW4vTGVuZ3RoZW4pLCBzbyB0aGUKICogb2xkIHN1Z2dlc3Rpb24gaXMgcmVhZCBhZ2FpbnN0IHRoZSBzaGFmdCB0aGUgdGhyZWFkIHdhcyBhY3R1YWxseSBvbi4KICovCmZ1biBUaHJlYWRzLndpdGhSZWxpZWZFbmRGb2xsb3dpbmcoCiAgICBiZWZvcmU6IFRocmVhZHMsCiAgICBvdmVyYWxsTGVuZ3RoTW06IEZsb2F0LAogICAgYmVmb3JlT3ZlcmFsbExlbmd0aE1tOiBGbG9hdCA9IG92ZXJhbGxMZW5ndGhNbSwKKTogVGhyZWFkcyB7CiAgICBpZiAocmVsaWVmTGVuTW0gPD0gMGYpIHJldHVybiB0aGlzCiAgICB2YWwgd2FzID0gc3VnZ2VzdGVkVGhyZWFkUmVsaWVmQXRBZnQoCiAgICAgICAgYmVmb3JlLnN0YXJ0RnJvbUFmdE1tLCBiZWZvcmUubGVuZ3RoTW0sIGJlZm9yZS5leGNsdWRlRnJvbU9BTCwgYmVmb3JlLmlzQWZ0RW5kLCBiZWZvcmVPdmVyYWxsTGVuZ3RoTW0sCiAgICApCiAgICB2YWwgbm93ID0gc3VnZ2VzdGVkVGhyZWFkUmVsaWVmQXRBZnQoc3RhcnRGcm9tQWZ0TW0sIGxlbmd0aE1tLCBleGNsdWRlRnJvbU9BTCwgaXNBZnRFbmQsIG92ZXJhbGxMZW5ndGhNbSkKICAgIHJldHVybiBpZiAocmVsaWVmQXRBZnQgPT0gd2FzICYmIHdhcyAhPSBub3cpIGNvcHkocmVsaWVmQXRBZnQgPSBub3cpIGVsc2UgdGhpcwp9Cg==
+// shared/src/commonMain/kotlin/com/android/shaftschematic/model/Threads.kt
+package com.android.shaftschematic.model
+
+import kotlinx.serialization.Serializable
+import kotlinx.serialization.ExperimentalSerializationApi
+import kotlinx.serialization.json.JsonNames
+import com.android.shaftschematic.util.randomUuidString
+
+/**
+ * External thread specification on the shaft.
+ *
+ * Units: **mm** (millimeters).
+ *
+ * Geometry is measured AFT → FWD in canonical millimeters. This type implements [Segment].
+ *
+ * Back-compat:
+ * - Older saves may only provide [pitchMm] (metric).
+ * - Newer saves may provide [tpi] (imperial).
+ * - Use [normalized] so both are available at runtime when either is present.
+ *
+ * @property id Stable identifier for this segment.
+ * @property startFromAftMm Where the threaded section starts (from AFT toward FWD).
+ * @property majorDiaMm Major diameter of the thread (outer).
+ * @property pitchMm Thread pitch (distance per turn) in **mm/turn**. May be 0 in legacy files.
+ * @property lengthMm Axial length of the threaded section.
+ * @property excludeFromOAL If true, this thread is **excluded** from overall-length calculations
+ *                          (but still renders in the preview/PDF). Position is fixed at the shaft
+ *                          end determined by [isAftEnd].
+ * @property isAftEnd When [excludeFromOAL] is true: true = thread sits at the AFT end (start = 0),
+ *                    false = FWD end (start = OAL − length). Ignored when included in OAL.
+ * @property tpi Optional threads-per-inch (imperial). Preferred when set; see [normalized].
+ * @property metricDesignation Optional ISO metric designation authored by the user (e.g.
+ *                             `M20×2.5`). When present the thread is metric-mode: its printed
+ *                             spec is the designation verbatim and its effective display unit is
+ *                             mm. Canonical geometry stays in [majorDiaMm]/[pitchMm] (parsed
+ *                             from the designation at entry, never re-derived here — golden rule).
+ *                             See [com.android.shaftschematic.util.ThreadDesignation].
+ * @property showNameOnDrawing Whether this thread's name prints as a component label under the
+ *                             schematic. Tri-state, draw-only — mirrors
+ *                             [com.android.shaftschematic.model.Body.showNameOnDrawing]: `null`
+ *                             (default) follows the Settings switch, explicit `true`/`false`
+ *                             overrides it either way; never rewrites [label] or geometry.
+ * @property reliefLenMm Axial length of the thread RELIEF — the plain groove turned below the
+ *                       thread's root at the end where the thread runs up to its shoulder (on a
+ *                       propeller shaft, the taper's S.E.T.), so the tool can run out and the nut
+ *                       seats against the shoulder. The relief is PART of the stored span: the
+ *                       [reliefLenMm] at the relief end is groove, the rest is threaded. Adding
+ *                       one moves nothing — [startFromAftMm]/[lengthMm] are untouched. Stored
+ *                       verbatim; `0` (the default, and every document saved before the field)
+ *                       means no relief.
+ * @property reliefDiaMm Diameter of the relief groove, stored verbatim. A value at or above
+ *                       [majorDiaMm] is kept as typed and flagged by an advisory; the drawing
+ *                       clamps it below the major diameter where it is DRAWN
+ *                       (`geom/ThreadReliefMath.kt`).
+ * @property reliefAtAft Which end of the thread carries the relief: `true` = its AFT end, `false`
+ *                       = its FWD end. The authoring surfaces seed it from
+ *                       [suggestedThreadReliefAtAft] when the relief is switched on; the stored
+ *                       default only matters once a relief length is set.
+ *
+ * A thread has a relief exactly when [hasRelief] — length and diameter both > 0. There is no
+ * stored flag (the captured-keyway posture: captured ⇔ inset > 0).
+ *
+ * Invariants:
+ * - All distances are ≥ 0.
+ * - [lengthMm] > 0 to produce visible output.
+ */
+@Serializable
+@OptIn(ExperimentalSerializationApi::class)
+data class Threads(
+    override val id: String = randomUuidString(),
+    override val startFromAftMm: Float = 0f,
+    val majorDiaMm: Float = 0f,
+    val pitchMm: Float = 0f,
+    override val lengthMm: Float = 0f,
+    @JsonNames("excludeFromOAL", "excludeFromOal", "exclude_from_oal")
+    val excludeFromOAL: Boolean = false,
+    val isAftEnd: Boolean = true,
+    val tpi: Float? = null,
+    @JsonNames("metricDesignation", "metric_designation")
+    val metricDesignation: String? = null,
+    /** Optional user-defined label for display (not used for geometry). */
+    val label: String? = null,
+    val showNameOnDrawing: Boolean? = null,
+    val reliefLenMm: Float = 0f,
+    val reliefDiaMm: Float = 0f,
+    val reliefAtAft: Boolean = false,
+) : Segment {
+
+    /** True when this thread carries a relief groove: [reliefLenMm] and [reliefDiaMm] both > 0. */
+    val hasRelief: Boolean get() = reliefLenMm > 0f && reliefDiaMm > 0f
+
+    /**
+     * Returns a copy where **both** [pitchMm] (mm/turn) and [tpi] (threads/inch) are populated
+     * whenever either is provided and > 0.
+     *
+     * - If only [tpi] exists, compute `pitchMm = 25.4 / tpi`.
+     * - If only [pitchMm] exists, compute `tpi = 25.4 / pitchMm`.
+     * - If neither is valid, fields are left as-is.
+     */
+    fun normalized(): Threads {
+        val pitch = when {
+            pitchMm > 0f -> pitchMm
+            (tpi ?: 0f) > 0f -> 25.4f / tpi!!
+            else -> pitchMm
+        }
+        val tpiVal = when {
+            (tpi ?: 0f) > 0f -> tpi
+            pitch > 0f       -> 25.4f / pitch
+            else             -> tpi
+        }
+        return copy(pitchMm = pitch, tpi = tpiVal)
+    }
+
+}
+
+/**
+ * Quick bounds validation for this segment against an overall shaft length.
+ * Does not check overlaps; use aggregate checks if needed.
+ */
+fun Threads.isValid(overallLengthMm: Float): Boolean =
+    isWithin(overallLengthMm) &&
+        majorDiaMm >= 0f &&
+        pitchMm >= 0f
+
+/** How close (mm) a thread end must sit to a shaft end to count as AT that end. */
+private const val THREAD_AT_SHAFT_END_EPS_MM = 0.5f
+
+/**
+ * The end a NEW thread relief should default to. The groove belongs at the thread's INBOARD end —
+ * the end away from the shaft end, where the thread runs up to its shoulder:
+ * - an AFT-end thread (start ≈ 0, or excluded from OAL with [isAftEnd]) → `false`, the relief at
+ *   its FWD end, against the S.E.T.;
+ * - a FWD-end thread (end ≈ [overallLengthMm], or excluded with `!isAftEnd`) → `true`;
+ * - a mid-shaft thread → `false`.
+ *
+ * A suggestion, never a rule: the Add dialog follows it live until its end chips are tapped,
+ * and a stored relief follows it across a change of the thread's position only while it still
+ * sits where the suggestion put it ([withReliefEndFollowing]). A relief put at the other end is
+ * never moved.
+ */
+fun suggestedThreadReliefAtAft(
+    startFromAftMm: Float,
+    lengthMm: Float,
+    excludeFromOAL: Boolean,
+    isAftEnd: Boolean,
+    overallLengthMm: Float,
+): Boolean {
+    if (excludeFromOAL) return !isAftEnd
+    if (startFromAftMm <= THREAD_AT_SHAFT_END_EPS_MM) return false
+    if (overallLengthMm > 0f && startFromAftMm + lengthMm >= overallLengthMm - THREAD_AT_SHAFT_END_EPS_MM) return true
+    return false
+}
+
+/**
+ * This thread after a change of position (its "Thread end" or its OAL inclusion) that moved it
+ * from [before]: a relief still sitting at the end [suggestedThreadReliefAtAft] picked for
+ * [before] follows to the end it picks now, so a groove placed at the inboard end stays inboard
+ * when the thread changes ends (on-device report: switching the thread's end left the relief on
+ * the shaft-end side). The stored `reliefAtAft` is an absolute AFT/FWD, which is why a move has
+ * to carry it.
+ *
+ * A relief at the OTHER end — deliberately put where the suggestion would not — is left alone,
+ * as is a thread with no relief or a move that leaves the suggestion where it was. Length and Ø
+ * never change.
+ *
+ * [beforeOverallLengthMm] is the OAL [before] sat in — different from [overallLengthMm] only when
+ * the same step changed the shaft length (the OAL inclusion prompt's Shorten/Lengthen), so the
+ * old suggestion is read against the shaft the thread was actually on.
+ */
+fun Threads.withReliefEndFollowing(
+    before: Threads,
+    overallLengthMm: Float,
+    beforeOverallLengthMm: Float = overallLengthMm,
+): Threads {
+    if (reliefLenMm <= 0f) return this
+    val was = suggestedThreadReliefAtAft(
+        before.startFromAftMm, before.lengthMm, before.excludeFromOAL, before.isAftEnd, beforeOverallLengthMm,
+    )
+    val now = suggestedThreadReliefAtAft(startFromAftMm, lengthMm, excludeFromOAL, isAftEnd, overallLengthMm)
+    return if (reliefAtAft == was && was != now) copy(reliefAtAft = now) else this
+}

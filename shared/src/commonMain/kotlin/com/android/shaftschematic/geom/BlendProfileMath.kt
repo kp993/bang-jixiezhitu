@@ -1,1 +1,385 @@
-Ly8gZmlsZTogc2hhcmVkL3NyYy9jb21tb25NYWluL2tvdGxpbi9jb20vYW5kcm9pZC9zaGFmdHNjaGVtYXRpYy9nZW9tL0JsZW5kUHJvZmlsZU1hdGgua3QKcGFja2FnZSBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy5nZW9tCgppbXBvcnQgY29tLmFuZHJvaWQuc2hhZnRzY2hlbWF0aWMubW9kZWwuQmxlbmRQcm9maWxlCmltcG9ydCBjb20uYW5kcm9pZC5zaGFmdHNjaGVtYXRpYy51dGlsLmZvcm1hdEZpeGVkVXMKaW1wb3J0IGNvbS5hbmRyb2lkLnNoYWZ0c2NoZW1hdGljLnV0aWwubWF0aFRvUmFkaWFucwppbXBvcnQga290bGluLm1hdGguUEkKaW1wb3J0IGtvdGxpbi5tYXRoLmNvcwppbXBvcnQga290bGluLm1hdGguc2luCmltcG9ydCBrb3RsaW4ubWF0aC50YW4KCi8qKgogKiBCbGVuZFByb2ZpbGVNYXRoIOKAlCB0aGUgZHJhd24gY3VydmUgam9pbmluZyB0d28gcmFkaWkgYWNyb3NzIGFuIGF4aWFsIHNwYW4uCiAqCiAqIEEgKipibGVuZCoqIGlzIGEgbWFjaGluZWQgc21vb3RoIHRyYW5zaXRpb24gYmV0d2VlbiB0d28gZGlhbWV0ZXJzOiBubyBzcXVhcmUgc2hvdWxkZXIsCiAqIG5vIGRpbWVuc2lvbmVkIHRhcGVyIHJhdGUuIEl0IGNhcnJpZXMgbm8gZGltZW5zaW9uIHJhaWwgYW5kIG5vIGZvb3RlciByb3csIGFuZCBub3RoaW5nCiAqIGhlcmUgbWF5IGZlZWQgYSBwcmludGVkIG51bWJlcjogYW4gQW5nbGUtbW9kZSBmYWNlJ3MgY2FsbG91dHMgcHJpbnQgdGhlIFNUT1JFRCBhbmdsZSBhbmQKICogY29ybmVyIHJhZGl1cywgbmV2ZXIgYW55dGhpbmcgbWVhc3VyZWQgb2ZmIHRoaXMgZ2VvbWV0cnkgKGEgc2hlZXQncyBheGlhbCBhbmQgZGlhbWV0ZXIKICogc2NhbGVzIGRpZmZlciBhbmQgdGhlIGRyYXduIHdpZHRoIGlzIGZsb29yZWQsIHNvIGEgZHJhd24gc2xvcGUgaXMgbm90IHRoZSB0cnVlIGFuZ2xlKS4KICoKICogVGhlIHByaW1pdGl2ZSBpcyBkZWxpYmVyYXRlbHkgZ2VuZXJhbDogImpvaW4gcmFkaXVzIEEgdG8gcmFkaXVzIEIgb3ZlciBgW3gwLCB4MV1gIiwKICogZXhwcmVzc2VkIGluIGAoeCwgcmFkaXVzKWAgcG9pbnRzIGxpa2UgW0tleXdheVNpbGhvdWV0dGVQb2ludF0gYW5kIFtTdXJmYWNlUG9pbnRdLiBUaGUKICogc2FtZSBjYWxsIHNlcnZlcyBhIGJvZHkncyBibGVuZGVkIGZhY2UsIGEgbGluZXIgc2hvdWxkZXIgZmlsbGV0LCBhbmQgYW4gdW5kZXJjdXQgZW5kCiAqIHJhZGl1czsgb25seSB0aGUgY2FsbGVyJ3MgY2hvaWNlIG9mIHRoZSB0d28gcmFkaWkgZGlmZmVycy4KICoKICogUHVyZSBhbmQgYW5kcm9pZC1mcmVlIChnZW9tIHBvc3R1cmUpOiBgcGRmYCBhbmQgYHVpYCBtYXkgZGVwZW5kIG9uIHRoaXMsIG5ldmVyIHRoZQogKiByZXZlcnNlLiBVbml0LXRlc3RlZCBvbiBhIHBsYWluIEpWTSAoYEJsZW5kUHJvZmlsZU1hdGhUZXN0YCkuCiAqLwoKLyoqCiAqIEZyYWN0aW9uIG9mIHRoZSBzcGFuIGVhc2VkIGF0IHRoZSBhZnQgZW5kLCBnaXZlbiB3aGljaCBlbmQgY2FycmllcyB0aGUgbGFyZ2VyIHJhZGl1cy4KICoKICogRWFjaCBwcmVzZXQgaXMgb25lIGAoZWFzZUFmdCwgZWFzZUZ3ZClgIHBhaXIgaGFuZGVkIHRvIFtibGVuZFJhZGl1c0ZyYWNdIOKAlCB0aGUgZnJhY3Rpb24KICogb2YgdGhlIHNwYW4gc3BlbnQgZWFzaW5nIGF0IGVhY2ggZW5kLCB3aXRoIGEgc3RyYWlnaHQgcmFtcCBiZXR3ZWVuLiBBIGZ1bGwgZWFzZSBtZWV0cyBpdHMKICogbmVpZ2hib3VyIHdpdGggYSBob3Jpem9udGFsIHRhbmdlbnQgKG5vIGNvcm5lcik7IGEgemVybyBlYXNlIG1lZXRzIGl0IHdpdGggYSBjb3JuZXIuCiAqCiAqIFRoZSBkcmF3biBjdXJ2ZSBpcyBhIEMxIHBhcmFib2xpYyBiaWFyYywgbm90IGEgZGltZW5zaW9uZWQgY2lyY3VsYXIgYXJjIOKAlCBpdCBmaXRzIHRoZQogKiBhdXRob3JlZCBsZW5ndGggYW5kIGRpYW1ldGVyIHN0ZXAgZXhhY3RseSBhdCBldmVyeSBjb21iaW5hdGlvbiwgd2l0aCBubyBkZWdlbmVyYXRlIGNhc2VzCiAqIHRvIGd1YXJkIOKAlCB0aGUgcmlnaHQgdHJhZGUgZm9yIGEgTGVuZ3RoLW1vZGUgYmxlbmQsIHdoaWNoIHByaW50cyBubyB2YWx1ZS4gQSBmYWNlIHRoYXQKICogcHJpbnRzIGEgbWFjaGluaW5nIGNhbGwtb3V0IGlzIGFuIEFuZ2xlLW1vZGUgZmFjZTogYSBzdHJhaWdodCBjb25lIGFuZCBhIFRSVUUgY2lyY3VsYXIKICogY29ybmVyIHJhZGl1cyAoW0NoYW1mZXJTaGFwZV0pLCBub3Qgb25lIG9mIHRoZXNlIHByZXNldHMuCiAqLwpmdW4gQmxlbmRQcm9maWxlLmVhc2VBZnRGcmFjKGxhcmdlckF0QWZ0OiBCb29sZWFuKTogRmxvYXQgPSB3aGVuICh0aGlzKSB7CiAgICBCbGVuZFByb2ZpbGUuT0dFRSAtPiAwLjVmCiAgICBCbGVuZFByb2ZpbGUuRUFTRURfQ09ORSAtPiAwLjI1ZgogICAgQmxlbmRQcm9maWxlLkZJTExFVCAtPiBpZiAobGFyZ2VyQXRBZnQpIDAuNWYgZWxzZSAwZgp9CgovKiogRnJhY3Rpb24gb2YgdGhlIHNwYW4gZWFzZWQgYXQgdGhlIGZ3ZCBlbmQsIGdpdmVuIHdoaWNoIGVuZCBjYXJyaWVzIHRoZSBsYXJnZXIgcmFkaXVzLiAqLwpmdW4gQmxlbmRQcm9maWxlLmVhc2VGd2RGcmFjKGxhcmdlckF0QWZ0OiBCb29sZWFuKTogRmxvYXQgPSB3aGVuICh0aGlzKSB7CiAgICBCbGVuZFByb2ZpbGUuT0dFRSAtPiAwLjVmCiAgICBCbGVuZFByb2ZpbGUuRUFTRURfQ09ORSAtPiAwLjI1ZgogICAgQmxlbmRQcm9maWxlLkZJTExFVCAtPiBpZiAobGFyZ2VyQXRBZnQpIDBmIGVsc2UgMC41Zgp9CgovKiogUG9pbnRzIHNhbXBsZWQgYWNyb3NzIGEgYmxlbmQgc3Bhbi4gRW5vdWdoIHRoYXQgdGhlIGN1cnZlIHJlYWRzIHNtb290aCBhdCBwcmludCBzY2FsZS4gKi8KY29uc3QgdmFsIEJMRU5EX0NVUlZFX1NURVBTID0gMjQKCi8qKgogKiBOb3JtYWxpemVkIHJhZGl1cyBmcmFjdGlvbiBhdCBbdF0g4oiIIGBbMCwgMV1gIGZvciBhIHRyYW5zaXRpb24gZWFzaW5nIG92ZXIgW2Vhc2VTdGFydF0KICogb2YgdGhlIHNwYW4gYXQgdGhlIHN0YXJ0IGFuZCBbZWFzZUVuZF0gYXQgdGhlIGVuZC4KICoKICogUmV0dXJucyAwIGF0IGB0ID0gMGAgYW5kIDEgYXQgYHQgPSAxYCwgc3RyaWN0bHkgbm9uLWRlY3JlYXNpbmcgYmV0d2Vlbi4gVGhlIG1pZGRsZSBydW5zCiAqIGF0IGEgY29uc3RhbnQgc2xvcGUgYG1gOyBlYWNoIGVhc2UgaXMgdGhlIHBhcmFib2xhIHRoYXQgY2FycmllcyB0aGUgc2xvcGUgYmV0d2VlbiAwIGFuZAogKiBgbWAsIHNvIHRoZSBqb2luIGlzIEPCuSBhbmQgdGhlIGVhc2VkIGVuZCBtZWV0cyBpdHMgbmVpZ2hib3VyIHdpdGggYSBob3Jpem9udGFsIHRhbmdlbnQuCiAqIFNvbHZpbmcgYG3Ct2EvMiArIG3CtygxIOKIkiBhIOKIkiBiKSArIG3Ct2IvMiA9IDFgIGdpdmVzIGBtID0gMSAvICgxIOKIkiAoYSArIGIpIC8gMilgLCB3aGljaCBpcwogKiB3aHkgYSBmdWxsIGAwLjUgLyAwLjVgIGVhc2UgaXMgZXhhY3RseSBhIHN5bW1ldHJpYyBwYXJhYm9saWMgUyB3aXRoIGBtID0gMmAuCiAqCiAqIFtlYXNlU3RhcnRdIGFuZCBbZWFzZUVuZF0gYXJlIGNsYW1wZWQgaW50byBgWzAsIDFdYCBhbmQgc2NhbGVkIGRvd24gdG9nZXRoZXIgaWYgdGhleQogKiB3b3VsZCBzdW0gcGFzdCAxLCBzbyBubyBjYWxsZXIgY2FuIHByb2R1Y2UgYSBkaXNjb250aW51b3VzIGN1cnZlLgogKi8KZnVuIGJsZW5kUmFkaXVzRnJhYyh0OiBGbG9hdCwgZWFzZVN0YXJ0OiBGbG9hdCwgZWFzZUVuZDogRmxvYXQpOiBGbG9hdCB7CiAgICB2YWwgdGMgPSB0LmNvZXJjZUluKDBmLCAxZikKICAgIHZhciBhID0gZWFzZVN0YXJ0LmNvZXJjZUluKDBmLCAxZikKICAgIHZhciBiID0gZWFzZUVuZC5jb2VyY2VJbigwZiwgMWYpCiAgICB2YWwgc3VtID0gYSArIGIKICAgIGlmIChzdW0gPiAxZikgeyBhIC89IHN1bTsgYiAvPSBzdW0gfQoKICAgIHZhbCBtID0gMWYgLyAoMWYgLSAoYSArIGIpIC8gMmYpCiAgICByZXR1cm4gd2hlbiB7CiAgICAgICAgLy8gTGVhZGluZyBlYXNlOiBzbG9wZSByYW1wcyAwIOKGkiBtIG92ZXIgWzAsIGFdLgogICAgICAgIGEgPiAwZiAmJiB0YyA8IGEgLT4gbSAqIHRjICogdGMgLyAoMmYgKiBhKQogICAgICAgIC8vIFRyYWlsaW5nIGVhc2U6IHNsb3BlIHJhbXBzIG0g4oaSIDAgb3ZlciBbMSAtIGIsIDFdLCBtZWFzdXJlZCBiYWNrIGZyb20gdGhlIGVuZC4KICAgICAgICBiID4gMGYgJiYgdGMgPiAxZiAtIGIgLT4gewogICAgICAgICAgICB2YWwgdSA9ICgxZiAtIHRjKSAvIGIKICAgICAgICAgICAgMWYgLSBtICogYiAqIHUgKiB1IC8gMmYKICAgICAgICB9CiAgICAgICAgLy8gU3RyYWlnaHQgbWlkZGxlLgogICAgICAgIGVsc2UgLT4gbSAqIGEgLyAyZiArIG0gKiAodGMgLSBhKQogICAgfQp9CgovKioKICogVGhlIGJsZW5kJ3Mgc3VyZmFjZSBwb2x5bGluZSBvdmVyIGBbeDBNbSwgeDFNbV1gLCBydW5uaW5nIFtyYWRpdXMwTW1dIOKGkiBbcmFkaXVzMU1tXS4KICoKICogUG9pbnRzIGFyZSBhZnQg4oaSIGZ3ZCwgYm90aCBlbmRwb2ludHMgaW5jbHVkZWQuIEFuIGVhc2VkIFtwcm9maWxlXSBzYW1wbGVzIGBbc3RlcHNdICsgMWAgb2YKICogdGhlbTsgYSBbY2hhbWZlcl0gKGFuIEFuZ2xlLW1vZGUgZmFjZSkgeWllbGRzIGl0cyBvd24gdmVydGljZXMgaW5zdGVhZCDigJQgdGhlIGNvbmUncyBlbmRzIGFuZAogKiB0aGUgY29ybmVyIHJhZGl1cydzIGFyYyBzYW1wbGVzIChbYmxlbmRGcmFjUG9pbnRzXSkuIEEgZGVnZW5lcmF0ZSBzcGFuIG9yIGFuIGVxdWFsLXJhZGl1cyBwYWlyCiAqIHlpZWxkcyB0aGUgdHdvIGVuZHBvaW50cyBvbmx5IOKAlCB0aGVyZSBpcyBubyBzdGVwIHRvIGJsZW5kLCBzbyBjYWxsZXJzIGRyYXcgbm90aGluZy4KICovCmZ1biBibGVuZFBvbHlsaW5lKAogICAgeDBNbTogRmxvYXQsCiAgICB4MU1tOiBGbG9hdCwKICAgIHJhZGl1czBNbTogRmxvYXQsCiAgICByYWRpdXMxTW06IEZsb2F0LAogICAgcHJvZmlsZTogQmxlbmRQcm9maWxlLAogICAgc3RlcHM6IEludCA9IEJMRU5EX0NVUlZFX1NURVBTLAogICAgY2hhbWZlcjogQ2hhbWZlclNoYXBlPyA9IG51bGwsCik6IExpc3Q8U3VyZmFjZVBvaW50PiB7CiAgICB2YWwgc3BhbiA9IHgxTW0gLSB4ME1tCiAgICB2YWwgZHJvcCA9IHJhZGl1czFNbSAtIHJhZGl1czBNbQogICAgaWYgKHNwYW4gPD0gMGYgfHwgZHJvcCA9PSAwZiB8fCBzdGVwcyA8IDEpIHsKICAgICAgICByZXR1cm4gbGlzdE9mKFN1cmZhY2VQb2ludCh4ME1tLCByYWRpdXMwTW0gKiAyZiksIFN1cmZhY2VQb2ludCh4MU1tLCByYWRpdXMxTW0gKiAyZikpCiAgICB9CiAgICByZXR1cm4gYmxlbmRGcmFjUG9pbnRzKHByb2ZpbGUsIGNoYW1mZXIsIGxhcmdlckF0QWZ0ID0gcmFkaXVzME1tID4gcmFkaXVzMU1tLCBzdGVwcykubWFwIHsgcCAtPgogICAgICAgIFN1cmZhY2VQb2ludCh4ME1tICsgc3BhbiAqIHAudCwgKHJhZGl1czBNbSArIGRyb3AgKiBwLmZyYWMpICogMmYpCiAgICB9Cn0KCi8qKgogKiBPbmUgdmVydGV4IG9mIGEgYmxlbmQncyBub3JtYWxpemVkIHNoYXBlOiBbdF0gdGhlIGF4aWFsIGZyYWN0aW9uIG9mIHRoZSBzcGFuIGZyb20gaXRzIEFGVCBlbmQsCiAqIFtmcmFjXSB0aGUgZnJhY3Rpb24gb2YgdGhlIHdheSBmcm9tIHRoZSBhZnQgcmFkaXVzIHRvIHRoZSBmd2QgcmFkaXVzLiBCb3RoIGRyYXcgcGF0aHMgKHRoZSBtbQogKiBzdXJmYWNlIGVudmVsb3BlIGFuZCB0aGUgZHJhd24gc2lsaG91ZXR0ZSkgbWFwIHRoZXNlIHNhbWUgcG9pbnRzIHRocm91Z2ggdGhlaXIgb3duIHNjYWxlcywgc28KICogdGhlIHR3byBjYW4gbmV2ZXIgZGVzY3JpYmUgZGlmZmVyZW50IHNoYXBlcy4KICovCmRhdGEgY2xhc3MgQmxlbmRGcmFjUG9pbnQodmFsIHQ6IEZsb2F0LCB2YWwgZnJhYzogRmxvYXQpCgovKioKICogVGhlIG5vcm1hbGl6ZWQgdmVydGljZXMgb2YgYSBibGVuZCwgYWZ0IOKGkiBmd2QsIGAoMCwgMClgIHRvIGAoMSwgMSlgLgogKgogKiBMZW5ndGggbW9kZSAoW2NoYW1mZXJdIG51bGwpOiBbc3RlcHNdICsgMSBzYW1wbGVzIG9mIHRoZSBlYXNlZCBbcHJvZmlsZV0uIEFuZ2xlIG1vZGU6IHRoZQogKiBbY2hhbWZlcl0ncyBvd24gdmVydGljZXMgKFtDaGFtZmVyU2hhcGUuZnJhY1BvaW50c10sIGxhcmdlIGVuZCBmaXJzdCkgb3JpZW50ZWQgYnkKICogW2xhcmdlckF0QWZ0XSDigJQgcmVhZCBhcyB0aGV5IGFyZSB3aGVuIHRoZSBhZnQgZW5kIGNhcnJpZXMgdGhlIGxhcmdlciByYWRpdXMsIG1pcnJvcmVkIGVuZCBmb3IKICogZW5kIG90aGVyd2lzZS4gVGhlIHByb2ZpbGUgaXMgaWdub3JlZCBpbiBBbmdsZSBtb2RlIChhIGNoYW1mZXIgaXMgYSBzdHJhaWdodCBjb25lKS4KICovCmZ1biBibGVuZEZyYWNQb2ludHMoCiAgICBwcm9maWxlOiBCbGVuZFByb2ZpbGUsCiAgICBjaGFtZmVyOiBDaGFtZmVyU2hhcGU/LAogICAgbGFyZ2VyQXRBZnQ6IEJvb2xlYW4sCiAgICBzdGVwczogSW50ID0gQkxFTkRfQ1VSVkVfU1RFUFMsCik6IExpc3Q8QmxlbmRGcmFjUG9pbnQ+IHsKICAgIGlmIChjaGFtZmVyICE9IG51bGwpIHsKICAgICAgICB2YWwgZnJvbUxhcmdlID0gY2hhbWZlci5mcmFjUG9pbnRzKCkKICAgICAgICByZXR1cm4gaWYgKGxhcmdlckF0QWZ0KSBmcm9tTGFyZ2UKICAgICAgICBlbHNlIGZyb21MYXJnZS5hc1JldmVyc2VkKCkubWFwIHsgQmxlbmRGcmFjUG9pbnQoMWYgLSBpdC50LCAxZiAtIGl0LmZyYWMpIH0KICAgIH0KICAgIHZhbCBhID0gcHJvZmlsZS5lYXNlQWZ0RnJhYyhsYXJnZXJBdEFmdCkKICAgIHZhbCBiID0gcHJvZmlsZS5lYXNlRndkRnJhYyhsYXJnZXJBdEFmdCkKICAgIHZhbCBuID0gc3RlcHMuY29lcmNlQXRMZWFzdCgxKQogICAgcmV0dXJuICgwLi5uKS5tYXAgeyBpIC0+CiAgICAgICAgdmFsIHQgPSBpLnRvRmxvYXQoKSAvIG4KICAgICAgICBCbGVuZEZyYWNQb2ludCh0LCBibGVuZFJhZGl1c0ZyYWModCwgYSwgYikpCiAgICB9Cn0KCi8qKiBbQmxlbmRGcmFjUG9pbnRdIG9mIGEgcG9pbnQgZ2l2ZW4gbGFyZ2UtZW5kLWZpcnN0IChbQ2hhbWZlclNoYXBlLmZyYWNQb2ludHNdIGZvcm0pLCBvcmllbnRlZCBhZnQg4oaSIGZ3ZC4gKi8KZnVuIEJsZW5kRnJhY1BvaW50Lm9yaWVudGVkRm9yQWZ0KGxhcmdlckF0QWZ0OiBCb29sZWFuKTogQmxlbmRGcmFjUG9pbnQgPQogICAgaWYgKGxhcmdlckF0QWZ0KSB0aGlzIGVsc2UgQmxlbmRGcmFjUG9pbnQoMWYgLSB0LCAxZiAtIGZyYWMpCgovLyDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIAKLy8gQW5nbGUtbW9kZSBmYWNlczogYSBzdHJhaWdodCBjb25lIGF0IGEgc3RvcmVkIGFuZ2xlLCB3aXRoIGFuIG9wdGlvbmFsIGNvcm5lciByYWRpdXMKLy8g4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSACgovKiogQW4gQW5nbGUtbW9kZSBibGVuZCBhbmdsZSBtdXN0IGxpZSBzdHJpY3RseSBpbnNpZGUgdGhpcyBvcGVuIHJhbmdlIChkZWdyZWVzIGZyb20gdGhlIGF4aXMpLiAqLwpjb25zdCB2YWwgQkxFTkRfQU5HTEVfTUlOX0RFRyA9IDBmCmNvbnN0IHZhbCBCTEVORF9BTkdMRV9NQVhfREVHID0gOTBmCgovKiogQXJjIHNhbXBsZXMgYWNyb3NzIGEgY2hhbWZlcidzIGNvcm5lciByYWRpdXMg4oCUIGVub3VnaCB0aGF0IHRoZSByb3VuZCByZWFkcyBhdCBwcmludCBzY2FsZS4gKi8KY29uc3QgdmFsIENIQU1GRVJfQVJDX1NURVBTID0gMTIKCi8qKiBBbiBhbmdsZSBhcyBpdHMgZmllbGQgYW5kIGl0cyBjYWxsb3V0IHNob3cgaXQ6IHRoZSBzdG9yZWQgdmFsdWUsIHRyYWlsaW5nIHplcm9zIHRyaW1tZWQgKGA0NWAsIGAzMC41YCkuICovCmZ1biBmb3JtYXRCbGVuZEFuZ2xlRGVnKGRlZzogRmxvYXQpOiBTdHJpbmcgPQogICAgZm9ybWF0Rml4ZWRVcyhkZWcsIDMpLnRyaW1FbmQoJzAnKS50cmltRW5kKCcuJykKCi8qKiBUcnVlIHdoZW4gW2FuZ2xlRGVnXSBpcyBhIHVzYWJsZSBBbmdsZS1tb2RlIGFuZ2xlOiBmaW5pdGUgYW5kIHN0cmljdGx5IGJldHdlZW4gMMKwIGFuZCA5MMKwLiAqLwpmdW4gaXNWYWxpZEJsZW5kQW5nbGUoYW5nbGVEZWc6IEZsb2F0Pyk6IEJvb2xlYW4gPQogICAgYW5nbGVEZWcgIT0gbnVsbCAmJiBhbmdsZURlZy5pc0Zpbml0ZSgpICYmIGFuZ2xlRGVnID4gQkxFTkRfQU5HTEVfTUlOX0RFRyAmJiBhbmdsZURlZyA8IEJMRU5EX0FOR0xFX01BWF9ERUcKCi8qKgogKiBBeGlhbCBsZW5ndGggb2YgYSBzdHJhaWdodCBjb25lIGNsaW1iaW5nIFtyaXNlTW1dIChhIFJBRElVUyBkaWZmZXJlbmNlIOKAlCBoYWxmIHRoZSBkaWFtZXRlcgogKiBzdGVwKSBhdCBbYW5nbGVEZWddIG1lYXN1cmVkIGZyb20gdGhlIHNoYWZ0IGF4aXM6IGByaXNlIC8gdGFuKGFuZ2xlKWAuIE51bGwgd2hlbiB0aGVyZSBpcyBubwogKiByaXNlIG9yIHRoZSBhbmdsZSBpcyBub3QgdXNhYmxlLiA0NcKwIGNsaW1icyBvbmUgZm9yIG9uZS4KICovCmZ1biBjaGFtZmVyQ29uZUxlbmd0aE1tKHJpc2VNbTogRmxvYXQsIGFuZ2xlRGVnOiBGbG9hdCk6IEZsb2F0PyB7CiAgICBpZiAocmlzZU1tIDw9IDBmIHx8ICFpc1ZhbGlkQmxlbmRBbmdsZShhbmdsZURlZykpIHJldHVybiBudWxsCiAgICByZXR1cm4gKHJpc2VNbSAvIHRhbihtYXRoVG9SYWRpYW5zKGFuZ2xlRGVnLnRvRG91YmxlKCkpKSkudG9GbG9hdCgpCn0KCi8qKgogKiBUaGUgdHJ1ZSBnZW9tZXRyeSBvZiBhbiBBbmdsZS1tb2RlIGZhY2U6IGEgc3RyYWlnaHQgY29uZSBhdCBbYW5nbGVEZWddIGZyb20gdGhlIGF4aXMgY2xpbWJpbmcKICogW3Jpc2VNbV0sIHdpdGggYSBjb3JuZXIgcmFkaXVzIFtyYWRpdXNNbV0gcm91bmRpbmcgdGhlIGNvcm5lciBhdCB0aGUgY29uZSdzIFNNQUxMLWRpYW1ldGVyIGVuZAogKiDigJQgdGFuZ2VudCB0byB0aGUgY29uZSBhbmQgdG8gdGhlIHNtYWxsZXItZGlhbWV0ZXIgc3VyZmFjZSAodGhlIHNob3Agc2tldGNoOiBhIDQ1wrAgY2hhbWZlciBmcm9tIGEKICogbGluZXIgZG93biB0byB0aGUgYm9keSwgdGhlbiBhIDMvOCIgUiBpbnRvIHRoZSBib2R5KS4KICoKICogVGhlIHRhbmdlbnQgc2V0YmFjayBpcyBgUsK3dGFuKM64LzIpYCwgbWVhc3VyZWQgYWxvbmcgZWFjaCBsaW5lIGZyb20gdGhlIHNoYXJwIGNvcm5lciwgc28gdGhlCiAqIHJvdW5kIG1lZXRzIHRoZSBjb25lIFtzZXRiYWNrTW1dwrdjb3POuCBheGlhbGx5IGJlZm9yZSB0aGUgY29ybmVyIGFuZCB0aGUgZmxhdCBzdXJmYWNlCiAqIFtzZXRiYWNrTW1dIHBhc3QgaXQuIFRoZSBjdXJ2ZSdzIGF4aWFsIGV4dGVudCBpcyB0aGVyZWZvcmUgW2NvbmVMZW5NbV0gKyBbc2V0YmFja01tXSDigJQKICogW3NwYW5NbV0uIEEgYmxlbmQgbmV2ZXIgcmVhY2hlcyBhY3Jvc3MgaXRzIG93biBmYWNlLCBzbyB3aGVuIHRoZSBzbWFsbGVyIGRpYW1ldGVyIGlzIEFDUk9TUyB0aGUKICogZmFjZSAoYSBib2R5IHN0ZXBwaW5nIGRvd24gdG8gYSBzbWFsbGVyIG5laWdoYm91cikgdGhlIHJvdW5kIHN0YXJ0cyBhdCB0aGUgZmFjZSBhbmQgdGhlIGNvbmUKICogZm9sbG93cyBpdDsgdGhlIHNoYXBlIGlzIHRoZSBzYW1lIGNvbnN0cnVjdGlvbiBtaXJyb3JlZCBlbmQgZm9yIGVuZCAoW2JsZW5kRnJhY1BvaW50c10pLgogKgogKiBbcmFkaXVzTW1dIGhlcmUgaXMgdGhlIERSQVdOIHJhZGl1czogYSBzdG9yZWQgcmFkaXVzIHRvbyBsYXJnZSB0byBmaXQgdGhlIGNvbmUgaXMgY2xhbXBlZCB0bwogKiB0aGUgbGFyZ2VzdCB0aGF0IGRvZXMgKHRoZSByb3VuZCB0aGVuIGNvbnN1bWVzIHRoZSB3aG9sZSBjb25lKSDigJQgbmV2ZXIgdGhlIHN0b3JlZCB2YWx1ZSwgd2hpY2gKICogcHJpbnRzIHZlcmJhdGltLiBVbml0czogbW0uCiAqLwpkYXRhIGNsYXNzIENoYW1mZXJTaGFwZSgKICAgIHZhbCBhbmdsZURlZzogRmxvYXQsCiAgICB2YWwgcmlzZU1tOiBGbG9hdCwKICAgIC8qKiBBeGlhbCBydW4gb2YgdGhlIGNvbmUgYmV0d2VlbiBpdHMgdHdvIHNoYXJwIGNvcm5lcnM6IGByaXNlIC8gdGFuKGFuZ2xlKWAuICovCiAgICB2YWwgY29uZUxlbk1tOiBGbG9hdCwKICAgIC8qKiBEcmF3biBjb3JuZXIgcmFkaXVzLCBhbHJlYWR5IGNsYW1wZWQgdG8gd2hhdCBmaXRzICgwID0gYSBzaGFycCBjb3JuZXIpLiAqLwogICAgdmFsIHJhZGl1c01tOiBGbG9hdCwKKSB7CiAgICBwcml2YXRlIHZhbCB0aGV0YTogRG91YmxlIGdldCgpID0gbWF0aFRvUmFkaWFucyhhbmdsZURlZy50b0RvdWJsZSgpKQoKICAgIC8qKiBUaGUgcm91bmQncyB0YW5nZW50IHNldGJhY2sgZnJvbSB0aGUgc2hhcnAgY29ybmVyIGFsb25nIGVhY2ggbGluZSwgYFLCt3RhbijOuC8yKWAuICovCiAgICB2YWwgc2V0YmFja01tOiBGbG9hdCBnZXQoKSA9IChyYWRpdXNNbSAqIHRhbih0aGV0YSAvIDIuMCkpLnRvRmxvYXQoKQoKICAgIC8qKiBBeGlhbCBleHRlbnQgb2YgdGhlIHdob2xlIGN1cnZlOiB0aGUgY29uZSBwbHVzIHRoZSByb3VuZCdzIHJ1bi1vdXQgcGFzdCB0aGUgY29ybmVyLiAqLwogICAgdmFsIHNwYW5NbTogRmxvYXQgZ2V0KCkgPSBjb25lTGVuTW0gKyBzZXRiYWNrTW0KCiAgICAvKioKICAgICAqIFRoZSBzaGFwZSdzIHZlcnRpY2VzIGZyb20gdGhlIExBUkdFIGVuZCBgKDAsIDApYCB0byB0aGUgc21hbGwgZW5kIGAoMSwgMSlgOiB0ID0gYXhpYWwKICAgICAqIGZyYWN0aW9uIG9mIFtzcGFuTW1dLCBmcmFjID0gZnJhY3Rpb24gb2YgW3Jpc2VNbV0gZHJvcHBlZC4gQSBzaGFycCBjb3JuZXIgaXMgdGhlIGNvbmUncyB0d28KICAgICAqIGVuZHM7IGEgcm91bmRlZCBvbmUgaXMgdGhlIGNvbmUncyBsYXJnZSBlbmQsIGl0cyB0YW5nZW50IHBvaW50LCB0aGVuIFthcmNTdGVwc10gc2FtcGxlcyBvZgogICAgICogdGhlIHJvdW5kIGRvd24gdG8gdGhlIHNtYWxsIHN1cmZhY2UuCiAgICAgKi8KICAgIGZ1biBmcmFjUG9pbnRzKGFyY1N0ZXBzOiBJbnQgPSBDSEFNRkVSX0FSQ19TVEVQUyk6IExpc3Q8QmxlbmRGcmFjUG9pbnQ+IHsKICAgICAgICBpZiAocmFkaXVzTW0gPD0gMGYpIHJldHVybiBsaXN0T2YoQmxlbmRGcmFjUG9pbnQoMGYsIDBmKSwgQmxlbmRGcmFjUG9pbnQoMWYsIDFmKSkKICAgICAgICB2YWwgbiA9IGFyY1N0ZXBzLmNvZXJjZUF0TGVhc3QoMSkKICAgICAgICByZXR1cm4gYnVpbGRMaXN0IHsKICAgICAgICAgICAgYWRkKEJsZW5kRnJhY1BvaW50KDBmLCAwZikpCiAgICAgICAgICAgIGZvciAoayBpbiAwLi5uKSB7CiAgICAgICAgICAgICAgICB2YWwgcCA9IGFyY0ZyYWModGhldGEgKiBrIC8gbikKICAgICAgICAgICAgICAgIC8vIEEgcm91bmQgY2xhbXBlZCB0byB0aGUgd2hvbGUgY29uZSBzdGFydHMgQVQgdGhlIGxhcmdlIGVuZDsgYSByZXBlYXRlZCB2ZXJ0ZXgKICAgICAgICAgICAgICAgIC8vIHdvdWxkIGJlIGEgemVyby1sZW5ndGggc3VyZmFjZSBzZWdtZW50LgogICAgICAgICAgICAgICAgaWYgKHAudCAtIGxhc3QoKS50ID4gMWUtNmYpIGFkZChwKQogICAgICAgICAgICB9CiAgICAgICAgICAgIC8vIFRoZSBzaGFwZSBhbHdheXMgbGFuZHMgZXhhY3RseSBvbiB0aGUgc21hbGwgc3VyZmFjZS4KICAgICAgICAgICAgaWYgKGxhc3QoKS50ID49IDFmIC0gMWUtNmYpIHNldChsYXN0SW5kZXgsIEJsZW5kRnJhY1BvaW50KDFmLCAxZikpIGVsc2UgYWRkKEJsZW5kRnJhY1BvaW50KDFmLCAxZikpCiAgICAgICAgfQogICAgfQoKICAgIC8qKiBUaGUgc3RyYWlnaHQgY29uZSdzIG1pZHBvaW50IOKAlCB3aGVyZSBhbiBhbmdsZSBjYWxsb3V0J3MgbGVhZGVyIGxhbmRzLiAqLwogICAgZnVuIGNvbmVNaWRGcmFjKCk6IEJsZW5kRnJhY1BvaW50IHsKICAgICAgICB2YWwgdGFuZ2VudCA9IGFyY0ZyYWMoMC4wKS50YWtlSWYgeyByYWRpdXNNbSA+IDBmIH0gPzogQmxlbmRGcmFjUG9pbnQoMWYsIDFmKQogICAgICAgIHJldHVybiBCbGVuZEZyYWNQb2ludCh0YW5nZW50LnQgLyAyZiwgdGFuZ2VudC5mcmFjIC8gMmYpCiAgICB9CgogICAgLyoqIFRoZSByb3VuZCdzIG1pZHBvaW50IOKAlCB3aGVyZSBhIHJhZGl1cyBjYWxsb3V0J3MgbGVhZGVyIGxhbmRzOyBudWxsIGZvciBhIHNoYXJwIGNvcm5lci4gKi8KICAgIGZ1biBjb3JuZXJNaWRGcmFjKCk6IEJsZW5kRnJhY1BvaW50PyA9IGlmIChyYWRpdXNNbSA8PSAwZikgbnVsbCBlbHNlIGFyY0ZyYWModGhldGEgLyAyLjApCgogICAgLyoqCiAgICAgKiBBIHBvaW50IG9uIHRoZSByb3VuZCwgW3N3ZWVwXSByYWRpYW5zIHBhc3QgaXRzIHRhbmdlbnQgd2l0aCB0aGUgY29uZSAoMCA9IG9uIHRoZSBjb25lLAogICAgICogzrggPSBvbiB0aGUgc21hbGwgc3VyZmFjZSkuIFRoZSByb3VuZCdzIGNlbnRyZSBzaXRzIFtyYWRpdXNNbV0gYWJvdmUgdGhlIHNtYWxsIHN1cmZhY2UgYXQgdGhlCiAgICAgKiBmbGF0IHRhbmdlbnQgcG9pbnQsIHNvIGEgcG9pbnQgYXQgYW5nbGUgz4YgPSDiiJLPgC8yIOKIkiDOuCArIHN3ZWVwIGxpZXMgYFLCtygxICsgc2luIM+GKWAgYWJvdmUgaXQuCiAgICAgKi8KICAgIHByaXZhdGUgZnVuIGFyY0ZyYWMoc3dlZXA6IERvdWJsZSk6IEJsZW5kRnJhY1BvaW50IHsKICAgICAgICB2YWwgc3BhbiA9IHNwYW5NbS50b0RvdWJsZSgpCiAgICAgICAgaWYgKHNwYW4gPD0gMC4wIHx8IHJpc2VNbSA8PSAwZikgcmV0dXJuIEJsZW5kRnJhY1BvaW50KDFmLCAxZikKICAgICAgICB2YWwgcGhpID0gLVBJIC8gMi4wIC0gdGhldGEgKyBzd2VlcAogICAgICAgIHZhbCBzID0gc3BhbiArIHJhZGl1c01tICogY29zKHBoaSkKICAgICAgICB2YWwgaGVpZ2h0QWJvdmVTbWFsbCA9IHJhZGl1c01tICogKDEuMCArIHNpbihwaGkpKQogICAgICAgIHZhbCBkcm9wID0gcmlzZU1tIC0gaGVpZ2h0QWJvdmVTbWFsbAogICAgICAgIHJldHVybiBCbGVuZEZyYWNQb2ludCgKICAgICAgICAgICAgKHMgLyBzcGFuKS50b0Zsb2F0KCkuY29lcmNlSW4oMGYsIDFmKSwKICAgICAgICAgICAgKGRyb3AgLyByaXNlTW0pLnRvRmxvYXQoKS5jb2VyY2VJbigwZiwgMWYpLAogICAgICAgICkKICAgIH0KfQoKLyoqCiAqIFRoZSBbQ2hhbWZlclNoYXBlXSBmb3IgYSBmYWNlIGNsaW1iaW5nIFtyaXNlTW1dIGF0IFthbmdsZURlZ10gd2l0aCBhIHN0b3JlZCBjb3JuZXIgcmFkaXVzCiAqIFtyYWRpdXNNbV0sIG9yIG51bGwgd2hlbiB0aGVyZSBpcyBubyByaXNlIG9yIHRoZSBhbmdsZSBpcyBub3QgdXNhYmxlLgogKgogKiBUaGUgZHJhd24gcmFkaXVzIGlzIGNsYW1wZWQgdG8gdGhlIGxhcmdlc3Qgcm91bmQgdGhlIGNvbmUgY2FuIGhvc3Qg4oCUIGl0cyB0YW5nZW50IHBvaW50IG1heQogKiByZWFjaCB0aGUgY29uZSdzIGxhcmdlIGVuZCBidXQgbmV2ZXIgcGFzcyBpdCwgYFIg4omkIEwgLyAoY29zzrjCt3RhbijOuC8yKSlgLiBDbGFtcGluZyB0aGUgRFJBV04KICogcm91bmQgaXMgbm90IHJld3JpdGluZyB3aGF0IHdhcyB0eXBlZDogdGhlIHN0b3JlZCByYWRpdXMgaXMgd2hhdCBwcmludHMuCiAqLwpmdW4gY2hhbWZlclNoYXBlKHJpc2VNbTogRmxvYXQsIGFuZ2xlRGVnOiBGbG9hdCwgcmFkaXVzTW06IEZsb2F0KTogQ2hhbWZlclNoYXBlPyB7CiAgICB2YWwgY29uZSA9IGNoYW1mZXJDb25lTGVuZ3RoTW0ocmlzZU1tLCBhbmdsZURlZykgPzogcmV0dXJuIG51bGwKICAgIHZhbCB0aGV0YSA9IG1hdGhUb1JhZGlhbnMoYW5nbGVEZWcudG9Eb3VibGUoKSkKICAgIHZhbCBtYXhSID0gKGNvbmUgLyAoY29zKHRoZXRhKSAqIHRhbih0aGV0YSAvIDIuMCkpKS50b0Zsb2F0KCkKICAgIHZhbCByID0gcmFkaXVzTW0udGFrZUlmIHsgaXQuaXNGaW5pdGUoKSAmJiBpdCA+IDBmIH0/LmNvZXJjZUF0TW9zdChtYXhSKSA/OiAwZgogICAgcmV0dXJuIENoYW1mZXJTaGFwZShhbmdsZURlZyA9IGFuZ2xlRGVnLCByaXNlTW0gPSByaXNlTW0sIGNvbmVMZW5NbSA9IGNvbmUsIHJhZGl1c01tID0gcikKfQoKLyoqCiAqIERyYXduIGF4aWFsIHdpZHRoIChweC9wdCkgZm9yIGEgYmxlbmQgb2YgdHJ1ZSB3aWR0aCBbdHJ1ZVdpZHRoUHhdIGluc2lkZSBhIGhvc3QgcnVuIG9mCiAqIGRyYXduIHdpZHRoIFtob3N0V2lkdGhQeF0uCiAqCiAqIEEgYmxlbmQgaXMgYSBjb3VwbGUgb2YgaW5jaGVzIG9uIGEgc2hhZnQgdGhhdCBjYW4gYmUgdHdlbnR5LWZpdmUgZmVldCBsb25nOiBhdCB0cnVlCiAqIHNjYWxlIG9uIGEgY29tcHJlc3NlZCBzaGVldCBpdCBjb2xsYXBzZXMgdG8gc3ViLXBpeGVsIGFuZCB0aGUgZmVhdHVyZSBpcyBpbnZpc2libGUgb24KICogZXhhY3RseSB0aGUgZHJhd2luZ3MgdGhhdCBuZWVkIGl0LiBUaGUgZHJhd24gd2lkdGggdGhlcmVmb3JlIHRha2VzIGEgZmxvb3Igb2YKICogW21pbldpZHRoUHhdIOKAlCBkaXNwbGF5IGV4YWdnZXJhdGlvbiBpbiB0aGUgc2FtZSBwb3N0dXJlIGFzIHRoZSB1bmRlcmN1dCBub3RjaCBkZXB0aCBhbmQKICogdGhlIHdlYXIgdHJhY2UsIGFuZCBzYWZlIGhlcmUgYmVjYXVzZSBhIGJsZW5kIHByaW50cyBubyBkaW1lbnNpb24gYW5kIG5vIGZvb3RlciByb3csIGFuZAogKiBhbiBBbmdsZS1tb2RlIGZhY2UncyBjYWxsb3V0cyBwcmludCBpdHMgU1RPUkVEIGFuZ2xlIGFuZCByYWRpdXMsIHNvIG5vIGV4YWdnZXJhdGVkIG51bWJlcgogKiBjYW4gcmVhY2ggYSBtYWNoaW5pc3QuIFRoZSBzdG9yZWQgbGVuZ3RoIGlzIG5ldmVyIHRvdWNoZWQuCiAqCiAqIFRoZSBmbG9vciB5aWVsZHMgdG8gdGhlIGhvc3Q6IGEgYmxlbmQgbmV2ZXIgZHJhd3Mgd2lkZXIgdGhhbiBbTUFYX0JMRU5EX0ZSQUNfT0ZfSE9TVF0gb2YKICogdGhlIHJ1biBpdCBpcyBjdXQgaW50bywgc28gYSBzaG9ydCBib2R5IGNhbid0IGJlIHN3YWxsb3dlZCBieSBpdHMgb3duIGJsZW5kLgogKi8KZnVuIGRyYXduQmxlbmRXaWR0aFB4KHRydWVXaWR0aFB4OiBGbG9hdCwgaG9zdFdpZHRoUHg6IEZsb2F0LCBtaW5XaWR0aFB4OiBGbG9hdCk6IEZsb2F0IHsKICAgIGlmICh0cnVlV2lkdGhQeCA8PSAwZiB8fCBob3N0V2lkdGhQeCA8PSAwZikgcmV0dXJuIDBmCiAgICB2YWwgY2VpbGluZyA9IGhvc3RXaWR0aFB4ICogTUFYX0JMRU5EX0ZSQUNfT0ZfSE9TVAogICAgcmV0dXJuIG1heE9mKHRydWVXaWR0aFB4LCBtaW5XaWR0aFB4KS5jb2VyY2VBdE1vc3QoY2VpbGluZykKfQoKLyoqCiAqIEhvdyBtYW55IHJhZGl1cyBjdXRzIGEgc2VhbCBhcmVhIGRyYXdzLiBUaGUgc2hvcCBjdXRzIDPigJM0IGZvciB0aGUgZmliZXJnbGFzcyB0byBzZWF0IGludG87CiAqIHRoZSBkcmF3aW5nIGlzIGEgc2NoZW1hdGljIGN1ZSwgbm90IGEgY291bnQgdG8gbWFjaGluZSBmcm9tLCBzbyBpdCBkcmF3cyBhIGZpeGVkIDMuCiAqLwpjb25zdCB2YWwgU0VBTF9HUk9PVkVfQ09VTlQgPSAzCgovKioKICogV2hlcmUgdGhlIHNlYWwgZ3Jvb3ZlcyBjcm9zcyB0aGUgc2VhbCBhcmVhLCBhcyBmcmFjdGlvbnMgb2YgaXRzIHNwYW4uCiAqCiAqIEV2ZW5seSBzcGFjZWQgd2l0aCBhIG1hcmdpbiBhdCBlYWNoIGVuZCDigJQgYChpICsgMSkgLyAoY291bnQgKyAxKWAg4oCUIHNvIG5vIGdyb292ZSBsYW5kcyBvbiB0aGUKICogc3BhbidzIG93biBlbmRzOiBhdCB0aGUgb3V0Ym9hcmQgZW5kIGl0IHdvdWxkIHNpdCBvbiB0aGUgZmFjZSBpdHNlbGYsIGF0IHRoZSBpbmJvYXJkIGVuZCBpdAogKiB3b3VsZCByZWFkIGFzIGEgY29tcG9uZW50IGJvdW5kYXJ5IHJhdGhlciB0aGFuIGEgY3V0LgogKi8KZnVuIHNlYWxHcm9vdmVGcmFjcyhjb3VudDogSW50ID0gU0VBTF9HUk9PVkVfQ09VTlQpOiBMaXN0PEZsb2F0PiA9CiAgICBpZiAoY291bnQgPCAxKSBlbXB0eUxpc3QoKSBlbHNlICgxLi5jb3VudCkubWFwIHsgaXQudG9GbG9hdCgpIC8gKGNvdW50ICsgMSkgfQoKLy8gSG93IGEgc2VhbCBjdXQncyBsaW5lIGlzIGlua2VkLiBFYWNoIGN1dCBkcmF3cyBhcyBPTkUgZnVsbC1oZWlnaHQgbGluZSBhY3Jvc3MgdGhlIGJvZHksCi8vIHNpbGhvdWV0dGUgdG8gc2lsaG91ZXR0ZSwgb3ZlciBhIGZsYXQgb3V0bGluZSDigJQgU09MSUQsIFRISU4gYW5kIEdSRVkuIE5vdCBkYXNoZWQ6IGEgZGFzaGVkIGxpbmUKLy8gbWVhbnMgaGlkZGVuLCBhbmQgYSBzZWFsIGdyb292ZSBpcyBhIHZpc2libGUgcm91Z2gtY3V0IHN1cmZhY2UgKG9uLWRldmljZSBydWxpbmcpLiBOb3QgYQovLyBmdWxsLXdlaWdodCBibGFjayBzb2xpZCBlaXRoZXI6IGEgc29saWQgZnVsbC1oZWlnaHQgdmVydGljYWwgYXQgb3V0bGluZSB3ZWlnaHQgaXMgdGhlIGdseXBoIGZvcgovLyBhIGNvbXBvbmVudCBmYWNlLCBhbmQgdGhyZWUgb2YgdGhlbSBtYWRlIG9uZSBzaGFmdCByZWFkIGFzIDMtNCBzZWdtZW50cyAob24tZGV2aWNlIHJlcG9ydCkuIFRoZQovLyBncmV5IGlzIGEgbWlkIGdyZXksIG5vdCBhIGZhaW50IG9uZSwgc28gaXQgc3Vydml2ZXMgYSBibGFjay1hbmQtd2hpdGUgbGFzZXIgY29weS4gU2hhcmVkIGJ5IGJvdGgKLy8gZHJhdyBzaXRlcyBhbmQgdGhlIFNWRyBwcmV2aWV3OiB0aGUgUERGIHN0cm9rZXMgW1NFQUxfTElORV9HUkVZXTsgdGhlIGVkaXRvciBjYW52YXMgc3Ryb2tlcyBpdHMKLy8gdGhlbWUgb3V0bGluZSBjb2xvdXIgYXQgW1NFQUxfTElORV9BTFBIQV0sIHRoZSBzYW1lIG1pZCBncmV5IG9uIHRoZSB3aGl0ZSBzaGVldC4KY29uc3QgdmFsIFNFQUxfTElORV9XSURUSF9GUkFDID0gMC41Zgpjb25zdCB2YWwgU0VBTF9MSU5FX0dSRVkgPSAweEZGODA4MDgwLnRvSW50KCkKY29uc3QgdmFsIFNFQUxfTElORV9BTFBIQSA9IDAuNWYKCi8qKiBBIGJsZW5kIG5ldmVyIGVhdHMgbW9yZSB0aGFuIHRoaXMgZnJhY3Rpb24gb2YgdGhlIGRyYXduIHJ1biBpdCBpcyBtYWNoaW5lZCBpbnRvLiAqLwpjb25zdCB2YWwgTUFYX0JMRU5EX0ZSQUNfT0ZfSE9TVCA9IDAuNGYKCi8qKgogKiBUaGUgc2VhbCBhcmVhJ3MgdmlzaWJpbGl0eSBmbG9vciwgYXMgYSBtdWx0aXBsZSBvZiB0aGUgYmxlbmQnczogdGhyZWUgZ3Jvb3ZlcyB3aXRoIGNsZWFyCiAqIHN1cmZhY2UgYmV0d2VlbiB0aGVtIG5lZWQgbW9yZSByb29tIHRoYW4gb25lIGN1cnZlIGJlZm9yZSB0aGV5IHJlYWQgYXQgYWxsLgogKi8KY29uc3QgdmFsIFNFQUxfQVJFQV9NSU5fV0lEVEhfRkFDVE9SID0gMmYKCi8qKgogKiBPbmUgc2VhbCBhcmVhIG5ldmVyIGRyYXdzIHdpZGVyIHRoYW4gdGhpcyBmcmFjdGlvbiBvZiBpdHMgcnVuLiBXaWRlciB0aGFuCiAqIFtNQVhfQkxFTkRfRlJBQ19PRl9IT1NUXSBiZWNhdXNlIHRoZSBncm9vdmVkIGFyZWEgSVMgbW9zdCBvZiBhIGZpYmVyZ2xhc3NlZCBib2R5ICg4IGluIG9mIHJpbmdzCiAqIG9uIGEgMTIgaW4gc2VjdGlvbiBpcyBvcmRpbmFyeSk7IHVuZGVyIGhhbGYgc28gb25lIGZhY2UgY2FuIG5ldmVyIGNsYWltIHRoZSB3aG9sZSBydW4uCiAqLwpjb25zdCB2YWwgTUFYX1NFQUxfRkFDRV9GUkFDX09GX0hPU1QgPSAwLjQ1ZgoKLyoqCiAqIFdoZW4gQk9USCBmYWNlcyBvZiBvbmUgcnVuIGNhcnJ5IHNlYWwgYXJlYXMsIHRoZWlyIGRyYXduIHdpZHRocyB0b2dldGhlciBuZXZlciBleGNlZWQgdGhpcwogKiBmcmFjdGlvbiBvZiB0aGUgcnVuOyBib3RoIHNjYWxlIGRvd24gaW4gcHJvcG9ydGlvbiAodGhlaXIgcmF0aW8gcHJlc2VydmVkKSB3aGVuIHRoZXkgd291bGQuCiAqCiAqIFRoZSBydW4ncyBmbGF0IHNwYW4gaG9zdHMgdGhlIFMtYnJlYWsgcGFpciwgd2hpY2ggaXMgdGhlIGRyYXdpbmcncyBzdGF0ZW1lbnQgdGhhdCB0aGUgcnVuIGlzCiAqIGZvcmVzaG9ydGVuZWQsIGFuZCB0aGUgYnJlYWsgZ2FwIHN0ZWVycyBjbGVhciBvZiBzZWFsIGFyZWFzLiBUd28gc2VhbCBhcmVhcyBhdCB0aGUgcGVyLWZhY2UKICogY2FwIHdvdWxkIGxlYXZlIHRoZSBnYXAgbm93aGVyZSB0byBsYW5kIGFuZCB0aGUgcnVuIHdvdWxkIHByaW50IHBsYWluLCByZWFkaW5nIGFzIGEgc2hvcnQKICogYm9keSAob24tZGV2aWNlIHJlcG9ydCkg4oCUIHNvIHRvZ2V0aGVyIHRoZXkgbXVzdCBsZWF2ZSBpdCByb29tLgogKi8KY29uc3QgdmFsIE1BWF9TRUFMX0ZBQ0VTX1RPVEFMX0ZSQUNfT0ZfSE9TVCA9IDAuNWYKCi8qKgogKiBEcmF3biB3aWR0aCBvZiBhIHNlYWwgYXJlYSB3aG9zZSB0cnVlIHdpZHRoIGlzIFt0cnVlV2lkdGhQeF0gb24gYSBydW4gW2hvc3RXaWR0aFB4XSB3aWRlLgogKgogKiBTYW1lIHBvc3R1cmUgYXMgW2RyYXduQmxlbmRXaWR0aFB4XSDigJQgdGhlIHN0b3JlZCBsZW5ndGggaXMgbmV2ZXIgdG91Y2hlZCwgdGhlIGZsb29yCiAqIChgbWluV2lkdGhQeCDDlyBTRUFMX0FSRUFfTUlOX1dJRFRIX0ZBQ1RPUmApIGtlZXBzIHRoZSBncm9vdmVzIGxlZ2libGUgb24gYSBjb21wcmVzc2VkIHNoZWV0LCBhbmQKICogaXQgaXMgc2FmZSBiZWNhdXNlIGEgc2VhbCBhcmVhIHByaW50cyBubyBudW1iZXIuIFRoZSBzZWFsIGFyZWEgaXMgbWVhc3VyZWQgZnJvbSB0aGUgZmFjZSBhbmQgaXMKICogaW5kZXBlbmRlbnQgb2YgYW55IHJhbXAgdGhlcmUsIHNvIHRoZSByYW1wIHRha2VzIG5vdGhpbmcgZnJvbSBpdHMgcm9vbTsgdGhlIHBlci1mYWNlIGNhcAogKiAoW01BWF9TRUFMX0ZBQ0VfRlJBQ19PRl9IT1NUXSkgd2lucyBvdmVyIHRoZSBmbG9vci4gVGhlIHR3by1mYWNlIHRvdGFsCiAqIChbTUFYX1NFQUxfRkFDRVNfVE9UQUxfRlJBQ19PRl9IT1NUXSkgaXMgYXBwbGllZCBieSB0aGUgY2FsbGVyLCB3aGljaCBzZWVzIGJvdGggZmFjZXMuIFJldHVybnMgMAogKiB3aGVuIG5vdGhpbmcgZml0cy4KICovCmZ1biBkcmF3blNlYWxXaWR0aFB4KHRydWVXaWR0aFB4OiBGbG9hdCwgaG9zdFdpZHRoUHg6IEZsb2F0LCBtaW5XaWR0aFB4OiBGbG9hdCk6IEZsb2F0IHsKICAgIGlmICh0cnVlV2lkdGhQeCA8PSAwZiB8fCBob3N0V2lkdGhQeCA8PSAwZikgcmV0dXJuIDBmCiAgICB2YWwgcm9vbSA9IGhvc3RXaWR0aFB4ICogTUFYX1NFQUxfRkFDRV9GUkFDX09GX0hPU1QKICAgIHJldHVybiBtYXhPZih0cnVlV2lkdGhQeCwgbWluV2lkdGhQeCAqIFNFQUxfQVJFQV9NSU5fV0lEVEhfRkFDVE9SKS5jb2VyY2VBdE1vc3Qocm9vbSkKfQoKLyoqIE1pbmltdW0gZHJhd24gYmxlbmQgd2lkdGggc28gdGhlIGN1cnZlIHN0aWxsIHJlYWRzIG9uIGEgY29tcHJlc3NlZCBzaGVldCAoUERGIHBvaW50cykuICovCmNvbnN0IHZhbCBNSU5fQkxFTkRfV0lEVEhfUFQgPSA3ZgoKLyoqIE1pbmltdW0gZHJhd24gYmxlbmQgd2lkdGggb24gdGhlIHByZXZpZXcgY2FudmFzIChweCBhdCB0aGUgY2FudmFzJ3Mgb3duIHNjYWxlKS4gKi8KY29uc3QgdmFsIE1JTl9CTEVORF9XSURUSF9QWCA9IDEwZgo=
+// file: shared/src/commonMain/kotlin/com/android/shaftschematic/geom/BlendProfileMath.kt
+package com.android.shaftschematic.geom
+
+import com.android.shaftschematic.model.BlendProfile
+import com.android.shaftschematic.util.formatFixedUs
+import com.android.shaftschematic.util.mathToRadians
+import kotlin.math.PI
+import kotlin.math.cos
+import kotlin.math.sin
+import kotlin.math.tan
+
+/**
+ * BlendProfileMath — the drawn curve joining two radii across an axial span.
+ *
+ * A **blend** is a machined smooth transition between two diameters: no square shoulder,
+ * no dimensioned taper rate. It carries no dimension rail and no footer row, and nothing
+ * here may feed a printed number: an Angle-mode face's callouts print the STORED angle and
+ * corner radius, never anything measured off this geometry (a sheet's axial and diameter
+ * scales differ and the drawn width is floored, so a drawn slope is not the true angle).
+ *
+ * The primitive is deliberately general: "join radius A to radius B over `[x0, x1]`",
+ * expressed in `(x, radius)` points like [KeywaySilhouettePoint] and [SurfacePoint]. The
+ * same call serves a body's blended face, a liner shoulder fillet, and an undercut end
+ * radius; only the caller's choice of the two radii differs.
+ *
+ * Pure and android-free (geom posture): `pdf` and `ui` may depend on this, never the
+ * reverse. Unit-tested on a plain JVM (`BlendProfileMathTest`).
+ */
+
+/**
+ * Fraction of the span eased at the aft end, given which end carries the larger radius.
+ *
+ * Each preset is one `(easeAft, easeFwd)` pair handed to [blendRadiusFrac] — the fraction
+ * of the span spent easing at each end, with a straight ramp between. A full ease meets its
+ * neighbour with a horizontal tangent (no corner); a zero ease meets it with a corner.
+ *
+ * The drawn curve is a C1 parabolic biarc, not a dimensioned circular arc — it fits the
+ * authored length and diameter step exactly at every combination, with no degenerate cases
+ * to guard — the right trade for a Length-mode blend, which prints no value. A face that
+ * prints a machining call-out is an Angle-mode face: a straight cone and a TRUE circular
+ * corner radius ([ChamferShape]), not one of these presets.
+ */
+fun BlendProfile.easeAftFrac(largerAtAft: Boolean): Float = when (this) {
+    BlendProfile.OGEE -> 0.5f
+    BlendProfile.EASED_CONE -> 0.25f
+    BlendProfile.FILLET -> if (largerAtAft) 0.5f else 0f
+}
+
+/** Fraction of the span eased at the fwd end, given which end carries the larger radius. */
+fun BlendProfile.easeFwdFrac(largerAtAft: Boolean): Float = when (this) {
+    BlendProfile.OGEE -> 0.5f
+    BlendProfile.EASED_CONE -> 0.25f
+    BlendProfile.FILLET -> if (largerAtAft) 0f else 0.5f
+}
+
+/** Points sampled across a blend span. Enough that the curve reads smooth at print scale. */
+const val BLEND_CURVE_STEPS = 24
+
+/**
+ * Normalized radius fraction at [t] ∈ `[0, 1]` for a transition easing over [easeStart]
+ * of the span at the start and [easeEnd] at the end.
+ *
+ * Returns 0 at `t = 0` and 1 at `t = 1`, strictly non-decreasing between. The middle runs
+ * at a constant slope `m`; each ease is the parabola that carries the slope between 0 and
+ * `m`, so the join is C¹ and the eased end meets its neighbour with a horizontal tangent.
+ * Solving `m·a/2 + m·(1 − a − b) + m·b/2 = 1` gives `m = 1 / (1 − (a + b) / 2)`, which is
+ * why a full `0.5 / 0.5` ease is exactly a symmetric parabolic S with `m = 2`.
+ *
+ * [easeStart] and [easeEnd] are clamped into `[0, 1]` and scaled down together if they
+ * would sum past 1, so no caller can produce a discontinuous curve.
+ */
+fun blendRadiusFrac(t: Float, easeStart: Float, easeEnd: Float): Float {
+    val tc = t.coerceIn(0f, 1f)
+    var a = easeStart.coerceIn(0f, 1f)
+    var b = easeEnd.coerceIn(0f, 1f)
+    val sum = a + b
+    if (sum > 1f) { a /= sum; b /= sum }
+
+    val m = 1f / (1f - (a + b) / 2f)
+    return when {
+        // Leading ease: slope ramps 0 → m over [0, a].
+        a > 0f && tc < a -> m * tc * tc / (2f * a)
+        // Trailing ease: slope ramps m → 0 over [1 - b, 1], measured back from the end.
+        b > 0f && tc > 1f - b -> {
+            val u = (1f - tc) / b
+            1f - m * b * u * u / 2f
+        }
+        // Straight middle.
+        else -> m * a / 2f + m * (tc - a)
+    }
+}
+
+/**
+ * The blend's surface polyline over `[x0Mm, x1Mm]`, running [radius0Mm] → [radius1Mm].
+ *
+ * Points are aft → fwd, both endpoints included. An eased [profile] samples `[steps] + 1` of
+ * them; a [chamfer] (an Angle-mode face) yields its own vertices instead — the cone's ends and
+ * the corner radius's arc samples ([blendFracPoints]). A degenerate span or an equal-radius pair
+ * yields the two endpoints only — there is no step to blend, so callers draw nothing.
+ */
+fun blendPolyline(
+    x0Mm: Float,
+    x1Mm: Float,
+    radius0Mm: Float,
+    radius1Mm: Float,
+    profile: BlendProfile,
+    steps: Int = BLEND_CURVE_STEPS,
+    chamfer: ChamferShape? = null,
+): List<SurfacePoint> {
+    val span = x1Mm - x0Mm
+    val drop = radius1Mm - radius0Mm
+    if (span <= 0f || drop == 0f || steps < 1) {
+        return listOf(SurfacePoint(x0Mm, radius0Mm * 2f), SurfacePoint(x1Mm, radius1Mm * 2f))
+    }
+    return blendFracPoints(profile, chamfer, largerAtAft = radius0Mm > radius1Mm, steps).map { p ->
+        SurfacePoint(x0Mm + span * p.t, (radius0Mm + drop * p.frac) * 2f)
+    }
+}
+
+/**
+ * One vertex of a blend's normalized shape: [t] the axial fraction of the span from its AFT end,
+ * [frac] the fraction of the way from the aft radius to the fwd radius. Both draw paths (the mm
+ * surface envelope and the drawn silhouette) map these same points through their own scales, so
+ * the two can never describe different shapes.
+ */
+data class BlendFracPoint(val t: Float, val frac: Float)
+
+/**
+ * The normalized vertices of a blend, aft → fwd, `(0, 0)` to `(1, 1)`.
+ *
+ * Length mode ([chamfer] null): [steps] + 1 samples of the eased [profile]. Angle mode: the
+ * [chamfer]'s own vertices ([ChamferShape.fracPoints], large end first) oriented by
+ * [largerAtAft] — read as they are when the aft end carries the larger radius, mirrored end for
+ * end otherwise. The profile is ignored in Angle mode (a chamfer is a straight cone).
+ */
+fun blendFracPoints(
+    profile: BlendProfile,
+    chamfer: ChamferShape?,
+    largerAtAft: Boolean,
+    steps: Int = BLEND_CURVE_STEPS,
+): List<BlendFracPoint> {
+    if (chamfer != null) {
+        val fromLarge = chamfer.fracPoints()
+        return if (largerAtAft) fromLarge
+        else fromLarge.asReversed().map { BlendFracPoint(1f - it.t, 1f - it.frac) }
+    }
+    val a = profile.easeAftFrac(largerAtAft)
+    val b = profile.easeFwdFrac(largerAtAft)
+    val n = steps.coerceAtLeast(1)
+    return (0..n).map { i ->
+        val t = i.toFloat() / n
+        BlendFracPoint(t, blendRadiusFrac(t, a, b))
+    }
+}
+
+/** [BlendFracPoint] of a point given large-end-first ([ChamferShape.fracPoints] form), oriented aft → fwd. */
+fun BlendFracPoint.orientedForAft(largerAtAft: Boolean): BlendFracPoint =
+    if (largerAtAft) this else BlendFracPoint(1f - t, 1f - frac)
+
+// ──────────────────────────────────────────────────────────────────────────────
+// Angle-mode faces: a straight cone at a stored angle, with an optional corner radius
+// ──────────────────────────────────────────────────────────────────────────────
+
+/** An Angle-mode blend angle must lie strictly inside this open range (degrees from the axis). */
+const val BLEND_ANGLE_MIN_DEG = 0f
+const val BLEND_ANGLE_MAX_DEG = 90f
+
+/** Arc samples across a chamfer's corner radius — enough that the round reads at print scale. */
+const val CHAMFER_ARC_STEPS = 12
+
+/** An angle as its field and its callout show it: the stored value, trailing zeros trimmed (`45`, `30.5`). */
+fun formatBlendAngleDeg(deg: Float): String =
+    formatFixedUs(deg, 3).trimEnd('0').trimEnd('.')
+
+/** True when [angleDeg] is a usable Angle-mode angle: finite and strictly between 0° and 90°. */
+fun isValidBlendAngle(angleDeg: Float?): Boolean =
+    angleDeg != null && angleDeg.isFinite() && angleDeg > BLEND_ANGLE_MIN_DEG && angleDeg < BLEND_ANGLE_MAX_DEG
+
+/**
+ * Axial length of a straight cone climbing [riseMm] (a RADIUS difference — half the diameter
+ * step) at [angleDeg] measured from the shaft axis: `rise / tan(angle)`. Null when there is no
+ * rise or the angle is not usable. 45° climbs one for one.
+ */
+fun chamferConeLengthMm(riseMm: Float, angleDeg: Float): Float? {
+    if (riseMm <= 0f || !isValidBlendAngle(angleDeg)) return null
+    return (riseMm / tan(mathToRadians(angleDeg.toDouble()))).toFloat()
+}
+
+/**
+ * The true geometry of an Angle-mode face: a straight cone at [angleDeg] from the axis climbing
+ * [riseMm], with a corner radius [radiusMm] rounding the corner at the cone's SMALL-diameter end
+ * — tangent to the cone and to the smaller-diameter surface (the shop sketch: a 45° chamfer from a
+ * liner down to the body, then a 3/8" R into the body).
+ *
+ * The tangent setback is `R·tan(θ/2)`, measured along each line from the sharp corner, so the
+ * round meets the cone [setbackMm]·cosθ axially before the corner and the flat surface
+ * [setbackMm] past it. The curve's axial extent is therefore [coneLenMm] + [setbackMm] —
+ * [spanMm]. A blend never reaches across its own face, so when the smaller diameter is ACROSS the
+ * face (a body stepping down to a smaller neighbour) the round starts at the face and the cone
+ * follows it; the shape is the same construction mirrored end for end ([blendFracPoints]).
+ *
+ * [radiusMm] here is the DRAWN radius: a stored radius too large to fit the cone is clamped to
+ * the largest that does (the round then consumes the whole cone) — never the stored value, which
+ * prints verbatim. Units: mm.
+ */
+data class ChamferShape(
+    val angleDeg: Float,
+    val riseMm: Float,
+    /** Axial run of the cone between its two sharp corners: `rise / tan(angle)`. */
+    val coneLenMm: Float,
+    /** Drawn corner radius, already clamped to what fits (0 = a sharp corner). */
+    val radiusMm: Float,
+) {
+    private val theta: Double get() = mathToRadians(angleDeg.toDouble())
+
+    /** The round's tangent setback from the sharp corner along each line, `R·tan(θ/2)`. */
+    val setbackMm: Float get() = (radiusMm * tan(theta / 2.0)).toFloat()
+
+    /** Axial extent of the whole curve: the cone plus the round's run-out past the corner. */
+    val spanMm: Float get() = coneLenMm + setbackMm
+
+    /**
+     * The shape's vertices from the LARGE end `(0, 0)` to the small end `(1, 1)`: t = axial
+     * fraction of [spanMm], frac = fraction of [riseMm] dropped. A sharp corner is the cone's two
+     * ends; a rounded one is the cone's large end, its tangent point, then [arcSteps] samples of
+     * the round down to the small surface.
+     */
+    fun fracPoints(arcSteps: Int = CHAMFER_ARC_STEPS): List<BlendFracPoint> {
+        if (radiusMm <= 0f) return listOf(BlendFracPoint(0f, 0f), BlendFracPoint(1f, 1f))
+        val n = arcSteps.coerceAtLeast(1)
+        return buildList {
+            add(BlendFracPoint(0f, 0f))
+            for (k in 0..n) {
+                val p = arcFrac(theta * k / n)
+                // A round clamped to the whole cone starts AT the large end; a repeated vertex
+                // would be a zero-length surface segment.
+                if (p.t - last().t > 1e-6f) add(p)
+            }
+            // The shape always lands exactly on the small surface.
+            if (last().t >= 1f - 1e-6f) set(lastIndex, BlendFracPoint(1f, 1f)) else add(BlendFracPoint(1f, 1f))
+        }
+    }
+
+    /** The straight cone's midpoint — where an angle callout's leader lands. */
+    fun coneMidFrac(): BlendFracPoint {
+        val tangent = arcFrac(0.0).takeIf { radiusMm > 0f } ?: BlendFracPoint(1f, 1f)
+        return BlendFracPoint(tangent.t / 2f, tangent.frac / 2f)
+    }
+
+    /** The round's midpoint — where a radius callout's leader lands; null for a sharp corner. */
+    fun cornerMidFrac(): BlendFracPoint? = if (radiusMm <= 0f) null else arcFrac(theta / 2.0)
+
+    /**
+     * A point on the round, [sweep] radians past its tangent with the cone (0 = on the cone,
+     * θ = on the small surface). The round's centre sits [radiusMm] above the small surface at the
+     * flat tangent point, so a point at angle φ = −π/2 − θ + sweep lies `R·(1 + sin φ)` above it.
+     */
+    private fun arcFrac(sweep: Double): BlendFracPoint {
+        val span = spanMm.toDouble()
+        if (span <= 0.0 || riseMm <= 0f) return BlendFracPoint(1f, 1f)
+        val phi = -PI / 2.0 - theta + sweep
+        val s = span + radiusMm * cos(phi)
+        val heightAboveSmall = radiusMm * (1.0 + sin(phi))
+        val drop = riseMm - heightAboveSmall
+        return BlendFracPoint(
+            (s / span).toFloat().coerceIn(0f, 1f),
+            (drop / riseMm).toFloat().coerceIn(0f, 1f),
+        )
+    }
+}
+
+/**
+ * The [ChamferShape] for a face climbing [riseMm] at [angleDeg] with a stored corner radius
+ * [radiusMm], or null when there is no rise or the angle is not usable.
+ *
+ * The drawn radius is clamped to the largest round the cone can host — its tangent point may
+ * reach the cone's large end but never pass it, `R ≤ L / (cosθ·tan(θ/2))`. Clamping the DRAWN
+ * round is not rewriting what was typed: the stored radius is what prints.
+ */
+fun chamferShape(riseMm: Float, angleDeg: Float, radiusMm: Float): ChamferShape? {
+    val cone = chamferConeLengthMm(riseMm, angleDeg) ?: return null
+    val theta = mathToRadians(angleDeg.toDouble())
+    val maxR = (cone / (cos(theta) * tan(theta / 2.0))).toFloat()
+    val r = radiusMm.takeIf { it.isFinite() && it > 0f }?.coerceAtMost(maxR) ?: 0f
+    return ChamferShape(angleDeg = angleDeg, riseMm = riseMm, coneLenMm = cone, radiusMm = r)
+}
+
+/**
+ * Drawn axial width (px/pt) for a blend of true width [trueWidthPx] inside a host run of
+ * drawn width [hostWidthPx].
+ *
+ * A blend is a couple of inches on a shaft that can be twenty-five feet long: at true
+ * scale on a compressed sheet it collapses to sub-pixel and the feature is invisible on
+ * exactly the drawings that need it. The drawn width therefore takes a floor of
+ * [minWidthPx] — display exaggeration in the same posture as the undercut notch depth and
+ * the wear trace, and safe here because a blend prints no dimension and no footer row, and
+ * an Angle-mode face's callouts print its STORED angle and radius, so no exaggerated number
+ * can reach a machinist. The stored length is never touched.
+ *
+ * The floor yields to the host: a blend never draws wider than [MAX_BLEND_FRAC_OF_HOST] of
+ * the run it is cut into, so a short body can't be swallowed by its own blend.
+ */
+fun drawnBlendWidthPx(trueWidthPx: Float, hostWidthPx: Float, minWidthPx: Float): Float {
+    if (trueWidthPx <= 0f || hostWidthPx <= 0f) return 0f
+    val ceiling = hostWidthPx * MAX_BLEND_FRAC_OF_HOST
+    return maxOf(trueWidthPx, minWidthPx).coerceAtMost(ceiling)
+}
+
+/**
+ * How many radius cuts a seal area draws. The shop cuts 3–4 for the fiberglass to seat into;
+ * the drawing is a schematic cue, not a count to machine from, so it draws a fixed 3.
+ */
+const val SEAL_GROOVE_COUNT = 3
+
+/**
+ * Where the seal grooves cross the seal area, as fractions of its span.
+ *
+ * Evenly spaced with a margin at each end — `(i + 1) / (count + 1)` — so no groove lands on the
+ * span's own ends: at the outboard end it would sit on the face itself, at the inboard end it
+ * would read as a component boundary rather than a cut.
+ */
+fun sealGrooveFracs(count: Int = SEAL_GROOVE_COUNT): List<Float> =
+    if (count < 1) emptyList() else (1..count).map { it.toFloat() / (count + 1) }
+
+// How a seal cut's line is inked. Each cut draws as ONE full-height line across the body,
+// silhouette to silhouette, over a flat outline — SOLID, THIN and GREY. Not dashed: a dashed line
+// means hidden, and a seal groove is a visible rough-cut surface (on-device ruling). Not a
+// full-weight black solid either: a solid full-height vertical at outline weight is the glyph for
+// a component face, and three of them made one shaft read as 3-4 segments (on-device report). The
+// grey is a mid grey, not a faint one, so it survives a black-and-white laser copy. Shared by both
+// draw sites and the SVG preview: the PDF strokes [SEAL_LINE_GREY]; the editor canvas strokes its
+// theme outline colour at [SEAL_LINE_ALPHA], the same mid grey on the white sheet.
+const val SEAL_LINE_WIDTH_FRAC = 0.5f
+const val SEAL_LINE_GREY = 0xFF808080.toInt()
+const val SEAL_LINE_ALPHA = 0.5f
+
+/** A blend never eats more than this fraction of the drawn run it is machined into. */
+const val MAX_BLEND_FRAC_OF_HOST = 0.4f
+
+/**
+ * The seal area's visibility floor, as a multiple of the blend's: three grooves with clear
+ * surface between them need more room than one curve before they read at all.
+ */
+const val SEAL_AREA_MIN_WIDTH_FACTOR = 2f
+
+/**
+ * One seal area never draws wider than this fraction of its run. Wider than
+ * [MAX_BLEND_FRAC_OF_HOST] because the grooved area IS most of a fiberglassed body (8 in of rings
+ * on a 12 in section is ordinary); under half so one face can never claim the whole run.
+ */
+const val MAX_SEAL_FACE_FRAC_OF_HOST = 0.45f
+
+/**
+ * When BOTH faces of one run carry seal areas, their drawn widths together never exceed this
+ * fraction of the run; both scale down in proportion (their ratio preserved) when they would.
+ *
+ * The run's flat span hosts the S-break pair, which is the drawing's statement that the run is
+ * foreshortened, and the break gap steers clear of seal areas. Two seal areas at the per-face
+ * cap would leave the gap nowhere to land and the run would print plain, reading as a short
+ * body (on-device report) — so together they must leave it room.
+ */
+const val MAX_SEAL_FACES_TOTAL_FRAC_OF_HOST = 0.5f
+
+/**
+ * Drawn width of a seal area whose true width is [trueWidthPx] on a run [hostWidthPx] wide.
+ *
+ * Same posture as [drawnBlendWidthPx] — the stored length is never touched, the floor
+ * (`minWidthPx × SEAL_AREA_MIN_WIDTH_FACTOR`) keeps the grooves legible on a compressed sheet, and
+ * it is safe because a seal area prints no number. The seal area is measured from the face and is
+ * independent of any ramp there, so the ramp takes nothing from its room; the per-face cap
+ * ([MAX_SEAL_FACE_FRAC_OF_HOST]) wins over the floor. The two-face total
+ * ([MAX_SEAL_FACES_TOTAL_FRAC_OF_HOST]) is applied by the caller, which sees both faces. Returns 0
+ * when nothing fits.
+ */
+fun drawnSealWidthPx(trueWidthPx: Float, hostWidthPx: Float, minWidthPx: Float): Float {
+    if (trueWidthPx <= 0f || hostWidthPx <= 0f) return 0f
+    val room = hostWidthPx * MAX_SEAL_FACE_FRAC_OF_HOST
+    return maxOf(trueWidthPx, minWidthPx * SEAL_AREA_MIN_WIDTH_FACTOR).coerceAtMost(room)
+}
+
+/** Minimum drawn blend width so the curve still reads on a compressed sheet (PDF points). */
+const val MIN_BLEND_WIDTH_PT = 7f
+
+/** Minimum drawn blend width on the preview canvas (px at the canvas's own scale). */
+const val MIN_BLEND_WIDTH_PX = 10f
